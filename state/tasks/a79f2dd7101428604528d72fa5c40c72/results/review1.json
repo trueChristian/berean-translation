@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d7162b1f-0cf8-4eee-b3a3-d27234b10e19",
+    "response_id": "chatcmpl-EsXhNbqcNvk9Bo37vtXHo69RkZf5b",
+    "usage": {
+      "completion_tokens": 1093,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8838
+    }
+  },
+  "received_at": "2026-12-08T08:40:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation; first numbered point; “Love to souls”; “Desire to use all talents for Christ”",
+        "severity": "major",
+        "source_quote": "“he will command his children and his household after him”",
+        "suggested_fix": "Replace «ύστερα απ’ αυτόν» with «που θα ακολουθήσουν το παράδειγμά του» in these occurrences, so the phrase conveys following Abraham’s lead rather than occurring after his death.",
+        "translation_quote": "«θα διατάξει τα παιδιά του και το σπιτικό του ύστερα απ’ αυτόν»"
+      },
+      {
+        "location": "The Manner Of It — “Worship God in your family”",
+        "severity": "major",
+        "source_quote": "“How vain and silly all your excuses will appear, when you look back from hell!”",
+        "suggested_fix": "Replace «όταν κοιτάξεις πίσω από την κόλαση» with «όταν, από την κόλαση, αναλογιστείς το παρελθόν» to preserve the sense of looking back while in hell.",
+        "translation_quote": "«όταν κοιτάξεις πίσω από την κόλαση»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "64824f58-6844-4974-9d7b-929b7a0df302",
+    "response_id": "chatcmpl-EsXgZugjpDeYi7NZRbFGeE95LQNtK",
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3991
+    }
+  },
+  "received_at": "2026-12-08T08:41:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 12",
+        "severity": "minor",
+        "source_quote": "“creative self-abandonment”",
+        "suggested_fix": "“creativo dono di sé”",
+        "translation_quote": "“generoso abbandono di sé”"
+      },
+      {
+        "location": "HTML, paragraph 12",
+        "severity": "minor",
+        "source_quote": "“we’ve lived preoccupied with ourselves”",
+        "suggested_fix": "“abbiamo vissuto concentrati su noi stessi”",
+        "translation_quote": "“abbiamo vissuto preoccupati di noi stessi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

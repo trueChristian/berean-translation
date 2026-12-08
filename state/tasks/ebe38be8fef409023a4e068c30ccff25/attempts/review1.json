@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, “We can’t give what we don’t have” paragraph\",\"severity\":\"minor\",\"source_quote\":\"“He gives us the healing words and the burden to pray.”\",\"suggested_fix\":\"Replace “den Antrieb, zu beten” with “die Last, für sie zu beten” to preserve the sense of a prayer burden.\",\"translation_quote\":\"“Er schenkt uns heilende Worte und den Antrieb, zu beten.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 462,
+    "content_evidence_truncated": false,
+    "content_sha256": "1d85c90fd689bf8b6df496a7266bd9032d8da548efd75a6553fa397d3c6845d9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5873,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7600
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

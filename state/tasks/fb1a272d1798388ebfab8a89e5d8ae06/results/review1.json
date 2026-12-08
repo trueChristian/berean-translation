@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f056d156-8a9e-42a2-b05c-61159eeb566f",
+    "response_id": "chatcmpl-EsYHRv10tIUxkEpGdlFDejEKU2fBn",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3782
+    }
+  },
+  "received_at": "2026-12-08T08:41:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First letter, salutation",
+        "severity": "minor",
+        "source_quote": "Dear Remnant,",
+        "suggested_fix": "Use a salutation addressed to the publication, such as “Prezada The Remnant,” rather than adding “readers.”",
+        "translation_quote": "Prezados leitores de The Remnant,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

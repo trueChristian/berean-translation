@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "अनुच्छेद 9",
+      "severity": "minor",
+      "source_quote": "“by the birth of His Spirit within us”",
+      "suggested_fix": "अर्थ स्पष्ट करने के लिए लिखें: “हमारे भीतर उसके आत्मा के जन्म के द्वारा” → “हमारे भीतर उसके आत्मा के निवास करने से”।",
+      "translation_quote": "“हममें उसके आत्मा के जन्म के द्वारा”"
+    },
+    {
+      "location": "अनुच्छेद 10",
+      "severity": "minor",
+      "source_quote": "“today’s modern American corner church”",
+      "suggested_fix": "“कोने के चर्च” के शाब्दिक प्रयोग की जगह आशय के अनुरूप “आज के आधुनिक अमेरिकी स्थानीय चर्च” लिखें।",
+      "translation_quote": "“आज के आधुनिक अमेरिकी कोने के चर्च”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

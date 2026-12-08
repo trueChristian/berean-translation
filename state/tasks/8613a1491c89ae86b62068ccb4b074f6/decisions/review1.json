@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“...with the speed of the antelope...”",
+      "suggested_fix": "“...ہرن کی رفتار سے...” کی جگہ “...غزال کی رفتار سے...” لکھیں تاکہ antelope کی مخصوص مراد برقرار رہے۔",
+      "translation_quote": "“ہرن جیسی رفتار سے میلوں دوڑنے کی طاقت”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“...get others involved in the battle and clean up the church.”",
+      "suggested_fix": "“کلیسیا کی صفائی کرو” کی جگہ “کلیسیا کی اصلاح کرو” لکھیں تاکہ یہاں مراد کلیسیا کے مسائل درست کرنا واضح ہو۔",
+      "translation_quote": "“دوسروں کو بھی اس جنگ میں شامل کرو اور کلیسیا کی صفائی کرو۔”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

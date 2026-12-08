@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Before we start our day”; Swedish paragraph beginning “Innan vi börjar arbetsdagen”\",\"severity\":\"minor\",\"source_quote\":\"“our Almighty God who is our supplier”\",\"suggested_fix\":\"Överväg den idiomatiska formuleringen ”vår allsmäktige Gud, som förser oss” för att tydliggöra att Gud är den som förser dem.\",\"translation_quote\":\"“vår Allsmäktige Gud, som förser oss”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 502,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6e7d590b101bf71200559240ae949792095183abadf7285b607a992053a9260",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 133,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3868
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

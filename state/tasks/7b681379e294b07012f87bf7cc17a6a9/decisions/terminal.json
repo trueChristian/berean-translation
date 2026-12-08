@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Cristo conhece cada lágrima”",
+      "severity": "minor",
+      "source_quote": "He bottles their tears as precious wine.",
+      "suggested_fix": "Ele recolhe as lágrimas delas e as guarda como vinho precioso.",
+      "translation_quote": "Ele guarda as lágrimas delas como vinho precioso."
+    },
+    {
+      "location": "HTML, paragraph beginning “Ele conhece cada um”",
+      "severity": "minor",
+      "source_quote": "He knows every one of their names.",
+      "suggested_fix": "Ele conhece o nome de cada uma delas.",
+      "translation_quote": "Ele conhece cada um de seus nomes."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

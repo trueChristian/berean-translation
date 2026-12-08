@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“my vital breath, my native air.”",
+      "suggested_fix": "Replace “udara yang alami bagi saya” with “udara yang menjadi lingkungan alami saya” to convey the idiom of air native to the speaker.",
+      "translation_quote": "“napas hidup saya, udara yang alami bagi saya.”"
+    },
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“of submission, as a subject”",
+      "suggested_fix": "Replace “sebagai seorang hamba” with “sebagai seorang rakyat” or another wording that conveys a subject under a ruler, rather than a servant.",
+      "translation_quote": "“bahasa ketundukan sebagai seorang hamba”"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“will reward me openly.”",
+      "suggested_fix": "Use “akan memberi upah kepadaku secara terbuka” to preserve the source’s first-person reference and the meaning of reward.",
+      "translation_quote": "“akan membalasnya kepadamu secara terbuka.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

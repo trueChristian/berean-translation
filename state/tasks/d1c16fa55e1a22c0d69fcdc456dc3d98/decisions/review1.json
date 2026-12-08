@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph, Genesis 8:22 quotation",
+      "severity": "major",
+      "source_quote": "“...cold and heat, and summer and winter...”",
+      "suggested_fix": "«...سردی اور گرمی، گرما اور سرما...»",
+      "translation_quote": "«...سردی اور گرمی، گرمی اور جاڑا...»"
+    },
+    {
+      "location": "Second image alt text",
+      "severity": "minor",
+      "source_quote": "“Yellow birdhouse on a frost-covered fence post in a snowy field.”",
+      "suggested_fix": "برفیلے کھیت میں کہر سے ڈھکے باڑ کے کھمبے پر پیلا پرندوں کا گھر۔",
+      "translation_quote": "برف سے ڈھکے کھیت میں کہرے سے جمے باڑ کے کھمبے پر پیلے رنگ کا پرندوں کا گھر۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

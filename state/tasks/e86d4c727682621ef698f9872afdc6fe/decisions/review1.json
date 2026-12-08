@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section IV, paragraph beginning « Nous devons en conclure… »",
+      "severity": "major",
+      "source_quote": "“they are the cause of our being hated before our Christ Jesus”",
+      "suggested_fix": "Remplacer « elles sont la cause de la haine que nous voue notre Christ Jésus » par « elles sont la cause de la haine dont nous sommes l’objet devant notre Christ Jésus » afin de ne pas attribuer au Christ la haine envers les croyants.",
+      "translation_quote": "« elles sont la cause de la haine que nous voue notre Christ Jésus »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

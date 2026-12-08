@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz über Tims erneute Reise ins Dorf",
+      "severity": "major",
+      "source_quote": "“heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
+      "suggested_fix": "Ersetze die Stelle durch: „um dem wütenden Armeeoffizier ‚feurige Kohlen aufs Haupt zu sammeln‘, indem er ihm zusätzlich zu den anderen geforderten Dingen ein Solarpanel und einen Transformator gab.“",
+      "translation_quote": "um „feurige Kohlen auf“ den wütenden Armeeoffizier zu „sammeln“: Er wollte ihm zusätzlich zu den anderen geforderten Dingen ein Solarpanel und einen Transformator geben."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

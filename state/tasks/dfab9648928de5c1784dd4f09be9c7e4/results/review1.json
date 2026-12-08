@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0876c2f6-7fe3-4a1b-a486-5942e7847e3f",
+    "response_id": "chatcmpl-EsXh0xrxVKPrUDeXMg9KzcNlPtZPD",
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8854,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7751,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9667
+    }
+  },
+  "received_at": "2026-12-08T08:40:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea onder ‘Is er een verschil tussen vergeving en verzoening?’",
+        "severity": "minor",
+        "source_quote": "Forgiveness is a choice you can make that allows you to stay free before God.",
+        "suggested_fix": "Vergeving is een keuze die je kunt maken en die je vrij laat tegenover God.",
+        "translation_quote": "Vergeving is een keuze die je kunt maken en die je de vrijheid geeft voor God."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

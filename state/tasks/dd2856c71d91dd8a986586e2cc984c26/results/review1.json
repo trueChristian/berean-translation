@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "960554af-a055-4c24-971f-2350ce1bdc30",
+    "response_id": "chatcmpl-EsXgDNN6EQONMNVKlnu2iLP5sVCpD",
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10016
+    }
+  },
+  "received_at": "2026-12-08T08:40:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Scripture references throughout: John 1:12; Matthew 10:1, 28:18–20, 7:28–29, 8:8–9; John 19:11; 1 Corinthians 11:3",
+        "severity": "minor",
+        "source_quote": "“–Joh 1:12”; “–Mat 10:1”; “–Mat 28:18-20”; “–Mat 7:28-29”; “–Mat 8:8-9”; “–Joh 19:11”; “–1Co 11:3”",
+        "suggested_fix": "Use conventional Swedish book names in the references, for example “Joh 1:12”, “Matt 10:1”, “Matt 28:18–20”, “Matt 7:28–29”, “Matt 8:8–9”, “Joh 19:11” and “1 Kor 11:3”, preserving the exact chapter and verse numbers.",
+        "translation_quote": "“–Joh 1:12”; “–Mat 10:1”; “–Mat 28:18-20”; “–Mat 7:28-29”; “–Mat 8:8-9”; “–Joh 19:11”; “–1Co 11:3”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

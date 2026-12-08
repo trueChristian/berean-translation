@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73537e2a-0305-4af6-b789-a6da2dd09923",
+    "response_id": "chatcmpl-EsXgChJ7DCZr7ZnPUaU17aZYpWtUO",
+    "usage": {
+      "completion_tokens": 557,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 367,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4135
+    }
+  },
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, parenthetical about the Magic 8 Ball",
+        "severity": "minor",
+        "source_quote": "“that was popular when I was in middle school”",
+        "suggested_fix": "Change “toe ek op hoërskool was” to wording that preserves the earlier school stage, such as “toe ek op laerskool was.”",
+        "translation_quote": "“wat gewild was toe ek op hoërskool was”"
+      },
+      {
+        "location": "Alt text for the second image",
+        "severity": "minor",
+        "source_quote": "“An open Bible with red-letter text”",
+        "suggested_fix": "Change “rooi teks” to “rooi letters” to convey the red-letter text in the source.",
+        "translation_quote": "“’n Oop Bybel met rooi teks”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

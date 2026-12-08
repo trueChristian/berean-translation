@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d343f70-4741-4f8f-b790-492a83a34755",
+    "response_id": "chatcmpl-EsfNC0ze5D9rnkxOYjL8rRn5aak5q",
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2441
+    }
+  },
+  "received_at": "2026-12-08T08:40:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Стихотворение, заключительная строфа",
+        "severity": "minor",
+        "source_quote": "That none have occasion my speech to condemn,",
+        "suggested_fix": "чтобы никому не было повода осудить мои слова,",
+        "translation_quote": "чтобы никто не мог осудить мои слова,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

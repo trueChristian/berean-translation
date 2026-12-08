@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "755cf340-d0d9-4b9d-b43c-244d32f80ef6",
+    "response_id": "chatcmpl-EsXgHepuodoVmRXhw7T8CUY5riBUl",
+    "usage": {
+      "completion_tokens": 924,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9577
+    }
+  },
+  "received_at": "2026-12-08T08:41:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद: “हैती की संस्कृति…”",
+        "severity": "minor",
+        "source_quote": "“I’ve found that it usually doesn’t carry over to the prayer closet.”",
+        "suggested_fix": "“लेकिन दुर्भाग्य से, मैंने पाया है कि आम तौर पर यह एकांत में की जाने वाली निजी प्रार्थना तक नहीं पहुँचता।”",
+        "translation_quote": "“लेकिन दुर्भाग्य से, मैंने पाया है कि आम तौर पर यह प्रार्थना-गृह तक नहीं पहुँचता।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

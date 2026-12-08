@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“in the walks of business, winging my thoughts in aspirations to the heaven”\",\"suggested_fix\":\"“en mis actividades laborales, elevando mis pensamientos al cielo en aspiraciones”\",\"translation_quote\":\"“en las actividades cotidianas, elevando mis pensamientos al cielo en súplicas”\"},{\"location\":\"HTML, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“the highest of the social joys would be at an end”\",\"suggested_fix\":\"“las mayores alegrías de la vida social llegarían a su fin”\",\"translation_quote\":\"“las mayores alegrías de esa vida social acabarían”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 715,
+    "content_evidence_truncated": false,
+    "content_sha256": "f87662511642da885a1b116a0038498f34ceba51afc1ced06b45a988b5f42782",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5226,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4123,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5870
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sotto “La sicurezza in Cristo”\",\"severity\":\"major\",\"source_quote\":\"“she says things to try to gain security in the people around her”\",\"suggested_fix\":\"Sostituisci con: “dice cose nel tentativo di trovare sicurezza nelle persone che ha intorno.”\",\"translation_quote\":\"“dice cose nel tentativo di sentirsi più sicura delle persone che ha intorno”\"},{\"location\":\"Paragrafo introduttivo, secondo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"“to desire for each other to be perfected in our Christian lives”\",\"suggested_fix\":\"Per mantenere l’idea di perfezionamento nella vita cristiana, sostituisci “maturi nella vita cristiana” con “si perfezioni nella vita cristiana”.\",\"translation_quote\":\"“desiderare che ciascuna di noi maturi nella vita cristiana”\"},{\"location\":\"Paragrafo sotto “Come costruire relazioni appaganti”\",\"severity\":\"minor\",\"source_quote\":\"“the more selfless we are”\",\"suggested_fix\":\"Correggi “più siamo altruista” in “più siamo altruiste”.\",\"translation_quote\":\"“più siamo altruista”\"},{\"location\":\"Paragrafo sotto “Non possiamo dare ciò che non abbiamo”\",\"severity\":\"minor\",\"source_quote\":\"“we can be truly selfless”\",\"suggested_fix\":\"Correggi “possiamo essere davvero altruista” in “possiamo essere davvero altruiste”.\",\"translation_quote\":\"“possiamo essere davvero altruista”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1466,
+    "content_evidence_truncated": false,
+    "content_sha256": "18803a0cbc13d858f617388c303a2df01bb78a5ade92f6976b4033772987799c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6065,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8183
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

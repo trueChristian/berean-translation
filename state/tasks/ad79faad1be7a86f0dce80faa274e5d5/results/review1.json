@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb87aed4-6914-4b4b-b068-c49997dc424e",
+    "response_id": "chatcmpl-EsY3VVqAdrF6cHbprXOObciDukgEh",
+    "usage": {
+      "completion_tokens": 555,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 431,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7042,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7039
+      },
+      "total_tokens": 7597
+    }
+  },
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "“Everyone was now ordered to worship Jesus as their God or face prosecution by the emperor.”",
+        "suggested_fix": "Replace “enfrentar a perseguição do imperador” with “ser processado pelo imperador” to preserve the specific threat of prosecution.",
+        "translation_quote": "“Todos receberam então a ordem de adorar Jesus como seu Deus ou enfrentar a perseguição do imperador.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

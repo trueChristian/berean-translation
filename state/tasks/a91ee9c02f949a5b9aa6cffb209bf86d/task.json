@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4594
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 411,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4948,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3845,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5359
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Письмо, абзац о служении в тюрьме",
+      "severity": "major",
+      "source_quote": "He should have no regrets for his attempts to turn the hearts of men to God, wherever that was.",
+      "suggested_fix": "Заменить «где бы он ни служил» на «где бы это ни происходило» или «где бы он ни пытался это делать», чтобы место относилось к попыткам обратить людей к Богу, а не к служению Баундса.",
+      "translation_quote": "Ему не за что сожалеть о своих попытках обратить сердца людей к Богу, где бы он ни служил."
+    },
+    {
+      "location": "Абзац о разных евангелиях",
+      "severity": "major",
+      "source_quote": "Evangelicalism has a different gospel than Anabaptism and other “kingdom Christians.”",
+      "suggested_fix": "Исправить формулировку, например: «евангеликализм отличается своим евангелием от анабаптизма и других течений „христиан Царства“».",
+      "translation_quote": "у евангеликализма и анабаптизма и других «христиан Царства» разные евангелия."
+    },
+    {
+      "location": "Абзац о Билли Санди и отказниках",
+      "severity": "major",
+      "source_quote": "He went so far as to say that he would shoot conscientious objectors if he had his way.",
+      "suggested_fix": "Заменить «расстреливал бы отказников по убеждениям» на «застрелил бы отказников по убеждениям» или «стрелял бы в отказников по убеждениям», сохранив смысл угрозы Билли Санди.",
+      "translation_quote": "Он дошёл до того, что сказал: будь его воля, он расстреливал бы отказников по убеждениям."
+    }
+  ],
   "id": "a91ee9c02f949a5b9aa6cffb209bf86d",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8c32f46a6f0b797d8f378e39a9924c449ace593d3adfceebe411e0406ecaf1fb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08775,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, Elijah’s report",
+      "severity": "minor",
+      "source_quote": "“the children of Israel have forsaken thy covenant”",
+      "suggested_fix": "Replace “wameuacha agano lako” with “wameliacha agano lako.”",
+      "translation_quote": "“wana wa Israeli wameuacha agano lako”"
+    },
+    {
+      "location": "Paragraph 3, quoted complaint",
+      "severity": "minor",
+      "source_quote": "“I’m going to throw in the towel …”",
+      "suggested_fix": "Use a natural Kiswahili expression for giving up, such as “Ninakaribia kukata tamaa …”",
+      "translation_quote": "“Nitatupa taulo …”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

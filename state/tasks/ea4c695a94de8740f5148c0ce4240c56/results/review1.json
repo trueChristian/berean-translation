@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f0cf2bf-1686-49bb-bf9d-ab70597d5f42",
+    "response_id": "chatcmpl-EsXhI95iLhy6XGYdgWuUJjH0gtW1Q",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12858
+    }
+  },
+  "received_at": "2026-12-08T08:40:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Promises table, item 2: Servants God Uses",
+        "severity": "major",
+        "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
+        "suggested_fix": "Translate the printed meaning that not many who are wise by worldly standards, powerful, or of noble birth are called; retain the explicit reference to being called.",
+        "translation_quote": "“Se på er egen kallelse, bröder: inte många av er var visa enligt världens sätt att se, inte många var mäktiga, inte många förnäma.”"
+      },
+      {
+        "location": "Promises table, item 6: No Condemnation",
+        "severity": "major",
+        "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+        "suggested_fix": "Restore the printed qualification that those in Christ Jesus walk not according to the flesh but according to the Spirit.",
+        "translation_quote": "“Så finns nu ingen fördömelse för dem som är i Kristus Jesus.”"
+      },
+      {
+        "location": "Promises table, item 4: Future glory",
+        "severity": "minor",
+        "source_quote": "“the glory which shall be revealed in us”",
+        "suggested_fix": "Use wording that conveys glory being revealed in us, rather than becoming ours.",
+        "translation_quote": "“den härlighet som ska uppenbaras och bli vår.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, terceiro parágrafo\",\"severity\":\"minor\",\"source_quote\":\"“without Whom He could do nothing”\",\"suggested_fix\":\"“sem quem nada podia fazer”\",\"translation_quote\":\"“sem o qual nada podia fazer”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 286,
+    "content_evidence_truncated": false,
+    "content_sha256": "77ab3bcd35319974d4d2d896c5371c310bb23f5502e203692fc80972a0843ac3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2318
+      },
+      "total_tokens": 2853
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

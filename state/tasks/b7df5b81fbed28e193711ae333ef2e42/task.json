@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 6424
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 746,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6661,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5558,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7533
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "“实行的方式”第2项，以利的引文",
+      "severity": "major",
+      "source_quote": "“because his sons made themselves vile, and he restrained them not”",
+      "suggested_fix": "将引文改为：“因为他的两个儿子使自己败坏，他却没有约束他们”",
+      "translation_quote": "“他的两个儿子作恶自取灭亡，他却没有约束他们”"
+    }
+  ],
   "id": "b7df5b81fbed28e193711ae333ef2e42",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "cmn",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/296f43808ca2fe0b249c27ca7fa69727fdd23f65a9410c4e63a1f3424099c98a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.0887,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6-luna"

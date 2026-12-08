@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The Greek words used here...”",
+      "severity": "minor",
+      "source_quote": "“react by rejecting the worldly styles and looking as sloppy as we can”; “maintaining modesty without being sloppy”",
+      "suggested_fix": "Replace “kujifanya wachafu kadiri tuwezavyo” with “kuvaa ovyo kadiri tuwezavyo,” and “bila kuwa wachafu” with “bila kuwa ovyo.”",
+      "translation_quote": "“huitikia kwa kukataa mitindo ya kilimwengu na kujifanya wachafu kadiri tuwezavyo”; “kuvaa kwa kiasi bila kuwa wachafu”"
+    },
+    {
+      "location": "Paragraph beginning “Some have reasoned that in biblical times...”",
+      "severity": "minor",
+      "source_quote": "“(Exodus 28:42 and 39:28, Leviticus 6:10 and 16:4)”",
+      "suggested_fix": "Translate the conjunctions in the references: “(Kutoka 28:42 na 39:28, Mambo ya Walawi 6:10 na 16:4).”",
+      "translation_quote": "“(Kutoka 28:42 and 39:28, Mambo ya Walawi 6:10 and 16:4)”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

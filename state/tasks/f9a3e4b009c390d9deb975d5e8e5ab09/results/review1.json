@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bade079a-0125-4d86-9b1f-59e9edd1682f",
+    "response_id": "chatcmpl-EsXgDfMOJDujOnWoKyn1Crp6x2JFb",
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4995,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3892,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5950
+    }
+  },
+  "received_at": "2026-12-08T08:41:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted letter, first paragraph",
+        "severity": "minor",
+        "source_quote": "He should have no regrets for his attempts to turn the hearts of men to God, wherever that was.",
+        "suggested_fix": "Hy behoort geen spyt te hê oor sy pogings om mense se harte tot God te bekeer nie, waar dit ook al plaasgevind het.",
+        "translation_quote": "Hy behoort geen spyt te hê oor sy pogings om die harte van mense na God te keer nie, waar dit ook al was."
+      },
+      {
+        "location": "Paragraph beginning “The blood atonement and the new birth”",
+        "severity": "minor",
+        "source_quote": "The kingdom of God began with Pentecost, will grow exponentially greater with the second coming of Christ, and will continue forever and ever.",
+        "suggested_fix": "Die koninkryk van God het met Pinkster begin, sal eksponensieel groter word met Christus se wederkoms en sal vir ewig en altyd voortduur.",
+        "translation_quote": "Die koninkryk van God het met Pinkster begin, sal geweldig groei met Christus se wederkoms en sal vir ewig en altyd voortduur."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

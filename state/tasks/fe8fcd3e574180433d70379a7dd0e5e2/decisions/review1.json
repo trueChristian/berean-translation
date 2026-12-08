@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "בית 1, שורה 2",
+      "severity": "major",
+      "source_quote": "“And render forth in worship strong A thousand voices raise.”",
+      "suggested_fix": "Replace with wording that says a thousand voices are raised in strong worship, e.g. «ובפולחן עז נישא אליך אלף קולות.»",
+      "translation_quote": "«ונרים אליך בקול תפילה אלף קולות.»"
+    },
+    {
+      "location": "בית 2, שורה 2",
+      "severity": "major",
+      "source_quote": "“And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.”",
+      "suggested_fix": "Restore the plea addressed to the King of Heaven to bring hearts to bow, for example: «ולפני כסאך, מלך השמים, הבא את הלבבות להשתחוות ולהיכנע.»",
+      "translation_quote": "«ומול כסאך, מלך השמים, הבא את הלבבות להשתחוות ולהיכנע.»"
+    },
+    {
+      "location": "בית 2, שורה 3",
+      "severity": "major",
+      "source_quote": "“You rule and reign in majesty, Man moves at Thy command.”",
+      "suggested_fix": "Use «בהוד» to describe God's majesty rather than implying rule and control are themselves majestic, e.g. «אתה מולך ושולט בהוד; האדם פועל לפי ציוויך.»",
+      "translation_quote": "«אתה מולך ושולט בהוד, האדם נע לפי ציוויך.»"
+    },
+    {
+      "location": "בית 3, שורה 1",
+      "severity": "major",
+      "source_quote": "“We come into Thy presence, Lord, With cheerful hearts to bring,”",
+      "suggested_fix": "Restore the sense that they come with cheerful hearts in order to bring their gifts and praise: «אנו באים אל נוכחותך, אדון, בלב שמח, להביא»",
+      "translation_quote": "«אנו באים אל נוכחותך, אדון, בלב שמח להביא»"
+    },
+    {
+      "location": "בית 3, שורה 4",
+      "severity": "major",
+      "source_quote": "“Oh, nevermore from Thee to wander, Nevermore to roam.”",
+      "suggested_fix": "Use a rendering of wandering away from God and roaming, e.g. «אה, לעולם לא נסטה ממך, לעולם לא ננדוד.»",
+      "translation_quote": "«אה, לעולם לא נתרחק ממך, לעולם לא נתעה.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

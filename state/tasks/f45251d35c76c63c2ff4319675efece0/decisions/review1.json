@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, lista, item 1",
+      "severity": "minor",
+      "source_quote": "We live in a fast-food society.",
+      "suggested_fix": "Vivemos numa sociedade de fast-food.",
+      "translation_quote": "Vivemos numa sociedade de comida rápida."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

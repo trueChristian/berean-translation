@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "Angela put Dolly Mae back into her crib.",
+      "suggested_fix": "«Πάμε», είπε η Άντζελα και έβαλε την κούκλα Ντόλι Μέι πίσω στην κούνια της.",
+      "translation_quote": "έβαλε την κούκλα Μέι πίσω στην κούνια της."
+    },
+    {
+      "location": "Paragraph 13",
+      "severity": "minor",
+      "source_quote": "they were long words he didn’t know.",
+      "suggested_fix": "Στην οθόνη εμφανίστηκαν μερικές λέξεις, αλλά ήταν μακριές λέξεις που δεν ήξερε.",
+      "translation_quote": "ήταν μεγάλες λέξεις που δεν ήξερε."
+    },
+    {
+      "location": "Paragraph 30",
+      "severity": "minor",
+      "source_quote": "Angela, you are not Caleb’s police.",
+      "suggested_fix": "«Άντζελα, δεν είσαι η αστυνομικός του Κάλεμπ.»",
+      "translation_quote": "«Άντζελα, δεν είσαι η αστυνομία του Κάλεμπ.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

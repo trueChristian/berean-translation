@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a316bbc5-ba93-4fe4-b966-7212e28be55d",
+    "response_id": "chatcmpl-EsXgD1EE82G8XHNs652ZofmNv92pf",
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3179
+    }
+  },
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "القصيدة، المقطع الأول",
+        "severity": "major",
+        "source_quote": "“But intellect / Without respect / For men.”",
+        "suggested_fix": "استبدل «لكنه كان عازماً على ألا يكترث بالناس» بما يحفظ معنى العقل وغياب احترامه للناس، مثل: «بل كان ذا عقل، لكنه لا يحترم الناس»؛ مع إبقاء تقسيم الأسطر.",
+        "translation_quote": "«لكنه كان عازماً / على ألا يكترث / بالناس.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

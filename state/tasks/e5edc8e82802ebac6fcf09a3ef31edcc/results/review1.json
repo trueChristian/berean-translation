@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f84e1154-2822-4695-9811-76434d8f63d7",
+    "response_id": "chatcmpl-EsXhGO14lVVvI4FehnePPOQuqMgRg",
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8021
+    }
+  },
+  "received_at": "2026-12-08T08:40:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Dopo queste tragedie”",
+        "severity": "minor",
+        "source_quote": "formed the American Colony",
+        "suggested_fix": "fondarono l’American Colony",
+        "translation_quote": "fondarono la American Colony"
+      },
+      {
+        "location": "HTML, concluding paragraph",
+        "severity": "minor",
+        "source_quote": "may we be able to say with the hymn writer",
+        "suggested_fix": "possiamo dire con l’autore dell’inno",
+        "translation_quote": "possiamo essere in grado di dire con l’autore dell’inno"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 2158
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 495,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 345,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2512,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1409,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3007
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "अंतिम अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“He will place the sheep at His right hand and the goats at His left.”",
+      "suggested_fix": "“वह <em>भेड़ों</em> को अपने दाहिनी ओर और <em>बकरियों</em> को अपने बाईं ओर रखेगा।”",
+      "translation_quote": "“वह <em>भेड़ों</em> को अपने दाहिने हाथ और <em>बकरियों</em> को अपने बाएँ हाथ रखेगा।”"
+    }
+  ],
   "id": "d113ed708cc9de0f6c13b0db24bcaf48",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "hin",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20b8331c02b53c4b71886a88c398196b45291232eecec0ddf7dea9e96564e422.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08616,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fbc0091f2e5803c99340fb23dac146c309c3737dc2b6d50f5a32644d1875dee3",
   "translation_model_actual": "gpt-6-luna"

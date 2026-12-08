@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "062f3a07-b2b4-400e-88d7-2d0a2d3c6c2a",
+    "response_id": "chatcmpl-EsXgxNQxN4nKyTwdH170xRq4ClqEx",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 422,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2477
+    }
+  },
+  "received_at": "2026-12-08T08:40:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line beginning “To lift up your name”",
+        "severity": "minor",
+        "source_quote": "“To lift up your name and the things you have taught”",
+        "suggested_fix": "“आपका नाम और वे बातें ऊँचा उठाऊँ”",
+        "translation_quote": "“आपका नाम और वे बातें ऊँची उठाऊँ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

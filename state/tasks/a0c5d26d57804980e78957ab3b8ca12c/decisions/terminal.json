@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 7, 10, and 19",
+      "severity": "minor",
+      "source_quote": "“Dear young people”; “Most young people I speak with”; “Young people—the future of the church”",
+      "suggested_fix": "Where the source addresses young people generally, use «أيها الشباب» / «معظم الشباب» rather than «الشبان», which specifically denotes young men.",
+      "translation_quote": "«أيها الشبان الأعزاء»; «معظم الشبان»; «أيها الشبان—يا مستقبل الكنيسة»"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“His fellow laborer, Conrad Grebel”",
+      "suggested_fix": "Consider «رفيقه في الخدمة، كونراد غريبل» to convey fellow laborer in the religious context.",
+      "translation_quote": "«رفيقه في العمل كونراد غريبل»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

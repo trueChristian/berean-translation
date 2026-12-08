@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section « Sauvés », citation d’Habacuc 3:13\",\"severity\":\"major\",\"source_quote\":\"“Thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck.”\",\"suggested_fix\":\"Remplacer la citation par une traduction qui conserve les éléments du texte imprimé, par exemple : « Tu as blessé le chef de la maison du méchant, en mettant à nu les fondations jusqu’au cou. »\",\"translation_quote\":\"« tu as écrasé le chef de la maison du méchant, tu l’as mis à nu de la tête aux pieds. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 614,
+    "content_evidence_truncated": false,
+    "content_sha256": "4b90b18add20c4902766ba641832235a84d29b071226748ad8435fcb6764c531",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1139,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 970,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20716,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19613,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21855
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“walking is primarily used to describe the Christian life.”\",\"suggested_fix\":\"Change to «brukes først og fremst det å gå for å beskrive det kristne livet» for a more natural grammatical construction.\",\"translation_quote\":\"«brukes det først og fremst å gå for å beskrive det kristne livet»\"},{\"location\":\"HTML, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“the Sunday morning sermon lulls us to sleep.”\",\"suggested_fix\":\"Change «søndagsgudstjenestens preken» to «prekenen søndag morgen» to preserve the source’s time detail.\",\"translation_quote\":\"«søndagsgudstjenestens preken får oss til å sovne»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 766,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ae6c0fd09a4f1af8c702de16ec9941860d3de358fbf4b7c8225397a81b44158",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 586,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 391,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2837,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1734,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3423
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

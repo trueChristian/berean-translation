@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Tabel PG: Janji-janji Allah, ayat 21 (Mzm. 139:17,18)",
+      "severity": "major",
+      "source_quote": "“How precious also are thy thoughts unto me, O God! How great is the sum of them!”",
+      "suggested_fix": "Ganti bagian awal kutipan dengan: “Betapa berharganya pikiran-pikiran-Mu bagiku, ya Allah! Betapa besar jumlahnya!”",
+      "translation_quote": "“Betapa sulitnya bagi-Ku memahami pikiran-Mu, ya Allah! Betapa besar jumlahnya!”"
+    },
+    {
+      "location": "Tabel PG: Janji-janji Allah, ayat 6 (Rm. 8:1)",
+      "severity": "major",
+      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+      "suggested_fix": "Tambahkan klausa yang hilang, misalnya: “Demikianlah sekarang tidak ada penghukuman bagi mereka yang ada di dalam Kristus Yesus, yang hidup tidak menurut daging, tetapi menurut Roh.”",
+      "translation_quote": "“Demikianlah sekarang tidak ada penghukuman bagi mereka yang ada di dalam Kristus Yesus.”"
+    },
+    {
+      "location": "Alt teks gambar",
+      "severity": "minor",
+      "source_quote": "“God’s measuring stick of faithfulness”",
+      "suggested_fix": "Ubah menjadi “Tolok ukur Allah berupa kesetiaan” agar kesetiaan merujuk pada kesetiaan pelayan kepada panggilan Allah, bukan kesetiaan Allah.",
+      "translation_quote": "“Tolok ukur kesetiaan Allah”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

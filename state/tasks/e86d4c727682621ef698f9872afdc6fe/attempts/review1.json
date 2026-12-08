@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section IV, paragraph beginning « Nous devons en conclure… »\",\"severity\":\"major\",\"source_quote\":\"“they are the cause of our being hated before our Christ Jesus”\",\"suggested_fix\":\"Remplacer « elles sont la cause de la haine que nous voue notre Christ Jésus » par « elles sont la cause de la haine dont nous sommes l’objet devant notre Christ Jésus » afin de ne pas attribuer au Christ la haine envers les croyants.\",\"translation_quote\":\"« elles sont la cause de la haine que nous voue notre Christ Jésus »\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "e636131b0ced7e41f88371f6e393ead8cfb5bdd9ca3a750a166cc8b88f00baa7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10170
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

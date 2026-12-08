@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First letter, salutation",
+      "severity": "minor",
+      "source_quote": "Dear Remnant,",
+      "suggested_fix": "Use a salutation addressed to the publication, such as “Prezada The Remnant,” rather than adding “readers.”",
+      "translation_quote": "Prezados leitores de The Remnant,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

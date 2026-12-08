@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第15段\",\"severity\":\"minor\",\"source_quote\":\"Eternity is traded for a bowl of porridge.\",\"suggested_fix\":\"将“汤”改为“粥”，如：“人竟为一碗粥出卖永恒。”\",\"translation_quote\":\"人竟为一碗汤出卖永恒。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 323,
+    "content_evidence_truncated": false,
+    "content_sha256": "0a5f88bfada41f3cbcf51b3717cbe861a07262b05f64cfb5a34a39230f787370",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6858
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

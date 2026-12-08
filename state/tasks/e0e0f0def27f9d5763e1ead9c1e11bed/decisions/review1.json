@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "VI. Абзац, начинающийся «Наконец, по следующим причинам…»",
+      "severity": "major",
+      "source_quote": "“The government magistracy is according to the flesh, but the Christian’s is according to the Spirit”",
+      "suggested_fix": "Заменить «государственная власть устроена по плоти, а христианская жизнь — по Духу» на «государственная власть устроена по плоти, а власть христианина — по Духу», сохранив параллель между двумя видами власти.",
+      "translation_quote": "«государственная власть устроена по плоти, а христианская жизнь — по Духу»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

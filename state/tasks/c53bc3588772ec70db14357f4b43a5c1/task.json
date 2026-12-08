@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 11570
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 880,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11924,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10821,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12804
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Tabel PG: Janji-janji Allah, ayat 21 (Mzm. 139:17,18)",
+      "severity": "major",
+      "source_quote": "“How precious also are thy thoughts unto me, O God! How great is the sum of them!”",
+      "suggested_fix": "Ganti bagian awal kutipan dengan: “Betapa berharganya pikiran-pikiran-Mu bagiku, ya Allah! Betapa besar jumlahnya!”",
+      "translation_quote": "“Betapa sulitnya bagi-Ku memahami pikiran-Mu, ya Allah! Betapa besar jumlahnya!”"
+    },
+    {
+      "location": "Tabel PG: Janji-janji Allah, ayat 6 (Rm. 8:1)",
+      "severity": "major",
+      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+      "suggested_fix": "Tambahkan klausa yang hilang, misalnya: “Demikianlah sekarang tidak ada penghukuman bagi mereka yang ada di dalam Kristus Yesus, yang hidup tidak menurut daging, tetapi menurut Roh.”",
+      "translation_quote": "“Demikianlah sekarang tidak ada penghukuman bagi mereka yang ada di dalam Kristus Yesus.”"
+    },
+    {
+      "location": "Alt teks gambar",
+      "severity": "minor",
+      "source_quote": "“God’s measuring stick of faithfulness”",
+      "suggested_fix": "Ubah menjadi “Tolok ukur Allah berupa kesetiaan” agar kesetiaan merujuk pada kesetiaan pelayan kepada panggilan Allah, bukan kesetiaan Allah.",
+      "translation_quote": "“Tolok ukur kesetiaan Allah”"
+    }
+  ],
   "id": "c53bc3588772ec70db14357f4b43a5c1",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ind",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ef6787f736045c0acc39db6522b9e5885efbdf3a02011a5e44c542e44ec4c1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09117,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

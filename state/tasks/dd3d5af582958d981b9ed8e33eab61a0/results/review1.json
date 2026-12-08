@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff736ec4-7397-4054-8fee-0f380a44a8f6",
+    "response_id": "chatcmpl-EsXh2DnHwU1cOu9Y5i3wNrjoZoAJT",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13484,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12381,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14387
+    }
+  },
+  "received_at": "2026-12-08T08:40:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Hoe sou God my aantrek?”",
+        "severity": "minor",
+        "source_quote": "“snatch a few sacred glimpses”",
+        "suggested_fix": "Replace “’n paar heilige bliksems op te vang” with “’n paar heilige kykies te kry” or “’n paar heilige glimpsies op te vang”.",
+        "translation_quote": "“’n paar heilige bliksems op te vang”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

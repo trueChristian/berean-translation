@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7abcc45f-ba7e-4d2c-a74e-3c0b055bea90",
+    "response_id": "chatcmpl-EsXgwnRqI0dKfzzthZVZISxxbJReO",
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2735
+    }
+  },
+  "received_at": "2026-12-08T08:40:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, estrofe 1, segunda linha",
+        "severity": "minor",
+        "source_quote": "“A thousand voices raise.”",
+        "suggested_fix": "“E, em forte adoração, erguer mil vozes.”",
+        "translation_quote": "“E, em forte adoração, erguer mil vozes em uníssono.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

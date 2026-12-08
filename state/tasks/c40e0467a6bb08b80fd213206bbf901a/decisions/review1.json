@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "פסקת הפתיחה; סעיף 1, הפסקה המצוטטת; סעיף 2, הפסקה המצוטטת; סעיף 3, הפסקה המצוטטת",
+      "severity": "major",
+      "source_quote": "“read a Bible verse”; “The Bible very clearly says”; “The Bible is clear on this point”",
+      "suggested_fix": "בכל המקומות שבהם מופיע „התנ״ך” במשמעות Bible, החליפו ל„כתבי הקודש” כדי שהמונח יכלול גם את הברית החדשה, כפי שמובן מן המקור.",
+      "translation_quote": "„לקרוא פסוק מן התנ״ך”; „התנ״ך אומר בבירור רב”; „התנ״ך ברור בנקודה הזאת”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

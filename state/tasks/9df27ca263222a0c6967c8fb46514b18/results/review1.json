@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "870b5556-5972-45f9-bc96-56d7b936794b",
+    "response_id": "chatcmpl-EsYAcw7o7u0eBeWE9v1TnI0mLYXVy",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6917
+    }
+  },
+  "received_at": "2026-12-08T08:40:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "our love blossomed",
+        "suggested_fix": "وازدهر حبنا",
+        "translation_quote": "وازدهب حبنا"
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "I’m overwhelmed with gratitude and thanksgiving",
+        "suggested_fix": "يغمرني الامتنان والشكر",
+        "translation_quote": "إنني أغمرني الامتنان والشكر"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

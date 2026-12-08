@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3172
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 441,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 350,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3526,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2423,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3967
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf ilustrasi tentang surat kakek",
+      "severity": "major",
+      "source_quote": "“what Grandpa would want me to do”",
+      "suggested_fix": "“apa yang kakek ingin saya lakukan”",
+      "translation_quote": "“apa yang ingin kakek lakukan”"
+    }
+  ],
   "id": "f0813ef6aa1f7d87276d2d38e2ffe141",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ind",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b3fcc5b005a4bea175eeeb21ff2f7a161f298afb35ce2b69f799ddd3a0eb8dea.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086914,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "0513e3948a8f733fd845ede34608a29c5a547cfe9e6ae1d23d0e1dcc5167d215",
   "translation_model_actual": "gpt-6-luna"

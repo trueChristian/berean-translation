@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Genesis 48:16 quotation",
+      "severity": "major",
+      "source_quote": "“The Angel which redeemed me from all evil, bless the lads; and let my name be named on them, and the name of my fathers Abraham and Isaac; and let them grow into a multitude in the midst of the earth”",
+      "suggested_fix": "Terjemahkan bagian ini sebagai: “Malaikat yang telah melepaskan aku dari segala bahaya, kiranya memberkati anak-anak ini; biarlah namaku disebut atas mereka, juga nama nenek moyangku Abraham dan Ishak; dan biarlah mereka bertambah banyak di tengah-tengah bumi.”",
+      "translation_quote": "“Malaikat yang telah melepaskan aku dari segala bahaya, kiranya memberkati orang-orang muda ini, sehingga namaku serta nama nenek moyangku Abraham dan Ishak termasyhur oleh karena mereka dan bertambah banyak jumlahnya seperti ikan di bumi”"
+    },
+    {
+      "location": "2 Korintus 12:10 quotation",
+      "severity": "major",
+      "source_quote": "“Therefore I take pleasure in infirmities, in reproaches, in necessities, in persecutions, in distresses for Christ’s sake”",
+      "suggested_fix": "Hapus “Sebab itu terlebih suka aku bermegah atas kelemahanku, supaya kuasa Kristus turun menaungi aku.” Bagian itu tidak terdapat dalam kutipan sumber; lanjutkan dengan terjemahan “Karena itu aku senang dan rela di dalam kelemahan, di dalam siksaan, di dalam kesukaran, di dalam penganiayaan dan kesesakan oleh karena Kristus.”",
+      "translation_quote": "“Sebab itu terlebih suka aku bermegah atas kelemahanku, supaya kuasa Kristus turun menaungi aku. Karena itu aku senang dan rela di dalam kelemahan, di dalam siksaan, di dalam kesukaran, di dalam penganiayaan dan kesesakan oleh karena Kristus”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section III, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“all those who have fellowship with the dead works of darkness have no part in the light.”\",\"suggested_fix\":\"将“与黑暗无用之事有份”改为“与黑暗的死行有份”，以保留“dead works”的含义。\",\"translation_quote\":\"“凡与黑暗无用之事有份的人，都无份于光明。”\"},{\"location\":\"结尾日期说明\",\"severity\":\"minor\",\"source_quote\":\"“The Acts of Schleitheim on the Border”\",\"suggested_fix\":\"将“施莱特海姆边境会议记录”改为“施莱特海姆边境会议决议”，以更贴切地表达此处的文献名称。\",\"translation_quote\":\"“施莱特海姆边境会议记录，马提亚日，主历1527年。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 820,
+    "content_evidence_truncated": false,
+    "content_sha256": "c385e68061ea6dde62504228aedcac6422367964ac7e74d9862b95d737f5eb37",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9322,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8219,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10314
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

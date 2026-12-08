@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Denny Kenaston section, “Soldiers, Not ‘Casual Christians’” heading and opening paragraph; quoted speech\",\"severity\":\"major\",\"source_quote\":\"“soldiers,” not “casual Christians.” ... “There is no room for casual Christians in the household of God”\",\"suggested_fix\":\"Use a term conveying spiritually indifferent or halfhearted Christians, for example «likegyldige kristne», consistently in the heading, opening paragraph, and quotation.\",\"translation_quote\":\"«Soldater, ikke «kristne på måfå»» ... «det er ikke plass til kristne på måfå i Guds husstand»\"},{\"location\":\"Denny Kenaston section, Soldiers, Not “Casual Christians,” paragraph on self-control\",\"severity\":\"major\",\"source_quote\":\"“mortify the deeds of the body.”\",\"suggested_fix\":\"Translate this as putting the body's deeds to death, for example «sette kroppens gjerninger i døden».\",\"translation_quote\":\"«dø de gjerningene kroppen gjør»\"},{\"location\":\"Introduction, common theme paragraph\",\"severity\":\"minor\",\"source_quote\":\"“All of the series of messages were very powerful and challenging”\",\"suggested_fix\":\"Clarify that the message series were powerful and challenging, for example «Alle talerrekkene var svært kraftfulle og utfordrende» → «Alle seriene med taler var svært kraftfulle og utfordrende».\",\"translation_quote\":\"«Alle talerekkene var svært kraftfulle og utfordrende»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1485,
+    "content_evidence_truncated": false,
+    "content_sha256": "b8463013f49bd8e7a1b34f25b13322bcaafd1f2663373078daf8d3c7905f902b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 542,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11868,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10765,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12765
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

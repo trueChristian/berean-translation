@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8552656-f52e-4e01-8b71-eba697e83d58",
+    "response_id": "chatcmpl-EsXgdscnvYJbhVDjStrbDHuO0lndX",
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9709,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8606,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10488
+    }
+  },
+  "received_at": "2026-12-08T08:40:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "중간 소제목: …Self-Sufficiency",
+        "severity": "major",
+        "source_quote": "…Self-Sufficiency",
+        "suggested_fix": "…자기충족",
+        "translation_quote": "…자족심"
+      },
+      {
+        "location": "중간 소제목: …Self-Righteousness",
+        "severity": "major",
+        "source_quote": "…Self-Righteousness",
+        "suggested_fix": "…자기의",
+        "translation_quote": "…자기의"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

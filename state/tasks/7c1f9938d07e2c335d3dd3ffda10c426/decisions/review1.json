@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 7",
+      "severity": "major",
+      "source_quote": "“when they were converted by God’s Spirit on the same night”",
+      "suggested_fix": "Replace “walipogeuzwa na Roho wa Mungu” with “walipoongoka kwa Roho wa Mungu.”",
+      "translation_quote": "“walipogeuzwa na Roho wa Mungu usiku huohuo”"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "“Featured Board Member—Joe & Liz Tindall”",
+      "suggested_fix": "Replace “Mjumbe Maarufu wa Bodi” with “Mjumbe wa Bodi Aliyeangaziwa” to convey that the member is featured, not necessarily famous.",
+      "translation_quote": "“Mjumbe Maarufu wa Bodi—Joe na Liz Tindall”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

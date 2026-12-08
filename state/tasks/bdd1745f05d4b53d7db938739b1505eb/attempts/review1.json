@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading before the paragraph beginning “Dit gee my gemoed rus”\",\"severity\":\"minor\",\"source_quote\":\"…Spending time appreciating the beauty of nature\",\"suggested_fix\":\"…Om tyd te bestee aan die waardering van die natuur se skoonheid\",\"translation_quote\":\"…Om tyd deur te bring deur die skoonheid van die natuur te waardeer\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "75bcbe3c0f31f2b8572cd629ae65056db845caf67fb4f36fa775ec340cf2c963",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 6468
+      },
+      "total_tokens": 7093
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

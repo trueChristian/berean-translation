@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Denny Kenaston section, heading and paragraphs introducing/quoting the “Soldiers, Not ‘Casual Christians’” message",
+      "severity": "major",
+      "source_quote": "“Soldiers, Not ‘Casual Christians’”; “casual Christians”; “casual attitude about life”; “casual mindset”",
+      "suggested_fix": "Replace the repeated rendering ”رسمی“ with wording conveying carelessness or lack of seriousness, such as ”غیر سنجیدہ“: for example, ”سپاہی بنیں، ’غیر سنجیدہ مسیحی‘ نہیں“ and ”غیر سنجیدہ ذہنیت“ throughout the quoted passage.",
+      "translation_quote": "”سپاہی بنیں، ’رسمی مسیحی‘ نہیں“؛ ”رسمی مسیحیوں“؛ ”زندگی کے بارے میں ’رسمی‘ رویہ“؛ ”یہ ’رسمی‘ ذہنیت“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, paragraph beginning “The snare of gossip lies at our door”",
+      "severity": "major",
+      "source_quote": "“the details of wrongs committed against us”",
+      "suggested_fix": "将“把别人遭受的不公”改为“把别人对我们所犯的错”，以保留原文中我们是受害者这一归属。",
+      "translation_quote": "“把别人遭受的不公、这些事对我们的影响”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

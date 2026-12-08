@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Citation dans la citation du début",
+      "severity": "minor",
+      "source_quote": "–Mat 5:3.",
+      "suggested_fix": "Remplacer « Mat » par l’abréviation française conventionnelle « Mt » : « –Mt 5:3. »",
+      "translation_quote": "–Mat 5:3."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

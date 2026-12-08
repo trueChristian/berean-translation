@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8032
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1070,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 776,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8350,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7247,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9420
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "major",
+      "source_quote": "“someone left behind a monetary endowment for us to enjoy”",
+      "suggested_fix": "Replace “הקדשה כספית” with “קרן כספית” or “סכום כסף שהוקדש לנו”, to convey money left for beneficiaries to enjoy.",
+      "translation_quote": "“מישהו הותיר לנו הקדשה כספית כדי שניהנה ממנה”"
+    },
+    {
+      "location": "HTML, paragraph 5; 2 Timothy 2:9",
+      "severity": "major",
+      "source_quote": "“as an evil doer, even unto bonds”",
+      "suggested_fix": "Translate the phrase as “כפושע, עד כדי מאסר” or “כמרע, עד לכבלים”, preserving the sense of suffering imprisonment as a criminal.",
+      "translation_quote": "“כמרע ועד אסורים”"
+    },
+    {
+      "location": "HTML, paragraph 6; Romans 13:2",
+      "severity": "major",
+      "source_quote": "“shall receive to themselves damnation”",
+      "suggested_fix": "Replace “משפט” with “הרשעה” or “עונש”, conveying the condemnation or punishment in “damnation.”",
+      "translation_quote": "“יביאו על עצמם משפט”"
+    }
+  ],
   "id": "e030b303ca8e31249ba11d5088633562",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/59c1f4157b82d6ed9734eb438cae5b0f263e9c82bf1543bc104ff57c05de9b9c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090043,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第8段，希伯来书 4:13 引文\",\"severity\":\"major\",\"source_quote\":\"“all things are naked and opened unto the eyes of him with whom (we will give account to)”\",\"suggested_fix\":\"在引文末尾补出向神交账的意思，例如：“万物在那与我们有关系的主眼前，都是赤露敞开的；我们都要向他交账。”\",\"translation_quote\":\"“万物在那与我们有关系的主眼前，都是赤露敞开的。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 519,
+    "content_evidence_truncated": false,
+    "content_sha256": "bbb8e1dc2ece7596d418319c36103a8dd06f01a0f9c4ed31f1341d666e84a405",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9321
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

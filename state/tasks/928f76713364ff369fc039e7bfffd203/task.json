@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,60 @@
         },
         "total_tokens": 8814
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1240,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 756,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9138,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8035,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10378
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz 4",
+      "severity": "minor",
+      "source_quote": "“sin sickness”",
+      "suggested_fix": "„Sündenkrankheit“",
+      "translation_quote": "„Sündenk rankheit“"
+    },
+    {
+      "location": "Absatz 2, Absatz 4, Psalmzitat, Matthäuszitate, Abschnitt Selbstgenügsamkeit und Schlussabschnitt",
+      "severity": "minor",
+      "source_quote": "„Gen 37:25“, „Num 32:1“, „Psa 32:3-4“, „Luk 11:26“, „Mat 13:44-46“, „Php 2:19-21“, „1Ti 6:17“, „Luk 12:19“, „Php 4:11“, „Mar 2:17“",
+      "suggested_fix": "Verwende durchgehend konventionelle deutsche Buchabkürzungen bei unveränderten Kapitel- und Versangaben, zum Beispiel „1Mo 37:25“, „4Mo 32:1“, „Ps 32:3-4“, „Lk 11:26“, „Mt 13:44-46“, „Phil 2:19-21“, „1Tim 6:17“, „Lk 12:19“, „Phil 4:11“ und „Mk 2:17“.",
+      "translation_quote": "„Gen 37:25“, „Num 32:1“, „Ps 32:3-4“, „Luk 11:26“, „Mat 13:44-46“, „Phil 2:19-21“, „1Tim 6:17“, „Luk 12:19“, „Phil 4:11“, „Mar 2:17“"
+    },
+    {
+      "location": "Metadaten: section",
+      "severity": "minor",
+      "source_quote": "„FEATURED ARTICLE“",
+      "suggested_fix": "„Hauptartikel“",
+      "translation_quote": "„FEATURED ARTICLE“"
+    },
+    {
+      "location": "Gedichtüberschrift",
+      "severity": "minor",
+      "source_quote": "„Three Dollars’ Worth of God“",
+      "suggested_fix": "„Gott im Wert von drei Dollar“",
+      "translation_quote": "„Drei Dollar Gottes“"
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:28+00:00",
   "id": "928f76713364ff369fc039e7bfffd203",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "deu",
@@ -120,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/028c28ca6f2245812ec758aa00931a1427c824d59f5c7ed5ffb52205e0a0ad10.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +189,7 @@
     "total_reserved_usd": 0.090244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7b44abea6c766f990a54f96ecf95fd3e8eec472335bd23c7647a651b76f9bc33",
   "translation_model_actual": "gpt-6-luna"

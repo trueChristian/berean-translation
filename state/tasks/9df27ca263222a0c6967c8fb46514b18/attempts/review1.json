@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"our love blossomed\",\"suggested_fix\":\"وازدهر حبنا\",\"translation_quote\":\"وازدهب حبنا\"},{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"I’m overwhelmed with gratitude and thanksgiving\",\"suggested_fix\":\"يغمرني الامتنان والشكر\",\"translation_quote\":\"إنني أغمرني الامتنان والشكر\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 478,
+    "content_evidence_truncated": false,
+    "content_sha256": "495d01da8fc7b17d6ea1668c13ac91afd19072e13af3e23945f95322cfaa2113",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6917
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"Daniel, even when prime minister of a kingdom\",\"suggested_fix\":\"Daniel, selbst als Ministerpräsident eines Königreichs\",\"translation_quote\":\"Daniel wurde selbst als erster Minister eines Königreichs\"},{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"Declension, inconsistency, formality, and backsliding\",\"suggested_fix\":\"Niedergang, Wankelmut, Formalismus und Abfall\",\"translation_quote\":\"Niedergang, Wankelmut, Formwesen und Abfall\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 576,
+    "content_evidence_truncated": false,
+    "content_sha256": "4126959d8298fa6023f21da4584c1a29bca86dd53a4ebe8b539e87a2d3bb16dc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6343
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

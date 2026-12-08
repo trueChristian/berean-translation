@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2111
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 549,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 403,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2393,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1290,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2942
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Cristo conhece cada lágrima”",
+      "severity": "minor",
+      "source_quote": "He bottles their tears as precious wine.",
+      "suggested_fix": "Ele recolhe as lágrimas delas e as guarda como vinho precioso.",
+      "translation_quote": "Ele guarda as lágrimas delas como vinho precioso."
+    },
+    {
+      "location": "HTML, paragraph beginning “Ele conhece cada um”",
+      "severity": "minor",
+      "source_quote": "He knows every one of their names.",
+      "suggested_fix": "Ele conhece o nome de cada uma delas.",
+      "translation_quote": "Ele conhece cada um de seus nomes."
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:20+00:00",
   "id": "7b681379e294b07012f87bf7cc17a6a9",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/20b8331c02b53c4b71886a88c398196b45291232eecec0ddf7dea9e96564e422.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fbc0091f2e5803c99340fb23dac146c309c3737dc2b6d50f5a32644d1875dee3",
   "translation_model_actual": "gpt-6-luna"

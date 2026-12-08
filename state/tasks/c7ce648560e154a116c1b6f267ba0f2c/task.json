@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4531
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 807,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4767,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3664,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5574
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, “The Berean Voice Newsletter” section",
+      "severity": "minor",
+      "source_quote": "Obviously, you are familiar with The Heartbeat of the Remnant magazine.",
+      "suggested_fix": "Bila shaka unalifahamu gazeti la The Heartbeat of the Remnant.",
+      "translation_quote": "Bila shaka unaifahamu magazeti ya The Heartbeat of the Remnant."
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:46+00:00",
   "id": "c7ce648560e154a116c1b6f267ba0f2c",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8e562fbaafd5497b6ae98c829ad1807c0450e946a096e94f56d89f9efde6d3c6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087714,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "67ee2ea83458a2f43cbd709eb87191e3f7099f0193d3874c88bb89a4e44be371",
   "translation_model_actual": "gpt-6-luna"

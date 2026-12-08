@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b53da90-9b66-4898-90c3-f42c9ecfc480",
+    "response_id": "chatcmpl-EsXgezO321sJljN8riCWlFZO5fYKO",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3837,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2734,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4690
+    }
+  },
+  "received_at": "2026-12-08T08:41:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "Let God liberate self, and let Him teach you how to live...",
+        "suggested_fix": "Αφήστε τον Θεό να σας ελευθερώσει από τον εγωκεντρισμό και να σας διδάξει πώς να ζείτε...",
+        "translation_quote": "Αφήστε τον Θεό να ελευθερώσει τον εαυτό σας και αφήστε Τον να σας διδάξει πώς να ζείτε..."
+      },
+      {
+        "location": "Paragraph beginning “With hope we discover the infinite”",
+        "severity": "minor",
+        "source_quote": "Freed, God calls us to journey from our prison...",
+        "suggested_fix": "Αφού μας ελευθερώσει, ο Θεός μάς καλεί να ταξιδέψουμε από τη φυλακή μας...",
+        "translation_quote": "Ελεύθερους, ο Θεός μάς καλεί να ταξιδέψουμε από τη φυλακή μας..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

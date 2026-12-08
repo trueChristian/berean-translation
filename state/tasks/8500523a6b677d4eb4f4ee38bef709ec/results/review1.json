@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7220d538-1b62-46ca-8670-31a276dde906",
+    "response_id": "chatcmpl-EsXhCKj3mOpQQ39aAbf41R2zOOCoz",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9575
+    }
+  },
+  "received_at": "2026-12-08T08:40:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Mat 28:18–20 quotation",
+        "severity": "major",
+        "source_quote": "“Go ye therefore, and teach all nations”",
+        "suggested_fix": "将“所以，你们要去，使万民作我的门徒”改为“所以，你们要去教导万民”，以保留原文此处的“教导万民”；后文“凡我所吩咐你们的，都教训他们遵守”保持不变。",
+        "translation_quote": "“所以，你们要去，使万民作我的门徒”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

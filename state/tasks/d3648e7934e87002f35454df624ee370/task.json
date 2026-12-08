@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 1999
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 451,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 294,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2353,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1250,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2804
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "第三段",
+      "severity": "major",
+      "source_quote": "So that He in us might be all that He allowed the Father to be in Him—everything; without Whom He could do nothing.",
+      "suggested_fix": "这样，祂在我们里面，就能成为祂允许父在祂里面成为的一切——一切；离了祂，祂什么也不能做。",
+      "translation_quote": "这样，祂在我们里面，就能成为祂允许父在祂里面成为的一切——无所不能；离了祂，祂什么也不能做。"
+    }
+  ],
   "id": "d3648e7934e87002f35454df624ee370",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "cmn",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/975bc2b28cb03b9425727d875464ac50cd2f78b2a5c35e77014e958839139d6a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086305,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5a7cb5588298b06a3afe82b6a8836ecbf06e1d2638683b15378de3191e8a0118",
   "translation_model_actual": "gpt-6-luna"

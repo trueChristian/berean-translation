@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "86d3ad87-0513-457e-a192-bf3c51d23092",
+    "response_id": "chatcmpl-EsY9pQ5I8zexKxQxiYJoubIq2V3oQ",
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8322,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8319
+      },
+      "total_tokens": 9103
+    }
+  },
+  "received_at": "2026-12-08T08:40:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Заголовок раздела после абзаца о преображении сердца Иакова",
+        "severity": "minor",
+        "source_quote": "Hope",
+        "suggested_fix": "Надежда",
+        "translation_quote": "Надежды"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

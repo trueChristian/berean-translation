@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7726
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 200,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8080,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6977,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8280
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Párrafo sobre la rebelión de 1776",
+      "severity": "major",
+      "source_quote": "Some German Protestants were eventually persuaded to help with the revolt.",
+      "suggested_fix": "Añadir al final del párrafo: «Con el tiempo, algunos protestantes alemanes fueron persuadidos de ayudar en la rebelión.»",
+      "translation_quote": "El párrafo termina después de «amar a sus enemigos y hacer el bien a quienes los maltratan» y omite esta oración."
+    },
+    {
+      "location": "Párrafo sobre el avivamiento original",
+      "severity": "minor",
+      "source_quote": "a rifle that fires only 1/16” off sight",
+      "suggested_fix": "«un rifle cuya mira está desviada apenas 1/16 de pulgada»",
+      "translation_quote": "un rifle cuya mira está desviada apenas 1/16 de pulgada"
+    }
+  ],
   "id": "b8be434e42456a1b4c35d362c583c8b9",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "spa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4239ffa02c921f13e364092817bb92f621ff5159177a3588f9f4d427710341a0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089976,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

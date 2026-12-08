@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea over Gods oordeel over Babylon, Jesaja 47:2\",\"severity\":\"major\",\"source_quote\":\"“...uncover thy locks, make bare the leg, uncover the thigh.”\",\"suggested_fix\":\"Herstel ook de weggelaten verwijzing naar het ontbloten van het hoofd, bijvoorbeeld: ‘… ontbloot uw hoofdhaar, ontbloot uw benen, ontbloot uw dijen.’\",\"translation_quote\":\"‘… ontbloot uw benen, ontbloot uw dijen.’\"},{\"location\":\"Alinea over Gods oordeel over Babylon, Jesaja 47:3\",\"severity\":\"major\",\"source_quote\":\"“I will take vengeance, and I will not meet thee as a man.”\",\"suggested_fix\":\"Vertaal ook de slotzin trouw aan de betekenis van de bron, bijvoorbeeld: ‘Ik zal wraak nemen en niemand tegemoetkomen.’\",\"translation_quote\":\"‘Ik zal wraak nemen en niemand sparen.’\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 851,
+    "content_evidence_truncated": false,
+    "content_sha256": "e748dabcae2b5ffb1cacfcb9d79af1b2e731da7fba0601f261d73b4321e09751",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12661
+      },
+      "total_tokens": 13392
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

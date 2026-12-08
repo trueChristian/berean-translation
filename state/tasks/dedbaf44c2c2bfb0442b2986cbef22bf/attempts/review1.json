@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poema, estrofe 2, verso 2\",\"severity\":\"minor\",\"source_quote\":\"Nor lay thine armor down,\",\"suggested_fix\":\"Nem depõe a tua armadura,\",\"translation_quote\":\"Nem depõe a tua armadura,\"},{\"location\":\"Parágrafo iniciado por “Tudo isso exige”\",\"severity\":\"minor\",\"source_quote\":\"so that I am prayed up, rested up, eating for health, and have a well-ordered household\",\"suggested_fix\":\"para estar fortalecida pela oração, descansada, alimentar-me de forma saudável e manter a casa bem organizada\",\"translation_quote\":\"para estar fortalecida pela oração, descansada, alimentar-me de forma saudável e manter a casa bem organizada\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 712,
+    "content_evidence_truncated": false,
+    "content_sha256": "1cb200ac3bcaf80ea4c890a4e126c642c1b012bc26e3c229c083585446ce2c1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6677
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

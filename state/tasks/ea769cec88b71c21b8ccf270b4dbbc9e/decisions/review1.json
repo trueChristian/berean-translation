@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“Men, women, and children were violated.”",
+      "suggested_fix": "Replace the softened wording with a faithful rendering, such as: „גברים, נשים וילדים עברו התעללות.”",
+      "translation_quote": "„גברים, נשים וילדים נפגעו ונרמסו.”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“family members who were either tortured, maimed, or killed.”",
+      "suggested_fix": "Translate “maimed” as „הוטלו בהם מומים” or another clear equivalent: „בני משפחה שעונו, הוטלו בהם מומים או נהרגו.”",
+      "translation_quote": "„בני משפחה שעונו, הושחתו או נהרגו.”"
+    },
+    {
+      "location": "Paragraph introducing the excerpts",
+      "severity": "major",
+      "source_quote": "“elder of Faith Christian Fellowship”",
+      "suggested_fix": "Preserve the church’s proper name, for example: „זקן בקהילת פיית' כריסטיאן פלושיפ” (or use its established Hebrew name, if one exists).",
+      "translation_quote": "„זקן קהילת ‘אחווה נוצרית נאמנה’”"
+    },
+    {
+      "location": "Paragraph about CD recordings",
+      "severity": "major",
+      "source_quote": "“we will have these messages available to listen to on our call-in phone line.”",
+      "suggested_fix": "Clarify that listeners call the line to hear the recordings: „יהיה אפשר להתקשר לקו הטלפון שלנו ולהאזין למסרים האלה.”",
+      "translation_quote": "„יהיה אפשר להאזין למסרים האלה בקו הטלפון שלנו לקבלת שיחות.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

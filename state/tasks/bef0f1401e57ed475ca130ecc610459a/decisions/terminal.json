@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo 3",
+      "severity": "minor",
+      "source_quote": "Liz was two years younger and one of two children.",
+      "suggested_fix": "Liz era dois anos mais nova e uma de duas crianças.",
+      "translation_quote": "Liz era dois anos mais nova e uma de dois filhos."
+    },
+    {
+      "location": "HTML, parágrafo 4",
+      "severity": "minor",
+      "source_quote": "This was the first time in years that either one had gone to an actual church service.",
+      "suggested_fix": "Foi a primeira vez em anos que qualquer um dos dois participava de um culto de fato.",
+      "translation_quote": "Foi a primeira vez em anos que qualquer um dos dois participava de um culto em uma igreja de verdade."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

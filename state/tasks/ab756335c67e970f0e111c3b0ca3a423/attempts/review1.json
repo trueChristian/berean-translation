@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lesfokus, paragraaf 2\",\"severity\":\"major\",\"source_quote\":\"“emotions are not retained when a person is converted”\",\"suggested_fix\":\"“emosies nie behou word wanneer iemand bekeer word nie”\",\"translation_quote\":\"“emosies nie agterbly wanneer iemand bekeer word nie”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 355,
+    "content_evidence_truncated": false,
+    "content_sha256": "940552ceadc2da0cd69a8725e42a4b71450bcdbd3aa70f467aeaa834aa727e1d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1063,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 955,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11774
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

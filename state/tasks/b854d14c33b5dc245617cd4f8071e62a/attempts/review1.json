@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"major\",\"source_quote\":\"After tossing the envied Joseph into a pit\",\"suggested_fix\":\"Setelah melempar Yusuf, yang mereka irii, ke dalam sumur\",\"translation_quote\":\"Setelah melempar Yusuf yang membuat mereka iri ke dalam sumur\"},{\"location\":\"Paragraf 7\",\"severity\":\"major\",\"source_quote\":\"To silently live in denial and seek no cure\",\"suggested_fix\":\"Hidup diam-diam dalam penyangkalan dan tidak mencari obat\",\"translation_quote\":\"Hidup dalam penyangkalan diri secara diam-diam dan tidak mencari obat\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 603,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bf299b3fc4e9fe996a48b1548ac8c32d9dff6fe2331e78e0e2b50d1b91e97b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10175
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

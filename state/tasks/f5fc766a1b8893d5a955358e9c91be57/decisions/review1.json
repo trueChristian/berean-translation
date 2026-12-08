@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, fourth quotation in the list",
+      "severity": "minor",
+      "source_quote": "“the various churches and conservative congregations represented there”",
+      "suggested_fix": "«τις διάφορες εκκλησίες και τις συντηρητικές εκκλησιαστικές κοινότητες που εκπροσωπούνταν εκεί»",
+      "translation_quote": "«τις διάφορες εκκλησίες και συντηρητικές κοινότητες να εκπροσωπούνται εκεί»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

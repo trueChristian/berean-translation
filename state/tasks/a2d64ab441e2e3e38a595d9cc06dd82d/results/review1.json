@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8dcfd5a9-17d1-4c65-9917-7adc5edd4ae5",
+    "response_id": "chatcmpl-EsYEq6fI3f45wbnpx7iP5WV0O8YlJ",
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 334,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4133
+    }
+  },
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3",
+        "severity": "major",
+        "source_quote": "We have also printed over 50,000 MP3 messages on over 2,600 discs.",
+        "suggested_fix": "Replace «hemos grabado» with «hemos impreso»: «También hemos impreso más de 50,000 mensajes MP3 en más de 2,600 discos.»",
+        "translation_quote": "También hemos grabado más de 50,000 mensajes MP3 en más de 2,600 discos."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "141f4980-800b-4b4b-9ed3-88640e378603",
+    "response_id": "chatcmpl-EsXhC2FUIZeolgND821hP9H4XBTi0",
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6677
+    }
+  },
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, estrofe 2, verso 2",
+        "severity": "minor",
+        "source_quote": "Nor lay thine armor down,",
+        "suggested_fix": "Nem depõe a tua armadura,",
+        "translation_quote": "Nem depõe a tua armadura,"
+      },
+      {
+        "location": "Parágrafo iniciado por “Tudo isso exige”",
+        "severity": "minor",
+        "source_quote": "so that I am prayed up, rested up, eating for health, and have a well-ordered household",
+        "suggested_fix": "para estar fortalecida pela oração, descansada, alimentar-me de forma saudável e manter a casa bem organizada",
+        "translation_quote": "para estar fortalecida pela oração, descansada, alimentar-me de forma saudável e manter a casa bem organizada"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

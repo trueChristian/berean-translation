@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e59b4ab-56a3-4502-a721-1b42e66f4e1d",
+    "response_id": "chatcmpl-EsY7JmVrXP0FDwPTdgS016KYhXLKC",
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3371
+      },
+      "total_tokens": 4014
+    }
+  },
+  "received_at": "2026-12-08T08:40:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 2",
+        "severity": "minor",
+        "source_quote": "“little cruises of water from nothing”",
+        "suggested_fix": "इस वाक्यांश को पानी के छोटे पात्रों/घड़ों के अर्थ में अनुवाद करें, जैसे: “जिसने शून्य से पानी के छोटे-छोटे घड़े भर दिए।”",
+        "translation_quote": "“शून्य से पानी की छोटी-छोटी धाराएँ निकाल दीं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

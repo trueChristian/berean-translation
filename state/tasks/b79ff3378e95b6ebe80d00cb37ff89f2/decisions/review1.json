@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “And finally, the most important point”",
+      "severity": "minor",
+      "source_quote": "“not as an all-exclusive nor all-inclusive statement of condemnation or approbation”",
+      "suggested_fix": "Clarify that these terms do not imply either blanket condemnation or blanket approval of everyone who uses them to describe themselves.",
+      "translation_quote": "“ہر اس شخص کی مذمت یا توثیق کے مکمل طور پر جامع یا غیر جامع بیان کے طور پر”"
+    },
+    {
+      "location": "Paragraph beginning “That is why we make warning statements”",
+      "severity": "minor",
+      "source_quote": "“This was from the man who had over 1 million Americans respond to his altar calls.”",
+      "suggested_fix": "Render “altar calls” as invitations to come forward to make a religious commitment, rather than as invitations to a sacrificial altar; for example, “جس کی مسیح کو قبول کرنے کی دعوتوں پر 10 لاکھ سے زیادہ امریکیوں نے ردِعمل دیا۔”",
+      "translation_quote": "“جس کی مذبح پر بلانے کی دعوتوں پر 10 لاکھ سے زیادہ امریکیوں نے ردِعمل دیا۔”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

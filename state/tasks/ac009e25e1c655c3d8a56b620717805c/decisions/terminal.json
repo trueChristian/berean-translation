@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“the proverbial man who lives in a room of mirrors”",
+      "suggested_fix": "“de spreekwoordelijke man die in een kamer vol spiegels woont”",
+      "translation_quote": "“de man voor uit het bekende beeld die in een kamer vol spiegels woont”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“Let God liberate self”",
+      "suggested_fix": "“Laat God je van jezelf bevrijden”",
+      "translation_quote": "“Laat God het zelf bevrijden”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

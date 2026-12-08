@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Lengo Kuu la Somo” beginning “Katika somo letu lililopita”",
+      "severity": "major",
+      "source_quote": "“emotions are not retained when a person is converted”",
+      "suggested_fix": "Replace “hisia hazibadiliki mtu anapookoka” with “hisia hazibaki vilevile mtu anapookoka” to convey that emotions are not retained unchanged upon conversion.",
+      "translation_quote": "“hisia hazibadiliki mtu anapookoka”"
+    },
+    {
+      "location": "Lesson Texts, Luke 10:19-20 quotation",
+      "severity": "major",
+      "source_quote": "“I give unto you power to tread on serpents and scorpions, and over all the power of the enemy”",
+      "suggested_fix": "Replace “nimewapa amri ya kukanyaga nyoka na nge, na nguvu zote za yule adui” with “nimewapa uwezo wa kukanyaga nyoka na nge, na kushinda nguvu zote za yule adui.”",
+      "translation_quote": "“nimewapa amri ya kukanyaga nyoka na nge, na nguvu zote za yule adui”"
+    },
+    {
+      "location": "Theme Verse, Romans 5:2",
+      "severity": "minor",
+      "source_quote": "“wherein we stand”",
+      "suggested_fix": "Change “mnasimama ndani yake” to “tunasimama ndani yake” to preserve the source’s first-person plural.",
+      "translation_quote": "“neema hii ambayo mnasimama ndani yake”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7403ebf9-63f3-46d9-a09f-428e291ab2f3",
+    "response_id": "chatcmpl-EsgR9pIxxoNXiEXjgOKTB3tD41AYC",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2494
+    }
+  },
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "There is no college for holy education like that of the blessed Spirit, for He is an ever-present tutor",
+        "suggested_fix": "পবিত্র শিক্ষার জন্য আশীর্বাদধন্য পবিত্র আত্মার শিক্ষার মতো কোনো বিদ্যাপীঠ নেই, কারণ তিনি সর্বদা উপস্থিত শিক্ষক",
+        "translation_quote": "পবিত্র শিক্ষার জন্য আশীর্বাদধন্য আত্মার মতো কোনো বিদ্যাপীঠ নেই, কারণ তিনি সর্বদা উপস্থিত শিক্ষক"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

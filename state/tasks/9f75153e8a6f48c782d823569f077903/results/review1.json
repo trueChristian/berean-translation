@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "38d8ea6a-b4bb-493f-8eec-49d86764ab5b",
+    "response_id": "chatcmpl-EsXhTCWD6j202bQVwdnrHwMm3jXUj",
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4099
+    }
+  },
+  "received_at": "2026-12-08T08:40:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“Let God liberate self”",
+        "suggested_fix": "Replace the opening clause with “Mruhusu Mungu akukomboe kutoka katika ubinafsi,” so it means letting God free you from self-centeredness, not freeing self-centeredness.",
+        "translation_quote": "“Mruhusu Mungu aweke ubinafsi huru”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

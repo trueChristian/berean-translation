@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“walking is primarily used to describe the Christian life.”",
+      "suggested_fix": "Change to «brukes først og fremst det å gå for å beskrive det kristne livet» for a more natural grammatical construction.",
+      "translation_quote": "«brukes det først og fremst å gå for å beskrive det kristne livet»"
+    },
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "“the Sunday morning sermon lulls us to sleep.”",
+      "suggested_fix": "Change «søndagsgudstjenestens preken» to «prekenen søndag morgen» to preserve the source’s time detail.",
+      "translation_quote": "«søndagsgudstjenestens preken får oss til å sovne»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

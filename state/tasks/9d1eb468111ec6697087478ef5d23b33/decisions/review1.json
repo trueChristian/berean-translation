@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "he was ordained to the ministry three years later",
+      "suggested_fix": "Han ordinerades tre år senare till tjänst i församlingen.",
+      "translation_quote": "vigdes han tre år senare till tjänst"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Featured Board Member—Joe & Liz Tindall",
+      "suggested_fix": "Utvald styrelseledamot – Joe och Liz Tindall",
+      "translation_quote": "Möt en av styrelseledamöterna – Joe och Liz Tindall"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

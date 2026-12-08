@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, line 5",
+      "severity": "major",
+      "source_quote": "Why should I gain from His reward?",
+      "suggested_fix": "Perché dovrei beneficiare della sua ricompensa?",
+      "translation_quote": "Perché dovrei guadagnare la sua ricompensa?"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "Does that look like being poor in spirit?",
+      "suggested_fix": "Questo significa essere poveri in spirito?",
+      "translation_quote": "Questo sembra essere poveri in spirito?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

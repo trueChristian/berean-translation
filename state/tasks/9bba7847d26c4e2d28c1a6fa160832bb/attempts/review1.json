@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة المقتبسة من التثنية 6:7\",\"severity\":\"major\",\"source_quote\":\"“And thou shalt teach them diligently unto thy children”\",\"suggested_fix\":\"«وعلّمها لأولادك باجتهاد»\",\"translation_quote\":\"«وقصّها على أولادك»\"},{\"location\":\"الخاتمة، الفقرة الأخيرة\",\"severity\":\"major\",\"source_quote\":\"“people who are dealing with severe memory loss need love, gentleness, and patience from their family members.”\",\"suggested_fix\":\"«يحتاج الأشخاص الذين يعانون فقدانًا حادًا للذاكرة إلى المحبة واللطف والصبر من أفراد أسرهم.»\",\"translation_quote\":\"«يحتاج أفراد الأسرة الذين يتعاملون مع من يعانون فقدانًا حادًا للذاكرة إلى أن يقدّموا لهم المحبة واللطف والصبر.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 983,
+    "content_evidence_truncated": false,
+    "content_sha256": "11a880d00c17e220b7536cdc1ea18343aebc2d1c13f68c9d57ebeb46c951c1c7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9516,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8413,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10384
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

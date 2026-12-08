@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d3ccf9a-388d-944f-8f4c-302302a28931",
+    "response_id": "chatcmpl-EsY4WTjtoQsvN4unii4s6DopBBXFg",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3546,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3543
+      },
+      "total_tokens": 4134
+    }
+  },
+  "received_at": "2026-12-08T08:40:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "Should I ask for that sister’s hand in marriage?",
+        "suggested_fix": "Bør jeg be om hånden hennes?",
+        "translation_quote": "Bør jeg be om hånden til den søsteren i ekteskap?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

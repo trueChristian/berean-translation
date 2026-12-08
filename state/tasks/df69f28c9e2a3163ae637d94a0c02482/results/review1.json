@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79933793-c70e-4253-8577-7543baa9823a",
+    "response_id": "chatcmpl-EsYBMzW05UsYPwBiRHC43oZlzH86v",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9513
+    }
+  },
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “By the early 1900s”",
+        "severity": "major",
+        "source_quote": "“as society kept raising its hem while lowering its norms and standards.”",
+        "suggested_fix": "“aangesien die samelewing sy some al hoe hoër laat opskuif het terwyl dit sy norme en standaarde verlaag het.”",
+        "translation_quote": "“aangesien die samelewing aanhou om sy some te laat sak terwyl dit sy norme en standaarde verlaag het.”"
+      },
+      {
+        "location": "Paragraph beginning “In 1755, Otterbein”",
+        "severity": "minor",
+        "source_quote": "“As someone who had been infant baptized, confirmed, and highly-educated in the faith”",
+        "suggested_fix": "“As iemand wat as baba gedoop en bevestig is, en ’n hoë vlak van geloofsopleiding ontvang het”",
+        "translation_quote": "“As iemand wat as baba gedoop en belydenis van geloof afgelê het, en wat ’n hoë vlak van geloofsopleiding ontvang het”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

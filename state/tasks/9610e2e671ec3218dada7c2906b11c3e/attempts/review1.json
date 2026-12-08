@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “El pecado moral es tan vergonzoso…”\",\"severity\":\"major\",\"source_quote\":\"“Hiding results is a double life and leads to more bondage and broken relationships.”\",\"suggested_fix\":\"Replace the sentence with: “Ocultarse lleva a una doble vida y conduce a más esclavitud y a relaciones rotas.”\",\"translation_quote\":\"“Ocultar las consecuencias lleva una doble vida y conduce a más esclavitud y relaciones rotas.”\"},{\"location\":\"Paragraph beginning “Sé transparente.”\",\"severity\":\"minor\",\"source_quote\":\"“Those hidden things can be sent before to judgment”\",\"suggested_fix\":\"Replace “pueden ser llevados ante el juicio de antemano” with “pueden ser presentados ante el juicio” to avoid adding the sense of “beforehand.”\",\"translation_quote\":\"“Esos asuntos ocultos pueden ser llevados ante el juicio de antemano”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 949,
+    "content_evidence_truncated": false,
+    "content_sha256": "b78dbdd1bf393dc14dd286d56e6a0a4638b9b169e39b72c2ed25b82c1da8bdc5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1061,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 834,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9473
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

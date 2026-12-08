@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“the recipient of mercies”",
+      "suggested_fix": "«mottaker av barmhjertighet»",
+      "translation_quote": "«mottaker av nåde»"
+    },
+    {
+      "location": "Paragraph beginning “I must pray in secret, for if I sin by neglecting my closet”",
+      "severity": "minor",
+      "source_quote": "“left of God to dark, if not to damning sin”",
+      "suggested_fix": "«overlatt av Gud til mørk synd, om ikke synd som fører til fortapelse»",
+      "translation_quote": "«overlate deg til mørk synd, om ikke fordømmende synd»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

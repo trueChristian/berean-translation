@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Hay grabaciones en CD…”",
+      "severity": "minor",
+      "source_quote": "“available to listen to on our call-in phone line”",
+      "suggested_fix": "Replace «nuestra línea telefónica de acceso por llamada» with «nuestra línea telefónica a la que se puede llamar para escucharlos».",
+      "translation_quote": "“estos mensajes estarán disponibles para escucharlos en nuestra línea telefónica de acceso por llamada”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

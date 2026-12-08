@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2483
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 586,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 391,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2837,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1734,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3423
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“walking is primarily used to describe the Christian life.”",
+      "suggested_fix": "Change to «brukes først og fremst det å gå for å beskrive det kristne livet» for a more natural grammatical construction.",
+      "translation_quote": "«brukes det først og fremst å gå for å beskrive det kristne livet»"
+    },
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "“the Sunday morning sermon lulls us to sleep.”",
+      "suggested_fix": "Change «søndagsgudstjenestens preken» to «prekenen søndag morgen» to preserve the source’s time detail.",
+      "translation_quote": "«søndagsgudstjenestens preken får oss til å sovne»"
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:34+00:00",
   "id": "a4a38112d4f4bda86b0a8b7e95e870eb",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/66a962ded2b8633b203a178492a733549ffee0827c418781330bed57c6306ec6.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086475,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1707baf54d5b78317d81982e43820350be72c1a18d48d9d0dd2692d371ab50ae",
   "translation_model_actual": "gpt-6-luna"

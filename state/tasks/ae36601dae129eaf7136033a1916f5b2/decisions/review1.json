@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section « Sauvés », citation d’Habacuc 3:13",
+      "severity": "major",
+      "source_quote": "“Thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck.”",
+      "suggested_fix": "Remplacer la citation par une traduction qui conserve les éléments du texte imprimé, par exemple : « Tu as blessé le chef de la maison du méchant, en mettant à nu les fondations jusqu’au cou. »",
+      "translation_quote": "« tu as écrasé le chef de la maison du méchant, tu l’as mis à nu de la tête aux pieds. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, opening quotation (Genesis 18:19)\",\"severity\":\"major\",\"source_quote\":\"“that the LORD may bring upon Abraham that which he hath spoken of him.”\",\"suggested_fix\":\"«para que o SENHOR faça vir sobre Abraão aquilo que falou a respeito dele.»\",\"translation_quote\":\"«para que o SENHOR faça vir sobre Abraão o que lhe prometeu.»\"},{\"location\":\"Article, first section, item 3\",\"severity\":\"major\",\"source_quote\":\"“His son Isaac was probably a child of God from his earliest years.”\",\"suggested_fix\":\"«Seu filho Isaque provavelmente foi filho de Deus desde os primeiros anos.»\",\"translation_quote\":\"«Seu filho Isaque provavelmente foi filho de Deus desde os primeiros anos.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 773,
+    "content_evidence_truncated": false,
+    "content_sha256": "f1a45a78e14de1956638b3f243824644504bb0368b17583c613e77c293aefa04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6438,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5335,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7271
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

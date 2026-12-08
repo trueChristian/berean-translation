@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Sponsorship section, paragraphs 1–2",
+      "severity": "major",
+      "source_quote": "“for those who would not otherwise be able to get them”; “persons who might not be able to otherwise get them”",
+      "suggested_fix": "Replace both affordability claims with wording that preserves the source’s broader meaning, for example: “für Menschen, die die Zeitschrift sonst nicht erhalten könnten” and “an Menschen geschickt werden, die sie sonst vielleicht nicht erhalten könnten.”",
+      "translation_quote": "“für Menschen, die sie sich sonst nicht leisten könnten”; “die sie sich sonst vielleicht nicht leisten könnten”"
+    },
+    {
+      "location": "Paragraph describing the refugee camp",
+      "severity": "minor",
+      "source_quote": "“Men, women, and children were violated.”",
+      "suggested_fix": "Use “Männer, Frauen und Kinder wurden Opfer von Übergriffen” to preserve the source’s broad wording without narrowing it to mistreatment.",
+      "translation_quote": "“Männer, Frauen und Kinder wurden misshandelt.”"
+    },
+    {
+      "location": "Paragraph describing the refugee camp",
+      "severity": "minor",
+      "source_quote": "“Utter hopelessness. Eternal despair.”",
+      "suggested_fix": "Correct the adjective ending: “Völlige Hoffnungslosigkeit. Ewige Verzweiflung.”",
+      "translation_quote": "“Völliger Hoffnungslosigkeit. Ewiger Verzweiflung.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

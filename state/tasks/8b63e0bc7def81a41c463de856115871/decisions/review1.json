@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under «صلّين من أجل بعضكن»",
+      "severity": "major",
+      "source_quote": "that He would heal them when they hurt",
+      "suggested_fix": "استبدلي «وأن يشفيهن حين يتألمين» بـ«وأن يشفيهن حين يتألمن».",
+      "translation_quote": "وأن يشفيهن حين يتألمين"
+    },
+    {
+      "location": "Heading «Don’t Be Easily Offended»",
+      "severity": "minor",
+      "source_quote": "Don’t Be Easily Offended",
+      "suggested_fix": "استبدلي «لا يسهل استياؤك» بـ«لا تستائي بسهولة».",
+      "translation_quote": "لا يسهل استياؤك"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

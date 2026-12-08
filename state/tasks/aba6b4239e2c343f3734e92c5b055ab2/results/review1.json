@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d9052aa5-fc5e-4df0-8558-6e01a34c39e8",
+    "response_id": "chatcmpl-EsXgjTARrYPvm8JGUo3zwtUvpT6up",
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10097
+    }
+  },
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “Ännu ett samtal kom från ett nummer…”",
+        "severity": "minor",
+        "source_quote": "“in the name of the Lord Jesus Christ, he rebuked Satan and his demons.”",
+        "suggested_fix": "Ändra “till Herren Jesu Kristi namn” till “i Herren Jesu Kristi namn”.",
+        "translation_quote": "“och till Herren Jesu Kristi namn tillrättavisade han Satan och hans demoner.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

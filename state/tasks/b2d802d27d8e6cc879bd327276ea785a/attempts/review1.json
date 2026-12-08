@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, second line\",\"severity\":\"major\",\"source_quote\":\"I would give honor, wealth, and pleasure, yea, every earthly good.\",\"suggested_fix\":\"θα απαρνιόμουν τιμές, πλούτη και απολαύσεις, ναι, κάθε επίγειο αγαθό.\",\"translation_quote\":\"θα χάριζα τιμή, πλούτη και απολαύσεις, ναι, κάθε επίγειο αγαθό.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "5667e5803ae5e978f4e704aeab2212f2264149ad4ceaef8f3e09052f145cd114",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1063,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12310
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

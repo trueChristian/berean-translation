@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац с вопросом Эбби о кошке-маме",
+      "severity": "minor",
+      "source_quote": "“Do you own the mama cat?”",
+      "suggested_fix": "Заменить на: «А кошка-мама твоя?»",
+      "translation_quote": "«Эта кошка-мама твоя?»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

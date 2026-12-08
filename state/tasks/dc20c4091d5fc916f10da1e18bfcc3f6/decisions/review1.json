@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che cita Romani 12:19, interpretazione finale del versetto",
+      "severity": "major",
+      "source_quote": "“Your repayment isn’t enough. My vengeance is what they deserve; I will repay.”",
+      "suggested_fix": "Sostituire «La tua punizione non basta» con «La tua retribuzione non basta» per mantenere il senso di “repayment” nel contesto del versetto.",
+      "translation_quote": "«La tua punizione non basta. Meritano la mia vendetta; sarò io a ripagarli»."
+    },
+    {
+      "location": "Paragrafo sulla telefonata dell’amico",
+      "severity": "minor",
+      "source_quote": "“He prayed against unforgiveness and depression”",
+      "suggested_fix": "Rendere «unforgiveness» con «mancanza di perdono» o «rifiuto di perdonare», ad esempio: «Pregò contro la mancanza di perdono e la depressione».",
+      "translation_quote": "«Pregò contro il rancore e la depressione»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

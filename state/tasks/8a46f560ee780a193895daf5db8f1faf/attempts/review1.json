@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Παράγραφος για το μαγείρεμα, ενότητα «Φροντίδα ατόμου με άνοια»\",\"severity\":\"major\",\"source_quote\":\"“remembering to set timers and take things off the stove or out of the oven at the appropriate time.”\",\"suggested_fix\":\"Replace «να βγάλει τα φαγητά από την κουζίνα ή τον φούρνο» with «να απομακρύνει τα σκεύη από την εστία ή να τα βγάλει από τον φούρνο»\",\"translation_quote\":\"«να βάλει χρονόμετρο και να βγάλει τα φαγητά από την κουζίνα ή τον φούρνο την κατάλληλη στιγμή»\"},{\"location\":\"Τελική παράγραφος\",\"severity\":\"minor\",\"source_quote\":\"“need love, gentleness, and patience from their family members.”\",\"suggested_fix\":\"Replace «αγάπη, καλοσύνη και υπομονή» with «αγάπη, πραότητα και υπομονή».\",\"translation_quote\":\"«χρειάζονται αγάπη, καλοσύνη και υπομονή από τα μέλη της οικογένειάς τους»\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 1242,
+    "content_evidence_truncated": false,
+    "content_sha256": "9cc6ad87a0de176a3c130869ee1e64f8b1c12f259cd7c0e8d99c3e69ca143a5b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1029,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12546
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

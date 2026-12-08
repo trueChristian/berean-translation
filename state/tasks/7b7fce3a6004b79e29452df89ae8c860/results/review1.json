@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31781795-c43a-4493-8b94-14156b491541",
+    "response_id": "chatcmpl-EsXggj26DNkivqEfPyluikIgi9YY9",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4085
+    }
+  },
+  "received_at": "2026-12-08T08:40:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third letter, paragraph 1",
+        "severity": "minor",
+        "source_quote": "May the Lord continue to prosper the work he has committed into your hands.",
+        "suggested_fix": "Mag die Here voortgaan om die werk wat Hy aan julle toevertrou het, voorspoedig te maak.",
+        "translation_quote": "Mag die Here voortgaan om die werk wat Hy aan julle toevertrou het, te voorspoedig."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

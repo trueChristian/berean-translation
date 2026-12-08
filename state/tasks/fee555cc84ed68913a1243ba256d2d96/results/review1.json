@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbee44ef-f41c-45d2-ab4d-ee9844cdb3b2",
+    "response_id": "chatcmpl-EsYB9uJSKVJ8LWehKIU1OTG0uwz91",
+    "usage": {
+      "completion_tokens": 580,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3388
+      },
+      "total_tokens": 3971
+    }
+  },
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ২",
+        "severity": "minor",
+        "source_quote": "“...gave you the stamina to run for miles with the speed of the antelope...”",
+        "suggested_fix": "“...হরিণজাতীয় দ্রুতগামী প্রাণীর মতো মাইলের পর মাইল দৌড়ানোর শক্তি দিয়েছিলেন...”",
+        "translation_quote": "“...যিনি তোমাকে হরিণের মতো দ্রুত মাইলের পর মাইল দৌড়ানোর শক্তি দিয়েছিলেন...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

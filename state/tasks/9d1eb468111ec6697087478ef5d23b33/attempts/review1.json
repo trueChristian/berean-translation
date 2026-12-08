@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"he was ordained to the ministry three years later\",\"suggested_fix\":\"Han ordinerades tre år senare till tjänst i församlingen.\",\"translation_quote\":\"vigdes han tre år senare till tjänst\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Featured Board Member—Joe & Liz Tindall\",\"suggested_fix\":\"Utvald styrelseledamot – Joe och Liz Tindall\",\"translation_quote\":\"Möt en av styrelseledamöterna – Joe och Liz Tindall\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 559,
+    "content_evidence_truncated": false,
+    "content_sha256": "da34d7ed383f0250847c140dd24d06bdc109c093cd15cf2587a78a645b066148",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

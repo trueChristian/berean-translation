@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Personal testimony, motorcycle accident paragraph\",\"severity\":\"minor\",\"source_quote\":\"I knew I was going too fast, 110 kilometers an hour was as fast as it went.\",\"suggested_fix\":\"我知道自己骑得太快了，那辆摩托车最快只能达到每小时110公里。\",\"translation_quote\":\"我知道自己骑得太快了，车速表最高显示每小时110公里。\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb846df7e540037e3772977b32cd8a6f82c7bd7e0845d5d393b410b9108ef300",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 601,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8381
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

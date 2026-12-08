@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad59a0d1-0294-4fef-9bba-40527ecf3d7e",
+    "response_id": "chatcmpl-EsXgqHmbdmdNYRqwpZjUn0jSHDuN0",
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 850,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7134
+    }
+  },
+  "received_at": "2026-12-08T08:40:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, line 5",
+        "severity": "major",
+        "source_quote": "Why should I gain from His reward?",
+        "suggested_fix": "Perché dovrei beneficiare della sua ricompensa?",
+        "translation_quote": "Perché dovrei guadagnare la sua ricompensa?"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "Does that look like being poor in spirit?",
+        "suggested_fix": "Questo significa essere poveri in spirito?",
+        "translation_quote": "Questo sembra essere poveri in spirito?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

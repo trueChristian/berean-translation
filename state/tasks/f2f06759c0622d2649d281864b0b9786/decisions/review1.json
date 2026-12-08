@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “My husband is exhausted”",
+      "severity": "major",
+      "source_quote": "“to ‘heap on coals of fire’ by giving the angry army officer a solar panel and a transformer”",
+      "suggested_fix": "Replace «dynge glødende kull» med «samle glødende kull på hodet til den sinte offiseren», preserving the idiomatic allusion to responding with kindness rather than suggesting an attack.",
+      "translation_quote": "“for å «dynge glødende kull» på den sinte offiseren ved å gi ham et solcellepanel og en transformator”"
+    },
+    {
+      "location": "Paragraph beginning “My husband is exhausted”",
+      "severity": "major",
+      "source_quote": "“It’s our reasonable service.”",
+      "suggested_fix": "Change «gudstjeneste» to «tjeneste»: «Det er vår rimelige tjeneste.»",
+      "translation_quote": "“Det er vår rimelige gudstjeneste.”"
+    },
+    {
+      "location": "Paragraph beginning “This rests my mind”",
+      "severity": "minor",
+      "source_quote": "“It’s cold (45 degrees or colder in the morning).”",
+      "suggested_fix": "Specify the unit to avoid readers mistaking the Fahrenheit temperature for Celsius: «Det er kaldt (45 grader Fahrenheit eller kaldere om morgenen).»",
+      "translation_quote": "“Det er kaldt (45 grader eller kaldere om morgenen).”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

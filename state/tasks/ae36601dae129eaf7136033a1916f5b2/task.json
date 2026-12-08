@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 20362
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1139,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 970,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20716,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19613,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21855
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section « Sauvés », citation d’Habacuc 3:13",
+      "severity": "major",
+      "source_quote": "“Thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck.”",
+      "suggested_fix": "Remplacer la citation par une traduction qui conserve les éléments du texte imprimé, par exemple : « Tu as blessé le chef de la maison du méchant, en mettant à nu les fondations jusqu’au cou. »",
+      "translation_quote": "« tu as écrasé le chef de la maison du méchant, tu l’as mis à nu de la tête aux pieds. »"
+    }
+  ],
   "id": "ae36601dae129eaf7136033a1916f5b2",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "fra",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/196edcb89c27751a00f3bbfece2e7d39fc2739e16f6d3153fd69cbc2becdacf3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.134351,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "61d187f05981036600ab486982955539f2b8709b6dab002656d529dc8cb61606",
   "translation_model_actual": "gpt-6-luna"

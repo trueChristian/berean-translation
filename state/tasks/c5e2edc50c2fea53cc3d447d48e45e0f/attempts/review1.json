@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, bullet 4 (Joel Hostetler quotation)\",\"severity\":\"minor\",\"source_quote\":\"search the Scriptures themselves\",\"suggested_fix\":\"examinar as Escrituras por si mesmas\",\"translation_quote\":\"examinar ela própria as Escrituras\"},{\"location\":\"HTML, paragraph beginning “Estão disponíveis gravações”\",\"severity\":\"minor\",\"source_quote\":\"on our call-in phone line\",\"suggested_fix\":\"em nossa linha telefônica para ligações dos ouvintes\",\"translation_quote\":\"em nossa linha telefônica de acesso por chamada\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 589,
+    "content_evidence_truncated": false,
+    "content_sha256": "02a0a8259c6135f1ce50bf984cd3db874953c2881b8e0f8fff9fd15c1d4ccd7c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5156
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

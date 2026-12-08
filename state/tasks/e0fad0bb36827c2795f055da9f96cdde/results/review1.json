@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1278062c-b811-40b2-a68e-0660874b37ea",
+    "response_id": "chatcmpl-EsYBaGObPzpRYI8nvaRRgzDT2QvxK",
+    "usage": {
+      "completion_tokens": 1029,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6526
+    }
+  },
+  "received_at": "2026-12-08T08:40:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 9",
+        "severity": "major",
+        "source_quote": "“Away from God’s presence,” He will “take His Holy Spirit from us.”",
+        "suggested_fix": "Replace «Отдалилась от Бога душа наша» with wording that conveys moving away from God’s presence, for example: «Когда мы удаляемся от присутствия Божьего, Он „отнимет от нас Святого Духа Своего“»; retain the following sentence.",
+        "translation_quote": "«Отдалилась от Бога душа наша», и Он «отнимет от нас Святого Духа Своего»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

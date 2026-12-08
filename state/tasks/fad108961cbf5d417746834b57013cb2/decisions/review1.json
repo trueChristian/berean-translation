@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第15段",
+      "severity": "minor",
+      "source_quote": "Eternity is traded for a bowl of porridge.",
+      "suggested_fix": "将“汤”改为“粥”，如：“人竟为一碗粥出卖永恒。”",
+      "translation_quote": "人竟为一碗汤出卖永恒。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

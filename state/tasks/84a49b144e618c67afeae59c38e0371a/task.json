@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8029
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 389,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8349,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 8346
+        },
+        "total_tokens": 8738
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraph beginning “O pecado moral é tão vergonhoso…”",
+      "severity": "major",
+      "source_quote": "Hiding results is a double life and leads to more bondage and broken relationships.",
+      "suggested_fix": "Replace “Esconder as consequências” with “Esconder os resultados” or “Esconder o que se faz”, preserving the meaning that concealing one’s actions leads to a double life.",
+      "translation_quote": "Esconder as consequências leva a uma vida dupla e a mais escravidão e relacionamentos rompidos."
+    },
+    {
+      "location": "Article paragraph beginning “Seja transparente.”",
+      "severity": "major",
+      "source_quote": "Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.",
+      "suggested_fix": "Replace “podem ser apresentadas antecipadamente para julgamento” with “podem ser levadas a julgamento”, retaining the claim that hidden matters can be brought before judgment.",
+      "translation_quote": "Essas coisas ocultas podem ser apresentadas antecipadamente para julgamento, e hoje é possível ter uma vida sem culpa."
+    },
+    {
+      "location": "Article paragraph beginning “Ensine seus filhos.”",
+      "severity": "major",
+      "source_quote": "If we don’t teach our children that God made us in the image of Himself, which needs to be kept pure, someone else will teach them to be secretive and make them feel impure.",
+      "suggested_fix": "Replace “os ensinará a ser reservados” with “os ensinará a guardar segredos” or “a ser dissimulados”, to preserve the warning that others will teach children secrecy.",
+      "translation_quote": "Se não ensinarmos aos nossos filhos que Deus nos fez à Sua imagem e que essa imagem precisa ser mantida pura, outra pessoa os ensinará a ser reservados e os fará sentir-se impuros."
+    }
+  ],
   "id": "84a49b144e618c67afeae59c38e0371a",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "por",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6-luna"

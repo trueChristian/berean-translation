@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“...all kinds of learning, science, and what are called achievements.”\",\"suggested_fix\":\"...ہر قسم کے علوم، سائنس اور اُن چیزوں کو سیکھنے کا موقع ہے جنہیں کامیابیاں کہا جاتا ہے۔\",\"translation_quote\":\"...ہر قسم کے علوم، سائنس اور اُن چیزوں کو سیکھنے کا موقع ہے جنہیں قابلیتیں کہا جاتا ہے۔\"},{\"location\":\"HTML paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“You educate your children by: your example, your conversations...”\",\"suggested_fix\":\"آپ اپنے بچوں کی تربیت <strong>ان چیزوں کے ذریعے کرتے ہیں:</strong> اپنے نمونے، اپنی گفتگو، اپنی پسند اور ناپسند، اپنی گھریلو زندگی اور اپنے روزمرہ کے رویّے سے؛ یہی، یہی اُن کی تربیت کریں گے!\",\"translation_quote\":\"آپ اپنے بچوں کو <strong>ان کے ذریعے تربیت دیتے ہیں:</strong> اپنے نمونے، اپنی گفتگو، اپنی پسند اور ناپسند، اپنی گھریلو زندگی اور اپنے روزمرہ کے رویّے سے؛ یہی، یہی اُن کی تربیت کریں گے!\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1384,
+    "content_evidence_truncated": false,
+    "content_sha256": "14dcf7c007507cbab1878e1bea58e81c23d0376b4bae279d64c4ced06cf317d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3034
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

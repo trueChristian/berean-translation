@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbb0774f-bc91-4189-813e-3e0a57e242aa",
+    "response_id": "chatcmpl-EsYDXatRMdXglyS11bl6N40goH8A0",
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6786
+    }
+  },
+  "received_at": "2026-12-08T08:40:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, paragraph beginning “The snare of gossip lies at our door”",
+        "severity": "major",
+        "source_quote": "“the details of wrongs committed against us”",
+        "suggested_fix": "将“把别人遭受的不公”改为“把别人对我们所犯的错”，以保留原文中我们是受害者这一归属。",
+        "translation_quote": "“把别人遭受的不公、这些事对我们的影响”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

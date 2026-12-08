@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a5cabd8-3614-4c1b-81c9-ca00be8af087",
+    "response_id": "chatcmpl-EsXhAkXH2AdXCUNsYWW0NAJrNVrAo",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7367
+    }
+  },
+  "received_at": "2026-12-08T08:41:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "to desire for each other to be perfected in our Christian lives",
+        "suggested_fix": "«y desear que cada una avance hacia la plenitud en su vida cristiana»",
+        "translation_quote": "a desear que cada una llegue a la madurez en su vida cristiana"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “All his life, Jacob resisted the lines of God”",
+      "severity": "major",
+      "source_quote": "“supplanted his father’s blessing”",
+      "suggested_fix": "Change “sy vader se seën vervang” to “sy vader se seën hom afgeneem” to convey that Jacob took his father’s blessing by supplanting him.",
+      "translation_quote": "“sy vader se seën vervang”"
+    },
+    {
+      "location": "Paragraph beginning “By faith Jacob”",
+      "severity": "major",
+      "source_quote": "“and Israel strengthened himself, and sat upon the bed” (Genesis 48:2).",
+      "suggested_fix": "Replace “toe het Israel hom versamel” with “toe het Israel hom versterk” to preserve the source’s statement that Israel strengthened himself.",
+      "translation_quote": "“toe het Israel hom versamel en op die bed gaan sit” (Genesis 48:2)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

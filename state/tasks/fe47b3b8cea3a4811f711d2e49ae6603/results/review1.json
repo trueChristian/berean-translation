@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3975203e-36fb-4847-8698-b8c7815921db",
+    "response_id": "chatcmpl-EsYGT3AuGzx8NgaTnGvv5Qyyi1vDs",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9784
+    }
+  },
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, Philippians 1:10 quotation",
+        "severity": "major",
+        "source_quote": "“That ye may approve things that are excellent”",
+        "suggested_fix": "Translate the printed meaning, for example: «لكي تميزوا الأمور الفاضلة»",
+        "translation_quote": "«لكي تميزوا الأمور المتخالفة»"
+      },
+      {
+        "location": "Paragraph 2, Psalm 24:3-4 quotation",
+        "severity": "major",
+        "source_quote": "Psalm 24:3-4 asks “Who shall see God?”",
+        "suggested_fix": "Keep the question as printed: «من يرى الله؟»",
+        "translation_quote": "«من يصعد إلى جبل الرب؟»"
+      },
+      {
+        "location": "Paragraph 8, Hebrews 4:13 quotation",
+        "severity": "major",
+        "source_quote": "“unto the eyes of him with whom (we will give account to)”",
+        "suggested_fix": "Replace the ending with wording that conveys giving account to God, such as: «الذي سنعطيه حسابًا»",
+        "translation_quote": "«لعيني ذلك الذي معه أمرنا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

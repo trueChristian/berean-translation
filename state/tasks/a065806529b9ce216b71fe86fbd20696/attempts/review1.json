@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe sur l’audience et la condamnation\",\"severity\":\"major\",\"source_quote\":\"“Whose will do you want to be done?”\",\"suggested_fix\":\"Remplacer par « La volonté de qui veux-tu voir s’accomplir ? » afin de conserver la question sur la volonté que le narrateur souhaite voir faite.\",\"translation_quote\":\"« Que ta volonté soit faite, ou la mienne ? »\"},{\"location\":\"Références bibliques dans les citations\",\"severity\":\"minor\",\"source_quote\":\"“Mat 27:46”; “Mar 12:30”; “Joh 4:35”; “Psa 145:18”; “Luk 21:36”; “Jas 4:3”; “Joh 18:11”; “Jas 4:8”\",\"suggested_fix\":\"Employer les abréviations françaises conventionnelles en conservant exactement les numéros : « Mt 27:46 », « Mc 12:30 », « Jn 4:35 », « Ps 145:18 », « Lc 21:36 », « Jc 4:3 », « Jn 18:11 » et « Jc 4:8 ».\",\"translation_quote\":\"« Mat 27:46 »; « Mar 12:30 »; « Joh 4:35 »; « Psa 145:18 »; « Luk 21:36 »; « Jas 4:3 »; « Joh 18:11 »; « Jas 4:8 »\"},{\"location\":\"Premier paragraphe, passage sur le veau\",\"severity\":\"minor\",\"source_quote\":\"“a calf that had broken loose from the rope that she had been tied with”\",\"suggested_fix\":\"Accorder la formulation au féminin, par exemple : « une génisse qui s’était détachée de la corde à laquelle elle était attachée ».\",\"translation_quote\":\"« un veau qui s’était détaché de la corde avec laquelle il était attaché »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1497,
+    "content_evidence_truncated": false,
+    "content_sha256": "a0d4ce4ada17d8394a4539be670265baafde566a7bf1eadaba14071fe6f79b2a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1267,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9292
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

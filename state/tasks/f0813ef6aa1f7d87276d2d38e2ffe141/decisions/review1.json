@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf ilustrasi tentang surat kakek",
+      "severity": "major",
+      "source_quote": "“what Grandpa would want me to do”",
+      "suggested_fix": "“apa yang kakek ingin saya lakukan”",
+      "translation_quote": "“apa yang ingin kakek lakukan”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

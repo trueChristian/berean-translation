@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"There is no college for holy education like that of the blessed Spirit\",\"suggested_fix\":\"没有什么圣洁教育的学府能与蒙福的圣灵相比\",\"translation_quote\":\"没有什么地方比蒙福的圣灵更适合接受圣洁的教导\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e9e68931ebfdeec23d5b916249a70bf4b1c98096b77405ba02ab1583e2e952f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 540,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 436,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1792,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 689,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2332
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

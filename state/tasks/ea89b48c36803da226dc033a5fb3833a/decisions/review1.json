@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 3",
+      "severity": "major",
+      "source_quote": "We have also printed over 50,000 MP3 messages on over 2,600 discs.",
+      "suggested_fix": "हमने 2,600 से अधिक डिस्क पर 50,000 से अधिक एमपी3 संदेश रिकॉर्ड भी किए हैं।",
+      "translation_quote": "हमने 2,600 से अधिक डिस्क पर 50,000 से अधिक एमपी3 संदेश भी छापे हैं।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5944
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 715,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6298,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5195,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7013
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Many went overseas as missionaries, never to be seen again.",
+      "suggested_fix": "Remplacer « sans jamais revenir » par « sans qu’on les revoie jamais » pour préserver l’idée qu’ils ne furent plus jamais revus, sans affirmer explicitement qu’ils ne revinrent pas.",
+      "translation_quote": "Beaucoup partaient outre-mer comme missionnaires, sans jamais revenir."
+    },
+    {
+      "location": "Article, paragraphe 18",
+      "severity": "minor",
+      "source_quote": "You will be found unfaithful and unfit.",
+      "suggested_fix": "Remplacer « indignes » par « inaptes » ou « impropres » pour rendre l’idée d’être inapte à servir ou à être prêt.",
+      "translation_quote": "Vous serez trouvés infidèles et indignes."
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:29+00:00",
   "id": "93e2047a21f56ecb8639e74dae838f86",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "fra",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/526039ba33e53872c4d06ed72924fd239812162c009f60a5c267b513b60ec1e4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088609,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fe88de4889565d6bc965eba72b73a9cb0154fddd16d0b99c43e52465f3ee3e64",
   "translation_model_actual": "gpt-6-luna"

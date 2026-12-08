@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sezione “Avoiding the Snare of Foolishness” — heading e paragrafi seguenti\",\"severity\":\"major\",\"source_quote\":\"“AVOIDING THE SNARE OF FOOLISHNESS”; “foolishness is a counterfeit of true joy”; “The Book of Proverbs tells us about its source and the course of foolishness.”\",\"suggested_fix\":\"Sostituire in questa sezione “frivolezza” con “stoltezza” (e usare “stolto/stoltezza” nelle occorrenze correlate), per conservare il riferimento alla stoltezza biblica e non alla leggerezza o frivolezza.\",\"translation_quote\":\"“EVITARE LA TRAPPOLA DELLA FRIVOLITÀ”; “la frivolezza è un’imitazione della vera gioia”; “Il libro dei Proverbi ci parla della fonte e del corso della frivolezza.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 806,
+    "content_evidence_truncated": false,
+    "content_sha256": "f17da5f4a926c0841a3df1aec54b7075b2e63813ca4f3a237f31f266efb5169a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10596,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10593
+      },
+      "total_tokens": 11497
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "These young people were filled with the Spirit of the living God",
+      "suggested_fix": "یہ نوجوان زندہ خدا کی روح سے معمور ہوئے",
+      "translation_quote": "یہ نوجوان زندہ خدا کے روح سے معمور ہوئے"
+    },
+    {
+      "location": "Paragraph 9, quoted passage from Luke 18:18-23",
+      "severity": "minor",
+      "source_quote": "And when he heard this, he was very sorrowful",
+      "suggested_fix": "وہ یہ سن کر بہت غمگین ہوا",
+      "translation_quote": "اُس نے یہ سن کر بہت غمگین ہوا"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

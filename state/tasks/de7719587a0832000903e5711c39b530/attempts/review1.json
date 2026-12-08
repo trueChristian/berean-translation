@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, “Three Dollars’ Worth of God,” line 5\",\"severity\":\"minor\",\"source_quote\":\"I want ecstasy, not transformation.\",\"suggested_fix\":\"আমি চাই পরমানন্দ, রূপান্তর নয়।\",\"translation_quote\":\"আমি চাই উন্মাদনা, রূপান্তর নয়।\"},{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"The swarthy fisherman (Peter)\",\"suggested_fix\":\"শ্যামবর্ণ মৎস্যজীবী পিতর\",\"translation_quote\":\"কৃষ্ণবর্ণ মৎস্যজীবী পিতর\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 684,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c117f4e781c26fb03333db939fd970d9ee07118d62d6063631b5263b1f8fcdf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 785,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10029
+      },
+      "total_tokens": 10978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

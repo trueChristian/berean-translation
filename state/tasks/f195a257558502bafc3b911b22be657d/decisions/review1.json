@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Lektionens fokus, paragraph 2",
+      "severity": "major",
+      "source_quote": "“emotions are not retained when a person is converted.”",
+      "suggested_fix": "Ändra till en formulering som bevarar innebörden att känslorna inte bevaras vid omvändelsen, till exempel: ”I förra lektionen lärde vi oss att känslorna inte bevaras när en människa blir omvänd.”",
+      "translation_quote": "”känslorna inte försvinner när en människa blir omvänd.”"
+    },
+    {
+      "location": "Tillämpning av lektionen, paragraph beginning “Visionen av det stora perspektivet är tro.”",
+      "severity": "major",
+      "source_quote": "“this holy trio of faith, hope, and joy”",
+      "suggested_fix": "Ändra ”denna heliga treenighet av tro, hopp och glädje” till ”denna heliga trio av tro, hopp och glädje”.",
+      "translation_quote": "”denna heliga treenighet av tro, hopp och glädje”"
+    },
+    {
+      "location": "Sångtexten, second line",
+      "severity": "minor",
+      "source_quote": "“Let the world deride or pity”",
+      "suggested_fix": "Ändra ”Låt världen håna eller ömma” till exempelvis ”Låt världen håna eller ömka”.",
+      "translation_quote": "”Låt världen håna eller ömma”"
+    },
+    {
+      "location": "Rubriken under ”LEKTIONENS BIBELTEXTER”, avsnittet om Habackuk",
+      "severity": "minor",
+      "source_quote": "“THE CHOICE TO REJOICE”",
+      "suggested_fix": "Rätta versaliseringen till ”VALET ATT GLÄDJA SIG”.",
+      "translation_quote": "”VALet ATT GLÄDJA SIG”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

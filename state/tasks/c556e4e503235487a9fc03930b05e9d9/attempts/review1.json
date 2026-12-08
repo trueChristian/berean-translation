@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Featured Board Member—Joe & Liz Tindall\",\"suggested_fix\":\"Miembro destacado de la junta: Joe y Liz Tindall\",\"translation_quote\":\"Miembros destacados de la junta: Joe y Liz Tindall\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 303,
+    "content_evidence_truncated": false,
+    "content_sha256": "a92cdb12762e0b80cbd6bbcdb2d42947499cb5fe30819fe8c99c52ff62726448",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4371
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

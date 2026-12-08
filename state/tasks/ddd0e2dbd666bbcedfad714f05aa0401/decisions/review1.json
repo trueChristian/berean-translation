@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Η <em>[ἐξουσία]</em> στο κήρυγμά μας, παράγραφος που αρχίζει «Αν το Πνεύμα του Χριστού…»",
+      "severity": "major",
+      "source_quote": "“if you have received the laying on of hands”",
+      "suggested_fix": "Αντικαταστήστε το «την επίθεση των χεριών» με «την επίθεση των χεριών» δεν αποδίδει σωστά τη φράση· χρησιμοποιήστε «την επίθεση των χεριών» only if the intended meaning is literally an attack. For the source meaning, write «αν έχετε λάβει την επίθεση των χεριών»?",
+      "translation_quote": "«αν έχετε λάβει την επίθεση των χεριών»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

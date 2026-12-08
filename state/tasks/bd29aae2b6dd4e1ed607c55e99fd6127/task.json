@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3132
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 918,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 583,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3486,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2383,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4404
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Samuel Oladipo letter, greeting paragraph and subscription-renewal paragraph",
+      "severity": "major",
+      "source_quote": "“I greet you in the name of the Lord Jesus Christ.” / “I will therefore love to have my subscription renewed.”",
+      "suggested_fix": "सैमुअल ओलाडिपो के पुरुष वक्ता के अनुरूप स्त्रीलिंग क्रियाओं को पुल्लिंग करें: “मैं ... आपका अभिवादन करता हूँ” और “मैं अपनी सदस्यता का नवीनीकरण करवाना चाहूँगा।”",
+      "translation_quote": "“मैं प्रभु यीशु मसीह के नाम में आपका अभिवादन करती हूँ।” / “मैं अपनी सदस्यता का नवीनीकरण करवाना चाहूँगी।”"
+    },
+    {
+      "location": "Denny Kenaston letter, second paragraph",
+      "severity": "minor",
+      "source_quote": "“Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.”",
+      "suggested_fix": "“आपकी ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।” लिखें; “लिखी” जोड़कर स्रोत में न कही गई बात न बताएं।",
+      "translation_quote": "“आपके द्वारा लिखी ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।”"
+    }
+  ],
   "id": "bd29aae2b6dd4e1ed607c55e99fd6127",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/21a21f89d4f254708652e41da3dfc6848db54f928757053e35c6f0caa40a0c4b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08675,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3ce2d1fa2c4b0a4ea6b1cf56ea8c8060cb6c2b2f98cf781e98c368a7513601b1",
   "translation_model_actual": "gpt-6-luna"

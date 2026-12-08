@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f298f37-e58d-42ee-9d5b-e750987d1821",
+    "response_id": "chatcmpl-EsXgaSw7A0nPYhTSaW2f6WtwtafxH",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 622,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3842
+    }
+  },
+  "received_at": "2026-12-08T08:40:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph, Genesis 8:22 quotation",
+        "severity": "major",
+        "source_quote": "“...cold and heat, and summer and winter...”",
+        "suggested_fix": "«...سردی اور گرمی، گرما اور سرما...»",
+        "translation_quote": "«...سردی اور گرمی، گرمی اور جاڑا...»"
+      },
+      {
+        "location": "Second image alt text",
+        "severity": "minor",
+        "source_quote": "“Yellow birdhouse on a frost-covered fence post in a snowy field.”",
+        "suggested_fix": "برفیلے کھیت میں کہر سے ڈھکے باڑ کے کھمبے پر پیلا پرندوں کا گھر۔",
+        "translation_quote": "برف سے ڈھکے کھیت میں کہرے سے جمے باڑ کے کھمبے پر پیلے رنگ کا پرندوں کا گھر۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

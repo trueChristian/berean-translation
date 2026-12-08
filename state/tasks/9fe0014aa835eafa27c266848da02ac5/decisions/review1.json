@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Heading “...Self-Consciousness” and the following paragraph",
+      "severity": "major",
+      "source_quote": "“Self-Consciousness”; “Self-conscious people are insecure because they long for the praise of men.”",
+      "suggested_fix": "Use a heading and phrasing that convey social timidity or fear of others’ judgment, for example “...Mensenvrees” and “Mensen die bang zijn voor het oordeel van anderen zijn onzeker, omdat ze verlangen naar lof van mensen.”",
+      "translation_quote": "“...Zelfbewustzijn”; “Mensen die zich bewust zijn van zichzelf zijn onzeker, omdat ze verlangen naar de lof van mensen.”"
+    },
+    {
+      "location": "Paragraph beginning “And he said unto another” (Luk 9:59-62)",
+      "severity": "minor",
+      "source_quote": "“suffer [allow] me first”",
+      "suggested_fix": "Replace “sta [sta mij toe] mij eerst toe” with “sta mij [toe] eerst” or another grammatical rendering that retains the bracketed gloss without duplication.",
+      "translation_quote": "“sta [sta mij toe] mij eerst toe”"
+    },
+    {
+      "location": "Scripture references throughout the article",
+      "severity": "minor",
+      "source_quote": "References use English-style abbreviations such as “Gen 37:25,” “Rev 18:2-3,” and “Joh 12:42-43.”",
+      "suggested_fix": "Use conventional Dutch book names or abbreviations consistently, preserving every chapter and verse number and range.",
+      "translation_quote": "“Gen 37:25,” “Rev 18:2-3,” and “Joh 12:42-43”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

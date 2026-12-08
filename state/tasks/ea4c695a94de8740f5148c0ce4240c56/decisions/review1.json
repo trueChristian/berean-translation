@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Promises table, item 2: Servants God Uses",
+      "severity": "major",
+      "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
+      "suggested_fix": "Translate the printed meaning that not many who are wise by worldly standards, powerful, or of noble birth are called; retain the explicit reference to being called.",
+      "translation_quote": "“Se på er egen kallelse, bröder: inte många av er var visa enligt världens sätt att se, inte många var mäktiga, inte många förnäma.”"
+    },
+    {
+      "location": "Promises table, item 6: No Condemnation",
+      "severity": "major",
+      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+      "suggested_fix": "Restore the printed qualification that those in Christ Jesus walk not according to the flesh but according to the Spirit.",
+      "translation_quote": "“Så finns nu ingen fördömelse för dem som är i Kristus Jesus.”"
+    },
+    {
+      "location": "Promises table, item 4: Future glory",
+      "severity": "minor",
+      "source_quote": "“the glory which shall be revealed in us”",
+      "suggested_fix": "Use wording that conveys glory being revealed in us, rather than becoming ours.",
+      "translation_quote": "“den härlighet som ska uppenbaras och bli vår.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

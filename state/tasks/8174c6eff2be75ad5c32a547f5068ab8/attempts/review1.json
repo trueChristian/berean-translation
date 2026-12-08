@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, line 5\",\"severity\":\"major\",\"source_quote\":\"Why should I gain from His reward?\",\"suggested_fix\":\"Perché dovrei beneficiare della sua ricompensa?\",\"translation_quote\":\"Perché dovrei guadagnare la sua ricompensa?\"},{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"Does that look like being poor in spirit?\",\"suggested_fix\":\"Questo significa essere poveri in spirito?\",\"translation_quote\":\"Questo sembra essere poveri in spirito?\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 532,
+    "content_evidence_truncated": false,
+    "content_sha256": "20e8ddcc590b0ff22f16ec6d5edd58321b93b36657996d7b03b42831dfd936ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 850,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7134
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

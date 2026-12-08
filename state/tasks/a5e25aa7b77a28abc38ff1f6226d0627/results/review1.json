@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8621240-1f51-4897-86d9-02fab51b14c1",
+    "response_id": "chatcmpl-EsXgdXNSX1zGvfSd7K3IKWpunsH6X",
+    "usage": {
+      "completion_tokens": 1108,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 806,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4174
+    }
+  },
+  "received_at": "2026-12-08T08:40:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "Does your spouse hear you extol her virtues to others, and yet never hears you tell her?",
+        "suggested_fix": "Replace «دوسروں کو اپنی خوبیاں بیان کرتے ہوئے» with «دوسروں کے سامنے اس کی خوبیوں کی تعریف کرتے ہوئے» so the sentence says that the spouse hears you praise her virtues to others.",
+        "translation_quote": "کیا آپ کا شریکِ حیات دوسروں کو اپنی خوبیاں بیان کرتے ہوئے تو آپ کو سنتا ہے، لیکن کبھی آپ سے اپنی بیوی کو یہ کہتے نہیں سنتا؟"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "I am always left to wonder if God is more pleased with getting that racket with a contemporary hymn than not getting anything from us.",
+        "suggested_fix": "Revise the comparison to say that you wonder whether God is more pleased to receive that racket accompanied by a contemporary hymn than to receive nothing from us; remove «ہم سے زیادہ» (happier than us).",
+        "translation_quote": "میں ہمیشہ یہی سوچتا رہ جاتا ہوں کہ کیا خدا اس شور شرابے کو کسی عصری حمدیہ گیت کے ساتھ سن کر ہم سے زیادہ خوش ہوتا ہے، بہ نسبت اس کے کہ ہم اسے کچھ بھی نہ دیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

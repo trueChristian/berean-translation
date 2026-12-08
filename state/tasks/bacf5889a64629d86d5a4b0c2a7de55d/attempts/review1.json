@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"IV, paragraph beginning ״מכאן עלינו ללמוד״\",\"severity\":\"minor\",\"source_quote\":\"“church services, meetings and church attendance”\",\"suggested_fix\":\"Replace ״להשתתפות בתפילות בכנסייה״ with ״להשתתפות בשירותי הכנסייה״ or another phrase that conveys church attendance, not only participation in prayers.\",\"translation_quote\":\"״לטקסי הכנסייה, לאספות ולהשתתפות בתפילות בכנסייה״\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"“The Schleitheim Confession”\",\"suggested_fix\":\"Consider ״הצהרת האמונה של שלייטהיים״ to make clear that “Confession” refers to a statement of faith, rather than confession of sins.\",\"translation_quote\":\"״הווידוי של שלייטהיים״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 895,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce80e691998d0357d20b1c1580a3d53c2fcfc7ab08ac231f6aa4ae131f280c6a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1033,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9458,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8355,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10491
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

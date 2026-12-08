@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Письмо, абзац о служении в тюрьме",
+      "severity": "major",
+      "source_quote": "He should have no regrets for his attempts to turn the hearts of men to God, wherever that was.",
+      "suggested_fix": "Заменить «где бы он ни служил» на «где бы это ни происходило» или «где бы он ни пытался это делать», чтобы место относилось к попыткам обратить людей к Богу, а не к служению Баундса.",
+      "translation_quote": "Ему не за что сожалеть о своих попытках обратить сердца людей к Богу, где бы он ни служил."
+    },
+    {
+      "location": "Абзац о разных евангелиях",
+      "severity": "major",
+      "source_quote": "Evangelicalism has a different gospel than Anabaptism and other “kingdom Christians.”",
+      "suggested_fix": "Исправить формулировку, например: «евангеликализм отличается своим евангелием от анабаптизма и других течений „христиан Царства“».",
+      "translation_quote": "у евангеликализма и анабаптизма и других «христиан Царства» разные евангелия."
+    },
+    {
+      "location": "Абзац о Билли Санди и отказниках",
+      "severity": "major",
+      "source_quote": "He went so far as to say that he would shoot conscientious objectors if he had his way.",
+      "suggested_fix": "Заменить «расстреливал бы отказников по убеждениям» на «застрелил бы отказников по убеждениям» или «стрелял бы в отказников по убеждениям», сохранив смысл угрозы Билли Санди.",
+      "translation_quote": "Он дошёл до того, что сказал: будь его воля, он расстреливал бы отказников по убеждениям."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

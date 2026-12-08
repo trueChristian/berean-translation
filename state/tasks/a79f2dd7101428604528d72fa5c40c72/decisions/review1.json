@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation; first numbered point; “Love to souls”; “Desire to use all talents for Christ”",
+      "severity": "major",
+      "source_quote": "“he will command his children and his household after him”",
+      "suggested_fix": "Replace «ύστερα απ’ αυτόν» with «που θα ακολουθήσουν το παράδειγμά του» in these occurrences, so the phrase conveys following Abraham’s lead rather than occurring after his death.",
+      "translation_quote": "«θα διατάξει τα παιδιά του και το σπιτικό του ύστερα απ’ αυτόν»"
+    },
+    {
+      "location": "The Manner Of It — “Worship God in your family”",
+      "severity": "major",
+      "source_quote": "“How vain and silly all your excuses will appear, when you look back from hell!”",
+      "suggested_fix": "Replace «όταν κοιτάξεις πίσω από την κόλαση» with «όταν, από την κόλαση, αναλογιστείς το παρελθόν» to preserve the sense of looking back while in hell.",
+      "translation_quote": "«όταν κοιτάξεις πίσω από την κόλαση»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

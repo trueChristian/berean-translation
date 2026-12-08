@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Стихотворение, заключительная строфа\",\"severity\":\"minor\",\"source_quote\":\"That none have occasion my speech to condemn,\",\"suggested_fix\":\"чтобы никому не было повода осудить мои слова,\",\"translation_quote\":\"чтобы никто не мог осудить мои слова,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "28d4aa2fa22a03163308ab19264d3cb91f8295af4c451eb940cee6709ec36559",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2441
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 10339
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 696,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 496,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10693,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 10690
+        },
+        "total_tokens": 11389
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Η <em>[ἐξουσία]</em> στο κήρυγμά μας, παράγραφος που αρχίζει «Αν το Πνεύμα του Χριστού…»",
+      "severity": "major",
+      "source_quote": "“if you have received the laying on of hands”",
+      "suggested_fix": "Αντικαταστήστε το «την επίθεση των χεριών» με «την επίθεση των χεριών» δεν αποδίδει σωστά τη φράση· χρησιμοποιήστε «την επίθεση των χεριών» only if the intended meaning is literally an attack. For the source meaning, write «αν έχετε λάβει την επίθεση των χεριών»?",
+      "translation_quote": "«αν έχετε λάβει την επίθεση των χεριών»"
+    }
+  ],
   "id": "ddd0e2dbd666bbcedfad714f05aa0401",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ell",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3e5191a7adfe1b4da3e9b04a415dd8ef3b9814ece3b2b1860e91e1d180255f36.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090225,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2d43baa162eaf3fe0b59c44ca1a3bcb64076330324ff709e67b0e16a1d66ce62",
   "translation_model_actual": "gpt-6-luna"

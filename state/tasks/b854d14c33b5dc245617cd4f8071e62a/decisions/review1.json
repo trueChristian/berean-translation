@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "major",
+      "source_quote": "After tossing the envied Joseph into a pit",
+      "suggested_fix": "Setelah melempar Yusuf, yang mereka irii, ke dalam sumur",
+      "translation_quote": "Setelah melempar Yusuf yang membuat mereka iri ke dalam sumur"
+    },
+    {
+      "location": "Paragraf 7",
+      "severity": "major",
+      "source_quote": "To silently live in denial and seek no cure",
+      "suggested_fix": "Hidup diam-diam dalam penyangkalan dan tidak mencari obat",
+      "translation_quote": "Hidup dalam penyangkalan diri secara diam-diam dan tidak mencari obat"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

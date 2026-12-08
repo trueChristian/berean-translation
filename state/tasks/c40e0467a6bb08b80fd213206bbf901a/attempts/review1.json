@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקת הפתיחה; סעיף 1, הפסקה המצוטטת; סעיף 2, הפסקה המצוטטת; סעיף 3, הפסקה המצוטטת\",\"severity\":\"major\",\"source_quote\":\"“read a Bible verse”; “The Bible very clearly says”; “The Bible is clear on this point”\",\"suggested_fix\":\"בכל המקומות שבהם מופיע „התנ״ך” במשמעות Bible, החליפו ל„כתבי הקודש” כדי שהמונח יכלול גם את הברית החדשה, כפי שמובן מן המקור.\",\"translation_quote\":\"„לקרוא פסוק מן התנ״ך”; „התנ״ך אומר בבירור רב”; „התנ״ך ברור בנקודה הזאת”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 752,
+    "content_evidence_truncated": false,
+    "content_sha256": "af8159b6c6c4680aa95870571c11988df3f941628791245e6a045c74f94a477f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4290
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

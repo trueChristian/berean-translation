@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79b9218c-7598-4d65-9c38-b543aacc2324",
+    "response_id": "chatcmpl-EsXhLzrXp7kwA1muxOoKr9TBL975C",
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 805,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8921
+    }
+  },
+  "received_at": "2026-12-08T08:40:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 9, motorcycle speed",
+        "severity": "minor",
+        "source_quote": "I knew I was going too fast, 110 kilometers an hour was as fast as it went.",
+        "suggested_fix": "Jag visste att jag körde för fort; 110 kilometer i timmen var så fort den kunde gå.",
+        "translation_quote": "Jag visste att jag körde för fort; den gick så fort som 110 kilometer i timmen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

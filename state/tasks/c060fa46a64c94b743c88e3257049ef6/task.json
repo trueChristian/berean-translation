@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7183
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 983,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 749,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7506,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6403,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8489
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Michael Sattler, an ex-monk…”",
+      "severity": "major",
+      "source_quote": "“He zealously preached the gospel in the forests and wherever he could find listeners.”",
+      "suggested_fix": "Replace “בבתי היער” with “ביערות” so the sentence reads: “הוא הטיף בלהט רב ביערות ובכל מקום שבו הצליח למצוא מאזינים.”",
+      "translation_quote": "“הוא הטיף בבתי היער ובכל מקום שבו הצליח למצוא מאזינים, בלהט רב.”"
+    },
+    {
+      "location": "Paragraph beginning “The reaction to the death…”",
+      "severity": "minor",
+      "source_quote": "“pleading with them to repent and be converted”",
+      "suggested_fix": "Replace “ולהשתנות” with “ולהיוושע” or “להפוך למאמינים” to convey religious conversion in context.",
+      "translation_quote": "“מפציר בהם לחזור בתשובה ולהשתנות”"
+    }
+  ],
   "id": "c060fa46a64c94b743c88e3257049ef6",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ba42e22e6c3940512fc59f394ff028d3f2c5f046cf614d8e229388a3566ee018.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089434,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6192
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 904,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 717,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6498,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5395,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7402
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3, 1 Timothy quotation",
+      "severity": "major",
+      "source_quote": "“I will that the younger women marry”",
+      "suggested_fix": "“मैं चाहती हूँ कि जवान स्त्रियाँ विवाह करें”",
+      "translation_quote": "“मैं चाहती हूँ कि जवान विधवाएँ विवाह करें”"
+    },
+    {
+      "location": "Paragraph 9, husband’s trust",
+      "severity": "major",
+      "source_quote": "“he knows we won’t keep any permanent secret from him”",
+      "suggested_fix": "“वह जानता है कि हम उससे कोई भी राज़ हमेशा के लिए गुप्त नहीं रखेंगी”",
+      "translation_quote": "“वह जानता है कि हम उससे कोई भी स्थायी बात गुप्त नहीं रखेंगे”"
+    }
+  ],
   "id": "ad1979e4ea691f01a9b4214dd33ef653",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5fd4d37d696491f0bcb228491e0095a2f9dc930b70ae6bc0043821efa603ef8c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
   "translation_model_actual": "gpt-6-luna"

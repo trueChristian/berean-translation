@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Zacarias 14:20-21, citação bíblica",
+      "severity": "major",
+      "source_quote": "“and in that day there shall be no more the Canaanite in the house of the LORD of hosts.”",
+      "suggested_fix": "“Naquele dia, já não haverá cananeu na Casa do Senhor dos Exércitos.”",
+      "translation_quote": "“Naquele dia, já não haverá comerciante na Casa do Senhor dos Exércitos.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

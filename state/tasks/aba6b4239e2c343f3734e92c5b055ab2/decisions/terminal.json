@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Ännu ett samtal kom från ett nummer…”",
+      "severity": "minor",
+      "source_quote": "“in the name of the Lord Jesus Christ, he rebuked Satan and his demons.”",
+      "suggested_fix": "Ändra “till Herren Jesu Kristi namn” till “i Herren Jesu Kristi namn”.",
+      "translation_quote": "“och till Herren Jesu Kristi namn tillrättavisade han Satan och hans demoner.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8220c603-2b25-4c94-a685-7d7b65a9fe10",
+    "response_id": "chatcmpl-EsXgpwXR04Cf1W4w4LIM2a5P85Vnj",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12932
+    }
+  },
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading “Lord Jesus—‘Benevolent Despot’” and its closing sentence",
+        "severity": "minor",
+        "source_quote": "“Lord Jesus—the ‘Benevolent Despot’” / “Jesus is a benevolent Despot”",
+        "suggested_fix": "Use “Penguasa Absolut yang Baik Hati” for “Benevolent Despot” in the heading and closing sentence, preserving the contrast between absolute rule and benevolence.",
+        "translation_quote": "“Tuhan Yesus—‘Penguasa yang Baik Hati’” / “Yesus adalah Penguasa yang baik hati”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

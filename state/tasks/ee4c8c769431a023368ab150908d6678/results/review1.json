@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc45e4e2-c291-497c-a161-3f5e4bc07b95",
+    "response_id": "chatcmpl-EsXgr7kqlmG013KzAsaEfPI2MKS0V",
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2103,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3795
+    }
+  },
+  "received_at": "2026-12-08T08:41:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, first paragraph",
+        "severity": "minor",
+        "source_quote": "Men to put to work for my kingdom …",
+        "suggested_fix": "Replace ״אנשים להפעיל למען מלכותי״ with ״אנשים להעסיק למען מלכותי״ or ״אנשים להעמיד לשירות מלכותי״.",
+        "translation_quote": "אנשים להפעיל למען מלכותי..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

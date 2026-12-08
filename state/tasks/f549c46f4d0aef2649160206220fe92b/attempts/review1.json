@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"happy homes\",\"suggested_fix\":\"בתים מלאי שמחה\",\"translation_quote\":\"בתים שמחים\"},{\"location\":\"HTML, paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"gracious friends\",\"suggested_fix\":\"חברים טובי לב\",\"translation_quote\":\"חברים נדיבים\"},{\"location\":\"HTML, paragraph 14\",\"severity\":\"minor\",\"source_quote\":\"instead of haunting the temple of our sacrilegious self-worship\",\"suggested_fix\":\"במקום לפקוד את מקדש עבודת העצמי מחללת הקודש שלנו\",\"translation_quote\":\"במקום לרדוף את מקדש עבודת העצמי המחוללת שלנו\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 752,
+    "content_evidence_truncated": false,
+    "content_sha256": "dc1fd84450abb5e683195683cbaaeaa333821d1c06bd7069a590d58af507f4f2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4272
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "055118ba-9988-478a-9f0b-d428deaf51c3",
+    "response_id": "chatcmpl-EsXh6JvB9Lah1IyKjDy8qjo19hclu",
+    "usage": {
+      "completion_tokens": 1225,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1113,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9448
+    }
+  },
+  "received_at": "2026-12-08T08:40:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 4",
+        "severity": "minor",
+        "source_quote": "“was left behind in the sheep pasture”",
+        "suggested_fix": "Vervang “in de schaapskooi” door “op de schapenweide”.",
+        "translation_quote": "“werd achtergelaten in de schaapskooi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

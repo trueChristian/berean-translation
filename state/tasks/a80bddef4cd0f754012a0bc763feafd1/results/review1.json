@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0cd9c7bd-fa71-4fad-9164-ede774cfee45",
+    "response_id": "chatcmpl-EsXgtwigK7wD54leVvlUMqpnmasBp",
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12333
+    }
+  },
+  "received_at": "2026-12-08T08:40:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section VI, question about serving as a magistrate; concluding paragraph of Section VI",
+        "severity": "major",
+        "source_quote": "“Shall one be a magistrate if one should be chosen as such?”; “it is not appropriate for a Christian to serve as a magistrate”",
+        "suggested_fix": "Use a term for a public magistrate or civic official rather than a ruler, for example: «Μπορεί κανείς να υπηρετήσει ως δημόσιος αξιωματούχος, αν επιλεγεί για αυτή τη θέση;» and «δεν αρμόζει σε έναν χριστιανό να υπηρετεί ως δημόσιος αξιωματούχος»",
+        "translation_quote": "«Μπορεί κανείς να γίνει άρχοντας, αν επιλεγεί για αυτή τη θέση;»; «δεν αρμόζει σε έναν χριστιανό να υπηρετεί ως άρχοντας»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

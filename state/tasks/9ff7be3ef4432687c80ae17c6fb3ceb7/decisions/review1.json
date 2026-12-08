@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section IV, paragraph beginning «De esto debemos aprender…»",
+      "severity": "major",
+      "source_quote": "“they are the cause of our being hated before our Christ Jesus”",
+      "suggested_fix": "Replace «hacen que seamos odiados por nuestro Cristo Jesús» with «son la causa de que seamos objeto de odio delante de Cristo Jesús» to avoid changing who is doing the hating.",
+      "translation_quote": "«hacen que seamos odiados por nuestro Cristo Jesús»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

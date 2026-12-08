@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ab6a600-c8bd-457f-8fa4-fed1fae38118",
+    "response_id": "chatcmpl-EsXhNOt0sN2b3QRKL8yM40sCWycVO",
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3894
+    }
+  },
+  "received_at": "2026-12-08T08:40:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo 12",
+        "severity": "minor",
+        "source_quote": "“creative self-abandonment”",
+        "suggested_fix": "«creativa entrega de uno mismo»",
+        "translation_quote": "«generoso olvido de uno mismo»"
+      },
+      {
+        "location": "HTML, párrafo 11",
+        "severity": "minor",
+        "source_quote": "“self-gratification and self-esteem”",
+        "suggested_fix": "«la autosatisfacción y la autoestima»",
+        "translation_quote": "«la autocomplacencia y la autoestima»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

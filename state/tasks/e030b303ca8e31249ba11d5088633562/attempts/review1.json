@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“someone left behind a monetary endowment for us to enjoy”\",\"suggested_fix\":\"Replace “הקדשה כספית” with “קרן כספית” or “סכום כסף שהוקדש לנו”, to convey money left for beneficiaries to enjoy.\",\"translation_quote\":\"“מישהו הותיר לנו הקדשה כספית כדי שניהנה ממנה”\"},{\"location\":\"HTML, paragraph 5; 2 Timothy 2:9\",\"severity\":\"major\",\"source_quote\":\"“as an evil doer, even unto bonds”\",\"suggested_fix\":\"Translate the phrase as “כפושע, עד כדי מאסר” or “כמרע, עד לכבלים”, preserving the sense of suffering imprisonment as a criminal.\",\"translation_quote\":\"“כמרע ועד אסורים”\"},{\"location\":\"HTML, paragraph 6; Romans 13:2\",\"severity\":\"major\",\"source_quote\":\"“shall receive to themselves damnation”\",\"suggested_fix\":\"Replace “משפט” with “הרשעה” or “עונש”, conveying the condemnation or punishment in “damnation.”\",\"translation_quote\":\"“יביאו על עצמם משפט”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1175,
+    "content_evidence_truncated": false,
+    "content_sha256": "baf1b443897b228f8cf8286a62d48d6db412b730393fe1d4395f5c9a457e69cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1070,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7247,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9420
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

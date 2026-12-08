@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "686e45a2-a433-40ff-a067-5044956461c4",
+    "response_id": "chatcmpl-EsXgdA0iFV9kEW7hpxNyryDVvUJ4E",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6438,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5335,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7271
+    }
+  },
+  "received_at": "2026-12-08T08:41:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, opening quotation (Genesis 18:19)",
+        "severity": "major",
+        "source_quote": "“that the LORD may bring upon Abraham that which he hath spoken of him.”",
+        "suggested_fix": "«para que o SENHOR faça vir sobre Abraão aquilo que falou a respeito dele.»",
+        "translation_quote": "«para que o SENHOR faça vir sobre Abraão o que lhe prometeu.»"
+      },
+      {
+        "location": "Article, first section, item 3",
+        "severity": "major",
+        "source_quote": "“His son Isaac was probably a child of God from his earliest years.”",
+        "suggested_fix": "«Seu filho Isaque provavelmente foi filho de Deus desde os primeiros anos.»",
+        "translation_quote": "«Seu filho Isaque provavelmente foi filho de Deus desde os primeiros anos.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

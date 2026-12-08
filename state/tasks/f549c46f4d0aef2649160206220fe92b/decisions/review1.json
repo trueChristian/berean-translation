@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "happy homes",
+      "suggested_fix": "בתים מלאי שמחה",
+      "translation_quote": "בתים שמחים"
+    },
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "gracious friends",
+      "suggested_fix": "חברים טובי לב",
+      "translation_quote": "חברים נדיבים"
+    },
+    {
+      "location": "HTML, paragraph 14",
+      "severity": "minor",
+      "source_quote": "instead of haunting the temple of our sacrilegious self-worship",
+      "suggested_fix": "במקום לפקוד את מקדש עבודת העצמי מחללת הקודש שלנו",
+      "translation_quote": "במקום לרדוף את מקדש עבודת העצמי המחוללת שלנו"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

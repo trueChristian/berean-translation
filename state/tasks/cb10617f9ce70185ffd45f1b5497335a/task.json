@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8155
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1100,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 663,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8481,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7378,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9581
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Genesis 48:16 quotation",
+      "severity": "major",
+      "source_quote": "“The Angel which redeemed me from all evil, bless the lads; and let my name be named on them, and the name of my fathers Abraham and Isaac; and let them grow into a multitude in the midst of the earth”",
+      "suggested_fix": "Terjemahkan bagian ini sebagai: “Malaikat yang telah melepaskan aku dari segala bahaya, kiranya memberkati anak-anak ini; biarlah namaku disebut atas mereka, juga nama nenek moyangku Abraham dan Ishak; dan biarlah mereka bertambah banyak di tengah-tengah bumi.”",
+      "translation_quote": "“Malaikat yang telah melepaskan aku dari segala bahaya, kiranya memberkati orang-orang muda ini, sehingga namaku serta nama nenek moyangku Abraham dan Ishak termasyhur oleh karena mereka dan bertambah banyak jumlahnya seperti ikan di bumi”"
+    },
+    {
+      "location": "2 Korintus 12:10 quotation",
+      "severity": "major",
+      "source_quote": "“Therefore I take pleasure in infirmities, in reproaches, in necessities, in persecutions, in distresses for Christ’s sake”",
+      "suggested_fix": "Hapus “Sebab itu terlebih suka aku bermegah atas kelemahanku, supaya kuasa Kristus turun menaungi aku.” Bagian itu tidak terdapat dalam kutipan sumber; lanjutkan dengan terjemahan “Karena itu aku senang dan rela di dalam kelemahan, di dalam siksaan, di dalam kesukaran, di dalam penganiayaan dan kesesakan oleh karena Kristus.”",
+      "translation_quote": "“Sebab itu terlebih suka aku bermegah atas kelemahanku, supaya kuasa Kristus turun menaungi aku. Karena itu aku senang dan rela di dalam kelemahan, di dalam siksaan, di dalam kesukaran, di dalam penganiayaan dan kesesakan oleh karena Kristus”"
+    }
+  ],
   "id": "cb10617f9ce70185ffd45f1b5497335a",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ind",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/59c1f4157b82d6ed9734eb438cae5b0f263e9c82bf1543bc104ff57c05de9b9c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090033,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-luna"

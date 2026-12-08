@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5cb5ccbc-fba9-4f5f-8aa1-ab8748652bd7",
+    "response_id": "chatcmpl-EsY90vGJ6pwablwMojRAUdnJjWMnN",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9950
+      },
+      "total_tokens": 10801
+    }
+  },
+  "received_at": "2026-12-08T08:40:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lesson Texts, Psalm 42:3-6",
+        "severity": "major",
+        "source_quote": "“I had gone with the multitude, I went with them to the house of God”",
+        "suggested_fix": "Replace “eu costumava ir com a multidão; eu a conduzia à casa de Deus” with “eu ia com a multidão; ia com ela à casa de Deus” to preserve that the speaker went with the group rather than led it.",
+        "translation_quote": "“eu costumava ir com a multidão; eu a conduzia à casa de Deus”"
+      },
+      {
+        "location": "Metadata, title",
+        "severity": "minor",
+        "source_quote": "The Christian and His Emotion",
+        "suggested_fix": "For closer title fidelity, use “O cristão e sua emoção”.",
+        "translation_quote": "O cristão e suas emoções"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

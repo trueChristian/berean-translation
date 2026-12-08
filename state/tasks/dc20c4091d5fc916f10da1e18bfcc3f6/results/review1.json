@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a4b695f-5e30-4296-8b1f-2c3c1068e6ac",
+    "response_id": "chatcmpl-EsXgdcZLDBRrsZjWN75niqqqpgFES",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10080
+    }
+  },
+  "received_at": "2026-12-08T08:40:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo che cita Romani 12:19, interpretazione finale del versetto",
+        "severity": "major",
+        "source_quote": "“Your repayment isn’t enough. My vengeance is what they deserve; I will repay.”",
+        "suggested_fix": "Sostituire «La tua punizione non basta» con «La tua retribuzione non basta» per mantenere il senso di “repayment” nel contesto del versetto.",
+        "translation_quote": "«La tua punizione non basta. Meritano la mia vendetta; sarò io a ripagarli»."
+      },
+      {
+        "location": "Paragrafo sulla telefonata dell’amico",
+        "severity": "minor",
+        "source_quote": "“He prayed against unforgiveness and depression”",
+        "suggested_fix": "Rendere «unforgiveness» con «mancanza di perdono» o «rifiuto di perdonare», ad esempio: «Pregò contro la mancanza di perdono e la depressione».",
+        "translation_quote": "«Pregò contro il rancore e la depressione»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

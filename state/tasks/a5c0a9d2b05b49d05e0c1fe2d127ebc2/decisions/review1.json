@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“we are mothers … with specifically assigned tasks to fulfill”",
+      "suggested_fix": "“ঈশ্বরের পরিকল্পনায় আমরা মা ... নির্দিষ্টভাবে অর্পিত কাজগুলো পালন করার জন্য”",
+      "translation_quote": "“আমরা মা ... আমাদের নির্দিষ্ট দায়িত্বগুলো পালন করার জন্য নিযুক্ত”"
+    },
+    {
+      "location": "পরনিন্দা-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“Nor does it honor God by true, Christlike forgiveness which seeks Him first”",
+      "suggested_fix": "“প্রথমে তাঁর অন্বেষণ করে প্রকৃত খ্রিষ্টসুলভ ক্ষমা করাও ঈশ্বরকে সম্মানিত করে না—”",
+      "translation_quote": "“অন্যদের পাপ প্রয়োজনের অতিরিক্ত লোকের কাছে প্রকাশ না করে, প্রথমে তাঁর অন্বেষণ করে প্রকৃত খ্রিষ্টসুলভ ক্ষমা করার মাধ্যমে ঈশ্বরের সম্মান হয়।”"
+    },
+    {
+      "location": "নারীবাদের ফাঁদ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“making our life about helping him”",
+      "suggested_fix": "“তাঁকে সাহায্য করাকেই জীবনের উদ্দেশ্য করি”",
+      "translation_quote": "“তাঁকে সাহায্য করাকেই জীবনের উদ্দেশ্য করি।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

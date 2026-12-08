@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 3",
+      "severity": "major",
+      "source_quote": "“We have also printed over 50,000 MP3 messages on over 2,600 discs.”",
+      "suggested_fix": "Replace “تیار کیے ہیں” with “چھاپے ہیں” so the sentence says the MP3 messages were printed onto the discs.",
+      "translation_quote": "“ہم نے 2,600 سے زیادہ ڈسکس پر 50,000 سے زائد ایم پی 3 پیغامات بھی تیار کیے ہیں۔”"
+    },
+    {
+      "location": "Article paragraph 4",
+      "severity": "major",
+      "source_quote": "“A few dedicated men and women here in the office did not accomplish this alone.”",
+      "suggested_fix": "Translate “dedicated” into Urdu, for example: “یہ کام یہاں دفتر میں چند مخلص مردوں اور عورتوں نے اکیلے انجام نہیں دیا۔”",
+      "translation_quote": "“یہ کام یہاں دفتر میں چند dedicated مردوں اور عورتوں نے اکیلے انجام نہیں دیا۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

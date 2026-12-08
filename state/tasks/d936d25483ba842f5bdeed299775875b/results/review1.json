@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8175f2a3-aabe-41a5-975b-89bc17cc4911",
+    "response_id": "chatcmpl-EsXh22KHpznUU7ulUXFOloF5pkbi8",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7069
+    }
+  },
+  "received_at": "2026-12-08T08:40:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang otonomi dan ketuhanan Kristus",
+        "severity": "major",
+        "source_quote": "“The enemy wants me to claim autonomy, independence from the lordship of Christ”",
+        "suggested_fix": "Musuh ingin agar saya mengklaim otonomi, kebebasan dari otoritas Kristus sebagai Tuhan, “kebebasan” untuk menjalani hidup menurut apa yang saya anggap terbaik bagi diri saya.",
+        "translation_quote": "“Musuh ingin agar saya mengklaim otonomi, kebebasan dari ketuhanan Kristus”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Heading «Don’t Be Easily Offended» and paragraphs under it (including the paragraphs beginning «ہم کئی طریقوں» and «ہم مسیح میں جتنے» )",
+      "severity": "major",
+      "source_quote": "“Don’t Be Easily Offended”; “When we are offended, we do things that damage friendships”; “The more secure in Christ and selfless we are, the less likely we will be offended.”",
+      "suggested_fix": "اس عنوان اور متعلقہ نثری مقامات میں «رنجیدہ ہونا» کی جگہ سیاق کے مطابق «برا ماننا» یا «دل میں رنجش رکھنا» استعمال کریں؛ مثلاً عنوان «آسانی سے برا نہ مانیں» اور جملہ «جب ہم برا مانتے ہیں تو ایسے کام کرتے ہیں جو دوستیوں کو نقصان پہنچاتے ہیں۔»",
+      "translation_quote": "«آسانی سے رنجیدہ نہ ہوں»؛ «جب ہم رنجیدہ ہوتے ہیں تو ایسے کام کرتے ہیں جو دوستیوں کو نقصان پہنچاتے ہیں»؛ «اتنا ہی کم امکان ہوگا کہ ہم رنجیدہ ہوں»"
+    },
+    {
+      "location": "دوستوں کو ملامت کرنے سے متعلق پیراگراف، حوالہ امثال 27:6",
+      "severity": "major",
+      "source_quote": "“Faithful are the wounds of a friend” (Proverbs 27:6).",
+      "suggested_fix": "«دوست کی لگائی ہوئی چوٹیں وفاداری کی علامت ہیں» (امثال 27:6)",
+      "translation_quote": "«دوست کے زخم وفاداری کے زخم ہیں» (امثال 27:6)"
+    },
+    {
+      "location": "«حساس مزاج بنیں» کے تحت، چڑچڑے شخص کے بارے میں پیراگراف",
+      "severity": "minor",
+      "source_quote": "“Many times, people are like this because they are insecure, because they have had difficult circumstances”",
+      "suggested_fix": "«اکثر لوگ ایسے اس لیے ہوتے ہیں کہ وہ عدم تحفظ کا شکار ہوتے ہیں یا ان کے حالات مشکل رہے ہوتے ہیں»",
+      "translation_quote": "«اکثر لوگ ایسے اس لیے ہوتے ہیں کہ وہ عدم تحفظ کا شکار ہوتے ہیں، انہوں نے مشکل حالات دیکھے ہوتے ہیں»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

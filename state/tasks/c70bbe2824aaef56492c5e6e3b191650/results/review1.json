@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e191573c-6ecc-48a8-bb75-bf76dc557d49",
+    "response_id": "chatcmpl-EsXh2SPxo8fhbp4arLZ9laz6n9AAd",
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6430
+    }
+  },
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "“my vital breath, my native air.”",
+        "suggested_fix": "Replace “udara yang alami bagi saya” with “udara yang menjadi lingkungan alami saya” to convey the idiom of air native to the speaker.",
+        "translation_quote": "“napas hidup saya, udara yang alami bagi saya.”"
+      },
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "“of submission, as a subject”",
+        "suggested_fix": "Replace “sebagai seorang hamba” with “sebagai seorang rakyat” or another wording that conveys a subject under a ruler, rather than a servant.",
+        "translation_quote": "“bahasa ketundukan sebagai seorang hamba”"
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“will reward me openly.”",
+        "suggested_fix": "Use “akan memberi upah kepadaku secara terbuka” to preserve the source’s first-person reference and the meaning of reward.",
+        "translation_quote": "“akan membalasnya kepadamu secara terbuka.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

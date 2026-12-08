@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0406af68-607d-4832-97c5-0d0c126740b7",
+    "response_id": "chatcmpl-EsXgPD0p11jxH2nAYczJmrBvLgJSo",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9525,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8422,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10492
+    }
+  },
+  "received_at": "2026-12-08T08:41:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikelns avsnitt VI, stycket som börjar ”För det tredje kommer man att fråga”",
+        "severity": "major",
+        "source_quote": "“Shall one be a magistrate if one should be chosen as such?”",
+        "suggested_fix": "Ändra ”Ska man vara domare om man blir vald till en sådan tjänst?” till exempelvis ”Ska man inneha ett offentligt ämbete om man blir vald till det?”",
+        "translation_quote": "”Ska man vara domare om man blir vald till en sådan tjänst?”"
+      },
+      {
+        "location": "Artikelns avsnitt VI, sista stycket",
+        "severity": "major",
+        "source_quote": "“it is not appropriate for a Christian to serve as a magistrate” och “The government magistracy is according to the flesh”",
+        "suggested_fix": "Ändra ”tjänstgöra som domare” till exempelvis ”inneha ett offentligt ämbete” och ”Den världsliga domarmakten” till ”Det världsliga ämbetsväsendet” eller motsvarande. Källtexten handlar om magistrats-/myndighetsämbetet, inte enbart domartjänst.",
+        "translation_quote": "”det inte är lämpligt för en kristen att tjänstgöra som domare” och ”Den världsliga domarmakten hör till köttet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

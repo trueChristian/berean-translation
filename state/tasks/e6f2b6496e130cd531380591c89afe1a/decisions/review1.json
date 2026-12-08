@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "The Blessing Which Follows → Your children will be saved",
+      "severity": "major",
+      "source_quote": "“Only I remember his fervent cry: ‘O that Ishmael might live before thee!’”",
+      "suggested_fix": "Ändra till exempelvis: ”Jag minns bara Abrahams innerliga rop: ’O, att Ismael ändå fick leva inför dig!’”",
+      "translation_quote": "”Vad som blev av Ismael vet jag inte. Jag minns bara hans innerliga rop: ’O, att Ismael ändå fick leva inför dig!’”"
+    },
+    {
+      "location": "Scripture Examples Of It → Job",
+      "severity": "major",
+      "source_quote": "“Upon every one of his son’s birthdays Job offered sacrifice, according to the number of them all.”",
+      "suggested_fix": "Ändra till exempelvis: ”På var och en av sina söners födelsedagar offrade Job offer efter deras antal.”",
+      "translation_quote": "”På var och en av sina söners födelsedagar offrade Job ett offer för dem alla.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

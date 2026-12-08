@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd6905fa-244f-41f8-90ac-ab46358b3ce0",
+    "response_id": "chatcmpl-EsXhX5OXQafGjMj6iszb5VhZB73DV",
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7449
+    }
+  },
+  "received_at": "2026-12-08T08:40:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “ہمیں اپنے بچوں سے وقفہ کیوں چاہیے؟”",
+        "severity": "minor",
+        "source_quote": "“Or are we just ‘pro-life’?”",
+        "suggested_fix": "“یا ہم صرف اسقاطِ حمل کی مخالفت کے حامی ہیں؟”",
+        "translation_quote": "“یا ہم صرف ”زندگی کے حامی“ ہیں؟”"
+      },
+      {
+        "location": "Paragraph beginning “غیبت کا پھندا ہمارے دروازے پر ہے۔”",
+        "severity": "minor",
+        "source_quote": "“Sharing these kinds of things in all their ‘gory’ details”",
+        "suggested_fix": "“ایسی باتیں ان کی تمام دل دہلا دینے والی تفصیلات کے ساتھ”",
+        "translation_quote": "“ایسی باتیں ان کی تمام ”خونیں“ تفصیلات کے ساتھ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

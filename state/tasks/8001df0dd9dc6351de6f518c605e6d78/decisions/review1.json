@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Purity is being free from moral fault or guilt, marked by chastity, which is personal integrity.",
+      "suggested_fix": "“पवित्रता का अर्थ नैतिक दोष या अपराधबोध से मुक्त होना है; यह शील से चिह्नित होती है, जो व्यक्तिगत अखंडता है।”",
+      "translation_quote": "पवित्रता का अर्थ है नैतिक दोष या अपराधबोध से मुक्त होना; यह शुद्धता से चिह्नित होती है, जो व्यक्तिगत ईमानदारी है।"
+    },
+    {
+      "location": "याकूब 1:15 वाले अनुच्छेद का आरंभ",
+      "severity": "major",
+      "source_quote": "We are enticed, drawn away, pulled like a magnet off-center",
+      "suggested_fix": "“हम लुभाए जाते हैं, खींचकर दूर ले जाए जाते हैं—मानो चुंबक हमें केंद्र से हटा रहा हो।”",
+      "translation_quote": "हम लुभाए जाते हैं, खिंचकर दूर चले जाते हैं, जैसे कोई चुंबक हमें केंद्र से खींच लेता है"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

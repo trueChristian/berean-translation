@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading «…Autoconsciência»\",\"severity\":\"minor\",\"source_quote\":\"…Self-Consciousness\",\"suggested_fix\":\"Use «…Preocupação com a opinião alheia» or another heading that conveys self-consciousness as fear of others’ judgment, rather than self-awareness.\",\"translation_quote\":\"…Autoconsciência\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "15fb0b4f8f3d968e8fc632191a7f45ce53cb9831b225df0063329e269baabfd8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9751
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

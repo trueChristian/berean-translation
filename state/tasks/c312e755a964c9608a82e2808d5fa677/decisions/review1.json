@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पाँचवाँ अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“Ooooh, a kitten!” Abbie breathed.",
+      "suggested_fix": "“ओह, बिल्ली का बच्चा!” एबी ने विस्मय से कहा।",
+      "translation_quote": "“ओहो, बिल्ली का बच्चा!” एबी ने साँस रोककर कहा।"
+    },
+    {
+      "location": "सातवाँ अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "Abbie shouldered his hand away as if she didn’t hear.",
+      "suggested_fix": "एबी ने मानो उसकी बात न सुनते हुए अपने कंधे से उसका हाथ परे कर दिया।",
+      "translation_quote": "एबी ने उसका हाथ झटक दिया, मानो उसने उसकी बात सुनी ही न हो।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“as a Liberator—and indeed, He is!”\",\"suggested_fix\":\"Translate the conjunction in the existing phrase: “as ’n Bevryder—en inderdaad, Hy is!”\",\"translation_quote\":\"“as ’n Bevryder—and inderdaad, Hy is!”\"},{\"location\":\"HTML paragraph 10\",\"severity\":\"major\",\"source_quote\":\"“He goes even further, insisting that self must die—and die by crucifixion.”\",\"suggested_fix\":\"Preserve the assertion that the self must die by crucifixion, for example: “Hy gaan selfs verder en dring daarop aan dat die self moet sterf—anders, deur kruisiging.” Better: “Hy gaan selfs verder en dring daarop aan dat die self moet sterf—en wel deur kruisiging.”\",\"translation_quote\":\"“Hy gaan selfs verder en dring daarop aan dat die self moet sterf—anders as deur kruisiging sal dit nie gebeur nie.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 951,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8197a012960ae1ca72b3835d7314be3b94f79f07340706f4e2935a5e8ed328d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4128
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

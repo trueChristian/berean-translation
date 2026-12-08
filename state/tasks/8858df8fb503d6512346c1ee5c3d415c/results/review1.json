@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a3d1b90-94d5-4ee7-a9ed-fb506dad3da8",
+    "response_id": "chatcmpl-EsXgnl3LwG1tdfA7t10AXgbD94xhG",
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2952
+    }
+  },
+  "received_at": "2026-12-08T08:40:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "“the guidance of the temper, the formation of the character.”",
+        "suggested_fix": "«την καθοδήγηση της ιδιοσυγκρασίας, τη διαμόρφωση του χαρακτήρα»",
+        "translation_quote": "«την καθοδήγηση του χαρακτήρα και τη διαμόρφωση της προσωπικότητας»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"의학적 치료, 레카네맙 설명\",\"severity\":\"major\",\"source_quote\":\"“This medication is very expensive ($26,500 per year)”\",\"suggested_fix\":\"“이 약은 매우 비싸며(연간 26,500달러), 뇌졸중 증가와 관련이 있다.”\",\"translation_quote\":\"“이 약은 매우 비싸며, 뇌졸중 증가와 관련이 있다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "530da9f835598cd8a4c927adc02dc01ef7a45eef49e7d35f039befe843a71441",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 546,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9776,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8673,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10322
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

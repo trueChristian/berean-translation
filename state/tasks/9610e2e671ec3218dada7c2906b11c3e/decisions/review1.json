@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “El pecado moral es tan vergonzoso…”",
+      "severity": "major",
+      "source_quote": "“Hiding results is a double life and leads to more bondage and broken relationships.”",
+      "suggested_fix": "Replace the sentence with: “Ocultarse lleva a una doble vida y conduce a más esclavitud y a relaciones rotas.”",
+      "translation_quote": "“Ocultar las consecuencias lleva una doble vida y conduce a más esclavitud y relaciones rotas.”"
+    },
+    {
+      "location": "Paragraph beginning “Sé transparente.”",
+      "severity": "minor",
+      "source_quote": "“Those hidden things can be sent before to judgment”",
+      "suggested_fix": "Replace “pueden ser llevados ante el juicio de antemano” with “pueden ser presentados ante el juicio” to avoid adding the sense of “beforehand.”",
+      "translation_quote": "“Esos asuntos ocultos pueden ser llevados ante el juicio de antemano”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

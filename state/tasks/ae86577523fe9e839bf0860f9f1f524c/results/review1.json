@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5a22d28-73b0-4f48-aaa3-b2adeb20e3d4",
+    "response_id": "chatcmpl-EsYGRocxKCPZDbw3IdiHQ0PHMMWwT",
+    "usage": {
+      "completion_tokens": 1085,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9062
+    }
+  },
+  "received_at": "2026-12-08T08:40:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "Everyone was now ordered to worship Jesus as their God or face prosecution by the emperor.",
+        "suggested_fix": "اب ہر شخص کو حکم دیا گیا کہ وہ یسوع کو اپنا خدا مان کر اس کی عبادت کرے، ورنہ شہنشاہ کی طرف سے قانونی کارروائی کا سامنا کرے۔",
+        "translation_quote": "اب ہر شخص کو حکم دیا گیا کہ وہ یسوع کو اپنا خدا مان کر اس کی عبادت کرے، ورنہ شہنشاہ کی طرف سے مقدمے کا سامنا کرے۔"
+      },
+      {
+        "location": "پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "the Preacher of the Gospel was brought from hiding in a cave and placed in the king’s palace.",
+        "suggested_fix": "انجیل کا منادی غار میں چھپے ہوئے مقام سے نکال کر بادشاہ کے محل میں پہنچا دیا گیا۔",
+        "translation_quote": "انجیل کا منادی ایک غار میں چھپنے کی جگہ سے نکال کر بادشاہ کے محل میں پہنچا دیا گیا۔"
+      },
+      {
+        "location": "دوسرا پیراگراف",
+        "severity": "major",
+        "source_quote": "forced to recant of their deceptive and erroneous opinions",
+        "suggested_fix": "اسے اپنے گمراہ کن اور غلط نظریات سے دستبردار ہونے پر مجبور کیا جاتا",
+        "translation_quote": "اسے اپنے فریب خوردہ اور غلط نظریات سے توبہ کرنے پر مجبور کیا جاتا"
+      },
+      {
+        "location": "آٹھویں پیراگراف",
+        "severity": "major",
+        "source_quote": "the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen.",
+        "suggested_fix": "کیونکہ غیر نیاجنما شخص، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ہلاکت کا مستحق ہے۔",
+        "translation_quote": "کیونکہ ایک غیر نجات یافتہ روح کو اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کرنا اسے بھی غیر اقوام کے لوگوں کی طرح ہلاکت کا مستحق بنا دیتا ہے۔"
+      },
+      {
+        "location": "انیسویں پیراگراف",
+        "severity": "major",
+        "source_quote": "It was this loving pastor’s concern for his flock",
+        "suggested_fix": "اپنے گلے کے لوگوں کے لیے اس شفیق پادری کی فکر ہی",
+        "translation_quote": "اپنے گلے کے لیے اس شفیق پادری کی فکر ہی"
+      },
+      {
+        "location": "اکیسواں پیراگراف",
+        "severity": "major",
+        "source_quote": "After 11 weeks in prison his trial was moved to Rottenburg to try to avoid a revolt by the people",
+        "suggested_fix": "گیارہ ہفتے جیل میں رہنے کے بعد لوگوں کی بغاوت سے بچنے کی کوشش میں اس کا مقدمہ روٹنبورگ منتقل کر دیا گیا",
+        "translation_quote": "گیارہ ہفتے جیل میں رہنے کے بعد اس کے مقدمے کو روٹنبورگ منتقل کر دیا گیا تاکہ لوگوں کی بغاوت سے بچا جا سکے"
+      },
+      {
+        "location": "اکیسواں پیراگراف",
+        "severity": "major",
+        "source_quote": "on the march to the execution site he should have a piece of his tongue cut out and five times have pieces of his flesh torn out with glowing hot tongs.",
+        "suggested_fix": "پھانسی کی جگہ تک لے جاتے ہوئے اس کی زبان کا ایک ٹکڑا کاٹا جانا تھا اور دہکتے ہوئے چمٹے سے اس کے گوشت کے ٹکڑے پانچ بار نوچے جانے تھے۔",
+        "translation_quote": "پھانسی کی جگہ تک لے جاتے ہوئے اس کی زبان کا ایک ٹکڑا کاٹ دینا تھا اور سرخ انگاروں کی طرح دہکتے چمٹے سے اس کے گوشت کے ٹکڑے پانچ بار نوچنے تھے۔"
+      },
+      {
+        "location": "بائیسویں پیراگراف",
+        "severity": "major",
+        "source_quote": "As the sentence was read his wife comforted him in the sight of all the people with great joy. They understood that this was not an end, but a beginning!",
+        "suggested_fix": "جب سزا سنائی گئی تو اس کی بیوی نے سب لوگوں کے سامنے بڑی خوشی سے اسے تسلی دی۔ وہ سمجھتے تھے کہ یہ اختتام نہیں، بلکہ ایک آغاز ہے!",
+        "translation_quote": "جب سزا سنائی گئی تو اس کی بیوی نے سب لوگوں کے سامنے بڑی خوشی سے اسے تسلی دی۔ وہ سمجھ گئے تھے کہ یہ اختتام نہیں، بلکہ ایک آغاز ہے!"
+      },
+      {
+        "location": "آخری پیراگراف",
+        "severity": "major",
+        "source_quote": "Zwingli himself said that he disagreed with them not on the important issues of salvation, but rather on lesser doctrinal issues.",
+        "suggested_fix": "خود زونگلی نے کہا تھا کہ نجات کے اہم معاملات میں نہیں، بلکہ نسبتاً کم اہم عقائدی امور میں اس کا ان سے اختلاف تھا۔",
+        "translation_quote": "خود زونگلی نے کہا تھا کہ نجات کے اہم معاملات میں نہیں، بلکہ نسبتاً کم اہم عقائدی امور میں ان سے اس کا اختلاف تھا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

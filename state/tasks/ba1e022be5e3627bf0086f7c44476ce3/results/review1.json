@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf3a7f7e-3f34-4e9d-b8ae-1f8e156493ec",
+    "response_id": "chatcmpl-EsXgDlFW1M47PYKbHLdWypnuVy3o9",
+    "usage": {
+      "completion_tokens": 1009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11572
+    }
+  },
+  "received_at": "2026-12-08T08:40:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lesson Focus, paragraph 2",
+        "severity": "major",
+        "source_quote": "“emotions are not retained when a person is converted”",
+        "suggested_fix": "Заменить «после обращения человека его эмоции не исчезают» на «после обращения человека его эмоции не сохраняются»; это сохраняет смысл исходного утверждения.",
+        "translation_quote": "«после обращения человека его эмоции не исчезают»"
+      },
+      {
+        "location": "Lesson Texts, “WHY ART THOU CAST DOWN?”, Psalm reference",
+        "severity": "major",
+        "source_quote": "“Psalm 42:3-6”",
+        "suggested_fix": "Указать «Псалом 42:3–6», сохранив номера главы и стихов из оригинала.",
+        "translation_quote": "«Псалом 41:4–6»"
+      },
+      {
+        "location": "Applying the Lesson, heading “AVOIDING THE SNARE OF FOOLISHNESS” and its two paragraphs",
+        "severity": "major",
+        "source_quote": "“AVOIDING THE SNARE OF FOOLISHNESS”; “foolishness is a counterfeit of true joy”",
+        "suggested_fix": "Заменить в заголовке и этих абзацах «легкомыслие» на «глупость» (согласуя окончания), чтобы сохранить нравственный смысл слова “foolishness” и его связь с греховными речью и поступками.",
+        "translation_quote": "«КАК ИЗБЕЖАТЬ ЛОВУШКИ ЛЕГКОМЫСЛИЯ»; «легкомыслие — подделка истинной радости»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 82
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Definition list, third bullet\",\"severity\":\"minor\",\"source_quote\":\"“3 John 10. Jer 31”\",\"suggested_fix\":\"“3. Johannes 10. Jeremia 31”\",\"translation_quote\":\"“3. Johannes 10. Jer 31”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 271,
+    "content_evidence_truncated": false,
+    "content_sha256": "8972b3526adff8caf7495dfd46c4b45efc64c0c44fe89de408e8342708469882",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9539
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

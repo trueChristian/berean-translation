@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Chronicle quotation, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"yes, they were so pressed in their hearts\",\"suggested_fix\":\"ναι, ένιωθαν τόσο μεγάλη πίεση μέσα τους\",\"translation_quote\":\"ναι, οι καρδιές τους πιέζονταν τόσο πολύ\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 382,
+    "content_evidence_truncated": false,
+    "content_sha256": "d1a1dd23e4a4fb4539eec0be0d42162bc3f84293ef271f5272719b1e9ee03cfd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9024,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7921,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9938
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7425d25a-7418-47f0-a20c-e24de0e5f011",
+    "response_id": "chatcmpl-EsXhKyNQ4H3Jlft1uefTOlL9McBgx",
+    "usage": {
+      "completion_tokens": 1033,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9458,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8355,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10491
+    }
+  },
+  "received_at": "2026-12-08T08:40:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "IV, paragraph beginning ״מכאן עלינו ללמוד״",
+        "severity": "minor",
+        "source_quote": "“church services, meetings and church attendance”",
+        "suggested_fix": "Replace ״להשתתפות בתפילות בכנסייה״ with ״להשתתפות בשירותי הכנסייה״ or another phrase that conveys church attendance, not only participation in prayers.",
+        "translation_quote": "״לטקסי הכנסייה, לאספות ולהשתתפות בתפילות בכנסייה״"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "“The Schleitheim Confession”",
+        "suggested_fix": "Consider ״הצהרת האמונה של שלייטהיים״ to make clear that “Confession” refers to a statement of faith, rather than confession of sins.",
+        "translation_quote": "״הווידוי של שלייטהיים״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

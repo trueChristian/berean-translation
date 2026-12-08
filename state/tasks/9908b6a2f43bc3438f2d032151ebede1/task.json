@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 1890
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 681,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 481,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2244,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2241
+        },
+        "total_tokens": 2925
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "the communication of godly principles",
+      "suggested_fix": "Replace “ঈশ্বরভীরু নীতিমালা” with “ঈশ্বরীয় নীতি” to convey principles that are godly, rather than principles that fear God.",
+      "translation_quote": "ঈশ্বরভীরু নীতিমালা জানানো"
+    },
+    {
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "This unconscious education is of more constant and powerful effect",
+      "suggested_fix": "Replace “আরও নিয়মিত ও শক্তিশালী প্রভাব” with “আরও স্থায়ী ও শক্তিশালী প্রভাব” to convey the ongoing, lasting effect.",
+      "translation_quote": "এই অচেতন শিক্ষা আরও নিয়মিত ও শক্তিশালী প্রভাব ফেলে"
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:30+00:00",
   "id": "9908b6a2f43bc3438f2d032151ebede1",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ben",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/079b1bbffb5a6a2930f15d3881bbed720b0bd9dd04b338910b9c281a3e68a664.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086163,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bccb87948c2984c0a27256ac775592d49807e083c3971d8a65987c2fc4b55c97",
   "translation_model_actual": "gpt-6-luna"

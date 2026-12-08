@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML: parágrafo iniciado por “Cozinhar, é claro...”\",\"severity\":\"minor\",\"source_quote\":\"Cooking, of course, really comes down to a question of remembering to set timers and take things off the stove or out of the oven at the appropriate time.\",\"suggested_fix\":\"<p>Cozinhar, é claro, acaba sendo uma questão de lembrar de programar os temporizadores e tirar as coisas do fogão ou do forno na hora certa.</p>\",\"translation_quote\":\"<p> cozinhar, é claro, acaba sendo uma questão de lembrar de programar os temporizadores e tirar as coisas do fogão ou do forno na hora certa.</p>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 667,
+    "content_evidence_truncated": false,
+    "content_sha256": "65b30e194aa7a84e24ffab0f50da1727df88f754f5a7a55dc13f0ff6130ef86b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 414,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9828
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

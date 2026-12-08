@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, parenthetical about the Magic 8 Ball",
+      "severity": "minor",
+      "source_quote": "“that was popular when I was in middle school”",
+      "suggested_fix": "Change “toe ek op hoërskool was” to wording that preserves the earlier school stage, such as “toe ek op laerskool was.”",
+      "translation_quote": "“wat gewild was toe ek op hoërskool was”"
+    },
+    {
+      "location": "Alt text for the second image",
+      "severity": "minor",
+      "source_quote": "“An open Bible with red-letter text”",
+      "suggested_fix": "Change “rooi teks” to “rooi letters” to convey the red-letter text in the source.",
+      "translation_quote": "“’n Oop Bybel met rooi teks”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “Encontre o equilíbrio entre encorajamento e repreensão,” quoted Proverbs 27:6",
+      "severity": "major",
+      "source_quote": "“Faithful are the wounds of a friend”",
+      "suggested_fix": "“Leais são as feridas de uma amiga” (or another wording that preserves the specific meaning “friend”).",
+      "translation_quote": "“Leais são as feridas feitas por quem ama”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

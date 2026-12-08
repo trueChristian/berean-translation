@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa2404d9-fe7b-4c15-8460-b6d7f68745f5",
+    "response_id": "chatcmpl-EsYBrAFDJxO1Ezj7wmGNjzPpaaAdx",
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 531,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2394,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1291,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3231
+    }
+  },
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph",
+        "severity": "major",
+        "source_quote": "“everything; without Whom He could do nothing.”",
+        "suggested_fix": "Ändra till: ”allt; utan honom kunde han inte göra någonting.” Då syftar ”honom” på Fadern, liksom ”Whom” i källtexten.",
+        "translation_quote": "”allt; utan vilken han inte kunde göra någonting.”"
+      },
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "“picked up a bucket of paint and threw it on the freshly painted picture”",
+        "suggested_fix": "Ändra till: ”tog upp en färghink och kastade den på den nymålade bilden.”",
+        "translation_quote": "”tog han upp en färghink och kastade färgen över den nymålade bilden.”"
+      },
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "“Yes, sir, I spoiled your picture—but I saved your life!”",
+        "suggested_fix": "Överväg en naturligare svensk tilltalad form, till exempel: ”Ja, jag förstörde er bild – men jag räddade ert liv!”",
+        "translation_quote": "”Ja, herrn, jag förstörde er bild – men jag räddade ert liv!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

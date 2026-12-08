@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2266c99-27dc-4b93-ab27-02cc9b10e008",
+    "response_id": "chatcmpl-EsYBIyFMHAHewYbdS59g1HtllFAel",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9157
+    }
+  },
+  "received_at": "2026-12-08T08:40:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 4, quotation of Psalm 16:10",
+        "severity": "major",
+        "source_quote": "“For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.”",
+        "suggested_fix": "«For du vil ikke overgi min sjel til dødsriket; du vil ikke la din Hellige se forgjengelsen.»",
+        "translation_quote": "«For du overgir ikke min sjel til dødsriket, du lar ikke din trofaste tjener se graven.»"
+      },
+      {
+        "location": "Article paragraph 5, quotation of Romans 13:2",
+        "severity": "major",
+        "source_quote": "“they that resist shall receive to themselves damnation”",
+        "suggested_fix": "«de som gjør det, skal føre fordømmelse over seg selv»",
+        "translation_quote": "«de som gjør det, skal få sin dom»"
+      },
+      {
+        "location": "Article paragraph 5, quotation of Acts 5:29",
+        "severity": "minor",
+        "source_quote": "“obey God rather than men”",
+        "suggested_fix": "«adlyde Gud mer enn mennesker»",
+        "translation_quote": "«lydig Gud mer enn mennesker»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

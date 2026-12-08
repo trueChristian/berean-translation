@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "major",
+      "source_quote": "The Reformation, now a little over 10 years since Luther nailed his 95 theses on the Wittenberg door, had quickly become a state church of their own.",
+      "suggested_fix": "De Reformatie was inmiddels iets meer dan tien jaar verder sinds Luther zijn 95 stellingen op de deur in Wittenberg had gespijkerd, en was al snel zelf een staatskerk geworden.",
+      "translation_quote": "De Reformatie, die iets meer dan tien jaar geleden begon toen Luther zijn 95 stellingen op de deur in Wittenberg spijkerde, was al snel zelf een staatskerk geworden."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

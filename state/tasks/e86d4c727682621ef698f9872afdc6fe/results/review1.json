@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1299b3b-6279-433d-a5cc-bc5c6f90faca",
+    "response_id": "chatcmpl-EsXh3gx6MNcSLdlvxddBTd8wMgyrr",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10170
+    }
+  },
+  "received_at": "2026-12-08T08:40:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section IV, paragraph beginning « Nous devons en conclure… »",
+        "severity": "major",
+        "source_quote": "“they are the cause of our being hated before our Christ Jesus”",
+        "suggested_fix": "Remplacer « elles sont la cause de la haine que nous voue notre Christ Jésus » par « elles sont la cause de la haine dont nous sommes l’objet devant notre Christ Jésus » afin de ne pas attribuer au Christ la haine envers les croyants.",
+        "translation_quote": "« elles sont la cause de la haine que nous voue notre Christ Jésus »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

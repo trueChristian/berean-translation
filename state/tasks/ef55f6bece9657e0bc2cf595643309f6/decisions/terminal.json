@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "Let God liberate self, and let Him teach you how to live...",
+      "suggested_fix": "Αφήστε τον Θεό να σας ελευθερώσει από τον εγωκεντρισμό και να σας διδάξει πώς να ζείτε...",
+      "translation_quote": "Αφήστε τον Θεό να ελευθερώσει τον εαυτό σας και αφήστε Τον να σας διδάξει πώς να ζείτε..."
+    },
+    {
+      "location": "Paragraph beginning “With hope we discover the infinite”",
+      "severity": "minor",
+      "source_quote": "Freed, God calls us to journey from our prison...",
+      "suggested_fix": "Αφού μας ελευθερώσει, ο Θεός μάς καλεί να ταξιδέψουμε από τη φυλακή μας...",
+      "translation_quote": "Ελεύθερους, ο Θεός μάς καλεί να ταξιδέψουμε από τη φυλακή μας..."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

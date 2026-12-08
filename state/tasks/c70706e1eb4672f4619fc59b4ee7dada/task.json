@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5629
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1061,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 832,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5983,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4880,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7044
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "第5段，彼得前书3:3-4引文",
+      "severity": "major",
+      "source_quote": "“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel; 4 But let it be the hidden man of the heart...”",
+      "suggested_fix": "将引文开头改为：“你们的妆饰，不要重在外面的妆饰，如编头发、戴金饰、穿衣服；4 只要重在里面存着长久不坏的温柔、安静的心……”",
+      "translation_quote": "“不要以外面的装饰为妆饰，只在乎编头发、戴金饰、穿美衣；4 只要以里面存着长久不坏的温柔、安静的心为妆饰……”"
+    }
+  ],
   "id": "c70706e1eb4672f4619fc59b4ee7dada",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "cmn",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5fd4d37d696491f0bcb228491e0095a2f9dc930b70ae6bc0043821efa603ef8c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088553,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 12172
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1072,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 924,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12526,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 12523
+        },
+        "total_tokens": 13598
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Applying the Lesson, paragraph beginning “Μέσω του Ευαγγελίου…”",
+      "severity": "minor",
+      "source_quote": "“then all of life will have been worth it.”",
+      "suggested_fix": "Replace «τότε όλη η ζωή θα έχει αξίζει τον κόπο» with «τότε όλη η ζωή θα έχει αξία» or «τότε όλη η ζωή θα άξιζε τον κόπο».",
+      "translation_quote": "«τότε όλη η ζωή θα έχει αξίζει τον κόπο»"
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:34+00:00",
   "id": "a3a4f41ded25882466cadd0917636256",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ell",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0f7ef7a02639114f0892f8a5709bfc4c5487395ab99ead7558ab42913bd2ee29.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090874,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

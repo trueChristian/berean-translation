@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62dbd8d4-74ff-4a3e-978f-ee31cd210e91",
+    "response_id": "chatcmpl-EsYAOG1d2fgNScg67hsf2eFXoWylX",
+    "usage": {
+      "completion_tokens": 446,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 350,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1934,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 831,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2380
+    }
+  },
+  "received_at": "2026-12-08T08:40:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, lines 3–4",
+        "severity": "minor",
+        "source_quote": "Help me in each sentence your honour to seek.",
+        "suggested_fix": "Tolong aku memuliakan-Mu dalam setiap kalimat.",
+        "translation_quote": "Tolong aku mencari kehormatan-Mu dalam setiap kalimat."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

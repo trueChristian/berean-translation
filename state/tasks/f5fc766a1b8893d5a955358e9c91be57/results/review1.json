@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7941b037-ad5f-4c46-9b9f-d0fd79130be2",
+    "response_id": "chatcmpl-EsY6yCfjZouLbt7UKeHaeNcLXQjLE",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 5387
+      },
+      "total_tokens": 6029
+    }
+  },
+  "received_at": "2026-12-08T08:41:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fourth quotation in the list",
+        "severity": "minor",
+        "source_quote": "“the various churches and conservative congregations represented there”",
+        "suggested_fix": "«τις διάφορες εκκλησίες και τις συντηρητικές εκκλησιαστικές κοινότητες που εκπροσωπούνταν εκεί»",
+        "translation_quote": "«τις διάφορες εκκλησίες και συντηρητικές κοινότητες να εκπροσωπούνται εκεί»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

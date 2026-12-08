@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fdbbbad9-9b32-49c9-904d-a7228b9af3d1",
+    "response_id": "chatcmpl-EsXga89iSTHCWmGwpMAGWmCoIeLCn",
+    "usage": {
+      "completion_tokens": 1061,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11562
+    }
+  },
+  "received_at": "2026-12-08T08:40:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Leksjonens fokus, avsnitt 2",
+        "severity": "major",
+        "source_quote": "“emotions are not retained when a person is converted”",
+        "suggested_fix": "Bytt «følelsene ikke blir borte» med «følelsene ikke blir bevart» for å gjengi «are not retained».",
+        "translation_quote": "«følelsene ikke blir borte når en person blir omvendt»"
+      },
+      {
+        "location": "Bruk av leksjonen, avsnittet som begynner «Å se det store bildet er tro»",
+        "severity": "major",
+        "source_quote": "“this holy trio of faith, hope, and joy”",
+        "suggested_fix": "Bytt «denne hellige treenigheten» med «denne hellige trioen»; kilden omtaler tre dyder som en trio, ikke som den teologiske treenigheten.",
+        "translation_quote": "«denne hellige treenigheten av tro, håp og glede»"
+      },
+      {
+        "location": "Sammendrag av leksjonen, avsnitt 3; metadata: subtitle",
+        "severity": "minor",
+        "source_quote": "“Joy yields cheer, an emotion repeatedly called upon when believers face times of hardship or distress”; subtitle: “Hope, Joy, & Cheer”",
+        "suggested_fix": "Bruk et ord for oppmuntring eller godt mot i avsnittet og i undertittelen, slik at «cheer» ikke blir forstått som frimodighet i betydningen mot eller fryktløshet.",
+        "translation_quote": "«Glede gir frimodighet, en følelse som gjentatte ganger blir oppfordret til»; subtitle: «Håp, glede og frimodighet»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

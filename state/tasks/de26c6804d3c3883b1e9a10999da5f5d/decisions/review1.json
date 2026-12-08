@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац под заголовком «Библейское повеление», цитата Псалма 99:4",
+      "severity": "major",
+      "source_quote": "“Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name”",
+      "suggested_fix": "Заменить «Славьте Его» на «Благодарите Его», чтобы сохранить отдельное повеление благодарить Бога, после которого следует «благословляйте имя Его».",
+      "translation_quote": "«Входите во врата Его со славословием, во дворы Его — с хвалою. Славьте Его, благословляйте имя Его»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

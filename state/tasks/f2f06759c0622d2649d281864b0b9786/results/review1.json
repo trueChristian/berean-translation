@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b73f6aae-841e-480a-8c59-0b07a9c1d041",
+    "response_id": "chatcmpl-EsXh7ss0w2pXAxP6TsmpRfdnaFKhp",
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7398
+    }
+  },
+  "received_at": "2026-12-08T08:41:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “My husband is exhausted”",
+        "severity": "major",
+        "source_quote": "“to ‘heap on coals of fire’ by giving the angry army officer a solar panel and a transformer”",
+        "suggested_fix": "Replace «dynge glødende kull» med «samle glødende kull på hodet til den sinte offiseren», preserving the idiomatic allusion to responding with kindness rather than suggesting an attack.",
+        "translation_quote": "“for å «dynge glødende kull» på den sinte offiseren ved å gi ham et solcellepanel og en transformator”"
+      },
+      {
+        "location": "Paragraph beginning “My husband is exhausted”",
+        "severity": "major",
+        "source_quote": "“It’s our reasonable service.”",
+        "suggested_fix": "Change «gudstjeneste» to «tjeneste»: «Det er vår rimelige tjeneste.»",
+        "translation_quote": "“Det er vår rimelige gudstjeneste.”"
+      },
+      {
+        "location": "Paragraph beginning “This rests my mind”",
+        "severity": "minor",
+        "source_quote": "“It’s cold (45 degrees or colder in the morning).”",
+        "suggested_fix": "Specify the unit to avoid readers mistaking the Fahrenheit temperature for Celsius: «Det er kaldt (45 grader Fahrenheit eller kaldere om morgenen).»",
+        "translation_quote": "“Det er kaldt (45 grader eller kaldere om morgenen).”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

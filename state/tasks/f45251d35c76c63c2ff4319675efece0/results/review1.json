@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd9c5b20-c5ce-4e9c-9321-dcd8d3bebf52",
+    "response_id": "chatcmpl-EsY42wTFaGt81nnydZbbDm3Gjk6cg",
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3446
+      },
+      "total_tokens": 4188
+    }
+  },
+  "received_at": "2026-12-08T08:41:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, lista, item 1",
+        "severity": "minor",
+        "source_quote": "We live in a fast-food society.",
+        "suggested_fix": "Vivemos numa sociedade de fast-food.",
+        "translation_quote": "Vivemos numa sociedade de comida rápida."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

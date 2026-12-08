@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “Αυτό που έκανε το θέμα ιδιαίτερα σημαντικό”\",\"severity\":\"major\",\"source_quote\":\"“losing his teenage son Geoffrey”\",\"suggested_fix\":\"Replace «της απώλειας του εφηβικής ηλικίας γιου του Τζέφρι» with «της απώλειας του έφηβου γιου του, Τζέφρι»; the current Greek has a grammatical gender error that obscures the relationship.\",\"translation_quote\":\"«της απώλειας του εφηβικής ηλικίας γιου του Τζέφρι»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 677,
+    "content_evidence_truncated": false,
+    "content_sha256": "ef73c57a7e6e1e0651e0fbcea65764da63ad0810f67ab68ac52529bb5844e9da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 155,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14545
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza 2, line 1",
+      "severity": "major",
+      "source_quote": "Ancient of days, our source of life",
+      "suggested_fix": "Ganti “Yang Mahakuasa sejak dahulu kala” dengan “Yang Lanjut Usianya” agar gelar “Ancient of days” tidak berubah menjadi gelar “Yang Mahakuasa”.",
+      "translation_quote": "Yang Mahakuasa sejak dahulu kala, sumber hidup kami"
+    },
+    {
+      "location": "HTML, stanza 1, line 2",
+      "severity": "minor",
+      "source_quote": "in worship strong",
+      "suggested_fix": "Ganti “ibadah yang penuh sukacita” dengan “ibadah yang kuat” atau padanan yang menyampaikan kekuatan ibadah, bukan sukacita.",
+      "translation_quote": "dalam ibadah yang penuh sukacita"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

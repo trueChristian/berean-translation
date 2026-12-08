@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Denny Kenaston section, heading and paragraphs introducing/quoting the “Soldiers, Not ‘Casual Christians’” message\",\"severity\":\"major\",\"source_quote\":\"“Soldiers, Not ‘Casual Christians’”; “casual Christians”; “casual attitude about life”; “casual mindset”\",\"suggested_fix\":\"Replace the repeated rendering ”رسمی“ with wording conveying carelessness or lack of seriousness, such as ”غیر سنجیدہ“: for example, ”سپاہی بنیں، ’غیر سنجیدہ مسیحی‘ نہیں“ and ”غیر سنجیدہ ذہنیت“ throughout the quoted passage.\",\"translation_quote\":\"”سپاہی بنیں، ’رسمی مسیحی‘ نہیں“؛ ”رسمی مسیحیوں“؛ ”زندگی کے بارے میں ’رسمی‘ رویہ“؛ ”یہ ’رسمی‘ ذہنیت“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 902,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b921afb2b2d4255c2dc1dde744e2c0a82aa401ec04d703450d042740c0cb12d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12604,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11501,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13442
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

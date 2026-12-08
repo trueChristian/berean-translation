@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "our love blossomed",
+      "suggested_fix": "وازدهر حبنا",
+      "translation_quote": "وازدهب حبنا"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "I’m overwhelmed with gratitude and thanksgiving",
+      "suggested_fix": "يغمرني الامتنان والشكر",
+      "translation_quote": "إنني أغمرني الامتنان والشكر"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

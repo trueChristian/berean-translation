@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f77e2cd0-2c3a-4723-8a68-d3837e52f969",
+    "response_id": "chatcmpl-EsXh2y0RJie7HgOupxJQ4MejvDmUV",
+    "usage": {
+      "completion_tokens": 1137,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8548
+    }
+  },
+  "received_at": "2026-12-08T08:40:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 10",
+        "severity": "major",
+        "source_quote": "taking the girls to museums and historic monuments.",
+        "suggested_fix": "...kwa kuwapeleka wasichana hao kwenye makumbusho na maeneo ya kihistoria.",
+        "translation_quote": "kwa kuwapeleka wasichana hao kwenye majumba ya makumbusho na makaburi ya kihistoria."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“He will place the sheep at His right hand and the goats at His left.”\",\"suggested_fix\":\"“वह <em>भेड़ों</em> को अपने दाहिनी ओर और <em>बकरियों</em> को अपने बाईं ओर रखेगा।”\",\"translation_quote\":\"“वह <em>भेड़ों</em> को अपने दाहिने हाथ और <em>बकरियों</em> को अपने बाएँ हाथ रखेगा।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 646,
+    "content_evidence_truncated": false,
+    "content_sha256": "96d613a12cf69a331cdae6ee5f552b4e33cdce06389707cb339efc07eaf96782",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 495,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 345,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1409,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3007
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a64c467e-c557-4d32-a1a6-4e0d29b4d0ba",
+    "response_id": "chatcmpl-EsXguP51awj0ot8hfERHx4CDfYUbC",
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13549
+    }
+  },
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citação de 1 Coríntios 10:20–24",
+        "severity": "major",
+        "source_quote": "“Do we provoke the Lord to jealousy?”",
+        "suggested_fix": "“Provocaremos o Senhor ao ciúme?”",
+        "translation_quote": "“Ou provocaremos o Senhor à ira?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

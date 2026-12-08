@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"«Ønske om å bruke alle evner for Kristus», avsnittet som begynner «Når et menneske kommer til Kristus»\",\"severity\":\"minor\",\"source_quote\":\"“Now, parental authority is one talent—the authority of a master is another talent, for the use of which men will be judged.”\",\"suggested_fix\":\"Vurder «Foreldremyndighet er én betrodd gave – en herres myndighet er en annen, og menneskene skal dømmes for hvordan de bruker dem.»\",\"translation_quote\":\"«Foreldremyndighet er en evne – en herres myndighet er en annen evne, og menneskene skal dømmes for hvordan de bruker den.»\"},{\"location\":\"«Befal – bruk foreldremyndigheten», avsnittet som begynner «Hvor fryktelig Gud straffet Eli»\",\"severity\":\"minor\",\"source_quote\":\"“From wicked books—from wicked companions—from wicked amusements—from untimely hours, restrain them.”\",\"suggested_fix\":\"Bruk et bredere uttrykk enn «sene kvelder», for eksempel «upassende tider».\",\"translation_quote\":\"«Hold dem unna ugudelige bøker, ugudelige venner, ugudelige fornøyelser og sene kvelder.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1142,
+    "content_evidence_truncated": false,
+    "content_sha256": "ce2bbceea5f7ad3b929450c81f107bb0332b0dfb198477c29731e13d546ef2db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1064,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5573,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7740
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

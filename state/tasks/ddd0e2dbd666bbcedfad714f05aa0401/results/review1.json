@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3b1c74c8-9146-4cf8-9c85-6a22cc71885a",
+    "response_id": "chatcmpl-EsY8lkbvfOJyaCMLbfV2BVCTggcA6",
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10690
+      },
+      "total_tokens": 11389
+    }
+  },
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Η <em>[ἐξουσία]</em> στο κήρυγμά μας, παράγραφος που αρχίζει «Αν το Πνεύμα του Χριστού…»",
+        "severity": "major",
+        "source_quote": "“if you have received the laying on of hands”",
+        "suggested_fix": "Αντικαταστήστε το «την επίθεση των χεριών» με «την επίθεση των χεριών» δεν αποδίδει σωστά τη φράση· χρησιμοποιήστε «την επίθεση των χεριών» only if the intended meaning is literally an attack. For the source meaning, write «αν έχετε λάβει την επίθεση των χεριών»?",
+        "translation_quote": "«αν έχετε λάβει την επίθεση των χεριών»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Manieren om vervullende relaties op te bouwen, eerste alinea\",\"severity\":\"minor\",\"source_quote\":\"Indeed, the more selfless we are, the more loved and trusted we will become.\",\"suggested_fix\":\"Hoe minder zelfzuchtig we zijn, hoe meer mensen van ons zullen houden en ons zullen vertrouwen.\",\"translation_quote\":\"Hoe minder zelfzuchtig we zijn, hoe meer mensen van ons zullen houden en ons zullen vertrouwen.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 485,
+    "content_evidence_truncated": false,
+    "content_sha256": "37c97e4c9e471317aaf4e1939d05c2c17e97abb76c070d27f8ee8c9b65ce2362",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7623
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

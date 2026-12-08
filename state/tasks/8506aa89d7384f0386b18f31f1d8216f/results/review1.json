@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae448af2-fd08-401e-8ef5-171aaced0edb",
+    "response_id": "chatcmpl-EsXgCXnuo8zLFboeGuLYJaVjqG5Mm",
+    "usage": {
+      "completion_tokens": 133,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3868
+    }
+  },
+  "received_at": "2026-12-08T08:40:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Before we start our day”; Swedish paragraph beginning “Innan vi börjar arbetsdagen”",
+        "severity": "minor",
+        "source_quote": "“our Almighty God who is our supplier”",
+        "suggested_fix": "Överväg den idiomatiska formuleringen ”vår allsmäktige Gud, som förser oss” för att tydliggöra att Gud är den som förser dem.",
+        "translation_quote": "“vår Allsmäktige Gud, som förser oss”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

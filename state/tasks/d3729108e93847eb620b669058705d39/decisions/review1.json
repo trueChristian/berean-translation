@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „1860, weniger als 50 Jahre …“",
+      "severity": "major",
+      "source_quote": "less than 50 years after these two men passed from the scene",
+      "suggested_fix": "less than 50 Jahre nach dem Tod dieser beiden Männer",
+      "translation_quote": "weniger als 50 Jahre nachdem diese beiden Männer von der Bildfläche verschwunden waren"
+    },
+    {
+      "location": "Absatz beginnend „Ich bin sicher, dass jeder von uns …“",
+      "severity": "major",
+      "source_quote": "when looking back at our life’s work 225 years from now",
+      "suggested_fix": "wenn wir in 225 Jahren auf unser Lebenswerk zurückblicken",
+      "translation_quote": "mit Blick auf das Lebenswerk, das wir in 225 Jahren hinterlassen"
+    },
+    {
+      "location": "Absatz beginnend „Leider drängte der Weggang …“",
+      "severity": "minor",
+      "source_quote": "the Victorian or “Gilded Age” of prosperity",
+      "suggested_fix": "das viktorianische Zeitalter oder das „Gilded Age“ des Wohlstands",
+      "translation_quote": "das viktorianische Zeitalter oder das „Goldene Zeitalter“ des Wohlstands"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

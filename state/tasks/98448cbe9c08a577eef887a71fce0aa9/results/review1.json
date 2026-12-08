@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2a4b561-61ea-4272-825b-63372f7930ec",
+    "response_id": "chatcmpl-EsXh2bwQpH5ic3YGoDELzXSigoUud",
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8805,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7702,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9260
+    }
+  },
+  "received_at": "2026-12-08T08:40:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikel, paragraf tentang tekanan darah",
+        "severity": "major",
+        "source_quote": "People who rated themselves as more grateful on a screening questionnaire averaged blood pressures that were about 10% lower than those who were less thankful.",
+        "suggested_fix": "Ubah menjadi: “Orang-orang yang menilai diri mereka lebih bersyukur dalam kuesioner penyaringan memiliki rata-rata tekanan darah sekitar 10% lebih rendah daripada mereka yang kurang bersyukur.”",
+        "translation_quote": "Orang-orang yang menilai diri mereka lebih bersyukur dalam kuesioner penyaringan memiliki rata-rata tekanan darah sekitar 10% lebih rendah daripada mereka yang kurang bersyukur."
+      },
+      {
+        "location": "Artikel, paragraf tentang hubungan pernikahan",
+        "severity": "major",
+        "source_quote": "if you are simply trying to keep the number of times you criticize your spouse to the same number of times a day that you tell them you appreciate them, you are undershooting your appreciation level by about eighty percent.",
+        "suggested_fix": "Ubah menjadi: “Artinya, jika Anda hanya berusaha menyamakan jumlah kritik terhadap pasangan Anda dengan jumlah ucapan bahwa Anda menghargainya setiap hari, jumlah ungkapan penghargaan Anda masih kurang sekitar delapan puluh persen.”",
+        "translation_quote": "Artinya, jika Anda hanya berusaha menyamakan jumlah kritik terhadap pasangan Anda dengan jumlah ucapan bahwa Anda menghargainya setiap hari, tingkat penghargaan Anda masih kurang sekitar delapan puluh persen."
+      },
+      {
+        "location": "Artikel, paragraf tentang perawat di Harvard",
+        "severity": "minor",
+        "source_quote": "In the Harvard Nurses Trial, the most grateful people had 9% fewer deaths than the least grateful people.",
+        "suggested_fix": "Pertahankan terjemahan, tetapi gunakan nama penelitian yang lebih setia: “Dalam Harvard Nurses’ Health Study, kelompok yang paling bersyukur mengalami 9% lebih sedikit kematian daripada kelompok yang paling tidak bersyukur.”",
+        "translation_quote": "Dalam penelitian terhadap perawat perempuan di Harvard, jumlah kematian pada kelompok yang paling bersyukur 9% lebih sedikit daripada kelompok yang paling tidak bersyukur."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

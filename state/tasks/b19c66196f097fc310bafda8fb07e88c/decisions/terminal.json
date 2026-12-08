@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "“...all kinds of learning, science, and what are called achievements.”",
+      "suggested_fix": "...ہر قسم کے علوم، سائنس اور اُن چیزوں کو سیکھنے کا موقع ہے جنہیں کامیابیاں کہا جاتا ہے۔",
+      "translation_quote": "...ہر قسم کے علوم، سائنس اور اُن چیزوں کو سیکھنے کا موقع ہے جنہیں قابلیتیں کہا جاتا ہے۔"
+    },
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "“You educate your children by: your example, your conversations...”",
+      "suggested_fix": "آپ اپنے بچوں کی تربیت <strong>ان چیزوں کے ذریعے کرتے ہیں:</strong> اپنے نمونے، اپنی گفتگو، اپنی پسند اور ناپسند، اپنی گھریلو زندگی اور اپنے روزمرہ کے رویّے سے؛ یہی، یہی اُن کی تربیت کریں گے!",
+      "translation_quote": "آپ اپنے بچوں کو <strong>ان کے ذریعے تربیت دیتے ہیں:</strong> اپنے نمونے، اپنی گفتگو، اپنی پسند اور ناپسند، اپنی گھریلو زندگی اور اپنے روزمرہ کے رویّے سے؛ یہی، یہی اُن کی تربیت کریں گے!"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

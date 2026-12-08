@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44bfaa61-f2aa-42a9-adce-1dc853966f71",
+    "response_id": "chatcmpl-EsYFyrHeDCFOSKE0OeYaUMV1gBi3k",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7593
+    }
+  },
+  "received_at": "2026-12-08T08:40:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Erster Absatz; Liedstrophen und Refrain; Schlussabsatz",
+        "severity": "major",
+        "source_quote": "“It Is Well with My Soul”; “It is well, it is well, with my soul”; “It is well with my soul.”",
+        "suggested_fix": "Die wiederkehrende Wendung mit „Seele“ statt „Herzen“ wiedergeben, zum Beispiel: „Mir ist wohl mit meiner Seele“; dieselbe Korrektur in den Liedzeilen, im Refrain und im Schlusszitat übernehmen.",
+        "translation_quote": "„Mir ist wohl in meinem Herzen“; „Mir ist wohl, mir ist wohl in meinem Herzen“; „Mir ist wohl in meinem Herzen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

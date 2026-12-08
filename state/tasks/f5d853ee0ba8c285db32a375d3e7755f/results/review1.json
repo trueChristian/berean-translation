@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d70b3c2-a2c9-4fb0-9c9f-77baa5554882",
+    "response_id": "chatcmpl-EsYAKrMK8RLkBER9uchhnH67EtPv8",
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12661
+      },
+      "total_tokens": 13392
+    }
+  },
+  "received_at": "2026-12-08T08:41:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea over Gods oordeel over Babylon, Jesaja 47:2",
+        "severity": "major",
+        "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.”",
+        "suggested_fix": "Herstel ook de weggelaten verwijzing naar het ontbloten van het hoofd, bijvoorbeeld: ‘… ontbloot uw hoofdhaar, ontbloot uw benen, ontbloot uw dijen.’",
+        "translation_quote": "‘… ontbloot uw benen, ontbloot uw dijen.’"
+      },
+      {
+        "location": "Alinea over Gods oordeel over Babylon, Jesaja 47:3",
+        "severity": "major",
+        "source_quote": "“I will take vengeance, and I will not meet thee as a man.”",
+        "suggested_fix": "Vertaal ook de slotzin trouw aan de betekenis van de bron, bijvoorbeeld: ‘Ik zal wraak nemen en niemand tegemoetkomen.’",
+        "translation_quote": "‘Ik zal wraak nemen en niemand sparen.’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“Everyone was now ordered to worship Jesus as their God or face prosecution by the emperor.”",
+      "suggested_fix": "Replace “enfrentar a perseguição do imperador” with “ser processado pelo imperador” to preserve the specific threat of prosecution.",
+      "translation_quote": "“Todos receberam então a ordem de adorar Jesus como seu Deus ou enfrentar a perseguição do imperador.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

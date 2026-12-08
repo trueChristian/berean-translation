@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "64d1a91e-3129-4ce3-b59d-cd50c52d3e20",
+    "response_id": "chatcmpl-EsXhKLzC8gFjrgg0M1kHmjE4iZnFV",
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4404
+    }
+  },
+  "received_at": "2026-12-08T08:40:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Samuel Oladipo letter, greeting paragraph and subscription-renewal paragraph",
+        "severity": "major",
+        "source_quote": "“I greet you in the name of the Lord Jesus Christ.” / “I will therefore love to have my subscription renewed.”",
+        "suggested_fix": "सैमुअल ओलाडिपो के पुरुष वक्ता के अनुरूप स्त्रीलिंग क्रियाओं को पुल्लिंग करें: “मैं ... आपका अभिवादन करता हूँ” और “मैं अपनी सदस्यता का नवीनीकरण करवाना चाहूँगा।”",
+        "translation_quote": "“मैं प्रभु यीशु मसीह के नाम में आपका अभिवादन करती हूँ।” / “मैं अपनी सदस्यता का नवीनीकरण करवाना चाहूँगी।”"
+      },
+      {
+        "location": "Denny Kenaston letter, second paragraph",
+        "severity": "minor",
+        "source_quote": "“Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.”",
+        "suggested_fix": "“आपकी ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।” लिखें; “लिखी” जोड़कर स्रोत में न कही गई बात न बताएं।",
+        "translation_quote": "“आपके द्वारा लिखी ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

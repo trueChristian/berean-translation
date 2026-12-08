@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poema, estrofe 2, verso 2",
+      "severity": "minor",
+      "source_quote": "Nor lay thine armor down,",
+      "suggested_fix": "Nem depõe a tua armadura,",
+      "translation_quote": "Nem depõe a tua armadura,"
+    },
+    {
+      "location": "Parágrafo iniciado por “Tudo isso exige”",
+      "severity": "minor",
+      "source_quote": "so that I am prayed up, rested up, eating for health, and have a well-ordered household",
+      "suggested_fix": "para estar fortalecida pela oração, descansada, alimentar-me de forma saudável e manter a casa bem organizada",
+      "translation_quote": "para estar fortalecida pela oração, descansada, alimentar-me de forma saudável e manter a casa bem organizada"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

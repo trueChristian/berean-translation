@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6402
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1087,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 742,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6728,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5625,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7815
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening Scripture quotation, Genesis 18:19",
+      "severity": "major",
+      "source_quote": "“For I know him, that he will command his children and his household after him”",
+      "suggested_fix": "Заменить «Я избрал его» на «Я знаю его», сохранив остальную цитату.",
+      "translation_quote": "«Ибо Я избрал его для того, чтобы он заповедал сынам своим и дому своему после себя»"
+    },
+    {
+      "location": "The Manner Of It — “Command—use parental authority”",
+      "severity": "major",
+      "source_quote": "“because his sons made themselves vile, and he restrained them not”",
+      "suggested_fix": "Заменить «сыновья его навлекли на себя проклятие» на формулировку, передающую, что сыновья осквернили себя, а Илий не обуздывал их.",
+      "translation_quote": "«за то, что сыновья его навлекли на себя проклятие, а он не обуздывал их»"
+    },
+    {
+      "location": "The Blessing Which Follows — “You will avoid the curse,” Jeremiah 10:25 quotation",
+      "severity": "minor",
+      "source_quote": "“upon the families that call not on thy name”",
+      "suggested_fix": "Заменить «на племена» на «на семьи» или «на дома», чтобы сохранить значение напечатанного текста.",
+      "translation_quote": "«на племена, которые не призывают имени Твоего»"
+    }
+  ],
   "id": "a620a414e340c02b54b3655019ad892d",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/296f43808ca2fe0b249c27ca7fa69727fdd23f65a9410c4e63a1f3424099c98a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088685,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6-luna"

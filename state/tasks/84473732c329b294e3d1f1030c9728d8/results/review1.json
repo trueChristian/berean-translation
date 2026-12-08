@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e57cd863-0569-4b51-baec-ee3e9e9992d6",
+    "response_id": "chatcmpl-EsXgtNlg7Cvyk9aysK6xEkn0Ckft7",
+    "usage": {
+      "completion_tokens": 1056,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3046,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1943,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4102
+    }
+  },
+  "received_at": "2026-12-08T08:40:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैरा 4, पैरा 5 और अंतिम पैरा",
+        "severity": "major",
+        "source_quote": "“when we come together to meet the Godhead”; “where the Godhead has received their due”; “tell the Godhead how glorious they are”",
+        "suggested_fix": "इन तीनों जगह सामूहिक त्रिएक परमेश्वर के अर्थ को स्पष्ट करें: “परमेश्वरत्व” के बदले “त्रिएक परमेश्वर” लिखें। अंतिम पैरा में “परमेश्वर कितने महिमामय हैं” के बदले “त्रिएक परमेश्वर कितने महिमामय हैं” लिखें, ताकि स्रोत का सामूहिक संदर्भ बना रहे।",
+        "translation_quote": "“परमेश्वरत्व से मिलने”; “परमेश्वरत्व को उसका उचित सम्मान मिला हो”; “परमेश्वर कितने महिमामय हैं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

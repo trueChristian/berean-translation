@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6066b527-1b9b-48c9-ad36-a17c7d1049c9",
+    "response_id": "chatcmpl-EsXh50rZqzWNxb1PsN7VsHxZkach0",
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5794
+    }
+  },
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikelns stycke om E. M. Bounds",
+        "severity": "major",
+        "source_quote": "“who missed the kingdom message of nonresistance”",
+        "suggested_fix": "Ändra till exempelvis ”som missade rikets budskap om icke-motstånd” för att bevara betydelsen av nonresistance, snarare än motstånd som bedrivs utan våld.",
+        "translation_quote": "”som missade rikets budskap om icke-våldsmotstånd”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

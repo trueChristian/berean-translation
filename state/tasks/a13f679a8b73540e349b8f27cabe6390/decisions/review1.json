@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning “To lift up your name”",
+      "severity": "minor",
+      "source_quote": "“To lift up your name and the things you have taught”",
+      "suggested_fix": "“आपका नाम और वे बातें ऊँचा उठाऊँ”",
+      "translation_quote": "“आपका नाम और वे बातें ऊँची उठाऊँ”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

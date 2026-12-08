@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, תחת הכותרת „היו רגישות”, הפסקה על אנשים שליליים",
+      "severity": "minor",
+      "source_quote": "even though we might feel like being frustrated",
+      "suggested_fix": "החליפו את „להתוסכל” ב„להיות מתוסכלות” (או „לחוש תסכול”).",
+      "translation_quote": "אף שאולי מתחשק לנו להתוסכל"
+    },
+    {
+      "location": "HTML, תחת הכותרת „היו רגישות”, הפסקה על אנשים שקטים",
+      "severity": "minor",
+      "source_quote": "the more talkative people",
+      "suggested_fix": "תקנו ל„האנשים הדברנים”, למשל: „והאנשים הדברנים נוטים להשתלט עליהם.”",
+      "translation_quote": "והאנשים דברני יותר נוטים להשתלט עליהם"
+    },
+    {
+      "location": "HTML, תחת הכותרת „התפללו זו בעד זו”, הפסקה הראשונה",
+      "severity": "minor",
+      "source_quote": "instead of becoming frustrated about it",
+      "suggested_fix": "החליפו את „להתוסכל” ב„להיות מתוסכלות” או „לחוש תסכול”.",
+      "translation_quote": "או להתוסכל בשל כך"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

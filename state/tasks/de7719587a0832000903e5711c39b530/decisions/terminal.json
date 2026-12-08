@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, “Three Dollars’ Worth of God,” line 5",
+      "severity": "minor",
+      "source_quote": "I want ecstasy, not transformation.",
+      "suggested_fix": "আমি চাই পরমানন্দ, রূপান্তর নয়।",
+      "translation_quote": "আমি চাই উন্মাদনা, রূপান্তর নয়।"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "The swarthy fisherman (Peter)",
+      "suggested_fix": "শ্যামবর্ণ মৎস্যজীবী পিতর",
+      "translation_quote": "কৃষ্ণবর্ণ মৎস্যজীবী পিতর"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

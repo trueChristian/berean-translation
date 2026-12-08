@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "Does your spouse hear you extol her virtues to others, and yet never hears you tell her?",
+      "suggested_fix": "Replace «دوسروں کو اپنی خوبیاں بیان کرتے ہوئے» with «دوسروں کے سامنے اس کی خوبیوں کی تعریف کرتے ہوئے» so the sentence says that the spouse hears you praise her virtues to others.",
+      "translation_quote": "کیا آپ کا شریکِ حیات دوسروں کو اپنی خوبیاں بیان کرتے ہوئے تو آپ کو سنتا ہے، لیکن کبھی آپ سے اپنی بیوی کو یہ کہتے نہیں سنتا؟"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "I am always left to wonder if God is more pleased with getting that racket with a contemporary hymn than not getting anything from us.",
+      "suggested_fix": "Revise the comparison to say that you wonder whether God is more pleased to receive that racket accompanied by a contemporary hymn than to receive nothing from us; remove «ہم سے زیادہ» (happier than us).",
+      "translation_quote": "میں ہمیشہ یہی سوچتا رہ جاتا ہوں کہ کیا خدا اس شور شرابے کو کسی عصری حمدیہ گیت کے ساتھ سن کر ہم سے زیادہ خوش ہوتا ہے، بہ نسبت اس کے کہ ہم اسے کچھ بھی نہ دیں۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

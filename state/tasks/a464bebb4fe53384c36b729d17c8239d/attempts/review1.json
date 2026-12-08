@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Strofa 2, verso 2\",\"severity\":\"minor\",\"source_quote\":\"And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.\",\"suggested_fix\":\"e presso il tuo trono, o Re del cielo, fa’ che i cuori si inchinino e si pieghino.\",\"translation_quote\":\"e dal tuo trono, o Re del cielo, fa’ che i cuori si inchinino e si pieghino.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 406,
+    "content_evidence_truncated": false,
+    "content_sha256": "7fe909fb833802bee4af3597bfef95839a23ccefa843b8ca75f2e4ab22a6299b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2605
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

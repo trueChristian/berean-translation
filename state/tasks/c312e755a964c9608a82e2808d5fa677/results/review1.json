@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b140fc0-3049-4bc7-9a58-59a2612bb7e0",
+    "response_id": "chatcmpl-EsXh7yoCCgHnyFW2NICkwR3fzrWEz",
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4306,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3203,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5156
+    }
+  },
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पाँचवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“Ooooh, a kitten!” Abbie breathed.",
+        "suggested_fix": "“ओह, बिल्ली का बच्चा!” एबी ने विस्मय से कहा।",
+        "translation_quote": "“ओहो, बिल्ली का बच्चा!” एबी ने साँस रोककर कहा।"
+      },
+      {
+        "location": "सातवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "Abbie shouldered his hand away as if she didn’t hear.",
+        "suggested_fix": "एबी ने मानो उसकी बात न सुनते हुए अपने कंधे से उसका हाथ परे कर दिया।",
+        "translation_quote": "एबी ने उसका हाथ झटक दिया, मानो उसने उसकी बात सुनी ही न हो।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

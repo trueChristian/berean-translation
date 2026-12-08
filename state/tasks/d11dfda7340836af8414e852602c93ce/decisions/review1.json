@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heiligheid, paragraph beginning “Wees heilig”",
+      "severity": "major",
+      "source_quote": "“all of our holiness is actually the holiness of Jesus imparted to us as we yield ourselves to Him.”",
+      "suggested_fix": "Vervang “die ons wordt toegerekend” door “die ons wordt meegedeeld” of “die ons wordt geschonken” om het overdragen van Jezus’ heiligheid te behouden.",
+      "translation_quote": "“al onze heiligheid is in werkelijkheid de heiligheid van Jezus, die ons wordt toegerekend wanneer we ons aan Hem overgeven.”"
+    },
+    {
+      "location": "Afbeelding 3, alt-tekst en bijschrift",
+      "severity": "major",
+      "source_quote": "alt=\"Principals and matrons of Charity Youth Bible School\"; caption: “Charity Youth Bible School 2007 • Principals & Matrons”",
+      "suggested_fix": "Vertaal “matrons” als vrouwelijke toezichthouders of begeleidsters; bijvoorbeeld: “Directeuren en vrouwelijke begeleidsters van Charity Youth Bible School” en “Directeuren &amp; begeleidsters”.",
+      "translation_quote": "alt=\"Directeuren en echtgenotes van directeuren van Charity Youth Bible School\"; caption: “Charity Youth Bible School 2007 • Directeuren &amp; echtgenotes van directeuren”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

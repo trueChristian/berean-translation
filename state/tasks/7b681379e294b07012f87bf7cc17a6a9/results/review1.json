@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3f6c80a-4909-4490-8aa6-b79f8ffcfa2d",
+    "response_id": "chatcmpl-EsXgqoKK0klKIw504GBu6IyHehWal",
+    "usage": {
+      "completion_tokens": 549,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2942
+    }
+  },
+  "received_at": "2026-12-08T08:40:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Cristo conhece cada lágrima”",
+        "severity": "minor",
+        "source_quote": "He bottles their tears as precious wine.",
+        "suggested_fix": "Ele recolhe as lágrimas delas e as guarda como vinho precioso.",
+        "translation_quote": "Ele guarda as lágrimas delas como vinho precioso."
+      },
+      {
+        "location": "HTML, paragraph beginning “Ele conhece cada um”",
+        "severity": "minor",
+        "source_quote": "He knows every one of their names.",
+        "suggested_fix": "Ele conhece o nome de cada uma delas.",
+        "translation_quote": "Ele conhece cada um de seus nomes."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

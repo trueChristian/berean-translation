@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, first bold paragraph",
+      "severity": "minor",
+      "source_quote": "Our desire is to foster a free flow of edification, inspiration and burden from us to you, and you to us.",
+      "suggested_fix": "Lengo letu ni kuendeleza mtiririko huru wa kujengana, kutiana moyo na kushirikishana mizigo kati yetu nanyi, na nanyi nasi.",
+      "translation_quote": "Tamaa yetu ni kuendeleza mtiririko huru wa kujengana, kutiana moyo na kushirikishana mizigo kati yetu nanyi, na nanyi nasi."
+    },
+    {
+      "location": "Article HTML, letter to Charity",
+      "severity": "minor",
+      "source_quote": "they are a great encouragement to me in my ‘plain walk’.",
+      "suggested_fix": "...nao hunitia moyo sana katika maisha yangu ya kuvaa mavazi ya kawaida.",
+      "translation_quote": "...nao hunitia moyo sana katika ‘matembezi yangu ya unyenyekevu’."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

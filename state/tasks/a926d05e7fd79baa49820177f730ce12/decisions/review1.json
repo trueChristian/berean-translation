@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stycket som börjar ”Min man är utmattad”",
+      "severity": "major",
+      "source_quote": "to “heap on coals of fire” by giving the angry army officer a solar panel",
+      "suggested_fix": "Ändra till ”för att ’lägga glödande kol på huvudet på’ den arga arméofficeren genom att ge honom en solpanel” så att den fullständiga bilden i uttrycket bevaras.",
+      "translation_quote": "för att ”hopra glödande kol” genom att ge den arga arméofficeren en solpanel"
+    },
+    {
+      "location": "Stycket som börjar ”Det ger mitt sinne vila”",
+      "severity": "major",
+      "source_quote": "It’s cold (45 degrees or colder in the morning).",
+      "suggested_fix": "Ange temperaturen i en form som inte kan misstolkas som Celsius, till exempel ”Det är kallt (45 °F, cirka 7 °C, eller kallare på morgonen).”",
+      "translation_quote": "Det är kallt (45 grader eller kallare på morgonen)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

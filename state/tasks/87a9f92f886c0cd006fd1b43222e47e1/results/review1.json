@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e8da88d-b2b7-4d55-a706-da3464d3af20",
+    "response_id": "chatcmpl-EsXgXpmSU4b21oe0mS1NvpKb8UCgh",
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5092
+    }
+  },
+  "received_at": "2026-12-08T08:40:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "Caleb helps Angela play with her dolls.",
+        "suggested_fix": "يساعد كاليب أنجيلا على اللعب بدماها.",
+        "translation_quote": "يساعد كاليب أنجيلا على اللعب بدمىها."
+      },
+      {
+        "location": "Paragraph beginning “أخذت كاليب إلى غرفة النوم”",
+        "severity": "minor",
+        "source_quote": "If children don’t learn to obey their parents when they are young, they will be tempted to disobey God when they are older.",
+        "suggested_fix": "فإذا لم يتعلم الأطفال طاعة والديهم وهم صغار، فسيواجهون إغراءً يدفعهم إلى عصيان الله عندما يكبرون.",
+        "translation_quote": "فإذا لم يتعلم الأطفال طاعة والديهم وهم صغار، فسوف يُغرى بهم الأمر إلى عصيان الله عندما يكبرون."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

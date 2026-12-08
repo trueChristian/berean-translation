@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“What are we gonna name it?”\",\"suggested_fix\":\"«Πώς θα το ονομάσουμε;»\",\"translation_quote\":\"«Πώς θα το βγάλουμε;»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 283,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c1d36955c842a9f363c703b2f1a13747f789b3fcc6a7471095e3f62c66d863c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 547,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4672
+      },
+      "total_tokens": 5222
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

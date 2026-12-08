@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e4b929c-7a2e-4ca0-bb23-168d100bacc4",
+    "response_id": "chatcmpl-EsY7wLwhOHG5rQRBBp3mv3yFh7MzN",
+    "usage": {
+      "completion_tokens": 389,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8349,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8346
+      },
+      "total_tokens": 8738
+    }
+  },
+  "received_at": "2026-12-08T08:40:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “O pecado moral é tão vergonhoso…”",
+        "severity": "major",
+        "source_quote": "Hiding results is a double life and leads to more bondage and broken relationships.",
+        "suggested_fix": "Replace “Esconder as consequências” with “Esconder os resultados” or “Esconder o que se faz”, preserving the meaning that concealing one’s actions leads to a double life.",
+        "translation_quote": "Esconder as consequências leva a uma vida dupla e a mais escravidão e relacionamentos rompidos."
+      },
+      {
+        "location": "Article paragraph beginning “Seja transparente.”",
+        "severity": "major",
+        "source_quote": "Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.",
+        "suggested_fix": "Replace “podem ser apresentadas antecipadamente para julgamento” with “podem ser levadas a julgamento”, retaining the claim that hidden matters can be brought before judgment.",
+        "translation_quote": "Essas coisas ocultas podem ser apresentadas antecipadamente para julgamento, e hoje é possível ter uma vida sem culpa."
+      },
+      {
+        "location": "Article paragraph beginning “Ensine seus filhos.”",
+        "severity": "major",
+        "source_quote": "If we don’t teach our children that God made us in the image of Himself, which needs to be kept pure, someone else will teach them to be secretive and make them feel impure.",
+        "suggested_fix": "Replace “os ensinará a ser reservados” with “os ensinará a guardar segredos” or “a ser dissimulados”, to preserve the warning that others will teach children secrecy.",
+        "translation_quote": "Se não ensinarmos aos nossos filhos que Deus nos fez à Sua imagem e que essa imagem precisa ser mantida pura, outra pessoa os ensinará a ser reservados e os fará sentir-se impuros."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

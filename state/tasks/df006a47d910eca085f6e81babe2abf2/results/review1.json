@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "362fc2ab-c56b-4ac6-8747-e0fd0320bf57",
+    "response_id": "chatcmpl-EsXhG69lTmR4JpeRg2vfoc22CMrGW",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4106
+    }
+  },
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph",
+        "severity": "minor",
+        "source_quote": "Have you ever heard modern-day Elijahs whine the same way?",
+        "suggested_fix": "Har du någonsin hört människor i vår tid, likt Elia, klaga på samma sätt?",
+        "translation_quote": "Har du någonsin hört nutida elior klaga på samma sätt?"
+      },
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "answer truthfully to the owner of the voice",
+        "suggested_fix": "svara rösten sanningsenligt",
+        "translation_quote": "svara sanningsenligt till röstens ägare"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

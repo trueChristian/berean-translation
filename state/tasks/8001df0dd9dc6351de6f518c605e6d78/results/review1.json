@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "657a7e6c-5deb-40c6-a478-6891a4b17b8b",
+    "response_id": "chatcmpl-EsZUq87RlCU0NYr4BJsGCHeBHV0tJ",
+    "usage": {
+      "completion_tokens": 256,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9485,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9744
+    }
+  },
+  "received_at": "2026-12-08T08:40:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "Purity is being free from moral fault or guilt, marked by chastity, which is personal integrity.",
+        "suggested_fix": "“पवित्रता का अर्थ नैतिक दोष या अपराधबोध से मुक्त होना है; यह शील से चिह्नित होती है, जो व्यक्तिगत अखंडता है।”",
+        "translation_quote": "पवित्रता का अर्थ है नैतिक दोष या अपराधबोध से मुक्त होना; यह शुद्धता से चिह्नित होती है, जो व्यक्तिगत ईमानदारी है।"
+      },
+      {
+        "location": "याकूब 1:15 वाले अनुच्छेद का आरंभ",
+        "severity": "major",
+        "source_quote": "We are enticed, drawn away, pulled like a magnet off-center",
+        "suggested_fix": "“हम लुभाए जाते हैं, खींचकर दूर ले जाए जाते हैं—मानो चुंबक हमें केंद्र से हटा रहा हो।”",
+        "translation_quote": "हम लुभाए जाते हैं, खिंचकर दूर चले जाते हैं, जैसे कोई चुंबक हमें केंद्र से खींच लेता है"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Personal testimony, motorcycle accident paragraph",
+      "severity": "minor",
+      "source_quote": "I knew I was going too fast, 110 kilometers an hour was as fast as it went.",
+      "suggested_fix": "我知道自己骑得太快了，那辆摩托车最快只能达到每小时110公里。",
+      "translation_quote": "我知道自己骑得太快了，车速表最高显示每小时110公里。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“Men, women, and children were violated.”\",\"suggested_fix\":\"Replace the softened wording with a faithful rendering, such as: „גברים, נשים וילדים עברו התעללות.”\",\"translation_quote\":\"„גברים, נשים וילדים נפגעו ונרמסו.”\"},{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“family members who were either tortured, maimed, or killed.”\",\"suggested_fix\":\"Translate “maimed” as „הוטלו בהם מומים” or another clear equivalent: „בני משפחה שעונו, הוטלו בהם מומים או נהרגו.”\",\"translation_quote\":\"„בני משפחה שעונו, הושחתו או נהרגו.”\"},{\"location\":\"Paragraph introducing the excerpts\",\"severity\":\"major\",\"source_quote\":\"“elder of Faith Christian Fellowship”\",\"suggested_fix\":\"Preserve the church’s proper name, for example: „זקן בקהילת פיית' כריסטיאן פלושיפ” (or use its established Hebrew name, if one exists).\",\"translation_quote\":\"„זקן קהילת ‘אחווה נוצרית נאמנה’”\"},{\"location\":\"Paragraph about CD recordings\",\"severity\":\"major\",\"source_quote\":\"“we will have these messages available to listen to on our call-in phone line.”\",\"suggested_fix\":\"Clarify that listeners call the line to hear the recordings: „יהיה אפשר להתקשר לקו הטלפון שלנו ולהאזין למסרים האלה.”\",\"translation_quote\":\"„יהיה אפשר להאזין למסרים האלה בקו הטלפון שלנו לקבלת שיחות.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1699,
+    "content_evidence_truncated": false,
+    "content_sha256": "b079959858b5bdcdb6ef2d90ac850023f62d66b865b62e46470f846669300fdc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1092,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5842
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

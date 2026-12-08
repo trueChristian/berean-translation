@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dda6cfa1-d671-4961-ba1d-588164a2dbf3",
+    "response_id": "chatcmpl-EsYF93lYgawQniXXYkUipjO4bc0xb",
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2861
+    }
+  },
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 2문단",
+        "severity": "minor",
+        "source_quote": "“all kinds of learning, science, and what are called achievements”",
+        "suggested_fix": "“온갖 학문과 과학, 그리고 이른바 여러 기예”",
+        "translation_quote": "“온갖 학문과 과학, 그리고 이른바 교양”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

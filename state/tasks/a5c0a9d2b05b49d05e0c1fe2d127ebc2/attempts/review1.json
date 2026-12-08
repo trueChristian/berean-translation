@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“we are mothers … with specifically assigned tasks to fulfill”\",\"suggested_fix\":\"“ঈশ্বরের পরিকল্পনায় আমরা মা ... নির্দিষ্টভাবে অর্পিত কাজগুলো পালন করার জন্য”\",\"translation_quote\":\"“আমরা মা ... আমাদের নির্দিষ্ট দায়িত্বগুলো পালন করার জন্য নিযুক্ত”\"},{\"location\":\"পরনিন্দা-সংক্রান্ত অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“Nor does it honor God by true, Christlike forgiveness which seeks Him first”\",\"suggested_fix\":\"“প্রথমে তাঁর অন্বেষণ করে প্রকৃত খ্রিষ্টসুলভ ক্ষমা করাও ঈশ্বরকে সম্মানিত করে না—”\",\"translation_quote\":\"“অন্যদের পাপ প্রয়োজনের অতিরিক্ত লোকের কাছে প্রকাশ না করে, প্রথমে তাঁর অন্বেষণ করে প্রকৃত খ্রিষ্টসুলভ ক্ষমা করার মাধ্যমে ঈশ্বরের সম্মান হয়।”\"},{\"location\":\"নারীবাদের ফাঁদ অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“making our life about helping him”\",\"suggested_fix\":\"“তাঁকে সাহায্য করাকেই জীবনের উদ্দেশ্য করি”\",\"translation_quote\":\"“তাঁকে সাহায্য করাকেই জীবনের উদ্দেশ্য করি।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1933,
+    "content_evidence_truncated": false,
+    "content_sha256": "0967e54682d5b75e32548c71577fb655ac2d68f607436c981a218c2d17d6e3cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 307,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5491,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6901
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

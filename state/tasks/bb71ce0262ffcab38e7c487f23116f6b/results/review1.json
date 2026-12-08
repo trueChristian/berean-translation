@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47cdcabf-f89a-4bb0-ab34-d534068b3018",
+    "response_id": "chatcmpl-EsXhKFOofP1G0IPhsftUnpjlL70Cd",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7292
+    }
+  },
+  "received_at": "2026-12-08T08:40:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, « Le désir d’employer tous ses talents pour Christ »",
+        "severity": "major",
+        "source_quote": "He hears Christ say: “Occupy till I come.”",
+        "suggested_fix": "Il entend Christ dire : « Faites-les valoir jusqu’à ce que je revienne. »",
+        "translation_quote": "Il entend Christ dire : « Occupe-toi de cela jusqu’à ce que je vienne. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

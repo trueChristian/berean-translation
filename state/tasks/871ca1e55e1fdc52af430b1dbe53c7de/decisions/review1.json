@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «О, не попадёмся же в неё!»",
+      "severity": "major",
+      "source_quote": "«whatever other ministry the Lord has him involved in»",
+      "suggested_fix": "Replace «во всяком ином служении, в котором участвует Господь» with «во всяком ином служении, к которому Господь его призвал» to preserve that the husband is involved in the ministry.",
+      "translation_quote": "«во всяком ином служении, в котором участвует Господь»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

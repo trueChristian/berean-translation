@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Dopo queste tragedie”",
+      "severity": "minor",
+      "source_quote": "formed the American Colony",
+      "suggested_fix": "fondarono l’American Colony",
+      "translation_quote": "fondarono la American Colony"
+    },
+    {
+      "location": "HTML, concluding paragraph",
+      "severity": "minor",
+      "source_quote": "may we be able to say with the hymn writer",
+      "suggested_fix": "possiamo dire con l’autore dell’inno",
+      "translation_quote": "possiamo essere in grado di dire con l’autore dell’inno"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

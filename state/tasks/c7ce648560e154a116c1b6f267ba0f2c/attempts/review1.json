@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, “The Berean Voice Newsletter” section\",\"severity\":\"minor\",\"source_quote\":\"Obviously, you are familiar with The Heartbeat of the Remnant magazine.\",\"suggested_fix\":\"Bila shaka unalifahamu gazeti la The Heartbeat of the Remnant.\",\"translation_quote\":\"Bila shaka unaifahamu magazeti ya The Heartbeat of the Remnant.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 410,
+    "content_evidence_truncated": false,
+    "content_sha256": "af253737c86bb6c538be0b75f3e33783d8abe6477274537707e8cdcbd7a3802a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5574
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

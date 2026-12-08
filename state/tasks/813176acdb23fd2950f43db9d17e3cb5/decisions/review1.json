@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "段落“上帝审判巴比伦时……”（以赛亚书 47:2-3 引文）",
+      "severity": "major",
+      "source_quote": "“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.” (Is. 47:3) … “…uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)",
+      "suggested_fix": "将引文改为忠实表达原文，例如：“你的赤身必被揭露，你的羞耻必被看见；我要报仇，不以人为对手。”以及“揭去你的发饰，露出腿，露出大腿。”删除原文没有的“谁也不宽容”“脱去长衣”和“趟河”。",
+      "translation_quote": "“你的下体必被露出，你的丑陋必被看见；我要报仇，谁也不宽容。”（以赛亚书 47:3）……“揭去你的头巾，脱去长衣，露腿趟河，露出你的大腿。”（以赛亚书 47:2）"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

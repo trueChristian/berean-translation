@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lesson Focus, paragraph 2",
+      "severity": "major",
+      "source_quote": "“emotions are not retained when a person is converted”",
+      "suggested_fix": "Заменить «после обращения человека его эмоции не исчезают» на «после обращения человека его эмоции не сохраняются»; это сохраняет смысл исходного утверждения.",
+      "translation_quote": "«после обращения человека его эмоции не исчезают»"
+    },
+    {
+      "location": "Lesson Texts, “WHY ART THOU CAST DOWN?”, Psalm reference",
+      "severity": "major",
+      "source_quote": "“Psalm 42:3-6”",
+      "suggested_fix": "Указать «Псалом 42:3–6», сохранив номера главы и стихов из оригинала.",
+      "translation_quote": "«Псалом 41:4–6»"
+    },
+    {
+      "location": "Applying the Lesson, heading “AVOIDING THE SNARE OF FOOLISHNESS” and its two paragraphs",
+      "severity": "major",
+      "source_quote": "“AVOIDING THE SNARE OF FOOLISHNESS”; “foolishness is a counterfeit of true joy”",
+      "suggested_fix": "Заменить в заголовке и этих абзацах «легкомыслие» на «глупость» (согласуя окончания), чтобы сохранить нравственный смысл слова “foolishness” и его связь с греховными речью и поступками.",
+      "translation_quote": "«КАК ИЗБЕЖАТЬ ЛОВУШКИ ЛЕГКОМЫСЛИЯ»; «легкомыслие — подделка истинной радости»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

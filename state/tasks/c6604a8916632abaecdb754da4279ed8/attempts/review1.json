@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 2문단\",\"severity\":\"minor\",\"source_quote\":\"“all kinds of learning, science, and what are called achievements”\",\"suggested_fix\":\"“온갖 학문과 과학, 그리고 이른바 여러 기예”\",\"translation_quote\":\"“온갖 학문과 과학, 그리고 이른바 교양”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "44e25ab3c730158d94244775ac29e21d70eeb141ec167440666e6864102119be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2861
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

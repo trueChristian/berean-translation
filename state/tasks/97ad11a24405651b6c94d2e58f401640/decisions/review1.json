@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, estrofe 1, segunda linha",
+      "severity": "minor",
+      "source_quote": "“A thousand voices raise.”",
+      "suggested_fix": "“E, em forte adoração, erguer mil vozes.”",
+      "translation_quote": "“E, em forte adoração, erguer mil vozes em uníssono.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

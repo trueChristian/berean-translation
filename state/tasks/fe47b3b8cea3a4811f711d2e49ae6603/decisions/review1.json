@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, Philippians 1:10 quotation",
+      "severity": "major",
+      "source_quote": "“That ye may approve things that are excellent”",
+      "suggested_fix": "Translate the printed meaning, for example: «لكي تميزوا الأمور الفاضلة»",
+      "translation_quote": "«لكي تميزوا الأمور المتخالفة»"
+    },
+    {
+      "location": "Paragraph 2, Psalm 24:3-4 quotation",
+      "severity": "major",
+      "source_quote": "Psalm 24:3-4 asks “Who shall see God?”",
+      "suggested_fix": "Keep the question as printed: «من يرى الله؟»",
+      "translation_quote": "«من يصعد إلى جبل الرب؟»"
+    },
+    {
+      "location": "Paragraph 8, Hebrews 4:13 quotation",
+      "severity": "major",
+      "source_quote": "“unto the eyes of him with whom (we will give account to)”",
+      "suggested_fix": "Replace the ending with wording that conveys giving account to God, such as: «الذي سنعطيه حسابًا»",
+      "translation_quote": "«لعيني ذلك الذي معه أمرنا»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

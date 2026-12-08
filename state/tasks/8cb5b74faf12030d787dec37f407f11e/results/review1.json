@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5dd43398-b874-48a3-9b61-d1a31381be68",
+    "response_id": "chatcmpl-EsXgsmP317qQE7QNJKz78s7LF4cuY",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 791,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5085
+    }
+  },
+  "received_at": "2026-12-08T08:40:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف، آخری جملہ",
+        "severity": "minor",
+        "source_quote": "his wisdom, and his carefulness of thought and word",
+        "suggested_fix": "اُن کی دانائی اور سوچنے اور بولنے میں احتیاط",
+        "translation_quote": "اُن کی دانائی اور سوچ اور گفتگو میں احتیاط"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

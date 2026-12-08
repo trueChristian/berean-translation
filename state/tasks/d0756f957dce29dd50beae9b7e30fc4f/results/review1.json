@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab22f089-f108-48cc-89c5-daafdb45b1b1",
+    "response_id": "chatcmpl-EsXgyWCTZ1MkSJvuTJf98asOcU4zd",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4063,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2960,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4656
+    }
+  },
+  "received_at": "2026-12-08T08:40:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Ich weiß”",
+        "severity": "major",
+        "source_quote": "“The phone didn’t open up. It was locked with a password.”",
+        "suggested_fix": "„Das Telefon ließ sich nicht entsperren. Es war mit einem Passwort gesperrt.“",
+        "translation_quote": "„Das Telefon ließ sich nicht einschalten. Es war mit einem Passwort gesperrt.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

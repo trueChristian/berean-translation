@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“Through this, to my delight, I was asked to be his wife!”",
+      "suggested_fix": "Replace with: ״דרך כל אלה, לשמחתי, הוא ביקש ממני להיות אשתו!״",
+      "translation_quote": "״דרך כל אלה, לשמחתי, ביקשתי להיות אשתו!״"
+    },
+    {
+      "location": "Paragraph 11, Scripture reference",
+      "severity": "major",
+      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+      "suggested_fix": "Correct the reference to the passages quoted: ״(משלי ל״א:12, 27)״.",
+      "translation_quote": "״...״ (משלי י״ג–ט״ז, כ״ד, כ״ז)."
+    },
+    {
+      "location": "Paragraph 13, Scripture reference",
+      "severity": "major",
+      "source_quote": "“For the husband is the head of the wife ... Therefore as the church is subject unto Christ, so let the wives be to their own husbands in every thing. 33 Nevertheless let every one of you ...” (Ephesians 5:23-23, 33).",
+      "suggested_fix": "Correct the reference to ״(אפסים ה׳:23–24, 33)״, matching the quoted verses.",
+      "translation_quote": "״...״ (אפסים ה׳:23–23, 33)."
+    },
+    {
+      "location": "Paragraph 13, final clause of the Ephesians quotation",
+      "severity": "major",
+      "source_quote": "“and the wife see that she reverence her husband”",
+      "suggested_fix": "Use wording that conveys respect or honor, for example: ״וְהָאִשָּׁה תְּכַבֵּד אֶת בַּעֲלָהּ״.",
+      "translation_quote": "״וְהָאִשָּׁה תִּירָא אֶת בַּעֲלָהּ״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

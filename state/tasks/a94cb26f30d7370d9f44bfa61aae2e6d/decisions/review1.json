@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «تقول تثنية 22:5»; quoted Deuteronomy 22:5",
+      "severity": "major",
+      "source_quote": "“The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment”",
+      "suggested_fix": "Replace the first clause with «لا تلبس المرأة ما يخص الرجل»، preserving the second clause’s prohibition on a man wearing a woman’s garment.",
+      "translation_quote": "«لا يكن متاع امرأة على رجل، ولا يلبس رجل ثوب امرأة»"
+    },
+    {
+      "location": "Paragraph under «1. التزيّن والاحتشام»",
+      "severity": "minor",
+      "source_quote": "“react by rejecting the worldly styles”",
+      "suggested_fix": "Correct «فكثيرًا ما نبالغ ... فيرفضنا للأزياء الدنيوية» to «فكثيرًا ما نبالغ ... فنرفض الأزياء الدنيوية».",
+      "translation_quote": "«فكثيرًا ما نبالغ، عندما نقتنع للمرة الأولى بفساد الملابس الدنيوية، فيرفضنا للأزياء الدنيوية»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

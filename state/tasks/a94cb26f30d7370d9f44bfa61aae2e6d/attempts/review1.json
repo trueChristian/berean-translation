@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «تقول تثنية 22:5»; quoted Deuteronomy 22:5\",\"severity\":\"major\",\"source_quote\":\"“The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment”\",\"suggested_fix\":\"Replace the first clause with «لا تلبس المرأة ما يخص الرجل»، preserving the second clause’s prohibition on a man wearing a woman’s garment.\",\"translation_quote\":\"«لا يكن متاع امرأة على رجل، ولا يلبس رجل ثوب امرأة»\"},{\"location\":\"Paragraph under «1. التزيّن والاحتشام»\",\"severity\":\"minor\",\"source_quote\":\"“react by rejecting the worldly styles”\",\"suggested_fix\":\"Correct «فكثيرًا ما نبالغ ... فيرفضنا للأزياء الدنيوية» to «فكثيرًا ما نبالغ ... فنرفض الأزياء الدنيوية».\",\"translation_quote\":\"«فكثيرًا ما نبالغ، عندما نقتنع للمرة الأولى بفساد الملابس الدنيوية، فيرفضنا للأزياء الدنيوية»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1151,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7667e8d4356f9fbafdac13adad1b33d4e038f813d9aecb3b28254103aaac723",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 884,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14031
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Denny Kenaston section, “Soldiers, Not ‘Casual Christians’” heading and opening paragraph; quoted speech",
+      "severity": "major",
+      "source_quote": "“soldiers,” not “casual Christians.” ... “There is no room for casual Christians in the household of God”",
+      "suggested_fix": "Use a term conveying spiritually indifferent or halfhearted Christians, for example «likegyldige kristne», consistently in the heading, opening paragraph, and quotation.",
+      "translation_quote": "«Soldater, ikke «kristne på måfå»» ... «det er ikke plass til kristne på måfå i Guds husstand»"
+    },
+    {
+      "location": "Denny Kenaston section, Soldiers, Not “Casual Christians,” paragraph on self-control",
+      "severity": "major",
+      "source_quote": "“mortify the deeds of the body.”",
+      "suggested_fix": "Translate this as putting the body's deeds to death, for example «sette kroppens gjerninger i døden».",
+      "translation_quote": "«dø de gjerningene kroppen gjør»"
+    },
+    {
+      "location": "Introduction, common theme paragraph",
+      "severity": "minor",
+      "source_quote": "“All of the series of messages were very powerful and challenging”",
+      "suggested_fix": "Clarify that the message series were powerful and challenging, for example «Alle talerrekkene var svært kraftfulle og utfordrende» → «Alle seriene med taler var svært kraftfulle og utfordrende».",
+      "translation_quote": "«Alle talerekkene var svært kraftfulle og utfordrende»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

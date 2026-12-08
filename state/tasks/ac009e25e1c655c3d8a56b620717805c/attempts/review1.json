@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the proverbial man who lives in a room of mirrors”\",\"suggested_fix\":\"“de spreekwoordelijke man die in een kamer vol spiegels woont”\",\"translation_quote\":\"“de man voor uit het bekende beeld die in een kamer vol spiegels woont”\"},{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Let God liberate self”\",\"suggested_fix\":\"“Laat God je van jezelf bevrijden”\",\"translation_quote\":\"“Laat God het zelf bevrijden”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "f5b5ad8e8ad7116c1226f9274dd08079eb94f2da9ba4b45ee4c32ff5945dad9a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3956
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c6c809a-a3ee-4e78-bd51-f1491adf14ae",
+    "response_id": "chatcmpl-EsY8VlwX52ieJAoY7bzTDmppNVm8K",
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 6683
+      },
+      "total_tokens": 7701
+    }
+  },
+  "received_at": "2026-12-08T08:40:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Blessing Which Follows → Your children will be saved",
+        "severity": "major",
+        "source_quote": "“Only I remember his fervent cry: ‘O that Ishmael might live before thee!’”",
+        "suggested_fix": "Ändra till exempelvis: ”Jag minns bara Abrahams innerliga rop: ’O, att Ismael ändå fick leva inför dig!’”",
+        "translation_quote": "”Vad som blev av Ismael vet jag inte. Jag minns bara hans innerliga rop: ’O, att Ismael ändå fick leva inför dig!’”"
+      },
+      {
+        "location": "Scripture Examples Of It → Job",
+        "severity": "major",
+        "source_quote": "“Upon every one of his son’s birthdays Job offered sacrifice, according to the number of them all.”",
+        "suggested_fix": "Ändra till exempelvis: ”På var och en av sina söners födelsedagar offrade Job offer efter deras antal.”",
+        "translation_quote": "”På var och en av sina söners födelsedagar offrade Job ett offer för dem alla.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

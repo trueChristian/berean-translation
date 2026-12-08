@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Featured Board Member—Joe & Liz Tindall\",\"suggested_fix\":\"חבר הנהלה שבזרקור — ג'ו וליז טינדל\",\"translation_quote\":\"חבר הנהלה נבחר — ג'ו וליז טינדל\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 323,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0897f11474cb8649fd6ee544127f7d119681de1991c719750152c127d529a1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

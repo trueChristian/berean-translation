@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 4",
+      "severity": "minor",
+      "source_quote": "eventually serving as the senior partner in the successful law firm",
+      "suggested_fix": "uiteindelijk als beherend vennoot werkzaam bij het succesvolle advocatenkantoor",
+      "translation_quote": "uiteindelijk was hij de senior partner van het succesvolle advocatenkantoor"
+    },
+    {
+      "location": "Article paragraph 12",
+      "severity": "minor",
+      "source_quote": "was struck broadside near midship",
+      "suggested_fix": "werd midscheeps van opzij geramd",
+      "translation_quote": "werd de Ville du Havre midscheeps in de zij geramd"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

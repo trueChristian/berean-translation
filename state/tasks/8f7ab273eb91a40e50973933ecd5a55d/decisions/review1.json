@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, line 4",
+      "severity": "major",
+      "source_quote": "“Him to avenge her.”",
+      "suggested_fix": "Replace “Amwokoe” with “Amlipizie kisasi” to preserve the meaning that the judge was asked to avenge her.",
+      "translation_quote": "“Amwokoe.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

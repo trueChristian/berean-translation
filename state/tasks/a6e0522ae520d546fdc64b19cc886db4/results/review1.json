@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "efe62db9-6eff-47d6-89e4-199be4301011",
+    "response_id": "chatcmpl-EsYCnc3hshBR8y30u4IeOltFxXms3",
+    "usage": {
+      "completion_tokens": 519,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2434
+    }
+  },
+  "received_at": "2026-12-08T08:40:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Prayer For Words Fitly Spoken",
+        "suggested_fix": "Uma oração por palavras apropriadas",
+        "translation_quote": "Uma oração por palavras bem ditas"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

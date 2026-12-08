@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 2580
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 975,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 665,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2934,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1831,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3909
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“The Berean Voice board”",
+      "suggested_fix": "Replace ״קול בריאן״ with a transliteration that identifies Berean rather than Brian, for example ״קול הבריאנים״.",
+      "translation_quote": "מועצת המנהלים של ״קול בריאן״"
+    },
+    {
+      "location": "Paragraph 1, Genesis 8:22 quotation",
+      "severity": "minor",
+      "source_quote": "“seedtime and harvest”",
+      "suggested_fix": "Translate “seedtime” as sowing/planting, for example ״זריעה וקציר״.",
+      "translation_quote": "״זרע וקציר״"
+    },
+    {
+      "location": "Paragraph 2, Warren Wiersbe quotation",
+      "severity": "minor",
+      "source_quote": "“You and I cannot change or control the world around us, but we can change and control the world within us.”",
+      "suggested_fix": "Keep the pronouns consistent across both clauses; for example: ״את העולם שסביבנו איננו יכולים לשנות או לשלוט בו, אבל את העולם שבתוכנו אנחנו יכולים לשנות ולשלוט בו.״",
+      "translation_quote": "״את העולם שסביבנו אינך יכול לשנות או לשלוט בו, אבל את העולם שבתוכנו אנחנו יכולים לשנות ולשלוט בו.״"
+    }
+  ],
   "id": "ccc729bc6a6c85bbfbd1010ca0f5e197",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/23f87036e62492cbaf9a50770f707c3efe249866bb46d5a8f2c86b483c42f074.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08655,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3e656bc6dd9cf7baff8d5e4ca6e095fc162198af11d96ba12151642abbcfb2a8",
   "translation_model_actual": "gpt-6-luna"

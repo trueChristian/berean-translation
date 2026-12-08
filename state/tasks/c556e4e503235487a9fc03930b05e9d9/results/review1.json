@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a402eea0-88b2-414a-8867-d64280c37348",
+    "response_id": "chatcmpl-EsXgCc2STxhF2FXA4g7lnjjj5lj2v",
+    "usage": {
+      "completion_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4371
+    }
+  },
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Featured Board Member—Joe & Liz Tindall",
+        "suggested_fix": "Miembro destacado de la junta: Joe y Liz Tindall",
+        "translation_quote": "Miembros destacados de la junta: Joe y Liz Tindall"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

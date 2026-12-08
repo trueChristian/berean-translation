@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, lyrics, stanza 1, line 2\",\"severity\":\"major\",\"source_quote\":\"“And render forth in worship strong A thousand voices raise.”\",\"suggested_fix\":\"Replace «в крепкой молитве» with wording that conveys strong worship, for example: «И в мощном поклонении тысячи голосов возносят хвалу»; preserve the meaning of worship rather than changing it to prayer.\",\"translation_quote\":\"«И в крепкой молитве возносят хвалу тысячи голосов.»\"},{\"location\":\"HTML, lyrics, stanza 1, line 4\",\"severity\":\"minor\",\"source_quote\":\"“And by Thy mercies and Thy grace, Our wounded spirits nursed.”\",\"suggested_fix\":\"Use «поддерживаются» or «получают заботу» instead of «исцеляются», to convey that wounded spirits are nurtured rather than healed.\",\"translation_quote\":\"«И Твоими милостями и благодатью исцеляются наши израненные души.»\"},{\"location\":\"HTML, lyrics, stanza 2, line 2\",\"severity\":\"minor\",\"source_quote\":\"“And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.”\",\"suggested_fix\":\"Keep the image of hearts bowing and bending without adding the idea of humbling them; for example: «У Твоего престола, Царь Небесный, склони сердца и преклони их».\",\"translation_quote\":\"«У Твоего престола, Царь Небесный, склони сердца и смири их.»\"},{\"location\":\"HTML, lyrics, stanza 3, line 4\",\"severity\":\"minor\",\"source_quote\":\"“Oh, nevermore from Thee to wander, Nevermore to roam.”\",\"suggested_fix\":\"Use «отдаляться от Тебя» or «уходить от Тебя» rather than «отлучаться», which can imply being excluded or separated by another.\",\"translation_quote\":\"«О, больше никогда не отлучаться от Тебя, никогда не блуждать.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2101,
+    "content_evidence_truncated": false,
+    "content_sha256": "0c32991b11105ab5aba68a8786cc26829f338d2f4a98ca6ca8c303cc1be3781f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1979,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2887
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

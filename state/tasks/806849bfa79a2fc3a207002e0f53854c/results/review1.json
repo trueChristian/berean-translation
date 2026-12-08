@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63626bd5-a197-4318-ab59-7ab4e13bb956",
+    "response_id": "chatcmpl-EsXgeSkFL7zhZow8Wag31AYPpYw04",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14321
+    }
+  },
+  "received_at": "2026-12-08T08:40:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “The Greek words used here...”",
+        "severity": "minor",
+        "source_quote": "“react by rejecting the worldly styles and looking as sloppy as we can”; “maintaining modesty without being sloppy”",
+        "suggested_fix": "Replace “kujifanya wachafu kadiri tuwezavyo” with “kuvaa ovyo kadiri tuwezavyo,” and “bila kuwa wachafu” with “bila kuwa ovyo.”",
+        "translation_quote": "“huitikia kwa kukataa mitindo ya kilimwengu na kujifanya wachafu kadiri tuwezavyo”; “kuvaa kwa kiasi bila kuwa wachafu”"
+      },
+      {
+        "location": "Paragraph beginning “Some have reasoned that in biblical times...”",
+        "severity": "minor",
+        "source_quote": "“(Exodus 28:42 and 39:28, Leviticus 6:10 and 16:4)”",
+        "suggested_fix": "Translate the conjunctions in the references: “(Kutoka 28:42 na 39:28, Mambo ya Walawi 6:10 na 16:4).”",
+        "translation_quote": "“(Kutoka 28:42 and 39:28, Mambo ya Walawi 6:10 and 16:4)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

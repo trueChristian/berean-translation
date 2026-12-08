@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 4",
+      "severity": "minor",
+      "source_quote": "“sin sickness”",
+      "suggested_fix": "„Sündenkrankheit“",
+      "translation_quote": "„Sündenk rankheit“"
+    },
+    {
+      "location": "Absatz 2, Absatz 4, Psalmzitat, Matthäuszitate, Abschnitt Selbstgenügsamkeit und Schlussabschnitt",
+      "severity": "minor",
+      "source_quote": "„Gen 37:25“, „Num 32:1“, „Psa 32:3-4“, „Luk 11:26“, „Mat 13:44-46“, „Php 2:19-21“, „1Ti 6:17“, „Luk 12:19“, „Php 4:11“, „Mar 2:17“",
+      "suggested_fix": "Verwende durchgehend konventionelle deutsche Buchabkürzungen bei unveränderten Kapitel- und Versangaben, zum Beispiel „1Mo 37:25“, „4Mo 32:1“, „Ps 32:3-4“, „Lk 11:26“, „Mt 13:44-46“, „Phil 2:19-21“, „1Tim 6:17“, „Lk 12:19“, „Phil 4:11“ und „Mk 2:17“.",
+      "translation_quote": "„Gen 37:25“, „Num 32:1“, „Ps 32:3-4“, „Luk 11:26“, „Mat 13:44-46“, „Phil 2:19-21“, „1Tim 6:17“, „Luk 12:19“, „Phil 4:11“, „Mar 2:17“"
+    },
+    {
+      "location": "Metadaten: section",
+      "severity": "minor",
+      "source_quote": "„FEATURED ARTICLE“",
+      "suggested_fix": "„Hauptartikel“",
+      "translation_quote": "„FEATURED ARTICLE“"
+    },
+    {
+      "location": "Gedichtüberschrift",
+      "severity": "minor",
+      "source_quote": "„Three Dollars’ Worth of God“",
+      "suggested_fix": "„Gott im Wert von drei Dollar“",
+      "translation_quote": "„Drei Dollar Gottes“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8e692908-182a-44f7-b004-4be6fe1f90d8",
+    "response_id": "chatcmpl-EsXgnwcgI5shC6SIE26oKIwbmgAPH",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2605
+    }
+  },
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Strofa 2, verso 2",
+        "severity": "minor",
+        "source_quote": "And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.",
+        "suggested_fix": "e presso il tuo trono, o Re del cielo, fa’ che i cuori si inchinino e si pieghino.",
+        "translation_quote": "e dal tuo trono, o Re del cielo, fa’ che i cuori si inchinino e si pieghino."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

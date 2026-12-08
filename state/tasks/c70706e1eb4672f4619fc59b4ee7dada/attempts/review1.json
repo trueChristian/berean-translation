@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第5段，彼得前书3:3-4引文\",\"severity\":\"major\",\"source_quote\":\"“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel; 4 But let it be the hidden man of the heart...”\",\"suggested_fix\":\"将引文开头改为：“你们的妆饰，不要重在外面的妆饰，如编头发、戴金饰、穿衣服；4 只要重在里面存着长久不坏的温柔、安静的心……”\",\"translation_quote\":\"“不要以外面的装饰为妆饰，只在乎编头发、戴金饰、穿美衣；4 只要以里面存着长久不坏的温柔、安静的心为妆饰……”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 717,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9ffe13252d23f0f2318fa18c274df64a34ce44409a03cd14e9c13f34594517c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1061,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5983,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4880,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7044
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

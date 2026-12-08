@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3cde944-1c69-4563-9bbc-2396d3370540",
+    "response_id": "chatcmpl-EsXgDj89fSHU07Q2UNqaf3R7BCN5S",
+    "usage": {
+      "completion_tokens": 788,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4370,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6261
+    }
+  },
+  "received_at": "2026-12-08T08:40:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "I had better pray more, rather than less.",
+        "suggested_fix": "È meglio che preghi di più, anziché di meno.",
+        "translation_quote": "Fare meglio a pregare di più, anziché di meno."
+      },
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "major",
+        "source_quote": "you will be left of God to dark, if not to damning sin—perhaps to endless ruin.",
+        "suggested_fix": "sarai lasciato da Dio in balia di un peccato oscuro, se non addirittura dannato — forse destinato alla rovina eterna.",
+        "translation_quote": "sarai lasciato da Dio in balia del peccato oscuro, se non dannato, forse alla rovina eterna."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

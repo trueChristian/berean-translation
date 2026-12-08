@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Nee, Caleb.”\",\"severity\":\"minor\",\"source_quote\":\"“Didn’t I tell you that you may not play with my phone?”\",\"suggested_fix\":\"“Het ek jou nie gesê jy mag nie met my foon speel nie?”\",\"translation_quote\":\"“Het ek julle nie gesê julle mag nie met my foon speel nie?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 383,
+    "content_evidence_truncated": false,
+    "content_sha256": "37c0768cbe818be40f81a866b300951a96fa143274dbfdf653ba877f58131ba1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4202,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3099,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4821
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

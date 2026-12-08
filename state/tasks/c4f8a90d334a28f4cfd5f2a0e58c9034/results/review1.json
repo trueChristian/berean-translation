@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17a4dc4d-7659-4686-8c00-e78f5ffd4493",
+    "response_id": "chatcmpl-EsXgCaewNsrZcqLAeFR94hgKk8CmR",
+    "usage": {
+      "completion_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2676
+    }
+  },
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7",
+        "severity": "minor",
+        "source_quote": "the moment they were capable of forming an idea",
+        "suggested_fix": "mara tu walipoweza kuunda wazo",
+        "translation_quote": "mara tu walipoweza kufikiri wazo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

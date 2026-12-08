@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb9df9d6-13f5-4331-807c-d609810e468d",
+    "response_id": "chatcmpl-EsZaeKjq52dGe9oQ8XQQwjlHB3su5",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3979
+    }
+  },
+  "received_at": "2026-12-08T08:41:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third letter, paragraph 1",
+        "severity": "minor",
+        "source_quote": "This has been a great treasure to me in particular.",
+        "suggested_fix": "Per me, in particolare, è stato un grande tesoro.",
+        "translation_quote": "Per me, in particolare, è stata un grande tesoro."
+      },
+      {
+        "location": "HTML, introductory paragraph",
+        "severity": "minor",
+        "source_quote": "a free flow of edification, inspiration and burden from us to you, and you to us",
+        "suggested_fix": "un libero scambio di edificazione, ispirazione e preoccupazioni, da noi a voi e da voi a noi",
+        "translation_quote": "un libero scambio di edificazione, ispirazione e fardelli, da noi a voi e da voi a noi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

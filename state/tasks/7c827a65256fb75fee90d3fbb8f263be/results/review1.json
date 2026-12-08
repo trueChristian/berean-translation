@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28a6803a-886a-4e4e-a5f8-e07728f555af",
+    "response_id": "chatcmpl-EsXhBx0yUvM5RP91aIjCsEm1xsIXo",
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5841
+    }
+  },
+  "received_at": "2026-12-08T08:40:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning « Il y aurait beaucoup plus à dire… »",
+        "severity": "major",
+        "source_quote": "« nous considérons l’évangélisme (… ) comme le plus grand obstacle à Dieu’s remnant in these days of ours »",
+        "suggested_fix": "Remplacer « le principal obstacle à l’œuvre de Dieu parmi son reste en ces temps » par « le plus grand obstacle pour le reste de Dieu en ces temps » afin de préserver la cible de l’obstacle, le reste de Dieu lui-même.",
+        "translation_quote": "« nous considérons l’évangélisme (un évangile sans le royaume) comme le principal obstacle à l’œuvre de Dieu parmi son reste en ces temps »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

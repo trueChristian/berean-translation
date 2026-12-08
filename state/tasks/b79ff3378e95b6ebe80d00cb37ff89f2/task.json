@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4947
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 969,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 702,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5301,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4198,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6270
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “And finally, the most important point”",
+      "severity": "minor",
+      "source_quote": "“not as an all-exclusive nor all-inclusive statement of condemnation or approbation”",
+      "suggested_fix": "Clarify that these terms do not imply either blanket condemnation or blanket approval of everyone who uses them to describe themselves.",
+      "translation_quote": "“ہر اس شخص کی مذمت یا توثیق کے مکمل طور پر جامع یا غیر جامع بیان کے طور پر”"
+    },
+    {
+      "location": "Paragraph beginning “That is why we make warning statements”",
+      "severity": "minor",
+      "source_quote": "“This was from the man who had over 1 million Americans respond to his altar calls.”",
+      "suggested_fix": "Render “altar calls” as invitations to come forward to make a religious commitment, rather than as invitations to a sacrificial altar; for example, “جس کی مسیح کو قبول کرنے کی دعوتوں پر 10 لاکھ سے زیادہ امریکیوں نے ردِعمل دیا۔”",
+      "translation_quote": "“جس کی مذبح پر بلانے کی دعوتوں پر 10 لاکھ سے زیادہ امریکیوں نے ردِعمل دیا۔”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:39+00:00",
   "id": "b79ff3378e95b6ebe80d00cb37ff89f2",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "urd",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8c32f46a6f0b797d8f378e39a9924c449ace593d3adfceebe411e0406ecaf1fb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087756,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

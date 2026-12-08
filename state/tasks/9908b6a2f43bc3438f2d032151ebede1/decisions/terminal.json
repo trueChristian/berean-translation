@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "the communication of godly principles",
+      "suggested_fix": "Replace “ঈশ্বরভীরু নীতিমালা” with “ঈশ্বরীয় নীতি” to convey principles that are godly, rather than principles that fear God.",
+      "translation_quote": "ঈশ্বরভীরু নীতিমালা জানানো"
+    },
+    {
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "This unconscious education is of more constant and powerful effect",
+      "suggested_fix": "Replace “আরও নিয়মিত ও শক্তিশালী প্রভাব” with “আরও স্থায়ী ও শক্তিশালী প্রভাব” to convey the ongoing, lasting effect.",
+      "translation_quote": "এই অচেতন শিক্ষা আরও নিয়মিত ও শক্তিশালী প্রভাব ফেলে"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

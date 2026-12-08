@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13718308-8445-4e50-8267-4e901b91efe8",
+    "response_id": "chatcmpl-EsY6B6EUtQBGMq0jnELRgf1LYNvGm",
+    "usage": {
+      "completion_tokens": 1191,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 839,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10828,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10825
+      },
+      "total_tokens": 12019
+    }
+  },
+  "received_at": "2026-12-08T08:40:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Lengo Kuu la Somo” beginning “Katika somo letu lililopita”",
+        "severity": "major",
+        "source_quote": "“emotions are not retained when a person is converted”",
+        "suggested_fix": "Replace “hisia hazibadiliki mtu anapookoka” with “hisia hazibaki vilevile mtu anapookoka” to convey that emotions are not retained unchanged upon conversion.",
+        "translation_quote": "“hisia hazibadiliki mtu anapookoka”"
+      },
+      {
+        "location": "Lesson Texts, Luke 10:19-20 quotation",
+        "severity": "major",
+        "source_quote": "“I give unto you power to tread on serpents and scorpions, and over all the power of the enemy”",
+        "suggested_fix": "Replace “nimewapa amri ya kukanyaga nyoka na nge, na nguvu zote za yule adui” with “nimewapa uwezo wa kukanyaga nyoka na nge, na kushinda nguvu zote za yule adui.”",
+        "translation_quote": "“nimewapa amri ya kukanyaga nyoka na nge, na nguvu zote za yule adui”"
+      },
+      {
+        "location": "Theme Verse, Romans 5:2",
+        "severity": "minor",
+        "source_quote": "“wherein we stand”",
+        "suggested_fix": "Change “mnasimama ndani yake” to “tunasimama ndani yake” to preserve the source’s first-person plural.",
+        "translation_quote": "“neema hii ambayo mnasimama ndani yake”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

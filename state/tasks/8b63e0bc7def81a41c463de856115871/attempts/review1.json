@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under «صلّين من أجل بعضكن»\",\"severity\":\"major\",\"source_quote\":\"that He would heal them when they hurt\",\"suggested_fix\":\"استبدلي «وأن يشفيهن حين يتألمين» بـ«وأن يشفيهن حين يتألمن».\",\"translation_quote\":\"وأن يشفيهن حين يتألمين\"},{\"location\":\"Heading «Don’t Be Easily Offended»\",\"severity\":\"minor\",\"source_quote\":\"Don’t Be Easily Offended\",\"suggested_fix\":\"استبدلي «لا يسهل استياؤك» بـ«لا تستائي بسهولة».\",\"translation_quote\":\"لا يسهل استياؤك\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 675,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c4013fc5d84d9a509fc40c4852c25c0560b7617d8bcd10e0240c4d1b1b548f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7164
+      },
+      "total_tokens": 8365
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

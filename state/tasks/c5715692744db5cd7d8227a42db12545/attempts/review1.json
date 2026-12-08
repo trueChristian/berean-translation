@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 10\",\"severity\":\"major\",\"source_quote\":\"Cole plopped the kitten by the shed and it scampered back to its mama.\",\"suggested_fix\":\"Cole meletakkan anak kucing itu di dekat gudang, lalu anak kucing itu berlari kecil kembali kepada induknya.\",\"translation_quote\":\"Cole meletakkan anak kucing itu di dekat gudang, lalu ia berlari kecil kembali ke induknya.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ed234634cba98380d714e6c2e1213f642f09f2c8123059f59dced5ecee7cb65",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 536,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4547
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

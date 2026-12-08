@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैरा 4, पैरा 5 और अंतिम पैरा\",\"severity\":\"major\",\"source_quote\":\"“when we come together to meet the Godhead”; “where the Godhead has received their due”; “tell the Godhead how glorious they are”\",\"suggested_fix\":\"इन तीनों जगह सामूहिक त्रिएक परमेश्वर के अर्थ को स्पष्ट करें: “परमेश्वरत्व” के बदले “त्रिएक परमेश्वर” लिखें। अंतिम पैरा में “परमेश्वर कितने महिमामय हैं” के बदले “त्रिएक परमेश्वर कितने महिमामय हैं” लिखें, ताकि स्रोत का सामूहिक संदर्भ बना रहे।\",\"translation_quote\":\"“परमेश्वरत्व से मिलने”; “परमेश्वरत्व को उसका उचित सम्मान मिला हो”; “परमेश्वर कितने महिमामय हैं”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1262,
+    "content_evidence_truncated": false,
+    "content_sha256": "361dff1539d6fc7f390c1f20235ba63773ec7144c6a48d16aa3cc60eaf6e8fb0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1056,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3046,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1943,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4102
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

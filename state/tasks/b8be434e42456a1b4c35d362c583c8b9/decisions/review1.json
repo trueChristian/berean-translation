@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre la rebelión de 1776",
+      "severity": "major",
+      "source_quote": "Some German Protestants were eventually persuaded to help with the revolt.",
+      "suggested_fix": "Añadir al final del párrafo: «Con el tiempo, algunos protestantes alemanes fueron persuadidos de ayudar en la rebelión.»",
+      "translation_quote": "El párrafo termina después de «amar a sus enemigos y hacer el bien a quienes los maltratan» y omite esta oración."
+    },
+    {
+      "location": "Párrafo sobre el avivamiento original",
+      "severity": "minor",
+      "source_quote": "a rifle that fires only 1/16” off sight",
+      "suggested_fix": "«un rifle cuya mira está desviada apenas 1/16 de pulgada»",
+      "translation_quote": "un rifle cuya mira está desviada apenas 1/16 de pulgada"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

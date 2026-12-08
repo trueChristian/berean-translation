@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5976261f-a4ff-4b1f-85f5-5dc92725dfe3",
+    "response_id": "chatcmpl-EsY9Ac3I9hDAFCqBozlKzGIQUnkf5",
+    "usage": {
+      "completion_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8157,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8154
+      },
+      "total_tokens": 8861
+    }
+  },
+  "received_at": "2026-12-08T08:40:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第7段，哥林多后书12:10引文",
+        "severity": "major",
+        "source_quote": "“Therefore I take pleasure in infirmities, in reproaches, in necessities, in persecutions, in distresses for Christ’s sake”",
+        "suggested_fix": "删去引文中“所以，我更喜欢夸自己的软弱，好叫基督的能力覆庇我。”这句，使引文仅对应原文所引的哥林多后书12:10内容。",
+        "translation_quote": "“所以，我更喜欢夸自己的软弱，好叫基督的能力覆庇我。我为基督的缘故，就以软弱、凌辱、急难、逼迫、困苦为可喜乐的”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

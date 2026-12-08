@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3898
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 910,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4182,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3079,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5092
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "Caleb helps Angela play with her dolls.",
+      "suggested_fix": "يساعد كاليب أنجيلا على اللعب بدماها.",
+      "translation_quote": "يساعد كاليب أنجيلا على اللعب بدمىها."
+    },
+    {
+      "location": "Paragraph beginning “أخذت كاليب إلى غرفة النوم”",
+      "severity": "minor",
+      "source_quote": "If children don’t learn to obey their parents when they are young, they will be tempted to disobey God when they are older.",
+      "suggested_fix": "فإذا لم يتعلم الأطفال طاعة والديهم وهم صغار، فسيواجهون إغراءً يدفعهم إلى عصيان الله عندما يكبرون.",
+      "translation_quote": "فإذا لم يتعلم الأطفال طاعة والديهم وهم صغار، فسوف يُغرى بهم الأمر إلى عصيان الله عندما يكبرون."
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:24+00:00",
   "id": "87a9f92f886c0cd006fd1b43222e47e1",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ara",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1fbec183a09bfb005b31a594968b688f98c49b250c27f78d82fd78a3fa9ffeda.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087116,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "750cd136435e7f47140831183d132f119aa09f2607b366e72357cf45610f9bb0",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 11843
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 971,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 666,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12156,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11053,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13127
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "PG promises table, 2 Corinthians 1:20 quotation",
+      "severity": "major",
+      "source_quote": "“For all the promises of God in Him (Christ) are yea, and in Him Amen, unto the glory of God by us.”",
+      "suggested_fix": "Translate the printed meaning: all God’s promises are yes and amen in Christ, to God’s glory through us. Remove the wording that makes it say we speak amen to God through Christ.",
+      "translation_quote": "“Want hoeveel beloftes van God daar ook mag wees, in Hom (Christus) is hulle ja; daarom sê ons ook deur Hom amen aan God, tot sy eer.”"
+    },
+    {
+      "location": "Promises table, row 14, Psalm 16:11 quotation",
+      "severity": "major",
+      "source_quote": "“In thy presence is fullness of joy; at thy right hand are pleasures forevermore.”",
+      "suggested_fix": "Remove the added opening clause and translate only the printed text: “In u teenwoordigheid is daar oorvloedige vreugde; aan u regterhand is daar blydskap vir altyd.”",
+      "translation_quote": "“U maak my die paaie van die lewe bekend; in u teenwoordigheid is daar oorvloedige vreugde, in u regterhand is daar blydskap vir altyd.”"
+    }
+  ],
   "id": "a017cc0bc04a4089821fdf5b1fa3d51f",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "afr",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ef6787f736045c0acc39db6522b9e5885efbdf3a02011a5e44c542e44ec4c1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091171,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

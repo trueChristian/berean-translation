@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "78e0bff0-ade8-4729-bd52-b63e06598d3f",
+    "response_id": "chatcmpl-EsXgC4aH83HMyjMq0OLAP90cZ0Xfe",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12604,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11501,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13442
+    }
+  },
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Denny Kenaston section, heading and paragraphs introducing/quoting the “Soldiers, Not ‘Casual Christians’” message",
+        "severity": "major",
+        "source_quote": "“Soldiers, Not ‘Casual Christians’”; “casual Christians”; “casual attitude about life”; “casual mindset”",
+        "suggested_fix": "Replace the repeated rendering ”رسمی“ with wording conveying carelessness or lack of seriousness, such as ”غیر سنجیدہ“: for example, ”سپاہی بنیں، ’غیر سنجیدہ مسیحی‘ نہیں“ and ”غیر سنجیدہ ذہنیت“ throughout the quoted passage.",
+        "translation_quote": "”سپاہی بنیں، ’رسمی مسیحی‘ نہیں“؛ ”رسمی مسیحیوں“؛ ”زندگی کے بارے میں ’رسمی‘ رویہ“؛ ”یہ ’رسمی‘ ذہنیت“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

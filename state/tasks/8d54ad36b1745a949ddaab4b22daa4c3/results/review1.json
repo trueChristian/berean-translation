@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ff9a7d3-58e6-4382-b316-7b1eb084984a",
+    "response_id": "chatcmpl-EsXhRUU9RtMQWSzp71ZQqa8p71WBX",
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 957,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7984,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10142
+    }
+  },
+  "received_at": "2026-12-08T08:40:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning ״יעקב היה אומר לנו״",
+        "severity": "minor",
+        "source_quote": "if I follow what I am being tempted for",
+        "suggested_fix": "אם אלך בעקבות הפיתוי הזה",
+        "translation_quote": "אם אנהה אחר הפיתוי הזה"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section III, paragraph 1",
+      "severity": "major",
+      "source_quote": "“all those who have fellowship with the dead works of darkness have no part in the light.”",
+      "suggested_fix": "将“与黑暗无用之事有份”改为“与黑暗的死行有份”，以保留“dead works”的含义。",
+      "translation_quote": "“凡与黑暗无用之事有份的人，都无份于光明。”"
+    },
+    {
+      "location": "结尾日期说明",
+      "severity": "minor",
+      "source_quote": "“The Acts of Schleitheim on the Border”",
+      "suggested_fix": "将“施莱特海姆边境会议记录”改为“施莱特海姆边境会议决议”，以更贴切地表达此处的文献名称。",
+      "translation_quote": "“施莱特海姆边境会议记录，马提亚日，主历1527年。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“The Berean Voice board”",
+      "suggested_fix": "Replace ״קול בריאן״ with a transliteration that identifies Berean rather than Brian, for example ״קול הבריאנים״.",
+      "translation_quote": "מועצת המנהלים של ״קול בריאן״"
+    },
+    {
+      "location": "Paragraph 1, Genesis 8:22 quotation",
+      "severity": "minor",
+      "source_quote": "“seedtime and harvest”",
+      "suggested_fix": "Translate “seedtime” as sowing/planting, for example ״זריעה וקציר״.",
+      "translation_quote": "״זרע וקציר״"
+    },
+    {
+      "location": "Paragraph 2, Warren Wiersbe quotation",
+      "severity": "minor",
+      "source_quote": "“You and I cannot change or control the world around us, but we can change and control the world within us.”",
+      "suggested_fix": "Keep the pronouns consistent across both clauses; for example: ״את העולם שסביבנו איננו יכולים לשנות או לשלוט בו, אבל את העולם שבתוכנו אנחנו יכולים לשנות ולשלוט בו.״",
+      "translation_quote": "״את העולם שסביבנו אינך יכול לשנות או לשלוט בו, אבל את העולם שבתוכנו אנחנו יכולים לשנות ולשלוט בו.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

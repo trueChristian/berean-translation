@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Still another sobering example…”",
+      "severity": "major",
+      "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)",
+      "suggested_fix": "Replace the quoted wording with a translation of the printed source: «…scopri i tuoi capelli, metti a nudo la gamba, scopri la coscia». Preserve the reference and do not add other parts of the verse.",
+      "translation_quote": "«…scopriti il capo, alza i lembi della veste, scopriti le gambe, attraversa i fiumi». (Is. 47:2)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

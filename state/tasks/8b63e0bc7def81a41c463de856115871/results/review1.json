@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cbb3b90-5b2a-4e28-b2a4-8bb0a9c29bd8",
+    "response_id": "chatcmpl-EsY2sVRrQ9c0NkJmXkXFdcEs3Pbra",
+    "usage": {
+      "completion_tokens": 1198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7164
+      },
+      "total_tokens": 8365
+    }
+  },
+  "received_at": "2026-12-08T08:40:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under «صلّين من أجل بعضكن»",
+        "severity": "major",
+        "source_quote": "that He would heal them when they hurt",
+        "suggested_fix": "استبدلي «وأن يشفيهن حين يتألمين» بـ«وأن يشفيهن حين يتألمن».",
+        "translation_quote": "وأن يشفيهن حين يتألمين"
+      },
+      {
+        "location": "Heading «Don’t Be Easily Offended»",
+        "severity": "minor",
+        "source_quote": "Don’t Be Easily Offended",
+        "suggested_fix": "استبدلي «لا يسهل استياؤك» بـ«لا تستائي بسهولة».",
+        "translation_quote": "لا يسهل استياؤك"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

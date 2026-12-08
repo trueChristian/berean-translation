@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о постоянной молитвенной жизни\",\"severity\":\"minor\",\"source_quote\":\"“a pattern of victorious living”\",\"suggested_fix\":\"«образец победоносной жизни»\",\"translation_quote\":\"«путь победоносного жития»\"},{\"location\":\"Абзац о прекращении молитвы\",\"severity\":\"minor\",\"source_quote\":\"“the flow of His power slows to a trickle”\",\"suggested_fix\":\"«поток Его силы становится тонкой струйкой»\",\"translation_quote\":\"«поток Его силы иссякает»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 687,
+    "content_evidence_truncated": false,
+    "content_sha256": "5aef6650257a2ffaf50365f3a27078bea5a5b61bc6925aee627cad520226ad92",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 953,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7958
+      },
+      "total_tokens": 9073
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

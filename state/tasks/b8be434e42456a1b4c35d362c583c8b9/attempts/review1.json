@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre la rebelión de 1776\",\"severity\":\"major\",\"source_quote\":\"Some German Protestants were eventually persuaded to help with the revolt.\",\"suggested_fix\":\"Añadir al final del párrafo: «Con el tiempo, algunos protestantes alemanes fueron persuadidos de ayudar en la rebelión.»\",\"translation_quote\":\"El párrafo termina después de «amar a sus enemigos y hacer el bien a quienes los maltratan» y omite esta oración.\"},{\"location\":\"Párrafo sobre el avivamiento original\",\"severity\":\"minor\",\"source_quote\":\"a rifle that fires only 1/16” off sight\",\"suggested_fix\":\"«un rifle cuya mira está desviada apenas 1/16 de pulgada»\",\"translation_quote\":\"un rifle cuya mira está desviada apenas 1/16 de pulgada\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 802,
+    "content_evidence_truncated": false,
+    "content_sha256": "9278dcf7c57cce7ec4a8c53522eef5b320158abd641d2965e311d62049416e6d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 200,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8280
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

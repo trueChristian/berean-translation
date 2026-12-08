@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "100eeab7-5db9-4dce-a785-31ab24348f4e",
+    "response_id": "chatcmpl-EsXgvoQ5uMSGAuNBO4tTy1kNltvJw",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3223
+    }
+  },
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem, first stanza, lines 8–10",
+        "severity": "major",
+        "source_quote": "“But intellect / Without respect / For men.”",
+        "suggested_fix": "Ersätt raderna med: “men hade förstånd / utan respekt / för människor.”",
+        "translation_quote": "“men saknade respekt / för människor.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

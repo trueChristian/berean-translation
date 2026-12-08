@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "“The Radical Reformers”",
+      "suggested_fix": "Change “Die Radikalen Reformatoren” to “Die radikalen Reformatoren”.",
+      "translation_quote": "„Die Radikalen Reformatoren“"
+    },
+    {
+      "location": "Section III, first paragraph",
+      "severity": "minor",
+      "source_quote": "“all who wish to drink of one drink”",
+      "suggested_fix": "Use the idiomatic “alle, die aus einem Kelch trinken wollen” to convey sharing one drink.",
+      "translation_quote": "„alle, die aus einem Trank trinken wollen“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

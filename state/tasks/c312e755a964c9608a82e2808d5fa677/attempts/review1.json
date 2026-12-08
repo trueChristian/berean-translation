@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पाँचवाँ अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“Ooooh, a kitten!” Abbie breathed.\",\"suggested_fix\":\"“ओह, बिल्ली का बच्चा!” एबी ने विस्मय से कहा।\",\"translation_quote\":\"“ओहो, बिल्ली का बच्चा!” एबी ने साँस रोककर कहा।\"},{\"location\":\"सातवाँ अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"Abbie shouldered his hand away as if she didn’t hear.\",\"suggested_fix\":\"एबी ने मानो उसकी बात न सुनते हुए अपने कंधे से उसका हाथ परे कर दिया।\",\"translation_quote\":\"एबी ने उसका हाथ झटक दिया, मानो उसने उसकी बात सुनी ही न हो।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 983,
+    "content_evidence_truncated": false,
+    "content_sha256": "1880539269a8168a0e39da6db7ca428bd852f4c420d9742135af9698291517cf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4306,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3203,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5156
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

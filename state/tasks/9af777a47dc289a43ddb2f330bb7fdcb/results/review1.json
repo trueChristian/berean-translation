@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e4637919-4ae7-404d-9f80-4dfca26ad01a",
+    "response_id": "chatcmpl-EsY5asqbtRH6OMtbjqkGqaulOb829",
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2318
+      },
+      "total_tokens": 2853
+    }
+  },
+  "received_at": "2026-12-08T08:40:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, terceiro parágrafo",
+        "severity": "minor",
+        "source_quote": "“without Whom He could do nothing”",
+        "suggested_fix": "“sem quem nada podia fazer”",
+        "translation_quote": "“sem o qual nada podia fazer”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

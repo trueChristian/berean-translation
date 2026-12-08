@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 12326
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 989,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 686,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12654,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11551,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13643
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "段落“上帝审判巴比伦时……”（以赛亚书 47:2-3 引文）",
+      "severity": "major",
+      "source_quote": "“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.” (Is. 47:3) … “…uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)",
+      "suggested_fix": "将引文改为忠实表达原文，例如：“你的赤身必被揭露，你的羞耻必被看见；我要报仇，不以人为对手。”以及“揭去你的发饰，露出腿，露出大腿。”删除原文没有的“谁也不宽容”“脱去长衣”和“趟河”。",
+      "translation_quote": "“你的下体必被露出，你的丑陋必被看见；我要报仇，谁也不宽容。”（以赛亚书 47:3）……“揭去你的头巾，脱去长衣，露腿趟河，露出你的大腿。”（以赛亚书 47:2）"
+    }
+  ],
   "id": "813176acdb23fd2950f43db9d17e3cb5",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "cmn",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dc29762488886a7c54be1af4b59a24b974331ad8911b959ac0e42f65aa4b160b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.129007,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

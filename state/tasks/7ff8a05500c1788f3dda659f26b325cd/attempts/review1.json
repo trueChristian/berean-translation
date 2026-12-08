@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section heading “The Spring Of This Duty” — first list item\",\"severity\":\"major\",\"source_quote\":\"“Love to souls.”\",\"suggested_fix\":\"<strong>Kuwapenda roho za watu.</strong>\",\"translation_quote\":\"<strong>Kuwapenda watu.</strong>\"},{\"location\":\"“The Blessing Which Follows” — second list item\",\"severity\":\"major\",\"source_quote\":\"“Only I remember his fervent cry: ‘O that Ishmael might live before thee!’”\",\"suggested_fix\":\"“Ninakumbuka tu kilio chake cha bidii: ‘Laiti Ishmaeli angeishi mbele zako!’” Replace “chake” with “cha Ibrahimu” to make clear that Abraham is the one crying.\",\"translation_quote\":\"“Nin akumbuka tu kilio chake cha bidii: ‘Laiti Ishmaeli angeishi mbele zako!’”\"},{\"location\":\"“The Spring Of This Duty” — first list item\",\"severity\":\"minor\",\"source_quote\":\"“He commands his children and his household after him.”\",\"suggested_fix\":\"Correct the spacing typo: “Hu waamuru watoto wake na watu wa nyumbani mwake baada yake.”\",\"translation_quote\":\"“Huw aamuru watoto wake na watu wa nyumbani mwake baada yake.”\"},{\"location\":\"“Desire to use all talents for Christ” — first list item\",\"severity\":\"minor\",\"source_quote\":\"“He hears Christ say: ‘Occupy till I come.’”\",\"suggested_fix\":\"Correct the spacing typo: “Humw sikia Kristo akisema…”\",\"translation_quote\":\"“Humw sikia Kristo akisema…”\"},{\"location\":\"“The Manner Of It” — heading for the third list item\",\"severity\":\"minor\",\"source_quote\":\"“Command servants as well as children.”\",\"suggested_fix\":\"“Waamuru watumishi pamoja na watoto.”\",\"translation_quote\":\"“Waamuru watumishi kama watoto wako.”\"},{\"location\":\"“The Manner Of It” — first list item\",\"severity\":\"minor\",\"source_quote\":\"“Go to it as to a well of salvation.”\",\"suggested_fix\":\"“Iendeeni kama kisima cha wokovu.”\",\"translation_quote\":\"“Isogeze kama mtu aendaye kwenye kisima cha wokovu.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2023,
+    "content_evidence_truncated": false,
+    "content_sha256": "5d8bea309bb544d5a1d83f9a65f8d7f16bf20d85906352ff3ac8bb963c228be3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1263,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8090
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

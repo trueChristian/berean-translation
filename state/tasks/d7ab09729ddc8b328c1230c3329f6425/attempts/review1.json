@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“with serious reflection, with self-examination, with the Bible open before me, in solemn, and fervent, and wrestling communion with God.”\",\"suggested_fix\":\"Replace “عاجزانہ کشمکش بھری رفاقت” with “کش مکش بھری رفاقت” to avoid adding humility, which is not stated in the source.\",\"translation_quote\":\"“پُر وقار، پُرجوش اور عاجزانہ کشمکش بھری رفاقت”\"},{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"“Declension, inconsistency, formality, and backsliding”\",\"suggested_fix\":\"Replace “ظاہرداری” with “رسمیت” or “رسمیّت پرستی” to convey formalism rather than ostentation.\",\"translation_quote\":\"“روحانی زوال، بے اصولی، ظاہرداری اور برگشتگی”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 945,
+    "content_evidence_truncated": false,
+    "content_sha256": "c3daa13e2f64feb768eb70bd27ac8540e45b45788685778997072555a1c180e9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1027,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6893
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 12\",\"severity\":\"minor\",\"source_quote\":\"“creative self-abandonment”\",\"suggested_fix\":\"“creativo dono di sé”\",\"translation_quote\":\"“generoso abbandono di sé”\"},{\"location\":\"HTML, paragraph 12\",\"severity\":\"minor\",\"source_quote\":\"“we’ve lived preoccupied with ourselves”\",\"suggested_fix\":\"“abbiamo vissuto concentrati su noi stessi”\",\"translation_quote\":\"“abbiamo vissuto preoccupati di noi stessi”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 518,
+    "content_evidence_truncated": false,
+    "content_sha256": "547564fe5b87cabb37bcb3cfbffdbfabe14839c90c9372c8920530bd61f82bf2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3991
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

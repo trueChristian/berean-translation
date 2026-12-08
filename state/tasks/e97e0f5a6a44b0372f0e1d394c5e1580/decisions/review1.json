@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文，迁往耶路撒冷段",
+      "severity": "major",
+      "source_quote": "In 1881, the Spaffords moved to Jerusalem and formed the American Colony",
+      "suggested_fix": "1881年，斯帕福德一家迁往耶路撒冷，并创立“美国人聚居区”（American Colony）",
+      "translation_quote": "1881年，斯帕福德一家迁往耶路撒冷，并创立美国殖民地"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

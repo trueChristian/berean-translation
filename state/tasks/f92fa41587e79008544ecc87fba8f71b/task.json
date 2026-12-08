@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8645
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 946,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 689,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8999,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7896,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9945
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "आखिरी प्रश्न-सूची, पहला बिंदु",
+      "severity": "minor",
+      "source_quote": "Should I confuse the emotions of my soul with the moving of God’s Spirit in my spirit?",
+      "suggested_fix": "क्या मुझे अपने मन/प्राण की भावनाओं को अपनी आत्मा में परमेश्वर की आत्मा के कार्य के साथ गड्डमड्ड कर देना चाहिए?",
+      "translation_quote": "क्या मुझे अपनी आत्मा की भावनाओं को अपनी आत्मा में परमेश्वर की आत्मा के कार्य के साथ गड्डमड्ड कर देना चाहिए?"
+    },
+    {
+      "location": "ओटरबाइन की निंदा वाले अनुच्छेद का कोष्ठकीय वाक्य",
+      "severity": "minor",
+      "source_quote": "persecuted them unto torture, imprisonment, banishment, and public executions",
+      "suggested_fix": "उन्हें यातना, कारावास, निर्वासन तथा सार्वजनिक मृत्युदंड देकर सताया था",
+      "translation_quote": "उन्हें यातना, कारावास, निर्वासन तथा सार्वजनिक फाँसी के ज़रिए सताया था"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:05+00:00",
   "id": "f92fa41587e79008544ecc87fba8f71b",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4239ffa02c921f13e364092817bb92f621ff5159177a3588f9f4d427710341a0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089968,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

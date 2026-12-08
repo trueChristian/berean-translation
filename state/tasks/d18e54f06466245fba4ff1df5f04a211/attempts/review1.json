@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"eventually serving as the senior partner in the successful law firm\",\"suggested_fix\":\"uiteindelijk als beherend vennoot werkzaam bij het succesvolle advocatenkantoor\",\"translation_quote\":\"uiteindelijk was hij de senior partner van het succesvolle advocatenkantoor\"},{\"location\":\"Article paragraph 12\",\"severity\":\"minor\",\"source_quote\":\"was struck broadside near midship\",\"suggested_fix\":\"werd midscheeps van opzij geramd\",\"translation_quote\":\"werd de Ville du Havre midscheeps in de zij geramd\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e15631c89675fdfc379801bac3b595efad39cb4d544740ba245e1d0443792f5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6843,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5740,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"the moment they were capable of forming an idea\",\"suggested_fix\":\"mara tu walipoweza kuunda wazo\",\"translation_quote\":\"mara tu walipoweza kufikiri wazo\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 285,
+    "content_evidence_truncated": false,
+    "content_sha256": "8207a49f78769f66fb6fad798e6b369896922f79d75f5d1f79a0a015c3f0e091",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2676
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

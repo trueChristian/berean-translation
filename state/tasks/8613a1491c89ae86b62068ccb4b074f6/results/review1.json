@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30fd5970-6594-4188-8a3b-b19f8d2da3ad",
+    "response_id": "chatcmpl-EsXhFchmkg7YFSEJ0DEP6kzzwB7cO",
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3362,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2259,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4069
+    }
+  },
+  "received_at": "2026-12-08T08:40:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“...with the speed of the antelope...”",
+        "suggested_fix": "“...ہرن کی رفتار سے...” کی جگہ “...غزال کی رفتار سے...” لکھیں تاکہ antelope کی مخصوص مراد برقرار رہے۔",
+        "translation_quote": "“ہرن جیسی رفتار سے میلوں دوڑنے کی طاقت”"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“...get others involved in the battle and clean up the church.”",
+        "suggested_fix": "“کلیسیا کی صفائی کرو” کی جگہ “کلیسیا کی اصلاح کرو” لکھیں تاکہ یہاں مراد کلیسیا کے مسائل درست کرنا واضح ہو۔",
+        "translation_quote": "“دوسروں کو بھی اس جنگ میں شامل کرو اور کلیسیا کی صفائی کرو۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

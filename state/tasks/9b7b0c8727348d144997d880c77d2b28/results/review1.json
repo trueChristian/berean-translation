@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9a45039-fe1c-4089-a929-ec8b15237a3d",
+    "response_id": "chatcmpl-EsYBnFsELlDu7jzhDEgvuyIbz7FPN",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10263
+    }
+  },
+  "received_at": "2026-12-08T08:40:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraf pembuka dialog tentang Lisa",
+        "severity": "minor",
+        "source_quote": "“You know her memory has been slipping for a little while.” / “like you told us to”",
+        "suggested_fix": "Gunakan sapaan tunggal yang konsisten untuk lawan bicara: “Anda tahu ingatannya mulai menurun beberapa waktu belakangan ini” dan “seperti yang Anda sarankan.”",
+        "translation_quote": "“Kalian tahu ingatannya mulai menurun beberapa waktu belakangan ini.” / “seperti yang kalian sarankan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

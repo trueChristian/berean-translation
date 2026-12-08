@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“We have also printed over 50,000 MP3 messages on over 2,600 discs.”\",\"suggested_fix\":\"Replace “تیار کیے ہیں” with “چھاپے ہیں” so the sentence says the MP3 messages were printed onto the discs.\",\"translation_quote\":\"“ہم نے 2,600 سے زیادہ ڈسکس پر 50,000 سے زائد ایم پی 3 پیغامات بھی تیار کیے ہیں۔”\"},{\"location\":\"Article paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“A few dedicated men and women here in the office did not accomplish this alone.”\",\"suggested_fix\":\"Translate “dedicated” into Urdu, for example: “یہ کام یہاں دفتر میں چند مخلص مردوں اور عورتوں نے اکیلے انجام نہیں دیا۔”\",\"translation_quote\":\"“یہ کام یہاں دفتر میں چند dedicated مردوں اور عورتوں نے اکیلے انجام نہیں دیا۔”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1034,
+    "content_evidence_truncated": false,
+    "content_sha256": "abe03f4d54c613d87d010229283090cb2001a6caa855cd45c741dab0e2a227e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 509,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 275,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3827
+      },
+      "total_tokens": 4339
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f70a6958-3ec1-4473-8f86-6f6e1dcd2936",
+    "response_id": "chatcmpl-EsXhOY4mO29gADAqiTP8Le4SflL6l",
+    "usage": {
+      "completion_tokens": 539,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4263
+    }
+  },
+  "received_at": "2026-12-08T08:41:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“your local soothsayer”",
+        "suggested_fix": "आपके स्थानीय भविष्य बताने वाले के पास",
+        "translation_quote": "अपने स्थानीय भविष्यवक्ता के पास"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

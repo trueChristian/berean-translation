@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f5be5b3-5a2a-41a6-93b7-9c79ba85c377",
+    "response_id": "chatcmpl-EsXgeXpLsWa4oMMRCrnI2hu1jQPR8",
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8598,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7495,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9577
+    }
+  },
+  "received_at": "2026-12-08T08:40:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “All his life, Jacob resisted the lines of God”",
+        "severity": "major",
+        "source_quote": "“supplanted his father’s blessing”",
+        "suggested_fix": "Change “sy vader se seën vervang” to “sy vader se seën hom afgeneem” to convey that Jacob took his father’s blessing by supplanting him.",
+        "translation_quote": "“sy vader se seën vervang”"
+      },
+      {
+        "location": "Paragraph beginning “By faith Jacob”",
+        "severity": "major",
+        "source_quote": "“and Israel strengthened himself, and sat upon the bed” (Genesis 48:2).",
+        "suggested_fix": "Replace “toe het Israel hom versamel” with “toe het Israel hom versterk” to preserve the source’s statement that Israel strengthened himself.",
+        "translation_quote": "“toe het Israel hom versamel en op die bed gaan sit” (Genesis 48:2)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

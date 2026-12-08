@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fb379b1e-eb4a-4cc2-b747-e7ccf3616c21",
+    "response_id": "chatcmpl-EsXgEIOTrEUtiKKf2DDODk19R4YIg",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5558
+    }
+  },
+  "received_at": "2026-12-08T08:40:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "तीसरा उद्धरण, मनोदैहिक दवाओं वाला वाक्य",
+        "severity": "major",
+        "source_quote": "“psychotropic drug usage and its affect upon the mind and brain”",
+        "suggested_fix": "“मनोप्रभावी दवाओं के उपयोग और मन तथा मस्तिष्क पर उनके प्रभाव”",
+        "translation_quote": "“मन और मस्तिष्क पर मनोदैहिक दवाओं के प्रभाव”"
+      },
+      {
+        "location": "‘द हार्टबीट ऑफ़ द रेमनेंट के प्रायोजन’ अनुभाग, पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“and even onto an Indian reservation”",
+        "suggested_fix": "“और यहाँ तक कि अमेरिकी मूलनिवासियों के एक आरक्षण-क्षेत्र में भी”",
+        "translation_quote": "“और यहाँ तक कि एक इंडियन रिज़र्वेशन तक”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

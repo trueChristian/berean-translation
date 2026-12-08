@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03adedd7-fe0a-446c-8fc0-0f1a911a4ee5",
+    "response_id": "chatcmpl-EsXgDVa3FYOPMh19MXVUE4WxlMDPv",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7772
+    }
+  },
+  "received_at": "2026-12-08T08:40:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "These young people were filled with the Spirit of the living God",
+        "suggested_fix": "یہ نوجوان زندہ خدا کی روح سے معمور ہوئے",
+        "translation_quote": "یہ نوجوان زندہ خدا کے روح سے معمور ہوئے"
+      },
+      {
+        "location": "Paragraph 9, quoted passage from Luke 18:18-23",
+        "severity": "minor",
+        "source_quote": "And when he heard this, he was very sorrowful",
+        "suggested_fix": "وہ یہ سن کر بہت غمگین ہوا",
+        "translation_quote": "اُس نے یہ سن کر بہت غمگین ہوا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

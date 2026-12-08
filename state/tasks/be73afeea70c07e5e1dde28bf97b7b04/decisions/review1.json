@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Αυτό που έκανε το θέμα ιδιαίτερα σημαντικό”",
+      "severity": "major",
+      "source_quote": "“losing his teenage son Geoffrey”",
+      "suggested_fix": "Replace «της απώλειας του εφηβικής ηλικίας γιου του Τζέφρι» with «της απώλειας του έφηβου γιου του, Τζέφρι»; the current Greek has a grammatical gender error that obscures the relationship.",
+      "translation_quote": "«της απώλειας του εφηβικής ηλικίας γιου του Τζέφρι»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Helt og fullt hellig; 1. Tessalonikerbrev 5:22–23\",\"severity\":\"major\",\"source_quote\":\"“Abstain from all appearance of evil. And the very God of peace sanctify you wholly; and I pray God your whole spirit and soul and body be preserved blameless”\",\"suggested_fix\":\"«Hold dere borte fra alt som har skinn av det onde. Må fredens Gud selv hellige dere helt og fullt, og må hele deres ånd, sjel og kropp bevares uklanderlige, så dere kan stå uklanderlige når vår Herre Jesus Kristus kommer.»\",\"translation_quote\":\"«Hold dere borte fra alt som har med det onde å gjøre. Må fredens Gud selv hellige dere helt og fullt, og må deres ånd, sjel og kropp bevares uskadd, så dere kan stå uklanderlige når vår Herre Jesus Kristus kommer.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 832,
+    "content_evidence_truncated": false,
+    "content_sha256": "223a09f1ba64af4254bbd688187f51c615a00bfc85bb1e0d4d987a6eafdd34a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1064,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 15520
+      },
+      "total_tokens": 16587
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

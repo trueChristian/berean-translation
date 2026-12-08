@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“If you are faithful in doing that to her”",
+      "suggested_fix": "Replace « Si vous lui êtes fidèle en le faisant » with « Si vous prenez soin de le faire pour elle » to convey consistently doing this for her, rather than being faithful to her.",
+      "translation_quote": "« Si vous lui êtes fidèle en le faisant »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

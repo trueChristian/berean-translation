@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning ״יעקב היה אומר לנו״",
+      "severity": "minor",
+      "source_quote": "if I follow what I am being tempted for",
+      "suggested_fix": "אם אלך בעקבות הפיתוי הזה",
+      "translation_quote": "אם אנהה אחר הפיתוי הזה"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

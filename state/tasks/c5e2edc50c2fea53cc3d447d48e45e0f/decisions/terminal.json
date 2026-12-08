@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, bullet 4 (Joel Hostetler quotation)",
+      "severity": "minor",
+      "source_quote": "search the Scriptures themselves",
+      "suggested_fix": "examinar as Escrituras por si mesmas",
+      "translation_quote": "examinar ela própria as Escrituras"
+    },
+    {
+      "location": "HTML, paragraph beginning “Estão disponíveis gravações”",
+      "severity": "minor",
+      "source_quote": "on our call-in phone line",
+      "suggested_fix": "em nossa linha telefônica para ligações dos ouvintes",
+      "translation_quote": "em nossa linha telefônica de acesso por chamada"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "35032301-9a00-4ad0-9a68-3843ea09ccc7",
+    "response_id": "chatcmpl-EsYHJWBFA4V7lzkudrzkQmCOq2yCs",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6322,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5219,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7209
+    }
+  },
+  "received_at": "2026-12-08T08:40:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "It was needed to get the church started.",
+        "suggested_fix": "Det behövdes för att få kyrkan att komma igång.",
+        "translation_quote": "Det behövdes för att få kyrkan att börja växa."
+      },
+      {
+        "location": "HTML, paragraph 18",
+        "severity": "minor",
+        "source_quote": "whose young boys did not look plain.",
+        "suggested_fix": "vars unga pojkar inte var enkelt klädda.",
+        "translation_quote": "vars unga pojkar inte såg anspråkslösa ut."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

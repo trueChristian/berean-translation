@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Παράγραφος για το μαγείρεμα, ενότητα «Φροντίδα ατόμου με άνοια»",
+      "severity": "major",
+      "source_quote": "“remembering to set timers and take things off the stove or out of the oven at the appropriate time.”",
+      "suggested_fix": "Replace «να βγάλει τα φαγητά από την κουζίνα ή τον φούρνο» with «να απομακρύνει τα σκεύη από την εστία ή να τα βγάλει από τον φούρνο»",
+      "translation_quote": "«να βάλει χρονόμετρο και να βγάλει τα φαγητά από την κουζίνα ή τον φούρνο την κατάλληλη στιγμή»"
+    },
+    {
+      "location": "Τελική παράγραφος",
+      "severity": "minor",
+      "source_quote": "“need love, gentleness, and patience from their family members.”",
+      "suggested_fix": "Replace «αγάπη, καλοσύνη και υπομονή» with «αγάπη, πραότητα και υπομονή».",
+      "translation_quote": "«χρειάζονται αγάπη, καλοσύνη και υπομονή από τα μέλη της οικογένειάς τους»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Many went overseas as missionaries, never to be seen again.",
+      "suggested_fix": "Remplacer « sans jamais revenir » par « sans qu’on les revoie jamais » pour préserver l’idée qu’ils ne furent plus jamais revus, sans affirmer explicitement qu’ils ne revinrent pas.",
+      "translation_quote": "Beaucoup partaient outre-mer comme missionnaires, sans jamais revenir."
+    },
+    {
+      "location": "Article, paragraphe 18",
+      "severity": "minor",
+      "source_quote": "You will be found unfaithful and unfit.",
+      "suggested_fix": "Remplacer « indignes » par « inaptes » ou « impropres » pour rendre l’idée d’être inapte à servir ou à être prêt.",
+      "translation_quote": "Vous serez trouvés infidèles et indignes."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

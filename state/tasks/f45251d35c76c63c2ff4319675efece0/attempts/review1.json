@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, lista, item 1\",\"severity\":\"minor\",\"source_quote\":\"We live in a fast-food society.\",\"suggested_fix\":\"Vivemos numa sociedade de fast-food.\",\"translation_quote\":\"Vivemos numa sociedade de comida rápida.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 286,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f1f4e71fc9d4aca8e88177b2503edb4d0a34232e752b66728ac466f5009a9e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3446
+      },
+      "total_tokens": 4188
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

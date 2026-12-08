@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citação de 1 Coríntios 10:20–24\",\"severity\":\"major\",\"source_quote\":\"“Do we provoke the Lord to jealousy?”\",\"suggested_fix\":\"“Provocaremos o Senhor ao ciúme?”\",\"translation_quote\":\"“Ou provocaremos o Senhor à ira?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 313,
+    "content_evidence_truncated": false,
+    "content_sha256": "b33461014c1865a7c06833669da867ff73e600316d0c2858c09b0f5ee672aa73",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13549
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

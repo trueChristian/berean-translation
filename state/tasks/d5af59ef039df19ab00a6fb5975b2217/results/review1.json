@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e336b63f-ab3f-43e5-a3fd-f36052bd7a6c",
+    "response_id": "chatcmpl-EsXhAhtC3Yc1VxxFcnfQHHV78kjPX",
+    "usage": {
+      "completion_tokens": 1128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 970,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8216
+    }
+  },
+  "received_at": "2026-12-08T08:40:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "इस कर्तव्य का स्रोत → आत्माओं के प्रति प्रेम",
+        "severity": "major",
+        "source_quote": "“Again, he begins to care for the Church at home—for his neighbors—all living in sin.”",
+        "suggested_fix": "“फिर वह अपने देश की कलीसिया की—अपने पड़ोसियों की, जो सभी पाप में जी रहे हैं—परवाह करने लगता है।”",
+        "translation_quote": "“फिर वह घर की कलीसिया की—अपने पड़ोसियों की—जो सभी पाप में जी रहे हैं, परवाह करने लगता है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "IV, paragraph beginning ״מכאן עלינו ללמוד״",
+      "severity": "minor",
+      "source_quote": "“church services, meetings and church attendance”",
+      "suggested_fix": "Replace ״להשתתפות בתפילות בכנסייה״ with ״להשתתפות בשירותי הכנסייה״ or another phrase that conveys church attendance, not only participation in prayers.",
+      "translation_quote": "״לטקסי הכנסייה, לאספות ולהשתתפות בתפילות בכנסייה״"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "“The Schleitheim Confession”",
+      "suggested_fix": "Consider ״הצהרת האמונה של שלייטהיים״ to make clear that “Confession” refers to a statement of faith, rather than confession of sins.",
+      "translation_quote": "״הווידוי של שלייטהיים״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

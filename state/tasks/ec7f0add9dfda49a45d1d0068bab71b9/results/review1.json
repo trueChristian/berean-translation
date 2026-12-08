@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0470f034-9c92-4288-a3c5-196730e31e04",
+    "response_id": "chatcmpl-EsXhDRE4lyCiL2doZQU163QWTVJsT",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4393
+    }
+  },
+  "received_at": "2026-12-08T08:41:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening salutation and paragraph 2",
+        "severity": "minor",
+        "source_quote": "our dear supporters of the Tape Ministry",
+        "suggested_fix": "Kwa waungaji mkono wetu wapendwa wa Huduma ya Kanda",
+        "translation_quote": "wafuasi wetu wapendwa wa Huduma ya Kanda"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

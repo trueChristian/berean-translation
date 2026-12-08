@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a79eec63-d46b-4c09-a847-5f7900fe89d8",
+    "response_id": "chatcmpl-EsXhEgG5qvr0fg0hqajyjBqJjlN6H",
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9310,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8207,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10186
+    }
+  },
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead paragraph",
+        "severity": "minor",
+        "source_quote": "“The Radical Reformers”",
+        "suggested_fix": "Change “Die Radikalen Reformatoren” to “Die radikalen Reformatoren”.",
+        "translation_quote": "„Die Radikalen Reformatoren“"
+      },
+      {
+        "location": "Section III, first paragraph",
+        "severity": "minor",
+        "source_quote": "“all who wish to drink of one drink”",
+        "suggested_fix": "Use the idiomatic “alle, die aus einem Kelch trinken wollen” to convey sharing one drink.",
+        "translation_quote": "„alle, die aus einem Trank trinken wollen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

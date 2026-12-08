@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc32518b-0b24-4bbd-a4ad-b8cbb73ab648",
+    "response_id": "chatcmpl-EsXgXhNMW4zEPGbcrMz04LYfatdUI",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10175
+    }
+  },
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2",
+        "severity": "major",
+        "source_quote": "After tossing the envied Joseph into a pit",
+        "suggested_fix": "Setelah melempar Yusuf, yang mereka irii, ke dalam sumur",
+        "translation_quote": "Setelah melempar Yusuf yang membuat mereka iri ke dalam sumur"
+      },
+      {
+        "location": "Paragraf 7",
+        "severity": "major",
+        "source_quote": "To silently live in denial and seek no cure",
+        "suggested_fix": "Hidup diam-diam dalam penyangkalan dan tidak mencari obat",
+        "translation_quote": "Hidup dalam penyangkalan diri secara diam-diam dan tidak mencari obat"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

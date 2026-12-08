@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Applying the Lesson, paragraph beginning “Μέσω του Ευαγγελίου…”\",\"severity\":\"minor\",\"source_quote\":\"“then all of life will have been worth it.”\",\"suggested_fix\":\"Replace «τότε όλη η ζωή θα έχει αξίζει τον κόπο» with «τότε όλη η ζωή θα έχει αξία» or «τότε όλη η ζωή θα άξιζε τον κόπο».\",\"translation_quote\":\"«τότε όλη η ζωή θα έχει αξίζει τον κόπο»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 568,
+    "content_evidence_truncated": false,
+    "content_sha256": "de16689ba949b5292095f309591e5c2571180e8c770a39dee3c6eeb89ff141a4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 924,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12526,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12523
+      },
+      "total_tokens": 13598
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

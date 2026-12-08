@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "413f5ae0-be89-419f-b3cf-4538aacdd937",
+    "response_id": "chatcmpl-EsXgpC9UbaXYFVQ9FpAKpxCe1mCTq",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3956
+    }
+  },
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“the proverbial man who lives in a room of mirrors”",
+        "suggested_fix": "“de spreekwoordelijke man die in een kamer vol spiegels woont”",
+        "translation_quote": "“de man voor uit het bekende beeld die in een kamer vol spiegels woont”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“Let God liberate self”",
+        "suggested_fix": "“Laat God je van jezelf bevrijden”",
+        "translation_quote": "“Laat God het zelf bevrijden”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

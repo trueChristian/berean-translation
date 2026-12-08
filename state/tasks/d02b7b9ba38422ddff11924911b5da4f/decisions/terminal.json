@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Κάποτε ζούσα για τον αθλητισμό»",
+      "severity": "minor",
+      "source_quote": "It led only to depression and dissatisfaction.",
+      "suggested_fix": "Replace «την κατάθλιψη και την ανικανοποίητη ζωή» with «την κατάθλιψη και τη δυσαρέσκεια» to convey “dissatisfaction” idiomatically.",
+      "translation_quote": "Όλα αυτά οδηγούσαν μόνο στην κατάθλιψη και την ανικανοποίητη ζωή."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 2, final lines",
+      "severity": "minor",
+      "source_quote": "At home, abroad—",
+      "suggested_fix": "בבית, מחוץ לבית —",
+      "translation_quote": "בבית, בחוץ לארץ —"
+    },
+    {
+      "location": "Poem, stanza 3, line 10",
+      "severity": "minor",
+      "source_quote": "God’s ways are high; His methods sure…",
+      "suggested_fix": "דרכי אלוהים נשגבות; שיטותיו אמינות…",
+      "translation_quote": "דרכי אלוהים נשגבות; שיטותיו בטוחות…"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

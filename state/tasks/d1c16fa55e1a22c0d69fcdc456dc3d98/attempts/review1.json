@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph, Genesis 8:22 quotation\",\"severity\":\"major\",\"source_quote\":\"“...cold and heat, and summer and winter...”\",\"suggested_fix\":\"«...سردی اور گرمی، گرما اور سرما...»\",\"translation_quote\":\"«...سردی اور گرمی، گرمی اور جاڑا...»\"},{\"location\":\"Second image alt text\",\"severity\":\"minor\",\"source_quote\":\"“Yellow birdhouse on a frost-covered fence post in a snowy field.”\",\"suggested_fix\":\"برفیلے کھیت میں کہر سے ڈھکے باڑ کے کھمبے پر پیلا پرندوں کا گھر۔\",\"translation_quote\":\"برف سے ڈھکے کھیت میں کہرے سے جمے باڑ کے کھمبے پر پیلے رنگ کا پرندوں کا گھر۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 801,
+    "content_evidence_truncated": false,
+    "content_sha256": "36c532357fb16e984db304ec73d5e5e8c10923b5344d4120cec73bbe146ad777",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 622,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3842
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

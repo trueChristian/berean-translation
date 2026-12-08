@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d740c846-339d-4da1-99dc-eec9948808c6",
+    "response_id": "chatcmpl-EsXhH4CoVP5lb012Q2KczvE4UuDNy",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6994
+    }
+  },
+  "received_at": "2026-12-08T08:40:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "A bride filled with Christian character has a simple, inexpensive wardrobe",
+        "suggested_fix": "En brud fylld av kristen karaktär har en enkel och anspråkslös garderob",
+        "translation_quote": "En brud fylld av kristen karaktär har en enkel och billig garderob"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

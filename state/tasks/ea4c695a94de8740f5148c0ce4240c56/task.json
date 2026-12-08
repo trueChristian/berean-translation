@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 11666
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 838,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12020,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10917,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12858
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Promises table, item 2: Servants God Uses",
+      "severity": "major",
+      "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
+      "suggested_fix": "Translate the printed meaning that not many who are wise by worldly standards, powerful, or of noble birth are called; retain the explicit reference to being called.",
+      "translation_quote": "“Se på er egen kallelse, bröder: inte många av er var visa enligt världens sätt att se, inte många var mäktiga, inte många förnäma.”"
+    },
+    {
+      "location": "Promises table, item 6: No Condemnation",
+      "severity": "major",
+      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
+      "suggested_fix": "Restore the printed qualification that those in Christ Jesus walk not according to the flesh but according to the Spirit.",
+      "translation_quote": "“Så finns nu ingen fördömelse för dem som är i Kristus Jesus.”"
+    },
+    {
+      "location": "Promises table, item 4: Future glory",
+      "severity": "minor",
+      "source_quote": "“the glory which shall be revealed in us”",
+      "suggested_fix": "Use wording that conveys glory being revealed in us, rather than becoming ours.",
+      "translation_quote": "“den härlighet som ska uppenbaras och bli vår.”"
+    }
+  ],
   "id": "ea4c695a94de8740f5148c0ce4240c56",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ef6787f736045c0acc39db6522b9e5885efbdf3a02011a5e44c542e44ec4c1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09117,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

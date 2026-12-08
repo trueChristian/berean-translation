@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f4b8755-7997-4317-bb83-850b47eea7f9",
+    "response_id": "chatcmpl-EsXhKBFedUyotSHNrLiJryrgWj4dG",
+    "usage": {
+      "completion_tokens": 1061,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 882,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6628
+    }
+  },
+  "received_at": "2026-12-08T08:40:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“the recipient of mercies”",
+        "suggested_fix": "«mottaker av barmhjertighet»",
+        "translation_quote": "«mottaker av nåde»"
+      },
+      {
+        "location": "Paragraph beginning “I must pray in secret, for if I sin by neglecting my closet”",
+        "severity": "minor",
+        "source_quote": "“left of God to dark, if not to damning sin”",
+        "suggested_fix": "«overlatt av Gud til mørk synd, om ikke synd som fører til fortapelse»",
+        "translation_quote": "«overlate deg til mørk synd, om ikke fordømmende synd»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, second line",
+      "severity": "major",
+      "source_quote": "I would give honor, wealth, and pleasure, yea, every earthly good.",
+      "suggested_fix": "θα απαρνιόμουν τιμές, πλούτη και απολαύσεις, ναι, κάθε επίγειο αγαθό.",
+      "translation_quote": "θα χάριζα τιμή, πλούτη και απολαύσεις, ναι, κάθε επίγειο αγαθό."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

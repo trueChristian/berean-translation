@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7b1a2b4-b32e-467c-b52d-02eb68afc64e",
+    "response_id": "chatcmpl-EsXgGaJShc0YIqBSnxYiGT3wKtmxH",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6594
+    }
+  },
+  "received_at": "2026-12-08T08:40:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "歌词，第5行",
+        "severity": "minor",
+        "source_quote": "Why should I gain from His reward?",
+        "suggested_fix": "我为何能得着祂的赏赐？",
+        "translation_quote": "我怎能从祂的赏赐中得益？"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

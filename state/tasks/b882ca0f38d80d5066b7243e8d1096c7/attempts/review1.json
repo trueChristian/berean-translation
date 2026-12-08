@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 10문단, 잠언 인용문\",\"severity\":\"major\",\"source_quote\":\"“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness”\",\"suggested_fix\":\"인용문에 누락된 앞부분을 덧붙이세요. 예: “그는 평생 동안 그녀에게 선을 행하리라… 그녀는 자기 집안 일을 보살피고 게으름의 양식을 먹지 아니하나니”\",\"translation_quote\":\"“그 집안 일을 보살피고 게을리 얻은 양식을 먹지 아니하나니”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 632,
+    "content_evidence_truncated": false,
+    "content_sha256": "c07a0d5f4082835b9cf3174cf4c9a24bffbce56e732f8361a9ca7f657138f49c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 6316
+      },
+      "total_tokens": 6978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

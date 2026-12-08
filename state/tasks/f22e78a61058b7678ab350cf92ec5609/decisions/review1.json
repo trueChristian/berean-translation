@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Holiness paragraph",
+      "severity": "major",
+      "source_quote": "“...or throw off all restraints and become licentious.”",
+      "suggested_fix": "Replace “kuwa wazinzi” with “kuwa watu wapotovu kimaadili” to convey becoming licentious, rather than specifically becoming adulterers.",
+      "translation_quote": "“...au tutatupilia mbali vizuizi vyote na kuwa wazinzi.”"
+    },
+    {
+      "location": "Image 3 alt text and caption",
+      "severity": "major",
+      "source_quote": "alt=\"Principals and matrons of Charity Youth Bible School\"; caption: “Principals & Matrons”",
+      "suggested_fix": "Translate “matrons” as female supervisors or matrons, not as pastors’ wives; for example, change “wake za wachungaji” to “matroni” in both the alt text and caption.",
+      "translation_quote": "alt=\"Wakuu wa shule na wake za wachungaji wa Shule ya Biblia ya Vijana ya Charity\"; caption: “Wakuu wa Shule na Wake za Wachungaji”"
+    },
+    {
+      "location": "Quotation from 2 Corinthians 6:14-7:1",
+      "severity": "major",
+      "source_quote": "“...what fellowship hath righteousness with unrighteousness?”",
+      "suggested_fix": "Replace “uasi” with “uovu” or another standard rendering of “unrighteousness” in this quotation.",
+      "translation_quote": "“...kwa maana haki ina shirika gani na uasi?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

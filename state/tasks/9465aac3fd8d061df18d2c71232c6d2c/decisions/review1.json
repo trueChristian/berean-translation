@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, lyrics, stanza 1, line 2",
+      "severity": "major",
+      "source_quote": "“And render forth in worship strong A thousand voices raise.”",
+      "suggested_fix": "Replace «в крепкой молитве» with wording that conveys strong worship, for example: «И в мощном поклонении тысячи голосов возносят хвалу»; preserve the meaning of worship rather than changing it to prayer.",
+      "translation_quote": "«И в крепкой молитве возносят хвалу тысячи голосов.»"
+    },
+    {
+      "location": "HTML, lyrics, stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "“And by Thy mercies and Thy grace, Our wounded spirits nursed.”",
+      "suggested_fix": "Use «поддерживаются» or «получают заботу» instead of «исцеляются», to convey that wounded spirits are nurtured rather than healed.",
+      "translation_quote": "«И Твоими милостями и благодатью исцеляются наши израненные души.»"
+    },
+    {
+      "location": "HTML, lyrics, stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "“And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.”",
+      "suggested_fix": "Keep the image of hearts bowing and bending without adding the idea of humbling them; for example: «У Твоего престола, Царь Небесный, склони сердца и преклони их».",
+      "translation_quote": "«У Твоего престола, Царь Небесный, склони сердца и смири их.»"
+    },
+    {
+      "location": "HTML, lyrics, stanza 3, line 4",
+      "severity": "minor",
+      "source_quote": "“Oh, nevermore from Thee to wander, Nevermore to roam.”",
+      "suggested_fix": "Use «отдаляться от Тебя» or «уходить от Тебя» rather than «отлучаться», which can imply being excluded or separated by another.",
+      "translation_quote": "«О, больше никогда не отлучаться от Тебя, никогда не блуждать.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

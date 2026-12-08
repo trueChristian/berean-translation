@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e0cf5ca-f4a1-4cfc-8be6-c427f1f4127b",
+    "response_id": "chatcmpl-EsXgDXaQ21RE3uZsgIUQRYjruOQEz",
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13238,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12135,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14156
+    }
+  },
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Still another sobering example…”",
+        "severity": "major",
+        "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)",
+        "suggested_fix": "Replace the quoted wording with a translation of the printed source: «…scopri i tuoi capelli, metti a nudo la gamba, scopri la coscia». Preserve the reference and do not add other parts of the verse.",
+        "translation_quote": "«…scopriti il capo, alza i lembi della veste, scopriti le gambe, attraversa i fiumi». (Is. 47:2)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

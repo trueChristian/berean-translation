@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "“I will that the younger women marry”(1 Timothy 5:14).",
+      "suggested_fix": "«Желаю, чтобы молодые женщины вступали в брак» (1 Тимофею 5:14).",
+      "translation_quote": "«Желаю, чтобы молодые вдовы вступали в брак» (1 Тимофею 5:14)."
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "major",
+      "source_quote": "“he knows we won’t keep any permanent secret from him.”",
+      "suggested_fix": "«он знает, что мы не будем хранить от него никаких тайн».",
+      "translation_quote": "«он знает, что мы не станем скрывать от него ничего, что должно оставаться открытым»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

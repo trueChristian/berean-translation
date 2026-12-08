@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b430363d-9840-4a74-8483-ff62300e3e5d",
+    "response_id": "chatcmpl-EsXh9YkRdmiBReK5TnSGWIau1QzsX",
+    "usage": {
+      "completion_tokens": 1135,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1017,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8701,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7598,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9836
+    }
+  },
+  "received_at": "2026-12-08T08:40:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 1",
+        "severity": "major",
+        "source_quote": "“German Baptist Brethren”",
+        "suggested_fix": "החליפו את «הבפטיסטים הגרמנים» ב«האחים הבפטיסטים הגרמנים» כדי לשמר את שם הקבוצה המובחנת.",
+        "translation_quote": "«הבפטיסטים הגרמנים»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

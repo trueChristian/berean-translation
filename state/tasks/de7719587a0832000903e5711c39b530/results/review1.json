@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "337ffc1f-b968-44a1-9443-6161cf7752b3",
+    "response_id": "chatcmpl-EsY9yuVdCK0sKbKymGZg9arxb3a2t",
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 785,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10029
+      },
+      "total_tokens": 10978
+    }
+  },
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, “Three Dollars’ Worth of God,” line 5",
+        "severity": "minor",
+        "source_quote": "I want ecstasy, not transformation.",
+        "suggested_fix": "আমি চাই পরমানন্দ, রূপান্তর নয়।",
+        "translation_quote": "আমি চাই উন্মাদনা, রূপান্তর নয়।"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "The swarthy fisherman (Peter)",
+        "suggested_fix": "শ্যামবর্ণ মৎস্যজীবী পিতর",
+        "translation_quote": "কৃষ্ণবর্ণ মৎস্যজীবী পিতর"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"We have also printed over 50,000 MP3 messages on over 2,600 discs.\",\"suggested_fix\":\"Replace «hemos grabado» with «hemos impreso»: «También hemos impreso más de 50,000 mensajes MP3 en más de 2,600 discos.»\",\"translation_quote\":\"También hemos grabado más de 50,000 mensajes MP3 en más de 2,600 discos.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c1f39b38d09b1fcc2f934a26e83918bb25ceaf9d4bd9198d54f76c1d3cc5187",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 334,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4133
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

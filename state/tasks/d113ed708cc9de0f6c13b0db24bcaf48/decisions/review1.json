@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "अंतिम अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“He will place the sheep at His right hand and the goats at His left.”",
+      "suggested_fix": "“वह <em>भेड़ों</em> को अपने दाहिनी ओर और <em>बकरियों</em> को अपने बाईं ओर रखेगा।”",
+      "translation_quote": "“वह <em>भेड़ों</em> को अपने दाहिने हाथ और <em>बकरियों</em> को अपने बाएँ हाथ रखेगा।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

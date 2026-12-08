@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "‘그 뒤에 따르는 복’ > ‘저주를 피할 것입니다’ 인용문",
+      "severity": "major",
+      "source_quote": "“upon the families that call not on thy name”",
+      "suggested_fix": "“주의 이름을 부르지 않는 집안들에게”로 고쳐, ‘families’가 가리키는 집안들을 보존하십시오.",
+      "translation_quote": "“주의 이름을 부르지 않는 족속들에게”"
+    },
+    {
+      "location": "‘그 뒤에 따르는 복’ > ‘자녀들이 구원받을 것입니다’ 이스마엘 인용문",
+      "severity": "minor",
+      "source_quote": "“O that Ishmael might live before thee!”",
+      "suggested_fix": "“이스마엘도 주 앞에서 살게 하옵소서!”",
+      "translation_quote": "“이스마엘이나 주 앞에서 살게 하옵소서!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

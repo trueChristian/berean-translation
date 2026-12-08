@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 4535
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1092,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 704,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4750,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3647,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5842
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“Men, women, and children were violated.”",
+      "suggested_fix": "Replace the softened wording with a faithful rendering, such as: „גברים, נשים וילדים עברו התעללות.”",
+      "translation_quote": "„גברים, נשים וילדים נפגעו ונרמסו.”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“family members who were either tortured, maimed, or killed.”",
+      "suggested_fix": "Translate “maimed” as „הוטלו בהם מומים” or another clear equivalent: „בני משפחה שעונו, הוטלו בהם מומים או נהרגו.”",
+      "translation_quote": "„בני משפחה שעונו, הושחתו או נהרגו.”"
+    },
+    {
+      "location": "Paragraph introducing the excerpts",
+      "severity": "major",
+      "source_quote": "“elder of Faith Christian Fellowship”",
+      "suggested_fix": "Preserve the church’s proper name, for example: „זקן בקהילת פיית' כריסטיאן פלושיפ” (or use its established Hebrew name, if one exists).",
+      "translation_quote": "„זקן קהילת ‘אחווה נוצרית נאמנה’”"
+    },
+    {
+      "location": "Paragraph about CD recordings",
+      "severity": "major",
+      "source_quote": "“we will have these messages available to listen to on our call-in phone line.”",
+      "suggested_fix": "Clarify that listeners call the line to hear the recordings: „יהיה אפשר להתקשר לקו הטלפון שלנו ולהאזין למסרים האלה.”",
+      "translation_quote": "„יהיה אפשר להאזין למסרים האלה בקו הטלפון שלנו לקבלת שיחות.”"
+    }
+  ],
   "id": "ea769cec88b71c21b8ccf270b4dbbc9e",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "heb",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8e562fbaafd5497b6ae98c829ad1807c0450e946a096e94f56d89f9efde6d3c6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.087725,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "67ee2ea83458a2f43cbd709eb87191e3f7099f0193d3874c88bb89a4e44be371",
   "translation_model_actual": "gpt-6-luna"

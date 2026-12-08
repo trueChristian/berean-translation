@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Michael Sattler, an ex-monk…”\",\"severity\":\"major\",\"source_quote\":\"“He zealously preached the gospel in the forests and wherever he could find listeners.”\",\"suggested_fix\":\"Replace “בבתי היער” with “ביערות” so the sentence reads: “הוא הטיף בלהט רב ביערות ובכל מקום שבו הצליח למצוא מאזינים.”\",\"translation_quote\":\"“הוא הטיף בבתי היער ובכל מקום שבו הצליח למצוא מאזינים, בלהט רב.”\"},{\"location\":\"Paragraph beginning “The reaction to the death…”\",\"severity\":\"minor\",\"source_quote\":\"“pleading with them to repent and be converted”\",\"suggested_fix\":\"Replace “ולהשתנות” with “ולהיוושע” or “להפוך למאמינים” to convey religious conversion in context.\",\"translation_quote\":\"“מפציר בהם לחזור בתשובה ולהשתנות”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1016,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1ec768761eafe1d9b519ba07cd763eae91037676db5c0ae1ae1a8a0106fbdf3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7506,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6403,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8489
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

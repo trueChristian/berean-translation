@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « Il y aurait beaucoup plus à dire… »",
+      "severity": "major",
+      "source_quote": "« nous considérons l’évangélisme (… ) comme le plus grand obstacle à Dieu’s remnant in these days of ours »",
+      "suggested_fix": "Remplacer « le principal obstacle à l’œuvre de Dieu parmi son reste en ces temps » par « le plus grand obstacle pour le reste de Dieu en ces temps » afin de préserver la cible de l’obstacle, le reste de Dieu lui-même.",
+      "translation_quote": "« nous considérons l’évangélisme (un évangile sans le royaume) comme le principal obstacle à l’œuvre de Dieu parmi son reste en ces temps »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

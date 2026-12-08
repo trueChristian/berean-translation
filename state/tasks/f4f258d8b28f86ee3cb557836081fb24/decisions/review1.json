@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Roadside mailbox and grass beneath the printed Precious Letters from Our Readers heading",
+      "suggested_fix": "سڑک کنارے ڈاک کا صندوق اور ”ہمارے قارئین کے قیمتی خطوط“ کے مطبوعہ عنوان کے نیچے گھاس",
+      "translation_quote": "سڑک کنارے ڈاک کا صندوق اور گھاس، اس کے نیچے چھپا ہوا مطبوعہ عنوان: ہمارے قارئین کے قیمتی خطوط"
+    },
+    {
+      "location": "Second letter, poem title",
+      "severity": "minor",
+      "source_quote": "the poem called A Modest Dress",
+      "suggested_fix": "”باحیا لباس“ کے عنوان سے نظم",
+      "translation_quote": "”سادہ لباس“ کے عنوان سے نظم"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

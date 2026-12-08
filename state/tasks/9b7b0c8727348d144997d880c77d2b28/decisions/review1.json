@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraf pembuka dialog tentang Lisa",
+      "severity": "minor",
+      "source_quote": "“You know her memory has been slipping for a little while.” / “like you told us to”",
+      "suggested_fix": "Gunakan sapaan tunggal yang konsisten untuk lawan bicara: “Anda tahu ingatannya mulai menurun beberapa waktu belakangan ini” dan “seperti yang Anda sarankan.”",
+      "translation_quote": "“Kalian tahu ingatannya mulai menurun beberapa waktu belakangan ini.” / “seperti yang kalian sarankan”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

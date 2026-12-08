@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8abcd834-6c4d-4234-b597-5c0f36ca5d1e",
+    "response_id": "chatcmpl-EsXgFTBYwpBNfL1pUIFc0KvzkDajK",
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 551,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3188,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2085,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3844
+    }
+  },
+  "received_at": "2026-12-08T08:40:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 4",
+        "severity": "minor",
+        "source_quote": "look at God Jehovah",
+        "suggested_fix": "Ersetze „Gott, den HERRN“ durch „Gott, Jehova“, um den im Original ausdrücklich genannten Namen wiederzugeben.",
+        "translation_quote": "auf Gott, den HERRN, zu schauen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

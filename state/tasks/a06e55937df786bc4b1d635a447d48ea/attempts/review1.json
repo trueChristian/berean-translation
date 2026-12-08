@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “By the early 1900s”\",\"severity\":\"major\",\"source_quote\":\"By the early 1900s, the main body of the UBs had merged with the Evangelicals\",\"suggested_fix\":\"انیسویں صدی کے اوائل تک یو بی کے مرکزی دھارے کا انجیلی بشارت کے پیروکاروں کے ساتھ انضمام ہو چکا تھا\",\"translation_quote\":\"انیسویں صدی کے اوائل تک یو بی کے مرکزی دھارے کا انجیلی بشارت کے پیروکاروں کے ساتھ انضمام ہو چکا تھا\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 645,
+    "content_evidence_truncated": false,
+    "content_sha256": "b08d5623723efce373677622eea508bc6a54474846ca8dc004ec35fa3d18e2ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 463,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 305,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8970,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8967
+      },
+      "total_tokens": 9433
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

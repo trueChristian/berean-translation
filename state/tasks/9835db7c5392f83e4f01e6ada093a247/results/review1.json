@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "216797d3-3370-4f4a-8258-882b5c03241b",
+    "response_id": "chatcmpl-EsXgoLxPf2iJ4dYQopEh6t7p6BEgA",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9793
+    }
+  },
+  "received_at": "2026-12-08T08:40:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 첫머리, 철자 맞히기 대회 일화",
+        "severity": "minor",
+        "source_quote": "“The winning word was chrysanthemum – I can still spell it today!”",
+        "suggested_fix": "“우승 단어는 ‘chrysanthemum(국화)’였어요. 지금도 철자를 쓸 수 있어요!”처럼 원문의 구체적인 단어도 보존해 주세요.",
+        "translation_quote": "“우승 단어는 ‘국화’였어요. 지금도 철자를 쓸 수 있어요!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

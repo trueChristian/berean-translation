@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "पैरा 4, पैरा 5 और अंतिम पैरा",
+      "severity": "major",
+      "source_quote": "“when we come together to meet the Godhead”; “where the Godhead has received their due”; “tell the Godhead how glorious they are”",
+      "suggested_fix": "इन तीनों जगह सामूहिक त्रिएक परमेश्वर के अर्थ को स्पष्ट करें: “परमेश्वरत्व” के बदले “त्रिएक परमेश्वर” लिखें। अंतिम पैरा में “परमेश्वर कितने महिमामय हैं” के बदले “त्रिएक परमेश्वर कितने महिमामय हैं” लिखें, ताकि स्रोत का सामूहिक संदर्भ बना रहे।",
+      "translation_quote": "“परमेश्वरत्व से मिलने”; “परमेश्वरत्व को उसका उचित सम्मान मिला हो”; “परमेश्वर कितने महिमामय हैं”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

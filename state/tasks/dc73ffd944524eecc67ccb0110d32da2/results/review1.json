@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a8c86d57-20bd-406e-9756-4ecd2509fd1c",
+    "response_id": "chatcmpl-EsXgqPbldfuuhdhJr1h2NGaEpml0g",
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5037
+    }
+  },
+  "received_at": "2026-12-08T08:40:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Hay grabaciones en CD…”",
+        "severity": "minor",
+        "source_quote": "“available to listen to on our call-in phone line”",
+        "suggested_fix": "Replace «nuestra línea telefónica de acceso por llamada» with «nuestra línea telefónica a la que se puede llamar para escucharlos».",
+        "translation_quote": "“estos mensajes estarán disponibles para escucharlos en nuestra línea telefónica de acceso por llamada”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz beginnend „Es ist möglich, dass wir regelmäßig Danke sagen“",
+      "severity": "major",
+      "source_quote": "„grateful people should show their gratitude by making a difference in their lives.“",
+      "suggested_fix": "„Ebenso sollten dankbare Menschen ihre Dankbarkeit dadurch zeigen, dass sie in ihrem Leben etwas bewirken.“",
+      "translation_quote": "„Ebenso sollten dankbare Menschen ihre Dankbarkeit dadurch zeigen, dass sie ihr Leben verändert.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

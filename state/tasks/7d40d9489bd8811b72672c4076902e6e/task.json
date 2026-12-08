@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6702
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 986,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 764,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7015,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5912,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8001
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "‘그 뒤에 따르는 복’ > ‘저주를 피할 것입니다’ 인용문",
+      "severity": "major",
+      "source_quote": "“upon the families that call not on thy name”",
+      "suggested_fix": "“주의 이름을 부르지 않는 집안들에게”로 고쳐, ‘families’가 가리키는 집안들을 보존하십시오.",
+      "translation_quote": "“주의 이름을 부르지 않는 족속들에게”"
+    },
+    {
+      "location": "‘그 뒤에 따르는 복’ > ‘자녀들이 구원받을 것입니다’ 이스마엘 인용문",
+      "severity": "minor",
+      "source_quote": "“O that Ishmael might live before thee!”",
+      "suggested_fix": "“이스마엘도 주 앞에서 살게 하옵소서!”",
+      "translation_quote": "“이스마엘이나 주 앞에서 살게 하옵소서!”"
+    }
+  ],
   "id": "7d40d9489bd8811b72672c4076902e6e",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "kor",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/296f43808ca2fe0b249c27ca7fa69727fdd23f65a9410c4e63a1f3424099c98a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088695,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6-luna"

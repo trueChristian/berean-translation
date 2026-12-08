@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, first stanza, lines 8–10",
+      "severity": "major",
+      "source_quote": "“But intellect / Without respect / For men.”",
+      "suggested_fix": "Ersätt raderna med: “men hade förstånd / utan respekt / för människor.”",
+      "translation_quote": "“men saknade respekt / för människor.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

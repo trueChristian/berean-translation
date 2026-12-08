@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26eb7d19-2307-4cdc-918b-49d48241bdc6",
+    "response_id": "chatcmpl-EsY9e5jE1i9ljEUxRVLDvq4mgAOfw",
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11697,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 11694
+      },
+      "total_tokens": 12474
+    }
+  },
+  "received_at": "2026-12-08T08:40:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heiligheid, paragraph beginning “Wees heilig”",
+        "severity": "major",
+        "source_quote": "“all of our holiness is actually the holiness of Jesus imparted to us as we yield ourselves to Him.”",
+        "suggested_fix": "Vervang “die ons wordt toegerekend” door “die ons wordt meegedeeld” of “die ons wordt geschonken” om het overdragen van Jezus’ heiligheid te behouden.",
+        "translation_quote": "“al onze heiligheid is in werkelijkheid de heiligheid van Jezus, die ons wordt toegerekend wanneer we ons aan Hem overgeven.”"
+      },
+      {
+        "location": "Afbeelding 3, alt-tekst en bijschrift",
+        "severity": "major",
+        "source_quote": "alt=\"Principals and matrons of Charity Youth Bible School\"; caption: “Charity Youth Bible School 2007 • Principals & Matrons”",
+        "suggested_fix": "Vertaal “matrons” als vrouwelijke toezichthouders of begeleidsters; bijvoorbeeld: “Directeuren en vrouwelijke begeleidsters van Charity Youth Bible School” en “Directeuren &amp; begeleidsters”.",
+        "translation_quote": "alt=\"Directeuren en echtgenotes van directeuren van Charity Youth Bible School\"; caption: “Charity Youth Bible School 2007 • Directeuren &amp; echtgenotes van directeuren”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycket som börjar ”Min man är utmattad”\",\"severity\":\"major\",\"source_quote\":\"to “heap on coals of fire” by giving the angry army officer a solar panel\",\"suggested_fix\":\"Ändra till ”för att ’lägga glödande kol på huvudet på’ den arga arméofficeren genom att ge honom en solpanel” så att den fullständiga bilden i uttrycket bevaras.\",\"translation_quote\":\"för att ”hopra glödande kol” genom att ge den arga arméofficeren en solpanel\"},{\"location\":\"Stycket som börjar ”Det ger mitt sinne vila”\",\"severity\":\"major\",\"source_quote\":\"It’s cold (45 degrees or colder in the morning).\",\"suggested_fix\":\"Ange temperaturen i en form som inte kan misstolkas som Celsius, till exempel ”Det är kallt (45 °F, cirka 7 °C, eller kallare på morgonen).”\",\"translation_quote\":\"Det är kallt (45 grader eller kallare på morgonen).\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 939,
+    "content_evidence_truncated": false,
+    "content_sha256": "bb33b55887fd681b591ea82d03def2b8174c3d627e7e1ce825ba74de99a1dfba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6499,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 6496
+      },
+      "total_tokens": 7330
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

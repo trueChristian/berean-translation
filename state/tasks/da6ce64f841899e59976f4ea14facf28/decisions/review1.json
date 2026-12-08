@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 7",
+      "severity": "major",
+      "source_quote": "While idleness is the devil’s workshop, busyness can be his tranquilizer.",
+      "suggested_fix": "Η αργία είναι το εργαστήρι του διαβόλου, ενώ η πολυάσχολη ζωή μπορεί να είναι το ηρεμιστικό του.",
+      "translation_quote": "Αν η αργία είναι το εργαστήρι του διαβόλου, η πολυάσχολη ζωή μπορεί να είναι το ηρεμιστικό του."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

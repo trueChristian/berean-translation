@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第5段，彼得前书3:3-4引文",
+      "severity": "major",
+      "source_quote": "“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel; 4 But let it be the hidden man of the heart...”",
+      "suggested_fix": "将引文开头改为：“你们的妆饰，不要重在外面的妆饰，如编头发、戴金饰、穿衣服；4 只要重在里面存着长久不坏的温柔、安静的心……”",
+      "translation_quote": "“不要以外面的装饰为妆饰，只在乎编头发、戴金饰、穿美衣；4 只要以里面存着长久不坏的温柔、安静的心为妆饰……”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Holiness paragraph\",\"severity\":\"major\",\"source_quote\":\"“...or throw off all restraints and become licentious.”\",\"suggested_fix\":\"Replace “kuwa wazinzi” with “kuwa watu wapotovu kimaadili” to convey becoming licentious, rather than specifically becoming adulterers.\",\"translation_quote\":\"“...au tutatupilia mbali vizuizi vyote na kuwa wazinzi.”\"},{\"location\":\"Image 3 alt text and caption\",\"severity\":\"major\",\"source_quote\":\"alt=\\\"Principals and matrons of Charity Youth Bible School\\\"; caption: “Principals & Matrons”\",\"suggested_fix\":\"Translate “matrons” as female supervisors or matrons, not as pastors’ wives; for example, change “wake za wachungaji” to “matroni” in both the alt text and caption.\",\"translation_quote\":\"alt=\\\"Wakuu wa shule na wake za wachungaji wa Shule ya Biblia ya Vijana ya Charity\\\"; caption: “Wakuu wa Shule na Wake za Wachungaji”\"},{\"location\":\"Quotation from 2 Corinthians 6:14-7:1\",\"severity\":\"major\",\"source_quote\":\"“...what fellowship hath righteousness with unrighteousness?”\",\"suggested_fix\":\"Replace “uasi” with “uovu” or another standard rendering of “unrighteousness” in this quotation.\",\"translation_quote\":\"“...kwa maana haki ina shirika gani na uasi?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1329,
+    "content_evidence_truncated": false,
+    "content_sha256": "70d58798ca3b8f8f53b869794e4ba3ccc8b951fe2213814b1e8815c239ba5ddb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1133,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13468
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

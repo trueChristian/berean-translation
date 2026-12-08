@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lektionens fokus, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“emotions are not retained when a person is converted.”\",\"suggested_fix\":\"Ändra till en formulering som bevarar innebörden att känslorna inte bevaras vid omvändelsen, till exempel: ”I förra lektionen lärde vi oss att känslorna inte bevaras när en människa blir omvänd.”\",\"translation_quote\":\"”känslorna inte försvinner när en människa blir omvänd.”\"},{\"location\":\"Tillämpning av lektionen, paragraph beginning “Visionen av det stora perspektivet är tro.”\",\"severity\":\"major\",\"source_quote\":\"“this holy trio of faith, hope, and joy”\",\"suggested_fix\":\"Ändra ”denna heliga treenighet av tro, hopp och glädje” till ”denna heliga trio av tro, hopp och glädje”.\",\"translation_quote\":\"”denna heliga treenighet av tro, hopp och glädje”\"},{\"location\":\"Sångtexten, second line\",\"severity\":\"minor\",\"source_quote\":\"“Let the world deride or pity”\",\"suggested_fix\":\"Ändra ”Låt världen håna eller ömma” till exempelvis ”Låt världen håna eller ömka”.\",\"translation_quote\":\"”Låt världen håna eller ömma”\"},{\"location\":\"Rubriken under ”LEKTIONENS BIBELTEXTER”, avsnittet om Habackuk\",\"severity\":\"minor\",\"source_quote\":\"“THE CHOICE TO REJOICE”\",\"suggested_fix\":\"Rätta versaliseringen till ”VALET ATT GLÄDJA SIG”.\",\"translation_quote\":\"”VALet ATT GLÄDJA SIG”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1487,
+    "content_evidence_truncated": false,
+    "content_sha256": "81cb80d483e1e7740a59e95459837586ad8b696422f246dc12ad2772a8900cc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11702
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

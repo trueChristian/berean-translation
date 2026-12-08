@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef60f7c2-3777-4444-8af3-28d31807f515",
+    "response_id": "chatcmpl-EsXgWoLkbMkpNLSqnUMX0mOjRabrR",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9516,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8413,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10384
+    }
+  },
+  "received_at": "2026-12-08T08:40:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة المقتبسة من التثنية 6:7",
+        "severity": "major",
+        "source_quote": "“And thou shalt teach them diligently unto thy children”",
+        "suggested_fix": "«وعلّمها لأولادك باجتهاد»",
+        "translation_quote": "«وقصّها على أولادك»"
+      },
+      {
+        "location": "الخاتمة، الفقرة الأخيرة",
+        "severity": "major",
+        "source_quote": "“people who are dealing with severe memory loss need love, gentleness, and patience from their family members.”",
+        "suggested_fix": "«يحتاج الأشخاص الذين يعانون فقدانًا حادًا للذاكرة إلى المحبة واللطف والصبر من أفراد أسرهم.»",
+        "translation_quote": "«يحتاج أفراد الأسرة الذين يتعاملون مع من يعانون فقدانًا حادًا للذاكرة إلى أن يقدّموا لهم المحبة واللطف والصبر.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

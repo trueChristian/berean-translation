@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "457cd98f-0f7b-960a-b8df-1bb5995d31b2",
+    "response_id": "chatcmpl-EsY4KsJdKacw0pO6UuSBnweoXUqMc",
+    "usage": {
+      "completion_tokens": 1112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 953,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7958
+      },
+      "total_tokens": 9073
+    }
+  },
+  "received_at": "2026-12-08T08:40:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о постоянной молитвенной жизни",
+        "severity": "minor",
+        "source_quote": "“a pattern of victorious living”",
+        "suggested_fix": "«образец победоносной жизни»",
+        "translation_quote": "«путь победоносного жития»"
+      },
+      {
+        "location": "Абзац о прекращении молитвы",
+        "severity": "minor",
+        "source_quote": "“the flow of His power slows to a trickle”",
+        "suggested_fix": "«поток Его силы становится тонкой струйкой»",
+        "translation_quote": "«поток Его силы иссякает»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

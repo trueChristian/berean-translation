@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Quoted speech, first blockquote paragraph",
+      "severity": "major",
+      "source_quote": "Get back to the very place you ran from",
+      "suggested_fix": "Gaan terug na die einste plek waarvandaan jy gevlug het",
+      "translation_quote": "Gaan terug na die einste plek waarvoor jy gevlug het"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

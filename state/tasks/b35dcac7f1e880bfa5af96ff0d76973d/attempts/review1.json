@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7, Revelation 2:2 quotation\",\"severity\":\"minor\",\"source_quote\":\"“I know all the things you do. I have seen your hard work and your patient endurance.”\",\"suggested_fix\":\"Use consistent address in both sentences, for example: “Ek ken alles wat jy doen. Ek het jou harde werk en jou volharding gesien.”\",\"translation_quote\":\"“Ek ken alles wat julle doen. Ek het jou harde werk en jou volharding gesien.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 502,
+    "content_evidence_truncated": false,
+    "content_sha256": "580ef6e8575bb846f4acbe4ef5b2e5378f7327f405c5cfd5e6369e45cc25ac75",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3047
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

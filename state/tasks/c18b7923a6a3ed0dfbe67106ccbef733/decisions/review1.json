@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, citation d’Exode 19:3-6",
+      "severity": "major",
+      "source_quote": "“then ye shall be a peculiar treasure unto me above all people”",
+      "suggested_fix": "Remplacer « vous m’appartiendrez entre tous les peuples » par « vous serez mon trésor particulier parmi tous les peuples » afin de préserver l’idée d’un peuple précieux appartenant spécialement à Dieu.",
+      "translation_quote": "« Maintenant, si vous écoutez ma voix et si vous gardez mon alliance, vous m’appartiendrez entre tous les peuples »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

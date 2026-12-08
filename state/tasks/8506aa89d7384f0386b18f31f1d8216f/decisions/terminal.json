@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Before we start our day”; Swedish paragraph beginning “Innan vi börjar arbetsdagen”",
+      "severity": "minor",
+      "source_quote": "“our Almighty God who is our supplier”",
+      "suggested_fix": "Överväg den idiomatiska formuleringen ”vår allsmäktige Gud, som förser oss” för att tydliggöra att Gud är den som förser dem.",
+      "translation_quote": "“vår Allsmäktige Gud, som förser oss”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo «Prendersi cura di una persona con demenza», frase sui pericoli della guida\",\"severity\":\"major\",\"source_quote\":\"The danger of driving a car or a buggy is twofold.\",\"suggested_fix\":\"Sostituire «passeggino» con «veicolo leggero» (o un termine italiano che indichi un veicolo guidabile, non un passeggino).\",\"translation_quote\":\"I pericoli legati alla guida di un’auto o di un passeggino sono due.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 493,
+    "content_evidence_truncated": false,
+    "content_sha256": "46721227af26283b514debe05e1ac0029ce40104fefa06d7066d490acd7a8c2f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10263
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "594e0958-82ee-44ed-aa00-a2237eb2e354",
+    "response_id": "chatcmpl-EsY6o3rLdUyYiWwQEocpVZEWXbixL",
+    "usage": {
+      "completion_tokens": 439,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 296,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3164
+      },
+      "total_tokens": 3606
+    }
+  },
+  "received_at": "2026-12-08T08:40:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 7",
+        "severity": "major",
+        "source_quote": "While idleness is the devil’s workshop, busyness can be his tranquilizer.",
+        "suggested_fix": "Η αργία είναι το εργαστήρι του διαβόλου, ενώ η πολυάσχολη ζωή μπορεί να είναι το ηρεμιστικό του.",
+        "translation_quote": "Αν η αργία είναι το εργαστήρι του διαβόλου, η πολυάσχολη ζωή μπορεί να είναι το ηρεμιστικό του."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

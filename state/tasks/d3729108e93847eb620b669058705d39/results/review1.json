@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ea80d2be-ecb1-48ee-b63e-9a36ba4548c1",
+    "response_id": "chatcmpl-EsYAKhzpEaqG8W0W0laJEWZLBxkD9",
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8145
+      },
+      "total_tokens": 9090
+    }
+  },
+  "received_at": "2026-12-08T08:40:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „1860, weniger als 50 Jahre …“",
+        "severity": "major",
+        "source_quote": "less than 50 years after these two men passed from the scene",
+        "suggested_fix": "less than 50 Jahre nach dem Tod dieser beiden Männer",
+        "translation_quote": "weniger als 50 Jahre nachdem diese beiden Männer von der Bildfläche verschwunden waren"
+      },
+      {
+        "location": "Absatz beginnend „Ich bin sicher, dass jeder von uns …“",
+        "severity": "major",
+        "source_quote": "when looking back at our life’s work 225 years from now",
+        "suggested_fix": "wenn wir in 225 Jahren auf unser Lebenswerk zurückblicken",
+        "translation_quote": "mit Blick auf das Lebenswerk, das wir in 225 Jahren hinterlassen"
+      },
+      {
+        "location": "Absatz beginnend „Leider drängte der Weggang …“",
+        "severity": "minor",
+        "source_quote": "the Victorian or “Gilded Age” of prosperity",
+        "suggested_fix": "das viktorianische Zeitalter oder das „Gilded Age“ des Wohlstands",
+        "translation_quote": "das viktorianische Zeitalter oder das „Goldene Zeitalter“ des Wohlstands"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

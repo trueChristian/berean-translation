@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section\",\"severity\":\"minor\",\"source_quote\":\"ENCOURAGEMENT FOR YOUNGER SISTERS\",\"suggested_fix\":\"TAHADHARI KWA DADA WADOGO\",\"translation_quote\":\"ENCOURAGEMENT FOR YOUNGER SISTERS\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 257,
+    "content_evidence_truncated": false,
+    "content_sha256": "506ed345151ed8d20550bff7b3357417321ed507ccc0aa14c4828645a89cdf98",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6188,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8014
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

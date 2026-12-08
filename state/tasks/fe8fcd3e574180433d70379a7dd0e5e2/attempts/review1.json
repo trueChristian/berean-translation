@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"בית 1, שורה 2\",\"severity\":\"major\",\"source_quote\":\"“And render forth in worship strong A thousand voices raise.”\",\"suggested_fix\":\"Replace with wording that says a thousand voices are raised in strong worship, e.g. «ובפולחן עז נישא אליך אלף קולות.»\",\"translation_quote\":\"«ונרים אליך בקול תפילה אלף קולות.»\"},{\"location\":\"בית 2, שורה 2\",\"severity\":\"major\",\"source_quote\":\"“And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.”\",\"suggested_fix\":\"Restore the plea addressed to the King of Heaven to bring hearts to bow, for example: «ולפני כסאך, מלך השמים, הבא את הלבבות להשתחוות ולהיכנע.»\",\"translation_quote\":\"«ומול כסאך, מלך השמים, הבא את הלבבות להשתחוות ולהיכנע.»\"},{\"location\":\"בית 2, שורה 3\",\"severity\":\"major\",\"source_quote\":\"“You rule and reign in majesty, Man moves at Thy command.”\",\"suggested_fix\":\"Use «בהוד» to describe God's majesty rather than implying rule and control are themselves majestic, e.g. «אתה מולך ושולט בהוד; האדם פועל לפי ציוויך.»\",\"translation_quote\":\"«אתה מולך ושולט בהוד, האדם נע לפי ציוויך.»\"},{\"location\":\"בית 3, שורה 1\",\"severity\":\"major\",\"source_quote\":\"“We come into Thy presence, Lord, With cheerful hearts to bring,”\",\"suggested_fix\":\"Restore the sense that they come with cheerful hearts in order to bring their gifts and praise: «אנו באים אל נוכחותך, אדון, בלב שמח, להביא»\",\"translation_quote\":\"«אנו באים אל נוכחותך, אדון, בלב שמח להביא»\"},{\"location\":\"בית 3, שורה 4\",\"severity\":\"major\",\"source_quote\":\"“Oh, nevermore from Thee to wander, Nevermore to roam.”\",\"suggested_fix\":\"Use a rendering of wandering away from God and roaming, e.g. «אה, לעולם לא נסטה ממך, לעולם לא ננדוד.»\",\"translation_quote\":\"«אה, לעולם לא נתרחק ממך, לעולם לא נתעה.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2174,
+    "content_evidence_truncated": false,
+    "content_sha256": "71a4a6ac39a1ddc756f3d676fd3f0e48681da22f76dd085f16f4837865335ba0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1965,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1962
+      },
+      "total_tokens": 2493
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

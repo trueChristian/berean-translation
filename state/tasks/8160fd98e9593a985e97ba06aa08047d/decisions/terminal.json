@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, párrafo 12",
+      "severity": "minor",
+      "source_quote": "“creative self-abandonment”",
+      "suggested_fix": "«creativa entrega de uno mismo»",
+      "translation_quote": "«generoso olvido de uno mismo»"
+    },
+    {
+      "location": "HTML, párrafo 11",
+      "severity": "minor",
+      "source_quote": "“self-gratification and self-esteem”",
+      "suggested_fix": "«la autosatisfacción y la autoestima»",
+      "translation_quote": "«la autocomplacencia y la autoestima»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

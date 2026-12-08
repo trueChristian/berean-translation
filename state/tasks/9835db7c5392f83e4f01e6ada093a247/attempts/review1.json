@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 첫머리, 철자 맞히기 대회 일화\",\"severity\":\"minor\",\"source_quote\":\"“The winning word was chrysanthemum – I can still spell it today!”\",\"suggested_fix\":\"“우승 단어는 ‘chrysanthemum(국화)’였어요. 지금도 철자를 쓸 수 있어요!”처럼 원문의 구체적인 단어도 보존해 주세요.\",\"translation_quote\":\"“우승 단어는 ‘국화’였어요. 지금도 철자를 쓸 수 있어요!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 522,
+    "content_evidence_truncated": false,
+    "content_sha256": "16a1a40dbf6036f2dd90e5d0296b697d780acd5a5e484b19380102499669dd3a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9793
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

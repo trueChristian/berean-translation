@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Diktets første strofe",
+      "severity": "major",
+      "source_quote": "“Him to avenge her.”",
+      "suggested_fix": "Endre «ham om å hjelpe henne» til «ham om å skaffe henne rett» eller «ham om å hevne henne», slik at meningen om å få rettferdighet blir bevart.",
+      "translation_quote": "«ham om å hjelpe henne»"
+    },
+    {
+      "location": "Diktets første strofe",
+      "severity": "major",
+      "source_quote": "“But intellect / Without respect / For men.”",
+      "suggested_fix": "Ta med at dommeren var intelligent, for eksempel: «Men han var klok, / uten respekt / for mennesker.»",
+      "translation_quote": "«men manglet respekt / for mennesker.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

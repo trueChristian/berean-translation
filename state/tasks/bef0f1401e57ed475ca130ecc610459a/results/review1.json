@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2afc11dd-3f1a-4959-8288-e3b790813de2",
+    "response_id": "chatcmpl-EsXgjuccxNXSqmKvAFnDjQHvQWpGZ",
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4494
+    }
+  },
+  "received_at": "2026-12-08T08:40:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo 3",
+        "severity": "minor",
+        "source_quote": "Liz was two years younger and one of two children.",
+        "suggested_fix": "Liz era dois anos mais nova e uma de duas crianças.",
+        "translation_quote": "Liz era dois anos mais nova e uma de dois filhos."
+      },
+      {
+        "location": "HTML, parágrafo 4",
+        "severity": "minor",
+        "source_quote": "This was the first time in years that either one had gone to an actual church service.",
+        "suggested_fix": "Foi a primeira vez em anos que qualquer um dos dois participava de um culto de fato.",
+        "translation_quote": "Foi a primeira vez em anos que qualquer um dos dois participava de um culto em uma igreja de verdade."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

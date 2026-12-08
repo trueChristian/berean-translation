@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, final line\",\"severity\":\"minor\",\"source_quote\":\"That through my words Christ would be shining to them.\",\"suggested_fix\":\"damit Christus durch meine Worte für sie erstrahlt.\",\"translation_quote\":\"damit Christus durch meine Worte für sie sichtbar wird.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 337,
+    "content_evidence_truncated": false,
+    "content_sha256": "18d93ba54e28dfd89921614772eb1c90ab72d2cab9229200ac62239a6f062a27",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2459
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

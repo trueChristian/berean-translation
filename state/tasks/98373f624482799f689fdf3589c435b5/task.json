@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 13015
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1197,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 770,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13369,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12266,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14566
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "4. Komplikasjoner, 1 Kor 10:20–24 quotation",
+      "severity": "major",
+      "source_quote": "“But I say, that the things which the Gentiles sacrifice, they sacrifice to devils, and not to God”",
+      "suggested_fix": "«Men jeg sier at det hedningene ofrer, ofrer de til onde ånder og ikke til Gud.»",
+      "translation_quote": "«Men det de ofrer, ofrer de til onde ånder og ikke til Gud.»"
+    },
+    {
+      "location": "4. Komplikasjoner, 1 Kor 10:20–24 quotation",
+      "severity": "major",
+      "source_quote": "“Do we provoke the Lord to jealousy?”",
+      "suggested_fix": "«Vekker vi Herrens sjalusi?»",
+      "translation_quote": "«Eller vil vi vekke Herrens harme?»"
+    },
+    {
+      "location": "1. Gagner det?, første avsnitt",
+      "severity": "minor",
+      "source_quote": "“Webster’s dictionary describes expedient this way: governed by self-interest, something done to achieve a quick solution.”",
+      "suggested_fix": "«Websters ordbok beskriver “expedient” slik: styrt av egeninteresse; noe man gjør for å oppnå en rask løsning.»",
+      "translation_quote": "«Websters ordbok beskriver «gagner» slik: styrt av egeninteresse, noe man gjør for å oppnå en rask løsning.»"
+    },
+    {
+      "location": "Avslutningsavsnitt",
+      "severity": "minor",
+      "source_quote": "“we seek the spiritual wealth of our fellow man over our own, personal, ‘best’ interests.”",
+      "suggested_fix": "«søker vi våre medmenneskers åndelige beste framfor våre egne personlige «beste» interesser.»",
+      "translation_quote": "«søker vi vår medmenneskes åndelige beste framfor våre egne personlige «beste» interesser.»"
+    }
+  ],
   "id": "98373f624482799f689fdf3589c435b5",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "nob",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.128565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6-luna"

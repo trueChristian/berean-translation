@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 4, quotation of Psalm 16:10",
+      "severity": "major",
+      "source_quote": "“For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.”",
+      "suggested_fix": "«For du vil ikke overgi min sjel til dødsriket; du vil ikke la din Hellige se forgjengelsen.»",
+      "translation_quote": "«For du overgir ikke min sjel til dødsriket, du lar ikke din trofaste tjener se graven.»"
+    },
+    {
+      "location": "Article paragraph 5, quotation of Romans 13:2",
+      "severity": "major",
+      "source_quote": "“they that resist shall receive to themselves damnation”",
+      "suggested_fix": "«de som gjør det, skal føre fordømmelse over seg selv»",
+      "translation_quote": "«de som gjør det, skal få sin dom»"
+    },
+    {
+      "location": "Article paragraph 5, quotation of Acts 5:29",
+      "severity": "minor",
+      "source_quote": "“obey God rather than men”",
+      "suggested_fix": "«adlyde Gud mer enn mennesker»",
+      "translation_quote": "«lydig Gud mer enn mennesker»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

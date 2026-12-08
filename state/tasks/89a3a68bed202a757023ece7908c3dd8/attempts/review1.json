@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"PG: Promises of God, item 6 (Romans 8:1)\",\"severity\":\"major\",\"source_quote\":\"“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”\",\"suggested_fix\":\"”پس اب جو مسیح یسوع میں ہیں اور جسم کے مطابق نہیں بلکہ روح کے مطابق چلتے ہیں، اُن پر سزا کا حکم نہیں۔“\",\"translation_quote\":\"”پس اب جو مسیح یسوع میں ہیں اُن پر سزا کا حکم نہیں۔“\"},{\"location\":\"PG: Promises of God, item 9 (1 Corinthians 10:13)\",\"severity\":\"major\",\"source_quote\":\"“There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able;”\",\"suggested_fix\":\"”تم پر کوئی ایسی آزمائش نہیں آئی جو انسانوں پر عام طور پر نہیں آتی؛ لیکن خدا سچا ہے، وہ تمہیں تمہاری طاقت سے بڑھ کر آزمائش میں نہیں پڑنے دے گا؛“\",\"translation_quote\":\"”تم کسی ایسی آزمائش میں نہیں پڑے جو انسان کی برداشت سے باہر ہو اور خدا سچا ہے۔ وہ تم کو تمہاری طاقت سے زیادہ آزمائش میں نہ پڑنے دے گا“\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1404,
+    "content_evidence_truncated": false,
+    "content_sha256": "f91130d131353f49a8a73263857ffeee239797c741435f4c6f396183f40b0776",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 453,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12485,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11382,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13246
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

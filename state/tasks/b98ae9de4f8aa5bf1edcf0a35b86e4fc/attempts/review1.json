@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Gränser och glädje”\",\"severity\":\"major\",\"source_quote\":\"“as an evil doer, even unto bonds, the word of God is not bound” (2 Timothy 2:9)\",\"suggested_fix\":\"Återge även den utelämnade delen av citatet, till exempel: ”även om vi lider som en brottsling, ja, ända till bojor, är Guds ord inte bundet” (Andra Timotheosbrevet 2:9).\",\"translation_quote\":\"”Guds ord inte bundet” (Andra Timoteusbrevet 2:9)\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 532,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d61336240a5090fe741d1886bf7905f8adc07c3c083dcf5f1cb50bb39274580",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9438
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

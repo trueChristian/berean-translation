@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, first stanza, line 4\",\"severity\":\"major\",\"source_quote\":\"“Him to avenge her.”\",\"suggested_fix\":\"Replace “Amwokoe” with “Amlipizie kisasi” to preserve the meaning that the judge was asked to avenge her.\",\"translation_quote\":\"“Amwokoe.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 337,
+    "content_evidence_truncated": false,
+    "content_sha256": "81c587fc9a3557e7d2827ba31c6ce9a43e0b05dfa7a2abdc139fa2fca8b62294",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2348,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2345
+      },
+      "total_tokens": 3215
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

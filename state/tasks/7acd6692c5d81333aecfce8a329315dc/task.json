@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4828
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 660,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 470,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5182,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 5179
+        },
+        "total_tokens": 5842
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "अनुच्छेद 9",
+      "severity": "minor",
+      "source_quote": "“by the birth of His Spirit within us”",
+      "suggested_fix": "अर्थ स्पष्ट करने के लिए लिखें: “हमारे भीतर उसके आत्मा के जन्म के द्वारा” → “हमारे भीतर उसके आत्मा के निवास करने से”।",
+      "translation_quote": "“हममें उसके आत्मा के जन्म के द्वारा”"
+    },
+    {
+      "location": "अनुच्छेद 10",
+      "severity": "minor",
+      "source_quote": "“today’s modern American corner church”",
+      "suggested_fix": "“कोने के चर्च” के शाब्दिक प्रयोग की जगह आशय के अनुरूप “आज के आधुनिक अमेरिकी स्थानीय चर्च” लिखें।",
+      "translation_quote": "“आज के आधुनिक अमेरिकी कोने के चर्च”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:40:20+00:00",
   "id": "7acd6692c5d81333aecfce8a329315dc",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "hin",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8c32f46a6f0b797d8f378e39a9924c449ace593d3adfceebe411e0406ecaf1fb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

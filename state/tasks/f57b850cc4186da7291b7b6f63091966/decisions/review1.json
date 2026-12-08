@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Artikelns avsnitt VI, stycket som börjar ”För det tredje kommer man att fråga”",
+      "severity": "major",
+      "source_quote": "“Shall one be a magistrate if one should be chosen as such?”",
+      "suggested_fix": "Ändra ”Ska man vara domare om man blir vald till en sådan tjänst?” till exempelvis ”Ska man inneha ett offentligt ämbete om man blir vald till det?”",
+      "translation_quote": "”Ska man vara domare om man blir vald till en sådan tjänst?”"
+    },
+    {
+      "location": "Artikelns avsnitt VI, sista stycket",
+      "severity": "major",
+      "source_quote": "“it is not appropriate for a Christian to serve as a magistrate” och “The government magistracy is according to the flesh”",
+      "suggested_fix": "Ändra ”tjänstgöra som domare” till exempelvis ”inneha ett offentligt ämbete” och ”Den världsliga domarmakten” till ”Det världsliga ämbetsväsendet” eller motsvarande. Källtexten handlar om magistrats-/myndighetsämbetet, inte enbart domartjänst.",
+      "translation_quote": "”det inte är lämpligt för en kristen att tjänstgöra som domare” och ”Den världsliga domarmakten hör till köttet”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79e84799-b177-4539-a8a4-2ad935ac1ffc",
+    "response_id": "chatcmpl-EsXh8cKgfT5W9fmzPHuRgiEI6gQAx",
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5091,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6894
+    }
+  },
+  "received_at": "2026-12-08T08:40:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 12, list of leisure activities",
+        "severity": "minor",
+        "source_quote": "“knee-boarding”",
+        "suggested_fix": "Replace „Knieski“ with „Kneeboarding“ (or a clear German equivalent such as „Kneeboardfahren“).",
+        "translation_quote": "„Knieski“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

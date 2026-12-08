@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Формула ПСЦ верного слуги: расшифровка ВБ\",\"severity\":\"minor\",\"source_quote\":\"SG: Sovereignty of God\",\"suggested_fix\":\"ВБ: верховная власть Бога\",\"translation_quote\":\"ВБ: власть Бога\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 330,
+    "content_evidence_truncated": false,
+    "content_sha256": "46e74b9cf4f04628c1f1bffc9975bbc9f03270c523db7fb39ba225789cd37fde",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12056,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10953,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

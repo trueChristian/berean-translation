@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf ilustrasi tentang surat kakek\",\"severity\":\"major\",\"source_quote\":\"“what Grandpa would want me to do”\",\"suggested_fix\":\"“apa yang kakek ingin saya lakukan”\",\"translation_quote\":\"“apa yang ingin kakek lakukan”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 309,
+    "content_evidence_truncated": false,
+    "content_sha256": "1137dd457b4aef3270b84a0969763e3a0cb62c7384f576ba084f8907b165f327",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 441,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 350,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3526,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2423,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3967
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "31c09e6f674449ddbb4421a85c3a8ab4",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -28,10 +27,73 @@
         },
         "total_tokens": 8779
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1146,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 564,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9133,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8030,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10279
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “My life wasn’t without challenges”",
+      "severity": "major",
+      "source_quote": "“I enjoyed serving as a deacon in our church”",
+      "suggested_fix": "Replace „דיקן בקהילה שלנו” with „דיאקון בכנסייה שלנו” (or another conventional Hebrew term for a church deacon).",
+      "translation_quote": "„נהניתי לשרת כדיקן בקהילה שלנו”"
+    },
+    {
+      "location": "Paragraph beginning “Another call came from an unfamiliar number”",
+      "severity": "major",
+      "source_quote": "“He prayed right then, interceding on my behalf.”",
+      "suggested_fix": "Replace „והפגיע תחינה למעני” with „והפציר בתפילה למעני” or „התפלל כמתווך למעני” so it conveys intercession in prayer.",
+      "translation_quote": "„הוא התפלל מיד, והפגיע תחינה למעני.”"
+    },
+    {
+      "location": "Paragraph beginning “Later, his disciples were feeling extra merciful”",
+      "severity": "major",
+      "source_quote": "“But Jesus said not seven times but seventy times seven.”",
+      "suggested_fix": "Replace „שבעים ושבע פעמים” with „שבעים פעמים שבע” to preserve the source’s number.",
+      "translation_quote": "„אבל ישוע אמר: לא שבע פעמים, אלא שבעים ושבע פעמים.”"
+    },
+    {
+      "location": "Paragraph beginning “My life wasn’t without challenges”",
+      "severity": "minor",
+      "source_quote": "“my job paid well and was fulfilling”",
+      "suggested_fix": "Add that the job paid well, for example: „העבודה שלי הייתה מתגמלת היטב ומספקת.”",
+      "translation_quote": "„העבודה שלי הייתה מתגמלת ומספקת.”"
+    },
+    {
+      "location": "Paragraph beginning “Another call came from an unfamiliar number”",
+      "severity": "minor",
+      "source_quote": "“He was very caring but not curious”",
+      "suggested_fix": "Use „לא חקרני” or „לא שאל שאלות מתוך סקרנות” rather than „לא חטטן,” which can imply nosiness.",
+      "translation_quote": "„הוא היה אכפתי מאוד, אך לא חטטן”"
+    },
+    {
+      "location": "Heading “Is there a difference between forgiveness and reconciliation?”",
+      "severity": "minor",
+      "source_quote": "“Is there a difference between forgiveness and reconciliation?”",
+      "suggested_fix": "Change „האם יש הבדל בין סליחה לפיוס?” to „האם יש הבדל בין סליחה לפיוס?” is not idiomatic; use „האם יש הבדל בין סליחה לבין פיוס?”",
+      "translation_quote": "„האם יש הבדל בין סליחה לפיוס?”"
+    }
+  ],
   "id": "e8115f029f44ad26e0fbc9fb9809dd34",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "heb",
@@ -120,11 +182,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/590abebdb8ef62571fc2e188bd2fa231708cd71f5dfe786ecad326a284e5fd9c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +202,7 @@
     "total_reserved_usd": 0.090299,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fc8b06f54059b02794784360a712e2291222e1747a28dc33feaa9c8533204fa1",
   "translation_model_actual": "gpt-6-luna"

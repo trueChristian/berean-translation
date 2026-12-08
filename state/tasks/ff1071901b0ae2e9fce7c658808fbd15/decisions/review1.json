@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, opening quotation (Genesis 18:19)",
+      "severity": "major",
+      "source_quote": "“that the LORD may bring upon Abraham that which he hath spoken of him.”",
+      "suggested_fix": "«para que o SENHOR faça vir sobre Abraão aquilo que falou a respeito dele.»",
+      "translation_quote": "«para que o SENHOR faça vir sobre Abraão o que lhe prometeu.»"
+    },
+    {
+      "location": "Article, first section, item 3",
+      "severity": "major",
+      "source_quote": "“His son Isaac was probably a child of God from his earliest years.”",
+      "suggested_fix": "«Seu filho Isaque provavelmente foi filho de Deus desde os primeiros anos.»",
+      "translation_quote": "«Seu filho Isaque provavelmente foi filho de Deus desde os primeiros anos.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

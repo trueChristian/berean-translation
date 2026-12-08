@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang suhu musim kemarau",
+      "severity": "major",
+      "source_quote": "It’s cold (45 degrees or colder in the morning).",
+      "suggested_fix": "Udara dingin (7 derajat Celsius atau lebih dingin pada pagi hari).",
+      "translation_quote": "Udara dingin (45 derajat atau lebih dingin pada pagi hari)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

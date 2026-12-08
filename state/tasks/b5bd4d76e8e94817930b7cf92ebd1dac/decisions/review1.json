@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Mais tarde, seus discípulos...”",
+      "severity": "major",
+      "source_quote": "“...only for them to sin against you again and quickly seek restitution?”",
+      "suggested_fix": "Replace “e logo exigir que você a reembolse” with “e logo procurar reparar o dano” to preserve the offender as the one seeking to make amends.",
+      "translation_quote": "“...só para essa pessoa pecar contra você de novo e logo exigir que você a reembolse?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

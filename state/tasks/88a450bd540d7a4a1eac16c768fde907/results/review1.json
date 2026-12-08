@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "753943c8-efcc-44f9-a606-5f75513e1b5d",
+    "response_id": "chatcmpl-EsXgCwsyT0DMJ1nphIloQJrEljBhq",
+    "usage": {
+      "completion_tokens": 971,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8200
+    }
+  },
+  "received_at": "2026-12-08T08:40:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রারম্ভিক উদ্ধৃতি; প্রথম তালিকাভুক্ত বিষয়",
+        "severity": "minor",
+        "source_quote": "“he will command his children and his household after him”",
+        "suggested_fix": "“সে তার সন্তানদের এবং তার অধীনস্থ গৃহপরিজনদের আদেশ দেবে”",
+        "translation_quote": "“সে তার সন্তানদের ও তার পরবর্তী গৃহপরিজনদের আদেশ দেবে”"
+      },
+      {
+        "location": "“এই কর্তব্যের উৎস” → “খ্রিষ্টের জন্য সব প্রতিভা কাজে লাগানোর আকাঙ্ক্ষা”",
+        "severity": "minor",
+        "source_quote": "“the authority of a master is another talent”",
+        "suggested_fix": "“মনিবের কর্তৃত্ব আরেকটি প্রতিভা”",
+        "translation_quote": "“প্রভুর কর্তৃত্ব আরেকটি প্রতিভা”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

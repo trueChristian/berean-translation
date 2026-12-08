@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "Daniel, even when prime minister of a kingdom",
+      "suggested_fix": "Daniel, selbst als Ministerpräsident eines Königreichs",
+      "translation_quote": "Daniel wurde selbst als erster Minister eines Königreichs"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "Declension, inconsistency, formality, and backsliding",
+      "suggested_fix": "Niedergang, Wankelmut, Formalismus und Abfall",
+      "translation_quote": "Niedergang, Wankelmut, Formwesen und Abfall"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

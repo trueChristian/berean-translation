@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lesson Texts, Psalm 42:3-6",
+      "severity": "major",
+      "source_quote": "“I had gone with the multitude, I went with them to the house of God”",
+      "suggested_fix": "Replace “eu costumava ir com a multidão; eu a conduzia à casa de Deus” with “eu ia com a multidão; ia com ela à casa de Deus” to preserve that the speaker went with the group rather than led it.",
+      "translation_quote": "“eu costumava ir com a multidão; eu a conduzia à casa de Deus”"
+    },
+    {
+      "location": "Metadata, title",
+      "severity": "minor",
+      "source_quote": "The Christian and His Emotion",
+      "suggested_fix": "For closer title fidelity, use “O cristão e sua emoção”.",
+      "translation_quote": "O cristão e suas emoções"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

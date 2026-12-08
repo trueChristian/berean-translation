@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, “We can’t give what we don’t have” paragraph",
+      "severity": "minor",
+      "source_quote": "“He gives us the healing words and the burden to pray.”",
+      "suggested_fix": "Replace “den Antrieb, zu beten” with “die Last, für sie zu beten” to preserve the sense of a prayer burden.",
+      "translation_quote": "“Er schenkt uns heilende Worte und den Antrieb, zu beten.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

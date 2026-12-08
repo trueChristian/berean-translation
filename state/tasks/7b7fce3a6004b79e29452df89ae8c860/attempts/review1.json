@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third letter, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"May the Lord continue to prosper the work he has committed into your hands.\",\"suggested_fix\":\"Mag die Here voortgaan om die werk wat Hy aan julle toevertrou het, voorspoedig te maak.\",\"translation_quote\":\"Mag die Here voortgaan om die werk wat Hy aan julle toevertrou het, te voorspoedig.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "555352a1030f0108198627c6700ddeb2a46ba5ecb42636f88f57d55e83b32d9f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4085
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

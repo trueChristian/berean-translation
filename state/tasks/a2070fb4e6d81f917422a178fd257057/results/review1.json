@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0aa750d1-a6e9-4abe-88aa-bb3463eef44b",
+    "response_id": "chatcmpl-EsXgSI54xW4ubAnhEGqgFDJNJF63Z",
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5008
+    }
+  },
+  "received_at": "2026-12-08T08:40:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third quotation in the list",
+        "severity": "minor",
+        "source_quote": "The weekend was refreshing, sitting under the sound of the truth proclaimed from God’s Word",
+        "suggested_fix": "Het weekend was verkwikkend: we luisterden naar de waarheid die vanuit Gods Woord werd verkondigd",
+        "translation_quote": "Het weekend was verkwikkend: we zaten onder het geluid van de waarheid die vanuit Gods Woord werd verkondigd"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

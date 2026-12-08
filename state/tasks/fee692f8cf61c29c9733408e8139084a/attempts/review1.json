@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening blockquote (1 Corinthians 6:19)\",\"severity\":\"major\",\"source_quote\":\"“your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own”\",\"suggested_fix\":\"“너희 몸이 너희 안에 계신 성령의 전인 줄을 알지 못하느냐? 너희 몸은 하나님께로부터 받은 것이며 너희 자신의 것이 아니니라.”\",\"translation_quote\":\"“너희 몸이 너희 안에 계신 성령의 전인 줄을 알지 못하느냐? 너희는 하나님께로부터 성령을 받았으며, 너희 자신의 것이 아니니라.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 664,
+    "content_evidence_truncated": false,
+    "content_sha256": "edc05de27813d8264f6c45807403db9dfba65663c3349693ac3b0a9b268fbdb7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13688,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12585,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14537
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

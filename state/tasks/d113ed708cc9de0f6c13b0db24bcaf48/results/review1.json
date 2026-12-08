@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c83a36bd-17a6-4c73-a234-6257d14a3734",
+    "response_id": "chatcmpl-EsaQT07pmgE1kz3csvshFMPARQN5v",
+    "usage": {
+      "completion_tokens": 495,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 345,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1409,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3007
+    }
+  },
+  "received_at": "2026-12-08T08:40:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“He will place the sheep at His right hand and the goats at His left.”",
+        "suggested_fix": "“वह <em>भेड़ों</em> को अपने दाहिनी ओर और <em>बकरियों</em> को अपने बाईं ओर रखेगा।”",
+        "translation_quote": "“वह <em>भेड़ों</em> को अपने दाहिने हाथ और <em>बकरियों</em> को अपने बाएँ हाथ रखेगा।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

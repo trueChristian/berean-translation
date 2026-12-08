@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9dbae7d2-1a1e-4975-91c5-99712bb67f7c",
+    "response_id": "chatcmpl-EsXhVbcDNDMLvPS1KQlcyXkvByfFf",
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2227,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4258
+    }
+  },
+  "received_at": "2026-12-08T08:40:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, first bold paragraph",
+        "severity": "minor",
+        "source_quote": "Our desire is to foster a free flow of edification, inspiration and burden from us to you, and you to us.",
+        "suggested_fix": "Lengo letu ni kuendeleza mtiririko huru wa kujengana, kutiana moyo na kushirikishana mizigo kati yetu nanyi, na nanyi nasi.",
+        "translation_quote": "Tamaa yetu ni kuendeleza mtiririko huru wa kujengana, kutiana moyo na kushirikishana mizigo kati yetu nanyi, na nanyi nasi."
+      },
+      {
+        "location": "Article HTML, letter to Charity",
+        "severity": "minor",
+        "source_quote": "they are a great encouragement to me in my ‘plain walk’.",
+        "suggested_fix": "...nao hunitia moyo sana katika maisha yangu ya kuvaa mavazi ya kawaida.",
+        "translation_quote": "...nao hunitia moyo sana katika ‘matembezi yangu ya unyenyekevu’."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

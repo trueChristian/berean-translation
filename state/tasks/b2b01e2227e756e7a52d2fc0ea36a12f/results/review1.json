@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc049a72-98a4-4d63-8df2-e3d5a54d3a8c",
+    "response_id": "chatcmpl-EsXgRiecP3IMaIaBuu13wG7sHr5Sv",
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9616,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8513,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10648
+    }
+  },
+  "received_at": "2026-12-08T08:40:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا تاریخی بیان؛ تاریخِ پرواز",
+        "severity": "minor",
+        "source_quote": "On August 6<sup>th</sup>, 1945",
+        "suggested_fix": "6 اگست، 1945",
+        "translation_quote": "6 اگست<sup>th</sup>، 1945"
+      },
+      {
+        "location": "جوہری ہتھیاروں کے نتائج؛ تاریخِ جاپانی ہتھیار ڈالنے",
+        "severity": "minor",
+        "source_quote": "on August 25<sup>th</sup> 1945",
+        "suggested_fix": "25 اگست 1945",
+        "translation_quote": "25 اگست<sup>th</sup> 1945"
+      },
+      {
+        "location": "جوہری ہتھیاروں سے متعلق پیراگراف",
+        "severity": "minor",
+        "source_quote": "In the 16<sup>th</sup> century",
+        "suggested_fix": "سولہویں صدی میں",
+        "translation_quote": "16<sup>th</sup> صدی میں"
+      },
+      {
+        "location": "فرمانبرداری اور ایمان والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "Obedience is not optional.Faith without obedience is a lie.",
+        "suggested_fix": "فرمانبرداری اختیاری نہیں۔ ایمان بغیر فرمانبرداری کے جھوٹ ہے۔",
+        "translation_quote": "فرمانبرداری اختیاری نہیں۔ایمان بغیر فرمانبرداری کے جھوٹ ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Tabel PG: Janji-janji Allah, ayat 21 (Mzm. 139:17,18)\",\"severity\":\"major\",\"source_quote\":\"“How precious also are thy thoughts unto me, O God! How great is the sum of them!”\",\"suggested_fix\":\"Ganti bagian awal kutipan dengan: “Betapa berharganya pikiran-pikiran-Mu bagiku, ya Allah! Betapa besar jumlahnya!”\",\"translation_quote\":\"“Betapa sulitnya bagi-Ku memahami pikiran-Mu, ya Allah! Betapa besar jumlahnya!”\"},{\"location\":\"Tabel PG: Janji-janji Allah, ayat 6 (Rm. 8:1)\",\"severity\":\"major\",\"source_quote\":\"“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”\",\"suggested_fix\":\"Tambahkan klausa yang hilang, misalnya: “Demikianlah sekarang tidak ada penghukuman bagi mereka yang ada di dalam Kristus Yesus, yang hidup tidak menurut daging, tetapi menurut Roh.”\",\"translation_quote\":\"“Demikianlah sekarang tidak ada penghukuman bagi mereka yang ada di dalam Kristus Yesus.”\"},{\"location\":\"Alt teks gambar\",\"severity\":\"minor\",\"source_quote\":\"“God’s measuring stick of faithfulness”\",\"suggested_fix\":\"Ubah menjadi “Tolok ukur Allah berupa kesetiaan” agar kesetiaan merujuk pada kesetiaan pelayan kepada panggilan Allah, bukan kesetiaan Allah.\",\"translation_quote\":\"“Tolok ukur kesetiaan Allah”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1384,
+    "content_evidence_truncated": false,
+    "content_sha256": "ceb5532eb0d0ae9e4556817f83bdcc642942b1ecc9071123a52fb0b1d95f3d5d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11924,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10821,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

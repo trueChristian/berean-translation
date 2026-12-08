@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third paragraph",
+      "severity": "major",
+      "source_quote": "“everything; without Whom He could do nothing.”",
+      "suggested_fix": "Ändra till: ”allt; utan honom kunde han inte göra någonting.” Då syftar ”honom” på Fadern, liksom ”Whom” i källtexten.",
+      "translation_quote": "”allt; utan vilken han inte kunde göra någonting.”"
+    },
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“picked up a bucket of paint and threw it on the freshly painted picture”",
+      "suggested_fix": "Ändra till: ”tog upp en färghink och kastade den på den nymålade bilden.”",
+      "translation_quote": "”tog han upp en färghink och kastade färgen över den nymålade bilden.”"
+    },
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“Yes, sir, I spoiled your picture—but I saved your life!”",
+      "suggested_fix": "Överväg en naturligare svensk tilltalad form, till exempel: ”Ja, jag förstörde er bild – men jag räddade ert liv!”",
+      "translation_quote": "”Ja, herrn, jag förstörde er bild – men jag räddade ert liv!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

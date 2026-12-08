@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“in the walks of business, winging my thoughts in aspirations to the heaven”",
+      "suggested_fix": "“en mis actividades laborales, elevando mis pensamientos al cielo en aspiraciones”",
+      "translation_quote": "“en las actividades cotidianas, elevando mis pensamientos al cielo en súplicas”"
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "“the highest of the social joys would be at an end”",
+      "suggested_fix": "“las mayores alegrías de la vida social llegarían a su fin”",
+      "translation_quote": "“las mayores alegrías de esa vida social acabarían”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

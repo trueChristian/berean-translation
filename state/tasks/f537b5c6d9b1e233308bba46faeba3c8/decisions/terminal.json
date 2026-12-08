@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, heading “Eliminate Medications” / “दवाएँ बंद करें”",
+      "severity": "minor",
+      "source_quote": "Eliminate Medications",
+      "suggested_fix": "हानिकारक दवाओं से बचें",
+      "translation_quote": "दवाएँ बंद करें"
+    },
+    {
+      "location": "HTML, quotation of Galatians 5:22-23",
+      "severity": "minor",
+      "source_quote": "“longsuffering, gentleness, goodness, faith, meekness, temperance”",
+      "suggested_fix": "“धीरज, कोमलता, भलाई, विश्वास, नम्रता और संयम”",
+      "translation_quote": "“धीरज, कृपा, भलाई, विश्वास, नम्रता और संयम”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d619e2b3-d383-4643-80c8-c07ca17b68a6",
+    "response_id": "chatcmpl-EsXh4x0MoBSG24VHYUTPte7zLPQDL",
+    "usage": {
+      "completion_tokens": 1146,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10279
+    }
+  },
+  "received_at": "2026-12-08T08:40:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “My life wasn’t without challenges”",
+        "severity": "major",
+        "source_quote": "“I enjoyed serving as a deacon in our church”",
+        "suggested_fix": "Replace „דיקן בקהילה שלנו” with „דיאקון בכנסייה שלנו” (or another conventional Hebrew term for a church deacon).",
+        "translation_quote": "„נהניתי לשרת כדיקן בקהילה שלנו”"
+      },
+      {
+        "location": "Paragraph beginning “Another call came from an unfamiliar number”",
+        "severity": "major",
+        "source_quote": "“He prayed right then, interceding on my behalf.”",
+        "suggested_fix": "Replace „והפגיע תחינה למעני” with „והפציר בתפילה למעני” or „התפלל כמתווך למעני” so it conveys intercession in prayer.",
+        "translation_quote": "„הוא התפלל מיד, והפגיע תחינה למעני.”"
+      },
+      {
+        "location": "Paragraph beginning “Later, his disciples were feeling extra merciful”",
+        "severity": "major",
+        "source_quote": "“But Jesus said not seven times but seventy times seven.”",
+        "suggested_fix": "Replace „שבעים ושבע פעמים” with „שבעים פעמים שבע” to preserve the source’s number.",
+        "translation_quote": "„אבל ישוע אמר: לא שבע פעמים, אלא שבעים ושבע פעמים.”"
+      },
+      {
+        "location": "Paragraph beginning “My life wasn’t without challenges”",
+        "severity": "minor",
+        "source_quote": "“my job paid well and was fulfilling”",
+        "suggested_fix": "Add that the job paid well, for example: „העבודה שלי הייתה מתגמלת היטב ומספקת.”",
+        "translation_quote": "„העבודה שלי הייתה מתגמלת ומספקת.”"
+      },
+      {
+        "location": "Paragraph beginning “Another call came from an unfamiliar number”",
+        "severity": "minor",
+        "source_quote": "“He was very caring but not curious”",
+        "suggested_fix": "Use „לא חקרני” or „לא שאל שאלות מתוך סקרנות” rather than „לא חטטן,” which can imply nosiness.",
+        "translation_quote": "„הוא היה אכפתי מאוד, אך לא חטטן”"
+      },
+      {
+        "location": "Heading “Is there a difference between forgiveness and reconciliation?”",
+        "severity": "minor",
+        "source_quote": "“Is there a difference between forgiveness and reconciliation?”",
+        "suggested_fix": "Change „האם יש הבדל בין סליחה לפיוס?” to „האם יש הבדל בין סליחה לפיוס?” is not idiomatic; use „האם יש הבדל בין סליחה לבין פיוס?”",
+        "translation_quote": "„האם יש הבדל בין סליחה לפיוס?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

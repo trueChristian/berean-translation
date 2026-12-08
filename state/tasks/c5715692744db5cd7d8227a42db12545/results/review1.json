@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "efb24ad0-f69a-4617-aaed-901f8d2c6d55",
+    "response_id": "chatcmpl-EsXh8bSaAQGzHpNgRz2SRdmcicoMM",
+    "usage": {
+      "completion_tokens": 536,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4547
+    }
+  },
+  "received_at": "2026-12-08T08:40:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 10",
+        "severity": "major",
+        "source_quote": "Cole plopped the kitten by the shed and it scampered back to its mama.",
+        "suggested_fix": "Cole meletakkan anak kucing itu di dekat gudang, lalu anak kucing itu berlari kecil kembali kepada induknya.",
+        "translation_quote": "Cole meletakkan anak kucing itu di dekat gudang, lalu ia berlari kecil kembali ke induknya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

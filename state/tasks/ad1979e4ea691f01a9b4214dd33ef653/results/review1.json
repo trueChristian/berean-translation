@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6289d6bd-bf30-42c9-888e-252b9b9f9718",
+    "response_id": "chatcmpl-EsXhNEkunwdqTNB1J0idAEOAtaSFz",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5395,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7402
+    }
+  },
+  "received_at": "2026-12-08T08:40:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, 1 Timothy quotation",
+        "severity": "major",
+        "source_quote": "“I will that the younger women marry”",
+        "suggested_fix": "“मैं चाहती हूँ कि जवान स्त्रियाँ विवाह करें”",
+        "translation_quote": "“मैं चाहती हूँ कि जवान विधवाएँ विवाह करें”"
+      },
+      {
+        "location": "Paragraph 9, husband’s trust",
+        "severity": "major",
+        "source_quote": "“he knows we won’t keep any permanent secret from him”",
+        "suggested_fix": "“वह जानता है कि हम उससे कोई भी राज़ हमेशा के लिए गुप्त नहीं रखेंगी”",
+        "translation_quote": "“वह जानता है कि हम उससे कोई भी स्थायी बात गुप्त नहीं रखेंगे”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

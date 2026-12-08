@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: parágrafo iniciado por “Cozinhar, é claro...”",
+      "severity": "minor",
+      "source_quote": "Cooking, of course, really comes down to a question of remembering to set timers and take things off the stove or out of the oven at the appropriate time.",
+      "suggested_fix": "<p>Cozinhar, é claro, acaba sendo uma questão de lembrar de programar os temporizadores e tirar as coisas do fogão ou do forno na hora certa.</p>",
+      "translation_quote": "<p> cozinhar, é claro, acaba sendo uma questão de lembrar de programar os temporizadores e tirar as coisas do fogão ou do forno na hora certa.</p>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

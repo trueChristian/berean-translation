@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e659cf8d-a422-41a7-ab92-4f74721f11ff",
+    "response_id": "chatcmpl-EsXh4yvvPiuVRRVM7tAZBzNAEwFgb",
+    "usage": {
+      "completion_tokens": 965,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9866
+    }
+  },
+  "received_at": "2026-12-08T08:40:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Matthäus 7,28–29 quotation",
+        "severity": "minor",
+        "source_quote": "“the people were astonished at his doctrine”",
+        "suggested_fix": "Replace „dass sich die Volksmenge über seine Lehre entsetzte“ with „dass die Volksmenge über seine Lehre erstaunt war“ to preserve the sense of astonishment without implying horror or dismay.",
+        "translation_quote": "„dass sich die Volksmenge über seine Lehre entsetzte“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

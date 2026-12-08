@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03127892-0507-4a79-873d-1c4d32e66742",
+    "response_id": "chatcmpl-EsXgquz3YRly0Xd3BcU11DmJjVxL1",
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5399
+    }
+  },
+  "received_at": "2026-12-08T08:41:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 8",
+        "severity": "major",
+        "source_quote": "He served as a minister in several different churches in the United States for 26 years.",
+        "suggested_fix": "Υπηρέτησε ως λειτουργός σε διάφορες εκκλησίες στις Ηνωμένες Πολιτείες επί 26 χρόνια.",
+        "translation_quote": "Υπηρέτησε ως διάκονος σε διάφορες εκκλησίες στις Ηνωμένες Πολιτείες επί 26 χρόνια."
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Featured Board Member—Joe & Liz Tindall",
+        "suggested_fix": "Προβεβλημένο μέλος του διοικητικού συμβουλίου—Τζο και Λιζ Τίνταλ",
+        "translation_quote": "Προβεβλημένα μέλη του διοικητικού συμβουλίου—Τζο και Λιζ Τίνταλ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

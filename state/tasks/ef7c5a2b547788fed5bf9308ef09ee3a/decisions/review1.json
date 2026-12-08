@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Nostro marito ha piena fiducia…»",
+      "severity": "major",
+      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+      "suggested_fix": "Mantieni i numeri dei versetti stampati nella fonte: «(Proverbi 13-16, 24, 27)».",
+      "translation_quote": "«Lei gli farà del bene . . . tutti i giorni della sua vita. . . Ella sorveglia l’andamento della sua casa e non mangia il pane dell’ozio» (Proverbi 31:12-16, 24, 27)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
