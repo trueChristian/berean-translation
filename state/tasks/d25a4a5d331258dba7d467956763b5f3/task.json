@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "fcf4d8854d344eb88f77d61dc6380fb3",
   "campaign": "auto-3cb19a30542a6050f545075a9dc8fc1080414b2040e23428340ba8f509fcf632",
   "created_at": "2026-12-07T09:10:35+00:00",
   "events": [
@@ -48,200 +47,31 @@
         },
         "total_tokens": 18041
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 87,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 55,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9451,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 9448
+        },
+        "total_tokens": 9538
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, opening Scripture quotation (Matthew 4:18-22)",
-      "severity": "major",
-      "source_quote": "they straightway left their nets, and followed him ... and he called them",
-      "suggested_fix": "“তাকে অনুগ্রহ করলো” বদলে “তাঁকে অনুসরণ করল” এবং “তিনি তাদের কল করলেন” বদলে “তিনি তাঁদের ডাকলেন” লিখুন।",
-      "translation_quote": "তারা তৎক্ষণাৎ তাদের জাল ছেড়ে তাকে অনুগ্রহ করলো ... তিনি তাদের কল করলেন"
-    },
-    {
-      "location": "html, John the Baptist introduction and Matthew 3:11-12 quotation",
-      "severity": "major",
-      "source_quote": "John the Baptist ... with water unto repentance ... whose shoes I am not worthy to bear ... Whose fan is in his hand ... purge his floor ... gather his wheat into the garner ... burn up the chaff",
-      "suggested_fix": "“যোহান বার্তাহাকার” বদলে “বাপ্তিস্মদাতা যোহন” লিখুন। উদ্ধৃতির সংশ্লিষ্ট অংশগুলি করুন: “অনুতাপের জন্য জল দিয়ে”, “যাঁর জুতো বহন করারও আমি যোগ্য নই”, “তাঁর হাতে কুলা রয়েছে; তিনি তাঁর খামার সম্পূর্ণ পরিষ্কার করবেন এবং তাঁর গম গোলায় সংগ্রহ করবেন; কিন্তু তুষ অনির্বাণ আগুনে পুড়িয়ে দেবেন”।",
-      "translation_quote": "যোহান বার্তাহাকার ... পানি দিয়ে তত্পরতার জন্য ... তাঁর জুতো বাঁধারও ... তাঁর হাতে ঝাড়ির ছাড়ের মতো একটি কাঁটা ... তাঁর তৃণক্ষেত্র ... তাঁর গম দর্শনে গুদামে ... ভূস্কুলকে"
-    },
-    {
-      "location": "html, paragraph following Matthew 3:11-12",
-      "severity": "major",
-      "source_quote": "the baptism of the Holy Ghost and fire ... like a winnowing breeze ... established on principles not known before",
-      "suggested_fix": "“পবিত্র আত্মা ও আগুনের তীর্থ” বদলে “পবিত্র আত্মা ও আগুনের বাপ্তিস্ম”, “ঝাঁকুনি দেয়া বাতাসের মতো” বদলে “তুষ উড়িয়ে দেওয়া বাতাসের মতো”, এবং শেষ অংশটি “যে রাজ্য আগে অজানা ছিল এমন নীতির ওপর প্রতিষ্ঠিত” করুন।",
-      "translation_quote": "পবিত্র আত্মা ও আগুনের তীর্থ ... ঝাঁকুনি দেয়া বাতাসের মতো ... যে রাজ্য আগের মতো নীতি-নীতিতে স্থাপিত ছিল না"
-    },
-    {
-      "location": "html, paragraph beginning “The principles of this new kingdom”",
-      "severity": "major",
-      "source_quote": "In the Sermon on the Mount ... challenged the most pious Pharisee",
-      "suggested_fix": "“পর্বতারোহীর বক্তৃতায়” বদলে “পর্বতপ্রদত্ত উপদেশে” এবং “সবচেয়ে ধার্মিক ফারিসীরকেও পরীক্ষা করেছিল” বদলে “সবচেয়ে ধর্মনিষ্ঠ ফরীশীকেও চ্যালেঞ্জের মুখে ফেলেছিল” লিখুন।",
-      "translation_quote": "পর্বতারোহীর বক্তৃতায় ... সবচেয়ে ধার্মিক ফারিসীরকেও পরীক্ষা করেছিল"
-    },
-    {
-      "location": "html, Luke 8:1-3 quotation",
-      "severity": "major",
-      "source_quote": "preaching and shewing the glad tidings of the kingdom of God",
-      "suggested_fix": "“রাজ্যের আনন্দময় সুসমাচার প্রচার করে” বদলে “ঈশ্বরের রাজ্যের সুসমাচার প্রচার ও ঘোষণা করতে করতে” লিখুন।",
-      "translation_quote": "রাজ্যের আনন্দময় সুসমাচার প্রচার করে"
-    },
-    {
-      "location": "html, John 20:15-16 quotation",
-      "severity": "major",
-      "source_quote": "Woman, why weepest thou? whom seekest thou?",
-      "suggested_fix": "“রন্দ্রী, তুমি কেন কাঁদছ? তুমি কাদের খুঁজছ?” বদলে “নারী, তুমি কেন কাঁদছ? তুমি কাকে খুঁজছ?” লিখুন।",
-      "translation_quote": "রন্দ্রী, তুমি কেন কাঁদছ? তুমি কাদের খুঁজছ?"
-    },
-    {
-      "location": "html, Luke 5:21 quotation",
-      "severity": "major",
-      "source_quote": "Who is this which speaketh blasphemies? Who can forgive sins, but God alone?",
-      "suggested_fix": "উদ্ধৃত প্রশ্নগুলি করুন: “এ কে, যে ঈশ্বরনিন্দা করছে? একমাত্র ঈশ্বর ছাড়া আর কে পাপ ক্ষমা করতে পারে?” এতে অমূলক “এই কেবল মূর্খ” বাদ যাবে এবং ইংরেজি শব্দটিরও অনুবাদ হবে।",
-      "translation_quote": "এই কেবল মূর্খ, কে এই যে blasphemies বলছে? কে পাপ ক্ষমা করতে পারে, কিন্তু একমাত্র ঈশ্বর?"
-    },
-    {
-      "location": "html, paragraph beginning “To follow Jesus is to leave your sins”",
-      "severity": "major",
-      "source_quote": "we settle for a form of godliness that falls short of Christ’s righteousness. We settle for a religion that is doable.",
-      "suggested_fix": "সংশ্লিষ্ট বাক্য দুটি করুন: “আমরা ধার্মিকতার এমন এক বাহ্যিক রূপেই সন্তুষ্ট হই, যা খ্রিস্টের ধার্মিকতার মানে পৌঁছায় না। আমরা এমন এক ধর্মেই সন্তুষ্ট হই, যা নিজেদের সামর্থ্যে পালন করা যায়।”",
-      "translation_quote": "আমরা এমন এক মায়ামৃত্যো ধর্ম গ্রহণ করে নিই যা খ্রিস্টের ধার্মিকতার তুলনায় কম। আমরা এমন এক ধর্মে সাধ করি যা সম্ভবসাধ্য।"
-    },
-    {
-      "location": "html, introduction to Romans 10:3",
-      "severity": "major",
-      "source_quote": "The apostle Paul",
-      "suggested_fix": "“প্রভু পল” বদলে “প্রেরিত পৌল” লিখুন।",
-      "translation_quote": "প্রভু পল"
-    },
-    {
-      "location": "html, paragraph beginning “The blood of Jesus”",
-      "severity": "major",
-      "source_quote": "The “righteousness of God” is imputed through forgiveness ... Either way, the “righteousness of God” is attributed to the work of Christ on the cross.",
-      "suggested_fix": "“ক্ষমার মাধ্যমে সংখ্যায় দেয়া হয়” বদলে “ক্ষমার মাধ্যমে আমাদের ধার্মিক বলে গণ্য করা হয়” লিখুন। শেষ বক্তব্যটি করুন: “উভয় ক্ষেত্রেই ‘ঈশ্বরের ধার্মিকতা’ ক্রুশে খ্রিস্টের কাজের ফল বলে স্বীকৃত।”",
-      "translation_quote": "“ঈশ্বরের ধার্মিকতা” ক্ষমার মাধ্যমে সংখ্যায় দেয়া হয় ... যেভাবে হোক, “ঈশ্বরের ধার্মিকতা” খ্রিস্টের ক্রুশে কাজের ওপর প্রযোজ্য।"
-    },
-    {
-      "location": "html, paragraph introducing Matthew 22",
-      "severity": "major",
-      "source_quote": "the invitation then went out to all those who had not been invited",
-      "suggested_fix": "“তখন আমন্ত্রণ যাননি যারা আমন্ত্রিত ছিল না তাদের দিকে” বদলে “তখন আগে যাদের আমন্ত্রণ জানানো হয়নি, তাদের সকলের কাছে আমন্ত্রণ পাঠানো হলো” লিখুন।",
-      "translation_quote": "তখন আমন্ত্রণ যাননি যারা আমন্ত্রিত ছিল না তাদের দিকে"
-    },
-    {
-      "location": "html, parenthetical explanation of the wedding garment",
-      "severity": "major",
-      "source_quote": "a white linen garment that was provided by the master of the feast",
-      "suggested_fix": "বন্ধনীর অংশটি করুন: “বিবাহের পোশাক ছিল সাদা মসিনার তৈরি একটি পোশাক, যা ভোজের আয়োজক সরবরাহ করতেন।”",
-      "translation_quote": "এক ধরণের সাদা সোপানি কাপড় যা উৎসবের রজার দ্বারা প্রদত্ত হত"
-    },
-    {
-      "location": "html, Adam Clark quotation",
-      "severity": "major",
-      "source_quote": "Among the Orientals ... long white robes were worn ... The person who invited the guests ... It was this which made the conduct of the person mentioned in the text inexcusable",
-      "suggested_fix": "উদ্ধৃতির সংশ্লিষ্ট অংশগুলি করুন: “প্রাচ্যের মানুষের মধ্যে”, “লম্বা সাদা পোশাক পরা হতো”, “যিনি অতিথিদের আমন্ত্রণ জানাতেন, তিনি সাময়িক ব্যবহারের জন্য প্রত্যেকের এমন একটি পোশাক প্রস্তুত রাখতেন; অতিথি ভোজের পরিচালকের কাছে চাইলে তা পেতেন”, এবং “এই কারণেই শাস্ত্রাংশে উল্লিখিত ব্যক্তির আচরণ অমার্জনীয় ছিল”।",
-      "translation_quote": "পারস্য ও পার্শ্ববর্তী দেশে ... লম্বা সাদা চোপড় ধরা হতো ... যিনি অতিথিকে নিয়োগ করেছিলেন ... যার কাছে সে প্রযোজ্য ছিল ... ঐ লেখার ব্যক্তির অসামর্থ্যকে অক্ষম করে তোলে"
-    },
-    {
-      "location": "html, paragraph describing the guest’s fine clothing",
-      "severity": "major",
-      "source_quote": "Those who came shabbily dressed ... display his finery. He did not feel inclined to cover his fine clothing with a simple white cloak.",
-      "suggested_fix": "“গৃহহীনভাবে বা অভাবী পোশাকে” বদলে “জীর্ণ পোশাকে”, “তাঁর চকমকি প্রদর্শন” বদলে “তাঁর জমকালো পোশাক প্রদর্শন” লিখুন। শেষ বাক্যটি করুন: “তিনি তাঁর সুন্দর পোশাক একটি সাধারণ সাদা আলখাল্লা দিয়ে ঢাকতে চাননি।”",
-      "translation_quote": "গৃহহীনভাবে বা অভাবী পোশাকে ... তাঁর চকমকি প্রদর্শন ... তিনি তার অম্লান পরিধেয় সাদা চিহ্ন ঢেকে দিতে রাজি ছিলেন না।"
-    },
-    {
-      "location": "html, Isaiah 64:6 quotation and attribution",
-      "severity": "major",
-      "source_quote": "Isaiah ... we are all as an unclean thing",
-      "suggested_fix": "লেখকের নাম ও উদ্ধৃতির রেফারেন্সে “ইসাইয়া” বদলে প্রচলিত “যিশাইয়” লিখুন। “আমরা সকলেই অনিষ্কল চيزেরূপ” বদলে “আমরা সকলেই অশুচি বস্তুর মতো” লিখুন।",
-      "translation_quote": "ইসাইয়া ... আমরা সকলেই অনিষ্কল চيزেরূপ ... ইসাইয়া 64:6"
-    },
-    {
-      "location": "html, Ephesians 1:7 quotation",
-      "severity": "major",
-      "source_quote": "we have redemption through his blood, the forgiveness of sins, according to the riches of his grace",
-      "suggested_fix": "উদ্ধৃতিটি করুন: “তাঁর অনুগ্রহের প্রাচুর্য অনুসারে আমরা তাঁর রক্তের মাধ্যমে মুক্তি, অর্থাৎ পাপের ক্ষমা পেয়েছি—ইফিষীয় 1:7।” অমূলক “প্রয়োজনমতো” বাদ দিন।",
-      "translation_quote": "আমরা তাঁর রক্তের দ্বারা প্রয়োজনমতো মুক্তি পাই—পাপ ক্ষমা—তাঁর দয়ালুতার ধন অনুসারে—এপেষীয় 1:7"
-    },
-    {
-      "location": "html, Luke 7:37-39 quotation",
-      "severity": "major",
-      "source_quote": "Jesus sat at meat ... an alabaster box of ointment ... wash his feet with tears ... anointed them with the ointment ... the Pharisee which had bidden him",
-      "suggested_fix": "সংশ্লিষ্ট অংশগুলি করুন: “যীশু ফরীশীর বাড়িতে খেতে বসেছেন”, “সুগন্ধি মলমভরা একটি শ্বেতপাথরের পাত্র”, “তাঁর অশ্রু দিয়ে যীশুর পা ধুতে লাগলেন”, “সুগন্ধি মলম মাখালেন”, এবং “যে ফরীশী তাঁকে আমন্ত্রণ জানিয়েছিলেন”।",
-      "translation_quote": "যীশু ফারিসীর বাড়িতে খাওয়ায় যাচ্ছিলেন ... একটি ময়ূখদানি মলমের ডিব্বা ... তাঁর টিয়ার দিয়ে ... মলম দিয়ে সেগুলো মরিচা দিলেন ... যে ফারিসী যাকে তাঁকে আমন্ত্রণ করা হয়েছিল"
-    },
-    {
-      "location": "html, paragraph beginning “We do not know her name”",
-      "severity": "major",
-      "source_quote": "An alabaster box of ointment ... tears of repentance",
-      "suggested_fix": "“একটি অ্যালাবাস্টার মলমের দানবটি” বদলে “সুগন্ধি মলমভরা একটি শ্বেতপাথরের পাত্র” এবং “প্রায়শ্চিত্তার অশ্রু” বদলে “অনুতাপের অশ্রু” লিখুন।",
-      "translation_quote": "একটি অ্যালাবাস্টার মলমের দানবটি ... প্রায়শ্চিত্তার অশ্রু"
-    },
-    {
-      "location": "html, paragraph beginning “Simon observed her worship”",
-      "severity": "major",
-      "source_quote": "He despised her in his heart ... hath not ceased to kiss my feet",
-      "suggested_fix": "“তিনি অন্তরে তাকে নিম্নবাসী মনে করতেন” বদলে “তিনি অন্তরে তাঁকে তুচ্ছ করতেন” লিখুন। উদ্ধৃতিতে “তাঁর পা চুম্বন করা বন্ধ করেনি” বদলে “আমার পায়ে চুম্বন করা বন্ধ করেনি” লিখুন।",
-      "translation_quote": "তিনি অন্তরে তাকে নিম্নবাসী মনে করতেন ... এই নারী আমার এখানে আসার পর থেকে তাঁর পা চুম্বন করা বন্ধ করেনি"
-    },
-    {
-      "location": "html, paragraph following Luke 7:48",
-      "severity": "major",
-      "source_quote": "he was greatly lacking in love and worship",
-      "suggested_fix": "“তিনি ভালোবাসা ও উপাসনায় যথেষ্ট অনিয়মিত” বদলে “তাঁর ভালোবাসা ও উপাসনায় বড় ঘাটতি ছিল” লিখুন।",
-      "translation_quote": "তিনি ভালোবাসা ও উপাসনায় যথেষ্ট অনিয়মিত"
-    },
-    {
-      "location": "html, final expository paragraph",
-      "severity": "major",
-      "source_quote": "our fallen carnal nature",
-      "suggested_fix": "“আমাদের পতিত কার্ম্যজগতীয় প্রকৃতি” বদলে “আমাদের পতিত মাংসিক স্বভাব” লিখুন।",
-      "translation_quote": "আমাদের পতিত কার্ম্যজগতীয় প্রকৃতি"
-    },
-    {
-      "location": "html, hymn title and blockquote",
-      "severity": "major",
-      "source_quote": "Rock of Ages ... Be of sin the double cure; save me from its guilt (through forgiveness) and power (through sanctification).",
-      "suggested_fix": "স্তবের শিরোনাম “যুগযুগান্তের শৈল” করুন। পঙ্‌ক্তিটি করুন: “পাপের দুই দিকের প্রতিকার হও; আমাকে তার অপরাধবোধ থেকে (ক্ষমার মাধ্যমে) এবং তার শক্তি থেকে (পবিত্রীকরণের মাধ্যমে) রক্ষা করো।”",
-      "translation_quote": "রক অব এগস ... পাপের দ্বিগুণ নিরাময় কর; আমাকে এর অপরাধ থেকে (ক্ষমার মাধ্যমে) ও ক্ষমতায় থেকে (পবিত্রীকরণ দ্বারা) রক্ষা কর।"
-    },
-    {
-      "location": "html, image alt attribute",
-      "severity": "minor",
-      "source_quote": "Sunrise over rugged mountain peaks",
-      "suggested_fix": "শুধু alt-এর মান “রুক্ষ পর্বতশৃঙ্গের ওপর সূর্যোদয়” করুন; অন্য সব বৈশিষ্ট্য অপরিবর্তিত রাখুন।",
-      "translation_quote": "চওড়া পাথুরে পর্বতমালার উপর সূর্যোদয়"
-    },
-    {
-      "location": "html, second paragraph",
-      "severity": "minor",
-      "source_quote": "Little do we know when we choose to follow Jesus where that journey will lead us.",
-      "suggested_fix": "বাক্যটি করুন: “আমরা যখন যীশুকে অনুসরণ করার সিদ্ধান্ত নিই, তখন সেই যাত্রা আমাদের কোথায় নিয়ে যাবে, তা খুব কমই জানি।”",
-      "translation_quote": "আমরা যখন যীশুকে অনুসরণ করতে নির্বাচন করি, তখন আমাদের জানাজানি নেই সেই যাত্রা কোথায় পৌঁছে দেবে।"
-    },
-    {
-      "location": "html, Mary Magdalene introduction",
-      "severity": "minor",
-      "source_quote": "Jesus healed her of evil spirits and infirmities",
-      "suggested_fix": "“তাঁকে মন্দ আত্মা ও অসুস্থতা থেকে গুরুতর নিরাময় করেছেন” বদলে “তাঁকে মন্দ আত্মা ও অসুস্থতা থেকে সুস্থ করেছিলেন” লিখুন।",
-      "translation_quote": "তাঁকে মন্দ আত্মা ও অসুস্থতা থেকে গুরুতর নিরাময় করেছেন"
-    },
-    {
-      "location": "html, paragraph on Mary at the sepulcher",
-      "severity": "minor",
-      "source_quote": "she lingered there when the others had gone away",
-      "suggested_fix": "“অন্যরা চলে গেলে তিনি সেখানে দেরি করে ছিলেন” বদলে “অন্যরা চলে যাওয়ার পরও তিনি সেখানে রয়ে গিয়েছিলেন” লিখুন। “সেপালখা(কবর)তে” সরল করে “সমাধিতে” করুন।",
-      "translation_quote": "সেপালখা(কবর)তে ... অন্যরা চলে গেলে তিনি সেখানে দেরি করে ছিলেন"
-    },
-    {
-      "location": "html, account of the paralyzed man",
-      "severity": "minor",
-      "source_quote": "a man who was paralyzed ... removed enough of roof tiles ... How desperate they were",
-      "suggested_fix": "এই অনুচ্ছেদে ও Luke 5:22-24-এর বন্ধনীতে “প্যারালাইজড” বদলে “পক্ষাঘাতগ্রস্ত” লিখুন। “ছাদপ্লেটের কিছু অংশ” বদলে “ছাদের যথেষ্ট টালি” এবং “কতটা বিচলিত ছিলেন” বদলে “কতটা মরিয়া ছিলেন” লিখুন।",
-      "translation_quote": "একটি প্যারালাইজড ব্যক্তির ... ছাদপ্লেটের কিছু অংশ ... কতটা বিচলিত ছিলেন ... (তিনি প্যারালাইজড ব্যক্তির প্রতি বললেন,)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T17:43:06+00:00",
   "id": "d25a4a5d331258dba7d467956763b5f3",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "ben",
@@ -330,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 48,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -349,7 +179,7 @@
     "total_reserved_usd": 0.805386,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b3a0b32450038629cf20919c69af275c4549e0b458e25e2b5d03da547dfb97f7",
   "translation_model_actual": "gpt-6.1-sol"
