@@ -65661,8 +65661,10 @@
   },
   "status": "active",
   "task_counts": {
-    "in_batch": 997,
-    "not_ready": 3
+    "complete": 293,
+    "in_batch": 275,
+    "not_ready": 114,
+    "queued": 318
   },
   "tasks": [
     "9098030cff90e843cd69301f3dbd5935",
