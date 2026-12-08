@@ -1,0 +1,149 @@
+{
+  "article_id": "26fb5f2f-99bd-45c3-8739-c45f27d727c7",
+  "automatic_previous_task": "32878a19500c5d787f0f0679fcc1b5c4",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-8e773d983a66dff2e020de3a754bc8877e4f1d8a65d9b99c4b70ced285e44365",
+  "created_at": "2026-12-08T21:40:21+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Третий абзац, ссылка на Псалом 15:8",
+      "severity": "major",
+      "source_quote": "Psalm 15:8 “But the prayer of the upright is his delight.”",
+      "suggested_fix": "Заменить ссылку на «Псалом 140:2» (или на принятую в используемом издании нумерацию, соответствующую Пс. 141:2).",
+      "translation_quote": "Псалом 15:8 «Но молитва праведных приятна Ему»."
+    },
+    {
+      "location": "Раздел о последних словах Пола, перед рассказом о его пении",
+      "severity": "major",
+      "source_quote": "As they began to travel toward home, late the evening of August 31, Paul brought up an account of a young person whom he had just heard about, who was killed instantly in an automobile accident. “It seems like her life was cut too short,” he said",
+      "suggested_fix": "Исправить пол погибшего человека и соответствующие местоимения в абзаце на женский: «о молодой женщине… Она мгновенно погибла… “Кажется, её жизнь оборвалась слишком рано”»; также сохранить, что это была проповедь/размышления в воскресенье перед тем разговором, а не «в прошлое воскресенье», если это имеется в виду как буквальное время.",
+      "translation_quote": "Пол рассказал о молодом человеке… тот мгновенно погиб… «Кажется, его жизнь оборвалась слишком рано»; … «проповедь Уэйна Кини в прошлое воскресенье»."
+    },
+    {
+      "location": "Абзац о чрезвычайном звонке после аварии",
+      "severity": "major",
+      "source_quote": "Darren’s panicky voice came over the air. “Mom-m-m. We were in an awful accident and Paul is drowning in his own blood. Pray!” I sent him back to Lisa knowing she needed him desperately, and we sent a hotline and prayed earnestly",
+      "suggested_fix": "Передать последнее действие буквально и уточнить, что мать отправила Даррена обратно к Лизе: «…я попросила его вернуться к Лизе… и мы позвонили по горячей линии, а затем усердно молились» (либо иной точный перевод выражения «sent a hotline» без добавления неуказанного действия).",
+      "translation_quote": "«М-м-мама. Мы попали в ужасную аварию, и Пол захлёбывается собственной кровью. Молись!» Я отправила его обратно к Лизе… мы связались с горячей линией и горячо молились."
+    },
+    {
+      "location": "Абзац о молитвах за Пола, предложение о том, что Бог изменил мальчика",
+      "severity": "major",
+      "source_quote": "He could change our boy.",
+      "suggested_fix": "Исправить местоименную отсылку: «Он мог изменить нашего мальчика» → «Он мог изменить нашего сына»? Нет: исходный смысл — Бог мог изменить Пола; в текущем контексте лучше: «Он мог изменить нашего мальчика» — оставить. (Ошибки нет.)",
+      "translation_quote": "Он мог изменить нашего мальчика."
+    }
+  ],
+  "id": "66985510063b436d0fb1cec47fd6e123",
+  "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
+  "language": "rus",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/28505cf3892aec81af0fc8d2fee648515ea2ea6252f856999004f04001cb00e0.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.27008,
+      "review2": 0.814458
+    },
+    "total_reserved_usd": 1.084538,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
+  "translation_model_actual": "gpt-6-luna"
+}
