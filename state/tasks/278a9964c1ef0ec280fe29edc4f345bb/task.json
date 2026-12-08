@@ -1,0 +1,156 @@
+{
+  "article_id": "33c775e0-8571-46c9-8899-61716137ed49",
+  "automatic_previous_task": "a9229ec6954a3c46204fadc461136515",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-e92931649478d4818b43b7d5557bee84e873768e5f1af0e6a4ad0149df6517d5",
+  "created_at": "2026-12-08T21:40:30+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "본문, 디모데후서 2:4,16,22 인용문",
+      "severity": "major",
+      "source_quote": "“(4) No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.”",
+      "suggested_fix": "“(4) 군인으로 복무하는 사람은 자기를 군인으로 택한 이를 기쁘게 하려는 것이므로 이 세상 일에 얽매이지 않습니다.”처럼 ‘그를 기쁘게 하려는 목적’을 살려 번역하십시오.",
+      "translation_quote": "“(4) 군인으로 자기를 택한 이를 기쁘게 하려는 사람은 전쟁에 복무하면서 이 세상 일에 얽매이지 않습니다.”"
+    },
+    {
+      "location": "본문, 디모데후서 2:4,16,22 인용문",
+      "severity": "major",
+      "source_quote": "“(22) Flee also youthful lusts: but follow righteousness, faith, charity, peace, with them that call on the Lord out of a pure heart.”",
+      "suggested_fix": "“깨끗한 마음으로 주님을 부르는 이들과 함께”가 뒤따르는 의와 믿음과 사랑과 화평을 함께 추구한다는 뜻이 되도록 문장을 다듬으십시오. 예: “젊음의 정욕을 피하고, 깨끗한 마음으로 주님을 부르는 이들과 함께 의와 믿음과 사랑과 화평을 추구하십시오.”",
+      "translation_quote": "“또한 젊음의 정욕을 피하고, 깨끗한 마음으로 주님을 부르는 이들과 함께 의와 믿음과 사랑과 화평을 따르십시오.”"
+    },
+    {
+      "location": "본문, 아브라함과 이삭에 관한 문장",
+      "severity": "major",
+      "source_quote": "“it was because Abraham believed God that he was able to sacrifice his only son Isaac through whom Abraham’s descendants would be counted.”",
+      "suggested_fix": "이삭이 아브라함의 후손이 계수될 통로였다는 뜻으로 바로잡으십시오. 예: “아브라함이 하나님을 믿었기 때문에, 그의 후손이 이어질 이삭을 제물로 바칠 수 있었다는 것을 기억하십시오.”",
+      "translation_quote": "“아브라함이 하나님을 믿었기 때문에, 그의 후손이 계수될 이삭을 제물로 바칠 수 있었다는 것을 기억하십시오.”"
+    },
+    {
+      "location": "본문, 이사야 61:10 인용문",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments, and as a bride adorneth herself with her jewels.”",
+      "suggested_fix": "신랑이 장식으로 자신을 단장하고 신부가 보석으로 자신을 꾸민다는 두 비유가 각각 누구를 수식하는지 분명히 하십시오. 예: “신랑이 장식으로 자신을 단장하고 신부가 보석으로 자신을 꾸미듯 하셨도다.”",
+      "translation_quote": "“신랑이 장식으로 자신을 단장하고 신부가 보석으로 자신을 꾸밈 같이 하셨도다.”"
+    },
+    {
+      "location": "본문, 내면의 아름다움과 식물에 관한 문단",
+      "severity": "major",
+      "source_quote": "“But I believe that God designed plant life with many colors because that is the only way to beautify them. With us, He plants in us a beautiful spirit and does not want beautiful clothing to conflict with His work.”",
+      "suggested_fix": "하나님께서 사람에게 아름다운 영을 심으셨고, 아름다운 옷이 그 일을 방해하기를 원하지 않으신다는 뜻으로 수정하십시오. 예: “우리에게는 하나님께서 아름다운 영을 심어 주셨으며, 아름다운 옷이 그분의 일을 방해하기를 원하지 않으십니다.”",
+      "translation_quote": "“우리에게는 하나님께서 아름다운 영을 심어 주셨으며, 아름다운 옷이 그분의 일을 방해하기를 바라지 않으십니다.”"
+    }
+  ],
+  "id": "278a9964c1ef0ec280fe29edc4f345bb",
+  "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
+  "language": "kor",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/fbfe063cbd4b793ac936ce69bc07b6ce429062bf48418550a186962816dba089.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.228725,
+      "review2": 0.37563
+    },
+    "total_reserved_usd": 0.604355,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
+  "translation_model_actual": "gpt-6-luna"
+}

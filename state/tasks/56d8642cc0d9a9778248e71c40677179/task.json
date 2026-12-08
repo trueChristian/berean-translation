@@ -1,0 +1,156 @@
+{
+  "article_id": "7b42b079-836b-4a7b-aef5-dc377f6830f3",
+  "automatic_previous_task": "b1f13b8288f674632096e4e26926b698",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-e92931649478d4818b43b7d5557bee84e873768e5f1af0e6a4ad0149df6517d5",
+  "created_at": "2026-12-08T21:40:31+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "HTML, première section sous « Tania... » — paragraphe sur la mère et la foi de Tania",
+      "severity": "major",
+      "source_quote": "“I had given my heart to Him… Over many years, I slowly departed from Him in my heart.”",
+      "suggested_fix": "Rétablir la première personne masculine, cohérente avec le récit de Dean : « Je lui avais donné mon cœur… Au fil des ans, je me suis peu à peu éloigné de lui dans mon cœur. » Corriger également les formes féminines du paragraphe qui renvoient à Dean.",
+      "translation_quote": "« Je lui avais donné mon cœur… je me suis peu à peu éloignée de lui dans mon cœur. »"
+    },
+    {
+      "location": "HTML, paragraphe commençant par « Comme Dean… »",
+      "severity": "major",
+      "source_quote": "“Here I was a new wife and, instead of building a godly home, I was off throwing grenades, shooting machine guns, and repelling down 60-feet-high towers in combat boots.”",
+      "suggested_fix": "Rétablir le genre féminin du récit de Tania et traduire « repelling down » par la descente en rappel : « J’étais une jeune épouse et, au lieu de bâtir un foyer pieux, je partais lancer des grenades, tirer à la mitrailleuse et descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat. »",
+      "translation_quote": "« J’étais une jeune épouse et, au lieu de bâtir un foyer pieux, je partais lancer des grenades, tirer à la mitrailleuse et descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat. »"
+    },
+    {
+      "location": "HTML, paragraphe sur l’entretien avec la psychiatre",
+      "severity": "major",
+      "source_quote": "“As soon as I sat down in her office she said, ‘I’ve got you all figured out!’”",
+      "suggested_fix": "Rétablir la première personne masculine, puisque cette anecdote est racontée par Dean : remplacer « assis » par « assise » dans l’action du narrateur, et accorder les références ultérieures à Dean au masculin, notamment « convaincu ».",
+      "translation_quote": "« Dès que je me suis assis dans son bureau, elle m’a dit… » et « je suis convaincu »"
+    },
+    {
+      "location": "HTML, même paragraphe — propos attribués à la psychiatre",
+      "severity": "major",
+      "source_quote": "“I’ll have you know I’m a card-carrying Methodist!”",
+      "suggested_fix": "Traduire l’expression idiomatique sans lui attribuer une inscription officielle : « … et sachez que je suis méthodiste jusqu’au bout des ongles ! »",
+      "translation_quote": "« … et sachez que je suis une méthodiste dûment inscrite ! »"
+    },
+    {
+      "location": "HTML, paragraphe commençant par « Au cours de ce cheminement… » — citation finale",
+      "severity": "major",
+      "source_quote": "“... For I know whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day.” (II Timothy 1:12)",
+      "suggested_fix": "Rétablir le sens de « what I have committed unto Him » (ce que j’ai confié à Dieu) plutôt que « ce que je lui ai confié », qui inverse l’attribution : « … car je sais en qui j’ai cru, et je suis convaincu qu’il a le pouvoir de garder ce que je lui ai confié jusqu’à ce jour-là. »",
+      "translation_quote": "« … Car je sais en qui j’ai cru, et je suis convaincu qu’il a le pouvoir de garder ce que je lui ai confié jusqu’à ce jour-là. »"
+    }
+  ],
+  "id": "56d8642cc0d9a9778248e71c40677179",
+  "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
+  "language": "fra",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/d54affda0514a8c84943e94ef20d29c0a0928e836e93c16f4934c59e139a4202.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.241028,
+      "review2": 0.742885
+    },
+    "total_reserved_usd": 0.983913,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "f5c4e5d665a7a4769e2b6e84a9ad9c7b4e61298f37c6ece201fbed888da3701e",
+  "translation_model_actual": "gpt-6-luna"
+}

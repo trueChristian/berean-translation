@@ -1,0 +1,177 @@
+{
+  "article_id": "03fa964d-e006-4fa2-b846-76e0e22a8cd8",
+  "automatic_previous_task": "b8d5e26c5d6f09f848c7ca869085e82c",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-e92931649478d4818b43b7d5557bee84e873768e5f1af0e6a4ad0149df6517d5",
+  "created_at": "2026-12-08T21:40:31+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "第5段，年轻人受洗后军职去向",
+      "severity": "major",
+      "source_quote": "officially giving up his position in the US Army to become a soldier in the army of the Lord Jesus Christ.",
+      "suggested_fix": "…正式辞去自己在美国陆军中的职务，成为主耶稣基督军队的一名士兵。",
+      "translation_quote": "正式放弃了自己在美国陆军中的职位，成为主耶稣基督军队的一名士兵。"
+    },
+    {
+      "location": "第7段，悔改与罪的权势",
+      "severity": "major",
+      "source_quote": "God is always willing not only to forgive but also to break the power of sin over us.",
+      "suggested_fix": "…神总是愿意不仅赦免我们，也打破罪对我们的权势。",
+      "translation_quote": "神总是愿意赦免我们，也愿意打破罪对我们的辖制。"
+    },
+    {
+      "location": "第9段，毛泽东与中国",
+      "severity": "major",
+      "source_quote": "used them to create an emptiness in people’s lives so that today Christ is being glorified in China.",
+      "suggested_fix": "…借着他们使人们的生命变得空虚，以致今天基督在中国得着荣耀。",
+      "translation_quote": "神如何借着毛泽东这样决心消灭一切宗教的人，使人们的生命变得空虚，以致今天基督在中国得着荣耀。"
+    },
+    {
+      "location": "第10段，服事基督",
+      "severity": "major",
+      "source_quote": "If Jesus Christ does not change your life, then you are not serving the Jesus of the Bible.",
+      "suggested_fix": "如果耶稣基督没有改变你的生命，那么你所事奉的就不是圣经所启示的耶稣。",
+      "translation_quote": "如果耶稣基督没有改变你的生命，那么你所事奉的就不是圣经中的耶稣。"
+    },
+    {
+      "location": "第12段，基督预备纯洁的教会",
+      "severity": "major",
+      "source_quote": "prepare for Himself a pure church.",
+      "suggested_fix": "…并为自己预备一间纯洁的教会。",
+      "translation_quote": "并为自己预备一间圣洁的教会。"
+    },
+    {
+      "location": "第13段，父亲所领受的异象",
+      "severity": "major",
+      "source_quote": "I pray that many more fathers would catch the vision of this man.",
+      "suggested_fix": "我祷告，愿更多父亲领会这位弟兄所传递的异象。",
+      "translation_quote": "我祷告，愿更多父亲领受这位弟兄所看见的异象。"
+    },
+    {
+      "location": "第14段，作为父亲的失败",
+      "severity": "major",
+      "source_quote": "I was convicted of my own failures as a parent, but also encouraged as he illustrated some of the beautiful things that we can give our children.",
+      "suggested_fix": "我因自己作为父亲的失败而深受提醒，但他举例说明我们能给予孩子的一些美好事物，也使我得到鼓励。",
+      "translation_quote": "我因自己作为父亲的失败而知罪，但他举例说明我们能给予孩子的一些美好事物，也使我得到鼓励。"
+    },
+    {
+      "location": "第15段，硫磺岛战役",
+      "severity": "major",
+      "source_quote": "the battle of Iwo Jima was won one inch at a time",
+      "suggested_fix": "他说，硫磺岛战役是一步一寸地赢下来的；如果他们在离山顶还有50码时就放弃，最终仍会输掉战役。",
+      "translation_quote": "他说，硫磺岛战役是一步一步赢下来的；如果他们在离山顶还有50码时就放弃，最终仍会输掉战役。"
+    }
+  ],
+  "id": "1a3c36119eb4e9141a336d10468aee5a",
+  "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
+  "language": "cmn",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/67ddde2c833d127d2ec58bd517bb6bbe08426b502ce81bfa01bfef6fc1096e20.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.20511,
+      "review2": 0.367104
+    },
+    "total_reserved_usd": 0.572214,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
+  "translation_model_actual": "gpt-6-luna"
+}

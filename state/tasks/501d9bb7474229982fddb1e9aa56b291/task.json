@@ -1,0 +1,177 @@
+{
+  "article_id": "03fa964d-e006-4fa2-b846-76e0e22a8cd8",
+  "automatic_previous_task": "80fb39cb8380d9dc5c2a35366960aed1",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-e92931649478d4818b43b7d5557bee84e873768e5f1af0e6a4ad0149df6517d5",
+  "created_at": "2026-12-08T21:40:31+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "paragraph 2",
+      "severity": "major",
+      "source_quote": "It is our privilege to learn to know the very seat of God’s emotions and desires.",
+      "suggested_fix": "זכותנו ללמוד להכיר את מקור רגשותיו ורצונותיו של אלוהים.",
+      "translation_quote": "זכותנו ללמוד להכיר את לב לבם של רגשותיו ורצונותיו של אלוהים."
+    },
+    {
+      "location": "paragraph 4",
+      "severity": "major",
+      "source_quote": "he found what it meant to be truly born again",
+      "suggested_fix": "הוא הבין מה פירוש הדבר להיוולד מחדש באמת.",
+      "translation_quote": "הוא סיפר לי שהבין מה פירוש הדבר להיוולד מחדש באמת."
+    },
+    {
+      "location": "paragraph 6",
+      "severity": "major",
+      "source_quote": "The one night God convicted me that I needed to confess a particular sin that I had been hiding.",
+      "suggested_fix": "לילה אחד אלוהים הוכיח אותי שעליי להתוודות על חטא מסוים שהסתרתי.",
+      "translation_quote": "באחד הלילות אלוהים הוכיח אותי שעליי להתוודות על חטא מסוים שהסתרתי."
+    },
+    {
+      "location": "paragraph 7",
+      "severity": "major",
+      "source_quote": "the spirit of brokenness that was felt throughout the week",
+      "suggested_fix": "רוח של לב נשבר שהורגשה לאורך כל השבוע.",
+      "translation_quote": "רוח השברון שהורגשה לאורך כל השבוע."
+    },
+    {
+      "location": "paragraph 8",
+      "severity": "major",
+      "source_quote": "used them to create an emptiness in people’s lives so that today Christ is being glorified in China",
+      "suggested_fix": "והשתמש בהם כדי ליצור ריקנות בחייהם של אנשים, כך שכיום המשיח זוכה לתהילה בסין.",
+      "translation_quote": "והשתמש בהם כדי ליצור ריקנות בחייהם של אנשים, כך שכיום המשיח זוכה לתהילה בסין."
+    },
+    {
+      "location": "paragraph 9",
+      "severity": "major",
+      "source_quote": "If we are not fishers of men, can we be followers of Jesus?",
+      "suggested_fix": "אם איננו דייגי אדם, האם אנו יכולים להיות חסידיו של ישוע?",
+      "translation_quote": "אם איננו דייגי אדם, האם אנו יכולים להיות תלמידיו של ישוע?"
+    },
+    {
+      "location": "paragraph 12",
+      "severity": "major",
+      "source_quote": "the first 12 years are only a warm-up for the teen years",
+      "suggested_fix": "12 השנים הראשונות הן רק חימום לקראת שנות העשרה.",
+      "translation_quote": "12 השנים הראשונות הן רק חימום לקראת שנות ההתבגרות."
+    },
+    {
+      "location": "paragraph 15",
+      "severity": "major",
+      "source_quote": "as far away as South Africa",
+      "suggested_fix": "מכל רחבי היבשת ומרחוק, עד דרום אפריקה",
+      "translation_quote": "מכל רחבי היבשת ומרחוק, עד דרום אפריקה"
+    }
+  ],
+  "id": "501d9bb7474229982fddb1e9aa56b291",
+  "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
+  "language": "heb",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/67ddde2c833d127d2ec58bd517bb6bbe08426b502ce81bfa01bfef6fc1096e20.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.209733,
+      "review2": 0.367087
+    },
+    "total_reserved_usd": 0.57682,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
+  "translation_model_actual": "gpt-6-luna"
+}
