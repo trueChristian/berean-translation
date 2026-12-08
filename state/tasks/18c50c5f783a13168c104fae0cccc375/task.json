@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a6d5e1777cf44b9fb15d5bf64eea8c89",
   "campaign": "auto-4bf18f70976a2ac6b6f433d08e83ee6cbafae595dff5da959d94aa2db865b27a",
   "created_at": "2026-12-07T09:07:52+00:00",
   "events": [
@@ -48,74 +47,31 @@
         },
         "total_tokens": 14499
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 49,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 17,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9350,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9347,
+          "cached_tokens": 0
+        },
+        "total_tokens": 9399
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html, paragraphe sur l’évasion de Soleure",
-      "severity": "major",
-      "source_quote": "a file was secretly slipped into their cell in Solothurn",
-      "suggested_fix": "Remplacer « un limaçon » par « une lime ».",
-      "translation_quote": "un limaçon fut secrètement glissé dans leur cellule à Soleure"
-    },
-    {
-      "location": "html, dernière intervention de Hans lors du débat",
-      "severity": "major",
-      "source_quote": "Oh, dear sirs, let us remain by what we believe.",
-      "suggested_fix": "Remplacer la citation par « Oh, chers seigneurs, laissez-nous rester fidèles à ce que nous croyons. »",
-      "translation_quote": "Oh, chers seigneurs, laissons-nous rester dans ce que nous croyons."
-    },
-    {
-      "location": "html, premier paragraphe, citation de 2 Timothée 3:7",
-      "severity": "minor",
-      "source_quote": "ever learning, and never able to come to the knowledge of the truth",
-      "suggested_fix": "Remplacer par « toujours en train d’apprendre, sans jamais pouvoir parvenir à la connaissance de la vérité ».",
-      "translation_quote": "toujours en train d’apprendre, et qui n’arrive jamais à la connaissance de la vérité"
-    },
-    {
-      "location": "html, paragraphe sur l’expansion du mouvement",
-      "severity": "minor",
-      "source_quote": "It spread and grew throughout Moravia",
-      "suggested_fix": "Remplacer « Il se répandit et croîtra » par « Il se répandit et se développa ».",
-      "translation_quote": "Il se répandit et croîtra en Moravie"
-    },
-    {
-      "location": "html, paragraphe sur l’enquête antérieure",
-      "severity": "minor",
-      "source_quote": "the Taufer held a general fund",
-      "suggested_fix": "Remplacer « les Taufer tenait » par « les Taufer tenaient ».",
-      "translation_quote": "les Taufer tenait un fonds général"
-    },
-    {
-      "location": "html, description des conditions de vie aux galères",
-      "severity": "minor",
-      "source_quote": "starvation, exposure, beatings, and exhaustion",
-      "suggested_fix": "Remplacer « de famine, d’expositions, de coups et d’épuisement » par « de famine, d’exposition aux intempéries, de coups et d’épuisement ».",
-      "translation_quote": "de famine, d’expositions, de coups et d’épuisement"
-    },
-    {
-      "location": "html, réaction de Hans à l’annonce de sa condamnation",
-      "severity": "minor",
-      "source_quote": "thought it only another ploy",
-      "suggested_fix": "Remplacer « qu’il ne s’agissait encore qu’un stratagème » par « qu’il ne s’agissait encore que d’un stratagème ».",
-      "translation_quote": "pensa qu’il ne s’agissait encore qu’un stratagème"
-    },
-    {
-      "location": "html, dernière déclaration de Hans",
-      "severity": "minor",
-      "source_quote": "I do not know what more I should say than that I wish",
-      "suggested_fix": "Remplacer « Je ne sais pas quoi dire de plus que que je souhaite » par « Je ne sais que dire de plus, sinon que je souhaite ».",
-      "translation_quote": "Je ne sais pas quoi dire de plus que que je souhaite"
-    },
-    {
-      "location": "html, description de l’exécution",
-      "severity": "minor",
-      "source_quote": "The sword flashed downward",
-      "suggested_fix": "Remplacer « L’épée scintilla » par « L’épée s’abattit dans un éclair ».",
-      "translation_quote": "L’épée scintilla"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T22:53:04+00:00",
   "id": "18c50c5f783a13168c104fae0cccc375",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "fra",
@@ -204,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -223,7 +179,7 @@
     "total_reserved_usd": 0.77766,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "37240e01def41772640b0e9565ef16f1adfbc8d9f2aa56662e8ee18b41e3288d",
   "translation_model_actual": "gpt-6.1-sol"
