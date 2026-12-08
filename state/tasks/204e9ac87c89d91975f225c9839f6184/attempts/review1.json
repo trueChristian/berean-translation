@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:11:07+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, kutipan penutup Yudas 1:24-25\",\n      \"severity\": \"major\",\n      \"source_quote\": \"To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever.\",\n      \"suggested_fix\": \"Ganti bagian mulai “Allah yang esa” dengan “bagi Allah satu-satunya yang bijaksana, Juruselamat kita, kemuliaan dan kebesaran, pemerintahan dan kuasa, sekarang dan selama-lamanya.” Pertahankan tag serta rujukan yang ada.\",\n      \"translation_quote\": \"Allah yang esa, Juruselamat kita oleh Yesus Kristus, Tuhan kita, bagi Dia kemuliaan, kebesaran, kekuatan dan kuasa sebelum segala abad dan sekarang dan sampai selama-lamanya.\"\n    },\n    {\n      \"location\": \"translation.html, kutipan Wahyu 6:15-17 dalam paragraf tentang ketakutan\",\n      \"severity\": \"major\",\n      \"source_quote\": \"For the great day of his wrath is come\",\n      \"suggested_fix\": \"Ganti “Sebab sudah tiba hari besar murka mereka” menjadi “Sebab sudah tiba hari besar murka-Nya”.\",\n      \"translation_quote\": \"Sebab sudah tiba hari besar murka mereka\"\n    },\n    {\n      \"location\": \"translation.html, paragraf tentang gereja yang enggan menanggapi pergumulan dan paragraf berikutnya\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"“leave sleeping dogs lie” ... “the shoe is on the other foot”\",\n      \"suggested_fix\": \"Ganti “membiarkan anjing tidur” dengan “tidak mengusik masalah yang sedang tenang”, dan “sepatu berada di kaki yang lain” dengan “keadaan berbalik dan kita berada di posisi mereka”. Pertahankan penjelasan serta struktur paragraf yang ada.\",\n      \"translation_quote\": \"“membiarkan anjing tidur” ... “sepatu berada di kaki yang lain”\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 93\n}",
+    "content_bytes": 1811,
+    "content_evidence_truncated": false,
+    "content_sha256": "77d68ba01d517ea6dfd1fc896d044895e200fe1f1bf91cdbc46df9223620f1a2",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6964,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8625
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

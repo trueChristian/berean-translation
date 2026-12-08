@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "712735453f7e47d087fe656829839ae8",
   "campaign": "auto-4559ff46623753c70c499b58b50653d4a175e5794c07faf46b89315661a44fdd",
   "created_at": "2026-12-07T08:29:52+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 558,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 76,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8067,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6964,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8625
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, kutipan penutup Yudas 1:24-25",
+      "severity": "major",
+      "source_quote": "To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever.",
+      "suggested_fix": "Ganti bagian mulai “Allah yang esa” dengan “bagi Allah satu-satunya yang bijaksana, Juruselamat kita, kemuliaan dan kebesaran, pemerintahan dan kuasa, sekarang dan selama-lamanya.” Pertahankan tag serta rujukan yang ada.",
+      "translation_quote": "Allah yang esa, Juruselamat kita oleh Yesus Kristus, Tuhan kita, bagi Dia kemuliaan, kebesaran, kekuatan dan kuasa sebelum segala abad dan sekarang dan sampai selama-lamanya."
+    },
+    {
+      "location": "translation.html, kutipan Wahyu 6:15-17 dalam paragraf tentang ketakutan",
+      "severity": "major",
+      "source_quote": "For the great day of his wrath is come",
+      "suggested_fix": "Ganti “Sebab sudah tiba hari besar murka mereka” menjadi “Sebab sudah tiba hari besar murka-Nya”.",
+      "translation_quote": "Sebab sudah tiba hari besar murka mereka"
+    },
+    {
+      "location": "translation.html, paragraf tentang gereja yang enggan menanggapi pergumulan dan paragraf berikutnya",
+      "severity": "minor",
+      "source_quote": "“leave sleeping dogs lie” ... “the shoe is on the other foot”",
+      "suggested_fix": "Ganti “membiarkan anjing tidur” dengan “tidak mengusik masalah yang sedang tenang”, dan “sepatu berada di kaki yang lain” dengan “keadaan berbalik dan kita berada di posisi mereka”. Pertahankan penjelasan serta struktur paragraf yang ada.",
+      "translation_quote": "“membiarkan anjing tidur” ... “sepatu berada di kaki yang lain”"
+    }
+  ],
   "id": "204e9ac87c89d91975f225c9839f6184",
   "issue_id": "04047b99-190c-5c0c-a347-0d069cfee669",
   "language": "ind",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a7ad1a6227f1cfa9e94538c9ab0eb21a71e9737ee9313da4c0a13a0a14896dbc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.755816,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "e0622a8bb1c0f31a62af348bbcdf1a1da1d53e0d8f3f815cb4fd5567f07e197c",
   "translation_model_actual": "gpt-6-luna"

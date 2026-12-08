@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "189a9702-3962-4e79-a5a0-7361fe2f8a54",
+    "response_id": "chatcmpl-EstuwHdHWnrvmoK7QJJbMNu2c48uH",
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 76,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6964,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8625
+    }
+  },
+  "received_at": "2026-12-08T18:11:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, kutipan penutup Yudas 1:24-25",
+        "severity": "major",
+        "source_quote": "To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever.",
+        "suggested_fix": "Ganti bagian mulai “Allah yang esa” dengan “bagi Allah satu-satunya yang bijaksana, Juruselamat kita, kemuliaan dan kebesaran, pemerintahan dan kuasa, sekarang dan selama-lamanya.” Pertahankan tag serta rujukan yang ada.",
+        "translation_quote": "Allah yang esa, Juruselamat kita oleh Yesus Kristus, Tuhan kita, bagi Dia kemuliaan, kebesaran, kekuatan dan kuasa sebelum segala abad dan sekarang dan sampai selama-lamanya."
+      },
+      {
+        "location": "translation.html, kutipan Wahyu 6:15-17 dalam paragraf tentang ketakutan",
+        "severity": "major",
+        "source_quote": "For the great day of his wrath is come",
+        "suggested_fix": "Ganti “Sebab sudah tiba hari besar murka mereka” menjadi “Sebab sudah tiba hari besar murka-Nya”.",
+        "translation_quote": "Sebab sudah tiba hari besar murka mereka"
+      },
+      {
+        "location": "translation.html, paragraf tentang gereja yang enggan menanggapi pergumulan dan paragraf berikutnya",
+        "severity": "minor",
+        "source_quote": "“leave sleeping dogs lie” ... “the shoe is on the other foot”",
+        "suggested_fix": "Ganti “membiarkan anjing tidur” dengan “tidak mengusik masalah yang sedang tenang”, dan “sepatu berada di kaki yang lain” dengan “keadaan berbalik dan kita berada di posisi mereka”. Pertahankan penjelasan serta struktur paragraf yang ada.",
+        "translation_quote": "“membiarkan anjing tidur” ... “sepatu berada di kaki yang lain”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

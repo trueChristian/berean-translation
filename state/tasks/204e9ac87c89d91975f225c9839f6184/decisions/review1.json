@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, kutipan penutup Yudas 1:24-25",
+      "severity": "major",
+      "source_quote": "To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever.",
+      "suggested_fix": "Ganti bagian mulai “Allah yang esa” dengan “bagi Allah satu-satunya yang bijaksana, Juruselamat kita, kemuliaan dan kebesaran, pemerintahan dan kuasa, sekarang dan selama-lamanya.” Pertahankan tag serta rujukan yang ada.",
+      "translation_quote": "Allah yang esa, Juruselamat kita oleh Yesus Kristus, Tuhan kita, bagi Dia kemuliaan, kebesaran, kekuatan dan kuasa sebelum segala abad dan sekarang dan sampai selama-lamanya."
+    },
+    {
+      "location": "translation.html, kutipan Wahyu 6:15-17 dalam paragraf tentang ketakutan",
+      "severity": "major",
+      "source_quote": "For the great day of his wrath is come",
+      "suggested_fix": "Ganti “Sebab sudah tiba hari besar murka mereka” menjadi “Sebab sudah tiba hari besar murka-Nya”.",
+      "translation_quote": "Sebab sudah tiba hari besar murka mereka"
+    },
+    {
+      "location": "translation.html, paragraf tentang gereja yang enggan menanggapi pergumulan dan paragraf berikutnya",
+      "severity": "minor",
+      "source_quote": "“leave sleeping dogs lie” ... “the shoe is on the other foot”",
+      "suggested_fix": "Ganti “membiarkan anjing tidur” dengan “tidak mengusik masalah yang sedang tenang”, dan “sepatu berada di kaki yang lain” dengan “keadaan berbalik dan kita berada di posisi mereka”. Pertahankan penjelasan serta struktur paragraf yang ada.",
+      "translation_quote": "“membiarkan anjing tidur” ... “sepatu berada di kaki yang lain”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
