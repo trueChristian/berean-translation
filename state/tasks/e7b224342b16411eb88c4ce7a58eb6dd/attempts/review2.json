@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo 1\",\"severity\":\"minor\",\"source_quote\":\"It is my desire to speak to the ears of society in America concerning the sin of gambling.\",\"suggested_fix\":\"Desidero parlare alla società americana del peccato del gioco d’azzardo.\",\"translation_quote\":\"Desidero parlare all’orecchio della società americana del peccato del gioco d’azzardo.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "75faa8ebfeeeca8d203a6ab7cf7c2d5f642f8d69f96ffb6e56c4ceecf031a04c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9330
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

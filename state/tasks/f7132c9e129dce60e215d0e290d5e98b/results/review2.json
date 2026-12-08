@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bef9aa81-6000-4940-b364-bc0aec18e7eb",
+    "response_id": "chatcmpl-EsrQ5YrXHLNJSFhY5ON6gVjq3S1h8",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5784
+    }
+  },
+  "received_at": "2026-12-08T16:12:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“like the broken bottle of spikenard”",
+        "suggested_fix": "Replace “de gebroken albasten kruik met nardusmirre” with “de gebroken fles met nardusmirre” to avoid adding the detail that the container was alabaster.",
+        "translation_quote": "“als de gebroken albasten kruik met nardusmirre”"
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“in the spiritual battlefield of early 20th century China”",
+        "suggested_fix": "Write “op het geestelijke slagveld van China aan het begin van de 20e eeuw.”",
+        "translation_quote": "“op het geestelijke slagveld van China aan het begin van de 20e-eeuw”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

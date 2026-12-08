@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, heading “Ketakutan vs. Kasih,” paragraph beginning “Kita melayani Allah karena berbagai alasan”",
+      "severity": "major",
+      "source_quote": "“Fear of the Lord is the beginning of wisdom.”",
+      "suggested_fix": "Ganti “pengetahuan” dengan “hikmat” atau “kebijaksanaan” agar kutipan mempertahankan makna “wisdom”: “Takut akan TUHAN adalah permulaan hikmat.”",
+      "translation_quote": "“Takut akan TUHAN adalah permulaan pengetahuan.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c052dfc1-1d81-40f5-bb6c-7efe3917581e",
+    "response_id": "chatcmpl-EsrQJLxRF7nkZYUV5DwapXUta1roh",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2726
+    }
+  },
+  "received_at": "2026-12-08T16:12:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "pRAYeR ANSWeReD BY CRoSSeS",
+        "suggested_fix": "祷告借苦难蒙应允",
+        "translation_quote": "祷告借十字架蒙应允"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

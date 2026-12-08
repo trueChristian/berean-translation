@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Последняя цитата, Притчи 13:11\",\"severity\":\"major\",\"source_quote\":\"“Wealth gotten by vanity shall be diminished: but he that gathereth by labor shall increase.”\",\"suggested_fix\":\"Заменить «Имение, нажитое неправдою, истощается» на «Богатство, нажитое суетно, истощается»; остальную цитату и ссылку оставить без изменений.\",\"translation_quote\":\"«Имение, нажитое неправдою, истощается, а собирающий трудом умножает его».\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 706,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff7a785be4f0dbaff1831524d9cdfb6ff28f5c9d0f6761f97839e92c9f0b52e6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7261,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9232
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

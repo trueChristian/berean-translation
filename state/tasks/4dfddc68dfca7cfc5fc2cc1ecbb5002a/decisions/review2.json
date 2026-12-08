@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Bless God for His longsuffering and mercy towards us, thru His Son Jesus Christ.",
+      "suggested_fix": "احمدوا الله على طول أناته ورحمته نحونا، من خلال ابنه يسوع المسيح.",
+      "translation_quote": "مبارك الله على طول أناته ورحمته نحونا، من خلال ابنه يسوع المسيح."
+    },
+    {
+      "location": "Section 5, paragraph 2",
+      "severity": "minor",
+      "source_quote": "I am so blessed with your messages through the tapes.",
+      "suggested_fix": "لقد انتفعت كثيرًا برسائلكم المسجّلة على الأشرطة.",
+      "translation_quote": "أن رسائلكم عبر الأشرطة قد كانت بركة عظيمة لي."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

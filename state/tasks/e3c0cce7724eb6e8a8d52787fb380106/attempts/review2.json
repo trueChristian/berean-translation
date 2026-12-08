@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"in the spiritual battlefield of early 20th century China\",\"suggested_fix\":\"...på det andliga slagfältet i Kina i början av 1900-talet.\",\"translation_quote\":\"på det andliga slagfältet i början av 20e århundradet i Kina\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 360,
+    "content_evidence_truncated": false,
+    "content_sha256": "04f9255afc42bb6ea0fc8a69b5ccf6b5b54ab83283f8a904f1bd351044334526",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 668,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 558,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3885,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5656
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4 (the phrase for “early 20th century China”)\",\"severity\":\"minor\",\"source_quote\":\"early 20<sup>th</sup> century China\",\"suggested_fix\":\"Replace the empty superscript with plain text: “China mwanzoni mwa karne ya ishirini.”\",\"translation_quote\":\"China mwanzoni mwa karne ya ishirini<sup></sup>\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 396,
+    "content_evidence_truncated": false,
+    "content_sha256": "bbba1314cab7ad2ca83351824242aeecac487c2d8552b785d009b9a6702365fb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4055,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5964
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

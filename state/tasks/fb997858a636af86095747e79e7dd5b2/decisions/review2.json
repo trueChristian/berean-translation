@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «تتضح هذه الرسالة كلها حقًا في الفصل الأخير»",
+      "severity": "minor",
+      "source_quote": "“the final achievement of the gospel is for us to completely ‘waste’ our lives on Jesus.”",
+      "suggested_fix": "Replace «نبذر حياتنا كلها من أجل يسوع» with «نكرّس حياتنا كلها ليسوع، حتى نبذلها من أجله» to convey the sense of giving up one’s life for Jesus.",
+      "translation_quote": "«نبذر» حياتنا كلها من أجل يسوع"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

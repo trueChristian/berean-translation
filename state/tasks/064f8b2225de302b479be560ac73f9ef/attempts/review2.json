@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“early 20<sup>th</sup> century China”\",\"suggested_fix\":\"Endre til «Kina tidlig på 1900-tallet» (eller «Kina tidlig på 1900-tallets 1900-tall»? Wait.)\",\"translation_quote\":\"“Kina tidlig på 1900<sup>.</sup> århundre”\"},{\"location\":\"Title metadata\",\"severity\":\"minor\",\"source_quote\":\"“The Normal Christian Life”\",\"suggested_fix\":\"«Det normale kristenlivet»\",\"translation_quote\":\"“The Normal Christian Life”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 563,
+    "content_evidence_truncated": false,
+    "content_sha256": "f1ee26ad22c157e55945dba8ce3af6db5d5a6be28f67c348ca57acfeec8976af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3896,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5632
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

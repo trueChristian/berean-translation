@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Épigraphe, citation de 2 Timothée 1:7\",\"severity\":\"major\",\"source_quote\":\"“and of a sound mind.”\",\"suggested_fix\":\"Remplacer « et de sagesse » par « et de maîtrise de soi » (ou une formulation française équivalente à « un esprit sain et maître de lui »).\",\"translation_quote\":\"« et de sagesse. »\"},{\"location\":\"Paragraphe commençant par « Jean nous dit que l’amour parfait bannit la crainte »\",\"severity\":\"minor\",\"source_quote\":\"“the end of the commandment”\",\"suggested_fix\":\"Remplacer « le but de la loi » par « le but du commandement » pour préserver le terme de la citation source.\",\"translation_quote\":\"« le but de la loi »\"},{\"location\":\"Intertitre « Et si… » et premier paragraphe sous cet intertitre\",\"severity\":\"minor\",\"source_quote\":\"“In my experience”\",\"suggested_fix\":\"Remplacer « À mon expérience » par « D’après mon expérience ».\",\"translation_quote\":\"« À mon expérience »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1023,
+    "content_evidence_truncated": false,
+    "content_sha256": "5bc7630095d1df6bdbb72afbd215a6b7241af77d621197021fb7888c6699ef20",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12020
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

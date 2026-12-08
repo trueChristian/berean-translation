@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第10段，哥林多后书 7:1 引文",
+      "severity": "minor",
+      "source_quote": "“let us cleanse ourselves from all filthiness of the flesh and spirit”",
+      "suggested_fix": "将“身体和灵魂一切的污秽”改为“肉体和灵一切的污秽”，以保留原文“spirit”的含义。",
+      "translation_quote": "“洁净自己，除去身体和灵魂一切的污秽”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51a66203de49472190195c150aa0ddde",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 17776
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 679,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11764,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10661,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12581
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[7]: source /article[1]/blockquote[1]/p[1]/em[1]/br[1] ('start', 'br', ()); translation /article[1]/blockquote[1]/p[1]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Angel of Light, paragraph beginning “Never give place to the devil”",
+      "severity": "major",
+      "source_quote": "“Later in His ministry, he fed thousand with a few loaves.”",
+      "suggested_fix": "“बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया।”",
+      "translation_quote": "“बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से हज़ारों लोगों को भोजन कराया।”"
     }
   ],
+  "finished_at": "2026-12-08T16:12:55+00:00",
   "id": "3292200249a5ddec5c90d15d16a953e9",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "hin",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6b1abb52fc542220456e6ac7e5abd3e708087b6ebd28f7791f45c947376add6d.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.091164,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "92621598f582e11fe16fe317a53293e6ca168d459dd7f60ab0ce495441055424",
   "translation_model_actual": "gpt-6-luna"

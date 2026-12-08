@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4 (the phrase for “early 20th century China”)",
+      "severity": "minor",
+      "source_quote": "early 20<sup>th</sup> century China",
+      "suggested_fix": "Replace the empty superscript with plain text: “China mwanzoni mwa karne ya ishirini.”",
+      "translation_quote": "China mwanzoni mwa karne ya ishirini<sup></sup>"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

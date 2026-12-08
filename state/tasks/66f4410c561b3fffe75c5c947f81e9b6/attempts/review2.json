@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 3\",\"severity\":\"major\",\"source_quote\":\"“a revival broke out in his hometown”\",\"suggested_fix\":\"“उनके गृहनगर में आत्मिक जागृति फैल गई”\",\"translation_quote\":\"“उनके गृहनगर में पुनरुत्थान की लहर फैल गई”\"},{\"location\":\"पैराग्राफ 7\",\"severity\":\"major\",\"source_quote\":\"“The book deals with deep issues such as sin, our sin nature, condemnation, and walking victoriously in the Spirit.”\",\"suggested_fix\":\"“पुस्तक पाप, हमारी पापी प्रकृति, दंडादेश और आत्मा में विजयी होकर चलने जैसे गहन विषयों पर विचार करती है।”\",\"translation_quote\":\"“पुस्तक पाप, हमारी पापी प्रकृति, दोषारोपण और आत्मा में विजयी होकर चलने जैसे गहन विषयों पर विचार करती है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1235,
+    "content_evidence_truncated": false,
+    "content_sha256": "53c8a922a9bf966996e5c8b17541f1363bc45b45f0ec338bad7d14473a6ce5ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 385,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5904
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

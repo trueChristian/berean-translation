@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre la conciencia demasiado sensible",
+      "severity": "major",
+      "source_quote": "“You <em>maybe</em> should...”",
+      "suggested_fix": "«<em>Tal vez</em> deberías...»",
+      "translation_quote": "«<em>Quizás</em> deberías...»"
+    },
+    {
+      "location": "Párrafo sobre la consulta de Nehemías",
+      "severity": "major",
+      "source_quote": "“He will call a conference every time to discuss how things should be done different.”",
+      "suggested_fix": "«Siempre convocará una reunión para discutir cómo deberían hacerse las cosas de otra manera.»",
+      "translation_quote": "«Siempre convocará una reunión para discutir cómo deberían hacerse las cosas de otra manera.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

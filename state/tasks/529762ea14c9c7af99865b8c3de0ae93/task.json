@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51a66203de49472190195c150aa0ddde",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 27137
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 336,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17474,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16371,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17810
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[156]: source /article[1]/p[39]/em[1] ('start', 'em', ()); translation /article[1]/p[39] ('end', 'p')",
-      "translation_quote": ""
+      "location": "अनुच्छेद 16",
+      "severity": "major",
+      "source_quote": "“I delight to do thy will.,O God.”",
+      "suggested_fix": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” के बाद पौलुस के बारे में अगला वाक्य अनुवाद करें: “नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और श्रम-क्षेत्र के लिए अपनी बाँहें नंगी कर लीं।”",
+      "translation_quote": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” क्या यह प्रेरित पौलुस का स्वभाव है? नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और मेहनत के मैदान के लिए अपनी बाँहें खोल दीं।"
+    },
+    {
+      "location": "टिप्पणी 5",
+      "severity": "major",
+      "source_quote": "“But we let this point in the text, as seeking the lost is an important part of glorifying Christ.”",
+      "suggested_fix": "“फिर भी हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।” में “रहने दिया है” की जगह “जाने दिया है” या “छोड़ दिया है” लिखें।",
+      "translation_quote": "“लेकिन हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।”"
     }
   ],
+  "finished_at": "2026-12-08T16:12:56+00:00",
   "id": "529762ea14c9c7af99865b8c3de0ae93",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "hin",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f91529a1a8aad01c503d5a291e2c623604607aa597576aca838728de3db5c963.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.131986,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c484290bdffe3e11fafeded4a436bbd01559b8db71c7203ee8e5292badc6db11",
   "translation_model_actual": "gpt-6-luna"

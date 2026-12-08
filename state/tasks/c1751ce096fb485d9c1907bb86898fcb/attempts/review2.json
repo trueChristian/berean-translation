@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Illusion #1, Eph 1:6–7 quotation\",\"severity\":\"major\",\"source_quote\":\"“To the praise of the glory of his grace, wherein he hath made us accepted in the beloved.”\",\"suggested_fix\":\"“그의 은혜의 영광을 찬송하게 하려 하심이라. 그가 사랑하시는 자 안에서 우리를 받아 주셨으니,”라고 옮겨 ‘그가 사랑하시는 자 안에서 우리를 받아 주셨다’는 의미를 살리세요.\",\"translation_quote\":\"“이는 그가 사랑하시는 자 안에서 우리에게 거저 주신 그의 은혜의 영광을 찬송하게 하려는 것이라.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 670,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba03794bac94a400c7440ebe8837e8aaad45d552d8bf32e3695552f79facd7fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11513
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

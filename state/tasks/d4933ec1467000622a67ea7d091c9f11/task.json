@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51a66203de49472190195c150aa0ddde",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 14485
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 166,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10063
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Forbidden or valueless HTML attribute: täuschung",
-      "translation_quote": ""
+      "location": "Illusion #2, Zitat Mt 25,34–46",
+      "severity": "major",
+      "source_quote": "“...Inasmuch as ye have done it unto one of the least of these my brethren...” (Matt 25:34-46)",
+      "suggested_fix": "Den Verweis an das tatsächlich wiedergegebene Zitat anpassen, etwa „(Mt 25,34–40)“; alternativ den ausgelassenen restlichen Text von Mt 25,41–46 ergänzen.",
+      "translation_quote": "„… Was ihr einem der Geringsten meiner Brüder getan habt, das habt ihr mir getan.“ (Mt 25,34–46)"
     }
   ],
+  "finished_at": "2026-12-08T16:12:58+00:00",
   "id": "d4933ec1467000622a67ea7d091c9f11",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "deu",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/56b72bc45df247d72d1f80307bf601b4d301c9672101cf014ab522f87841a5c2.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.090588,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "297634720821724691ee6015e693dd17da9455326e05919315db43625b9540e9",
   "translation_model_actual": "gpt-6-luna"

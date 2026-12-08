@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c5ce798-8738-4a80-893b-2452f66c278a",
+    "response_id": "chatcmpl-EsrQEV5qAJET7WFiFQN47YVd59Q62",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16792
+    }
+  },
+  "received_at": "2026-12-08T16:12:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "§ « La confusion moderne », citation de 1 Corinthiens 7:27-28",
+        "severity": "major",
+        "source_quote": "“Art thou loosed from a wife? seek not a wife. But and if thou marry, thou hast not sinned”",
+        "suggested_fix": "« Es-tu libre de toute femme ? Ne cherche pas de femme. Mais si tu te maries, tu ne pèches pas »",
+        "translation_quote": "« Es-tu lié à une femme ? Ne cherche pas à rompre ce lien. N’es-tu pas lié à une femme ? Ne cherche pas de femme. Mais si tu te maries, tu ne pèches pas »"
+      },
+      {
+        "location": "§ « Jésus propose une meilleure voie », référence biblique",
+        "severity": "major",
+        "source_quote": "“(John 11:16:33)”",
+        "suggested_fix": "Remplacer la référence par « (Jean 16:33) » : la citation correspond à Jean 16:33, et non à Jean 11:16:33.",
+        "translation_quote": "« (Jean 11:16:33) »"
+      },
+      {
+        "location": "Titre",
+        "severity": "minor",
+        "source_quote": "“Not Under Bondage”",
+        "suggested_fix": "« Non tenu par un lien »",
+        "translation_quote": "« Pas lié »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

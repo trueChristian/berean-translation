@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; paragraph beginning “הודות לאחים הנאמנים”",
+      "severity": "major",
+      "source_quote": "“The Normal Christian Life”",
+      "suggested_fix": "החליפו בשני המקומות ל״החיים הנוצריים הרגילים״, כדי לשמר את משמעות שם הספר.",
+      "translation_quote": "“חיי המשיח הנורמליים”; “חיי המשיח הנורמליים”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8de5779f-cf3c-48a1-a764-909c5356cc63",
+    "response_id": "chatcmpl-EsrQAkU6AtI1TYaRDWSetgn87h72h",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12581
+    }
+  },
+  "received_at": "2026-12-08T16:12:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Angel of Light, paragraph beginning “Never give place to the devil”",
+        "severity": "major",
+        "source_quote": "“Later in His ministry, he fed thousand with a few loaves.”",
+        "suggested_fix": "“बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया।”",
+        "translation_quote": "“बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से हज़ारों लोगों को भोजन कराया।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

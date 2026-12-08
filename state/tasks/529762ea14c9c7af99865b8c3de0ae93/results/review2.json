@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dca4f3fb-9052-47f3-95e8-ab9cc4136e66",
+    "response_id": "chatcmpl-EsrPequlTwrqMw2tEaHgaJZ19Kuja",
+    "usage": {
+      "completion_tokens": 336,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17474,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16371,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17810
+    }
+  },
+  "received_at": "2026-12-08T16:12:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद 16",
+        "severity": "major",
+        "source_quote": "“I delight to do thy will.,O God.”",
+        "suggested_fix": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” के बाद पौलुस के बारे में अगला वाक्य अनुवाद करें: “नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और श्रम-क्षेत्र के लिए अपनी बाँहें नंगी कर लीं।”",
+        "translation_quote": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” क्या यह प्रेरित पौलुस का स्वभाव है? नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और मेहनत के मैदान के लिए अपनी बाँहें खोल दीं।"
+      },
+      {
+        "location": "टिप्पणी 5",
+        "severity": "major",
+        "source_quote": "“But we let this point in the text, as seeking the lost is an important part of glorifying Christ.”",
+        "suggested_fix": "“फिर भी हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।” में “रहने दिया है” की जगह “जाने दिया है” या “छोड़ दिया है” लिखें।",
+        "translation_quote": "“लेकिन हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

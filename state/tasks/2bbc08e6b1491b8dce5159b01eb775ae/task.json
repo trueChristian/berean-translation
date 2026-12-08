@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "51a66203de49472190195c150aa0ddde",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 15569
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 171,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10502,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9399,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10673
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[94]: source /article[1]/p[19]/em[2] ('start', 'em', ()); translation /article[1]/p[19] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Párrafo sobre la conciencia demasiado sensible",
+      "severity": "major",
+      "source_quote": "“You <em>maybe</em> should...”",
+      "suggested_fix": "«<em>Tal vez</em> deberías...»",
+      "translation_quote": "«<em>Quizás</em> deberías...»"
+    },
+    {
+      "location": "Párrafo sobre la consulta de Nehemías",
+      "severity": "major",
+      "source_quote": "“He will call a conference every time to discuss how things should be done different.”",
+      "suggested_fix": "«Siempre convocará una reunión para discutir cómo deberían hacerse las cosas de otra manera.»",
+      "translation_quote": "«Siempre convocará una reunión para discutir cómo deberían hacerse las cosas de otra manera.»"
     }
   ],
+  "finished_at": "2026-12-08T16:12:55+00:00",
   "id": "2bbc08e6b1491b8dce5159b01eb775ae",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "spa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6b1abb52fc542220456e6ac7e5abd3e708087b6ebd28f7791f45c947376add6d.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091173,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "92621598f582e11fe16fe317a53293e6ca168d459dd7f60ab0ce495441055424",
   "translation_model_actual": "gpt-6-luna"

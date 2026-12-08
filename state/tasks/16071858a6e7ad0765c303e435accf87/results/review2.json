@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4070106-ee4f-4c51-83c9-16b2e3646078",
+    "response_id": "chatcmpl-EsrPpSfvNTKit31oIKBbulLJ3JhOz",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5665
+    }
+  },
+  "received_at": "2026-12-08T16:12:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; paragraph beginning “הודות לאחים הנאמנים”",
+        "severity": "major",
+        "source_quote": "“The Normal Christian Life”",
+        "suggested_fix": "החליפו בשני המקומות ל״החיים הנוצריים הרגילים״, כדי לשמר את משמעות שם הספר.",
+        "translation_quote": "“חיי המשיח הנורמליים”; “חיי המשיח הנורמליים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

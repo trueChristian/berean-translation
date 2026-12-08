@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5, sentence 2\",\"severity\":\"major\",\"source_quote\":\"After much prayer, he felt that because of the need in the mainland for the witness of Christ, he was to stay and continue to minister in that area.\",\"suggested_fix\":\"오랜 기도 끝에, 중국 본토에서 그리스도를 증언할 필요가 있었기 때문에 자신이 그곳에 남아 사역을 계속해야 한다고 느꼈습니다.\",\"translation_quote\":\"오랜 기도 끝에, 중국 본토에 그리스도를 증언할 필요가 있으므로 그곳에 남아 사역을 계속해야 한다고 느꼈습니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 658,
+    "content_evidence_truncated": false,
+    "content_sha256": "1d804ae24a7599f1fe78e77d5b7133b44c0d69f55c570f90c60b5ed7bf83d716",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 163,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5397
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

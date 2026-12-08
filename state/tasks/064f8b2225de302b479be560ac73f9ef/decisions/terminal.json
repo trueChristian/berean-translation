@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“early 20<sup>th</sup> century China”",
+      "suggested_fix": "Endre til «Kina tidlig på 1900-tallet» (eller «Kina tidlig på 1900-tallets 1900-tall»? Wait.)",
+      "translation_quote": "“Kina tidlig på 1900<sup>.</sup> århundre”"
+    },
+    {
+      "location": "Title metadata",
+      "severity": "minor",
+      "source_quote": "“The Normal Christian Life”",
+      "suggested_fix": "«Det normale kristenlivet»",
+      "translation_quote": "“The Normal Christian Life”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

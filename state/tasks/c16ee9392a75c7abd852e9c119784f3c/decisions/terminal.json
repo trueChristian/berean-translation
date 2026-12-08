@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "2 Тимофею 2:4,16,22, стих 4",
+      "severity": "major",
+      "source_quote": "“that he may please him who hath chosen him to be a soldier”",
+      "suggested_fix": "Replace «чтобы угодить военачальнику» with «чтобы угодить тому, кто избрал его быть воином»; the source says the soldier seeks to please the one who enlisted him, not a commander.",
+      "translation_quote": "«чтобы угодить военачальнику»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

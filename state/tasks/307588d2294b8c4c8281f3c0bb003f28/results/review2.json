@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41e6acc8-e06d-4684-b4c5-9757b3230d62",
+    "response_id": "chatcmpl-EsrQCJVXzXqtQS4HjBBhNt6DCEVLf",
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11464
+    }
+  },
+  "received_at": "2026-12-08T16:12:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, Isaiah 61:10 quotation",
+        "severity": "major",
+        "source_quote": "“as a bridegroom decketh himself with ornaments”",
+        "suggested_fix": "Replace “pryder sig med en huvudbonad” with “smyckar sig med prydnader” to preserve the source’s reference to ornaments.",
+        "translation_quote": "“liksom en brudgum pryder sig med en huvudbonad”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

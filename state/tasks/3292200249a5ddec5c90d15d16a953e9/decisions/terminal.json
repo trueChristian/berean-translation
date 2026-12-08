@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Angel of Light, paragraph beginning “Never give place to the devil”",
+      "severity": "major",
+      "source_quote": "“Later in His ministry, he fed thousand with a few loaves.”",
+      "suggested_fix": "“बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया।”",
+      "translation_quote": "“बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से हज़ारों लोगों को भोजन कराया।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

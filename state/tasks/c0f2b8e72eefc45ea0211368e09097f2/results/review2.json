@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e826a7e3-3420-4759-a87d-fb154d90c730",
+    "response_id": "chatcmpl-EsrwQaJrBx2ntdgeLTSLzly6H9tJe",
+    "usage": {
+      "completion_tokens": 854,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11375,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10272,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12229
+    }
+  },
+  "received_at": "2026-12-08T16:12:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "2 تیمتھیس 2:4،16،22، آیت 16 کا اقتباس",
+        "severity": "major",
+        "source_quote": "“But shun profane and vain babblings: for they will increase unto more ungodliness.”",
+        "suggested_fix": "(16) بے دینی کی بے ہودہ باتوں سے پرہیز کر، کیونکہ وہ مزید بے دینی کا باعث بنیں گی۔",
+        "translation_quote": "“بے دینی کی بے ہودہ باتوں سے پرہیز کر، کیونکہ اُن کے کہنے والے اور زیادہ بے دینی میں بڑھتے جائیں گے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

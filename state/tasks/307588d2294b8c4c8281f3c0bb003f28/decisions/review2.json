@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, Isaiah 61:10 quotation",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Replace “pryder sig med en huvudbonad” with “smyckar sig med prydnader” to preserve the source’s reference to ornaments.",
+      "translation_quote": "“liksom en brudgum pryder sig med en huvudbonad”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

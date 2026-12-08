@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning «تتضح هذه الرسالة كلها حقًا في الفصل الأخير»\",\"severity\":\"minor\",\"source_quote\":\"“the final achievement of the gospel is for us to completely ‘waste’ our lives on Jesus.”\",\"suggested_fix\":\"Replace «نبذر حياتنا كلها من أجل يسوع» with «نكرّس حياتنا كلها ليسوع، حتى نبذلها من أجله» to convey the sense of giving up one’s life for Jesus.\",\"translation_quote\":\"«نبذر» حياتنا كلها من أجل يسوع\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 635,
+    "content_evidence_truncated": false,
+    "content_sha256": "4495b97e1b79c211c66ec5f5243d225a3ada3fe18b78cc24ece55735d93ed0b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5763
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

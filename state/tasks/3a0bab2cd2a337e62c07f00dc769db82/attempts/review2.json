@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"pRAYeR ANSWeReD BY CRoSSeS\",\"suggested_fix\":\"祷告借苦难蒙应允\",\"translation_quote\":\"祷告借十字架蒙应允\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 241,
+    "content_evidence_truncated": false,
+    "content_sha256": "b33ca4a89499d261363eb100ef007ee9cfee5614fb6a715ace30784bb4f76478",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

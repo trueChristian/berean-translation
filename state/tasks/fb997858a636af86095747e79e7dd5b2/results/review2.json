@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "77a97684-e284-4b1d-a4f9-fff2cc29d208",
+    "response_id": "chatcmpl-EsrQGlVBpo57idKLvGqpq3fxUwwGN",
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5763
+    }
+  },
+  "received_at": "2026-12-08T16:12:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning «تتضح هذه الرسالة كلها حقًا في الفصل الأخير»",
+        "severity": "minor",
+        "source_quote": "“the final achievement of the gospel is for us to completely ‘waste’ our lives on Jesus.”",
+        "suggested_fix": "Replace «نبذر حياتنا كلها من أجل يسوع» with «نكرّس حياتنا كلها ليسوع، حتى نبذلها من أجله» to convey the sense of giving up one’s life for Jesus.",
+        "translation_quote": "«نبذر» حياتنا كلها من أجل يسوع"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

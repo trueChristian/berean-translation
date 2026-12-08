@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7fff691a-0d14-4869-b83a-10d48806e221",
+    "response_id": "chatcmpl-EsrPwLtsQYaXo7CucEFyTTDAy9dL3",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16572,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15469,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17314
+    }
+  },
+  "received_at": "2026-12-08T16:12:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sezione 16, citazione «I delight to do thy will, O God»",
+        "severity": "minor",
+        "source_quote": "“I delight to do thy will.,O God.”",
+        "suggested_fix": "«Mi compiaccio di fare la tua volontà, o Dio»",
+        "translation_quote": "«Dio mio, desidero fare la tua volontà»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“like the broken bottle of spikenard”",
+      "suggested_fix": "Replace “de gebroken albasten kruik met nardusmirre” with “de gebroken fles met nardusmirre” to avoid adding the detail that the container was alabaster.",
+      "translation_quote": "“als de gebroken albasten kruik met nardusmirre”"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“in the spiritual battlefield of early 20th century China”",
+      "suggested_fix": "Write “op het geestelijke slagveld van China aan het begin van de 20e eeuw.”",
+      "translation_quote": "“op het geestelijke slagveld van China aan het begin van de 20e-eeuw”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

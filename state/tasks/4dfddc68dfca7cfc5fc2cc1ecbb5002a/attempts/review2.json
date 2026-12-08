@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:12:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 1, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"Bless God for His longsuffering and mercy towards us, thru His Son Jesus Christ.\",\"suggested_fix\":\"احمدوا الله على طول أناته ورحمته نحونا، من خلال ابنه يسوع المسيح.\",\"translation_quote\":\"مبارك الله على طول أناته ورحمته نحونا، من خلال ابنه يسوع المسيح.\"},{\"location\":\"Section 5, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"I am so blessed with your messages through the tapes.\",\"suggested_fix\":\"لقد انتفعت كثيرًا برسائلكم المسجّلة على الأشرطة.\",\"translation_quote\":\"أن رسائلكم عبر الأشرطة قد كانت بركة عظيمة لي.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e42751627d692fe8c699c29cb7c3a0d30f1f2c152456a1f465436dfafd8ee76",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4641,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3538,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5344
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

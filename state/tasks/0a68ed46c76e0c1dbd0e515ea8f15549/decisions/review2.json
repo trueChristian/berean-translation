@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Последняя цитата, Притчи 13:11",
+      "severity": "major",
+      "source_quote": "“Wealth gotten by vanity shall be diminished: but he that gathereth by labor shall increase.”",
+      "suggested_fix": "Заменить «Имение, нажитое неправдою, истощается» на «Богатство, нажитое суетно, истощается»; остальную цитату и ссылку оставить без изменений.",
+      "translation_quote": "«Имение, нажитое неправдою, истощается, а собирающий трудом умножает его»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

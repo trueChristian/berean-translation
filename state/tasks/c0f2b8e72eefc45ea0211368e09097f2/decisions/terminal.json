@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "2 تیمتھیس 2:4،16،22، آیت 16 کا اقتباس",
+      "severity": "major",
+      "source_quote": "“But shun profane and vain babblings: for they will increase unto more ungodliness.”",
+      "suggested_fix": "(16) بے دینی کی بے ہودہ باتوں سے پرہیز کر، کیونکہ وہ مزید بے دینی کا باعث بنیں گی۔",
+      "translation_quote": "“بے دینی کی بے ہودہ باتوں سے پرہیز کر، کیونکہ اُن کے کہنے والے اور زیادہ بے دینی میں بڑھتے جائیں گے۔”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
