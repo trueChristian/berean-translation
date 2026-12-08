@@ -3,9 +3,9 @@
   "automatic_enabled": true,
   "automatic_policy_version": 3,
   "budget_enforcement": "none",
-  "committed_usd": 2465.110969,
+  "committed_usd": 2464.940206,
   "counts": {
-    "active": 16797,
+    "active": 16795,
     "already_translated": 106,
     "human_reviewed_or_edited_protected": 2
   },
@@ -42107,7 +42107,7 @@
       "article_id": "3feab4dd-c830-4ead-ad57-24d853847088",
       "language": "fra",
       "latest_task": "18c50c5f783a13168c104fae0cccc375",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -58196,14 +58196,6 @@
       "language": "hin",
       "latest_task": "52423360bcb4a0af7a488dffcbde6942",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 0,
-      "article_id": "98e522ea-f992-438f-86e7-2588963ef008",
-      "language": "hin",
-      "latest_task": "82f2e27f7e8e1afc9e294757fcf7ddf3",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -121875,7 +121867,7 @@
       "article_id": "053cec10-1df0-4f62-832e-362809b44283",
       "language": "swe",
       "latest_task": "fdb546cd8c591bf29e88d5cab5763dd8",
-      "processing_status": "queued",
+      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -123740,14 +123732,6 @@
       "language": "swe",
       "latest_task": "20182bbce661ef7ffef1ee04fbf4ecb0",
       "processing_status": "queued",
-      "reason": "active"
-    },
-    {
-      "accepted_cycles": 0,
-      "article_id": "4fa4c74d-d2b0-433f-8108-15ed3ef8a9db",
-      "language": "swe",
-      "latest_task": "3b49dbabeaab194ff5b3cacf487bd441",
-      "processing_status": "in_batch",
       "reason": "active"
     },
     {
@@ -135255,7 +135239,7 @@
       "reason": "active"
     }
   ],
-  "settled_unused_usd": 1838.891892,
+  "settled_unused_usd": 1839.062655,
   "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
   "spending_policy": "owner-2026-10-29-provider-managed-spending",
   "usage_description": "Provider-reported usage priced at frozen rates; not invoice reconciliation"
