@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "3b0aa5edee0e1a12eab4bf994a77ae36"
+    },
+    {
+      "at": "2026-12-08T08:43:03+00:00",
+      "event": "not_ready",
+      "reason": "Malformed HTML closing tag: p",
+      "task": "3b0aa5edee0e1a12eab4bf994a77ae36"
     }
   ],
   "language": "ben",
