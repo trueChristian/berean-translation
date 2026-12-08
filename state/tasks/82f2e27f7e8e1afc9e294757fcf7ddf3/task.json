@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "84fa3751ddc14602abc2025cb822d353",
   "campaign": "auto-46d982615019731265bdaaea1d5442dee5663829e9159fcc6ee275764de386f2",
   "created_at": "2026-12-07T10:56:12+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3434
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 766,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3713,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2610,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4680
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पैराग्राफ़ 1, 2, 3 और 4",
+      "severity": "major",
+      "source_quote": "“still living to sin”; “died to sin”; “we died to sin”; “if we have died to sin”",
+      "suggested_fix": "इन सभी जगहों पर “पाप के लिए मरना/मर चुका” को “पाप के प्रति मरना/मर चुका” करें, ताकि अर्थ पाप के विरुद्ध मरने का रहे, पाप के कारण या पाप के लिए मरने का नहीं।",
+      "translation_quote": "“जो व्यक्ति अभी भी पाप करने में जीवित है”; “जो पाप के लिए मर चुका है”; “हम पाप के लिए मर गए”; “यदि हम पाप के लिए मर चुके हैं”"
+    }
+  ],
   "id": "82f2e27f7e8e1afc9e294757fcf7ddf3",
   "issue_id": "04a01f9c-a7aa-5c96-91a0-e3fdca6d3612",
   "language": "hin",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ca26cead2cea3bb71b75654cba22018ed8b0b42e104fc1a1e3a28764c3bb4eb1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087065,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c545a744250aca1ecb27d55fdb1f3a61d2c529ab7f5a7fece0477318b773edd2",
   "translation_model_actual": "gpt-6-luna"

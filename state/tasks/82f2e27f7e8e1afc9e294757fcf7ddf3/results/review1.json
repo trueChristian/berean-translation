@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1b07525-ff23-43e1-8ea4-ce9958ed335e",
+    "response_id": "chatcmpl-EsweEVwTmfszRGtHxw1DNREa4Nsed",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2610,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4680
+    }
+  },
+  "received_at": "2026-12-08T21:06:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ़ 1, 2, 3 और 4",
+        "severity": "major",
+        "source_quote": "“still living to sin”; “died to sin”; “we died to sin”; “if we have died to sin”",
+        "suggested_fix": "इन सभी जगहों पर “पाप के लिए मरना/मर चुका” को “पाप के प्रति मरना/मर चुका” करें, ताकि अर्थ पाप के विरुद्ध मरने का रहे, पाप के कारण या पाप के लिए मरने का नहीं।",
+        "translation_quote": "“जो व्यक्ति अभी भी पाप करने में जीवित है”; “जो पाप के लिए मर चुका है”; “हम पाप के लिए मर गए”; “यदि हम पाप के लिए मर चुके हैं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

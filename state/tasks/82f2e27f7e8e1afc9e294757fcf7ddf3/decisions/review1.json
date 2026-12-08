@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "पैराग्राफ़ 1, 2, 3 और 4",
+      "severity": "major",
+      "source_quote": "“still living to sin”; “died to sin”; “we died to sin”; “if we have died to sin”",
+      "suggested_fix": "इन सभी जगहों पर “पाप के लिए मरना/मर चुका” को “पाप के प्रति मरना/मर चुका” करें, ताकि अर्थ पाप के विरुद्ध मरने का रहे, पाप के कारण या पाप के लिए मरने का नहीं।",
+      "translation_quote": "“जो व्यक्ति अभी भी पाप करने में जीवित है”; “जो पाप के लिए मर चुका है”; “हम पाप के लिए मर गए”; “यदि हम पाप के लिए मर चुके हैं”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
