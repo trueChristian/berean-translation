@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 3, line 4",
+      "severity": "minor",
+      "source_quote": "Before His awesome throne!",
+      "suggested_fix": "Mbele ya kiti chake cha enzi chenye utukufu wa kutisha!",
+      "translation_quote": "Mbele ya kiti chake cha enzi cha kutisha!"
+    },
+    {
+      "location": "Poem, stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "Bowed low upon my knee,",
+      "suggested_fix": "Nikipiga goti chini kwa unyenyekevu,",
+      "translation_quote": "Nikiinama chini kwa goti,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

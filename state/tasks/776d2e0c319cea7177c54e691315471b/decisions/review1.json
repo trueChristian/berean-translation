@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 2",
+      "severity": "major",
+      "source_quote": "“He immediately decided that he would tithe the money to three ministers.”",
+      "suggested_fix": "Replace ״לשלושה שרים״ with ״לשלושה אנשי כמורה״ or ״לשלושה כמרים״ to make clear these are religious ministers, not government ministers.",
+      "translation_quote": "״הוא החליט מיד לתת מעשר מהכסף לשלושה שרים.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc356e85-a0ed-4d46-aa30-36e4d71c708f",
+    "response_id": "chatcmpl-EsYFxqSI3VG35EQ0wDQ9xC6tTHEOh",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2702
+    }
+  },
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second stanza, first line",
+        "severity": "minor",
+        "source_quote": "I hoped that in some favored hour",
+        "suggested_fix": "Ich hoffte, dass er in einer günstigen Stunde",
+        "translation_quote": "Ich hoffte, dass er in einer begünstigten Stunde"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

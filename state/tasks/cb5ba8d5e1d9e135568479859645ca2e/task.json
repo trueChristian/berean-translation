@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4801
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 759,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 655,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5083,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3980,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5842
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz 8",
+      "severity": "major",
+      "source_quote": "“Christians were stirred to confession and repentance”",
+      "suggested_fix": "„Christen wurden dazu bewegt, ihre Sünden zu bekennen und umzukehren“",
+      "translation_quote": "„Christen wurden zur Beichte und Umkehr bewegt“"
+    }
+  ],
   "id": "cb5ba8d5e1d9e135568479859645ca2e",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "deu",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6157b17e371e87aaf502dc5b09e6ed6ea4e7c4f199fff6c239d93d8d479be697.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a9dd4ce7e46240d2e12c8fef6ab979a3d9d2f59d3b1eab4d7a4c3faac62d1d74",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Último parágrafo\",\"severity\":\"minor\",\"source_quote\":\"“praying through”\",\"suggested_fix\":\"“orar até superar essa condição”\",\"translation_quote\":\"“orar até atravessar”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 263,
+    "content_evidence_truncated": false,
+    "content_sha256": "e7f29b28c9b2f79fb9c0c8f5d947e06751d5314eb5f199c0554ff42bdad3ef53",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 380,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2966
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

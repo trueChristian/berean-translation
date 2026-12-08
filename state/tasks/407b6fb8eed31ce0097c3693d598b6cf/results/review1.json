@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ceb5d7fb-9136-451b-98d6-4008f6efc629",
+    "response_id": "chatcmpl-EsYGQM9kdF8VXRh8cM8y8T04DMPNR",
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15881
+    }
+  },
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Change of Allegiance",
+        "suggested_fix": "Μια αλλαγή αφοσίωσης",
+        "translation_quote": "Μια αλλαγή πίστης"
+      },
+      {
+        "location": "html figure 1 img alt",
+        "severity": "minor",
+        "source_quote": "Soldiers holding rifles outdoors.",
+        "suggested_fix": "Στρατιώτες κρατούν τουφέκια σε εξωτερικό χώρο.",
+        "translation_quote": "Στρατιώτες κρατούν όπλα σε εξωτερικό χώρο."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

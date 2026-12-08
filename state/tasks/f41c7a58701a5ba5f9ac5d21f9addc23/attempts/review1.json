@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «وبعد ثمانية أيام أخرى أحضروه إلى المحكمة»\",\"severity\":\"major\",\"source_quote\":\"The judge called his faith a delusion, and his church a sect. ... “It is neither a sect nor a delusion; but it is the church of God.”\",\"suggested_fix\":\"استبدل «شيعة» بـ«طائفة» في الموضعين، لتكون العبارة: «ووصف القاضي إيمانه بأنه ضلال، وكنيسته بأنها طائفة» و«ليست طائفة ولا ضلالًا، بل هي كنيسة الله».\",\"translation_quote\":\"ووصف القاضي إيمانه بأنه ضلال، وكنيسته بأنها شيعة. ... «ليست شيعة ولا ضلالًا، بل هي كنيسة الله»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 833,
+    "content_evidence_truncated": false,
+    "content_sha256": "8125b346ef72ea4db6560504e16d99bd72fbcf21e313421ba9e41dc4e34c8f50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 791,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11464
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

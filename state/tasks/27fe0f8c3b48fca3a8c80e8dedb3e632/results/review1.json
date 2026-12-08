@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc84d612-ed9d-4677-a24d-2f6654668202",
+    "response_id": "chatcmpl-EsYFQ6HsZkpKZdcH2gblHtk5sV3tk",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9946
+    }
+  },
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקת „קבלה…”",
+        "severity": "minor",
+        "source_quote": "“I really wish you would just drop that for now.”",
+        "suggested_fix": "״הלוואי שפשוט תניח לזה בינתיים.״",
+        "translation_quote": "״אני באמת מאחלת שהיית פשוט עוזב את זה בינתיים.״"
+      },
+      {
+        "location": "פסקת „אלוהים…”",
+        "severity": "minor",
+        "source_quote": "Intercede for them individually.",
+        "suggested_fix": "הפצירו בתפילה למען כל אחד מהם בנפרד.",
+        "translation_quote": "הפגיעו למענם, כל אחד בנפרד."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

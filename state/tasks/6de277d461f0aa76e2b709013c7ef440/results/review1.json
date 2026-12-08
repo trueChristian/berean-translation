@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ed8244b-7d4b-41a1-a2b6-f4ad388bb237",
+    "response_id": "chatcmpl-EsYoZSbGSYkm6t3xdSxm7xml9AQnZ",
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4766,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3663,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5441
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Последнее письмо, абзац 3",
+        "severity": "minor",
+        "source_quote": "“while we are hearing the message, we are there in that room”",
+        "suggested_fix": "Заменить фрагмент на «слушая послание, мы находимся в той комнате»; например: «Для нас уже более чем достаточно сообщить вам, что, слушая послание, мы находимся в той комнате, благословлены услышанным и исполнены присутствием Святого Духа»",
+        "translation_quote": "«слушая послание, мы словно находимся в той комнате»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

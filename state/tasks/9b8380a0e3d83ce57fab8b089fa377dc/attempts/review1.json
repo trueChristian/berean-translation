@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Hakimu alimsihi sana ajiepushe na mateso”\",\"severity\":\"minor\",\"source_quote\":\"“if he betrayed those who had shown him such kindness”\",\"suggested_fix\":\"Change “angew saliti” to “ angew asaliti” only if using a separated auxiliary form; more naturally here: “ angew asaliti” should be rendered as “ angew asaliti” [correctly joined as “angewasaliti”].\",\"translation_quote\":\"“ikiwa angew saliti wale waliomwonyesha ukarimu huo”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 557,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d952d5191177614f46320bcf7782e97e91fd6978d2dd242fdd167a89119110b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12002
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

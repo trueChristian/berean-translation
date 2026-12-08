@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «وبعد ثمانية أيام أخرى أحضروه إلى المحكمة»",
+      "severity": "major",
+      "source_quote": "The judge called his faith a delusion, and his church a sect. ... “It is neither a sect nor a delusion; but it is the church of God.”",
+      "suggested_fix": "استبدل «شيعة» بـ«طائفة» في الموضعين، لتكون العبارة: «ووصف القاضي إيمانه بأنه ضلال، وكنيسته بأنها طائفة» و«ليست طائفة ولا ضلالًا، بل هي كنيسة الله».",
+      "translation_quote": "ووصف القاضي إيمانه بأنه ضلال، وكنيسته بأنها شيعة. ... «ليست شيعة ولا ضلالًا، بل هي كنيسة الله»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

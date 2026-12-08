@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The next morning our phone rang”\",\"severity\":\"major\",\"source_quote\":\"“but he bowed his heart to our desire”\",\"suggested_fix\":\"Replace “ma mise da parte i propri sentimenti” with “ma si arrese al nostro desiderio” to preserve that Roger yielded to the family’s wish.\",\"translation_quote\":\"“ma mise da parte i propri sentimenti”\"},{\"location\":\"Paragraph beginning “When Darren called next at 5:00PM”\",\"severity\":\"major\",\"source_quote\":\"“Paul was thrown out and lay about 60 feet from where the car landed.”\",\"suggested_fix\":\"Replace “a circa 60 piedi” with “a circa 18 metri” to express the source distance in standard Italian units without changing its magnitude.\",\"translation_quote\":\"“Paul fu sbalzato fuori e rimase a circa 60 piedi dal punto in cui si fermò l’auto.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 916,
+    "content_evidence_truncated": false,
+    "content_sha256": "e330d9347be6c9ca7d3a0786fbcfaa1f901337bf2c2ebbe1ec09c1ba277fff9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 847,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16079
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

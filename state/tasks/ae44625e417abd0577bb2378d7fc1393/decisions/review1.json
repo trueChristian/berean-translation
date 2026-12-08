@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stycke 4",
+      "severity": "minor",
+      "source_quote": "“the finest of the cream of the wheat of the Gospel of Christ”",
+      "suggested_fix": "Replace “det allra bästa av evangeliet om Kristus, vetets grädda” with “det finaste ur Kristi evangelium” to avoid the unclear literal expression “vetets grädda”.",
+      "translation_quote": "“det allra bästa av evangeliet om Kristus, vetets grädda”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

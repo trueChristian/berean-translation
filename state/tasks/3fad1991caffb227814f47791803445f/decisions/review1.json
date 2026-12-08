@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “When Darren called next at 5:00PM”",
+      "severity": "major",
+      "source_quote": "“Paul was thrown out and lay about 60 feet from where the car landed.”",
+      "suggested_fix": "« Paul a été éjecté et gisait à environ 18 mètres de l’endroit où la voiture s’est immobilisée. »",
+      "translation_quote": "« Paul a été éjecté et gisait à environ 60 pieds de l’endroit où la voiture s’est immobilisée. »"
+    },
+    {
+      "location": "Paragraph beginning “My mother heart welled up”",
+      "severity": "major",
+      "source_quote": "“This time Paul answered, ‘My heart is clear!’”",
+      "suggested_fix": "« Cette fois, Paul a répondu : “Ma conscience est nette !” »",
+      "translation_quote": "« Cette fois, Paul a répondu : “Mon cœur est en paix !” »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

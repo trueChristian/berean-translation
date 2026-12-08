@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 1\",\"severity\":\"minor\",\"source_quote\":\"Children no longer even need a typing teacher; a computer program does the teaching.\",\"suggested_fix\":\"Anak-anak bahkan tidak lagi memerlukan guru mengetik; program komputerlah yang mengajarkan mengetik.\",\"translation_quote\":\"Anak-anak bahkan tidak lagi memerlukan guru mengetik; sebuah program komputer yang mengajarkan mereka.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 455,
+    "content_evidence_truncated": false,
+    "content_sha256": "0d3afebe797aca55cb5994d6c27c41d06039a02fccd5020430af9beca1038985",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5788
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

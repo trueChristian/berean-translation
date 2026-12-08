@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “After this they brought him out again” and paragraph beginning “When the brother received the collar”\",\"severity\":\"major\",\"source_quote\":\"“they brought him out again, and took him to the rack” / “they would have thrown him on the rack”\",\"suggested_fix\":\"Replace “tortura della ruota” in both locations with “cavalletto di tortura” (or another accurate Italian term for the rack).\",\"translation_quote\":\"“lo portarono alla tortura della ruota” / “lo avrebbero rimesso alla tortura della ruota”\"},{\"location\":\"HTML, paragraph beginning “After this they brought him out again”\",\"severity\":\"major\",\"source_quote\":\"“The executioner suspended him by the rope”\",\"suggested_fix\":\"Replace “lo sollevò con la corda” with “lo sospese per la corda” to preserve that he was suspended, not merely lifted.\",\"translation_quote\":\"“Il carnefice lo sollevò con la corda”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1012,
+    "content_evidence_truncated": false,
+    "content_sha256": "c7d0156d2e254e54fbaedfc1c0cd9d74043b7fcbef1dede192c5cc236a4cbd7c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11745
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

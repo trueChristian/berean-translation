@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b21f4be-5e7d-4f7c-8f9b-36d0d099a77f",
+    "response_id": "chatcmpl-EsYFiHxPe1cyLZzRzxIsadVR9VbiT",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5642
+    }
+  },
+  "received_at": "2026-12-08T08:41:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 6",
+        "severity": "minor",
+        "source_quote": "Into mammon (wealth) or into people?",
+        "suggested_fix": "¿A Mamón (las riquezas) o a las personas?",
+        "translation_quote": "¿A las riquezas (el dinero) o a las personas?"
+      },
+      {
+        "location": "Texto alternativo de la imagen 5",
+        "severity": "minor",
+        "source_quote": "A city street filled with overhead utility wires",
+        "suggested_fix": "Una calle de la ciudad llena de cables de servicios públicos tendidos en lo alto",
+        "translation_quote": "Una calle de la ciudad llena de cables aéreos de servicios públicos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

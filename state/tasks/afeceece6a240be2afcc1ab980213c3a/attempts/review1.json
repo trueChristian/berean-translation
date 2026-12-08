@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Ο Ιωάννης μάς λέει…»\",\"severity\":\"major\",\"source_quote\":\"“the end of the commandment,” which is “charity out of a pure heart,” our fear (the unhealthy kind) is displaced by agape love.\",\"suggested_fix\":\"Αντικαταστήστε το «στο τέλος της εντολής» με «ο σκοπός της εντολής» και το «την αγάπη της αγάπης» με «την αγάπη άγαπη» ή «την αγάπη του Θεού».\",\"translation_quote\":\"«στο τέλος της εντολής», που είναι «η αγάπη από καθαρή καρδιά», ο φόβος μας (ο ανθυγιεινός) παραμερίζεται από την αγάπη της αγάπης.\"},{\"location\":\"Paragraph beginning «Ο Ιωάννης μάς λέει…»\",\"severity\":\"major\",\"source_quote\":\"“fear hath torment.”\",\"suggested_fix\":\"Αντικαταστήστε το «ο φόβος έχει κόλαση» με «ο φόβος έχει μαρτύριο» ή «ο φόβος προκαλεί μαρτύριο».\",\"translation_quote\":\"«ο φόβος έχει κόλαση»\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1245,
+    "content_evidence_truncated": false,
+    "content_sha256": "9dc18e8ec01bc904bff44ed177b0c73ce56f2611e55307bacc66eada666e3e8e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14080
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

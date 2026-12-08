@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed9416ea-2eff-482b-a913-7898a4c47c25",
+    "response_id": "chatcmpl-EsYGRJVRCci4r4HFcEozn9xnsNNlN",
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2727
+    }
+  },
+  "received_at": "2026-12-08T08:41:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, attribution paragraph, date",
+        "severity": "minor",
+        "source_quote": "June 23, 2007",
+        "suggested_fix": "23. Juni 2007",
+        "translation_quote": "June 23, 2007"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

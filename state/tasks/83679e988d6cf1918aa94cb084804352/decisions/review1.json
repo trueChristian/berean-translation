@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Disiplin, paragraf pertama",
+      "severity": "major",
+      "source_quote": "“we are raising them for nothing and for no one.”",
+      "suggested_fix": "Ganti bagian itu menjadi “kita membesarkan mereka tanpa tujuan dan tidak untuk siapa pun.”",
+      "translation_quote": "“kita membesarkan mereka tanpa tujuan dan untuk siapa pun.”"
+    },
+    {
+      "location": "Allah, kutipan Mazmur 144:12",
+      "severity": "major",
+      "source_quote": "“cornerstones, polished after the similitude of a palace”",
+      "suggested_fix": "Terjemahkan sebagai “batu-batu penjuru yang dipoles menyerupai istana” (atau ungkapan setara yang mempertahankan makna dipoles).",
+      "translation_quote": "“batu penjuru, dipahat menyerupai istana”"
+    },
+    {
+      "location": "Perumpamaan, paragraf kedua",
+      "severity": "major",
+      "source_quote": "“If he chanced to fall asleep, I would waken him”",
+      "suggested_fix": "Ubah menjadi “Jika ia kebetulan tertidur, aku akan membangunkannya” atau “Jika ia kebetulan tertidur, aku membangunkannya.”",
+      "translation_quote": "“Jika ia kebetulan tertidur, aku akan membangunkannya”"
+    },
+    {
+      "location": "Metadata judul",
+      "severity": "minor",
+      "source_quote": "“How to Love Your Children”",
+      "suggested_fix": "“Cara Mengasihi Anak-Anak Anda” sesuai makna; tidak perlu perubahan.",
+      "translation_quote": "“Cara Mengasihi Anak-Anak Anda”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

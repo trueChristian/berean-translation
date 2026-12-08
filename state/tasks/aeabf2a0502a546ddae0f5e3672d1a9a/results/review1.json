@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "117b0105-4be8-4c3a-b3d9-a9b4aca677e9",
+    "response_id": "chatcmpl-EsYFQRYmNbF7eSjRCNIWYULLX5eDu",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3620,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5555
+    }
+  },
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading “Or thorns compose so rich a crown?”",
+        "severity": "minor",
+        "source_quote": "Or thorns compose so rich a crown?",
+        "suggested_fix": "O le spine formano una corona così preziosa?",
+        "translation_quote": "O le spine comporre una corona così preziosa?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

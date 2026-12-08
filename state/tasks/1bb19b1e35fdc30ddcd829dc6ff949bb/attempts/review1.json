@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"Optional Illusions\",\"suggested_fix\":\"אשליות אופציונליות\",\"translation_quote\":\"אשליות רשות\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 239,
+    "content_evidence_truncated": false,
+    "content_sha256": "19410ba9e60666a04973914eeb012558420b05cc2c8ff37a9ba42f1eba8a08c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 795,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10864
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

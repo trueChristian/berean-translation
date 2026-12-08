@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnitt 2, etter punkt 2\",\"severity\":\"minor\",\"source_quote\":\"That man’s religion is the laughingstock of hell!\",\"suggested_fix\":\"Denne mannens religion er til latter for helvete!\",\"translation_quote\":\"Denne mannens religion er helvetes latterligste påfunn!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "abcf9c299a980061a3ab4ec97961ebf7f8cd189798fbc0152367188904f069ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15386,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17260
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

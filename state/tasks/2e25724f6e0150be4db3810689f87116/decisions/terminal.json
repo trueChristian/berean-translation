@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «Esa noche, durante el culto…»",
+      "severity": "minor",
+      "source_quote": "“at 11:30 PM”",
+      "suggested_fix": "Preserve the stated period: «a las 11:30 p. m.»",
+      "translation_quote": "«a las 11:30»"
+    },
+    {
+      "location": "Article body, paragraph beginning «Si no somos pescadores…»",
+      "severity": "minor",
+      "source_quote": "“I was challenged to keep Christ my focus”",
+      "suggested_fix": "Use a more idiomatic rendering, such as «Se me animó a mantener a Cristo como centro de atención».",
+      "translation_quote": "«Se me desafió a mantener a Cristo como mi enfoque»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bbf68eca-3c3c-4678-8bfe-900604ee7039",
+    "response_id": "chatcmpl-EsYGViqxKKIdiUWNA17Gc1ViLjhv0",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6832
+    }
+  },
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Som ung far»",
+        "severity": "major",
+        "source_quote": "Rick Leibee’s teachings on “Fathers and Sons: A Holy Journey”",
+        "suggested_fix": "Rick Leibees undervisning om «Fedre og sønner: En hellig reise»",
+        "translation_quote": "Rick Leibe es undervisning om «Fedre og sønner: En hellig reise»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

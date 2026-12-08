@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"God… section, Psalm 144:12 quotation\",\"severity\":\"major\",\"source_quote\":\"“that our daughters may be as cornerstones, polished after the similitude of a palace”\",\"suggested_fix\":\"“che le nostre figlie siano come pietre angolari, levigate a somiglianza di un palazzo”\",\"translation_quote\":\"«le nostre figlie siano come colonne angolari, scolpite a somiglianza di un palazzo»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9101f921449a2fbf8ea25aff9f7290c5e69e8fecddb70ee9c008f6eb5308075",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9604
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

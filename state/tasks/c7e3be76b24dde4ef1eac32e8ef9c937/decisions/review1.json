@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «اختبار آخر» — quoted Scripture",
+      "severity": "minor",
+      "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
+      "suggested_fix": "«كلما فعلتم ذلك بواحد من إخوتي هؤلاء الأصاغر، فبي فعلتموه»",
+      "translation_quote": "«بما أنكم فعلتموه بأحد هؤلاء إخوتي هؤلاء الأصاغر، فبي فعلتموه»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

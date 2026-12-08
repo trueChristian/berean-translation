@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz beginnend „Wie Dean war auch ich …“\",\"severity\":\"minor\",\"source_quote\":\"The day I left for Basic Training was the saddest day of my life.\",\"suggested_fix\":\"Ändern zu: „Der Tag, an dem ich zur Grundausbildung aufbrach, war der traurigste Tag meines Lebens.“\",\"translation_quote\":\"Der Tag, an dem ich zur Grundausbildung aufbrach, war der traurigsten Tag meines Lebens.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 471,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb45bccab202f9a0d467a3205647a821aa53a30f97705a98831b3d2204f4aaaa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12136,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11033,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13029
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

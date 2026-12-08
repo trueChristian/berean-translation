@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9dff540d-d014-4c79-9158-d82a0abb2eca",
+    "response_id": "chatcmpl-EsYFmSUOk6GAwKhPCBl6NiE96PUhd",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5304,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4201,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6142
+    }
+  },
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Garden anecdote, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“Who is responsible for that lovely Sweet William border?”",
+        "suggested_fix": "“Wie is verantwoordelik vir daardie lieflike soetwilliam-rand?”",
+        "translation_quote": "“Wie is verantwoordelik vir daardie lieflike pronkertjie-rand?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 4, line 3",
+      "severity": "minor",
+      "source_quote": "Crossed all the fair designs I schemed,",
+      "suggested_fix": "han forpurret alle de vakre planene jeg la,",
+      "translation_quote": "han krysset alle de vakre planene jeg la,"
+    },
+    {
+      "location": "HTML, poem stanza 6, line 4",
+      "severity": "minor",
+      "source_quote": "That thou may’st seek thy all in Me.”",
+      "suggested_fix": "slik at du kan søke alt ditt i meg.»",
+      "translation_quote": "slik at du må søke alt ditt i meg.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

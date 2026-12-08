@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Σε αυτή την ομάδα προσευχής…»\",\"severity\":\"minor\",\"source_quote\":\"Although I was very humiliated, I shared this with my prayer group.\",\"suggested_fix\":\"Replace «Παρόλο που ένιωθα μεγάλη ταπείνωση» with «Παρόλο που ένιωθα μεγάλη ντροπή» to convey the sense of feeling deeply humiliated.\",\"translation_quote\":\"Παρόλο που ένιωθα μεγάλη ταπείνωση, το μοιράστηκα με την ομάδα προσευχής μου.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 638,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d7a4b9f3e522d706e81c5bc4fc9515815d8c0c7b88e4fef689439d8f489097a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8253
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

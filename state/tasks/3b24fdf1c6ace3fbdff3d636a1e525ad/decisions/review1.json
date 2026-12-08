@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“we were also raised with a deep sense of patriotism”",
+      "suggested_fix": "Riformulare la coordinazione: «fummo educati a credere in Dio e a coltivare un profondo senso di patriottismo».",
+      "translation_quote": "“fummo educati a credere in Dio, ma anche con un profondo senso di patriottismo”"
+    },
+    {
+      "location": "HTML, paragraph 3 (Tania’s account)",
+      "severity": "major",
+      "source_quote": "“secured him a job as a machinist”",
+      "suggested_fix": "Sostituire «meccanico» con «operatore di macchine utensili».",
+      "translation_quote": "“gli procurò un lavoro da meccanico”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

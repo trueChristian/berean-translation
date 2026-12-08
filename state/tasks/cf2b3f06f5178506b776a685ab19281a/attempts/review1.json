@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, “Significance…” section, paragraph 5\",\"severity\":\"major\",\"source_quote\":\"If you are needed, you can grow better.\",\"suggested_fix\":\"তোমার যদি অন্যের কাছে প্রয়োজন থাকে, তুমি আরও ভালোভাবে বেড়ে উঠতে পারো।\",\"translation_quote\":\"তোমার প্রয়োজন থাকলে তুমি আরও ভালোভাবে বেড়ে উঠতে পারো।\"},{\"location\":\"HTML, “Love…” section, final parable paragraph\",\"severity\":\"major\",\"source_quote\":\"I was, for the moment, forgotten. I was content.\",\"suggested_fix\":\"সেই মুহূর্তে আমাকে ভুলে যাওয়া হয়েছিল। তাতে আমি সন্তুষ্ট ছিলাম।\",\"translation_quote\":\"কিছুক্ষণের জন্য আমি বিস্মৃত হলাম। তাতে আমার সন্তুষ্টি ছিল।\"},{\"location\":\"HTML, “Significance…” section, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"If I feel a sense of self-worth, my children will feel the same.\",\"suggested_fix\":\"আমার মধ্যে আত্মমর্যাদাবোধ থাকলে, আমার সন্তানদের মধ্যেও তা থাকবে।\",\"translation_quote\":\"নিজের মূল্যবোধ থাকলে, আমার সন্তানদেরও তা থাকবে।\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1620,
+    "content_evidence_truncated": false,
+    "content_sha256": "ed58f258e8c7d7111b46e59010e0cffd6f6fd30170e08544faaa3ddf1e05d851",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1043,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9643,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8540,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10686
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

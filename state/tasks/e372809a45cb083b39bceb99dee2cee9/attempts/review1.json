@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“week in, week out”\",\"suggested_fix\":\"Replace “সপ্তাহের পর সপ্তাহ, সপ্তাহান্তে” with “সপ্তাহের পর সপ্তাহ” to convey the repeated weekly schedule without suggesting weekends.\",\"translation_quote\":\"“সপ্তাহের পর সপ্তাহ, সপ্তাহান্তে”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 513,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b9a29ccd7dd6dda509e879853dd19add7db57a28c8b149e48e12a0b7ac0a93f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5562,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4459,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6281
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

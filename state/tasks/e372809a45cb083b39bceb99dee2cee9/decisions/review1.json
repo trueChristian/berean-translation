@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“week in, week out”",
+      "suggested_fix": "Replace “সপ্তাহের পর সপ্তাহ, সপ্তাহান্তে” with “সপ্তাহের পর সপ্তাহ” to convey the repeated weekly schedule without suggesting weekends.",
+      "translation_quote": "“সপ্তাহের পর সপ্তাহ, সপ্তাহান্তে”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

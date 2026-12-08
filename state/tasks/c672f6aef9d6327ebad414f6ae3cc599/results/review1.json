@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37e41403-684b-4e61-ac2e-3105c5edbad9",
+    "response_id": "chatcmpl-EsYFQOOKV77CpFlB9ecRvkI1Epzg0",
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 916,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16047
+    }
+  },
+  "received_at": "2026-12-08T08:41:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “There are so many verses…”",
+        "severity": "major",
+        "source_quote": "“There are so many verses throughout the Bible that teach on prayer… The Bible is full of examples…”",
+        "suggested_fix": "Replace both instances of „התנ״ך“ with „כתבי הקודש“ so the reference includes the whole Bible, not only the Old Testament.",
+        "translation_quote": "„יש כל כך הרבה פסוקים לאורך התנ״ך המלמדים על תפילה… התנ״ך מלא בדוגמאות…“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

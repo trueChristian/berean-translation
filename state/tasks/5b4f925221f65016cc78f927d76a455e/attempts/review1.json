@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “See from His head, His hands, His feet...”\",\"severity\":\"minor\",\"source_quote\":\"Such beauty there is to be seen there.\",\"suggested_fix\":\"איזה יופי מתגלה שם.\",\"translation_quote\":\"איזו יופי מתגלה שם.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 328,
+    "content_evidence_truncated": false,
+    "content_sha256": "689f00b092dfa4bf3f1548f7c4e56fd60ecd0ab9c8a20d00f75a21177cfa283e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5562
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

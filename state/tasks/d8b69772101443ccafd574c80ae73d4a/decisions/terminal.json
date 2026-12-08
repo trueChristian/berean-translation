@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo que começa “O Dicionário Webster define”",
+      "severity": "minor",
+      "source_quote": "“To play or gain for money or other state”",
+      "suggested_fix": "“jogar ou ganhar dinheiro ou outra coisa de valor”",
+      "translation_quote": "“jogar ou ganhar dinheiro ou outro bem”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

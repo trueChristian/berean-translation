@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0bf19d1e-c4b9-4829-ad11-82d2d1b5e248",
+    "response_id": "chatcmpl-EsYGLUcvDlkO0Agpmu5tPbcvpacQj",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5788
+    }
+  },
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 1",
+        "severity": "minor",
+        "source_quote": "Children no longer even need a typing teacher; a computer program does the teaching.",
+        "suggested_fix": "Anak-anak bahkan tidak lagi memerlukan guru mengetik; program komputerlah yang mengajarkan mengetik.",
+        "translation_quote": "Anak-anak bahkan tidak lagi memerlukan guru mengetik; sebuah program komputer yang mengajarkan mereka."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

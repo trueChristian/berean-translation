@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “There are so many verses…”\",\"severity\":\"major\",\"source_quote\":\"“There are so many verses throughout the Bible that teach on prayer… The Bible is full of examples…”\",\"suggested_fix\":\"Replace both instances of „התנ״ך“ with „כתבי הקודש“ so the reference includes the whole Bible, not only the Old Testament.\",\"translation_quote\":\"„יש כל כך הרבה פסוקים לאורך התנ״ך המלמדים על תפילה… התנ״ך מלא בדוגמאות…“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 601,
+    "content_evidence_truncated": false,
+    "content_sha256": "334705ff9c162d1a76c1ef5623159bcd065723f366c0dce799d437f7635df7cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 916,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16047
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

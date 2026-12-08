@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Blockquote, Proverbs 13:11\",\"severity\":\"minor\",\"source_quote\":\"“Wealth gotten by vanity shall be diminished”\",\"suggested_fix\":\"«Rikdom vunnet raskt minker, men den som samler ved arbeid, øker den.»\",\"translation_quote\":\"«Rikdom vunnet på uærlig vis minker, men den som samler ved arbeid, øker den.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 390,
+    "content_evidence_truncated": false,
+    "content_sha256": "0673fb8321d1384b9b927a4da041f6df27e5058fe5b6d986a2037afe0609bfbd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 911,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8313
+      },
+      "total_tokens": 9353
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

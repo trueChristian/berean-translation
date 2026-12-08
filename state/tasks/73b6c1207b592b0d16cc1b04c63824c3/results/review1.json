@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a715a6b-f641-4849-9576-78d1c1c35b73",
+    "response_id": "chatcmpl-EsYG2dIXtCT2gTia0IaHD8YeBcmrV",
+    "usage": {
+      "completion_tokens": 1126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 999,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9969,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12198
+    }
+  },
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Let us be like Benaiah”",
+        "severity": "major",
+        "source_quote": "“Went down also and slew a lion in the midst of a pit in a time of snow.”",
+        "suggested_fix": "Change the quotation to: ״ירד גם הוא והרג אריה בתוך הבור ביום שלג״.",
+        "translation_quote": "״הוא הכה את הארי בתוך הבור ביום השלג״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

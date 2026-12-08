@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 3",
+      "severity": "minor",
+      "source_quote": "Might more of His salvation know,",
+      "suggested_fix": "Conhecer mais da salvação que Ele oferece,",
+      "translation_quote": "Conhecer mais da salvação que Ele veio trazer,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d03c7452-3bc4-4034-8a08-07b5f0fee81a",
+    "response_id": "chatcmpl-EsYGiIRncbOJIUUeFGv5mpBCinELS",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4536,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3433,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5194
+    }
+  },
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “Amor tão maravilhoso, tão divino...”",
+        "severity": "major",
+        "source_quote": "“Perhaps one would dare to die for his friend or for a good man, but that one would die for His executioners...”",
+        "suggested_fix": "Replace “mas morrer por seus próprios algozes...” with “mas morrer pelos algozes de Cristo...” to preserve that Christ died for His executioners.",
+        "translation_quote": "“Talvez alguém ousasse morrer por seu amigo ou por um homem bom, mas morrer por seus próprios algozes...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

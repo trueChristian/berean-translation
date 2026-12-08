@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Abschnitt „Bedeutung …“, erster Absatz",
+      "severity": "major",
+      "source_quote": "“Letting them help around the house will give them a sense of worth.”",
+      "suggested_fix": "„Wenn sie im Haushalt mithelfen dürfen, gibt ihnen das ein Gefühl ihres eigenen Wertes.“",
+      "translation_quote": "„Wenn sie im Haushalt mithelfen dürfen, gibt ihnen das ein Gefühl, gebraucht zu werden.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

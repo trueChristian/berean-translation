@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Body, first paragraph of the Arizona letter\",\"severity\":\"minor\",\"source_quote\":\"Thank you for the heartbeat of this magazine.\",\"suggested_fix\":\"Asanteni kwa moyo wa jarida hili.\",\"translation_quote\":\"Asanteni kwa moyo mkuu wa jarida hili.\"},{\"location\":\"Body, fourth bullet point\",\"severity\":\"minor\",\"source_quote\":\"An area of spiritual growth, obtained by one of the exercises suggested in the magazine.\",\"suggested_fix\":\"Eneo la ukuaji wa kiroho lililofikiwa kupitia mojawapo ya mazoezi yaliyopendekezwa kwenye jarida.\",\"translation_quote\":\"Eneo la ukuaji wa kiroho, lililopatikana kupitia mojawapo ya mazoezi yaliyopendekezwa kwenye jarida.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 723,
+    "content_evidence_truncated": false,
+    "content_sha256": "07b722c5a4f7a10f2d5c7f9d31b043f5063b7f4c116a1ac6509b129eb52f38e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5676
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

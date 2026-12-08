@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4792
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 986,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 790,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5146,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4043,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6132
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Here is a test”",
+      "severity": "minor",
+      "source_quote": "“how would I fare?”",
+      "suggested_fix": "Replace “איך הייתי מרגיש?” with “איך הייתי מסתדר?” to preserve the question about how the person would fare overall.",
+      "translation_quote": "“איך הייתי מרגיש?”"
+    },
+    {
+      "location": "Final image alt text",
+      "severity": "minor",
+      "source_quote": "“A city street filled with overhead utility wires”",
+      "suggested_fix": "Replace “חוטי חשמל ותקשורת עיליים” with “חוטי תשתית עיליים” to avoid adding communication wires not specified in the source.",
+      "translation_quote": "“רחוב עירוני זרוע חוטי חשמל ותקשורת עיליים”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:51+00:00",
   "id": "d354edf0373ecb9720db5e373fada13d",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "heb",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24e5acbeebc17cf3359100d5a3b1d793de57d0714b8fa84f67ac4808a1a89400.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087909,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "012ae034c69b4109fd63b20d214ace176e4d5d7735c69011ec32cedaffe5f5b9",
   "translation_model_actual": "gpt-6-luna"

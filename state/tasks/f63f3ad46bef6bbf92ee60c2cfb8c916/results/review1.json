@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14368b4c-f192-4be7-ab22-18497da1b7e3",
+    "response_id": "chatcmpl-EsYFtTwuv3xOS0YFEutpJQwbazHCA",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2884
+    }
+  },
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 6, line 2",
+        "severity": "minor",
+        "source_quote": "From self and pride to set thee free,",
+        "suggested_fix": "Untuk membebaskanmu dari keakuan dan kesombongan,",
+        "translation_quote": "Untuk membebaskanmu dari diri sendiri dan kesombongan,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

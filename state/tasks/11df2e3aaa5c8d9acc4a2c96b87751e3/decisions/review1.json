@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "1 Peter 3:3–6 quotation",
+      "severity": "major",
+      "source_quote": "“whose daughters ye are”",
+      "suggested_fix": "Change “Haar kinders is julle” to “Haar dogters is julle” to preserve the source’s explicit reference to daughters.",
+      "translation_quote": "“Haar kinders is julle”"
+    },
+    {
+      "location": "Isaiah 61:10 quotation",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Replace “soos ’n bruidegom wat priesterlik die voorhoofversiersel ombind” with wording that conveys the printed source without adding the priestly forehead ornament, for example: “soos ’n bruidegom wat hom met versierings tooi”.",
+      "translation_quote": "“soos ’n bruidegom wat priesterlik die voorhoofversiersel ombind”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

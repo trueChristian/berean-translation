@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4691
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 393,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5045,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3942,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5438
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Artikelns första stycke",
+      "severity": "major",
+      "source_quote": "“Children no longer even need a typing teacher; a computer program does the teaching.”",
+      "suggested_fix": "Byt till: “Barn behöver inte längre någon skrivmaskinslärare; ett datorprogram lär dem att skriva på tangentbord.”",
+      "translation_quote": "“Barn behöver inte ens längre någon skrivlärare; ett datorprogram lär dem att skriva.”"
+    },
+    {
+      "location": "Artikelns stycke som börjar ”Och så fortsätter det.”",
+      "severity": "minor",
+      "source_quote": "“Mankind steps back in awe and says, ‘What hath man wrought? I must have one!’”",
+      "suggested_fix": "Överväg att återge den ålderdomliga, förundrade tonen, till exempel: “Människan tar ett steg tillbaka i förundran och säger: ’Vad har människan åstadkommit! En sådan måste jag ha!’”",
+      "translation_quote": "“Människan tar ett steg tillbaka i vördnad och säger: ’Vad människan har åstadkommit! Jag måste ha en!’”"
+    },
+    {
+      "location": "Stycket med frågan ”Another test”",
+      "severity": "major",
+      "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
+      "suggested_fix": "Återge citatet med innebörden att det som gjorts mot en av Jesu minsta bröder har gjorts mot honom, till exempel: “Allt vad ni har gjort för en av dessa mina minsta bröder, det har ni gjort mot mig.”",
+      "translation_quote": "“Allt vad ni har gjort för en av dessa mina minsta bröder, det har ni gjort mot mig.”"
+    }
+  ],
   "id": "d50125ebc4d61ad545d9126027a326a8",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24e5acbeebc17cf3359100d5a3b1d793de57d0714b8fa84f67ac4808a1a89400.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "012ae034c69b4109fd63b20d214ace176e4d5d7735c69011ec32cedaffe5f5b9",
   "translation_model_actual": "gpt-6-luna"

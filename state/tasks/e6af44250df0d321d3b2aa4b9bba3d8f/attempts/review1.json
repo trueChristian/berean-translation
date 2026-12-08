@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primo paragrafo dopo la citazione\",\"severity\":\"minor\",\"source_quote\":\"Some iconoclasm was necessary.\",\"suggested_fix\":\"«Era necessario un certo iconoclasmo.»\",\"translation_quote\":\"Era necessario un certo iconoclastia.\"},{\"location\":\"Paragrafo che inizia «Cerchiamo nel giardino una parabola»\",\"severity\":\"minor\",\"source_quote\":\"Who is responsible for that lovely Sweet William border?\",\"suggested_fix\":\"«Chi è responsabile di quella graziosa bordura di garofani dei poeti?»\",\"translation_quote\":\"«Chi è responsabile di quella graziosa bordura di garofani?»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 646,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ddad86a8377202769a1ce84f3322a5fcfe5388da87bf9ee501fce2e7cec9bcd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 467,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5829
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

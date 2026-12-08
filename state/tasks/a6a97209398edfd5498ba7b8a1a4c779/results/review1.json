@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec8c64a3-5acb-41f3-a736-fcce307b38f8",
+    "response_id": "chatcmpl-Esf6r3BUpkhwhfpTDEhdJG5g00szT",
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10091
+    }
+  },
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Acceptance…”: example of encouraging girls to try a new dish",
+        "severity": "minor",
+        "source_quote": "“a new casserole or recipe”",
+        "suggested_fix": "Replace “bakuli jipya la chakula au mapishi mapya” with “chakula kipya cha bakuli (casserole) au mapishi mapya” to refer to a casserole dish rather than a bowl of food.",
+        "translation_quote": "“bakuli jipya la chakula au mapishi mapya”"
+      },
+      {
+        "location": "Paragraph under “Praise…”: boys carrying wood",
+        "severity": "minor",
+        "source_quote": "“using the sled to carry wood”",
+        "suggested_fix": "Translate “sled” as “kigari cha kuteleza” or another clear Kiswahili equivalent, for example: “wakilitumia kigari cha kuteleza kubeba kuni.”",
+        "translation_quote": "“wakitumia sled kubeba kuni”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

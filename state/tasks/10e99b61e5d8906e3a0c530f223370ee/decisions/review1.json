@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ: “Hopefully, by the time the child…”",
+      "severity": "major",
+      "source_quote": "“Hopefully, by the time the child has reached his teen-age years, a relationship of love and respect has developed between parent and child.”",
+      "suggested_fix": "“আশা করা যায়, সন্তান কিশোর বয়সে পৌঁছানোর সময়ের মধ্যে বাবা-মা ও সন্তানের মধ্যে প্রেম ও সম্মানের সম্পর্ক গড়ে উঠবে।”",
+      "translation_quote": "“আশা করা যায়, সন্তান কিশোর বয়সে পৌঁছানোর আগেই বাবা-মা ও সন্তানের মধ্যে প্রেম ও সম্মানের সম্পর্ক গড়ে উঠবে।”"
+    },
+    {
+      "location": "অনুচ্ছেদ: “If thou be the son of God…”",
+      "severity": "major",
+      "source_quote": "“Later in His ministry, he fed thousand with a few loaves.”",
+      "suggested_fix": "“পরে তাঁর পরিচর্যায় তিনি কয়েকটি রুটি দিয়ে এক হাজার মানুষকে খাইয়েছিলেন।”",
+      "translation_quote": "“পরে তাঁর পরিচর্যায় তিনি কয়েকটি রুটি দিয়ে হাজার হাজার মানুষকে খাইয়েছিলেন।”"
+    },
+    {
+      "location": "ছবি ১-এর alt text",
+      "severity": "minor",
+      "source_quote": "“Close view of a roaring lion.”",
+      "suggested_fix": "“গর্জনরত সিংহের কাছের দৃশ্য।”",
+      "translation_quote": "“গর্জনরত সিংহের কাছ থেকে তোলা দৃশ্য।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

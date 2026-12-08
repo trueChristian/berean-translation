@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Först kom Daniel…”",
+      "severity": "major",
+      "source_quote": "“That weekend God put a godly uncle in Paul’s path.”",
+      "suggested_fix": "Ändra ”morbror” till ”onkel” för att inte ange en släktskapsrelation som inte finns i källtexten.",
+      "translation_quote": "“Den helgen förde Gud en gudfruktig morbror i Pauls väg.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

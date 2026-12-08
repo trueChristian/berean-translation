@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph of article body\",\"severity\":\"minor\",\"source_quote\":\"“We’ve come a long way, baby!”\",\"suggested_fix\":\"«Vi har jammen kommet langt!»\",\"translation_quote\":\"«Vi har kommet langt, kjære!»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 295,
+    "content_evidence_truncated": false,
+    "content_sha256": "67717f35b385a341fdb767fad67ed942411675709ff73df3415853e53b35b8cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2760,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1657,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3418
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

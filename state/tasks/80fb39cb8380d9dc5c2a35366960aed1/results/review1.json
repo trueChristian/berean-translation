@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11f7f009-d7df-42b2-90a4-a64e18276cf0",
+    "response_id": "chatcmpl-EsYG5iEpKJS9Gm4jnc803sfjSdkxw",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7130
+    }
+  },
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“meeting together Sunday morning for worship”",
+        "suggested_fix": "Replace “לתפילה” with “לעבודת אלוהים” (or another clear rendering of worship), e.g. “התכנסנו כולנו לעבודת אלוהים ביום ראשון בבוקר.”",
+        "translation_quote": "“התכנסנו לתפילה ביום ראשון בבוקר”"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "“Christ expected us to follow His example as a missionary”",
+        "suggested_fix": "Replace “כמבשר” with “כשליח” to preserve the reference to Christ as a missionary.",
+        "translation_quote": "“המשיח ציפה שנלך בעקבות דוגמתו כמבשר”"
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "major",
+        "source_quote": "“you are not serving the Jesus of the Bible”",
+        "suggested_fix": "Replace “של התנ״ך” with “של כתבי הקודש” to refer to the Bible as a whole, rather than specifically the Hebrew Bible.",
+        "translation_quote": "“אינך עובד את ישוע של התנ״ך”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

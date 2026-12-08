@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The lady of the castle also sent a servant to the prison”",
+      "severity": "major",
+      "source_quote": "“The gracious lady would have me tell you that she will send for the judge and the priest, if you will say two things.”",
+      "suggested_fix": "Change the clause to make the lady—not Hans—the one who will summon them: „הגבירה הנדיבה מבקשת שאומר לך שהיא תשלח להביא את השופט ואת הכומר, אם תסכים לשני דברים.”",
+      "translation_quote": "„הגבירה הנדיבה מבקשת שאומר לך שתזמן את השופט ואת הכומר, אם תסכים לשני דברים.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

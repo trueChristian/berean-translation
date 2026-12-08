@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph; Revelation 22:14 quotation",
+      "severity": "major",
+      "source_quote": "“Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.”",
+      "suggested_fix": "Replace the quotation with a Kiswahili translation conveying that those who do God’s commandments have the right to the tree of life and may enter the city through its gates.",
+      "translation_quote": "“Heri wazifuao nguo zao, wawe na haki kuuendea huo mti wa uzima, na kuingia mjini kwa milango yake.”"
+    },
+    {
+      "location": "Title metadata",
+      "severity": "minor",
+      "source_quote": "Optional Illusions",
+      "suggested_fix": "Use a Kiswahili title conveying “optional illusions” rather than “illusions of choice/volition”; for example, “Udanganyifu wa Hiari” should be revised to avoid that different meaning.",
+      "translation_quote": "Udanganyifu wa Hiari"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

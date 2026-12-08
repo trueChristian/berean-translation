@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d1b6280a-f9ef-4904-882b-ffe5b4ef1b92",
+    "response_id": "chatcmpl-EsYmF6YPWU67QROVYuwgJ56w2txVL",
+    "usage": {
+      "completion_tokens": 288,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10095,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8992,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10383
+    }
+  },
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Illusion #3 opening paragraph",
+        "severity": "major",
+        "source_quote": "if we repented and trusted in Christ for our salvation, even as a child, it is impossible for us to lose our place with him in eternity",
+        "suggested_fix": "...то уже невозможно утратить своё место с Ним в вечности.",
+        "translation_quote": "то уже невозможно утратить своё место рядом с Ним в вечности"
+      },
+      {
+        "location": "Illusion #3, paragraph after 1 Cor. 9:27",
+        "severity": "major",
+        "source_quote": "so that he would not be a castaway",
+        "suggested_fix": "...чтобы самому не оказаться отвергнутым.",
+        "translation_quote": "чтобы самому не оказаться недостойным"
+      },
+      {
+        "location": "Illusion #3, paragraph beginning “Peter said the Holy Ghost...”",
+        "severity": "major",
+        "source_quote": "if we are not diligent than our calling and election is in question",
+        "suggested_fix": "Разве это снова не подразумевает, что если мы не будем усердны, то наше звание и избрание окажутся под вопросом?",
+        "translation_quote": "Разве это снова не подразумевает, что если мы не будем усердны, то наше звание и избрание окажутся под вопросом?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

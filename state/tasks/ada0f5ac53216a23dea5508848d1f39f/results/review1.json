@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e84811f4-086c-438a-8ecb-c2f24a5bdab0",
+    "response_id": "chatcmpl-EsYFkywMonbjLBnc3QsSuLM2PlePG",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11271
+    }
+  },
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Peter 3:3–6, glossary definition following “Bevreesd”",
+        "severity": "minor",
+        "source_quote": "<em>Amazement</em>—astonishment; confusion or perplexity from a sudden impression of fear, surprise, or wonder",
+        "suggested_fix": "Vervang het label <em>Angst</em> door <em>Verbazing</em>, zodat de vertaling het Engelse begrip “Amazement” weergeeft.",
+        "translation_quote": "<em>Angst</em>—verbazing; verwarring of onzekerheid door een plotselinge indruk van angst, verrassing of verwondering"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

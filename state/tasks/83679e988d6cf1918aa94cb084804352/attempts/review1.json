@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Disiplin, paragraf pertama\",\"severity\":\"major\",\"source_quote\":\"“we are raising them for nothing and for no one.”\",\"suggested_fix\":\"Ganti bagian itu menjadi “kita membesarkan mereka tanpa tujuan dan tidak untuk siapa pun.”\",\"translation_quote\":\"“kita membesarkan mereka tanpa tujuan dan untuk siapa pun.”\"},{\"location\":\"Allah, kutipan Mazmur 144:12\",\"severity\":\"major\",\"source_quote\":\"“cornerstones, polished after the similitude of a palace”\",\"suggested_fix\":\"Terjemahkan sebagai “batu-batu penjuru yang dipoles menyerupai istana” (atau ungkapan setara yang mempertahankan makna dipoles).\",\"translation_quote\":\"“batu penjuru, dipahat menyerupai istana”\"},{\"location\":\"Perumpamaan, paragraf kedua\",\"severity\":\"major\",\"source_quote\":\"“If he chanced to fall asleep, I would waken him”\",\"suggested_fix\":\"Ubah menjadi “Jika ia kebetulan tertidur, aku akan membangunkannya” atau “Jika ia kebetulan tertidur, aku membangunkannya.”\",\"translation_quote\":\"“Jika ia kebetulan tertidur, aku akan membangunkannya”\"},{\"location\":\"Metadata judul\",\"severity\":\"minor\",\"source_quote\":\"“How to Love Your Children”\",\"suggested_fix\":\"“Cara Mengasihi Anak-Anak Anda” sesuai makna; tidak perlu perubahan.\",\"translation_quote\":\"“Cara Mengasihi Anak-Anak Anda”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1368,
+    "content_evidence_truncated": false,
+    "content_sha256": "dce9e150cd61726b4a85088b4b01829f9962893e1f9c9130dc675bc16a219ea6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 343,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8856,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7753,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9199
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

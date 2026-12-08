@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd5472a2-0e58-9b80-b687-3d6a3bfd2798",
+    "response_id": "chatcmpl-EsYFn5YuC22cIMBqdeUl9Sb7Dlszo",
+    "usage": {
+      "completion_tokens": 1163,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15699,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17965
+    }
+  },
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, heading 5, second paragraph",
+        "severity": "minor",
+        "source_quote": "“I cannot do this,” or “I cannot do that,”",
+        "suggested_fix": "Change “Ek kan dat nie doen nie” to “Ek kan dit nie doen nie”.",
+        "translation_quote": "“Ek kan dit nie doen nie,” of “Ek kan dat nie doen nie,”"
+      },
+      {
+        "location": "HTML, section 4, first paragraph",
+        "severity": "minor",
+        "source_quote": "“would not every heart despise his baseness?”",
+        "suggested_fix": "Replace “lafhartigheid” with “laagheid” to convey baseness rather than cowardice.",
+        "translation_quote": "“Sou almal nie sy lafhartigheid verag nie?”"
+      },
+      {
+        "location": "HTML, heading 6, first paragraph",
+        "severity": "minor",
+        "source_quote": "“if you had to dun or drive him all the time”",
+        "suggested_fix": "Use a phrase meaning to press him for payment, such as “as julle hom die hele tyd om betaling moes aanmaan of hom moes dryf”.",
+        "translation_quote": "“as julle hom die hele tyd moes aanpor of dryf”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

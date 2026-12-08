@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Replace “interesse” with a rendering of “burden,” such as “preocupações” or “fardos”: “um fluxo livre de edificação, inspiração e compartilhamento de preocupações entre nós e vocês, e entre vocês e nós.”",
+      "translation_quote": "“um fluxo livre de edificação, inspiração e interesse entre nós e vocês, e entre vocês e nós”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

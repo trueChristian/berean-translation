@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,67 @@
         },
         "total_tokens": 4802
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1103,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 633,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5038,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3935,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6141
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, first paragraph",
+      "severity": "minor",
+      "source_quote": "Children no longer even need a typing teacher; a computer program does the teaching.",
+      "suggested_fix": "«Barn trenger ikke engang lenger en lærer i tastaturbruk; et dataprogram står for undervisningen.»",
+      "translation_quote": "Barn trenger ikke engang lenger en skrivemaskinlærer; et dataprogram står for undervisningen."
+    },
+    {
+      "location": "Article, paragraph beginning “A few remaining questions to ponder”",
+      "severity": "minor",
+      "source_quote": "What happens to moral character that is yielded to suffering?",
+      "suggested_fix": "«Hva skjer med den moralske karakteren når den overgir seg til lidelse?»",
+      "translation_quote": "Hva skjer med den moralske karakteren når den utsettes for lidelse?"
+    },
+    {
+      "location": "Article, paragraph beginning “A few remaining questions to ponder”",
+      "severity": "minor",
+      "source_quote": "What informed Jesus when He was here, suffering or technology? What informs us?",
+      "suggested_fix": "«Hva var det som veiledet Jesus da han var her – lidelse eller teknologi? Hva er det som veileder oss?»",
+      "translation_quote": "Hva formet Jesus da han var her – lidelse eller teknologi? Hva former oss?"
+    },
+    {
+      "location": "Article, paragraph beginning “Here is a test”",
+      "severity": "minor",
+      "source_quote": "I would be bored stiff if unfolding technology was my life.",
+      "suggested_fix": "«Jeg ville kjedet meg fryktelig hvis livet mitt dreide seg om teknologi i stadig utvikling.»",
+      "translation_quote": "Hvis livet mitt dreide seg om teknologi i stadig utvikling, ville jeg kjedet meg stiv."
+    },
+    {
+      "location": "Article, paragraph beginning “And so it goes. Eventually”",
+      "severity": "minor",
+      "source_quote": "We need so much stuff that soon we need a storage barn to keep it dry.",
+      "suggested_fix": "«Vi trenger så mange ting at vi snart trenger et lagerhus for å holde dem tørre.»",
+      "translation_quote": "Vi trenger så mye ting at vi snart trenger et lagerhus for å holde det tørt."
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:43+00:00",
   "id": "85c8b5434bf9556a4d9c42b1502c4ea3",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "nob",
@@ -120,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24e5acbeebc17cf3359100d5a3b1d793de57d0714b8fa84f67ac4808a1a89400.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +196,7 @@
     "total_reserved_usd": 0.087905,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "012ae034c69b4109fd63b20d214ace176e4d5d7735c69011ec32cedaffe5f5b9",
   "translation_model_actual": "gpt-6-luna"

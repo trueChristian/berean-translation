@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, final attribution",
+      "severity": "minor",
+      "source_quote": "--The editor",
+      "suggested_fix": "--Editor",
+      "translation_quote": "--Redaksi"
+    },
+    {
+      "location": "Paragraph 2, quoted slogan",
+      "severity": "minor",
+      "source_quote": "“We’ve come a long way, baby!”",
+      "suggested_fix": "“Kita telah menempuh perjalanan panjang, sayang!”",
+      "translation_quote": "“Kita telah menempuh perjalanan panjang, kawan!”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Jeremiah 9:17–21 quotation",
+      "severity": "major",
+      "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
+      "suggested_fix": "„denn wir haben das Land verlassen, weil unsere Wohnstätten uns vertrieben haben.“",
+      "translation_quote": "„denn wir haben das Land verlassen, weil man unsere Wohnstätten niedergerissen hat.“"
+    },
+    {
+      "location": "Paragraph beginning “Dieses kurze Zeugnis umfasst ein Jahr”",
+      "severity": "minor",
+      "source_quote": "“We surrendered Paul and ALL the details surrounding his lack of surrender to God.”",
+      "suggested_fix": "„Wir übergaben Paul und ALLE Einzelheiten rund um seine fehlende Hingabe an Gott Gott.“",
+      "translation_quote": "„Wir überließen Paul und ALLE Einzelheiten rund um seine fehlende Hingabe an Gott Gott.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

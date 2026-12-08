@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "484a4a83-b615-4568-a2d4-6bb77f1ef85f",
+    "response_id": "chatcmpl-EsYFq12ihBcNq343oIj8vDBii2rVf",
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6898
+    }
+  },
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe",
+        "severity": "minor",
+        "source_quote": "I knew that I was not experiencing in my daily life even half of the beautiful things God has promised to the believer in His Word.",
+        "suggested_fix": "Je savais que, dans ma vie quotidienne, je ne faisais même pas l’expérience de la moitié des belles choses que Dieu a promises au croyant dans sa Parole.",
+        "translation_quote": "Je savais que, dans ma vie quotidienne, je ne connaissais même pas la moitié des belles choses que Dieu a promises au croyant dans sa Parole."
+      },
+      {
+        "location": "Paragraphe sur la valeur de l’Église",
+        "severity": "minor",
+        "source_quote": "we can thwart God’s plans and cheat ourselves and our families",
+        "suggested_fix": "nous pouvons contrecarrer les plans de Dieu et nous léser, nous-mêmes et nos familles",
+        "translation_quote": "nous pouvons contrecarrer les plans de Dieu et nous priver, nous-mêmes et nos familles, de bénédictions"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

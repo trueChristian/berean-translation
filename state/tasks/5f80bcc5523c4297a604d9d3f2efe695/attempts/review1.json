@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"source.title / translation.title\",\"severity\":\"minor\",\"source_quote\":\"Precious Letters from Our Readers\",\"suggested_fix\":\"Kära och uppskattade brev från våra läsare\",\"translation_quote\":\"Kära brev från våra läsare\"},{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"Mailbox decorated with climbing flowers.\",\"suggested_fix\":\"Brevlåda dekorerad med klängande blommor.\",\"translation_quote\":\"Brevinkast dekorerat med klängande blommor.\"},{\"location\":\"First letter, opening sentence\",\"severity\":\"minor\",\"source_quote\":\"Bless God for His longsuffering and mercy towards us\",\"suggested_fix\":\"Lova Gud för hans tålamod och barmhärtighet mot oss\",\"translation_quote\":\"Välsigna Gud för hans tålamod och barmhärtighet mot oss\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 826,
+    "content_evidence_truncated": false,
+    "content_sha256": "bdf49ea6c181bcb6c4ce6347f81097ebac5493d03f44b6bb945f6d8c3a14c336",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4708,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4705
+      },
+      "total_tokens": 5596
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

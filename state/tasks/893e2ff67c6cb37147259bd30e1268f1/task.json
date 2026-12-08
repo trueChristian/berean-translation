@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5638
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 578,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5992,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 5989
+        },
+        "total_tokens": 6570
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Die avond zei de prediker”",
+      "severity": "minor",
+      "source_quote": "“Wednesday night, at 11:30 PM”",
+      "suggested_fix": "“woensdagavond om 23:30”",
+      "translation_quote": "“woensdagavond om 11:30”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:43+00:00",
   "id": "893e2ff67c6cb37147259bd30e1268f1",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/67ddde2c833d127d2ec58bd517bb6bbe08426b502ce81bfa01bfef6fc1096e20.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088708,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
   "translation_model_actual": "gpt-6-luna"

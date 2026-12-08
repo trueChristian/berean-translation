@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4244da85-7b1a-4378-b51c-a3a83ae99875",
+    "response_id": "chatcmpl-EsYG0da6lXJnGtLTC72YEvttAU1sB",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5864
+    }
+  },
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Headings “On which the Prince of Glory died...” and paragraph immediately below",
+        "severity": "major",
+        "source_quote": "“the Prince of Glory” / “the Prince of Heaven”",
+        "suggested_fix": "Use a Kiswahili equivalent of “Prince” in both places, for example “Mkuu wa Utukufu” and “Mkuu wa Mbinguni,” rather than “Mfalme.”",
+        "translation_quote": "“Mfalme wa Utukufu” / “Mfalme wa Mbinguni”"
+      },
+      {
+        "location": "Paragraph under “Sorrow and love flow mingled down...,” fourth repeated clause",
+        "severity": "major",
+        "source_quote": "“sorrow that He had lost that intimate fellowship with man”",
+        "suggested_fix": "Make Christ the subject explicitly, for example: “huzuni kwamba Yeye alikuwa amepoteza ushirika huo wa karibu na mwanadamu.”",
+        "translation_quote": "“huzuni kwamba alikuwa amepoteza ushirika huo wa karibu na mwanadamu”"
+      },
+      {
+        "location": "Paragraph under “See from His head, His hands, His feet...”",
+        "severity": "minor",
+        "source_quote": "“Marvel at such patience”",
+        "suggested_fix": "Correct the wording to “Shangaa kwa uvumilivu huo!”",
+        "translation_quote": "“Shanga na uvumilivu huo!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

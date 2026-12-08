@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c21c815-77f7-454d-8662-43d66eb5f53d",
+    "response_id": "chatcmpl-EsYFumj7QSok4SW9VUB32Jpj1ET4l",
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8568,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7465,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9211
+    }
+  },
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 2",
+        "severity": "major",
+        "source_quote": "“He immediately decided that he would tithe the money to three ministers.”",
+        "suggested_fix": "Replace ״לשלושה שרים״ with ״לשלושה אנשי כמורה״ or ״לשלושה כמרים״ to make clear these are religious ministers, not government ministers.",
+        "translation_quote": "״הוא החליט מיד לתת מעשר מהכסף לשלושה שרים.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

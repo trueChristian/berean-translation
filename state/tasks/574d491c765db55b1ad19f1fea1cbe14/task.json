@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 16299
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 855,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 751,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16653,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15550,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17508
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "פסקה 13, הכותרת על קנאה לשם הטוב",
+      "severity": "minor",
+      "source_quote": "a disciple like Paul",
+      "suggested_fix": "החליפו את ״כאולוס״ ב״כפאולוס״.",
+      "translation_quote": "תלמיד כאולוס"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:39+00:00",
   "id": "574d491c765db55b1ad19f1fea1cbe14",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "heb",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f91529a1a8aad01c503d5a291e2c623604607aa597576aca838728de3db5c963.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.131996,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c484290bdffe3e11fafeded4a436bbd01559b8db71c7203ee8e5292badc6db11",
   "translation_model_actual": "gpt-6-luna"

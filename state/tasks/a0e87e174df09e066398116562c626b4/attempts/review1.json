@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphs 2 and 4\",\"severity\":\"major\",\"source_quote\":\"“About 3-1/2 miles from the castle” and “for a whole league (3-1/2 miles)”\",\"suggested_fix\":\"Use a Swedish-readable equivalent of the English distance: “omkring 5,6 km från slottet” and “en hel engelsk mil (cirka 5,6 km)”.\",\"translation_quote\":\"“Omkring 3,5 miles från slottet” and “under en hel lieue (3,5 miles)”\"},{\"location\":\"Subtitle\",\"severity\":\"minor\",\"source_quote\":\"“HANS BRAEL SEVERELY PERSECUTED A. D. 1557”\",\"suggested_fix\":\"“HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” → “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” with consistent capitalization, e.g. “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” is not appropriate; use “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” only if retaining the source’s all-caps style. In standard Swedish, write “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” with “grymhet” uniformly lowercase, or use title case consistently.\",\"translation_quote\":\"“HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1161,
+    "content_evidence_truncated": false,
+    "content_sha256": "3241620cce7f3a346e367fc85269d79631ffc9370e1400332317375e9b3d237d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10752
+      },
+      "total_tokens": 11790
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

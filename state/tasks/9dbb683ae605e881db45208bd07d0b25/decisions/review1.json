@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, 탑에서 한스의 옷차림을 묘사하는 문단",
+      "severity": "major",
+      "source_quote": "“The shirt on his body had so rotted, that he had not a shred left of it, except the collar, which he hung on the wall.”",
+      "suggested_fix": "몸에 입은 셔츠도 너무 썩어 깃만 남았기에 그것을 벽에 걸어 두었습니다.",
+      "translation_quote": "“몸에 입은 셔츠도 너무 썩어 옷자락은 하나도 남지 않고 깃만 남았기에 그것을 벽에 걸어 두었습니다.”"
+    },
+    {
+      "location": "HTML, 한스가 탑에서 음식과 해충을 묘사하는 문단",
+      "severity": "major",
+      "source_quote": "“The vermin sometimes also ate his food, so that when they let down his food, he had to eat it all up before he set down the dish; otherwise the vermin so covered it that he could not eat it.”",
+      "suggested_fix": "해충은 때때로 그의 음식도 먹어 치웠습니다. 그래서 음식을 내려 주면 그릇을 내려놓기 전에 모두 먹어야 했습니다. 그렇지 않으면 해충이 음식 위를 뒤덮어 먹을 수 없게 했습니다.",
+      "translation_quote": "“해충은 때때로 그의 음식도 먹어 치웠습니다. 그래서 음식을 내려 주면 그릇을 내려놓기 전에 모두 먹어야 했습니다. 그렇지 않으면 해충이 그릇을 뒤덮어 먹을 수 없게 했습니다.”"
+    },
+    {
+      "location": "HTML, 한스가 탑에서 형제에게 보낸 표시를 설명하는 문단",
+      "severity": "major",
+      "source_quote": "“He took the collar and sent it from the tower to his brother, as a token that he was still unchanged in his faith in God, and in peace with the church.”",
+      "suggested_fix": "그는 깃을 떼어 탑에서 형제에게 보냈습니다. 그것은 자신이 여전히 하나님을 믿는 신앙을 바꾸지 않았고 교회와 화평한 가운데 있다는 표시였습니다.",
+      "translation_quote": "“깃을 떼어 탑에서 형제에게 보냈습니다. 그것은 자신이 여전히 하나님을 믿는 신앙을 바꾸지 않았고 교회와 화평한 가운데 있다는 표시였습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

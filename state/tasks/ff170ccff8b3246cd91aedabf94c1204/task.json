@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8493
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 957,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 771,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8847,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7744,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9804
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 7, the narrator’s first gambling experience",
+      "severity": "major",
+      "source_quote": "“They were playing with pennies”",
+      "suggested_fix": "“वे पेनी के सिक्कों का दाँव लगाकर खेल रहे थे”",
+      "translation_quote": "“वे पैसों के लिए नहीं, केवल पेनी के दाँव पर खेल रहे थे”"
+    },
+    {
+      "location": "Paragraph 3, quoted article’s gambling-spending total",
+      "severity": "major",
+      "source_quote": "“well of three quarters of a trillion dollars”",
+      "suggested_fix": "“सात खरब पचास अरब डॉलर से भी अधिक”",
+      "translation_quote": "“तीन-चौथाई खरब डॉलर से भी अधिक रकम”"
+    }
+  ],
   "id": "ff170ccff8b3246cd91aedabf94c1204",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2474e76aa10feaaf311ec48fef69aa46673b885677586167e49725df29678c82.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089955,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "00f4098db4de1d02cc0ae67386f28506e1f07ffc8e7716816803aea851913d8b",
   "translation_model_actual": "gpt-6-luna"

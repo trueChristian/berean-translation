@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Nog een test”",
+      "severity": "minor",
+      "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
+      "suggested_fix": "Verwijder ‘Voorwaar, Ik zeg u:’ zodat de vertaalde aanhaling dezelfde inhoud afbakent als de Engelse tekst.",
+      "translation_quote": "‘Voorwaar, Ik zeg u: wat u voor een van de minsten van deze broeders van Mij gedaan hebt, hebt u voor Mij gedaan.’"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

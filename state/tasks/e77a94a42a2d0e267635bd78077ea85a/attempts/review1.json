@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First reader letter, salutation\",\"severity\":\"minor\",\"source_quote\":\"Dear Editors of Remnant,\",\"suggested_fix\":\"Cari redattori di Remnant,\",\"translation_quote\":\"Cari redattori di Remnant,\"},{\"location\":\"Second reader letter, salutation\",\"severity\":\"minor\",\"source_quote\":\"Dear Remnant,\",\"suggested_fix\":\"Cara redazione di Remnant,\",\"translation_quote\":\"Cari amici di Remnant,\"},{\"location\":\"Third reader letter, salutation\",\"severity\":\"minor\",\"source_quote\":\"Dear Remnant,\",\"suggested_fix\":\"Cara redazione di Remnant,\",\"translation_quote\":\"Cari amici di Remnant,\"},{\"location\":\"Final reader letter, salutation\",\"severity\":\"minor\",\"source_quote\":\"Dear Charity Christian Ministry,\",\"suggested_fix\":\"A Charity Christian Ministry,\",\"translation_quote\":\"Cari fratelli del Charity Christian Ministry,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 873,
+    "content_evidence_truncated": false,
+    "content_sha256": "891e40700626844beea25a9e1b56b3a3760899c8987089e35ac9ce62fa913952",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4727,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3624,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5672
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

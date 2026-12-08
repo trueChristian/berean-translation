@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "366ed81c-aee8-4681-8f44-e0c043053730",
+    "response_id": "chatcmpl-EsYFRPuLBN7cs2Vw1uAmbpO0haEiZ",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16403
+    }
+  },
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第10点，第1段",
+        "severity": "minor",
+        "source_quote": "Why you cannot make them even give up a quid of tobacco!",
+        "suggested_fix": "你甚至连一团嚼烟都劝不动他们戒掉！",
+        "translation_quote": "你甚至连一口烟草都劝不动他们戒掉！"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

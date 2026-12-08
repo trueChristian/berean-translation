@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f114bdc-3606-411d-ac90-0a0bea39e6df",
+    "response_id": "chatcmpl-EsYFm17CtkeUnJWwp90b6F9opcKOy",
+    "usage": {
+      "completion_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2318
+    }
+  },
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“the whole life and force and strength of every man”",
+        "suggested_fix": "“het hele leven, de kracht en de sterkte van ieder mens”",
+        "translation_quote": "“de volledige inzet, levenskracht en sterkte van ieder mens”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

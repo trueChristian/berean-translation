@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Denny Kenaston preached…”",
+      "severity": "major",
+      "source_quote": "“Christ has allowed either persecution or false doctrines to come into the church to weed out the false ones”",
+      "suggested_fix": "Replace “جھوٹوں کو الگ کیا جائے” with “جھوٹے مسیحیوں کو الگ کیا جائے” to convey false believers, not people who tell lies.",
+      "translation_quote": "“تاکہ جھوٹوں کو الگ کیا جائے”"
+    },
+    {
+      "location": "Paragraph beginning “Denny Kenaston preached…”",
+      "severity": "major",
+      "source_quote": "“Christ expected us to follow His example as a missionary”",
+      "suggested_fix": "Change to “مسیح نے چاہا کہ ہم مشنری کی حیثیت سے اُس کی مثال پر چلیں” so the text says to follow Christ’s example as a missionary.",
+      "translation_quote": "“مسیح نے توقع کی کہ ہم ایک مشنری کی حیثیت سے اس کی پیروی کریں گے”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

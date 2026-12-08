@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c16eb75d-ca7a-42df-9bd7-87b19a744935",
+    "response_id": "chatcmpl-EsYGTUgXbL21xzK9YyvGqyiHVpVuv",
+    "usage": {
+      "completion_tokens": 514,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 413,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2577,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1474,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3091
+    }
+  },
+  "received_at": "2026-12-08T08:41:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, vierde alinea",
+        "severity": "minor",
+        "source_quote": "“our hearts feel dull and unspiritual”",
+        "suggested_fix": "Vervang ‘on-geestelijk’ door ‘ongeestelijk’.",
+        "translation_quote": "“ons hart bij het bidden dof en on-geestelijk aanvoelt”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

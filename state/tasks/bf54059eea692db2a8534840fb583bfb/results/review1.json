@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5c42f743-2965-4bc5-87c6-86de6763721c",
+    "response_id": "chatcmpl-EsYFQmhsaQRIBGdVFxReyXXUS1RNr",
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 366,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2889,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1786,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3377
+    }
+  },
+  "received_at": "2026-12-08T08:41:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "তৃতীয় অনুচ্ছেদ, প্রায়শ্চিত্ত-সংক্রান্ত বাক্য",
+        "severity": "major",
+        "source_quote": "“deny the Biblical truth of substitutionary atonement”",
+        "suggested_fix": "“প্রতিস্থাপনমূলক প্রায়শ্চিত্তের বাইবেলীয় সত্য”",
+        "translation_quote": "“বিকল্পমূলক প্রায়শ্চিত্তের বাইবেলীয় সত্য”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

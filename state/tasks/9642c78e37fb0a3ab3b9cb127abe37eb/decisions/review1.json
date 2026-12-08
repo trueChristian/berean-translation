@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "God… section, Psalm 144:12 quotation",
+      "severity": "major",
+      "source_quote": "“that our daughters may be as cornerstones, polished after the similitude of a palace”",
+      "suggested_fix": "«οι κόρες μας να είναι σαν ακρογωνιαίοι λίθοι, λαξευμένοι σαν στολίδι παλατιού»",
+      "translation_quote": "«οι κόρες μας σαν γωνιακές κολόνες, σκαλισμένες σύμφωνα με την ομοιότητα ενός παλατιού»"
+    },
+    {
+      "location": "Final paragraph of the parable",
+      "severity": "minor",
+      "source_quote": "“I was content.”",
+      "suggested_fix": "Ήμουν ικανοποιημένη.",
+      "translation_quote": "Ήμουν ικανοποιημένος."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

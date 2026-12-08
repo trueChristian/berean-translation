@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Heading “On which the Prince of Glory died...” and paragraph beginning “This was no ordinary human.”",
+      "severity": "major",
+      "source_quote": "“the Prince of Glory” / “the Prince of Heaven”",
+      "suggested_fix": "Change “Sang Raja Kemuliaan” to “Sang Pangeran Kemuliaan” and “Sang Raja Surga” to “Sang Pangeran Surga” to preserve “Prince” in both places.",
+      "translation_quote": "“Di mana Sang Raja Kemuliaan wafat...” / “Dialah Sang Raja Surga yang telah menciptakan manusia”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

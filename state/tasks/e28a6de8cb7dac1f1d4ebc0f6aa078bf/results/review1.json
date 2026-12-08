@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66387811-2cfa-4646-afec-23ed415ada1f",
+    "response_id": "chatcmpl-EsYFf2qVy8lS2D5EQDk2a0g8aCBan",
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 417,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2377
+    }
+  },
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third poem stanza, line 3",
+        "severity": "minor",
+        "source_quote": "Oh, what a place of blessing / Before His awesome throne!",
+        "suggested_fix": "اُس کے جلالی تخت کے حضور",
+        "translation_quote": "اُس کے ہیبت ناک تخت کے حضور"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

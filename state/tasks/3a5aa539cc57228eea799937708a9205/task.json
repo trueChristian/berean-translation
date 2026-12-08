@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4678
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1014,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 833,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4853,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3750,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5867
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "图片替代文本（alt）",
+      "severity": "minor",
+      "source_quote": "Watchman Nee seated beside a table.",
+      "suggested_fix": "将“守望·倪”改为通行中文名“倪柝声”。",
+      "translation_quote": "守望·倪坐在桌旁。"
+    },
+    {
+      "location": "论述诗篇43:3的引文",
+      "severity": "minor",
+      "source_quote": "“O send out thy light and thy truth: let them lead me.”",
+      "suggested_fix": "将“你的亮光和真实”改为“你的亮光和真理”。",
+      "translation_quote": "“求你发出你的亮光和真实，好引导我。”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:37+00:00",
   "id": "3a5aa539cc57228eea799937708a9205",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "cmn",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/34de90b79e551c896acf91913690518dbdba55a75e1c15cae4ee09188680c695.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.0879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f4e7160451d3116a431f0529e77e68100ab45f641e260963d8000a469fa6bf3d",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c771fec-b371-4de4-aa5d-2012025bc7c5",
+    "response_id": "chatcmpl-EsYcjMOz0rrHI5yXVoYHaZEj6xn45",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12966
+      },
+      "total_tokens": 13841
+    }
+  },
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tania section, paragraph beginning “At the age of 19”",
+        "severity": "major",
+        "source_quote": "“Seeing both his father and grandfather carried off to Siberian concentration camps”",
+        "suggested_fix": "“उन्होंने अपने पिता और दादा—दोनों को साइबेरिया के एकाग्रता शिविरों में ले जाते देखा था”",
+        "translation_quote": "“उन्होंने अपने पिता और दादा—दोनों को साइबेरिया के यातना शिविरों में ले जाते देखा था”"
+      },
+      {
+        "location": "Dean section, paragraph beginning “As we were joyously discovering new light”",
+        "severity": "major",
+        "source_quote": "“we were experiencing a great time of revival together”",
+        "suggested_fix": "“हम साथ मिलकर आत्मिक जागृति के एक महान दौर का अनुभव कर रहे थे”",
+        "translation_quote": "“हम साथ मिलकर पुनरुत्थान के एक महान समय का अनुभव कर रहे थे”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

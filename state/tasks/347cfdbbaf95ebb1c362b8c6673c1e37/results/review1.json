@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "216472f6-6be1-4cc3-a626-5e7fe2d1fd36",
+    "response_id": "chatcmpl-EsYFPqcTwVOzPSmvSjPWS45KgQzir",
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 380,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2966
+    }
+  },
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Último parágrafo",
+        "severity": "minor",
+        "source_quote": "“praying through”",
+        "suggested_fix": "“orar até superar essa condição”",
+        "translation_quote": "“orar até atravessar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

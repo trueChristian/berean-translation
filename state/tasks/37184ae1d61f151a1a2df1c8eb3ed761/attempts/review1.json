@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First prose paragraph\",\"severity\":\"major\",\"source_quote\":\"“The Jewish kingdom had become overgrown with weeds, overbuilt with traditional superstructures.”\",\"suggested_fix\":\"«Το βασίλειο των Ιουδαίων είχε πνιγεί από ζιζάνια και είχε φορτωθεί με παραδοσιακές υπερκατασκευές.»\",\"translation_quote\":\"«Το βασίλειο του Ιούδα είχε πνιγεί από ζιζάνια και είχε φορτωθεί με παραδοσιακές υπερκατασκευές.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 648,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b13024940761282374c07100accd50ef9a25d27298757194e63a2faaf441ad0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6124,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5021,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6985
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Вот проверка”",
+      "severity": "minor",
+      "source_quote": "“some ‘legitimate’ technology”",
+      "suggested_fix": "Заменить «некоторых „полезных“ технологий» на «некоторых „допустимых“ технологий», чтобы сохранить оттенок легитимности, а не полезности.",
+      "translation_quote": "«отказался от некоторых „полезных“ технологий»"
+    },
+    {
+      "location": "Paragraph beginning “И так далее. В конце концов люди постарше”",
+      "severity": "minor",
+      "source_quote": "“(Good stewardship!)”",
+      "suggested_fix": "Заменить «(Вот она, ответственная забота о Божьих дарах!)» на «(Вот она, хорошая распорядительность!)», не добавляя упоминание Божьих даров, отсутствующее в источнике.",
+      "translation_quote": "«(Вот она, ответственная забота о Божьих дарах!)»"
+    },
+    {
+      "location": "Paragraph beginning “Вот ещё несколько вопросов для размышления”",
+      "severity": "minor",
+      "source_quote": "“What informed Jesus when He was here, suffering or technology?”",
+      "suggested_fix": "Заменить «Что определяло жизнь Иисуса здесь, на земле» на «Что направляло Иисуса, когда Он был здесь: страдания или технологии?», чтобы точнее передать вопрос об источнике Его руководства.",
+      "translation_quote": "«Что определяло жизнь Иисуса здесь, на земле: страдания или технологии?»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

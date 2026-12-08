@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d87284e-e8f5-4a80-912c-357457b23ce0",
+    "response_id": "chatcmpl-EsYlth4RbkjFtWBz58eCdVGlH9dsd",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15386,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17260
+    }
+  },
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 2, etter punkt 2",
+        "severity": "minor",
+        "source_quote": "That man’s religion is the laughingstock of hell!",
+        "suggested_fix": "Denne mannens religion er til latter for helvete!",
+        "translation_quote": "Denne mannens religion er helvetes latterligste påfunn!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

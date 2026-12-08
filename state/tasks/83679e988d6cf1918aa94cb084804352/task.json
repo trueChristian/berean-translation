@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 8502
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 343,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8856,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7753,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9199
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Disiplin, paragraf pertama",
+      "severity": "major",
+      "source_quote": "“we are raising them for nothing and for no one.”",
+      "suggested_fix": "Ganti bagian itu menjadi “kita membesarkan mereka tanpa tujuan dan tidak untuk siapa pun.”",
+      "translation_quote": "“kita membesarkan mereka tanpa tujuan dan untuk siapa pun.”"
+    },
+    {
+      "location": "Allah, kutipan Mazmur 144:12",
+      "severity": "major",
+      "source_quote": "“cornerstones, polished after the similitude of a palace”",
+      "suggested_fix": "Terjemahkan sebagai “batu-batu penjuru yang dipoles menyerupai istana” (atau ungkapan setara yang mempertahankan makna dipoles).",
+      "translation_quote": "“batu penjuru, dipahat menyerupai istana”"
+    },
+    {
+      "location": "Perumpamaan, paragraf kedua",
+      "severity": "major",
+      "source_quote": "“If he chanced to fall asleep, I would waken him”",
+      "suggested_fix": "Ubah menjadi “Jika ia kebetulan tertidur, aku akan membangunkannya” atau “Jika ia kebetulan tertidur, aku membangunkannya.”",
+      "translation_quote": "“Jika ia kebetulan tertidur, aku akan membangunkannya”"
+    },
+    {
+      "location": "Metadata judul",
+      "severity": "minor",
+      "source_quote": "“How to Love Your Children”",
+      "suggested_fix": "“Cara Mengasihi Anak-Anak Anda” sesuai makna; tidak perlu perubahan.",
+      "translation_quote": "“Cara Mengasihi Anak-Anak Anda”"
+    }
+  ],
   "id": "83679e988d6cf1918aa94cb084804352",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "ind",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c627b6156192c330c1e6208b1da41ca767c5c13b2f4cebe4cf4415fa15e5376d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.09023,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e94a74dc99a278b87c626eb82e0ee4d29d50917cfa6c73e336fd366d55ad9d7d",
   "translation_model_actual": "gpt-6-luna"

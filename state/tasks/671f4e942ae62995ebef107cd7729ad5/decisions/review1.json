@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Psalm 144:12 quotation",
+      "severity": "major",
+      "source_quote": "“that our daughters may be as cornerstones, polished after the similitude of a palace”",
+      "suggested_fix": "Replace “huggna likt palats” with “slipade som ett palats” to preserve the image of polished cornerstones and the comparison to a palace.",
+      "translation_quote": "”våra döttrar som hörnstenar, huggna likt palats”"
+    },
+    {
+      "location": "Parable, first paragraph",
+      "severity": "minor",
+      "source_quote": "“I took a little child’s hand in mine.”",
+      "suggested_fix": "Change “en liten barns hand” to “ett litet barns hand”.",
+      "translation_quote": "“Jag tog en liten barns hand i min.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

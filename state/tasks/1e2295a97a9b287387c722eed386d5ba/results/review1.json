@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e93cff4a-a8a2-4e51-9fd9-466842c2ec9b",
+    "response_id": "chatcmpl-EsYGYmwGh6O7Jhelb61pBdCbRajOb",
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1794,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 691,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2320
+    }
+  },
+  "received_at": "2026-12-08T08:41:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second poem, line 2",
+        "severity": "minor",
+        "source_quote": "Bowed low upon my knee,",
+        "suggested_fix": "Diep voor Hem geknield,",
+        "translation_quote": "Diep voor Hem neergebogen,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Last section, paragraph beginning « Mais ceux qui refusent… », quotation cited as Ap 22:14",
+      "severity": "major",
+      "source_quote": "“Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.”",
+      "suggested_fix": "Remplacer par : « Heureux ceux qui observent ses commandements, afin d’avoir droit à l’arbre de vie et d’entrer par les portes dans la ville ! »",
+      "translation_quote": "« Heureux ceux qui lavent leurs robes, afin d’avoir droit à l’arbre de vie, et d’entrer par les portes dans la ville ! »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang pasangan di Iowa\",\"severity\":\"major\",\"source_quote\":\"“Their farm was almost all paid for in a nice community.”\",\"suggested_fix\":\"“Lahan pertanian mereka hampir lunas dibayar, dan mereka tinggal di lingkungan yang baik.”\",\"translation_quote\":\"“Hampir seluruh biaya pertanian mereka telah lunas, dan mereka tinggal di lingkungan yang baik.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 448,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf171960b1187f1eb9ca1561686a4f21a495a35139abf00160dd22f43e5d4ea1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 819,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8238,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7135,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9176
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

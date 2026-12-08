@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The lady of the castle also sent a servant to the prison”\",\"severity\":\"major\",\"source_quote\":\"“The gracious lady would have me tell you that she will send for the judge and the priest, if you will say two things.”\",\"suggested_fix\":\"Change the clause to make the lady—not Hans—the one who will summon them: „הגבירה הנדיבה מבקשת שאומר לך שהיא תשלח להביא את השופט ואת הכומר, אם תסכים לשני דברים.”\",\"translation_quote\":\"„הגבירה הנדיבה מבקשת שאומר לך שתזמן את השופט ואת הכומר, אם תסכים לשני דברים.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 743,
+    "content_evidence_truncated": false,
+    "content_sha256": "54ed8109a295f5d28f2b40d4cc32e7b525ed6ee1c0b3a8532dffa5acd565974b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11413
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

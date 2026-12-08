@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "آخری پیراگراف",
+      "severity": "major",
+      "source_quote": "“True Anabaptism has always been a movement of radical Christianity. Of late, it appears that many have exchanged radical Christianity for merely being radical.”",
+      "suggested_fix": "اس تقابل کو برقرار رکھنے کے لیے «بنیاد پرست مسیحیت» کی جگہ ایسا لفظ لائیں جو پُرعزم اور بنیادی نوعیت کی مسیحیت کا مفہوم دے، مثلاً: «حقیقی انابپٹسٹ تحریک ہمیشہ سے انقلابی مسیحیت کی تحریک رہی ہے۔ حالیہ عرصے میں ایسا لگتا ہے کہ بہت سے لوگوں نے انقلابی مسیحیت کی جگہ محض انقلابی ہونا اختیار کر لیا ہے۔»",
+      "translation_quote": "«حقیقی انابپٹسٹ تحریک ہمیشہ سے بنیاد پرست مسیحیت کی تحریک رہی ہے۔ حالیہ عرصے میں ایسا لگتا ہے کہ بہت سے لوگوں نے بنیاد پرست مسیحیت کی جگہ محض بنیاد پرستی اختیار کر لی ہے۔»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

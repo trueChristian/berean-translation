@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Abschnitt 5, erster Absatz",
+      "severity": "minor",
+      "source_quote": "“free churches”",
+      "suggested_fix": "„Kirchen mit freien Sitzplätzen“",
+      "translation_quote": "„unentgeltliche Kirchen“"
+    },
+    {
+      "location": "Abschnitt 10, erster Absatz",
+      "severity": "minor",
+      "source_quote": "“give up a quid of tobacco”",
+      "suggested_fix": "„auf ein Stück Kautabak zu verzichten“",
+      "translation_quote": "„eine Prise Tabak aufzugeben“"
+    },
+    {
+      "location": "Alt-Text des dritten Bildes",
+      "severity": "minor",
+      "source_quote": "“The words MYSELF and ME circling the letter I”",
+      "suggested_fix": "„Die Wörter ICH SELBST und MICH kreisen um den Buchstaben I“",
+      "translation_quote": "„Die Wörter MYSELF und ME kreisen um den Buchstaben I“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 5, paragraph beginning “Till exempel invänder…”\",\"severity\":\"minor\",\"source_quote\":\"“object to free churches”\",\"suggested_fix\":\"Byt “fria kyrkor” mot “kyrkor med fri sittning” så att det inte låter som om texten syftar på fria kyrkosamfund.\",\"translation_quote\":\"“invänder mängder av människor mot fria kyrkor”\"},{\"location\":\"Section 13, final sentence\",\"severity\":\"minor\",\"source_quote\":\"“he would rejoice to have his name cast out as evil”\",\"suggested_fix\":\"Ändra till exempelvis “han skulle glädjas åt att hans namn fick smutskastas för religionens sak”.\",\"translation_quote\":\"“han skulle glädjas åt att få sitt namn utropat som ont för religionens sak”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 793,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f9a8a6230bf96a0fa0a1c443ec3f49a0ddaad14954a081e71f018f15c8ca124",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17529
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf yang mengutip Matius 5:44\",\"severity\":\"major\",\"source_quote\":\"“...do good to them that hate you, and pray for them which despitefully use you, and persecute you”\",\"suggested_fix\":\"Ganti bagian akhir kutipan menjadi “berbuatlah baik kepada orang yang membenci kamu, dan berdoalah bagi mereka yang memperlakukan kamu dengan kejam dan menganiaya kamu.”\",\"translation_quote\":\"“...berbuatlah baik kepada orang yang membenci kamu, dan berdoalah bagi mereka yang menganiaya dan menganiaya kamu.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 590,
+    "content_evidence_truncated": false,
+    "content_sha256": "94120d13e092f32ad2c6b3e317ed45bd6a97a36d884112dd9b422976d60ed69e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12895
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ: “Hopefully, by the time the child…”\",\"severity\":\"major\",\"source_quote\":\"“Hopefully, by the time the child has reached his teen-age years, a relationship of love and respect has developed between parent and child.”\",\"suggested_fix\":\"“আশা করা যায়, সন্তান কিশোর বয়সে পৌঁছানোর সময়ের মধ্যে বাবা-মা ও সন্তানের মধ্যে প্রেম ও সম্মানের সম্পর্ক গড়ে উঠবে।”\",\"translation_quote\":\"“আশা করা যায়, সন্তান কিশোর বয়সে পৌঁছানোর আগেই বাবা-মা ও সন্তানের মধ্যে প্রেম ও সম্মানের সম্পর্ক গড়ে উঠবে।”\"},{\"location\":\"অনুচ্ছেদ: “If thou be the son of God…”\",\"severity\":\"major\",\"source_quote\":\"“Later in His ministry, he fed thousand with a few loaves.”\",\"suggested_fix\":\"“পরে তাঁর পরিচর্যায় তিনি কয়েকটি রুটি দিয়ে এক হাজার মানুষকে খাইয়েছিলেন।”\",\"translation_quote\":\"“পরে তাঁর পরিচর্যায় তিনি কয়েকটি রুটি দিয়ে হাজার হাজার মানুষকে খাইয়েছিলেন।”\"},{\"location\":\"ছবি ১-এর alt text\",\"severity\":\"minor\",\"source_quote\":\"“Close view of a roaring lion.”\",\"suggested_fix\":\"“গর্জনরত সিংহের কাছের দৃশ্য।”\",\"translation_quote\":\"“গর্জনরত সিংহের কাছ থেকে তোলা দৃশ্য।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1950,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d5812d2c583002cfe4ce7fbabf2dc25bec5218b55c83006e104c7dc19f73441",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1195,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 857,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13111
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

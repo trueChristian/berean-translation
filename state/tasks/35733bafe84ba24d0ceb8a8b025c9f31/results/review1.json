@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a52865a-b47c-4bc5-9442-76857785f404",
+    "response_id": "chatcmpl-EsYGBcaHjHlH8SP2Og8kZGGFDPR4G",
+    "usage": {
+      "completion_tokens": 1098,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6177
+    }
+  },
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Seed sown in a prepared ground”",
+        "severity": "minor",
+        "source_quote": "“the finest of the cream of the wheat of the Gospel of Christ”",
+        "suggested_fix": "Replace «лучшее из пшеничного хлеба Евангелия Христова» with «самое лучшее в Евангелии Христовом» to convey the idea of the Gospel’s finest nourishment without introducing wheat bread.",
+        "translation_quote": "«добрую пищу — лучшее из пшеничного хлеба Евангелия Христова»"
+      },
+      {
+        "location": "Paragraph beginning “For instance,” quote from the other speakers",
+        "severity": "minor",
+        "source_quote": "“You are complete in Christ”",
+        "suggested_fix": "For consistency with the later «полнота» and to preserve the sense of being complete in Christ, consider «Вы обретаете полноту во Христе» instead of «Вы совершенны во Христе».",
+        "translation_quote": "«Вы совершенны во Христе»"
+      },
+      {
+        "location": "Paragraph beginning “It was my happy experience once”",
+        "severity": "minor",
+        "source_quote": "“the Lord used His Word to create deep conviction of heart”",
+        "suggested_fix": "Replace «пробудил глубокое сердечное убеждение» with «пробудил глубокое внутреннее осознание» or «глубоко обличил сердца», according to the intended sense of conviction.",
+        "translation_quote": "«Господь Своим Словом пробудил глубокое сердечное убеждение»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

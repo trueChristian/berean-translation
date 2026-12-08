@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f339401a-c41a-435b-b634-eea74a18d37e",
+    "response_id": "chatcmpl-EsYGDfms1Ry0jnyHWFSKgslzipAzA",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5562
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “See from His head, His hands, His feet...”",
+        "severity": "minor",
+        "source_quote": "Such beauty there is to be seen there.",
+        "suggested_fix": "איזה יופי מתגלה שם.",
+        "translation_quote": "איזו יופי מתגלה שם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

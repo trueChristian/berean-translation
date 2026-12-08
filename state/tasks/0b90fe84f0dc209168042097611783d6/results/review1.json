@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9bf87512-4df4-4a2d-b6f9-3c3f440699e5",
+    "response_id": "chatcmpl-EsYGHytUxBxaavQf9wRStEzkhIbtW",
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5145,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4042,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5646
+    }
+  },
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثانية، وصف حافة الزهور",
+        "severity": "minor",
+        "source_quote": "“Who is responsible for that lovely Sweet William border?”",
+        "suggested_fix": "«من المسؤول عن ذلك الصف الجميل من زهور الديانثوس (القرنفل التركي)؟»",
+        "translation_quote": "«من المسؤول عن ذلك الصف الجميل من زهور القرنفل؟»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

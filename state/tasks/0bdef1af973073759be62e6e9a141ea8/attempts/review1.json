@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 1문단의 인용과 대조 문장, 본문 마지막 문장\",\"severity\":\"major\",\"source_quote\":\"“Pray till you pray.” ... “praying till you pray” ... “We cannot afford to stop praying till we have actually prayed.”\",\"suggested_fix\":\"‘기도가 이루어질 때까지’라는 표현을 각 해당 위치에서 ‘참으로 기도할 때까지’ 또는 ‘실제로 기도할 때까지’로 고치세요. 예: “참으로 기도할 때까지 기도하라.”\",\"translation_quote\":\"“기도가 이루어질 때까지 기도하라.” ... 기도가 이루어질 때까지 기도하는 것 ... “실제로 기도가 이루어질 때까지 기도를 멈출 수는 없습니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 782,
+    "content_evidence_truncated": false,
+    "content_sha256": "23a86400f64f057b5a1f22e25cd8b792eb4e53dfadf662df346bd40249c3f61c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2665,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2662
+      },
+      "total_tokens": 3335
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

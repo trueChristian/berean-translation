@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 4725
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1098,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 744,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5079,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3976,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6177
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Seed sown in a prepared ground”",
+      "severity": "minor",
+      "source_quote": "“the finest of the cream of the wheat of the Gospel of Christ”",
+      "suggested_fix": "Replace «лучшее из пшеничного хлеба Евангелия Христова» with «самое лучшее в Евангелии Христовом» to convey the idea of the Gospel’s finest nourishment without introducing wheat bread.",
+      "translation_quote": "«добрую пищу — лучшее из пшеничного хлеба Евангелия Христова»"
+    },
+    {
+      "location": "Paragraph beginning “For instance,” quote from the other speakers",
+      "severity": "minor",
+      "source_quote": "“You are complete in Christ”",
+      "suggested_fix": "For consistency with the later «полнота» and to preserve the sense of being complete in Christ, consider «Вы обретаете полноту во Христе» instead of «Вы совершенны во Христе».",
+      "translation_quote": "«Вы совершенны во Христе»"
+    },
+    {
+      "location": "Paragraph beginning “It was my happy experience once”",
+      "severity": "minor",
+      "source_quote": "“the Lord used His Word to create deep conviction of heart”",
+      "suggested_fix": "Replace «пробудил глубокое сердечное убеждение» with «пробудил глубокое внутреннее осознание» or «глубоко обличил сердца», according to the intended sense of conviction.",
+      "translation_quote": "«Господь Своим Словом пробудил глубокое сердечное убеждение»"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:37+00:00",
   "id": "35733bafe84ba24d0ceb8a8b025c9f31",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "rus",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6157b17e371e87aaf502dc5b09e6ed6ea4e7c4f199fff6c239d93d8d479be697.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.087995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a9dd4ce7e46240d2e12c8fef6ab979a3d9d2f59d3b1eab4d7a4c3faac62d1d74",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf over de kerkruzie en slotparagraaf\",\"severity\":\"major\",\"source_quote\":\"“You are complete in Christ” ... our “completeness” in Him\",\"suggested_fix\":\"Vervang in beide passages ‘volmaakt/volmaaktheid’ door ‘volkomen/volkomenheid’ of ‘compleet/compleetheid’, zodat de tekst de volkomenheid/volledigheid in Christus weergeeft en niet morele perfectie suggereert. Bijvoorbeeld: ‘U bent volkomen in Christus’ en ‘onze “volkomenheid” in Hem’.\",\"translation_quote\":\"‘U bent volmaakt in Christus’ ... onze ‘volmaaktheid’ in Hem\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 648,
+    "content_evidence_truncated": false,
+    "content_sha256": "2024f7e55aab1beb808c015f1aefb18a79a5acbe912d7e30a8c03fe2a39a7b61",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5890
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

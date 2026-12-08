@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Le juge le pressa vivement… »",
+      "severity": "major",
+      "source_quote": "“But since he would not confess to them, they returned him to prison”",
+      "suggested_fix": "« Mais puisqu’il refusait de leur révéler ces informations, ils le renvoyèrent en prison, pour voir ce qu’il déciderait de faire. »",
+      "translation_quote": "« Mais comme il ne voulait pas se confesser à eux, ils le renvoyèrent en prison, pour voir ce qu’il déciderait de faire. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

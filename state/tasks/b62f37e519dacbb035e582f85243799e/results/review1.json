@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c5c1f5d1-2bc9-4850-bebb-d99ea9168c2b",
+    "response_id": "chatcmpl-EsYFmGcm27T83m1x4sQn7NJ6bexyC",
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16139
+    }
+  },
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jeremiah 9:17–21 quotation",
+        "severity": "major",
+        "source_quote": "“because our dwellings have cast us out”",
+        "suggested_fix": "Translate the clause as the people being driven from their homes, for example: “omdat ons wonings ons uitgedryf het.”",
+        "translation_quote": "“omdat hulle ons wonings neergewerp het”"
+      },
+      {
+        "location": "Paragraph beginning “What a wonderful God we serve!”",
+        "severity": "major",
+        "source_quote": "“with timber wolves howling in the background”",
+        "suggested_fix": "Replace “houtwolwe” with a natural Afrikaans rendering for wolves, such as “wolwe wat in die agtergrond gehuil het.”",
+        "translation_quote": "“met houtwolwe wat in die agtergrond gehuil het”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

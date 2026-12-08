@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5812
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 766,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 534,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6166,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5063,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6932
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Абзац о крещении молодого человека",
+      "severity": "major",
+      "source_quote": "he wonders if you are truly born again",
+      "suggested_fix": "Затем он сказал, что если человек не хочет креститься или думает, что для этого нужна какая-то идеальная маленькая церемония в подходящее время и в подходящем месте, то проповедник задаётся вопросом, действительно ли этот человек родился свыше.",
+      "translation_quote": "то он сомневается, родился ли тот по-настоящему свыше"
+    },
+    {
+      "location": "Абзац о проповеди Моузa Столцфуса",
+      "severity": "major",
+      "source_quote": "His fan is in His hand",
+      "suggested_fix": "Иисус Христос сказал, что лопата для веяния находится в Его руке и Он тщательно очистит Своё гумно",
+      "translation_quote": "веяло находится в Его руке"
+    }
+  ],
   "id": "579708841c1717c62cfb6ce0623f1134",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/67ddde2c833d127d2ec58bd517bb6bbe08426b502ce81bfa01bfef6fc1096e20.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088709,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
   "translation_model_actual": "gpt-6-luna"

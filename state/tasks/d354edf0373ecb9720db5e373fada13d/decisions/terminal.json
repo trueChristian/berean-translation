@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Here is a test”",
+      "severity": "minor",
+      "source_quote": "“how would I fare?”",
+      "suggested_fix": "Replace “איך הייתי מרגיש?” with “איך הייתי מסתדר?” to preserve the question about how the person would fare overall.",
+      "translation_quote": "“איך הייתי מרגיש?”"
+    },
+    {
+      "location": "Final image alt text",
+      "severity": "minor",
+      "source_quote": "“A city street filled with overhead utility wires”",
+      "suggested_fix": "Replace “חוטי חשמל ותקשורת עיליים” with “חוטי תשתית עיליים” to avoid adding communication wires not specified in the source.",
+      "translation_quote": "“רחוב עירוני זרוע חוטי חשמל ותקשורת עיליים”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final stanza, line 4",
+      "severity": "major",
+      "source_quote": "That thou may’st seek thy all in Me.",
+      "suggested_fix": "כדי שתבקש בי את כל מבוקשך.",
+      "translation_quote": "כדי שתבקש את כל כולך בי."
+    },
+    {
+      "location": "Final stanza, line 1",
+      "severity": "minor",
+      "source_quote": "These inward trials I employ,",
+      "suggested_fix": "את הניסיונות הפנימיים האלה אני מפעיל,",
+      "translation_quote": "את הניסיונות הפנימיים האלה אני מזמן,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

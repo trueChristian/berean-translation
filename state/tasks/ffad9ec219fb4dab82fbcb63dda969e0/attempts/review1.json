@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Denny Kenaston preached…”\",\"severity\":\"major\",\"source_quote\":\"“Christ has allowed either persecution or false doctrines to come into the church to weed out the false ones”\",\"suggested_fix\":\"Replace “جھوٹوں کو الگ کیا جائے” with “جھوٹے مسیحیوں کو الگ کیا جائے” to convey false believers, not people who tell lies.\",\"translation_quote\":\"“تاکہ جھوٹوں کو الگ کیا جائے”\"},{\"location\":\"Paragraph beginning “Denny Kenaston preached…”\",\"severity\":\"major\",\"source_quote\":\"“Christ expected us to follow His example as a missionary”\",\"suggested_fix\":\"Change to “مسیح نے چاہا کہ ہم مشنری کی حیثیت سے اُس کی مثال پر چلیں” so the text says to follow Christ’s example as a missionary.\",\"translation_quote\":\"“مسیح نے توقع کی کہ ہم ایک مشنری کی حیثیت سے اس کی پیروی کریں گے”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1056,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf2e6b884ad7cce0422d04ecec302ac9a5196bc799443118f7819c9ab4832bfc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "e372809a45cb083b39bceb99dee2cee9"
+    },
+    {
+      "at": "2026-12-08T08:41:53+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "e372809a45cb083b39bceb99dee2cee9"
     }
   ],
   "language": "ben",
   "latest_task": "e372809a45cb083b39bceb99dee2cee9",
-  "published": null
+  "published": {
+    "html_path": "content/ben/articles/3c3a0a2c-4d64-404e-b159-df13ba7e3cf2.html",
+    "html_sha256": "84a1a958ce7715bb55a37da06e1523d0e56ff0ed061f83d789bda140548cf192",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
+    "metadata_path": "content/ben/articles/3c3a0a2c-4d64-404e-b159-df13ba7e3cf2.json",
+    "metadata_sha256": "2c81963d5567cbb5af3dc59e20ba5e5a7a562613988733723cd5d8abd6259d5b",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"bn\" dir=\"ltr\" role=\"note\">\n  <p>এই নিবন্ধটি OpenAI (মডেল: gpt-6-luna) ব্যবহার করে কৃত্রিম বুদ্ধিমত্তার মাধ্যমে অনূদিত হয়েছে এবং এখনও কোনো মানুষের দ্বারা পর্যালোচিত হয়নি। মূল ইংরেজি পাঠই প্রামাণ্য সংস্করণ। অর্থ নিয়ে কোনো সংশয় থাকলে অনুগ্রহ করে মূল ইংরেজি পাঠ দেখুন। <a href=\"/en/articles/3c3a0a2c-4d64-404e-b159-df13ba7e3cf2/\" data-source-article-id=\"3c3a0a2c-4d64-404e-b159-df13ba7e3cf2\" hreflang=\"en\">মূল ইংরেজি পাঠ</a></p>\n</aside>",
+    "published_at": "2026-12-08T08:41:53+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/6157b17e371e87aaf502dc5b09e6ed6ea4e7c4f199fff6c239d93d8d479be697.json",
+    "task": "e372809a45cb083b39bceb99dee2cee9",
+    "translation_key": "a9dd4ce7e46240d2e12c8fef6ab979a3d9d2f59d3b1eab4d7a4c3faac62d1d74"
+  }
 }

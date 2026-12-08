@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“the grossest deception”",
+      "suggested_fix": "Change “die grootste bedrog” to “die ergste bedrog” to preserve the sense of the most outrageous deception.",
+      "translation_quote": "“die grootste bedrog”"
+    },
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“the whole life and force and strength”",
+      "suggested_fix": "Replace “ywer” with “krag” and render the phrase as “die hele lewe, krag en sterkte” to preserve the source’s repeated emphasis on force and strength.",
+      "translation_quote": "“die hele lewe, ywer en krag”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

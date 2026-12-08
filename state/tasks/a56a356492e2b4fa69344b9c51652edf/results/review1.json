@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9254957c-a966-4a7c-88e0-867bf344083b",
+    "response_id": "chatcmpl-EsYFQDec1v0o0NZdvRo1TzG0XX9PB",
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5222,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7046
+    }
+  },
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Several men commented…”",
+        "severity": "major",
+        "source_quote": "“as we repent of our sins”",
+        "suggested_fix": "Change “wanneer ons ons sondes bely” to “wanneer ons ons van ons sondes bekeer” to preserve the source’s meaning of repentance.",
+        "translation_quote": "“wanneer ons ons sondes bely”"
+      },
+      {
+        "location": "Paragraph beginning “I was convicted of my own failures…”",
+        "severity": "minor",
+        "source_quote": "“I was convicted of my own failures as a parent”",
+        "suggested_fix": "Consider “Ek is deur my eie mislukkings as ouer oortuig” or another rendering that conveys the speaker’s sense of conviction, rather than merely being convinced of the failures.",
+        "translation_quote": "“Ek is van my eie mislukkings as ouer oortuig”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

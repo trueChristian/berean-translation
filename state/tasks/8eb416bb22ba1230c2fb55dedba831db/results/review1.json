@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cca9b275-e752-42e8-b149-802c98f84e09",
+    "response_id": "chatcmpl-EsYFQibVzpnwseOXMEatHoS2k0mnu",
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4781,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3678,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5609
+    }
+  },
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading “On which the Prince of Glory died...” and paragraph beginning “This was no ordinary human.”",
+        "severity": "major",
+        "source_quote": "“the Prince of Glory” / “the Prince of Heaven”",
+        "suggested_fix": "Change “Sang Raja Kemuliaan” to “Sang Pangeran Kemuliaan” and “Sang Raja Surga” to “Sang Pangeran Surga” to preserve “Prince” in both places.",
+        "translation_quote": "“Di mana Sang Raja Kemuliaan wafat...” / “Dialah Sang Raja Surga yang telah menciptakan manusia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

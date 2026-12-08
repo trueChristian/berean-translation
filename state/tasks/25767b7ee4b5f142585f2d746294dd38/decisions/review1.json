@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “El dolor y el amor fluyen mezclados...”",
+      "severity": "major",
+      "source_quote": "“sorrow that He had lost that intimate fellowship with man”",
+      "suggested_fix": "Clarify that Christ is the one who had lost that fellowship: “dolor porque Cristo había perdido esa comunión íntima con el hombre”.",
+      "translation_quote": "“dolor porque había perdido esa comunión íntima con el hombre”"
+    },
+    {
+      "location": "HTML, heading “¿O las espinas formar una corona tan rica...?”",
+      "severity": "minor",
+      "source_quote": "“Or thorns compose so rich a crown?”",
+      "suggested_fix": "Correct the infinitive to a conjugated verb, for example: “¿O las espinas componen una corona tan rica?”",
+      "translation_quote": "“¿O las espinas formar una corona tan rica?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

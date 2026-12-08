@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 14669
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 980,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 655,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15023,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13920,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16003
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Параграф, начинающийся «Когда Даррен позвонил снова, в 5:00 вечера»",
+      "severity": "major",
+      "source_quote": "«It appears that when Paul fell asleep the vehicle hit the end of the guardrail and flipped end over end.»",
+      "suggested_fix": "Заменить «Похоже, Пол заснул за рулём, машина ударилась о конец ограждения и перевернулась через крышу» на «Похоже, когда Пол заснул, машина ударилась о конец ограждения и перевернулась через крышу»; источник не говорит, что Пол был за рулём.",
+      "translation_quote": "«Похоже, Пол заснул за рулём, машина ударилась о конец ограждения и перевернулась через крышу»"
+    },
+    {
+      "location": "Параграф, начинающийся «Рано утром в субботу»",
+      "severity": "major",
+      "source_quote": "«...and we sent a hotline and prayed earnestly...»",
+      "suggested_fix": "Убрать конкретизацию «отправила срочную телеграмму»; например, перевести буквально как «и мы связались с горячей линией» либо иначе передать неясное выражение источника, не добавляя телеграмму.",
+      "translation_quote": "«...а сама отправила срочную телеграмму и горячо молилась...»"
+    }
+  ],
   "id": "32878a19500c5d787f0f0679fcc1b5c4",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/28505cf3892aec81af0fc8d2fee648515ea2ea6252f856999004f04001cb00e0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.13026,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

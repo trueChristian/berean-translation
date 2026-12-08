@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f54ca6e7-4d46-4728-96cf-8a10fbe21e77",
+    "response_id": "chatcmpl-EsYkodmaXxLBtLRCm1l033xhwnjBl",
+    "usage": {
+      "completion_tokens": 1070,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11754
+    }
+  },
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph after the first image; next-day examination paragraph; final paragraph",
+        "severity": "minor",
+        "source_quote": "“even the lord of the castle reproved the judge”; “the lord of the castle examined him himself”; “the lord of the castle died suddenly”",
+        "suggested_fix": "Use the definite form «slottherren» in these references: «selv slottherren irettesatte dommeren», «slottherren forhørte ham selv» and «døde også slottherren plutselig».",
+        "translation_quote": "«så selv slottsherre irettesatte dommeren»; «slottsherre forhørte ham selv»; «døde også slottsherre plutselig»"
+      },
+      {
+        "location": "Second paragraph after the first image",
+        "severity": "minor",
+        "source_quote": "“About 3-1/2 miles from the castle”; “a whole league (3-1/2 miles)”",
+        "suggested_fix": "Render the distances in Norwegian rather than retaining the English unit names, for example «omtrent 5,6 km fra slottet» and «en hel strekning (omtrent 5,6 km)».",
+        "translation_quote": "«Omtrent 3,5 miles fra slottet»; «en hel league (3,5 miles)»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

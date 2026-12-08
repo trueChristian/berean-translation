@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, heading 5, second paragraph",
+      "severity": "minor",
+      "source_quote": "“I cannot do this,” or “I cannot do that,”",
+      "suggested_fix": "Change “Ek kan dat nie doen nie” to “Ek kan dit nie doen nie”.",
+      "translation_quote": "“Ek kan dit nie doen nie,” of “Ek kan dat nie doen nie,”"
+    },
+    {
+      "location": "HTML, section 4, first paragraph",
+      "severity": "minor",
+      "source_quote": "“would not every heart despise his baseness?”",
+      "suggested_fix": "Replace “lafhartigheid” with “laagheid” to convey baseness rather than cowardice.",
+      "translation_quote": "“Sou almal nie sy lafhartigheid verag nie?”"
+    },
+    {
+      "location": "HTML, heading 6, first paragraph",
+      "severity": "minor",
+      "source_quote": "“if you had to dun or drive him all the time”",
+      "suggested_fix": "Use a phrase meaning to press him for payment, such as “as julle hom die hele tyd om betaling moes aanmaan of hom moes dryf”.",
+      "translation_quote": "“as julle hom die hele tyd moes aanpor of dryf”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

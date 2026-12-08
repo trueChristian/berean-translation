@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “When Darren called next at 5:00PM”\",\"severity\":\"major\",\"source_quote\":\"“Paul was thrown out and lay about 60 feet from where the car landed.”\",\"suggested_fix\":\"« Paul a été éjecté et gisait à environ 18 mètres de l’endroit où la voiture s’est immobilisée. »\",\"translation_quote\":\"« Paul a été éjecté et gisait à environ 60 pieds de l’endroit où la voiture s’est immobilisée. »\"},{\"location\":\"Paragraph beginning “My mother heart welled up”\",\"severity\":\"major\",\"source_quote\":\"“This time Paul answered, ‘My heart is clear!’”\",\"suggested_fix\":\"« Cette fois, Paul a répondu : “Ma conscience est nette !” »\",\"translation_quote\":\"« Cette fois, Paul a répondu : “Mon cœur est en paix !” »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 846,
+    "content_evidence_truncated": false,
+    "content_sha256": "1619fff55eae7758ef3e8a954dba155d4c121ce57f44c67476a5e9a02526a077",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14934,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13831,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16180
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

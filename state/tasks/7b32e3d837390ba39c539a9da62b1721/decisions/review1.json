@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Притча, все три абзаца в <section>",
+      "severity": "major",
+      "source_quote": "The article’s narrator says, “I took a little child’s hand in mine,” and elsewhere identifies herself as the children’s mother: “while I was nursing the baby.”",
+      "suggested_fix": "Согласовать формы первого лица в притче с женским родом рассказчицы: например, «Я взяла…», «должна была привести», «я была…», «я подстраивалась», «я была довольна». Исправить соответствующие формы во всех трёх абзацах.",
+      "translation_quote": "«Я взял за руку маленького ребёнка»; далее: «Я должен был привести его к Отцу», «Я стоял между Отцом и ребёнком», «Я подстраивался под короткие шаги ребёнка», «Я был доволен»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"Either Christianity is the grossest deception that was ever palmed upon mankind, or else it is one which deserves...\",\"suggested_fix\":\"Replace “Huenda” with “Ama” to preserve the source’s categorical either/or framing: “Ama Ukristo ndiyo udanganyifu mkubwa zaidi kuwahi kupachikwa kwa wanadamu, au sivyo...”\",\"translation_quote\":\"Huenda Ukristo ndiyo udanganyifu mkubwa zaidi kuwahi kupachikwa kwa wanadamu, au sivyo...\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 561,
+    "content_evidence_truncated": false,
+    "content_sha256": "b30eba843212f65b4b072eb53d48bc5a810accf69b4046b5adacd25ac0ecb9a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

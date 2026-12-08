@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnittet med Matteus 5:44-sitatet\",\"severity\":\"minor\",\"source_quote\":\"“pray for them which despitefully use you, and persecute you”\",\"suggested_fix\":\"«be for dem som behandler dere dårlig og forfølger dere»\",\"translation_quote\":\"«be for dem som håner dere og forfølger dere»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 367,
+    "content_evidence_truncated": false,
+    "content_sha256": "36510fc1947a55502a3571d35c333912800e9449b986e694316a09703c9cd254",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12372,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11269,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13233
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

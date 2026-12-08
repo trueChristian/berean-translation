@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“as a sort of prevailing mood”",
+      "suggested_fix": "Replace “hali ya moyo iliyozoeleka” with “hali ya moyo inayotawala” to convey a mood that prevails.",
+      "translation_quote": "“kama hali ya moyo iliyozoeleka”"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“Whatever a dreamy idealism may say”",
+      "suggested_fix": "Replace “idealizimu ya kinjozi” with “udhanifu wa kinjozi” for more idiomatic Kiswahili.",
+      "translation_quote": "“Haidhuru idealizimu ya kinjozi inasema nini”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

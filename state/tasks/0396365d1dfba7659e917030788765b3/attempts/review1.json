@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, último párrafo\",\"severity\":\"minor\",\"source_quote\":\"Some Christians smile at the thought of “praying through”\",\"suggested_fix\":\"«perseverar en oración hasta superar la dificultad»\",\"translation_quote\":\"Algunos cristianos sonríen ante la idea de «orar hasta el final»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 363,
+    "content_evidence_truncated": false,
+    "content_sha256": "eff76608ffd109731d38e63a0eec5bc8215490ae18d043c284f1ae8a2ee202d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3310
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

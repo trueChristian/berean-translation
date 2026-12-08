@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52b8cc44-4c0a-4cd6-b5f9-9f8b535ee680",
+    "response_id": "chatcmpl-EsYpPZjie1Fcrnpedtms2Ip2s4aQU",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9339
+    }
+  },
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Hulle moes selfs ‘Anonieme Dobbelspelers’”",
+        "severity": "minor",
+        "source_quote": "“They were carrying quart-size jars of quarters.”",
+        "suggested_fix": "Hulle het kwart-gallon-grootte flesse vol kwartdollarmunte gedra.",
+        "translation_quote": "“Hulle het kwart-grootte flesse vol kwartdollarmunte gedra.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

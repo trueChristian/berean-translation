@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd2d3dfc-61ee-41d8-a162-32bb45d2d096",
+    "response_id": "chatcmpl-EsfmQj88DPvxYSxQroJyGDq2jW11K",
+    "usage": {
+      "completion_tokens": 1077,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12408,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11305,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13485
+    }
+  },
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "“we were also raised with a deep sense of patriotism”",
+        "suggested_fix": "Riformulare la coordinazione: «fummo educati a credere in Dio e a coltivare un profondo senso di patriottismo».",
+        "translation_quote": "“fummo educati a credere in Dio, ma anche con un profondo senso di patriottismo”"
+      },
+      {
+        "location": "HTML, paragraph 3 (Tania’s account)",
+        "severity": "major",
+        "source_quote": "“secured him a job as a machinist”",
+        "suggested_fix": "Sostituire «meccanico» con «operatore di macchine utensili».",
+        "translation_quote": "“gli procurò un lavoro da meccanico”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“meeting together Sunday morning for worship”",
+      "suggested_fix": "Replace “לתפילה” with “לעבודת אלוהים” (or another clear rendering of worship), e.g. “התכנסנו כולנו לעבודת אלוהים ביום ראשון בבוקר.”",
+      "translation_quote": "“התכנסנו לתפילה ביום ראשון בבוקר”"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“Christ expected us to follow His example as a missionary”",
+      "suggested_fix": "Replace “כמבשר” with “כשליח” to preserve the reference to Christ as a missionary.",
+      "translation_quote": "“המשיח ציפה שנלך בעקבות דוגמתו כמבשר”"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“you are not serving the Jesus of the Bible”",
+      "suggested_fix": "Replace “של התנ״ך” with “של כתבי הקודש” to refer to the Bible as a whole, rather than specifically the Hebrew Bible.",
+      "translation_quote": "“אינך עובד את ישוע של התנ״ך”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

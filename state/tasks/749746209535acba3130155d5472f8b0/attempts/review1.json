@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, ultimo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"Pray for that Holy Spirit visitation.\",\"suggested_fix\":\"Pregate perché ci sia quella visitazione dello Spirito Santo.\",\"translation_quote\":\"Pregate perché lo Spirito Santo visiti la sua chiesa.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 334,
+    "content_evidence_truncated": false,
+    "content_sha256": "b321850c6c3660d9d7775a7aa22e5930e4286318b124a15c8da96483b6cd1938",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3291
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

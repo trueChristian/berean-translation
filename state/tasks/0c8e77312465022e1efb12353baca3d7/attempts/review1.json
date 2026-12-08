@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The paragraph beginning “Jesus Christ has said…”\",\"severity\":\"minor\",\"source_quote\":\"“His fan is in His hand and He will thoroughly purge His floor”\",\"suggested_fix\":\"“তাঁর কুলা তাঁর হাতে আছে এবং তিনি তাঁর মাড়াইয়ের খলা সম্পূর্ণরূপে পরিষ্কার করবেন”\",\"translation_quote\":\"“তাঁর কুলা তাঁর হাতে আছে এবং তিনি তাঁর খামার-চত্বর সম্পূর্ণরূপে পরিষ্কার করবেন”\"},{\"location\":\"The paragraph beginning “Jesus Christ has said…”\",\"severity\":\"minor\",\"source_quote\":\"“to weed out the false ones”\",\"suggested_fix\":\"“মিথ্যা বিশ্বাসীদের বেছে বাদ দিতে”\",\"translation_quote\":\"“ভণ্ডদের বাছাই করে বাদ দেওয়া যায়”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1085,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5af9304ef1094aa614a64b577c750d7fae6c00346f9c9e162d3addb2f789894",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6805,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5702,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7731
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

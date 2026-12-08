@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe98fb96-5585-44d3-b003-8e41b5fa7e77",
+    "response_id": "chatcmpl-EsYFRcWN1qt0RpFHTS1n0bYGByNp6",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2745
+    }
+  },
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A silhouetted tree beneath a crescent moon at twilight",
+        "suggested_fix": "Een silhouet van een boom onder een sikkelmaan in de schemering",
+        "translation_quote": "Een silhouet van een boom onder een wassende maan in de schemering"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

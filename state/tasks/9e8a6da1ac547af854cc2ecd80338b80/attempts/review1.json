@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষ পাঠকচিঠি, দ্বিতীয় অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“Others assured us to preach the gospel in the church.”\",\"suggested_fix\":\"“অন্যরা আমাদের মণ্ডলীতে সুসমাচার প্রচার করতে উৎসাহিত করেছিলেন।”\",\"translation_quote\":\"“অন্যরা আমাদের মণ্ডলীতে সুসমাচার প্রচার করতে বলেছিল।”\"},{\"location\":\"শেষ পাঠকচিঠি, দ্বিতীয় অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“When we learned that women should not stand to preach, our sisters were afraid to do then.”\",\"suggested_fix\":\"“নারীদের দাঁড়িয়ে প্রচার করা উচিত নয়—এ কথা জানার পর আমাদের বোনেরা তা করতে ভয় পেয়েছিলেন।”\",\"translation_quote\":\"“নারীদের দাঁড়িয়ে প্রচার করা উচিত নয়—এ কথা জানতে পেরে আমাদের বোনেরা তা করতে ভয় পেয়েছিলেন।”\"},{\"location\":\"শেষ পাঠকচিঠি, প্রথম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“through Jesus Christ who gave himself for our sins and received much suffering”\",\"suggested_fix\":\"“যিনি আমাদের পাপের জন্য নিজেকে সমর্পণ করেছেন এবং অনেক কষ্ট সহ্য করেছেন, সেই যিশু খ্রিষ্টের মাধ্যমে”\",\"translation_quote\":\"“আমাদের পাপের জন্য নিজেকে সমর্পণ করেছেন এবং ... অনেক কষ্ট সহ্য করেছেন—সেই যিশু খ্রিষ্টের মাধ্যমে”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2181,
+    "content_evidence_truncated": false,
+    "content_sha256": "ab4f1085a8115eec2ca33efb03734821a957f40c6053c371bf763379beec4fbb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5452
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

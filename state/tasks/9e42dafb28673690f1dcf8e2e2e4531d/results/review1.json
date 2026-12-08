@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01bd65ea-05b8-430c-a4db-f943853600f7",
+    "response_id": "chatcmpl-EsYG03CoWnAkSRtCKXPoPIsNcPPf6",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1561,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3387
+    }
+  },
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1, sentence beginning “下面刊出的这篇文章”",
+        "severity": "major",
+        "source_quote": "The article, printed below, fits our burden in this magazine.",
+        "suggested_fix": "将“正契合本杂志所承载的忧 burden”改为“正契合本杂志所承载的忧虑”。",
+        "translation_quote": "下面刊出的这篇文章，正契合本杂志所承载的忧 burden。"
+      },
+      {
+        "location": "HTML paragraph 3, sentence beginning “在某些圈子里”",
+        "severity": "major",
+        "source_quote": "When one plays with this one, he is quite literally playing with fire!",
+        "suggested_fix": "将“人若拿这件事开玩笑，简直就是在玩火！”改为“人若轻率地对待这件事，简直就是在玩火！”",
+        "translation_quote": "人若拿这件事开玩笑，简直就是在玩火！"
+      },
+      {
+        "location": "HTML paragraph 1, sentence beginning “下面刊出的这篇文章”",
+        "severity": "minor",
+        "source_quote": "fits our burden in this magazine",
+        "suggested_fix": "可将“正契合本杂志所承载的忧虑”调整为“正切合本杂志的负担”。",
+        "translation_quote": "正契合本杂志所承载的忧 burden"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

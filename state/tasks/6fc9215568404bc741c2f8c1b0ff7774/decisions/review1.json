@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Os versículos a seguir são do Antigo Testamento” (Jeremias 9:17-21)",
+      "severity": "major",
+      "source_quote": "“to cut off the children from without, and the young men from the streets.”",
+      "suggested_fix": "“para exterminar as crianças do lado de fora e os jovens das ruas.”",
+      "translation_quote": "“para exterminar as crianças nas ruas e os jovens nas praças.”"
+    },
+    {
+      "location": "Article, paragraph beginning “Meu coração de mãe transbordou”",
+      "severity": "major",
+      "source_quote": "“My heart is clear!”",
+      "suggested_fix": "“Meu coração está limpo!”",
+      "translation_quote": "“Meu coração está em paz!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

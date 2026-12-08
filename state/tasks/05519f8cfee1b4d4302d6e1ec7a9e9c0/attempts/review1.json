@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 6\",\"severity\":\"minor\",\"source_quote\":\"Into mammon (wealth) or into people?\",\"suggested_fix\":\"¿A Mamón (las riquezas) o a las personas?\",\"translation_quote\":\"¿A las riquezas (el dinero) o a las personas?\"},{\"location\":\"Texto alternativo de la imagen 5\",\"severity\":\"minor\",\"source_quote\":\"A city street filled with overhead utility wires\",\"suggested_fix\":\"Una calle de la ciudad llena de cables de servicios públicos tendidos en lo alto\",\"translation_quote\":\"Una calle de la ciudad llena de cables aéreos de servicios públicos\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 619,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ee2f9c18e8af930750ee7d7971dbcaf42f0f0371b9ce3462fd8f9f454a9abba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5642
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

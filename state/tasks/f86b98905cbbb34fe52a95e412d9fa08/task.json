@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,87 @@
         },
         "total_tokens": 10387
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 954,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10701,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9598,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11655
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Skriften 2,4.16.22, vers 16",
+      "severity": "major",
+      "source_quote": "“But shun profane and vain babblings: for they will increase unto more ungodliness.”",
+      "suggested_fix": "Oversett «they» som viser til de ugudelige og tomme snakkene, ikke til personer: for eksempel «Unngå ugudelig og tomt snakk, for slikt fører til stadig mer ugudelighet.»",
+      "translation_quote": "«Hold deg borte fra ugudelig og tomt snakk, for de som gir seg av med slikt, kommer bare lenger og lenger i ugudelighet.»"
+    },
+    {
+      "location": "Skriften 1. Timoteus 4,12–13, sitatet",
+      "severity": "major",
+      "source_quote": "“Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.”",
+      "suggested_fix": "Behold formaningen om at ingen skal forakte den unge på grunn av ungdommen; gjengi for eksempel første del som «La ingen forakte din ungdom, men vær et forbilde for de troende …».",
+      "translation_quote": "«La ingen forakte deg fordi du er ung, men vær et forbilde for de troende …»"
+    },
+    {
+      "location": "Johannes’ åpenbaring 21,2–3, sitatet",
+      "severity": "major",
+      "source_quote": "“And I heard a great voice out of heaven saying …”",
+      "suggested_fix": "Endre «fra tronen» til «fra himmelen» i samsvar med kilden.",
+      "translation_quote": "«Og jeg hørte en høy røst fra tronen si …»"
+    },
+    {
+      "location": "Bibelverset Jesaja 61,10",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Oversett «ornaments» som smykker/pryd, ikke hodepryd, for eksempel «slik en brudgom smykker seg med smykker».",
+      "translation_quote": "«slik en brudgom smykker seg med hodepryd»"
+    },
+    {
+      "location": "Bibelverset Titus 2,11–12",
+      "severity": "major",
+      "source_quote": "“For the grace of God that bringeth salvation hath appeared unto all men”",
+      "suggested_fix": "Ta med at nåden er blitt åpenbart for alle mennesker; for eksempel «For Guds nåde, som bringer frelse, er blitt åpenbart for alle mennesker».",
+      "translation_quote": "«For Guds nåde er blitt åpenbart for å frelse alle mennesker.»"
+    },
+    {
+      "location": "Bibelverset Jesaja 61,10",
+      "severity": "major",
+      "source_quote": "“he hath covered me with the robe of righteousness”",
+      "suggested_fix": "Gjengi bildet med å bli dekket av rettferdighetens kappe, ikke svøpt i den: «han har dekket meg med rettferdighetens kappe».",
+      "translation_quote": "«svøpt meg i rettferdighetens kappe»"
+    },
+    {
+      "location": "Bibelverset Johannes’ åpenbaring 21,2–3",
+      "severity": "major",
+      "source_quote": "“And I heard a great voice out of heaven saying, Behold, the tabernacle of God is with men”",
+      "suggested_fix": "Behold kildens plassering av røsten fra himmelen, og gjengi «Behold» som en innledning til utsagnet, for eksempel «Og jeg hørte en høy røst fra himmelen som sa: Se, Guds bolig er hos menneskene».",
+      "translation_quote": "«Og jeg hørte en høy røst fra tronen si: «Se, Guds bolig er hos menneskene.»»"
+    },
+    {
+      "location": "Siste avsnitt før publikasjonssaken",
+      "severity": "major",
+      "source_quote": "“The choices we make for our lives today will affect where we spend eternity.”",
+      "suggested_fix": "Gjenopprett at valgene vi tar for livene våre i dag påvirker hvor vi tilbringer evigheten, for eksempel «Valgene vi tar for livene våre i dag, vil påvirke hvor vi tilbringer evigheten.»",
+      "translation_quote": "«Valgene vi tar i livet i dag, vil påvirke hvor vi tilbringer evigheten.»"
+    }
+  ],
   "id": "f86b98905cbbb34fe52a95e412d9fa08",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "nob",
@@ -120,11 +196,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/fbfe063cbd4b793ac936ce69bc07b6ce429062bf48418550a186962816dba089.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +216,7 @@
     "total_reserved_usd": 0.090854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
   "translation_model_actual": "gpt-6-luna"

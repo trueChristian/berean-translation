@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“less than ten miles from Sidon”",
+      "suggested_fix": "Translate the distance using a Swedish-appropriate unit, for example: “mindre än 16 kilometer från Sidon”.",
+      "translation_quote": "“mindre än tio miles från Sidon”"
+    },
+    {
+      "location": "“Rädsla kontra kärlek”, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“along with its FEARFUL OBEDIENCE”",
+      "suggested_fix": "Use a phrase meaning obedience motivated by fear, for example: “tillsammans med den LYDNAD SOM BYGGER PÅ FRUKTAN”.",
+      "translation_quote": "“tillsammans med dess RÄDDA LYDNAD”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

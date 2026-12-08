@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a86dffa-2efe-48f1-8ef3-cc5039c96e1c",
+    "response_id": "chatcmpl-EsanqUMtKZSAOwwfj8VqKbC2FuSXt",
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2953
+    }
+  },
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "PRAYER ANSWERED BY CROSSES",
+        "suggested_fix": "দুঃখ-কষ্টের মধ্য দিয়ে প্রার্থনার উত্তর",
+        "translation_quote": "ক্রুশের মাধ্যমে প্রার্থনার উত্তর"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

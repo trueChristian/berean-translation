@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under «Στον οποίο πέθανε ο Άρχοντας της δόξας...»",
+      "severity": "major",
+      "source_quote": "“...lest we should feel the wrath of the Father who dearly loves Him who died.”",
+      "suggested_fix": "Replace the English word «lest» with Greek so the clause reads: «...μας κάνει να φοβόμαστε μήπως παρακούσουμε και την παραμικρή εντολή ενός τέτοιου προσώπου και νιώσουμε την οργή του Πατέρα, που αγαπά βαθιά Εκείνον που πέθανε.»",
+      "translation_quote": "«...μας κάνει να φοβόμαστε μήπως παρακούσουμε και την παραμικρή εντολή ενός τέτοιου προσώπου, lest νιώσουμε την οργή του Πατέρα...»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

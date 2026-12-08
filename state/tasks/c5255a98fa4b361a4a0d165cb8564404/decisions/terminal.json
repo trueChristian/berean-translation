@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, parenthetical explanation of grace",
+      "severity": "minor",
+      "source_quote": "“unmerited favor”",
+      "suggested_fix": "«ανεξ заслужμένη εύνοια»",
+      "translation_quote": "«την αδικαιολόγητη εύνοιά Του»"
+    },
+    {
+      "location": "Final paragraph, quotation attributed to Joshua",
+      "severity": "minor",
+      "source_quote": "“As for me and my house, we will serve the Lord.”",
+      "suggested_fix": "«Εγώ, όμως, και η οικογένειά μου θα υπηρετούμε τον Κύριο»",
+      "translation_quote": "«Εγώ, όμως, και η οικογένειά μου θα λατρεύουμε τον Κύριο»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

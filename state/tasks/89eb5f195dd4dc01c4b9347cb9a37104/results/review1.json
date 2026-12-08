@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "585a701a-78da-48ba-ad4f-07ca34d8b414",
+    "response_id": "chatcmpl-EsYGP4qqBUKt4ZiNb6IXCqsEpn2nY",
+    "usage": {
+      "completion_tokens": 513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3295
+    }
+  },
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 4",
+        "severity": "minor",
+        "source_quote": "Some Christians smile at the thought of “praying through,”",
+        "suggested_fix": "Replace “প্রার্থনা করে জয়ী হওয়ার” with “প্রার্থনায় অধ্যবসায় করে এগিয়ে যাওয়ার” to convey persisting in prayer rather than winning through prayer.",
+        "translation_quote": "কিছু খ্রিস্টান “প্রার্থনা করে জয়ী হওয়ার” ধারণায় হাসেন,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

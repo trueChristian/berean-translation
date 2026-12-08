@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a20396d-1251-42d6-ad79-6e3d6015b627",
+    "response_id": "chatcmpl-EsYFQVBMFYL8WMCYAImQdMNzkPPRc",
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6341
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First image alt text",
+        "severity": "minor",
+        "source_quote": "Engraving of falling stone columns and people beneath them",
+        "suggested_fix": "گرتے ہوئے پتھر کے ستونوں اور ان کے نیچے لوگوں کی کندہ شدہ تصویر",
+        "translation_quote": "پتھر کے ستون گرتے ہوئے اور ان کے نیچے لوگوں کی کندہ کاری"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

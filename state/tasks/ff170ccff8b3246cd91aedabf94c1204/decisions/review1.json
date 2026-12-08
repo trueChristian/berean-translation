@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, the narrator’s first gambling experience",
+      "severity": "major",
+      "source_quote": "“They were playing with pennies”",
+      "suggested_fix": "“वे पेनी के सिक्कों का दाँव लगाकर खेल रहे थे”",
+      "translation_quote": "“वे पैसों के लिए नहीं, केवल पेनी के दाँव पर खेल रहे थे”"
+    },
+    {
+      "location": "Paragraph 3, quoted article’s gambling-spending total",
+      "severity": "major",
+      "source_quote": "“well of three quarters of a trillion dollars”",
+      "suggested_fix": "“सात खरब पचास अरब डॉलर से भी अधिक”",
+      "translation_quote": "“तीन-चौथाई खरब डॉलर से भी अधिक रकम”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

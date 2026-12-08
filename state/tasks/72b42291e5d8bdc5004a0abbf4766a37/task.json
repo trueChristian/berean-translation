@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 10289
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1210,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1080,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10643,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 10640
+        },
+        "total_tokens": 11853
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz 3",
+      "severity": "minor",
+      "source_quote": "for a whole league (3-1/2 miles)",
+      "suggested_fix": "Dann ließ er ihn wie einen Hund neben seinem Pferd durch Schlamm und Morast laufen, eine ganze Meile (3½ Meilen) weit, bis sie das Schloss erreichten.",
+      "translation_quote": "eine ganze Wegstunde (3½ Meilen) weit"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:42+00:00",
   "id": "72b42291e5d8bdc5004a0abbf4766a37",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "deu",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b425a9231222c1a4cc591558d174c4fa72734dbab6c07ba31783af2da5cb2866.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.091215,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ac5112f928d1bcbd0f1fef5f028fd16d25db08b2571f6df87c2bfd8a0b68e479",
   "translation_model_actual": "gpt-6-luna"

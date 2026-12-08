@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, parágrafo sobre o batismo, frase sobre a cerimónia\",\"severity\":\"major\",\"source_quote\":\"if you don’t want to be baptized or think it has to be this perfect little ceremony at just the right time and place\",\"suggested_fix\":\"... se não queres ser batizado ou pensas que isso tem de ser uma cerimónia perfeita, no momento e lugar certos ...\",\"translation_quote\":\"se não queres ser batizado ou pensas que isso tem de ser uma cerimónia perfeita, no momento e lugar certos\"},{\"location\":\"HTML, parágrafo sobre o batismo, frase após a conversa e oração\",\"severity\":\"major\",\"source_quote\":\"After discussing it with him and praying together he still was convinced that this is what God wanted him to do.\",\"suggested_fix\":\"Depois de conversarem com ele e orarem juntos, o jovem continuava convencido de que era isso que Deus queria que fizesse.\",\"translation_quote\":\"Depois de conversarem com ele e orarem juntos, continuou convencido de que era isso que Deus queria que fizesse.\"},{\"location\":\"HTML, parágrafo sobre o batismo, hora\",\"severity\":\"minor\",\"source_quote\":\"at 11:30 PM\",\"suggested_fix\":\"às 11h30\",\"translation_quote\":\"às 11:30\"},{\"location\":\"HTML, parágrafo sobre Iwo Jima\",\"severity\":\"major\",\"source_quote\":\"if they would have given up 50 yards from the top they would have still lost\",\"suggested_fix\":\"... e que, se tivessem desistido a 50 jardas do topo, ainda assim teriam perdido.\",\"translation_quote\":\"... e que, se tivessem desistido a 50 jardas do cume, ainda assim teriam perdido.\"},{\"location\":\"Título do artigo\",\"severity\":\"minor\",\"source_quote\":\"RISE UP, O MEN OF GOD!\",\"suggested_fix\":\"LEVANTAI-VOS, Ó HOMENS DE DEUS!\",\"translation_quote\":\"LEVANTAI-VOS, Ó HOMENS DE DEUS!\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1791,
+    "content_evidence_truncated": false,
+    "content_sha256": "310a06faf4b266ca9a8cc5ef7d5f440f4ccedf892c94ce7d98454b0de8dae25d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6348
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

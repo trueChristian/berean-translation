@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f24d100c-7f9a-4c83-b254-0f2d61a4e4df",
+    "response_id": "chatcmpl-EsYFRJWSNgxoM5nHy9C5Hhm96Kowp",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5842
+    }
+  },
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 8",
+        "severity": "major",
+        "source_quote": "“Christians were stirred to confession and repentance”",
+        "suggested_fix": "„Christen wurden dazu bewegt, ihre Sünden zu bekennen und umzukehren“",
+        "translation_quote": "„Christen wurden zur Beichte und Umkehr bewegt“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

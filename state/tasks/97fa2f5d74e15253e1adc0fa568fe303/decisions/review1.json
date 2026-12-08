@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ayat-ayat berikut berasal dari Perjanjian Lama”",
+      "severity": "major",
+      "source_quote": "“These women and their daughters were called to weep for the salvation of their people.”",
+      "suggested_fix": "“Para perempuan itu dan anak-anak perempuan mereka dipanggil untuk meratap demi keselamatan bangsa mereka.”",
+      "translation_quote": "“Para perempuan itu dan anak-anak perempuan mereka dipanggil untuk meratapi keselamatan bangsa mereka.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

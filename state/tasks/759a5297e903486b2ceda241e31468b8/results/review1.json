@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab073d3e-a6d2-4aaf-a8cf-0c7f1a3ebd89",
+    "response_id": "chatcmpl-EsYFQhV3PVdmOOGHiSX11AtQtyH2V",
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11058
+    }
+  },
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Pedro 3:3-6, cita",
+        "severity": "major",
+        "source_quote": "“of wearing of apparel”",
+        "suggested_fix": "Sustituir «vestidos lujosos» por «ropa» o «vestimenta», sin añadir la idea de lujo.",
+        "translation_quote": "«oro o vestidos lujosos»"
+      },
+      {
+        "location": "Isaías 61:10, cita",
+        "severity": "major",
+        "source_quote": "“as a bridegroom decketh himself with ornaments”",
+        "suggested_fix": "Cambiar «con una corona» por «con adornos» para conservar la imagen de la cita fuente.",
+        "translation_quote": "«como el novio se adorna con una corona»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

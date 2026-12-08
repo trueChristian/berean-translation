@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41dfc1ec-923c-4248-820f-46df2984c87f",
+    "response_id": "chatcmpl-EsYFRzw0coiIJuDgEb1tmhLGiodGt",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2760,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1657,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3418
+    }
+  },
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph of article body",
+        "severity": "minor",
+        "source_quote": "“We’ve come a long way, baby!”",
+        "suggested_fix": "«Vi har jammen kommet langt!»",
+        "translation_quote": "«Vi har kommet langt, kjære!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

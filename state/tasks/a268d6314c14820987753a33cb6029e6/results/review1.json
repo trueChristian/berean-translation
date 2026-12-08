@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0c3fcac-fdc1-495e-8313-649089e24970",
+    "response_id": "chatcmpl-EsYFQoRdDBhduY74pwsseQGYMn6pl",
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2110,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1007,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2853
+    }
+  },
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, sixth stanza, line 2",
+        "severity": "minor",
+        "source_quote": "From self and pride to set thee free,",
+        "suggested_fix": "För att befria dig från jaget och stoltheten,",
+        "translation_quote": "För att befria dig från självet och stoltheten,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

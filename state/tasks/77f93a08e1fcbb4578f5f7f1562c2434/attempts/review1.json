@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A silhouetted tree beneath a crescent moon at twilight\",\"suggested_fix\":\"En silhuett av et tre under en sigdformet måne i skumringen\",\"translation_quote\":\"Et silhuett av et tre under en nymåne i skumringen\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "19e0b5820f0a9bbb9fc2c117f57102d76e259dc935ecbbb81dba512103fbd007",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 367,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2406
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

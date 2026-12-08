@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraf 7\",\"severity\":\"major\",\"source_quote\":\"the spirit of brokenness that was felt throughout the week\",\"suggested_fix\":\"Beberapa pria berkomentar tentang semangat kerendahan hati dan pertobatan yang terasa sepanjang minggu itu.\",\"translation_quote\":\"suasana hati yang hancur yang terasa sepanjang minggu itu\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "28f42f09d392d6778235a5533c4740f45ddf004272c6c2769306a0a11b6ef4b2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5100,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6924
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

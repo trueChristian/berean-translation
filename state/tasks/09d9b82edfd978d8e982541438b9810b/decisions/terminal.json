@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 2, line 3",
+      "severity": "minor",
+      "source_quote": "“And by His love’s constraining power,”",
+      "suggested_fix": "«وبقوة محبته القاهرة»",
+      "translation_quote": "«وأن يُخضع بقوة محبته الآسرة»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

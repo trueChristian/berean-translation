@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth letter salutation\",\"severity\":\"minor\",\"source_quote\":\"Dear Remnant, and Tape Ministry,\",\"suggested_fix\":\"Liebe Redaktion von Remnant und liebes Kassetten-Team,\",\"translation_quote\":\"Liebe Remnant und liebes Kassettenwerk,\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 314,
+    "content_evidence_truncated": false,
+    "content_sha256": "a154430a6a078095b81d2af3a1e271eecb3f1879a9732a9abd62a11ed59456f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3491,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5305
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

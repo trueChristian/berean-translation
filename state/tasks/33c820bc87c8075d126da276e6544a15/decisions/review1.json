@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « En revanche… », quotation of the speakers’ message",
+      "severity": "major",
+      "source_quote": "“God accepts you in the Beloved”",
+      "suggested_fix": "Replace « Dieu vous accueille dans le Bien-Aimé » with « Dieu vous accepte en son Bien-Aimé » to preserve the meaning that God accepts believers in Christ.",
+      "translation_quote": "« Dieu vous accueille dans le Bien-Aimé »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

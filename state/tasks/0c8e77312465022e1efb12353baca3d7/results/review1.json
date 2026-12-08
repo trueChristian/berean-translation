@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c2691a9-7449-4e9f-b442-ee1a627aef45",
+    "response_id": "chatcmpl-EsYllgDJXuU8yx10v8c2VPH4rQPjZ",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6805,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5702,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7731
+    }
+  },
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The paragraph beginning “Jesus Christ has said…”",
+        "severity": "minor",
+        "source_quote": "“His fan is in His hand and He will thoroughly purge His floor”",
+        "suggested_fix": "“তাঁর কুলা তাঁর হাতে আছে এবং তিনি তাঁর মাড়াইয়ের খলা সম্পূর্ণরূপে পরিষ্কার করবেন”",
+        "translation_quote": "“তাঁর কুলা তাঁর হাতে আছে এবং তিনি তাঁর খামার-চত্বর সম্পূর্ণরূপে পরিষ্কার করবেন”"
+      },
+      {
+        "location": "The paragraph beginning “Jesus Christ has said…”",
+        "severity": "minor",
+        "source_quote": "“to weed out the false ones”",
+        "suggested_fix": "“মিথ্যা বিশ্বাসীদের বেছে বাদ দিতে”",
+        "translation_quote": "“ভণ্ডদের বাছাই করে বাদ দেওয়া যায়”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph",
+      "severity": "major",
+      "source_quote": "“The only answer is a fresh, soul-stirring life-changing revival.”",
+      "suggested_fix": "“इसका एकमात्र उत्तर है नई, आत्मा को झकझोरने वाली और जीवन बदल देने वाली आत्मिक जागृति।”",
+      "translation_quote": "“इसका एकमात्र उत्तर है नया, आत्मा को झकझोरने वाला और जीवन बदल देने वाला पुनरुत्थान।”"
+    },
+    {
+      "location": "HTML, second paragraph",
+      "severity": "minor",
+      "source_quote": "“the descendants of Menno”",
+      "suggested_fix": "“मेननो के वंशजों”",
+      "translation_quote": "“मेनno के वंशजों”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

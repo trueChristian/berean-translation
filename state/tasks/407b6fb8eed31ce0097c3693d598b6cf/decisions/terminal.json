@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "A Change of Allegiance",
+      "suggested_fix": "Μια αλλαγή αφοσίωσης",
+      "translation_quote": "Μια αλλαγή πίστης"
+    },
+    {
+      "location": "html figure 1 img alt",
+      "severity": "minor",
+      "source_quote": "Soldiers holding rifles outdoors.",
+      "suggested_fix": "Στρατιώτες κρατούν τουφέκια σε εξωτερικό χώρο.",
+      "translation_quote": "Στρατιώτες κρατούν όπλα σε εξωτερικό χώρο."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

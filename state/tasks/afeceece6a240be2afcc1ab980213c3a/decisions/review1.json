@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ο Ιωάννης μάς λέει…»",
+      "severity": "major",
+      "source_quote": "“the end of the commandment,” which is “charity out of a pure heart,” our fear (the unhealthy kind) is displaced by agape love.",
+      "suggested_fix": "Αντικαταστήστε το «στο τέλος της εντολής» με «ο σκοπός της εντολής» και το «την αγάπη της αγάπης» με «την αγάπη άγαπη» ή «την αγάπη του Θεού».",
+      "translation_quote": "«στο τέλος της εντολής», που είναι «η αγάπη από καθαρή καρδιά», ο φόβος μας (ο ανθυγιεινός) παραμερίζεται από την αγάπη της αγάπης."
+    },
+    {
+      "location": "Paragraph beginning «Ο Ιωάννης μάς λέει…»",
+      "severity": "major",
+      "source_quote": "“fear hath torment.”",
+      "suggested_fix": "Αντικαταστήστε το «ο φόβος έχει κόλαση» με «ο φόβος έχει μαρτύριο» ή «ο φόβος προκαλεί μαρτύριο».",
+      "translation_quote": "«ο φόβος έχει κόλαση»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

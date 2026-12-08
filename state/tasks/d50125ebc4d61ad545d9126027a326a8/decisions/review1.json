@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Artikelns första stycke",
+      "severity": "major",
+      "source_quote": "“Children no longer even need a typing teacher; a computer program does the teaching.”",
+      "suggested_fix": "Byt till: “Barn behöver inte längre någon skrivmaskinslärare; ett datorprogram lär dem att skriva på tangentbord.”",
+      "translation_quote": "“Barn behöver inte ens längre någon skrivlärare; ett datorprogram lär dem att skriva.”"
+    },
+    {
+      "location": "Artikelns stycke som börjar ”Och så fortsätter det.”",
+      "severity": "minor",
+      "source_quote": "“Mankind steps back in awe and says, ‘What hath man wrought? I must have one!’”",
+      "suggested_fix": "Överväg att återge den ålderdomliga, förundrade tonen, till exempel: “Människan tar ett steg tillbaka i förundran och säger: ’Vad har människan åstadkommit! En sådan måste jag ha!’”",
+      "translation_quote": "“Människan tar ett steg tillbaka i vördnad och säger: ’Vad människan har åstadkommit! Jag måste ha en!’”"
+    },
+    {
+      "location": "Stycket med frågan ”Another test”",
+      "severity": "major",
+      "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
+      "suggested_fix": "Återge citatet med innebörden att det som gjorts mot en av Jesu minsta bröder har gjorts mot honom, till exempel: “Allt vad ni har gjort för en av dessa mina minsta bröder, det har ni gjort mot mig.”",
+      "translation_quote": "“Allt vad ni har gjort för en av dessa mina minsta bröder, det har ni gjort mot mig.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5c4764a1-3220-498a-bb37-552bafce0228",
+    "response_id": "chatcmpl-EsYm4ImjqwmSo8GGSWXlCFkl3kOfd",
+    "usage": {
+      "completion_tokens": 1106,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13548
+    }
+  },
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph following the definitions of «Φοβισμένος» and «Τρόμος»",
+        "severity": "major",
+        "source_quote": "God is not the author of confusion, because His way is perfect, converting the soul.",
+        "suggested_fix": "Ο Θεός δεν είναι Θεός σύγχυσης, γιατί ο δρόμος Του είναι τέλειος και μεταστρέφει την ψυχή.",
+        "translation_quote": "Ο Θεός δεν είναι Θεός ακαταστασίας, γιατί ο δρόμος Του είναι τέλειος και αναζωογονεί την ψυχή."
+      },
+      {
+        "location": "Alt text of the third image",
+        "severity": "minor",
+        "source_quote": "Necklaces and pearl-like beads displayed on a jewelry bust",
+        "suggested_fix": "Κολιέ και χάντρες σαν μαργαριτάρια εκτεθειμένα σε ειδική προτομή προβολής κοσμημάτων",
+        "translation_quote": "Κολιέ και χάντρες σαν μαργαριτάρια εκτεθειμένα σε προτομή κοσμημάτων"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

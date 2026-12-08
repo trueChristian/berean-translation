@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 1문단의 인용과 대조 문장, 본문 마지막 문장",
+      "severity": "major",
+      "source_quote": "“Pray till you pray.” ... “praying till you pray” ... “We cannot afford to stop praying till we have actually prayed.”",
+      "suggested_fix": "‘기도가 이루어질 때까지’라는 표현을 각 해당 위치에서 ‘참으로 기도할 때까지’ 또는 ‘실제로 기도할 때까지’로 고치세요. 예: “참으로 기도할 때까지 기도하라.”",
+      "translation_quote": "“기도가 이루어질 때까지 기도하라.” ... 기도가 이루어질 때까지 기도하는 것 ... “실제로 기도가 이루어질 때까지 기도를 멈출 수는 없습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

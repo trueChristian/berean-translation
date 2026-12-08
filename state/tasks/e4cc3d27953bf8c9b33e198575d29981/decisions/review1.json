@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “After this they brought him out again” and paragraph beginning “When the brother received the collar”",
+      "severity": "major",
+      "source_quote": "“they brought him out again, and took him to the rack” / “they would have thrown him on the rack”",
+      "suggested_fix": "Replace “tortura della ruota” in both locations with “cavalletto di tortura” (or another accurate Italian term for the rack).",
+      "translation_quote": "“lo portarono alla tortura della ruota” / “lo avrebbero rimesso alla tortura della ruota”"
+    },
+    {
+      "location": "HTML, paragraph beginning “After this they brought him out again”",
+      "severity": "major",
+      "source_quote": "“The executioner suspended him by the rope”",
+      "suggested_fix": "Replace “lo sollevò con la corda” with “lo sospese per la corda” to preserve that he was suspended, not merely lifted.",
+      "translation_quote": "“Il carnefice lo sollevò con la corda”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"minor\",\"source_quote\":\"They feared the LORD, and served their own gods.\",\"suggested_fix\":\"Mereka takut akan TUHAN dan beribadah kepada ilah-ilah mereka sendiri. 2 Raja-raja 17:33\",\"translation_quote\":\"Mereka takut akan TUHAN, tetapi beribadah kepada ilah-ilah mereka sendiri. 2 Raja-raja 17:33\"},{\"location\":\"Article paragraph 10, footnote 6\",\"severity\":\"minor\",\"source_quote\":\"Finney spares not the rod in this paragraph, but consider his point deeply.\",\"suggested_fix\":\"Finney berbicara keras dalam paragraf ini, tetapi renungkanlah maksudnya secara mendalam.\",\"translation_quote\":\"Finney tidak menahan tongkatnya dalam paragraf ini, tetapi renungkanlah maksudnya secara mendalam.\"},{\"location\":\"Article paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"Why you cannot make them even give up a quid of tobacco!\",\"suggested_fix\":\"Bahkan segumpal tembakau kunyah pun tidak bisa kalian buat mereka lepaskan!\",\"translation_quote\":\"Bahkan sejumput tembakau pun tidak bisa kalian buat mereka lepaskan!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1098,
+    "content_evidence_truncated": false,
+    "content_sha256": "0cddbf53c99ca6515e65dbe14200dec4aff16d61a04fc9125712f25d10574b9a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17445
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

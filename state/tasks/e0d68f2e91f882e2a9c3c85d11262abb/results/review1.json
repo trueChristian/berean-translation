@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7674069-48a5-4d22-8b02-cd332ee182ae",
+    "response_id": "chatcmpl-EsYGKTfvQEySSTah9nBqLgwAoWUhE",
+    "usage": {
+      "completion_tokens": 489,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5774
+    }
+  },
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kifungu cha 1, sentensi ya nne",
+        "severity": "major",
+        "source_quote": "“Some iconoclasm was necessary.”",
+        "suggested_fix": "Replace “Uharibifu fulani wa sanamu za ibada ulikuwa wa lazima” with “Uharibifu fulani wa mila na desturi za kale ulikuwa wa lazima” to preserve the metaphorical reference to iconoclasm without introducing destruction of worship images.",
+        "translation_quote": "“Uharibifu fulani wa sanamu za ibada ulikuwa wa lazima.”"
+      },
+      {
+        "location": "Kifungu cha 5, sentensi ya kwanza",
+        "severity": "major",
+        "source_quote": "“The present obvious dearth of revival is largely due to the fact that the majority of Christians are out of touch with the source of Divine power.”",
+        "suggested_fix": "Replace “Wakristo wengi hawana uhusiano na chanzo cha nguvu za Mungu” with “Wakristo wengi wamepoteza mawasiliano na chanzo cha nguvu za Mungu” to convey being out of touch rather than having no relationship.",
+        "translation_quote": "“Wakristo wengi hawana uhusiano na chanzo cha nguvu za Mungu.”"
+      },
+      {
+        "location": "Kifungu cha 7, sentensi ya kwanza",
+        "severity": "major",
+        "source_quote": "“It was my happy experience once, to speak at a great convention well-known in England.”",
+        "suggested_fix": "Replace “nilipata furaha ya kuhubiri” with “nilipata furaha ya kuzungumza” to retain the source’s less specific description of speaking.",
+        "translation_quote": "“Wakati mmoja nilipata furaha ya kuhubiri katika mkutano mkubwa uliokuwa maarufu nchini Uingereza.”"
+      },
+      {
+        "location": "Kifungu cha 9, sentensi ya nne",
+        "severity": "major",
+        "source_quote": "“It gave the connection at last, but we had no great revival.”",
+        "suggested_fix": "Replace “Hatimaye kifungu hicho kiliunganisha ujumbe” with “Hatimaye kifungu hicho kilionyesha uhusiano” to convey that the text provided the connection between the messages.",
+        "translation_quote": "“Hatimaye kifungu hicho kiliunganisha ujumbe, lakini hatukuwa na uamsho mkubwa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c97a8510-6b78-4b80-b1e0-53fe7e900e5b",
+    "response_id": "chatcmpl-EsYmgaiuusSYXbgPRMOuhvabW2Azw",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11169
+    }
+  },
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Illusion #2, opening paragraph",
+        "severity": "major",
+        "source_quote": "“the way we live does not affect our standing with Christ”",
+        "suggested_fix": "Replace “ons verhouding met Christus beïnvloed nie” with “ons posisie voor Christus beïnvloed nie” to preserve the source’s reference to standing/status.",
+        "translation_quote": "“die manier waarop ons leef nie ons verhouding met Christus beïnvloed nie”"
+      },
+      {
+        "location": "Final section, paragraph beginning “Maar die onbekeerlike...”",
+        "severity": "major",
+        "source_quote": "“the unrepentant, rebellious, and unregenerate should not presume on this grace”",
+        "suggested_fix": "Replace “wedergebore mens” with “onwedergebore mens” (or “ongelowige”) so the translation does not reverse “unregenerate.”",
+        "translation_quote": "“die onbekeerlike, opstandige en wedergebore mens behoort nie op hierdie genade te reken nie”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

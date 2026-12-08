@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43a29426-d322-4f96-ab4b-b3e4cd6c6f9d",
+    "response_id": "chatcmpl-EsYGGYXpG5Zqafv5dvSUFc9PtuztN",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10718,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9615,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11333
+    }
+  },
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ricordate, Dio vuole…”",
+        "severity": "minor",
+        "source_quote": "God wants us to adorn ourselves with things that will bring glory to Him",
+        "suggested_fix": "Ricordate, Dio vuole che ci adorniamo di cose che Gli rendano gloria",
+        "translation_quote": "Dio vuole che ci adornamo di cose che Gli rendano gloria"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

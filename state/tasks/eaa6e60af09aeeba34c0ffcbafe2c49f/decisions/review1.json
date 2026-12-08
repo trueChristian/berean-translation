@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Illusion #2, opening paragraph",
+      "severity": "major",
+      "source_quote": "“the way we live does not affect our standing with Christ”",
+      "suggested_fix": "Replace “ons verhouding met Christus beïnvloed nie” with “ons posisie voor Christus beïnvloed nie” to preserve the source’s reference to standing/status.",
+      "translation_quote": "“die manier waarop ons leef nie ons verhouding met Christus beïnvloed nie”"
+    },
+    {
+      "location": "Final section, paragraph beginning “Maar die onbekeerlike...”",
+      "severity": "major",
+      "source_quote": "“the unrepentant, rebellious, and unregenerate should not presume on this grace”",
+      "suggested_fix": "Replace “wedergebore mens” with “onwedergebore mens” (or “ongelowige”) so the translation does not reverse “unregenerate.”",
+      "translation_quote": "“die onbekeerlike, opstandige en wedergebore mens behoort nie op hierdie genade te reken nie”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

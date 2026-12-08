@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, heading 13, final sentence of the paragraph",
+      "severity": "minor",
+      "source_quote": "he would rejoice to have his name cast out as evil for the cause of religion.",
+      "suggested_fix": "Vervang “wanneer zijn naam omwille van de godsdienst als kwaad werd verworpen” door “wanneer er omwille van de godsdienst kwaad van hem werd gesproken”.",
+      "translation_quote": "zou hij zich verheugen wanneer zijn naam omwille van de godsdienst als kwaad werd verworpen."
+    },
+    {
+      "location": "Article, point 6, first paragraph; footnote 4",
+      "severity": "minor",
+      "source_quote": "if you had to dun or drive him all the time, to do anything for your interest? Footnote: To ask for payment.",
+      "suggested_fix": "Maak de betekenis van aandringen op betaling expliciet, bijvoorbeeld: “als u hem steeds om betaling moest vragen of hem moest aansporen om iets in uw belang te doen?”",
+      "translation_quote": "als u hem steeds moest aanmanen of aansporen om iets in uw belang te doen?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

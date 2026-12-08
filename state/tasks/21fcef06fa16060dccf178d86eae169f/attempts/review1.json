@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jeremia 9:17-21, geciteerde passage\",\"severity\":\"major\",\"source_quote\":\"“because we have forsaken the land, because our dwellings have cast us out.”\",\"suggested_fix\":\"‘want wij het land hebben verlaten, want onze woningen ons hebben uitgestoten.’\",\"translation_quote\":\"‘want wij hebben het land verlaten, want zij hebben onze woningen omvergeworpen.’\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 443,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7fbd2deecd9782f229e6990c37a84c3e30d1add2efa589d45cef9fe6bcd9b9d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14303,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13200,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15231
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

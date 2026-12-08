@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf terakhir, kutipan 2 Kor. 7:1",
+      "severity": "major",
+      "source_quote": "“Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God”",
+      "suggested_fix": "Terjemahkan kutipan sesuai makna teks sumber, termasuk sapaan “saudara-saudaraku yang kekasih” dan hubungan “karena itu/karenanya” dari “therefore”; misalnya: “Karena kita memiliki janji-janji ini, Saudara-saudaraku yang kekasih, marilah kita menyucikan diri dari segala pencemaran jasmani dan rohani, sambil menyempurnakan kekudusan dalam takut akan Allah.”",
+      "translation_quote": "“Saudara-saudaraku yang kekasih, karena kita sekarang memiliki janji-janji itu, marilah kita menyucikan diri kita dari segala pencemaran jasmani dan rohani, dan dengan demikian menyempurnakan kekudusan kita dalam takut akan Allah”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

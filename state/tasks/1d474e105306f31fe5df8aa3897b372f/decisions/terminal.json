@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "कविता, दूसरा पद, पंक्ति 2",
+      "severity": "minor",
+      "source_quote": "At once He’d answer my request,",
+      "suggested_fix": "वह तुरंत मेरी विनती का उत्तर देंगे,",
+      "translation_quote": "वह तुरंत मेरी विनती सुनेंगे,"
+    },
+    {
+      "location": "कविता, दूसरा पद, पंक्ति 3",
+      "severity": "minor",
+      "source_quote": "And by His love’s constraining power,",
+      "suggested_fix": "और अपने प्रेम की प्रेरक शक्ति से",
+      "translation_quote": "और अपने प्रेम की प्रबल शक्ति से"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

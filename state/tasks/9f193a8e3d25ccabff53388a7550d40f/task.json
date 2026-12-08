@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7962
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1037,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 911,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8316,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 8313
+        },
+        "total_tokens": 9353
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Blockquote, Proverbs 13:11",
+      "severity": "minor",
+      "source_quote": "“Wealth gotten by vanity shall be diminished”",
+      "suggested_fix": "«Rikdom vunnet raskt minker, men den som samler ved arbeid, øker den.»",
+      "translation_quote": "«Rikdom vunnet på uærlig vis minker, men den som samler ved arbeid, øker den.»"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:45+00:00",
   "id": "9f193a8e3d25ccabff53388a7550d40f",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "nob",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2474e76aa10feaaf311ec48fef69aa46673b885677586167e49725df29678c82.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08996,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "00f4098db4de1d02cc0ae67386f28506e1f07ffc8e7716816803aea851913d8b",
   "translation_model_actual": "gpt-6-luna"

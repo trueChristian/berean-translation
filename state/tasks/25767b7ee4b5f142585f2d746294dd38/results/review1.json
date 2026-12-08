@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "77b85ece-ef12-465a-90e7-7ec929f51a6b",
+    "response_id": "chatcmpl-EsYFpb56MTRrdEm1ebX8Ic02Ppu2O",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4575,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3472,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5488
+    }
+  },
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “El dolor y el amor fluyen mezclados...”",
+        "severity": "major",
+        "source_quote": "“sorrow that He had lost that intimate fellowship with man”",
+        "suggested_fix": "Clarify that Christ is the one who had lost that fellowship: “dolor porque Cristo había perdido esa comunión íntima con el hombre”.",
+        "translation_quote": "“dolor porque había perdido esa comunión íntima con el hombre”"
+      },
+      {
+        "location": "HTML, heading “¿O las espinas formar una corona tan rica...?”",
+        "severity": "minor",
+        "source_quote": "“Or thorns compose so rich a crown?”",
+        "suggested_fix": "Correct the infinitive to a conjugated verb, for example: “¿O las espinas componen una corona tan rica?”",
+        "translation_quote": "“¿O las espinas formar una corona tan rica?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 95
+  }
+}

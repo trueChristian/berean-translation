@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"PRAYER ANSWERED BY CROSSES\",\"suggested_fix\":\"দুঃখ-কষ্টের মধ্য দিয়ে প্রার্থনার উত্তর\",\"translation_quote\":\"ক্রুশের মাধ্যমে প্রার্থনার উত্তর\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "6012eaeaeb82b92cce1c6ddf177dc067e4b3cc957ea85d929bf1ea70d0520bf8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2953
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b0e2512-24df-4998-a088-cb1c20690004",
+    "response_id": "chatcmpl-EsYGfpuNb73Mjl4j7UP62ylUHTgLl",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9647
+    }
+  },
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Disiplin …, first paragraph",
+        "severity": "major",
+        "source_quote": "Knowledge, understanding, and wisdom must temper love.",
+        "suggested_fix": "Kunnskap, forståelse og visdom må bidra til å balansere kjærligheten.",
+        "translation_quote": "Kunnskap, forståelse og visdom må sette grenser for kjærligheten."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

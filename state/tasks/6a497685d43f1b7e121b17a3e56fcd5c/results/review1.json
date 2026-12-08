@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "174f579d-c695-40ef-8f2f-5a666c2fe2ac",
+    "response_id": "chatcmpl-EsYFQSDZzzWsv4K9OQ8YD1fQix2J3",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10712
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Optional Illusions",
+        "suggested_fix": "Consider a title that better evokes the source’s wordplay between “optional” and “optical,” such as «Illusioni ottiche… facoltative».",
+        "translation_quote": "Illusioni facoltative"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

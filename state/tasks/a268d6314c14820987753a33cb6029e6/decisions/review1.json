@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, sixth stanza, line 2",
+      "severity": "minor",
+      "source_quote": "From self and pride to set thee free,",
+      "suggested_fix": "För att befria dig från jaget och stoltheten,",
+      "translation_quote": "För att befria dig från självet och stoltheten,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

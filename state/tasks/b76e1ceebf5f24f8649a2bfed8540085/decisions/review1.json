@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "दूसरी कसौटी, यीशु का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
+      "suggested_fix": "उद्धरण से “मैं तुम से सच कहता हूँ, कि” हटाएँ, क्योंकि यह स्रोत में नहीं है। उदाहरण: “तुम ने जो मेरे इन छोटे से छोटे भाइयों में से किसी एक के साथ किया, वह मेरे ही साथ किया।”",
+      "translation_quote": "“मैं तुम से सच कहता हूँ, कि तुम ने जो मेरे इन छोटे से छोटे भाइयों में से किसी एक के साथ किया, वह मेरे ही साथ किया।”"
+    },
+    {
+      "location": "आख़िरी चित्र का alt text",
+      "severity": "minor",
+      "source_quote": "alt=\"A city street filled with overhead utility wires\"",
+      "suggested_fix": "संचार तारों का अतिरिक्त विवरण हटाकर लिखें: “ऊपर से गुज़रती उपयोगिता-तारों से भरी शहर की सड़क”।",
+      "translation_quote": "alt=\"बिजली और संचार की ऊपर से गुज़रती तारों से भरी शहर की सड़क\""
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

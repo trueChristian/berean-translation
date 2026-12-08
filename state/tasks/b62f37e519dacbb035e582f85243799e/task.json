@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 14819
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1007,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 803,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15132,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14029,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16139
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Jeremiah 9:17–21 quotation",
+      "severity": "major",
+      "source_quote": "“because our dwellings have cast us out”",
+      "suggested_fix": "Translate the clause as the people being driven from their homes, for example: “omdat ons wonings ons uitgedryf het.”",
+      "translation_quote": "“omdat hulle ons wonings neergewerp het”"
+    },
+    {
+      "location": "Paragraph beginning “What a wonderful God we serve!”",
+      "severity": "major",
+      "source_quote": "“with timber wolves howling in the background”",
+      "suggested_fix": "Replace “houtwolwe” with a natural Afrikaans rendering for wolves, such as “wolwe wat in die agtergrond gehuil het.”",
+      "translation_quote": "“met houtwolwe wat in die agtergrond gehuil het”"
+    }
+  ],
   "id": "b62f37e519dacbb035e582f85243799e",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "afr",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/28505cf3892aec81af0fc8d2fee648515ea2ea6252f856999004f04001cb00e0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.130263,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8d0e4a01-c7d2-45f5-ad45-11df53f447d4",
+    "response_id": "chatcmpl-EsYFhv6cVtmtTQf5RfpJJJoTqz40L",
+    "usage": {
+      "completion_tokens": 1039,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 878,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5071,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3968,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6110
+    }
+  },
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "No doubt they would have slain every blood-stained hand that dared to lift itself against their Creator.",
+        "suggested_fix": "নিঃসন্দেহে, যারা তাদের সৃষ্টিকর্তার বিরুদ্ধে হাত তুলতে সাহস করেছিল, তারা প্রত্যেক রক্তমাখা হাতকে হত্যা করত।",
+        "translation_quote": "নিঃসন্দেহে, যারা তাদের সৃষ্টিকর্তার বিরুদ্ধে হাত তুলতে সাহস করেছিল, তারা প্রত্যেক রক্তমাখা হাতকে তারা হত্যা করত।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph following the definitions of «Φοβισμένος» and «Τρόμος»",
+      "severity": "major",
+      "source_quote": "God is not the author of confusion, because His way is perfect, converting the soul.",
+      "suggested_fix": "Ο Θεός δεν είναι Θεός σύγχυσης, γιατί ο δρόμος Του είναι τέλειος και μεταστρέφει την ψυχή.",
+      "translation_quote": "Ο Θεός δεν είναι Θεός ακαταστασίας, γιατί ο δρόμος Του είναι τέλειος και αναζωογονεί την ψυχή."
+    },
+    {
+      "location": "Alt text of the third image",
+      "severity": "minor",
+      "source_quote": "Necklaces and pearl-like beads displayed on a jewelry bust",
+      "suggested_fix": "Κολιέ και χάντρες σαν μαργαριτάρια εκτεθειμένα σε ειδική προτομή προβολής κοσμημάτων",
+      "translation_quote": "Κολιέ και χάντρες σαν μαργαριτάρια εκτεθειμένα σε προτομή κοσμημάτων"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "079f92d2-0db6-4475-9471-6ff57ac820b2",
+    "response_id": "chatcmpl-EsYFlwdI16zCGBPytbM0E4dophOfy",
+    "usage": {
+      "completion_tokens": 986,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4043,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6132
+    }
+  },
+  "received_at": "2026-12-08T08:41:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Here is a test”",
+        "severity": "minor",
+        "source_quote": "“how would I fare?”",
+        "suggested_fix": "Replace “איך הייתי מרגיש?” with “איך הייתי מסתדר?” to preserve the question about how the person would fare overall.",
+        "translation_quote": "“איך הייתי מרגיש?”"
+      },
+      {
+        "location": "Final image alt text",
+        "severity": "minor",
+        "source_quote": "“A city street filled with overhead utility wires”",
+        "suggested_fix": "Replace “חוטי חשמל ותקשורת עיליים” with “חוטי תשתית עיליים” to avoid adding communication wires not specified in the source.",
+        "translation_quote": "“רחוב עירוני זרוע חוטי חשמל ותקשורת עיליים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

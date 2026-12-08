@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59954362-35ca-448c-b9ae-95b8e3a39819",
+    "response_id": "chatcmpl-EsYGAbqxducrdC7MqoScPt7nsczon",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2486
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "“the whole life and force and strength of every man”",
+        "suggested_fix": "Replace «όλη τη θέληση» with «όλη την ενέργεια», for example: «ολόκληρη τη ζωή, όλη την ενέργεια και όλη τη δύναμη κάθε ανθρώπου».",
+        "translation_quote": "«ολόκληρη τη ζωή, όλη τη θέληση και όλη τη δύναμη κάθε ανθρώπου»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

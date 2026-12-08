@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db2f20b9-79d0-41e5-af9d-4dd916d8f44f",
+    "response_id": "chatcmpl-EsYFdOw7PrSu9SUpTWtJlHQDXeDx8",
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 386,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1036,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2697
+    }
+  },
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ubeti wa pili, mstari wa tatu",
+        "severity": "minor",
+        "source_quote": "“And by His love’s constraining power,”",
+        "suggested_fix": "“Na kwa nguvu ya upendo wake inayovuta,”",
+        "translation_quote": "“Na kwa nguvu ya upendo wake inayonivuta,”"
+      },
+      {
+        "location": "Ubeti wa mwisho, mstari wa nne",
+        "severity": "minor",
+        "source_quote": "“That thou may’st seek thy all in Me.”",
+        "suggested_fix": "“Ili upate kutafuta kila kitu unachohitaji ndani Yangu.”",
+        "translation_quote": "“Ili upate kutafuta kila kitu chako ndani Yangu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

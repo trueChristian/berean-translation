@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c22ddd16-89d7-4a76-a7e2-9dbe2cd39e37",
+    "response_id": "chatcmpl-EsYGLRV26lcciIGqTc4VpRqu0839G",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 493,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1625,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3311
+    }
+  },
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثانية",
+        "severity": "minor",
+        "source_quote": "As one views the descendants of Menno today",
+        "suggested_fix": "حين ينظر المرء اليوم إلى أتباع منو",
+        "translation_quote": "حين ينظر المرء إلى أحفاد منو اليوم"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

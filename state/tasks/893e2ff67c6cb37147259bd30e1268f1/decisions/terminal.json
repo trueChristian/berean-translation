@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Die avond zei de prediker”",
+      "severity": "minor",
+      "source_quote": "“Wednesday night, at 11:30 PM”",
+      "suggested_fix": "“woensdagavond om 23:30”",
+      "translation_quote": "“woensdagavond om 11:30”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

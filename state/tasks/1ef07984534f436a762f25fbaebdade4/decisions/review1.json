@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "major",
+      "source_quote": "God Needs Praying Mothers",
+      "suggested_fix": "প্রার্থনাকারী মায়েদের ঈশ্বরের প্রয়োজন",
+      "translation_quote": "প্রার্থনাকারী মায়েদের ঈশ্বরের প্রয়োজন"
+    },
+    {
+      "location": "HTML paragraph beginning “What a wonderful God we serve!”",
+      "severity": "major",
+      "source_quote": "with timber wolves howling in the background",
+      "suggested_fix": "পেছনে নেকড়েদের ডাকের মধ্যে",
+      "translation_quote": "পেছনে কাঠবিড়াল নেকড়েদের ডাকের মধ্যে"
+    },
+    {
+      "location": "HTML paragraph beginning “The next morning our phone rang”",
+      "severity": "minor",
+      "source_quote": "The plan in Darren’s heart was to touch Paul for the Master",
+      "suggested_fix": "ড্যারেনের মনে পরিকল্পনা ছিল পলের হৃদয়কে প্রভুর দিকে আকৃষ্ট করা",
+      "translation_quote": "ড্যারেনের মনে পরিকল্পনা ছিল পলকে প্রভুর জন্য স্পর্শ করা"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

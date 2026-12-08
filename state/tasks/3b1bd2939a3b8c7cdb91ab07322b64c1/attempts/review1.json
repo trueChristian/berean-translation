@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Nog een test”\",\"severity\":\"minor\",\"source_quote\":\"“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”\",\"suggested_fix\":\"Verwijder ‘Voorwaar, Ik zeg u:’ zodat de vertaalde aanhaling dezelfde inhoud afbakent als de Engelse tekst.\",\"translation_quote\":\"‘Voorwaar, Ik zeg u: wat u voor een van de minsten van deze broeders van Mij gedaan hebt, hebt u voor Mij gedaan.’\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 537,
+    "content_evidence_truncated": false,
+    "content_sha256": "0117f9d2bc6134d089fe2d6d21913afbc55f1f3b3b19483883dd11b716ef80b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5711
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

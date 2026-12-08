@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "“the whole life and force and strength of every man”",
+      "suggested_fix": "Replace «tutta la volontà e tutta la forza» with «tutta la forza e tutto il vigore» to retain the source’s emphasis on force and strength without adding “will.”",
+      "translation_quote": "«tutta la vita, tutta la volontà e tutta la forza»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

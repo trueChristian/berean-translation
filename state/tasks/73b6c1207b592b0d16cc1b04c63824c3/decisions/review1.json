@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Let us be like Benaiah”",
+      "severity": "major",
+      "source_quote": "“Went down also and slew a lion in the midst of a pit in a time of snow.”",
+      "suggested_fix": "Change the quotation to: ״ירד גם הוא והרג אריה בתוך הבור ביום שלג״.",
+      "translation_quote": "״הוא הכה את הארי בתוך הבור ביום השלג״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

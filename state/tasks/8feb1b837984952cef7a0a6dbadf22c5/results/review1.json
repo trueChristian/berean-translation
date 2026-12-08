@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f54f7f02-acdd-42c3-bb8c-4648ed478bc8",
+    "response_id": "chatcmpl-EsYjaoy0DYzORUJ8mCyF144jFnH3O",
+    "usage": {
+      "completion_tokens": 1216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 16995
+      },
+      "total_tokens": 18214
+    }
+  },
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 5번 항목, 첫 문단 및 각주 3",
+        "severity": "major",
+        "source_quote": "“free churches” ... “Referring to the idea of rented pews, versus a chapel where first-come-first-served seating is used.”",
+        "suggested_fix": "본문의 “무료 교회”를 “자유석 교회” 또는 “좌석을 임대하지 않는 교회”로 바꾸어, 교회가 무료라는 뜻이 아니라 지정석을 임대하지 않는 예배당이라는 의미를 살리십시오.",
+        "translation_quote": "“무료 교회” ... “좌석을 임대하는 방식과 선착순으로 좌석을 이용하는 예배당의 차이를 가리킵니다.”"
+      },
+      {
+        "location": "본문 6번 항목, 첫 문단 및 각주 4 표지",
+        "severity": "minor",
+        "source_quote": "“if you had to dun<sup>4</sup> or drive him all the time” / “<sup>4</sup> To ask for payment.”",
+        "suggested_fix": "각주 표지를 “재촉하고”에 해당하는 표현에 붙이고, 본문을 “대가를 요구하거나 계속 재촉해야 한다면”처럼 옮겨 ‘dun’의 뜻이 각주와 맞게 하십시오.",
+        "translation_quote": "“항상 재촉하고 몰아세워야 한다면 ... 사람의 눈만 의식해 일하는 종이라고 하지 않겠습니까?<sup>4</sup>” / “<sup>4</sup> 돈을 내라고 요구하는 것.”"
+      },
+      {
+        "location": "본문 10번 항목, 첫 문단",
+        "severity": "minor",
+        "source_quote": "“you cannot make them even give up a quid of tobacco!”",
+        "suggested_fix": "“담배 한 모금”을 “씹는 담배 한 덩이” 또는 문맥에 맞는 표현으로 바꾸어, 담배를 피우는 양이 아니라 씹는 담배를 가리키는 원문의 뜻을 보존하십시오.",
+        "translation_quote": "“담배 한 모금조차 끊게 할 수 없습니다!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

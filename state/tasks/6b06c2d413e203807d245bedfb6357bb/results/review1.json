@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd3618b6-d20a-4a74-8137-b9db54fec6c5",
+    "response_id": "chatcmpl-EsYjKhzYNwy2a28HS5rTkSyZWJ4Xq",
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 16329
+      },
+      "total_tokens": 17029
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt 5, erster Absatz",
+        "severity": "minor",
+        "source_quote": "“free churches”",
+        "suggested_fix": "„Kirchen mit freien Sitzplätzen“",
+        "translation_quote": "„unentgeltliche Kirchen“"
+      },
+      {
+        "location": "Abschnitt 10, erster Absatz",
+        "severity": "minor",
+        "source_quote": "“give up a quid of tobacco”",
+        "suggested_fix": "„auf ein Stück Kautabak zu verzichten“",
+        "translation_quote": "„eine Prise Tabak aufzugeben“"
+      },
+      {
+        "location": "Alt-Text des dritten Bildes",
+        "severity": "minor",
+        "source_quote": "“The words MYSELF and ME circling the letter I”",
+        "suggested_fix": "„Die Wörter ICH SELBST und MICH kreisen um den Buchstaben I“",
+        "translation_quote": "„Die Wörter MYSELF und ME kreisen um den Buchstaben I“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

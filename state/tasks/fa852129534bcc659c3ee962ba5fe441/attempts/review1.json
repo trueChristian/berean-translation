@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “One of the prayers I prayed during this time”\",\"severity\":\"major\",\"source_quote\":\"“Here is my ‘Isaac’, only save his soul.”\",\"suggested_fix\":\"Replace the prayer’s ending with: ”یہ میرا ’اسحاق‘ ہے؛ بس اُس کی روح کو نجات دے۔”\",\"translation_quote\":\"”یہ میرا ’اسحاق‘ ہے؛ بس اُس کی جان بچا لے۔”\"},{\"location\":\"Paragraph beginning “What a wonderful God we serve!”\",\"severity\":\"major\",\"source_quote\":\"“with timber wolves howling in the background”\",\"suggested_fix\":\"Replace “لکڑبگھوں کی آوازیں” with “لکڑیے بھیڑیوں کی آوازیں” (or another clear Urdu rendering of timber wolves).\",\"translation_quote\":\"“جبکہ پس منظر میں لکڑبگھوں کی آوازیں گونجتی تھیں”\"},{\"location\":\"Jeremiah 9:17–21 quotation\",\"severity\":\"major\",\"source_quote\":\"“because we have forsaken the land, because our dwellings have cast us out.”\",\"suggested_fix\":\"Revise this clause to convey that they had forsaken the land and their dwellings had driven them out, for example: ”کیونکہ ہم نے ملک کو چھوڑ دیا ہے اور ہمارے گھروں نے ہمیں نکال باہر کیا ہے۔“\",\"translation_quote\":\"”کیونکہ ہم نے ملک چھوڑ دیا اور ہمارے گھر ہم سے چھن گئے۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1488,
+    "content_evidence_truncated": false,
+    "content_sha256": "999ac20780d81523f0dbac04fff16d7a20ca6f9666cc7001f700bb4629b968fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16822
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

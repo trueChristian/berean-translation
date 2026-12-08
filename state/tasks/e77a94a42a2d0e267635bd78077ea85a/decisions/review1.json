@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "First reader letter, salutation",
+      "severity": "minor",
+      "source_quote": "Dear Editors of Remnant,",
+      "suggested_fix": "Cari redattori di Remnant,",
+      "translation_quote": "Cari redattori di Remnant,"
+    },
+    {
+      "location": "Second reader letter, salutation",
+      "severity": "minor",
+      "source_quote": "Dear Remnant,",
+      "suggested_fix": "Cara redazione di Remnant,",
+      "translation_quote": "Cari amici di Remnant,"
+    },
+    {
+      "location": "Third reader letter, salutation",
+      "severity": "minor",
+      "source_quote": "Dear Remnant,",
+      "suggested_fix": "Cara redazione di Remnant,",
+      "translation_quote": "Cari amici di Remnant,"
+    },
+    {
+      "location": "Final reader letter, salutation",
+      "severity": "minor",
+      "source_quote": "Dear Charity Christian Ministry,",
+      "suggested_fix": "A Charity Christian Ministry,",
+      "translation_quote": "Cari fratelli del Charity Christian Ministry,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

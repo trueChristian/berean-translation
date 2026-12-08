@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “There are so many verses…”",
+      "severity": "major",
+      "source_quote": "“There are so many verses throughout the Bible that teach on prayer… The Bible is full of examples…”",
+      "suggested_fix": "Replace both instances of „התנ״ך“ with „כתבי הקודש“ so the reference includes the whole Bible, not only the Old Testament.",
+      "translation_quote": "„יש כל כך הרבה פסוקים לאורך התנ״ך המלמדים על תפילה… התנ״ך מלא בדוגמאות…“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

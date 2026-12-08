@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "2 Timotheo 2:4,16,22, aya ya 16",
+      "severity": "major",
+      "source_quote": "“But shun profane and vain babblings”",
+      "suggested_fix": "Badilisha “maneno yasiyo ya dini” na “maneno yasiyo na heshima kwa mambo matakatifu” ili kuhifadhi maana ya “profane.”",
+      "translation_quote": "“Jiepusheni na maneno yasiyo ya dini na yasiyo na maana”"
+    },
+    {
+      "location": "Aya inayoanza “Imani yetu hasa inajumuisha nini?”",
+      "severity": "minor",
+      "source_quote": "“do we believe God and flee those things”",
+      "suggested_fix": "Andika “tujiepushe na uovu” badala ya “tujiep ushe na uovu.”",
+      "translation_quote": "“tujiep ushe na uovu”"
+    },
+    {
+      "location": "Isaya 61:10, nukuu ya Maandiko",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Badilisha “kilemba cha maua” na “mapambo” au neno lingine linalomaanisha ornaments kwa ujumla; chanzo hakitaji kilemba cha maua.",
+      "translation_quote": "“kama bwana arusi ajipambavyo kwa kilemba cha maua”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

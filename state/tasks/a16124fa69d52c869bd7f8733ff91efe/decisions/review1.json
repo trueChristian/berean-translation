@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Teks alternatif gambar",
+      "severity": "minor",
+      "source_quote": "“forested slopes and lakes.”",
+      "suggested_fix": "Ganti “danau” menjadi “danau-danau” agar jumlahnya sesuai dengan sumber.",
+      "translation_quote": "“lereng berhutan dan danau.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

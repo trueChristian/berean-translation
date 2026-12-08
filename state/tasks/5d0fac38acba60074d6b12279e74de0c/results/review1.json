@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e29c32fd-0f07-46c2-a3e4-f65a253ab0bd",
+    "response_id": "chatcmpl-EsYlZrbb95A15kIV9cLaFzKkT3nDa",
+    "usage": {
+      "completion_tokens": 885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15820
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Först kom Daniel…”",
+        "severity": "major",
+        "source_quote": "“That weekend God put a godly uncle in Paul’s path.”",
+        "suggested_fix": "Ändra ”morbror” till ”onkel” för att inte ange en släktskapsrelation som inte finns i källtexten.",
+        "translation_quote": "“Den helgen förde Gud en gudfruktig morbror i Pauls väg.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

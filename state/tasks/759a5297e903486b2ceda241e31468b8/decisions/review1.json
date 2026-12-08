@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "1 Pedro 3:3-6, cita",
+      "severity": "major",
+      "source_quote": "“of wearing of apparel”",
+      "suggested_fix": "Sustituir «vestidos lujosos» por «ropa» o «vestimenta», sin añadir la idea de lujo.",
+      "translation_quote": "«oro o vestidos lujosos»"
+    },
+    {
+      "location": "Isaías 61:10, cita",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Cambiar «con una corona» por «con adornos» para conservar la imagen de la cita fuente.",
+      "translation_quote": "«como el novio se adorna con una corona»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

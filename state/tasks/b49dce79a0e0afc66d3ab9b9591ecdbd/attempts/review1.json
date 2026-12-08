@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"قلعے کی خاتون کا پیغام، اس کی طرف سے گناہ کی ذمہ داری لینے کا وعدہ\",\"severity\":\"major\",\"source_quote\":\"“She will take upon herself the sin which you commit by it, so that no guilt will fall upon you.”\",\"suggested_fix\":\"«وہ اس گناہ کی ذمہ داری اپنے سر لے گی جو آپ اس کے ذریعے کریں گے، تاکہ آپ پر کوئی قصور نہ آئے۔»\",\"translation_quote\":\"”آپ اس گناہ کی ذمہ داری اپنے سر لے لیں جو آپ اس کے ذریعے کریں گے، تاکہ آپ پر کوئی قصور نہ آئے۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 712,
+    "content_evidence_truncated": false,
+    "content_sha256": "fad5d8e92411569e7701f5f34c08d26818356aaa90d3418fcd8a5d5755ce65a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12308
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

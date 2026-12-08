@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "293cbf42-9375-4b6d-b23e-1e7fe8bcd659",
+    "response_id": "chatcmpl-EsYFqxTZiVJ9ftsFn3xAXSSMEtUHk",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12895
+    }
+  },
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang mengutip Matius 5:44",
+        "severity": "major",
+        "source_quote": "“...do good to them that hate you, and pray for them which despitefully use you, and persecute you”",
+        "suggested_fix": "Ganti bagian akhir kutipan menjadi “berbuatlah baik kepada orang yang membenci kamu, dan berdoalah bagi mereka yang memperlakukan kamu dengan kejam dan menganiaya kamu.”",
+        "translation_quote": "“...berbuatlah baik kepada orang yang membenci kamu, dan berdoalah bagi mereka yang menganiaya dan menganiaya kamu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

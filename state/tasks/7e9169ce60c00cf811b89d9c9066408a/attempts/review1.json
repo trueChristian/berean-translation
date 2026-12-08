@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"major\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"Replace “interesse” with a rendering of “burden,” such as “preocupações” or “fardos”: “um fluxo livre de edificação, inspiração e compartilhamento de preocupações entre nós e vocês, e entre vocês e nós.”\",\"translation_quote\":\"“um fluxo livre de edificação, inspiração e interesse entre nós e vocês, e entre vocês e nós”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 601,
+    "content_evidence_truncated": false,
+    "content_sha256": "d596b975d6c6434cdfebd667d339933f41bc24c33a01b945418c73f855a38d2f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5175
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

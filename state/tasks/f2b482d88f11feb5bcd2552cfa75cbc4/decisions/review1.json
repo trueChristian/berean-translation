@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Mungu alitumia yaliyotupata…”",
+      "severity": "major",
+      "source_quote": "“He can move any mountains.”",
+      "suggested_fix": "Replace “Anaweza kuhamisha milima yoyote” with “Anaweza kuondoa mlima wowote” (or another clear rendering of moving mountains).",
+      "translation_quote": "“Anaweza kuhamisha milima yoyote.”"
+    },
+    {
+      "location": "Paragraph beginning “Tunapoketi sote kuzunguka meza…”",
+      "severity": "major",
+      "source_quote": "“Over fifteen hundred people came to give us words of comfort…”",
+      "suggested_fix": "Change “Zaidi ya watu mia moja na hamsini” to “Zaidi ya watu elfu moja na mia tano.”",
+      "translation_quote": "“Zaidi ya watu mia moja na hamsini walikuja kutufariji…”"
+    },
+    {
+      "location": "Poem, final line",
+      "severity": "major",
+      "source_quote": "“That what I cannot see is in Your care—and leave it there.”",
+      "suggested_fix": "Change “Kwamba usichoweza kuona kiko chini ya uangalizi wako” to “Kwamba nisichoweza kuona kiko chini ya uangalizi wako,” preserving that the speaker cannot see it.",
+      "translation_quote": "“Kwamba usichoweza kuona kiko chini ya uangalizi wako—na nikiachie hapo.”"
+    },
+    {
+      "location": "Paragraph beginning “Mapema Jumamosi asubuhi…”",
+      "severity": "minor",
+      "source_quote": "“we sent a hotline and prayed earnestly”",
+      "suggested_fix": "Replace “tukatuma ujumbe wa dharura” with “tukapiga simu ya dharura” (or another wording that conveys sending/calling a hotline).",
+      "translation_quote": "“nasi tukatuma ujumbe wa dharura na kuomba kwa bidii”"
+    },
+    {
+      "location": "Paragraph beginning “Tukimwamini Mungu wetu…”",
+      "severity": "minor",
+      "source_quote": "“Psalm 15:8”",
+      "suggested_fix": "Use the conventional Kiswahili book name: “Zaburi 15:8.”",
+      "translation_quote": "“Zaburi 15:8”"
+    },
+    {
+      "location": "Paragraph beginning “Tunaweza tu kumshukuru Mungu…”",
+      "severity": "minor",
+      "source_quote": "“the extent of His tenderness” (in the preceding testimony) and “His love, His tenderness and His compassion”",
+      "suggested_fix": "Keep the distinction between tenderness and compassion clearer by rendering “tenderness” as “upole” rather than repeating “huruma” here: “upendo wake, upole wake na rehema zake.”",
+      "translation_quote": "“upendo wake, huruma yake na rehema zake”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

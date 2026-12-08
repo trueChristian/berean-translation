@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Dernier paragraphe\",\"severity\":\"minor\",\"source_quote\":\"the final achievement of the gospel is for us to completely “waste” our lives on Jesus\",\"suggested_fix\":\"Remplacer « que nous “gaspillons” entièrement notre vie » par « que nous “gaspillions” entièrement notre vie ».\",\"translation_quote\":\"le but ultime de l’Évangile est que nous « gaspillons » entièrement notre vie pour Jésus\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 487,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b8fc099c15969c96f2a9aebc5699c44c7d85adf735bf4930098baa933a3da8e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5589
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

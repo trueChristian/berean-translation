@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4783
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 580,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 460,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5137,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4034,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5717
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Final question paragraph, sentences 5–6",
+      "severity": "minor",
+      "source_quote": "What informed Jesus when He was here, suffering or technology? What informs us?",
+      "suggested_fix": "Wat het Jesus beïnvloed toe Hy hier was—lyding of tegnologie? Wat beïnvloed ons?",
+      "translation_quote": "Wat het Jesus ingelig toe Hy hier was, lyding of tegnologie? Wat lig ons in?"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:52+00:00",
   "id": "da37d7ed21cb2e0f66954d14452d7b4d",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24e5acbeebc17cf3359100d5a3b1d793de57d0714b8fa84f67ac4808a1a89400.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.0879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "012ae034c69b4109fd63b20d214ace176e4d5d7735c69011ec32cedaffe5f5b9",
   "translation_model_actual": "gpt-6-luna"

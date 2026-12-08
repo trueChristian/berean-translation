@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Tania section, paragraph beginning “At the age of 19”",
+      "severity": "major",
+      "source_quote": "“Seeing both his father and grandfather carried off to Siberian concentration camps”",
+      "suggested_fix": "“उन्होंने अपने पिता और दादा—दोनों को साइबेरिया के एकाग्रता शिविरों में ले जाते देखा था”",
+      "translation_quote": "“उन्होंने अपने पिता और दादा—दोनों को साइबेरिया के यातना शिविरों में ले जाते देखा था”"
+    },
+    {
+      "location": "Dean section, paragraph beginning “As we were joyously discovering new light”",
+      "severity": "major",
+      "source_quote": "“we were experiencing a great time of revival together”",
+      "suggested_fix": "“हम साथ मिलकर आत्मिक जागृति के एक महान दौर का अनुभव कर रहे थे”",
+      "translation_quote": "“हम साथ मिलकर पुनरुत्थान के एक महान समय का अनुभव कर रहे थे”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

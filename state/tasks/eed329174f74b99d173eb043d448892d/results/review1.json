@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72eebbc2-cd09-4c90-b915-66df23991b33",
+    "response_id": "chatcmpl-EsYFvzmE2oxjS63FaWAcGqRkjuvz8",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2393
+    }
+  },
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "They are but the performance of a carnival",
+        "suggested_fix": "সেগুলো কেবল মেলার প্রদর্শনী",
+        "translation_quote": "সেগুলো কেবল মেলার কোলাহল"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

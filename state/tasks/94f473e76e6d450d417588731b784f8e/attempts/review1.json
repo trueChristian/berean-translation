@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“He confessed that once he arose too soon”\",\"suggested_fix\":\"Replace “berättade” with “erkände” to preserve the sense of confession: “Han erkände att han en gång reste sig för tidigt”.\",\"translation_quote\":\"“Han berättade att han en gång reste sig för tidigt”\"},{\"location\":\"Article, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“the burden lifted and the blessing came down”\",\"suggested_fix\":\"Restore the image of the blessing coming down: “bördan lättade och välsignelsen kom ner”.\",\"translation_quote\":\"“bördan lättade och välsignelsen kom”\"},{\"location\":\"Article, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“The habit of breaking off our prayers”\",\"suggested_fix\":\"Correct the grammatical form to “Vanan att avbryta våra böner”.\",\"translation_quote\":\"“Vanans att avbryta våra böner”\"},{\"location\":\"Article, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“every great praying saint”\",\"suggested_fix\":\"Use the conventional Swedish religious term “helgon”: “varje stort bedjande helgon”.\",\"translation_quote\":\"“varje stor bedjande helig person”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1269,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1aef5064eca3f470cd7a9fc9962166393d709281f8b41d0da3e958dfc12a063",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 416,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2601,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2598
+      },
+      "total_tokens": 3325
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

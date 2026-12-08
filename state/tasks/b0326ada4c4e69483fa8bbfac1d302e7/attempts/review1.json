@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Life in Earnest\",\"suggested_fix\":\"Ein Leben in Ernsthaftigkeit\",\"translation_quote\":\"Ein Leben mit Ernst\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 226,
+    "content_evidence_truncated": false,
+    "content_sha256": "80dcad33fe1b6949d01a47e397bac50c73b839a0e5cd6b7dd274e2138ee77973",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 430,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 362,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1763,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 660,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2193
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

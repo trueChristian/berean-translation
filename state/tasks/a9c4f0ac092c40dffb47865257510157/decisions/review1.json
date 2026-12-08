@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة تحت العنوان «الذي مات عليه أمير المجد...»",
+      "severity": "major",
+      "source_quote": "“sorrow that He had lost that intimate fellowship with man”",
+      "suggested_fix": "«وحزنٌ لأنه [المسيح] فقد تلك الشركة الحميمة مع الإنسان»",
+      "translation_quote": "«وحزنٌ لأنه فقد تلك الشركة الحميمة مع الإنسان»"
+    },
+    {
+      "location": "الفقرة تحت العنوان «تطلب نفسي وحياتي وكلّي!»",
+      "severity": "major",
+      "source_quote": "“It constrains me to despise my own life.”",
+      "suggested_fix": "«وتلزمني أن أحتقر حياتي نفسها.»",
+      "translation_quote": "«وتلزمني أن أزهد في حياتي نفسها.»"
+    },
+    {
+      "location": "الفقرة تحت العنوان «حين أتأمل الصليب العجيب...»",
+      "severity": "minor",
+      "source_quote": "“On this cross the Lord Jesus suffered Himself to be nailed.”",
+      "suggested_fix": "«على هذا الصليب سمح الرب يسوع بأن يُسمَّر.»",
+      "translation_quote": "«على هذا الصليب عانى الرب يسوع حين سُمِّر عليه.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Alcune ultime domande”",
+      "severity": "major",
+      "source_quote": "What happens to moral character that is yielded to suffering?",
+      "suggested_fix": "Che cosa accade al carattere morale sottoposto alla sofferenza?",
+      "translation_quote": "Che cosa accade al carattere morale quando si cede alla sofferenza?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

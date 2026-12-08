@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“if we allow God to have His clear way with us, we shall find His new law of life.”\",\"suggested_fix\":\"“as ons God toelaat om met ons te maak soos Hy wil, sal ons sy nuwe lewenswet vind.”\",\"translation_quote\":\"“ons God se duidelike weg met ons moet laat volg; dan sal ons sy nuwe lewenswet vind.”\"},{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“In thy light shall we see light.”\",\"suggested_fix\":\"“In u lig sal ons die lig sien.”\",\"translation_quote\":\"“In u lig sien ons die lig.”\"},{\"location\":\"Paragraph 12\",\"severity\":\"minor\",\"source_quote\":\"“like the broken bottle of spikenard”\",\"suggested_fix\":\"“soos die gebreekte fles nardusolie”\",\"translation_quote\":\"“soos die gebreekte albastefles met nardusolie”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 887,
+    "content_evidence_truncated": false,
+    "content_sha256": "c318c4b3601f40d0596335925a7929a691e4524909f807ca13e72c211b6c5b20",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6163
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

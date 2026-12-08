@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e550d36-6253-4e32-8999-2917ce8ae83b",
+    "response_id": "chatcmpl-EsYFQm3AmCN3uez11wu6bMDkRsfSu",
+    "usage": {
+      "completion_tokens": 393,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5045,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3942,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5438
+    }
+  },
+  "received_at": "2026-12-08T08:41:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikelns första stycke",
+        "severity": "major",
+        "source_quote": "“Children no longer even need a typing teacher; a computer program does the teaching.”",
+        "suggested_fix": "Byt till: “Barn behöver inte längre någon skrivmaskinslärare; ett datorprogram lär dem att skriva på tangentbord.”",
+        "translation_quote": "“Barn behöver inte ens längre någon skrivlärare; ett datorprogram lär dem att skriva.”"
+      },
+      {
+        "location": "Artikelns stycke som börjar ”Och så fortsätter det.”",
+        "severity": "minor",
+        "source_quote": "“Mankind steps back in awe and says, ‘What hath man wrought? I must have one!’”",
+        "suggested_fix": "Överväg att återge den ålderdomliga, förundrade tonen, till exempel: “Människan tar ett steg tillbaka i förundran och säger: ’Vad har människan åstadkommit! En sådan måste jag ha!’”",
+        "translation_quote": "“Människan tar ett steg tillbaka i vördnad och säger: ’Vad människan har åstadkommit! Jag måste ha en!’”"
+      },
+      {
+        "location": "Stycket med frågan ”Another test”",
+        "severity": "major",
+        "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
+        "suggested_fix": "Återge citatet med innebörden att det som gjorts mot en av Jesu minsta bröder har gjorts mot honom, till exempel: “Allt vad ni har gjort för en av dessa mina minsta bröder, det har ni gjort mot mig.”",
+        "translation_quote": "“Allt vad ni har gjort för en av dessa mina minsta bröder, det har ni gjort mot mig.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

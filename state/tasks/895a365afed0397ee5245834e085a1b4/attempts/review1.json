@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 4, paragraph beginning «Εσείς που το κάνετε αυτό»\",\"severity\":\"minor\",\"source_quote\":\"“converted every Sabbath and unconverted every Monday”\",\"suggested_fix\":\"«μεταστρέφεστε κάθε Σάββατο και είστε αμετάστρεπτοι κάθε Δευτέρα»\",\"translation_quote\":\"«μεταστρέφεστε κάθε Σάββατο και αποστρέφεστε τον Θεό κάθε Δευτέρα»\"},{\"location\":\"Section 10, paragraph beginning «Βρίσκετε ανθρώπους»\",\"severity\":\"minor\",\"source_quote\":\"“give up a quid of tobacco”\",\"suggested_fix\":\"«να εγκαταλείψουν ούτε ένα κομμάτι καπνού για μάσημα»\",\"translation_quote\":\"«να εγκαταλείψουν ούτε μια πρέζα καπνού»\"},{\"location\":\"Section 12, paragraph beginning «Αν διαπιστώσετε»\",\"severity\":\"minor\",\"source_quote\":\"“they get excited talking about natural things”\",\"suggested_fix\":\"«ενθουσιάζονται συζητώντας για κοσμικά πράγματα»\",\"translation_quote\":\"«ενθουσιάζονται συζητώντας για φυσικά φαινόμενα»\"},{\"location\":\"Section 17, paragraph beginning «Υπάρχουν πλήθη ανθρώπων»\",\"severity\":\"minor\",\"source_quote\":\"“their own souls planted on the firm battlements of the heavenly Jerusalem”\",\"suggested_fix\":\"«να έχουν εγκαταστήσει τις δικές τους ψυχές στα ασφαλή επάλξεις της ουράνιας Ιερουσαλήμ»\",\"translation_quote\":\"«να βάλουν τις δικές τους ψυχές σε ασφαλές οχυρό στα επάλξεις της ουράνιας Ιερουσαλήμ»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1886,
+    "content_evidence_truncated": false,
+    "content_sha256": "93004c7c95d9a3509e6bd61c532f7183ecb03f234a0328470e887547f2126575",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19721,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 18618,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20781
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

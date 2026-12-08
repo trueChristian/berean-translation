@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 2, description of the flower border\",\"severity\":\"minor\",\"source_quote\":\"“Who is responsible for that lovely Sweet William border?”\",\"suggested_fix\":\"“Quem é responsável por aquele belo canteiro de cravinas?”\",\"translation_quote\":\"“Quem é responsável por aquele belo canteiro de cravos?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 400,
+    "content_evidence_truncated": false,
+    "content_sha256": "7fcd16d3f9fa1b4d124555d67220a4c1573ce78b81c847920b6747c7417754fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5639
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

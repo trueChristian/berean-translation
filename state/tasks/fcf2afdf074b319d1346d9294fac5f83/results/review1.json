@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c88a51d-8136-4d54-bc7e-b4fbe867c5e5",
+    "response_id": "chatcmpl-EsYl889rswRVBy5sJ4bcxTfZJmBRc",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8896,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10620
+    }
+  },
+  "received_at": "2026-12-08T08:41:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Last section, paragraph beginning « Mais ceux qui refusent… », quotation cited as Ap 22:14",
+        "severity": "major",
+        "source_quote": "“Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.”",
+        "suggested_fix": "Remplacer par : « Heureux ceux qui observent ses commandements, afin d’avoir droit à l’arbre de vie et d’entrer par les portes dans la ville ! »",
+        "translation_quote": "« Heureux ceux qui lavent leurs robes, afin d’avoir droit à l’arbre de vie, et d’entrer par les portes dans la ville ! »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b48c4033-9561-4661-9c53-cfb3a2564f56",
+    "response_id": "chatcmpl-EsYFQ0cr5bvon1LDp1axEodVgbV4I",
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11521
+    }
+  },
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "is worthy of our whole life!",
+        "suggested_fix": "… und unser ganzes Leben wert ist!",
+        "translation_quote": "und unser ganzes Leben verdient!"
+      },
+      {
+        "location": "Paragraph beginning “Denkt daran: Gott möchte …”",
+        "severity": "minor",
+        "source_quote": "when people see me and all they notice is my clothing and how great it looks",
+        "suggested_fix": "Wenn ich zum Beispiel bestimmte Kleidung anziehe und die Leute mich sehen und nur meine Kleidung bemerken und wie toll sie aussieht, dann bekomme ich die ganze Ehre.",
+        "translation_quote": "Wenn ich zum Beispiel eine bestimmte Kleidung anziehe und die Leute mich sehen und nur meine Kleidung und sehen, wie toll sie aussieht, dann bekomme ich die ganze Ehre."
+      },
+      {
+        "location": "Alt text for the third image",
+        "severity": "minor",
+        "source_quote": "Necklaces and pearl-like beads displayed on a jewelry bust",
+        "suggested_fix": "Halsketten und perlenähnliche Perlen auf einer Schmuckbüste präsentiert",
+        "translation_quote": "Halsketten und perlenähnliche Perlen auf einem Schmuckständer präsentiert"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

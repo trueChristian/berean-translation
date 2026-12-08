@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, sección 1, segundo párrafo\",\"severity\":\"minor\",\"source_quote\":\"Bless God for His longsuffering and mercy towards us\",\"suggested_fix\":\"Bendito sea Dios por su longanimidad y misericordia hacia nosotros\",\"translation_quote\":\"Bendigamos a Dios por su longanimidad y misericordia hacia nosotros\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 378,
+    "content_evidence_truncated": false,
+    "content_sha256": "e983ee230b4ff02ba4d3e432da182e338bc7b320564efe070289bbab890f19db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5177
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 12421
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1090,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 952,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12744,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11641,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13834
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article HTML, paragraph beginning “Uiteindelik, agt maande nadat…”",
+      "severity": "minor",
+      "source_quote": "“met us in a tiny office upstairs”",
+      "suggested_fix": "Vervang “in ’n klein kantoor boontoe ontmoet” met “in ’n klein kantoor bo op ontmoet” of “in ’n klein kantoor op die boonste verdieping ontmoet”.",
+      "translation_quote": "“het ons in ’n klein kantoor boontoe ontmoet”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:44+00:00",
   "id": "8cf8d1f777df9c161516545f48b8f71e",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d54affda0514a8c84943e94ef20d29c0a0928e836e93c16f4934c59e139a4202.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.128482,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f5c4e5d665a7a4769e2b6e84a9ad9c7b4e61298f37c6ece201fbed888da3701e",
   "translation_model_actual": "gpt-6-luna"

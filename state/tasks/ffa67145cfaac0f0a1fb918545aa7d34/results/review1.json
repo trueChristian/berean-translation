@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6fa8caa1-256a-4a5b-aff3-f72f2b726140",
+    "response_id": "chatcmpl-EsYGR5dObG7Jr96r2IZjHkZmthHvj",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11892
+    }
+  },
+  "received_at": "2026-12-08T08:41:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Løver i gatene», avsnitt 2–3",
+        "severity": "major",
+        "source_quote": "“Went down also and slew a lion in the midst of a pit in a time of snow.”",
+        "suggested_fix": "Bytt «brønn» til «grop» eller «grøft» begge steder, slik at stedet fortsatt er en grop, ikke en brønn.",
+        "translation_quote": "«gikk ned i en brønn og drepte en løve der en dag det snødde»; «helt ned i den snødekte brønnen»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

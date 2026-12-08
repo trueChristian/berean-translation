@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 1",
+      "severity": "major",
+      "source_quote": "“allows no temptation above what we are able to bear”",
+      "suggested_fix": "«no permite que seamos tentados más allá de lo que podemos soportar» → «no permite que ninguna tentación supere lo que somos capaces de soportar»",
+      "translation_quote": "“no permite que seamos tentados más allá de lo que podemos soportar”"
+    },
+    {
+      "location": "Párrafo 3",
+      "severity": "major",
+      "source_quote": "“from being bound so hard”",
+      "suggested_fix": "«de que lo llevaran tan fuertemente atado» → «de haber sido atado con tanta fuerza»",
+      "translation_quote": "“de que lo llevaran tan fuertemente atado”"
+    },
+    {
+      "location": "Párrafo 12",
+      "severity": "major",
+      "source_quote": "“I will put you on a sharp pile”",
+      "suggested_fix": "«Te pondré sobre una estaca afilada» → «Te pondré sobre una estaca puntiaguda»",
+      "translation_quote": "“Te pondré sobre una estaca afilada”"
+    },
+    {
+      "location": "Párrafo 19",
+      "severity": "major",
+      "source_quote": "“he would let the garment of patience be sufficient for him”",
+      "suggested_fix": "«el vestido de la paciencia le bastaría» → «el manto de la paciencia le bastaría»",
+      "translation_quote": "“el vestido de la paciencia le bastaría”"
+    },
+    {
+      "location": "Párrafo 25",
+      "severity": "major",
+      "source_quote": "“they wished that the devil rather had carried him off”",
+      "suggested_fix": "«Dijeron que ojalá el diablo se lo hubiera llevado a él en vez de a Hans» → «Dijeron que ojalá el diablo se hubiera llevado a Hans, en vez de a él»",
+      "translation_quote": "“Dijeron que ojalá el diablo se lo hubiera llevado a él en vez de a Hans”"
+    },
+    {
+      "location": "Párrafo 28",
+      "severity": "major",
+      "source_quote": "“The lady of the castle also sent a servant to the prison”",
+      "suggested_fix": "«La señora, que es muy amable» → «La señora del castillo»",
+      "translation_quote": "“La señora, que es muy amable”"
+    },
+    {
+      "location": "Párrafo 31",
+      "severity": "major",
+      "source_quote": "“He was not able to walk because of having been in imprisonment, stocks, fetters and bonds”",
+      "suggested_fix": "«por haber estado encarcelado, con los pies en el cepo, encadenado y atado» → «por haber estado encarcelado, en el cepo, con grilletes y ataduras»",
+      "translation_quote": "“por haber estado encarcelado, con los pies en el cepo, encadenado y atado”"
+    },
+    {
+      "location": "Párrafo 35",
+      "severity": "major",
+      "source_quote": "“opened the door of the room and also the door of the house and locked them again”",
+      "suggested_fix": "«abrió la puerta de la habitación y también la de la casa, volvió a cerrarlas con llave» → «abrió la puerta de la habitación y también la de la casa, y volvió a cerrarlas»",
+      "translation_quote": "“abrió la puerta de la habitación y también la de la casa, volvió a cerrarlas con llave”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

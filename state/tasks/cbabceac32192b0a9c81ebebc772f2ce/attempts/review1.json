@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"is worthy of our whole life!\",\"suggested_fix\":\"… und unser ganzes Leben wert ist!\",\"translation_quote\":\"und unser ganzes Leben verdient!\"},{\"location\":\"Paragraph beginning “Denkt daran: Gott möchte …”\",\"severity\":\"minor\",\"source_quote\":\"when people see me and all they notice is my clothing and how great it looks\",\"suggested_fix\":\"Wenn ich zum Beispiel bestimmte Kleidung anziehe und die Leute mich sehen und nur meine Kleidung bemerken und wie toll sie aussieht, dann bekomme ich die ganze Ehre.\",\"translation_quote\":\"Wenn ich zum Beispiel eine bestimmte Kleidung anziehe und die Leute mich sehen und nur meine Kleidung und sehen, wie toll sie aussieht, dann bekomme ich die ganze Ehre.\"},{\"location\":\"Alt text for the third image\",\"severity\":\"minor\",\"source_quote\":\"Necklaces and pearl-like beads displayed on a jewelry bust\",\"suggested_fix\":\"Halsketten und perlenähnliche Perlen auf einer Schmuckbüste präsentiert\",\"translation_quote\":\"Halsketten und perlenähnliche Perlen auf einem Schmuckständer präsentiert\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1162,
+    "content_evidence_truncated": false,
+    "content_sha256": "305238954b4bb3125987194eed125681db282ecb8f4003b1369112e34d6c407f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11521
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

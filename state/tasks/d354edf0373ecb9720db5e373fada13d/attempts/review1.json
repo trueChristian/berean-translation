@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Here is a test”\",\"severity\":\"minor\",\"source_quote\":\"“how would I fare?”\",\"suggested_fix\":\"Replace “איך הייתי מרגיש?” with “איך הייתי מסתדר?” to preserve the question about how the person would fare overall.\",\"translation_quote\":\"“איך הייתי מרגיש?”\"},{\"location\":\"Final image alt text\",\"severity\":\"minor\",\"source_quote\":\"“A city street filled with overhead utility wires”\",\"suggested_fix\":\"Replace “חוטי חשמל ותקשורת עיליים” with “חוטי תשתית עיליים” to avoid adding communication wires not specified in the source.\",\"translation_quote\":\"“רחוב עירוני זרוע חוטי חשמל ותקשורת עיליים”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 826,
+    "content_evidence_truncated": false,
+    "content_sha256": "9455ea52cf470c9fe5f9e487c6b2a4caf217b153d6cde96886e3b700d428d6af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 986,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4043,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6132
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

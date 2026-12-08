@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4af990b9-6a50-45fa-8087-6df6c3a7ac8c",
+    "response_id": "chatcmpl-EsYFghshtEnPEXVAheJt4zYXelqWq",
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6547
+    }
+  },
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "RISE UP, O MEN OF GOD!",
+        "suggested_fix": "起来吧，神的众男子！",
+        "translation_quote": "起来吧，神的子民！"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 2 and 4",
+      "severity": "major",
+      "source_quote": "“About 3-1/2 miles from the castle” and “for a whole league (3-1/2 miles)”",
+      "suggested_fix": "Use a Swedish-readable equivalent of the English distance: “omkring 5,6 km från slottet” and “en hel engelsk mil (cirka 5,6 km)”.",
+      "translation_quote": "“Omkring 3,5 miles från slottet” and “under en hel lieue (3,5 miles)”"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "“HANS BRAEL SEVERELY PERSECUTED A. D. 1557”",
+      "suggested_fix": "“HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” → “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” with consistent capitalization, e.g. “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” is not appropriate; use “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” only if retaining the source’s all-caps style. In standard Swedish, write “HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557” with “grymhet” uniformly lowercase, or use title case consistently.",
+      "translation_quote": "“HANS BRAEL FÖRFÖLJD MED STOR GRYMhet ÅR 1557”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

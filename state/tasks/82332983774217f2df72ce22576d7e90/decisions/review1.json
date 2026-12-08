@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Tania section, paragraph beginning “Another day that will remain…”",
+      "severity": "major",
+      "source_quote": "“If anyone comes in here, you will use deadly force to stop them, if necessary.” The commander looks directly at Dean and addresses him.",
+      "suggested_fix": "Change the plural address to singular, for example: «إذا دخل أي شخص إلى هنا، فستستخدم القوة المميتة لإيقافه، إذا اقتضى الأمر».",
+      "translation_quote": "«إذا دخل أي شخص إلى هنا، فستستخدمون القوة المميتة لإيقافه، إذا اقتضى الأمر»."
+    },
+    {
+      "location": "HTML, Dean section, paragraph beginning “One night, while reading through the Sermon on the Mount…”",
+      "severity": "major",
+      "source_quote": "“pray for them which despitefully use you, and persecute you” (Matthew 5:44).",
+      "suggested_fix": "Translate “persecute you” as «يضطهدونكم» rather than «يطردونكم», preserving the meaning of persecution in the quotation.",
+      "translation_quote": "«وصلّوا لأجل الذين يسيئون إليكم ويطردونكم»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

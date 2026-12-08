@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 6",
+      "severity": "minor",
+      "source_quote": "“No lack there because the advertisements continually remind us of what we need.”",
+      "suggested_fix": "„An Dingen, die wir angeblich brauchen, mangelt es nicht, denn die Werbung erinnert uns ständig daran, was wir brauchen.“",
+      "translation_quote": "„An Mangel herrscht da kein Bedarf, denn die Werbung erinnert uns ständig daran, was wir brauchen.“"
+    },
+    {
+      "location": "HTML, Absatz 8",
+      "severity": "minor",
+      "source_quote": "“I would be bored stiff if unfolding technology was my life.”",
+      "suggested_fix": "„Wenn die sich ständig weiterentwickelnde Technologie mein Leben wäre, wäre mir todlangweilig.“",
+      "translation_quote": "„Wenn die sich ständig weiterentwickelnde Technologie mein Leben wäre, wäre ich todlangweilig.“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

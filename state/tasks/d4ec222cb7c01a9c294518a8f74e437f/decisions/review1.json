@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "“if we allow God to have His clear way with us, we shall find His new law of life.”",
+      "suggested_fix": "“as ons God toelaat om met ons te maak soos Hy wil, sal ons sy nuwe lewenswet vind.”",
+      "translation_quote": "“ons God se duidelike weg met ons moet laat volg; dan sal ons sy nuwe lewenswet vind.”"
+    },
+    {
+      "location": "Paragraph 10",
+      "severity": "minor",
+      "source_quote": "“In thy light shall we see light.”",
+      "suggested_fix": "“In u lig sal ons die lig sien.”",
+      "translation_quote": "“In u lig sien ons die lig.”"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "minor",
+      "source_quote": "“like the broken bottle of spikenard”",
+      "suggested_fix": "“soos die gebreekte fles nardusolie”",
+      "translation_quote": "“soos die gebreekte albastefles met nardusolie”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ce7ad22-4f94-48b6-95ba-055c6bb84339",
+    "response_id": "chatcmpl-EsYFPb6RvxLaqNu27r8duXhN7wjxW",
+    "usage": {
+      "completion_tokens": 529,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2312
+    }
+  },
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph",
+        "severity": "minor",
+        "source_quote": "the performance of a carnival",
+        "suggested_fix": "Det är bara en karnevalsföreställning, en komedis skämt, en pantomims skratt.",
+        "translation_quote": "en karnevals föreställning"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

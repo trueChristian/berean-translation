@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The next morning our phone rang”",
+      "severity": "major",
+      "source_quote": "“but he bowed his heart to our desire”",
+      "suggested_fix": "Replace “ma mise da parte i propri sentimenti” with “ma si arrese al nostro desiderio” to preserve that Roger yielded to the family’s wish.",
+      "translation_quote": "“ma mise da parte i propri sentimenti”"
+    },
+    {
+      "location": "Paragraph beginning “When Darren called next at 5:00PM”",
+      "severity": "major",
+      "source_quote": "“Paul was thrown out and lay about 60 feet from where the car landed.”",
+      "suggested_fix": "Replace “a circa 60 piedi” with “a circa 18 metri” to express the source distance in standard Italian units without changing its magnitude.",
+      "translation_quote": "“Paul fu sbalzato fuori e rimase a circa 60 piedi dal punto in cui si fermò l’auto.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

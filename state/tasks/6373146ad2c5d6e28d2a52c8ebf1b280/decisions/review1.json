@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Gelijkenis, laatste alinea",
+      "severity": "major",
+      "source_quote": "“I was, for the moment, forgotten.”",
+      "suggested_fix": "Vervang “Op dat moment was ik vergeten” door “Op dat moment werd ik even vergeten.”",
+      "translation_quote": "“Op dat moment was ik vergeten.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

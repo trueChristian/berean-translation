@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1, sentences 3 and 5",
+      "severity": "minor",
+      "source_quote": "“a season of prayer” / “a prayer session”",
+      "suggested_fix": "Use «μια περίοδο προσευχής» for “a season of prayer” and «μια συνάντηση προσευχής» for “a prayer session,” avoiding wording that suggests a one-hour duration.",
+      "translation_quote": "«μια ώρα προσευχής» / «μια ώρα προσευχής»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

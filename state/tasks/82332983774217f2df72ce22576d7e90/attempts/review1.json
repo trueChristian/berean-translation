@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Tania section, paragraph beginning “Another day that will remain…”\",\"severity\":\"major\",\"source_quote\":\"“If anyone comes in here, you will use deadly force to stop them, if necessary.” The commander looks directly at Dean and addresses him.\",\"suggested_fix\":\"Change the plural address to singular, for example: «إذا دخل أي شخص إلى هنا، فستستخدم القوة المميتة لإيقافه، إذا اقتضى الأمر».\",\"translation_quote\":\"«إذا دخل أي شخص إلى هنا، فستستخدمون القوة المميتة لإيقافه، إذا اقتضى الأمر».\"},{\"location\":\"HTML, Dean section, paragraph beginning “One night, while reading through the Sermon on the Mount…”\",\"severity\":\"major\",\"source_quote\":\"“pray for them which despitefully use you, and persecute you” (Matthew 5:44).\",\"suggested_fix\":\"Translate “persecute you” as «يضطهدونكم» rather than «يطردونكم», preserving the meaning of persecution in the quotation.\",\"translation_quote\":\"«وصلّوا لأجل الذين يسيئون إليكم ويطردونكم».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1210,
+    "content_evidence_truncated": false,
+    "content_sha256": "da4b80e2aa7c88448a2d8a67fda482902c398cb5fbb5b665210add70d7e2579a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13074
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

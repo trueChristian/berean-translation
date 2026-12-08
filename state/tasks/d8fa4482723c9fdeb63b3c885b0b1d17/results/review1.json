@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e39475e4-aecd-4103-9fcf-6436857a570e",
+    "response_id": "chatcmpl-EsYFlplHhthaEuBCNCBGFDlvwxFoU",
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 510,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5384
+    }
+  },
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Og la all min stolthet bli foraktet.”",
+        "severity": "minor",
+        "source_quote": "“as in pouring cupfuls of water on a campfire”",
+        "suggested_fix": "For a closer rendering of the image, use «kopper med vann» rather than «bøttevis med vann».",
+        "translation_quote": "“når man heller bøttevis med vann på et leirbål”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

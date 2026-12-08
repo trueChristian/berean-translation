@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "source.title / translation.title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Kära och uppskattade brev från våra läsare",
+      "translation_quote": "Kära brev från våra läsare"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Mailbox decorated with climbing flowers.",
+      "suggested_fix": "Brevlåda dekorerad med klängande blommor.",
+      "translation_quote": "Brevinkast dekorerat med klängande blommor."
+    },
+    {
+      "location": "First letter, opening sentence",
+      "severity": "minor",
+      "source_quote": "Bless God for His longsuffering and mercy towards us",
+      "suggested_fix": "Lova Gud för hans tålamod och barmhärtighet mot oss",
+      "translation_quote": "Välsigna Gud för hans tålamod och barmhärtighet mot oss"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

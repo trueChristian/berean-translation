@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1, sentence beginning “下面刊出的这篇文章”",
+      "severity": "major",
+      "source_quote": "The article, printed below, fits our burden in this magazine.",
+      "suggested_fix": "将“正契合本杂志所承载的忧 burden”改为“正契合本杂志所承载的忧虑”。",
+      "translation_quote": "下面刊出的这篇文章，正契合本杂志所承载的忧 burden。"
+    },
+    {
+      "location": "HTML paragraph 3, sentence beginning “在某些圈子里”",
+      "severity": "major",
+      "source_quote": "When one plays with this one, he is quite literally playing with fire!",
+      "suggested_fix": "将“人若拿这件事开玩笑，简直就是在玩火！”改为“人若轻率地对待这件事，简直就是在玩火！”",
+      "translation_quote": "人若拿这件事开玩笑，简直就是在玩火！"
+    },
+    {
+      "location": "HTML paragraph 1, sentence beginning “下面刊出的这篇文章”",
+      "severity": "minor",
+      "source_quote": "fits our burden in this magazine",
+      "suggested_fix": "可将“正契合本杂志所承载的忧虑”调整为“正切合本杂志的负担”。",
+      "translation_quote": "正契合本杂志所承载的忧 burden"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

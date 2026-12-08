@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning « En revanche… », quotation of the speakers’ message\",\"severity\":\"major\",\"source_quote\":\"“God accepts you in the Beloved”\",\"suggested_fix\":\"Replace « Dieu vous accueille dans le Bien-Aimé » with « Dieu vous accepte en son Bien-Aimé » to preserve the meaning that God accepts believers in Christ.\",\"translation_quote\":\"« Dieu vous accueille dans le Bien-Aimé »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "be746c93e0954a76832178a4ba2a6c6c566dfd61d0237a281d7b81cf329de842",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 5124
+      },
+      "total_tokens": 5759
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

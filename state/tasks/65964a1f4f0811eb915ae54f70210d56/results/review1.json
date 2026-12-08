@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b739109e-38fa-4ded-b19c-f8efffed6f14",
+    "response_id": "chatcmpl-EsYguEYRWTe4nTtcMPQCbpFp9sxU9",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10283
+      },
+      "total_tokens": 11173
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph; Revelation 22:14 quotation",
+        "severity": "major",
+        "source_quote": "“Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.”",
+        "suggested_fix": "Replace the quotation with a Kiswahili translation conveying that those who do God’s commandments have the right to the tree of life and may enter the city through its gates.",
+        "translation_quote": "“Heri wazifuao nguo zao, wawe na haki kuuendea huo mti wa uzima, na kuingia mjini kwa milango yake.”"
+      },
+      {
+        "location": "Title metadata",
+        "severity": "minor",
+        "source_quote": "Optional Illusions",
+        "suggested_fix": "Use a Kiswahili title conveying “optional illusions” rather than “illusions of choice/volition”; for example, “Udanganyifu wa Hiari” should be revised to avoid that different meaning.",
+        "translation_quote": "Udanganyifu wa Hiari"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

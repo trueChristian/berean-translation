@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d7aba3a4-47a1-4344-bd2b-5378d951a8c4",
+    "response_id": "chatcmpl-EsYFV9dCJ6UyTCJqMyJ59abfRqgwh",
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2707,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1604,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3278
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 4, erster Satz",
+        "severity": "minor",
+        "source_quote": "True Anabaptism has always been a movement of radical Christianity.",
+        "suggested_fix": "Wahres Täufertum war immer eine Bewegung radikalen Christentums.",
+        "translation_quote": "Wahrer Täufertum war immer eine Bewegung radikalen Christentums."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"On this cross the Lord Jesus suffered Himself to be nailed.\",\"suggested_fix\":\"C’est sur cette croix que le Seigneur Jésus a accepté de se laisser clouer.\",\"translation_quote\":\"C’est sur cette croix que le Seigneur Jésus a été cloué.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 374,
+    "content_evidence_truncated": false,
+    "content_sha256": "c3d7ed80ce371b89eed95836ba5d9043f53c96ceee836f355902bba75f0f2cdb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4712,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4709
+      },
+      "total_tokens": 5454
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

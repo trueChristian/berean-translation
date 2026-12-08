@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang pasangan di Iowa",
+      "severity": "major",
+      "source_quote": "“Their farm was almost all paid for in a nice community.”",
+      "suggested_fix": "“Lahan pertanian mereka hampir lunas dibayar, dan mereka tinggal di lingkungan yang baik.”",
+      "translation_quote": "“Hampir seluruh biaya pertanian mereka telah lunas, dan mereka tinggal di lingkungan yang baik.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

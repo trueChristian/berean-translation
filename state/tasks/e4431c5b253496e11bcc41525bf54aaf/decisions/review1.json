@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ύστερα από αυτό τον έβγαλαν ξανά»; also paragraphs beginning «Τότε τον άφησαν κρεμασμένο» and «Έμεινε έτσι σε αυτόν τον βρομερό πύργο»",
+      "severity": "major",
+      "source_quote": "“they brought him out again, and took him to the rack”; “they would not stop racking him”; “they would have thrown him on the rack”",
+      "suggested_fix": "Replace «τροχαλία» in these references with «τροχός βασανιστηρίων» or another accurate Greek term for the torture rack, preserving the surrounding HTML.",
+      "translation_quote": "«τον πήγαν στο βασανιστήριο της τροχαλίας»; «να τον βασανίζουν στην τροχαλία»; «θα τον έβαζαν στην τροχαλία»"
+    },
+    {
+      "location": "Paragraph beginning «Ο δικαστής τον παρότρυνε έντονα»",
+      "severity": "major",
+      "source_quote": "“whether he meant to charge the honorable council with requiring treachery of him”",
+      "suggested_fix": "Change «ότι απαιτούσε να τον προδώσει» to «ότι απαιτούσε από εκείνον να προδώσει [τους άλλους]», clarifying that the alleged demand was for Hans to betray others.",
+      "translation_quote": "«αν εννοούσε να κατηγορήσει το έντιμο συμβούλιο ότι απαιτούσε να τον προδώσει»"
+    },
+    {
+      "location": "Paragraph beginning «Τότε τον άφησαν να βγει από τη φυλακή»",
+      "severity": "major",
+      "source_quote": "“having been in imprisonment, stocks, fetters and bonds for nearly two years”",
+      "suggested_fix": "Replace «με τα πόδια στη δοκό και δεμένος με χειροπέδες και αλυσίδες» with wording that accurately refers to the stocks, fetters, and bonds, without specifying handcuffs.",
+      "translation_quote": "«επειδή είχε περάσει σχεδόν δύο χρόνια φυλακισμένος, με τα πόδια στη δοκό και δεμένος με χειροπέδες και αλυσίδες»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

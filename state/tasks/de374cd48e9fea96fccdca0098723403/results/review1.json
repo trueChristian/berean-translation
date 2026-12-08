@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0e53cef-c5d1-47ca-9e05-e60979b5d787",
+    "response_id": "chatcmpl-EsYFsCnw43PpdZo1AmPkFq5GLi09I",
+    "usage": {
+      "completion_tokens": 362,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 251,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2625,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1522,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2987
+    }
+  },
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 3",
+        "severity": "major",
+        "source_quote": "“emotional alienation and sense of unreality”",
+        "suggested_fix": "«den følelsesmessige fremmedgjøringen og følelsen av uvirkelighet»",
+        "translation_quote": "«den følelsesmessige fremmedgjøringen og virkelighetsfølelsen»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

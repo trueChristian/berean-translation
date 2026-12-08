@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, fourth letter salutation",
+      "severity": "minor",
+      "source_quote": "Dear Remnant, and Tape Ministry,",
+      "suggested_fix": "Liebe Redaktion von Remnant und liebes Kassetten-Team,",
+      "translation_quote": "Liebe Remnant und liebes Kassettenwerk,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

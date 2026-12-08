@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0066528a-3839-4756-90b4-4db8bc864645",
+    "response_id": "chatcmpl-EsYFuSHegb2k3LgldEBzg2fkaLdya",
+    "usage": {
+      "completion_tokens": 1090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 952,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13834
+    }
+  },
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article HTML, paragraph beginning “Uiteindelik, agt maande nadat…”",
+        "severity": "minor",
+        "source_quote": "“met us in a tiny office upstairs”",
+        "suggested_fix": "Vervang “in ’n klein kantoor boontoe ontmoet” met “in ’n klein kantoor bo op ontmoet” of “in ’n klein kantoor op die boonste verdieping ontmoet”.",
+        "translation_quote": "“het ons in ’n klein kantoor boontoe ontmoet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

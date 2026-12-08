@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb7cdc5c-22e4-4ab5-96cc-5d6f1c6f2af5",
+    "response_id": "chatcmpl-EsYGMc3wIUbrlczghE4En9mP5G8Qr",
+    "usage": {
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6828
+    }
+  },
+  "received_at": "2026-12-08T08:41:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "nor did I care",
+        "suggested_fix": "och det brydde jag mig inte heller om.",
+        "translation_quote": "och det spelade mig inte heller någon roll."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e6f0eeb-66f8-46b3-8ca0-9c0d940c4501",
+    "response_id": "chatcmpl-EsYFsUUkGPRb2Gqd1jkZ2deIoNwD0",
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2678
+    }
+  },
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final stanza",
+        "severity": "minor",
+        "source_quote": "That thou may’st seek thy all in Me.",
+        "suggested_fix": "para que busques todo en mí».",
+        "translation_quote": "para que busques en mí todo lo que necesitas»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

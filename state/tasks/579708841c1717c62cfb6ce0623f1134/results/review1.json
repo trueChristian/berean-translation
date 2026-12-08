@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b39f9db6-37d1-4f59-bfff-3184b8a80a32",
+    "response_id": "chatcmpl-EsYGWiMzQ4zwiv0Yz5HKoKne34qVd",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 534,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6166,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5063,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6932
+    }
+  },
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о крещении молодого человека",
+        "severity": "major",
+        "source_quote": "he wonders if you are truly born again",
+        "suggested_fix": "Затем он сказал, что если человек не хочет креститься или думает, что для этого нужна какая-то идеальная маленькая церемония в подходящее время и в подходящем месте, то проповедник задаётся вопросом, действительно ли этот человек родился свыше.",
+        "translation_quote": "то он сомневается, родился ли тот по-настоящему свыше"
+      },
+      {
+        "location": "Абзац о проповеди Моузa Столцфуса",
+        "severity": "major",
+        "source_quote": "His fan is in His hand",
+        "suggested_fix": "Иисус Христос сказал, что лопата для веяния находится в Его руке и Он тщательно очистит Своё гумно",
+        "translation_quote": "веяло находится в Его руке"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

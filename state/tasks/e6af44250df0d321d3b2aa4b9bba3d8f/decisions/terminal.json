@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Primo paragrafo dopo la citazione",
+      "severity": "minor",
+      "source_quote": "Some iconoclasm was necessary.",
+      "suggested_fix": "«Era necessario un certo iconoclasmo.»",
+      "translation_quote": "Era necessario un certo iconoclastia."
+    },
+    {
+      "location": "Paragrafo che inizia «Cerchiamo nel giardino una parabola»",
+      "severity": "minor",
+      "source_quote": "Who is responsible for that lovely Sweet William border?",
+      "suggested_fix": "«Chi è responsabile di quella graziosa bordura di garofani dei poeti?»",
+      "translation_quote": "«Chi è responsabile di quella graziosa bordura di garofani?»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

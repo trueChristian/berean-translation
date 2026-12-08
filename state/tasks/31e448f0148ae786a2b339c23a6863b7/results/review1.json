@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a4f5f99-6c2b-46f9-93c0-6586bb624689",
+    "response_id": "chatcmpl-EsYGG2DyAr2ipVl4Fea5PfPiMkIvt",
+    "usage": {
+      "completion_tokens": 530,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10714
+    }
+  },
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Optional Illusions",
+        "suggested_fix": "Ilusi-Ilusi Opsional",
+        "translation_quote": "Ilusi Pilihan"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, first paragraph",
+      "severity": "major",
+      "source_quote": "“family vacations to the Alamo, Confederate battlegrounds”",
+      "suggested_fix": "Replace “viwanja vya vita vya Muungano” with “viwanja vya vita vya Muungano wa Mataifa ya Konfedereti” to distinguish the Confederate side from the Union.",
+      "translation_quote": "“likizo za familia kwenye Alamo, viwanja vya vita vya Muungano”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

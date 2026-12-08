@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second stanza, first line\",\"severity\":\"minor\",\"source_quote\":\"I hoped that in some favored hour\",\"suggested_fix\":\"Ich hoffte, dass er in einer günstigen Stunde\",\"translation_quote\":\"Ich hoffte, dass er in einer begünstigten Stunde\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 318,
+    "content_evidence_truncated": false,
+    "content_sha256": "5dc2fa1c63ed1f7dc430459d86a6cc5a7d7a82e95e534503fb3f04946b11957f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2103,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1000,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2702
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

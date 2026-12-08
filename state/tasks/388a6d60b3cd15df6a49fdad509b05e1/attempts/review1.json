@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Hong Kong letter, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"Others assured us to preach the gospel in the church.\",\"suggested_fix\":\"Replace with wording that conveys encouragement or assurance to preach, without adding permission: למשל, ״אחרים עודדו אותנו להטיף את הבשורה בכנסייה״.\",\"translation_quote\":\"אחרים הבטיחו לנו שנוכל להטיף את הבשורה בכנסייה.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 518,
+    "content_evidence_truncated": false,
+    "content_sha256": "4e8763d28f148adf630d764a5fc921b4951b3557552b26d131e6c73f126b1f65",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 924,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 791,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4800,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3697,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5724
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

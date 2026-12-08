@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bcdfe080-d9e1-4387-ab54-b1234b438b32",
+    "response_id": "chatcmpl-EsYFasphcFQkdjEQiPIltuyn8Qg3t",
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 527,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2426
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "the grossest deception that was ever palmed upon mankind",
+        "suggested_fix": "O el cristianismo es el engaño más burdo que jamás se haya impuesto a la humanidad...",
+        "translation_quote": "el engaño más burdo que jamás se haya hecho pasar a la humanidad"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Life in Earnest",
+        "suggested_fix": "La vida en serio",
+        "translation_quote": "Una vida con propósito"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

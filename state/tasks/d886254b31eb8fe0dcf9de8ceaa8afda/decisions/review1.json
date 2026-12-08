@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "인용문, 조지 뮬러와 선장의 대화",
+      "severity": "major",
+      "source_quote": "“I had been on the bridge twenty-four hours and never left it.”",
+      "suggested_fix": "“나는 24시간 동안 선교(船橋)에 있었고 한 번도 그곳을 떠나지 않았습니다.”",
+      "translation_quote": "“나는 24시간 동안 선교에 있었고 한 번도 떠나지 않았습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

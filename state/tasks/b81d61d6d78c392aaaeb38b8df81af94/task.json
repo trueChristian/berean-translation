@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4690
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 908,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 683,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5044,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3941,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5952
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « En fait, lorsque nous avons un problème »",
+      "severity": "major",
+      "source_quote": "people stood in long lines for the privilege to get one immediately upon release",
+      "suggested_fix": "Remplacer « des gens ont fait la queue pendant des heures » par « des gens ont fait de longues queues » pour ne pas ajouter une durée absente de la source.",
+      "translation_quote": "des gens ont fait la queue pendant des heures pour avoir le privilège d’en obtenir un dès sa commercialisation"
+    },
+    {
+      "location": "Article, paragraphe commençant par « Et ainsi va la vie » (après le passage sur le hangar)",
+      "severity": "minor",
+      "source_quote": "(Good stewardship!)",
+      "suggested_fix": "Rendre explicitement l’idée de bonne gestion responsable des biens, par exemple : « (Quelle bonne gestion des biens !) »",
+      "translation_quote": "(Quel bon usage des biens !)"
+    }
+  ],
   "id": "b81d61d6d78c392aaaeb38b8df81af94",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "fra",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24e5acbeebc17cf3359100d5a3b1d793de57d0714b8fa84f67ac4808a1a89400.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087904,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "012ae034c69b4109fd63b20d214ace176e4d5d7735c69011ec32cedaffe5f5b9",
   "translation_model_actual": "gpt-6-luna"

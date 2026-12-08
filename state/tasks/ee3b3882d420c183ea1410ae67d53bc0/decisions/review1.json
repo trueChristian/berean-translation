@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 5, paragraph beginning “Till exempel invänder…”",
+      "severity": "minor",
+      "source_quote": "“object to free churches”",
+      "suggested_fix": "Byt “fria kyrkor” mot “kyrkor med fri sittning” så att det inte låter som om texten syftar på fria kyrkosamfund.",
+      "translation_quote": "“invänder mängder av människor mot fria kyrkor”"
+    },
+    {
+      "location": "Section 13, final sentence",
+      "severity": "minor",
+      "source_quote": "“he would rejoice to have his name cast out as evil”",
+      "suggested_fix": "Ändra till exempelvis “han skulle glädjas åt att hans namn fick smutskastas för religionens sak”.",
+      "translation_quote": "“han skulle glädjas åt att få sitt namn utropat som ont för religionens sak”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

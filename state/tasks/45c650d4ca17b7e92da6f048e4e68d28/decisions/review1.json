@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang mengutip Matius 5:44",
+      "severity": "major",
+      "source_quote": "“...do good to them that hate you, and pray for them which despitefully use you, and persecute you”",
+      "suggested_fix": "Ganti bagian akhir kutipan menjadi “berbuatlah baik kepada orang yang membenci kamu, dan berdoalah bagi mereka yang memperlakukan kamu dengan kejam dan menganiaya kamu.”",
+      "translation_quote": "“...berbuatlah baik kepada orang yang membenci kamu, dan berdoalah bagi mereka yang menganiaya dan menganiaya kamu.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, attribution paragraph, date",
+      "severity": "minor",
+      "source_quote": "June 23, 2007",
+      "suggested_fix": "23. Juni 2007",
+      "translation_quote": "June 23, 2007"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

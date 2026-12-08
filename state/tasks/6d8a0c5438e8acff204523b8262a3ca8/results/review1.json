@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd652241-789a-49a5-96a8-d84ea652387b",
+    "response_id": "chatcmpl-EsYFQH6nJNldSwksonNYMB7ptAP38",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5177
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, sección 1, segundo párrafo",
+        "severity": "minor",
+        "source_quote": "Bless God for His longsuffering and mercy towards us",
+        "suggested_fix": "Bendito sea Dios por su longanimidad y misericordia hacia nosotros",
+        "translation_quote": "Bendigamos a Dios por su longanimidad y misericordia hacia nosotros"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

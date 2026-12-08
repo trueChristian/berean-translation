@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "77c5bd80-9fb3-4271-9390-096f2401af2e",
+    "response_id": "chatcmpl-EsYhEhujWCx4AkLtSJ6KoPE3R7zeO",
+    "usage": {
+      "completion_tokens": 1210,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1080,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10643,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10640
+      },
+      "total_tokens": 11853
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 3",
+        "severity": "minor",
+        "source_quote": "for a whole league (3-1/2 miles)",
+        "suggested_fix": "Dann ließ er ihn wie einen Hund neben seinem Pferd durch Schlamm und Morast laufen, eine ganze Meile (3½ Meilen) weit, bis sie das Schloss erreichten.",
+        "translation_quote": "eine ganze Wegstunde (3½ Meilen) weit"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

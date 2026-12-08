@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "the grossest deception that was ever palmed upon mankind",
+      "suggested_fix": "O el cristianismo es el engaño más burdo que jamás se haya impuesto a la humanidad...",
+      "translation_quote": "el engaño más burdo que jamás se haya hecho pasar a la humanidad"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Life in Earnest",
+      "suggested_fix": "La vida en serio",
+      "translation_quote": "Una vida con propósito"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

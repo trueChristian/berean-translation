@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz beginnend „Ich habe manche sagen hören …“\",\"severity\":\"major\",\"source_quote\":\"“They try to diminish it, and say that all of life is a chance. People will say that farming is a chance, or starting a business is a chance, or marriage is a chance.”\",\"suggested_fix\":\"Die Stellen mit „a chance“ als „ein Risiko“ oder „ungewiss“ wiedergeben, z. B.: „Sie versuchen, es herunterzuspielen, und sagen, im Leben gehe es überall um Risiken. Die Leute sagen, Landwirtschaft sei riskant, oder ein Unternehmen zu gründen sei riskant, oder die Ehe sei mit Risiken verbunden.“\",\"translation_quote\":\"„Sie versuchen, es herunterzuspielen, und sagen, alles im Leben sei ein Glücksspiel. Die Leute sagen, Landwirtschaft sei ein Glücksspiel, oder ein Unternehmen zu gründen sei ein Glücksspiel, oder die Ehe sei ein Glücksspiel.“\"},{\"location\":\"Absatz beginnend „Ich habe manche sagen hören …“\",\"severity\":\"minor\",\"source_quote\":\"“There is a certain amount of risk about getting out of bed in the morning, of driving to church.”\",\"suggested_fix\":\"Zur Klarheit etwa: „Es besteht ein gewisses Risiko darin, morgens aufzustehen oder zur Kirche zu fahren.“\",\"translation_quote\":\"„Es besteht ein gewisses Risiko darin, morgens aufzustehen und zur Kirche zu fahren.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1384,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2beb6a690107dbc55a7b8f869fc67f61e5a65acc300b64aa391517a522f0520",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9161
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

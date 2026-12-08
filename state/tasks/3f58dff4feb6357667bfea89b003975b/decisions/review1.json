@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Headings “On which the Prince of Glory died...” and paragraph immediately below",
+      "severity": "major",
+      "source_quote": "“the Prince of Glory” / “the Prince of Heaven”",
+      "suggested_fix": "Use a Kiswahili equivalent of “Prince” in both places, for example “Mkuu wa Utukufu” and “Mkuu wa Mbinguni,” rather than “Mfalme.”",
+      "translation_quote": "“Mfalme wa Utukufu” / “Mfalme wa Mbinguni”"
+    },
+    {
+      "location": "Paragraph under “Sorrow and love flow mingled down...,” fourth repeated clause",
+      "severity": "major",
+      "source_quote": "“sorrow that He had lost that intimate fellowship with man”",
+      "suggested_fix": "Make Christ the subject explicitly, for example: “huzuni kwamba Yeye alikuwa amepoteza ushirika huo wa karibu na mwanadamu.”",
+      "translation_quote": "“huzuni kwamba alikuwa amepoteza ushirika huo wa karibu na mwanadamu”"
+    },
+    {
+      "location": "Paragraph under “See from His head, His hands, His feet...”",
+      "severity": "minor",
+      "source_quote": "“Marvel at such patience”",
+      "suggested_fix": "Correct the wording to “Shangaa kwa uvumilivu huo!”",
+      "translation_quote": "“Shanga na uvumilivu huo!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

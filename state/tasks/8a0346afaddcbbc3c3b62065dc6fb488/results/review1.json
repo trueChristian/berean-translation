@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8154159f-29cb-4bb2-8398-b3c89cd8fe0a",
+    "response_id": "chatcmpl-EsYGATJhhVV2epzeFkZAqmlGdwAkM",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5321
+    }
+  },
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Replace « sujets de prière » with « fardeaux » to preserve the source’s reference to sharing burdens.",
+        "translation_quote": "« un libre échange d’édification, d’inspiration et de sujets de prière, de nous vers vous et de vous vers nous »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

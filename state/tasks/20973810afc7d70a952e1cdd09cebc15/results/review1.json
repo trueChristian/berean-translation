@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3fef7146-1b99-46a3-901a-725237c7cd94",
+    "response_id": "chatcmpl-EsYG82sU93fFcFZ2Pvuu1CbSgs3qD",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2181,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1078,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2938
+    }
+  },
+  "received_at": "2026-12-08T08:41:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza, final line",
+        "severity": "minor",
+        "source_quote": "And seek more earnestly His face.",
+        "suggested_fix": "اور زیادہ خلوص سے اس کے دیدار کا طالب ہوں۔",
+        "translation_quote": "اور زیادہ دل سوزی سے اس کے دیدار کا طالب ہوں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

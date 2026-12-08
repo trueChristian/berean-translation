@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 15786
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 844,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 578,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16984
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, heading 13, final sentence of the paragraph",
+      "severity": "minor",
+      "source_quote": "he would rejoice to have his name cast out as evil for the cause of religion.",
+      "suggested_fix": "Vervang “wanneer zijn naam omwille van de godsdienst als kwaad werd verworpen” door “wanneer er omwille van de godsdienst kwaad van hem werd gesproken”.",
+      "translation_quote": "zou hij zich verheugen wanneer zijn naam omwille van de godsdienst als kwaad werd verworpen."
+    },
+    {
+      "location": "Article, point 6, first paragraph; footnote 4",
+      "severity": "minor",
+      "source_quote": "if you had to dun or drive him all the time, to do anything for your interest? Footnote: To ask for payment.",
+      "suggested_fix": "Maak de betekenis van aandringen op betaling expliciet, bijvoorbeeld: “als u hem steeds om betaling moest vragen of hem moest aansporen om iets in uw belang te doen?”",
+      "translation_quote": "als u hem steeds moest aanmanen of aansporen om iets in uw belang te doen?"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:51+00:00",
   "id": "d38b43d4a803c11673b2bc68430aca71",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f91529a1a8aad01c503d5a291e2c623604607aa597576aca838728de3db5c963.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.131981,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c484290bdffe3e11fafeded4a436bbd01559b8db71c7203ee8e5292badc6db11",
   "translation_model_actual": "gpt-6-luna"

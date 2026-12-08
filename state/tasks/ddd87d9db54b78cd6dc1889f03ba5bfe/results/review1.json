@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0457d4d3-75f7-427a-8ef4-1f0eb22f2eef",
+    "response_id": "chatcmpl-EsYmrbhAEWn6TQrA3MGtFakW3Z1wr",
+    "usage": {
+      "completion_tokens": 539,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 431,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2810
+    }
+  },
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 2, line 3",
+        "severity": "minor",
+        "source_quote": "And by His love’s constraining power,",
+        "suggested_fix": "Και με τη δύναμη της αγάπης Του που με παρακινεί,",
+        "translation_quote": "Και με την εξουσιαστική δύναμη της αγάπης Του"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

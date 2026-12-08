@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph\",\"severity\":\"major\",\"source_quote\":\"“The only answer is a fresh, soul-stirring life-changing revival.”\",\"suggested_fix\":\"“इसका एकमात्र उत्तर है नई, आत्मा को झकझोरने वाली और जीवन बदल देने वाली आत्मिक जागृति।”\",\"translation_quote\":\"“इसका एकमात्र उत्तर है नया, आत्मा को झकझोरने वाला और जीवन बदल देने वाला पुनरुत्थान।”\"},{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“the descendants of Menno”\",\"suggested_fix\":\"“मेननो के वंशजों”\",\"translation_quote\":\"“मेनno के वंशजों”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 936,
+    "content_evidence_truncated": false,
+    "content_sha256": "f98fe2faf931a91585bb2af45a0e9f36cfb1329b88279bd890329105bec1e8c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3462
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

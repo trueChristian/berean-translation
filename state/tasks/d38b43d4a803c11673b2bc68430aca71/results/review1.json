@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "05d60967-e878-424d-aeef-2694b5813e16",
+    "response_id": "chatcmpl-EsYG1EIW6azWPoZ2AVwiO8KgHPOYW",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16984
+    }
+  },
+  "received_at": "2026-12-08T08:41:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, heading 13, final sentence of the paragraph",
+        "severity": "minor",
+        "source_quote": "he would rejoice to have his name cast out as evil for the cause of religion.",
+        "suggested_fix": "Vervang “wanneer zijn naam omwille van de godsdienst als kwaad werd verworpen” door “wanneer er omwille van de godsdienst kwaad van hem werd gesproken”.",
+        "translation_quote": "zou hij zich verheugen wanneer zijn naam omwille van de godsdienst als kwaad werd verworpen."
+      },
+      {
+        "location": "Article, point 6, first paragraph; footnote 4",
+        "severity": "minor",
+        "source_quote": "if you had to dun or drive him all the time, to do anything for your interest? Footnote: To ask for payment.",
+        "suggested_fix": "Maak de betekenis van aandringen op betaling expliciet, bijvoorbeeld: “als u hem steeds om betaling moest vragen of hem moest aansporen om iets in uw belang te doen?”",
+        "translation_quote": "als u hem steeds moest aanmanen of aansporen om iets in uw belang te doen?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

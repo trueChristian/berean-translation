@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Dean, opening paragraph",
+      "severity": "major",
+      "source_quote": "“I was seeking discharge from the U.S. Army as a conscientious objector.”",
+      "suggested_fix": "“dat ik als gewetensbezwaarde mijn ontslag uit het Amerikaanse leger aanvroeg”",
+      "translation_quote": "“dat ik als gewetensbezwaarde ontslag wilde nemen uit het Amerikaanse leger”"
+    },
+    {
+      "location": "Tania, paragraph beginning “Het laatste stuk van de weg”",
+      "severity": "major",
+      "source_quote": "“We each had to stand trial, individually.”",
+      "suggested_fix": "“We moesten alle vier afzonderlijk terechtstaan.”",
+      "translation_quote": "“We moesten allebei afzonderlijk terechtstaan.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

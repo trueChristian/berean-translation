@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "38f7b802-b6d4-4df8-9e1f-89fc92ddb769",
+    "response_id": "chatcmpl-EsYmnsF3nsdUCSk7kisJ70Rxx3dNU",
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8685,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7582,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9496
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt „Bedeutung …“, erster Absatz",
+        "severity": "major",
+        "source_quote": "“Letting them help around the house will give them a sense of worth.”",
+        "suggested_fix": "„Wenn sie im Haushalt mithelfen dürfen, gibt ihnen das ein Gefühl ihres eigenen Wertes.“",
+        "translation_quote": "„Wenn sie im Haushalt mithelfen dürfen, gibt ihnen das ein Gefühl, gebraucht zu werden.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "179dc450-0955-40b1-a10c-4c9324c91ee7",
+    "response_id": "chatcmpl-EsYoc8eYRREjoOmtB2xhit4bam2c5",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 416,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7354,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9083
+    }
+  },
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parábola, terceiro parágrafo, frase final",
+        "severity": "major",
+        "source_quote": "I was, for the moment, forgotten. I was content.",
+        "suggested_fix": "Por um instante, fui esquecida. Eu estava contente.",
+        "translation_quote": "Por um instante, esqueci-me de mim. Eu estava contente."
+      },
+      {
+        "location": "Segurança, parágrafo sobre as luvas",
+        "severity": "minor",
+        "source_quote": "I asked him, “Do you want mine?” He didn’t really say that he wanted mine, but I just gave them to him.",
+        "suggested_fix": "Perguntei-lhe: “Quer as minhas?” Ele não chegou a dizer que as queria, mas eu simplesmente as dei a ele.",
+        "translation_quote": "Perguntei-lhe: “Quer as minhas?” Ela não chegou a dizer que queria as minhas, mas eu simplesmente as dei para ela."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

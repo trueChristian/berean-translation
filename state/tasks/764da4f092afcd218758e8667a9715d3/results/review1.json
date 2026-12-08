@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a8ba5a8-66bd-4d71-9a86-3c2e424ef4b7",
+    "response_id": "chatcmpl-EsYFlfZulp1V6ACmFheWh06J0DUPK",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3559
+    }
+  },
+  "received_at": "2026-12-08T08:41:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "image alt text",
+        "severity": "minor",
+        "source_quote": "people tied to stakes amid flames and smoke",
+        "suggested_fix": "איור היסטורי של אנשים הקשורים ליתדות בין להבות ועשן.",
+        "translation_quote": "אנשים הקשורים לעמודים בתוך להבות ועשן"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

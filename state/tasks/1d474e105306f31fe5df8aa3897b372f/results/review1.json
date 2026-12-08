@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94de58e2-3ffd-4c29-8466-e20476088424",
+    "response_id": "chatcmpl-EsYFkXNY7ByNoloy69JaA8SxiNHik",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 428,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1045,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2725
+    }
+  },
+  "received_at": "2026-12-08T08:41:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "कविता, दूसरा पद, पंक्ति 2",
+        "severity": "minor",
+        "source_quote": "At once He’d answer my request,",
+        "suggested_fix": "वह तुरंत मेरी विनती का उत्तर देंगे,",
+        "translation_quote": "वह तुरंत मेरी विनती सुनेंगे,"
+      },
+      {
+        "location": "कविता, दूसरा पद, पंक्ति 3",
+        "severity": "minor",
+        "source_quote": "And by His love’s constraining power,",
+        "suggested_fix": "और अपने प्रेम की प्रेरक शक्ति से",
+        "translation_quote": "और अपने प्रेम की प्रबल शक्ति से"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

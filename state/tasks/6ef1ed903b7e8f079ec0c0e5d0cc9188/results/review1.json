@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c6074c4f-e185-4d27-ac66-29f4127818f3",
+    "response_id": "chatcmpl-EsYFbBoNfDS4FOp8a75JttGhJiuob",
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3462
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "major",
+        "source_quote": "“The only answer is a fresh, soul-stirring life-changing revival.”",
+        "suggested_fix": "“इसका एकमात्र उत्तर है नई, आत्मा को झकझोरने वाली और जीवन बदल देने वाली आत्मिक जागृति।”",
+        "translation_quote": "“इसका एकमात्र उत्तर है नया, आत्मा को झकझोरने वाला और जीवन बदल देने वाला पुनरुत्थान।”"
+      },
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "“the descendants of Menno”",
+        "suggested_fix": "“मेननो के वंशजों”",
+        "translation_quote": "“मेनno के वंशजों”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

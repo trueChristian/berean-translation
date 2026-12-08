@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ae735cf-dbeb-4638-b582-620aeffd018f",
+    "response_id": "chatcmpl-EsYkcKYpvyL2GnFaoEhleSsy36noj",
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3527
+    }
+  },
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“a very obvious apostate drift in theology and Biblical application”",
+        "suggested_fix": "«явное отступническое уклонение в богословии и библейском применении веры»",
+        "translation_quote": "«явно представляет собой отступление в богословии и библейском применении веры»"
+      },
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "“The State of Anabaptism in 2003”",
+        "suggested_fix": "«Состояние анабаптизма в 2003 году»",
+        "translation_quote": "«Анабаптизм в 2003 году»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

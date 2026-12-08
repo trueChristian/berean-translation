@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ricordate, Dio vuole…”\",\"severity\":\"minor\",\"source_quote\":\"God wants us to adorn ourselves with things that will bring glory to Him\",\"suggested_fix\":\"Ricordate, Dio vuole che ci adorniamo di cose che Gli rendano gloria\",\"translation_quote\":\"Dio vuole che ci adornamo di cose che Gli rendano gloria\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 404,
+    "content_evidence_truncated": false,
+    "content_sha256": "747ebdce45f33f34cdf9ae00cd785220ff8e1cf38068c4ab8802b5a27f9b0272",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10718,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9615,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11333
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

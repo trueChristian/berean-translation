@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"اقتباس إشعياء 61:10\",\"severity\":\"major\",\"source_quote\":\"as a bridegroom decketh himself with ornaments\",\"suggested_fix\":\"استبدل «يتزين بعمامة» بـ«يتزين بالحليّ» في العبارة: «مثل عريس يتزين بالحليّ»؛ فالنص لا يذكر عمامة.\",\"translation_quote\":\"مثل عريس يتزين بعمامة\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "cd90d3277d90ed38549d6e692bdc7d9069edbe23209c00fc39a2d5d724f32b31",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11321
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

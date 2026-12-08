@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph on Rick Leibee’s teachings, final sentence\",\"severity\":\"major\",\"source_quote\":\"“the battle of Iwo Jima was won one inch at a time”\",\"suggested_fix\":\"Replace “vita vya Iwo Jima vilishindwa inchi moja baada ya nyingine” with “vita vya Iwo Jima vilishindwa kwa kusonga mbele inchi moja baada ya nyingine” to convey that the battle was won incrementally.\",\"translation_quote\":\"“vita vya Iwo Jima vilishindwa inchi moja baada ya nyingine”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 542,
+    "content_evidence_truncated": false,
+    "content_sha256": "e546d6bfa5918575539e72bda7031ed47522d332c3f93e0ba04d53bf532255d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6320,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5217,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6977
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "“through mud and mire, for a whole league (3-1/2 miles)”",
+      "suggested_fix": "Replace “een hele mijl (3,5 mijl)” with “een hele league (3,5 mijl)” to preserve the source’s stated unit and its parenthetical distance.",
+      "translation_quote": "“door modder en slijk lopen, een hele mijl (3,5 mijl)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

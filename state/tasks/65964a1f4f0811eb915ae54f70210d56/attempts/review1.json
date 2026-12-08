@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph; Revelation 22:14 quotation\",\"severity\":\"major\",\"source_quote\":\"“Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.”\",\"suggested_fix\":\"Replace the quotation with a Kiswahili translation conveying that those who do God’s commandments have the right to the tree of life and may enter the city through its gates.\",\"translation_quote\":\"“Heri wazifuao nguo zao, wawe na haki kuuendea huo mti wa uzima, na kuingia mjini kwa milango yake.”\"},{\"location\":\"Title metadata\",\"severity\":\"minor\",\"source_quote\":\"Optional Illusions\",\"suggested_fix\":\"Use a Kiswahili title conveying “optional illusions” rather than “illusions of choice/volition”; for example, “Udanganyifu wa Hiari” should be revised to avoid that different meaning.\",\"translation_quote\":\"Udanganyifu wa Hiari\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 975,
+    "content_evidence_truncated": false,
+    "content_sha256": "4e6030e31902e20a6f9abafa8c14fbf561c850fb32f27fc97eaa33956cf08f4b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10283
+      },
+      "total_tokens": 11173
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

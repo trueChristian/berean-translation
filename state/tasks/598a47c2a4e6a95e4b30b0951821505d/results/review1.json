@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bbc345bf-e259-469c-a926-17e14c3bba7f",
+    "response_id": "chatcmpl-EsYk35cqZN4HjASnwA7qzQkjkYAC0",
+    "usage": {
+      "completion_tokens": 251,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5233,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4130,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5484
+    }
+  },
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf terakhir, kutipan 2 Kor. 7:1",
+        "severity": "major",
+        "source_quote": "“Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God”",
+        "suggested_fix": "Terjemahkan kutipan sesuai makna teks sumber, termasuk sapaan “saudara-saudaraku yang kekasih” dan hubungan “karena itu/karenanya” dari “therefore”; misalnya: “Karena kita memiliki janji-janji ini, Saudara-saudaraku yang kekasih, marilah kita menyucikan diri dari segala pencemaran jasmani dan rohani, sambil menyempurnakan kekudusan dalam takut akan Allah.”",
+        "translation_quote": "“Saudara-saudaraku yang kekasih, karena kita sekarang memiliki janji-janji itu, marilah kita menyucikan diri kita dari segala pencemaran jasmani dan rohani, dan dengan demikian menyempurnakan kekudusan kita dalam takut akan Allah”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

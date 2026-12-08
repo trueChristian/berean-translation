@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 6\",\"severity\":\"minor\",\"source_quote\":\"“No lack there because the advertisements continually remind us of what we need.”\",\"suggested_fix\":\"„An Dingen, die wir angeblich brauchen, mangelt es nicht, denn die Werbung erinnert uns ständig daran, was wir brauchen.“\",\"translation_quote\":\"„An Mangel herrscht da kein Bedarf, denn die Werbung erinnert uns ständig daran, was wir brauchen.“\"},{\"location\":\"HTML, Absatz 8\",\"severity\":\"minor\",\"source_quote\":\"“I would be bored stiff if unfolding technology was my life.”\",\"suggested_fix\":\"„Wenn die sich ständig weiterentwickelnde Technologie mein Leben wäre, wäre mir todlangweilig.“\",\"translation_quote\":\"„Wenn die sich ständig weiterentwickelnde Technologie mein Leben wäre, wäre ich todlangweilig.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 866,
+    "content_evidence_truncated": false,
+    "content_sha256": "94c97f21a598f5e77c22f79f605a1de8e7f38b730890719bbf6423f3643556d2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5622
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

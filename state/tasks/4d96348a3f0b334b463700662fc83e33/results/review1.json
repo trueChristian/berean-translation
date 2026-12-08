@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8010dae-4186-491a-b64c-ab2e66450db5",
+    "response_id": "chatcmpl-EsYG3GI3KqK4CQ7H15gjmDXfi15t9",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5012,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3909,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5861
+    }
+  },
+  "received_at": "2026-12-08T08:41:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Вот проверка”",
+        "severity": "minor",
+        "source_quote": "“some ‘legitimate’ technology”",
+        "suggested_fix": "Заменить «некоторых „полезных“ технологий» на «некоторых „допустимых“ технологий», чтобы сохранить оттенок легитимности, а не полезности.",
+        "translation_quote": "«отказался от некоторых „полезных“ технологий»"
+      },
+      {
+        "location": "Paragraph beginning “И так далее. В конце концов люди постарше”",
+        "severity": "minor",
+        "source_quote": "“(Good stewardship!)”",
+        "suggested_fix": "Заменить «(Вот она, ответственная забота о Божьих дарах!)» на «(Вот она, хорошая распорядительность!)», не добавляя упоминание Божьих даров, отсутствующее в источнике.",
+        "translation_quote": "«(Вот она, ответственная забота о Божьих дарах!)»"
+      },
+      {
+        "location": "Paragraph beginning “Вот ещё несколько вопросов для размышления”",
+        "severity": "minor",
+        "source_quote": "“What informed Jesus when He was here, suffering or technology?”",
+        "suggested_fix": "Заменить «Что определяло жизнь Иисуса здесь, на земле» на «Что направляло Иисуса, когда Он был здесь: страдания или технологии?», чтобы точнее передать вопрос об источнике Его руководства.",
+        "translation_quote": "«Что определяло жизнь Иисуса здесь, на земле: страдания или технологии?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

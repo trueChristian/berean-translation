@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a7152dc-af40-472a-81af-7f69b0bd7162",
+    "response_id": "chatcmpl-EsYFmeIW1kMQxdjrWGwNo5TwxiFW1",
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5484
+    }
+  },
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة تحت العنوان «الذي مات عليه أمير المجد...»",
+        "severity": "major",
+        "source_quote": "“sorrow that He had lost that intimate fellowship with man”",
+        "suggested_fix": "«وحزنٌ لأنه [المسيح] فقد تلك الشركة الحميمة مع الإنسان»",
+        "translation_quote": "«وحزنٌ لأنه فقد تلك الشركة الحميمة مع الإنسان»"
+      },
+      {
+        "location": "الفقرة تحت العنوان «تطلب نفسي وحياتي وكلّي!»",
+        "severity": "major",
+        "source_quote": "“It constrains me to despise my own life.”",
+        "suggested_fix": "«وتلزمني أن أحتقر حياتي نفسها.»",
+        "translation_quote": "«وتلزمني أن أزهد في حياتي نفسها.»"
+      },
+      {
+        "location": "الفقرة تحت العنوان «حين أتأمل الصليب العجيب...»",
+        "severity": "minor",
+        "source_quote": "“On this cross the Lord Jesus suffered Himself to be nailed.”",
+        "suggested_fix": "«على هذا الصليب سمح الرب يسوع بأن يُسمَّر.»",
+        "translation_quote": "«على هذا الصليب عانى الرب يسوع حين سُمِّر عليه.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

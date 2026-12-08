@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"图片替代文本（alt）\",\"severity\":\"minor\",\"source_quote\":\"Watchman Nee seated beside a table.\",\"suggested_fix\":\"将“守望·倪”改为通行中文名“倪柝声”。\",\"translation_quote\":\"守望·倪坐在桌旁。\"},{\"location\":\"论述诗篇43:3的引文\",\"severity\":\"minor\",\"source_quote\":\"“O send out thy light and thy truth: let them lead me.”\",\"suggested_fix\":\"将“你的亮光和真实”改为“你的亮光和真理”。\",\"translation_quote\":\"“求你发出你的亮光和真实，好引导我。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 608,
+    "content_evidence_truncated": false,
+    "content_sha256": "db2b41bf1323dafec299663a070dc0aae7a3d421b8a43d1dbe1ee9554f803616",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5867
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

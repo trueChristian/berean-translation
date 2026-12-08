@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Parábola, terceiro parágrafo, frase final",
+      "severity": "major",
+      "source_quote": "I was, for the moment, forgotten. I was content.",
+      "suggested_fix": "Por um instante, fui esquecida. Eu estava contente.",
+      "translation_quote": "Por um instante, esqueci-me de mim. Eu estava contente."
+    },
+    {
+      "location": "Segurança, parágrafo sobre as luvas",
+      "severity": "minor",
+      "source_quote": "I asked him, “Do you want mine?” He didn’t really say that he wanted mine, but I just gave them to him.",
+      "suggested_fix": "Perguntei-lhe: “Quer as minhas?” Ele não chegou a dizer que as queria, mas eu simplesmente as dei a ele.",
+      "translation_quote": "Perguntei-lhe: “Quer as minhas?” Ela não chegou a dizer que queria as minhas, mas eu simplesmente as dei para ela."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

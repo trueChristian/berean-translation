@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第10点，第1段\",\"severity\":\"minor\",\"source_quote\":\"Why you cannot make them even give up a quid of tobacco!\",\"suggested_fix\":\"你甚至连一团嚼烟都劝不动他们戒掉！\",\"translation_quote\":\"你甚至连一口烟草都劝不动他们戒掉！\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 335,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a020ec9c3f7faf0ce3c1df8acc679843d85994fcca9cb37e17fcb96413de7fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16403
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

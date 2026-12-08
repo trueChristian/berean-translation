@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"Seed sown in a prepared ground requires only the action of the elements to produce fruit in season.\",\"suggested_fix\":\"Replace ״פעולת היסודות״ with ״פעולת איתני הטבע״ to convey the natural elements that help the seed grow.\",\"translation_quote\":\"זרע שנזרע באדמה מוכנה זקוק רק לפעולת היסודות כדי להניב פרי בעונתו.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 522,
+    "content_evidence_truncated": false,
+    "content_sha256": "b06f8ce91b48c92c23829392a4af0d0eb80169a9e8340e08e5af401e19b2009f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5238,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4135,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6081
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

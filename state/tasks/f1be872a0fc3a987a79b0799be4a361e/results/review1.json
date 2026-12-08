@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4993ec86-c03d-4eac-9f54-5a93b0d08b30",
+    "response_id": "chatcmpl-EsYGXBAS2txQqXwJXVz87ms7r52ik",
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1984,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 881,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2753
+    }
+  },
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 번째 연, 마지막 행",
+        "severity": "minor",
+        "source_quote": "Reflects the moon like silver blurred.",
+        "suggested_fix": "흐릿한 은빛으로 달을 비춰 내네.",
+        "translation_quote": "흐릿한 은빛처럼 달을 비추네."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

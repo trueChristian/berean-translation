@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "প্রবন্ধের শেষাংশ, যাকোব ১:২১-২২ উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "“the engrafted word, which is able to save your souls”",
+      "suggested_fix": "“রোপিত বাক্য গ্রহণ করো, যা তোমাদের আত্মাকে পরিত্রাণ দিতে পারে”",
+      "translation_quote": "“রোপিত বাক্য গ্রহণ করো, যা তোমাদের প্রাণ রক্ষা করতে পারে”"
+    },
+    {
+      "location": "শিরোনাম",
+      "severity": "minor",
+      "source_quote": "Optional Illusions",
+      "suggested_fix": "বাংলায় এমন শিরোনাম ব্যবহার করুন যা ‘optical illusions’-এর সঙ্গে মূলের শব্দখেলার ভাবটি যতটা সম্ভব ধরে রাখে।",
+      "translation_quote": "ঐচ্ছিক বিভ্রম"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

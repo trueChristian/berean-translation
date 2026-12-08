@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "763f1bb3-f638-4705-b07d-9b44df9d5f74",
+    "response_id": "chatcmpl-EsYGUgTd4vU3krZjb13ZWiSywuLLv",
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10422
+    }
+  },
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “That reminds me of when we were courting”",
+        "severity": "major",
+        "source_quote": "“That reminds me of when we were courting.”",
+        "suggested_fix": "“इससे मुझे उस समय की याद आती है जब हमारा प्रेम-प्रसंग चल रहा था।”",
+        "translation_quote": "“इससे मुझे उस समय की याद आती है जब हमारी सगाई हुई थी।”"
+      },
+      {
+        "location": "Parable, second paragraph",
+        "severity": "major",
+        "source_quote": "“Feverish spots burned on his cheeks”",
+        "suggested_fix": "“उसके गालों पर बुखार की तपिश से लाल धब्बे उभर आए थे”",
+        "translation_quote": "“उसके गालों पर थकावट की लालिमा थी”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

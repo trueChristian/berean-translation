@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“He confessed that once he arose too soon”",
+      "suggested_fix": "Replace “berättade” with “erkände” to preserve the sense of confession: “Han erkände att han en gång reste sig för tidigt”.",
+      "translation_quote": "“Han berättade att han en gång reste sig för tidigt”"
+    },
+    {
+      "location": "Article, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“the burden lifted and the blessing came down”",
+      "suggested_fix": "Restore the image of the blessing coming down: “bördan lättade och välsignelsen kom ner”.",
+      "translation_quote": "“bördan lättade och välsignelsen kom”"
+    },
+    {
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“The habit of breaking off our prayers”",
+      "suggested_fix": "Correct the grammatical form to “Vanan att avbryta våra böner”.",
+      "translation_quote": "“Vanans att avbryta våra böner”"
+    },
+    {
+      "location": "Article, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“every great praying saint”",
+      "suggested_fix": "Use the conventional Swedish religious term “helgon”: “varje stort bedjande helgon”.",
+      "translation_quote": "“varje stor bedjande helig person”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

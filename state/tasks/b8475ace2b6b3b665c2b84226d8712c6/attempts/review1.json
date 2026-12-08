@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রবন্ধের শেষাংশ, যাকোব ১:২১-২২ উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“the engrafted word, which is able to save your souls”\",\"suggested_fix\":\"“রোপিত বাক্য গ্রহণ করো, যা তোমাদের আত্মাকে পরিত্রাণ দিতে পারে”\",\"translation_quote\":\"“রোপিত বাক্য গ্রহণ করো, যা তোমাদের প্রাণ রক্ষা করতে পারে”\"},{\"location\":\"শিরোনাম\",\"severity\":\"minor\",\"source_quote\":\"Optional Illusions\",\"suggested_fix\":\"বাংলায় এমন শিরোনাম ব্যবহার করুন যা ‘optical illusions’-এর সঙ্গে মূলের শব্দখেলার ভাবটি যতটা সম্ভব ধরে রাখে।\",\"translation_quote\":\"ঐচ্ছিক বিভ্রম\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1066,
+    "content_evidence_truncated": false,
+    "content_sha256": "6f1a7fb0abddee12aa73160d0286e53a36cf007d3d5ca876e9b33fa59c9425ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 922,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10816,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9713,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a8b5c13-5edc-45e5-a4e6-34329656c4b6",
+    "response_id": "chatcmpl-EsYFfLtWKXZ0yMnqK6IAuc0oRRnNm",
+    "usage": {
+      "completion_tokens": 980,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16003
+    }
+  },
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Параграф, начинающийся «Когда Даррен позвонил снова, в 5:00 вечера»",
+        "severity": "major",
+        "source_quote": "«It appears that when Paul fell asleep the vehicle hit the end of the guardrail and flipped end over end.»",
+        "suggested_fix": "Заменить «Похоже, Пол заснул за рулём, машина ударилась о конец ограждения и перевернулась через крышу» на «Похоже, когда Пол заснул, машина ударилась о конец ограждения и перевернулась через крышу»; источник не говорит, что Пол был за рулём.",
+        "translation_quote": "«Похоже, Пол заснул за рулём, машина ударилась о конец ограждения и перевернулась через крышу»"
+      },
+      {
+        "location": "Параграф, начинающийся «Рано утром в субботу»",
+        "severity": "major",
+        "source_quote": "«...and we sent a hotline and prayed earnestly...»",
+        "suggested_fix": "Убрать конкретизацию «отправила срочную телеграмму»; например, перевести буквально как «и мы связались с горячей линией» либо иначе передать неясное выражение источника, не добавляя телеграмму.",
+        "translation_quote": "«...а сама отправила срочную телеграмму и горячо молилась...»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

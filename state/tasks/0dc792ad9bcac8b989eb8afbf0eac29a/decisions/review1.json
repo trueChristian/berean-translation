@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “John tells us that perfect love...”",
+      "severity": "major",
+      "source_quote": "“fear hath torment.”",
+      "suggested_fix": "Replace “hofu ina adhabu” with “hofu huleta mateso” to preserve the meaning that fear causes torment.",
+      "translation_quote": "“hofu ina adhabu.”"
+    },
+    {
+      "location": "Paragraph beginning “We will park here a little bit.”",
+      "severity": "major",
+      "source_quote": "“God never convicts of sin with an ‘If you did wrong,’ or ‘Maybe,’ or ‘What if,’ or ‘Perhaps.’”",
+      "suggested_fix": "Replace “Mungu kamwe hamshawishi mtu kuhusu dhambi” with wording such as “Mungu kamwe hamfanyi mtu atambue hatia ya dhambi kwa kusema...”",
+      "translation_quote": "“Mungu kamwe hamshawishi mtu kuhusu dhambi kwa kusema...”"
+    },
+    {
+      "location": "Paragraph beginning “In the western states, they still have cattle drives.”",
+      "severity": "major",
+      "source_quote": "“All who work with animals know, you drive cattle, and you lead sheep.”",
+      "suggested_fix": "Correct the reversed action: “Wote wanaofanya kazi na wanyama wanajua kwamba watu huwaongoza ng’ombe kwa kuwasukuma, na kondoo huwaongoza kwa kuwafuata.”",
+      "translation_quote": "“Wote wanaofanya kazi na wanyama wanajua kwamba ng’ombe huwasukuma, na kondoo huwaongoza.”"
+    },
+    {
+      "location": "Paragraph beginning “Our adversary recognizes the power of fear.”",
+      "severity": "major",
+      "source_quote": "“Preachers and cult-leaders can bring people almost spell-bound under their ‘authority’...”",
+      "suggested_fix": "Replace “kwa uchawi” with a figurative rendering such as “kana kwamba wamepigwa bumbuazi,” avoiding the added claim of witchcraft.",
+      "translation_quote": "“...wanaweza kuwafunga watu karibu kabisa kwa uchawi chini ya ‘mamlaka’ yao...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

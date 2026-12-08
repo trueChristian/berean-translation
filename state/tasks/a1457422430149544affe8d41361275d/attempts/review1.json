@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“We’ve come a long way, baby!”\",\"suggested_fix\":\"„We zijn een heel eind gekomen, zeg!”\",\"translation_quote\":\"„We hebben een lange weg afgelegd, zeg!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 296,
+    "content_evidence_truncated": false,
+    "content_sha256": "8399983bd490cbe4f1b9cdb8f9ffae5c891cc7033a97edda3a072d3f2c00c326",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1565,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3238
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

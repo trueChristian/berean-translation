@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30b053eb-8833-4abb-a80b-a7e3c936b679",
+    "response_id": "chatcmpl-EsYGKz9JtKLSIHeNlJDNwLaQdJe9k",
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2864
+    }
+  },
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fifth poem stanza, second line",
+        "severity": "minor",
+        "source_quote": "“Wilt Thou pursue Thy worm to death?”",
+        "suggested_fix": "«Неужто Ты червя Своего до смерти гонишь?»",
+        "translation_quote": "«Неужто Ты червя Своего до смерти гнать?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

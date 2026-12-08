@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „Ich habe manche sagen hören …“",
+      "severity": "major",
+      "source_quote": "“They try to diminish it, and say that all of life is a chance. People will say that farming is a chance, or starting a business is a chance, or marriage is a chance.”",
+      "suggested_fix": "Die Stellen mit „a chance“ als „ein Risiko“ oder „ungewiss“ wiedergeben, z. B.: „Sie versuchen, es herunterzuspielen, und sagen, im Leben gehe es überall um Risiken. Die Leute sagen, Landwirtschaft sei riskant, oder ein Unternehmen zu gründen sei riskant, oder die Ehe sei mit Risiken verbunden.“",
+      "translation_quote": "„Sie versuchen, es herunterzuspielen, und sagen, alles im Leben sei ein Glücksspiel. Die Leute sagen, Landwirtschaft sei ein Glücksspiel, oder ein Unternehmen zu gründen sei ein Glücksspiel, oder die Ehe sei ein Glücksspiel.“"
+    },
+    {
+      "location": "Absatz beginnend „Ich habe manche sagen hören …“",
+      "severity": "minor",
+      "source_quote": "“There is a certain amount of risk about getting out of bed in the morning, of driving to church.”",
+      "suggested_fix": "Zur Klarheit etwa: „Es besteht ein gewisses Risiko darin, morgens aufzustehen oder zur Kirche zu fahren.“",
+      "translation_quote": "„Es besteht ein gewisses Risiko darin, morgens aufzustehen und zur Kirche zu fahren.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

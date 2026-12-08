@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7, the narrator’s first gambling experience\",\"severity\":\"major\",\"source_quote\":\"“They were playing with pennies”\",\"suggested_fix\":\"“वे पेनी के सिक्कों का दाँव लगाकर खेल रहे थे”\",\"translation_quote\":\"“वे पैसों के लिए नहीं, केवल पेनी के दाँव पर खेल रहे थे”\"},{\"location\":\"Paragraph 3, quoted article’s gambling-spending total\",\"severity\":\"major\",\"source_quote\":\"“well of three quarters of a trillion dollars”\",\"suggested_fix\":\"“सात खरब पचास अरब डॉलर से भी अधिक”\",\"translation_quote\":\"“तीन-चौथाई खरब डॉलर से भी अधिक रकम”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 886,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b91ce619e46bb5f1b2d8e098a4162ebe255ae30592587cf69c5a29d05eb4b36",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 957,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8847,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7744,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

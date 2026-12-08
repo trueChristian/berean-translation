@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Kutipan 2 Timotius 2:4",
+      "severity": "major",
+      "source_quote": "“that he may please him who hath chosen him to be a soldier”",
+      "suggested_fix": "Ganti bagian akhir ayat 4 menjadi “supaya ia berkenan kepada Dia yang telah memilihnya menjadi prajurit.”",
+      "translation_quote": "“supaya dengan demikian ia berkenan kepada komandannya”"
+    },
+    {
+      "location": "Kutipan 1 Timotius 4:12-13",
+      "severity": "major",
+      "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
+      "suggested_fix": "Cantumkan seluruh unsur yang disebutkan dalam sumber, termasuk “dalam roh”; misalnya, “dalam perkataan, tingkah laku, kasih, roh, iman, dan kesucian.”",
+      "translation_quote": "“dalam perkataanmu, dalam tingkah lakumu, dalam kasihmu, dalam kesetiaanmu dan dalam kesucianmu”"
+    },
+    {
+      "location": "Kutipan Yesaya 61:10",
+      "severity": "minor",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Ganti “perhiasan kepala” dengan “perhiasan” agar tidak menambahkan rincian yang tidak ada dalam sumber.",
+      "translation_quote": "“seperti pengantin laki-laki yang mengenakan perhiasan kepala”"
+    },
+    {
+      "location": "Kutipan Wahyu 21:2-3",
+      "severity": "major",
+      "source_quote": "“And I heard a great voice out of heaven saying”",
+      "suggested_fix": "Ganti “dari takhta itu” menjadi “dari surga” agar lokasi suara sesuai dengan sumber.",
+      "translation_quote": "“Lalu aku mendengar suara yang nyaring dari takhta itu berkata”"
+    },
+    {
+      "location": "Paragraf tentang pita dan pakaian",
+      "severity": "minor",
+      "source_quote": "“ribbons, bows, frills, laces, expensive and attractive clothing”",
+      "suggested_fix": "Hindari pengulangan “renda” dan terjemahkan “frills” secara terpisah, misalnya “pita, simpul hias, rumbai, renda, pakaian mahal dan menarik.”",
+      "translation_quote": "“pita, simpul hias, renda-renda, renda, pakaian mahal dan menarik”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

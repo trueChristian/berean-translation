@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d850264a-5c28-4605-9ccc-7c2a46896451",
+    "response_id": "chatcmpl-EsYeGwlJPWR1480GDNJI2SnOZ2ONY",
+    "usage": {
+      "completion_tokens": 1066,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 868,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17067,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 17064
+      },
+      "total_tokens": 18133
+    }
+  },
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 5, paragraph 1; footnote 3",
+        "severity": "major",
+        "source_quote": "“free churches” ... “the idea of rented pews, versus a chapel where first-come-first-served seating is used.”",
+        "suggested_fix": "Use wording that conveys churches with unreserved, first-come-first-served seating rather than churches that charge no fees; for example, replace “makanisa yasiyotoza ada” with “makanisa yasiyo na viti vilivyotengwa kwa kukodi.”",
+        "translation_quote": "“makanisa yasiyotoza ada” ... “viti vya kanisa vinavyokodishwa, tofauti na kanisa ambamo watu huketi kwa kufuata utaratibu wa kuwasili kwanza.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 10502
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1277,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 753,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10856,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9753,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12133
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Kutipan 2 Timotius 2:4",
+      "severity": "major",
+      "source_quote": "“that he may please him who hath chosen him to be a soldier”",
+      "suggested_fix": "Ganti bagian akhir ayat 4 menjadi “supaya ia berkenan kepada Dia yang telah memilihnya menjadi prajurit.”",
+      "translation_quote": "“supaya dengan demikian ia berkenan kepada komandannya”"
+    },
+    {
+      "location": "Kutipan 1 Timotius 4:12-13",
+      "severity": "major",
+      "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
+      "suggested_fix": "Cantumkan seluruh unsur yang disebutkan dalam sumber, termasuk “dalam roh”; misalnya, “dalam perkataan, tingkah laku, kasih, roh, iman, dan kesucian.”",
+      "translation_quote": "“dalam perkataanmu, dalam tingkah lakumu, dalam kasihmu, dalam kesetiaanmu dan dalam kesucianmu”"
+    },
+    {
+      "location": "Kutipan Yesaya 61:10",
+      "severity": "minor",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Ganti “perhiasan kepala” dengan “perhiasan” agar tidak menambahkan rincian yang tidak ada dalam sumber.",
+      "translation_quote": "“seperti pengantin laki-laki yang mengenakan perhiasan kepala”"
+    },
+    {
+      "location": "Kutipan Wahyu 21:2-3",
+      "severity": "major",
+      "source_quote": "“And I heard a great voice out of heaven saying”",
+      "suggested_fix": "Ganti “dari takhta itu” menjadi “dari surga” agar lokasi suara sesuai dengan sumber.",
+      "translation_quote": "“Lalu aku mendengar suara yang nyaring dari takhta itu berkata”"
+    },
+    {
+      "location": "Paragraf tentang pita dan pakaian",
+      "severity": "minor",
+      "source_quote": "“ribbons, bows, frills, laces, expensive and attractive clothing”",
+      "suggested_fix": "Hindari pengulangan “renda” dan terjemahkan “frills” secara terpisah, misalnya “pita, simpul hias, rumbai, renda, pakaian mahal dan menarik.”",
+      "translation_quote": "“pita, simpul hias, renda-renda, renda, pakaian mahal dan menarik”"
+    }
+  ],
   "id": "a4e83b84480c4d73da0b644bc49bf068",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ind",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/fbfe063cbd4b793ac936ce69bc07b6ce429062bf48418550a186962816dba089.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.090845,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
   "translation_model_actual": "gpt-6-luna"

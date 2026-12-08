@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Σε αυτή την ομάδα προσευχής…»",
+      "severity": "minor",
+      "source_quote": "Although I was very humiliated, I shared this with my prayer group.",
+      "suggested_fix": "Replace «Παρόλο που ένιωθα μεγάλη ταπείνωση» with «Παρόλο που ένιωθα μεγάλη ντροπή» to convey the sense of feeling deeply humiliated.",
+      "translation_quote": "Παρόλο που ένιωθα μεγάλη ταπείνωση, το μοιράστηκα με την ομάδα προσευχής μου."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

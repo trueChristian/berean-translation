@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First prose paragraph",
+      "severity": "major",
+      "source_quote": "“The Jewish kingdom had become overgrown with weeds, overbuilt with traditional superstructures.”",
+      "suggested_fix": "«Το βασίλειο των Ιουδαίων είχε πνιγεί από ζιζάνια και είχε φορτωθεί με παραδοσιακές υπερκατασκευές.»",
+      "translation_quote": "«Το βασίλειο του Ιούδα είχε πνιγεί από ζιζάνια και είχε φορτωθεί με παραδοσιακές υπερκατασκευές.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

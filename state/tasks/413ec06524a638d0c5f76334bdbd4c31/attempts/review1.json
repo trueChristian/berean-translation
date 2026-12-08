@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Mark 13:11 quotation\",\"severity\":\"minor\",\"source_quote\":\"“take no thought beforehand what ye shall speak, neither do ye premeditate”\",\"suggested_fix\":\"Add a phrase conveying “neither do ye premeditate” after the phrase about not worrying beforehand what to say, preserving the quotation’s two distinct clauses.\",\"translation_quote\":\"’’پہلے سے فکر نہ کرنا کہ ہم کیا کہیں گے، بلکہ جو کچھ اُس گھڑی تمہیں بتایا جائے وہی کہنا‘‘\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 586,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf28c7fccc05e37cf3286a9e6174d6a93f8119c1f73bbcd8d94a41b8f624d55a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1165,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13160,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12057,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14325
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

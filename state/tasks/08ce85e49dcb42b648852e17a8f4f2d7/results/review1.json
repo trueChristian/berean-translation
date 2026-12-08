@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "acb87188-45ca-4e77-a54a-4a91c61ee772",
+    "response_id": "chatcmpl-EsYFkrUkG7B04iFRtBaT3NbDKednX",
+    "usage": {
+      "completion_tokens": 103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5114
+    }
+  },
+  "received_at": "2026-12-08T08:41:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "H2, “Did e’er such love and sorrow meet...”",
+        "severity": "major",
+        "source_quote": "Did e’er such love and sorrow meet...",
+        "suggested_fix": "그토록 큰 사랑과 슬픔이 만난 적 있었던가...",
+        "translation_quote": "그토록 큰 사랑과 슬픔이 만난 적 있었던가..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 98
+  }
+}

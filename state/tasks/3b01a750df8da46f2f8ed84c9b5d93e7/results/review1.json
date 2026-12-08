@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc61a0d1-5ce4-4470-818b-9862c1de5c8f",
+    "response_id": "chatcmpl-EsYGDTvW1aEMIu1qymt1Rv9m7hOW3",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3524
+    }
+  },
+  "received_at": "2026-12-08T08:41:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری پیراگراف",
+        "severity": "major",
+        "source_quote": "“True Anabaptism has always been a movement of radical Christianity. Of late, it appears that many have exchanged radical Christianity for merely being radical.”",
+        "suggested_fix": "اس تقابل کو برقرار رکھنے کے لیے «بنیاد پرست مسیحیت» کی جگہ ایسا لفظ لائیں جو پُرعزم اور بنیادی نوعیت کی مسیحیت کا مفہوم دے، مثلاً: «حقیقی انابپٹسٹ تحریک ہمیشہ سے انقلابی مسیحیت کی تحریک رہی ہے۔ حالیہ عرصے میں ایسا لگتا ہے کہ بہت سے لوگوں نے انقلابی مسیحیت کی جگہ محض انقلابی ہونا اختیار کر لیا ہے۔»",
+        "translation_quote": "«حقیقی انابپٹسٹ تحریک ہمیشہ سے بنیاد پرست مسیحیت کی تحریک رہی ہے۔ حالیہ عرصے میں ایسا لگتا ہے کہ بہت سے لوگوں نے بنیاد پرست مسیحیت کی جگہ محض بنیاد پرستی اختیار کر لی ہے۔»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

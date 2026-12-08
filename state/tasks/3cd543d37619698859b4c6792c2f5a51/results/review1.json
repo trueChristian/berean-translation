@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00d4a198-8c96-4c09-aa7a-c040b165026e",
+    "response_id": "chatcmpl-EsYFy5SkIc1Z05E2IBisU9tFidpff",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12370,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11267,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13231
+    }
+  },
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Tania section, paragraph beginning “Amnesty International helped to relocate my father”",
+        "severity": "minor",
+        "source_quote": "“secured him a job as a machinist”",
+        "suggested_fix": "Replace “מכונאי” with “עובד מכונות” or “חרט” to convey a machinist’s occupation rather than a mechanic’s.",
+        "translation_quote": "“ודאג לו לעבודה כמכונאי”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

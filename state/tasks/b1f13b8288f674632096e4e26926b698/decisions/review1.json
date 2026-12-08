@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe Tania sur l’enfance de son père",
+      "severity": "major",
+      "source_quote": "he was determined that this legacy would not continue with him",
+      "suggested_fix": "il était déterminé à ce que cet héritage ne se perpétue pas à travers lui",
+      "translation_quote": "il était déterminé à ne pas perpétuer cet héritage"
+    },
+    {
+      "location": "Paragraphe sur la formation de base",
+      "severity": "minor",
+      "source_quote": "repelling down 60-feet-high towers in combat boots",
+      "suggested_fix": "descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat",
+      "translation_quote": "descendre en rappel des tours de 60 pieds de haut, en bottes de combat"
+    },
+    {
+      "location": "Paragraphe sur la citation bibliographique « He Came Preaching Peace »",
+      "severity": "minor",
+      "source_quote": "For the first time ever, we heard clear teaching on the “Two-Kingdom Theory.”",
+      "suggested_fix": "Pour la première fois, nous avons entendu un enseignement clair sur la « théorie des deux royaumes ».",
+      "translation_quote": "Pour la première fois, nous avons entendu un enseignement clair sur la « théorie des deux royaumes »."
+    },
+    {
+      "location": "Paragraphe sur l’entretien avec le psychiatre",
+      "severity": "major",
+      "source_quote": "The psychiatrist’s only purpose in this process was supposed to be assessing whether we were competent to stand trial.",
+      "suggested_fix": "Dans cette procédure, le psychiatre était uniquement censé évaluer si j’étais apte à comparaître en justice.",
+      "translation_quote": "Dans cette procédure, le psychiatre était uniquement censé évaluer si nous étions aptes à comparaître en justice."
+    },
+    {
+      "location": "Paragraphe sur l’entretien avec le psychiatre",
+      "severity": "minor",
+      "source_quote": "I’ve got you all figured out!",
+      "suggested_fix": "« Je vous ai complètement cerné ! »",
+      "translation_quote": "« J’ai tout compris à votre sujet ! »"
+    },
+    {
+      "location": "Paragraphe sur les démarches suivant les audiences",
+      "severity": "major",
+      "source_quote": "Standard military procedure mandated that we not be required to serve in any capacity that might violate our conviction",
+      "suggested_fix": "La procédure militaire habituelle exigeait que nous ne soyons pas tenus d’accomplir des tâches susceptibles de contrevenir à nos convictions",
+      "translation_quote": "La procédure militaire habituelle exigeait que nous ne soyons pas tenus d’accomplir des tâches susceptibles de contrevenir à nos convictions"
+    },
+    {
+      "location": "Paragraphe final avant la signature",
+      "severity": "minor",
+      "source_quote": "His loving-kindness never fails.",
+      "suggested_fix": "Sa bonté ne fait jamais défaut.",
+      "translation_quote": "Sa bonté affectueuse ne fait jamais défaut."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

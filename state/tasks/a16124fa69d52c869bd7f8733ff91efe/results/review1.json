@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6053c841-3c79-46a4-b948-5e17315eba44",
+    "response_id": "chatcmpl-EsYGaORXpi4UvHgQLUggCKsRNclqP",
+    "usage": {
+      "completion_tokens": 463,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 370,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2281
+    }
+  },
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Teks alternatif gambar",
+        "severity": "minor",
+        "source_quote": "“forested slopes and lakes.”",
+        "suggested_fix": "Ganti “danau” menjadi “danau-danau” agar jumlahnya sesuai dengan sumber.",
+        "translation_quote": "“lereng berhutan dan danau.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

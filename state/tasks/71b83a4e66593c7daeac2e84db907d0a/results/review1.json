@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5b1a2ee-37bb-4a97-9632-cd316fd85c3f",
+    "response_id": "chatcmpl-EsYFpMQxbSorAQNjdNKTwi0i5n8KW",
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5757
+    }
+  },
+  "received_at": "2026-12-08T08:41:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Alcune ultime domande”",
+        "severity": "major",
+        "source_quote": "What happens to moral character that is yielded to suffering?",
+        "suggested_fix": "Che cosa accade al carattere morale sottoposto alla sofferenza?",
+        "translation_quote": "Che cosa accade al carattere morale quando si cede alla sofferenza?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

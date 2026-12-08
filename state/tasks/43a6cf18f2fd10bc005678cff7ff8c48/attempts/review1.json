@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 1 alt text\",\"severity\":\"minor\",\"source_quote\":\"A man walking bound beside a mounted rider toward a castle\",\"suggested_fix\":\"Um homem caminhando amarrado ao lado de um cavaleiro em direção a um castelo\",\"translation_quote\":\"Um homem caminhando algemado ao lado de um cavaleiro em direção a um castelo\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "01dbb668cba0f6cf567c409226c107c7d3e3de7be9da3d9cd2eae7b05aba5fbb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10892
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

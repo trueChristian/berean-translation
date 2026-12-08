@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML 第5个段落，对应标题“主啊，求你禁止我夸耀……”\",\"severity\":\"major\",\"source_quote\":\"Forbid it that I should do anything but wholly lean on Thee.\",\"suggested_fix\":\"求你禁止我做任何事，除非是全然倚靠你。\",\"translation_quote\":\"求你禁止我做任何事，叫我不再全然倚靠你。\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "de33161c5c86b1bd3008b75b11b8abada8252591c0eb007ecf2fb2dad4c1d896",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3583,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5265
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

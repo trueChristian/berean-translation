@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fce3086c-fc55-492d-b1e1-854120b771da",
+    "response_id": "chatcmpl-EsYFdw9ihjqMqe6qKJRDzz8Z7A9n1",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9744
+    }
+  },
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "فقرة «الله…»، الاقتباس من مزمور 144:12",
+        "severity": "major",
+        "source_quote": "“that our daughters may be as cornerstones, polished after the similitude of a palace”",
+        "suggested_fix": "«وبناتنا كحجارة الزوايا المصقولة على مثال قصر»",
+        "translation_quote": "«وبناتنا كأعمدة الزوايا المنحوتة على مثال بناء قصر»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

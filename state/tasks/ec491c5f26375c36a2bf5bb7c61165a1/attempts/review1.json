@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citation de 1 Pierre 3:3-6\",\"severity\":\"major\",\"source_quote\":\"“...or of putting on of apparel”\",\"suggested_fix\":\"Remplacer « ornements d’or ou vêtements somptueux » par « ornements d’or ou vêtements » afin de ne pas ajouter l’idée de vêtements somptueux, absente de la citation source.\",\"translation_quote\":\"« cheveux tressés, ornements d’or ou vêtements somptueux »\"},{\"location\":\"Citation de 2 Timothée 2:4,16,22, verset 16\",\"severity\":\"major\",\"source_quote\":\"“But shun profane and vain babblings: for they will increase unto more ungodliness.”\",\"suggested_fix\":\"Remplacer « car ceux qui les tiennent avanceront toujours plus dans l’impiété » par « car ces discours conduiront à une impiété toujours plus grande » : le sujet de « will increase » est les discours, non les personnes qui les tiennent.\",\"translation_quote\":\"« Évite les discours vains et profanes, car ceux qui les tiennent avanceront toujours plus dans l’impiété. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1063,
+    "content_evidence_truncated": false,
+    "content_sha256": "a73a06a5f48ca98c589e764abb14d90a898d2f50eaa31254ca206d92015fcd3d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10597,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9494,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11567
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 14052
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1142,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 803,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14358,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 14355
+        },
+        "total_tokens": 15500
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Jeremías 9:17-21, cita: frase sobre las viviendas",
+      "severity": "major",
+      "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
+      "suggested_fix": "Replace «porque hemos abandonado la tierra, porque han derribado nuestras viviendas» with wording that preserves the printed claim that their dwellings had cast them out, for example «porque hemos abandonado la tierra, porque nuestras viviendas nos han expulsado».",
+      "translation_quote": "«porque hemos abandonado la tierra, porque han derribado nuestras viviendas»"
+    },
+    {
+      "location": "Párrafo que comienza «¡Qué preparación para los días tan ajetreados…!»",
+      "severity": "major",
+      "source_quote": "“We can feel it. We are blessed by it.”",
+      "suggested_fix": "Replace «Lo sentimos. Nos bendice» with «Lo sentimos [percibimos]. Nos bendice» or another natural phrase that conveys that the family can feel the support and love.",
+      "translation_quote": "«Lo sentimos. Nos bendice»"
+    },
+    {
+      "location": "Párrafo que comienza «El corazón de madre se me desbordó…»",
+      "severity": "major",
+      "source_quote": "“This time Paul answered, ‘My heart is clear!’”",
+      "suggested_fix": "Replace «Mi corazón está en paz» with «Tengo la conciencia limpia» or another natural wording that conveys that his heart was clear.",
+      "translation_quote": "«Mi corazón está en paz»"
+    }
+  ],
   "id": "ca868f108d4b214550817f9591789bee",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "spa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/28505cf3892aec81af0fc8d2fee648515ea2ea6252f856999004f04001cb00e0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.130277,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

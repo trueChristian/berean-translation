@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “Or thorns compose so rich a crown?”\",\"severity\":\"minor\",\"source_quote\":\"Or thorns compose so rich a crown?\",\"suggested_fix\":\"O le spine formano una corona così preziosa?\",\"translation_quote\":\"O le spine comporre una corona così preziosa?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "704c84ee4ca6a3cfe167f0aca6fca8b2c6ea7a1b5f7c364b80d10794f4367693",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3620,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5555
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

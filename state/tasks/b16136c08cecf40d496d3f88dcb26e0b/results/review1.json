@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "229b2afe-6bb4-4ab1-9e95-2877557a41bf",
+    "response_id": "chatcmpl-EsYFyM6oZyI0jCgwAdBe5S09NnX2D",
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5443,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4340,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6161
+    }
+  },
+  "received_at": "2026-12-08T08:41:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under «Στον οποίο πέθανε ο Άρχοντας της δόξας...»",
+        "severity": "major",
+        "source_quote": "“...lest we should feel the wrath of the Father who dearly loves Him who died.”",
+        "suggested_fix": "Replace the English word «lest» with Greek so the clause reads: «...μας κάνει να φοβόμαστε μήπως παρακούσουμε και την παραμικρή εντολή ενός τέτοιου προσώπου και νιώσουμε την οργή του Πατέρα, που αγαπά βαθιά Εκείνον που πέθανε.»",
+        "translation_quote": "«...μας κάνει να φοβόμαστε μήπως παρακούσουμε και την παραμικρή εντολή ενός τέτοιου προσώπου, lest νιώσουμε την οργή του Πατέρα...»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

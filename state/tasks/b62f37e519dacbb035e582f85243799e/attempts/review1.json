@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jeremiah 9:17–21 quotation\",\"severity\":\"major\",\"source_quote\":\"“because our dwellings have cast us out”\",\"suggested_fix\":\"Translate the clause as the people being driven from their homes, for example: “omdat ons wonings ons uitgedryf het.”\",\"translation_quote\":\"“omdat hulle ons wonings neergewerp het”\"},{\"location\":\"Paragraph beginning “What a wonderful God we serve!”\",\"severity\":\"major\",\"source_quote\":\"“with timber wolves howling in the background”\",\"suggested_fix\":\"Replace “houtwolwe” with a natural Afrikaans rendering for wolves, such as “wolwe wat in die agtergrond gehuil het.”\",\"translation_quote\":\"“met houtwolwe wat in die agtergrond gehuil het”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 774,
+    "content_evidence_truncated": false,
+    "content_sha256": "82681df119022b14da5352de225c8951d1e626cdce87aba2db2389a87bcda3e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16139
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

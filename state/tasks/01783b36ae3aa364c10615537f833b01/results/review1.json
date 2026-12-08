@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2779c6a2-8169-4985-a2e5-6ff7604d8a45",
+    "response_id": "chatcmpl-EsYGDHBo1I735fBQBryxfUm01YCtc",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2095,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 992,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2848
+    }
+  },
+  "received_at": "2026-12-08T08:41:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 3",
+        "severity": "minor",
+        "source_quote": "Might more of His salvation know,",
+        "suggested_fix": "Conhecer mais da salvação que Ele oferece,",
+        "translation_quote": "Conhecer mais da salvação que Ele veio trazer,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

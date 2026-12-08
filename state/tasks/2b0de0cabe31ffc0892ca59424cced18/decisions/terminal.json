@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“a very obvious apostate drift in theology and Biblical application”",
+      "suggested_fix": "«явное отступническое уклонение в богословии и библейском применении веры»",
+      "translation_quote": "«явно представляет собой отступление в богословии и библейском применении веры»"
+    },
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "“The State of Anabaptism in 2003”",
+      "suggested_fix": "«Состояние анабаптизма в 2003 году»",
+      "translation_quote": "«Анабаптизм в 2003 году»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

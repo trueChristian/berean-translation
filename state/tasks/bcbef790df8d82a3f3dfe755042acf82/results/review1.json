@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1df736c8-1efe-45e5-844a-effe5554b90d",
+    "response_id": "chatcmpl-EsYGIh15pSeTcWL4FKgJjNUH35cbS",
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 419,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3131
+    }
+  },
+  "received_at": "2026-12-08T08:41:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe",
+        "severity": "minor",
+        "source_quote": "“where he tarried till the burden lifted”",
+        "suggested_fix": "Remplacer « où il resta jusqu’à ce que le fardeau se lève » par « où il resta jusqu’à ce que le fardeau s’allège » ou « disparaisse ».",
+        "translation_quote": "« où il resta jusqu’à ce que le fardeau se lève »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

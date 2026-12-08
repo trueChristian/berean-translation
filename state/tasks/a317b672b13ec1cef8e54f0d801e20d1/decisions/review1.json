@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final section, paragraph beginning “لیکن جو توبہ نہیں کرتے”",
+      "severity": "minor",
+      "source_quote": "“the unrepentant, rebellious, and unregenerate”",
+      "suggested_fix": "Replace “غیر نَو زائیدہ” with “روحانی طور پر نئے سرے سے پیدا نہ ہوئے” to convey “unregenerate” more clearly in contemporary Urdu.",
+      "translation_quote": "“جو توبہ نہیں کرتے، سرکش اور غیر نَو زائیدہ ہیں”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

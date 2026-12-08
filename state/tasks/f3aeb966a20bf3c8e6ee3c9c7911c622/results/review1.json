@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "281bf65a-2fc0-4d9c-99ff-f87c50d99f94",
+    "response_id": "chatcmpl-EsYGn3Yi8cZRQAZ2Wz3yTmUsZKXiO",
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4698,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3595,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5415
+    }
+  },
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final letter, final paragraph",
+        "severity": "minor",
+        "source_quote": "“bless the people whom your tapes, the words of God will reach”",
+        "suggested_fix": "Mag God julle bediening seën en ook die mense bereik wat deur julle bande, die woorde van God, bereik word.",
+        "translation_quote": "“die mense bereik na wie julle bande, die woorde van God, uitreik”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

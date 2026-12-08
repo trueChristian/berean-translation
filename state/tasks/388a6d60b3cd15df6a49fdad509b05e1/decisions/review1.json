@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Hong Kong letter, paragraph 2",
+      "severity": "major",
+      "source_quote": "Others assured us to preach the gospel in the church.",
+      "suggested_fix": "Replace with wording that conveys encouragement or assurance to preach, without adding permission: למשל, ״אחרים עודדו אותנו להטיף את הבשורה בכנסייה״.",
+      "translation_quote": "אחרים הבטיחו לנו שנוכל להטיף את הבשורה בכנסייה."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

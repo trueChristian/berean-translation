@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “हमें बताया जाता है कि परिवर्तन के बाद…”",
+      "severity": "major",
+      "source_quote": "We are told we must never doubt our salvation after conversion.",
+      "suggested_fix": "हमें बताया जाता है कि नया जन्म पाने के बाद हमें कभी अपने उद्धार पर संदेह नहीं करना चाहिए।",
+      "translation_quote": "हमें बताया जाता है कि परिवर्तन के बाद हमें कभी अपने उद्धार पर संदेह नहीं करना चाहिए।"
+    },
+    {
+      "location": "Article, paragraph beginning “याकूब 1:21-22 कहता है…”",
+      "severity": "major",
+      "source_quote": "Wherefore lay apart all filthiness and superfluity of naughtiness",
+      "suggested_fix": "इसलिए सारी अशुद्धता और बुराई की बहुतायत को दूर करके",
+      "translation_quote": "इसलिये सारी मलिनता और बैरभाव की बढ़ती को दूर करके"
+    },
+    {
+      "location": "Article, concluding paragraph",
+      "severity": "major",
+      "source_quote": "As for me and my house, we will serve the Lord.",
+      "suggested_fix": "मैं तो अपने घराने समेत यहोवा की सेवा करूँगा।",
+      "translation_quote": "मैं तो अपने घराने समेत यहोवा ही की सेवा नित करूँगा।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

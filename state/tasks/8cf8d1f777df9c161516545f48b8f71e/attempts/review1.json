@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article HTML, paragraph beginning “Uiteindelik, agt maande nadat…”\",\"severity\":\"minor\",\"source_quote\":\"“met us in a tiny office upstairs”\",\"suggested_fix\":\"Vervang “in ’n klein kantoor boontoe ontmoet” met “in ’n klein kantoor bo op ontmoet” of “in ’n klein kantoor op die boonste verdieping ontmoet”.\" ,\"translation_quote\":\"“het ons in ’n klein kantoor boontoe ontmoet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "404b8fc0876127de2b66db4fbab6f4d2e01f47db01e04ac6fe52fc9bd7ac0b85",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 952,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13834
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

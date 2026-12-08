@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9984
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 887,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 645,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10286,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 10283
+        },
+        "total_tokens": 11173
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, final paragraph; Revelation 22:14 quotation",
+      "severity": "major",
+      "source_quote": "“Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.”",
+      "suggested_fix": "Replace the quotation with a Kiswahili translation conveying that those who do God’s commandments have the right to the tree of life and may enter the city through its gates.",
+      "translation_quote": "“Heri wazifuao nguo zao, wawe na haki kuuendea huo mti wa uzima, na kuingia mjini kwa milango yake.”"
+    },
+    {
+      "location": "Title metadata",
+      "severity": "minor",
+      "source_quote": "Optional Illusions",
+      "suggested_fix": "Use a Kiswahili title conveying “optional illusions” rather than “illusions of choice/volition”; for example, “Udanganyifu wa Hiari” should be revised to avoid that different meaning.",
+      "translation_quote": "Udanganyifu wa Hiari"
+    }
+  ],
   "id": "65964a1f4f0811eb915ae54f70210d56",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/56b72bc45df247d72d1f80307bf601b4d301c9672101cf014ab522f87841a5c2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090585,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "297634720821724691ee6015e693dd17da9455326e05919315db43625b9540e9",
   "translation_model_actual": "gpt-6-luna"

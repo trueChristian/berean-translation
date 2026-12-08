@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted article, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Let the pastors take their silver and throw it back into the temple of greed…”\",\"suggested_fix\":\"“Wachungaji na wayachukue fedha zao na kuzitupa tena katika hekalu la ulafi…”\",\"translation_quote\":\"“Wachungaji na wachukue fedha zao za fedha na kuzirudisha katika hekalu la ulafi…”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 446,
+    "content_evidence_truncated": false,
+    "content_sha256": "a1e2096a5a8ae265fb2fcaf7e77a3e6f8db0bfabc6b29a54b9a40c977c16ff2d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8629,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7526,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9592
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4420
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 902,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 701,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4774,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3671,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5676
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Body, first paragraph of the Arizona letter",
+      "severity": "minor",
+      "source_quote": "Thank you for the heartbeat of this magazine.",
+      "suggested_fix": "Asanteni kwa moyo wa jarida hili.",
+      "translation_quote": "Asanteni kwa moyo mkuu wa jarida hili."
+    },
+    {
+      "location": "Body, fourth bullet point",
+      "severity": "minor",
+      "source_quote": "An area of spiritual growth, obtained by one of the exercises suggested in the magazine.",
+      "suggested_fix": "Eneo la ukuaji wa kiroho lililofikiwa kupitia mojawapo ya mazoezi yaliyopendekezwa kwenye jarida.",
+      "translation_quote": "Eneo la ukuaji wa kiroho, lililopatikana kupitia mojawapo ya mazoezi yaliyopendekezwa kwenye jarida."
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:39+00:00",
   "id": "4dc2284ab1e6e8b45b3d3edaf757917a",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "swa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0f52e085735a4665499a0acdefb2bcc9a9b278cd0a8dec90041b2ce1084e0d28.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087561,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1af4338b0f120c6436a1eecfa004297ead123fcdcf38e4991cfb20ea14e0d76e",
   "translation_model_actual": "gpt-6-luna"

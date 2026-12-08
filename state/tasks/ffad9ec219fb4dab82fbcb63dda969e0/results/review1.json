@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d82b4a4a-272f-4274-a887-3551299d198d",
+    "response_id": "chatcmpl-EsYG0ErJZmYC7HcMzcxjuhyMjCgBi",
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7585
+    }
+  },
+  "received_at": "2026-12-08T08:41:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Denny Kenaston preached…”",
+        "severity": "major",
+        "source_quote": "“Christ has allowed either persecution or false doctrines to come into the church to weed out the false ones”",
+        "suggested_fix": "Replace “جھوٹوں کو الگ کیا جائے” with “جھوٹے مسیحیوں کو الگ کیا جائے” to convey false believers, not people who tell lies.",
+        "translation_quote": "“تاکہ جھوٹوں کو الگ کیا جائے”"
+      },
+      {
+        "location": "Paragraph beginning “Denny Kenaston preached…”",
+        "severity": "major",
+        "source_quote": "“Christ expected us to follow His example as a missionary”",
+        "suggested_fix": "Change to “مسیح نے چاہا کہ ہم مشنری کی حیثیت سے اُس کی مثال پر چلیں” so the text says to follow Christ’s example as a missionary.",
+        "translation_quote": "“مسیح نے توقع کی کہ ہم ایک مشنری کی حیثیت سے اس کی پیروی کریں گے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

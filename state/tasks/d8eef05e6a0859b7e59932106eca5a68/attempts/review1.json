@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ ৩, ২১–২৪, ২৭, ২৯–৩০ (যেখানে source-এর “the clerk” বোঝানো হয়েছে)\",\"severity\":\"major\",\"source_quote\":\"“The clerk, however, rode up to him”; “the clerk who had apprehended him”; “The clerk sat there frightened and dumb”; “About two weeks later he died”; “the clerk had died”\",\"suggested_fix\":\"এখানে “লেখক” শব্দটি বদলে “কেরানি” ব্যবহার করুন; একইভাবে এই অনুচ্ছেদগুলিতে ওই ব্যক্তিকে বোঝানো প্রতিটি “লেখক” সংশোধন করুন।\",\"translation_quote\":\"“কিন্তু লেখক তাঁর কাছে ঘোড়া চালিয়ে এসে জিজ্ঞেস করলেন”; “সেই লেখককে ডেকে পাঠালেন যিনি তাঁকে গ্রেপ্তার করেছিলেন”; “লেখক ভয়ে হতবাক হয়ে চুপ করে বসে রইলেন”; “প্রায় দুই সপ্তাহ পর ... তিনি রাতে হঠাৎ মারা গেলেন”; “লেখক রাতে ... মারা গেছেন”\"},{\"location\":\"অনুচ্ছেদ ৪\",\"severity\":\"major\",\"source_quote\":\"“asked him about his faith and baptism, and what he thought of the sacrament”\",\"suggested_fix\":\"“ধর্মীয় সংস্কার সম্বন্ধে তাঁর ধারণা” বদলে “ধর্মীয় পবিত্র আচার (স্যাক্রামেন্ট) সম্বন্ধে তাঁর ধারণা” লিখুন।\",\"translation_quote\":\"“তাঁর বিশ্বাস ও বাপ্তিস্ম সম্পর্কে এবং ধর্মীয় সংস্কার সম্বন্ধে তাঁর ধারণা জানতে চাইলেন”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2184,
+    "content_evidence_truncated": false,
+    "content_sha256": "77054ec8de1b81092ac6418d81a8bf7c118bc8a61891253b34fc8a2a816ca7a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12658
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

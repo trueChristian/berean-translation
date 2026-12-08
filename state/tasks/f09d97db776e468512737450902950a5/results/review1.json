@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08cc4b6e-8a2e-4b05-9b02-1f18b2df4ce0",
+    "response_id": "chatcmpl-EsYfapJ4ETucmHXJDVa5VJO92UKAi",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12927
+      },
+      "total_tokens": 13688
+    }
+  },
+  "received_at": "2026-12-08T08:41:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, first paragraph",
+        "severity": "major",
+        "source_quote": "“family vacations to the Alamo, Confederate battlegrounds”",
+        "suggested_fix": "Replace “viwanja vya vita vya Muungano” with “viwanja vya vita vya Muungano wa Mataifa ya Konfedereti” to distinguish the Confederate side from the Union.",
+        "translation_quote": "“likizo za familia kwenye Alamo, viwanja vya vita vya Muungano”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

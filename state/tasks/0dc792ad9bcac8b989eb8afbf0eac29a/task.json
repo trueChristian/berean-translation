@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 10987
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1197,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 748,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11341,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10238,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12538
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “John tells us that perfect love...”",
+      "severity": "major",
+      "source_quote": "“fear hath torment.”",
+      "suggested_fix": "Replace “hofu ina adhabu” with “hofu huleta mateso” to preserve the meaning that fear causes torment.",
+      "translation_quote": "“hofu ina adhabu.”"
+    },
+    {
+      "location": "Paragraph beginning “We will park here a little bit.”",
+      "severity": "major",
+      "source_quote": "“God never convicts of sin with an ‘If you did wrong,’ or ‘Maybe,’ or ‘What if,’ or ‘Perhaps.’”",
+      "suggested_fix": "Replace “Mungu kamwe hamshawishi mtu kuhusu dhambi” with wording such as “Mungu kamwe hamfanyi mtu atambue hatia ya dhambi kwa kusema...”",
+      "translation_quote": "“Mungu kamwe hamshawishi mtu kuhusu dhambi kwa kusema...”"
+    },
+    {
+      "location": "Paragraph beginning “In the western states, they still have cattle drives.”",
+      "severity": "major",
+      "source_quote": "“All who work with animals know, you drive cattle, and you lead sheep.”",
+      "suggested_fix": "Correct the reversed action: “Wote wanaofanya kazi na wanyama wanajua kwamba watu huwaongoza ng’ombe kwa kuwasukuma, na kondoo huwaongoza kwa kuwafuata.”",
+      "translation_quote": "“Wote wanaofanya kazi na wanyama wanajua kwamba ng’ombe huwasukuma, na kondoo huwaongoza.”"
+    },
+    {
+      "location": "Paragraph beginning “Our adversary recognizes the power of fear.”",
+      "severity": "major",
+      "source_quote": "“Preachers and cult-leaders can bring people almost spell-bound under their ‘authority’...”",
+      "suggested_fix": "Replace “kwa uchawi” with a figurative rendering such as “kana kwamba wamepigwa bumbuazi,” avoiding the added claim of witchcraft.",
+      "translation_quote": "“...wanaweza kuwafunga watu karibu kabisa kwa uchawi chini ya ‘mamlaka’ yao...”"
+    }
+  ],
   "id": "0dc792ad9bcac8b989eb8afbf0eac29a",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "swa",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6b1abb52fc542220456e6ac7e5abd3e708087b6ebd28f7791f45c947376add6d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "92621598f582e11fe16fe317a53293e6ca168d459dd7f60ab0ce495441055424",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML 第5个段落，对应标题“主啊，求你禁止我夸耀……”",
+      "severity": "major",
+      "source_quote": "Forbid it that I should do anything but wholly lean on Thee.",
+      "suggested_fix": "求你禁止我做任何事，除非是全然倚靠你。",
+      "translation_quote": "求你禁止我做任何事，叫我不再全然倚靠你。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

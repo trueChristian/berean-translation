@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "«Løver i gatene», avsnitt 2–3",
+      "severity": "major",
+      "source_quote": "“Went down also and slew a lion in the midst of a pit in a time of snow.”",
+      "suggested_fix": "Bytt «brønn» til «grop» eller «grøft» begge steder, slik at stedet fortsatt er en grop, ikke en brønn.",
+      "translation_quote": "«gikk ned i en brønn og drepte en løve der en dag det snødde»; «helt ned i den snødekte brønnen»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

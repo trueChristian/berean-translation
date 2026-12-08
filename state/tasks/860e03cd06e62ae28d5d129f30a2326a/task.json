@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8c5c49ef4d004fc78f88d9434f873479",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2362
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 527,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 399,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2716,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1613,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3243
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph, final attribution",
+      "severity": "minor",
+      "source_quote": "--The editor",
+      "suggested_fix": "--Editor",
+      "translation_quote": "--Redaksi"
+    },
+    {
+      "location": "Paragraph 2, quoted slogan",
+      "severity": "minor",
+      "source_quote": "“We’ve come a long way, baby!”",
+      "suggested_fix": "“Kita telah menempuh perjalanan panjang, sayang!”",
+      "translation_quote": "“Kita telah menempuh perjalanan panjang, kawan!”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:41:43+00:00",
   "id": "860e03cd06e62ae28d5d129f30a2326a",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/95ea28ddb3d5f9821c13a2282c90b09d83a50fe82df4cbdceef13f92bd14c6bc.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086524,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "99018b86cabad934a0ef9f63e598fdc9c13c6337cff0ba77ddbd73d041aacdfc",
   "translation_model_actual": "gpt-6-luna"

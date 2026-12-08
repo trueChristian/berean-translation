@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Jeremías 9:17-21, cita: frase sobre las viviendas",
+      "severity": "major",
+      "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
+      "suggested_fix": "Replace «porque hemos abandonado la tierra, porque han derribado nuestras viviendas» with wording that preserves the printed claim that their dwellings had cast them out, for example «porque hemos abandonado la tierra, porque nuestras viviendas nos han expulsado».",
+      "translation_quote": "«porque hemos abandonado la tierra, porque han derribado nuestras viviendas»"
+    },
+    {
+      "location": "Párrafo que comienza «¡Qué preparación para los días tan ajetreados…!»",
+      "severity": "major",
+      "source_quote": "“We can feel it. We are blessed by it.”",
+      "suggested_fix": "Replace «Lo sentimos. Nos bendice» with «Lo sentimos [percibimos]. Nos bendice» or another natural phrase that conveys that the family can feel the support and love.",
+      "translation_quote": "«Lo sentimos. Nos bendice»"
+    },
+    {
+      "location": "Párrafo que comienza «El corazón de madre se me desbordó…»",
+      "severity": "major",
+      "source_quote": "“This time Paul answered, ‘My heart is clear!’”",
+      "suggested_fix": "Replace «Mi corazón está en paz» with «Tengo la conciencia limpia» or another natural wording that conveys that his heart was clear.",
+      "translation_quote": "«Mi corazón está en paz»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

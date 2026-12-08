@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7dfcde72-1bd8-46e0-9a97-a0915b9ee0b4",
+    "response_id": "chatcmpl-EsYFddc1tWuRmHUYa8A62fBtZOWyE",
+    "usage": {
+      "completion_tokens": 686,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 827,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2616
+    }
+  },
+  "received_at": "2026-12-08T08:41:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, line 5",
+        "severity": "major",
+        "source_quote": "On the wind a gentle calling",
+        "suggested_fix": "I vinden hörs en mild kallelse",
+        "translation_quote": "I vinden hörs en mild förnimmelse"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

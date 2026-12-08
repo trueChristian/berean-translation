@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c6ec8f43-3007-4cb9-8dc5-f3011e9e717d",
+    "response_id": "chatcmpl-EsYFXUon4pAOmi6U0DfxGqT8Rf6eS",
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 369,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1768,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 665,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2242
+    }
+  },
+  "received_at": "2026-12-08T08:41:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац",
+        "severity": "minor",
+        "source_quote": "the grossest deception that was ever palmed upon mankind",
+        "suggested_fix": "Либо христианство — самый вопиющий обман, когда-либо навязанный человечеству",
+        "translation_quote": "величайший обман, когда-либо навязанный человечеству"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

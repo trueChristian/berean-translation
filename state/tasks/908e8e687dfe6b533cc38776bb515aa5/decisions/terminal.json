@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz beginnend „Wie Dean war auch ich …“",
+      "severity": "minor",
+      "source_quote": "The day I left for Basic Training was the saddest day of my life.",
+      "suggested_fix": "Ändern zu: „Der Tag, an dem ich zur Grundausbildung aufbrach, war der traurigste Tag meines Lebens.“",
+      "translation_quote": "Der Tag, an dem ich zur Grundausbildung aufbrach, war der traurigsten Tag meines Lebens."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

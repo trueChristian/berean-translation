@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ebae4778-68c7-4741-91b0-b9886ad6b5dc",
+    "response_id": "chatcmpl-EsYFQpdYrEkQNOfIdzUOz7CPPP6Gz",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1565,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3238
+    }
+  },
+  "received_at": "2026-12-08T08:41:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“We’ve come a long way, baby!”",
+        "suggested_fix": "„We zijn een heel eind gekomen, zeg!”",
+        "translation_quote": "„We hebben een lange weg afgelegd, zeg!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

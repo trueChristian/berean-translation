@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef0ee937-ebf1-4c85-9638-8dd98c78e0e1",
+    "response_id": "chatcmpl-EsYG5WR50AzvKk6ZSoyuFErSaY1o5",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12770
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dean, opening paragraph",
+        "severity": "major",
+        "source_quote": "“I was seeking discharge from the U.S. Army as a conscientious objector.”",
+        "suggested_fix": "“dat ik als gewetensbezwaarde mijn ontslag uit het Amerikaanse leger aanvroeg”",
+        "translation_quote": "“dat ik als gewetensbezwaarde ontslag wilde nemen uit het Amerikaanse leger”"
+      },
+      {
+        "location": "Tania, paragraph beginning “Het laatste stuk van de weg”",
+        "severity": "major",
+        "source_quote": "“We each had to stand trial, individually.”",
+        "suggested_fix": "“We moesten alle vier afzonderlijk terechtstaan.”",
+        "translation_quote": "“We moesten allebei afzonderlijk terechtstaan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

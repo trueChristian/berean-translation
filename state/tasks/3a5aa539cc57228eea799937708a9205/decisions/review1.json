@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "图片替代文本（alt）",
+      "severity": "minor",
+      "source_quote": "Watchman Nee seated beside a table.",
+      "suggested_fix": "将“守望·倪”改为通行中文名“倪柝声”。",
+      "translation_quote": "守望·倪坐在桌旁。"
+    },
+    {
+      "location": "论述诗篇43:3的引文",
+      "severity": "minor",
+      "source_quote": "“O send out thy light and thy truth: let them lead me.”",
+      "suggested_fix": "将“你的亮光和真实”改为“你的亮光和真理”。",
+      "translation_quote": "“求你发出你的亮光和真实，好引导我。”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

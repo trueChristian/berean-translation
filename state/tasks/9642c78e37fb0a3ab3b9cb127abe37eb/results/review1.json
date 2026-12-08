@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee526cd4-ea47-4347-a4df-e9afa9a004b5",
+    "response_id": "chatcmpl-EsYFx0bAd3ruCvPgc3Z83ZUVn75ex",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10617,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9514,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11516
+    }
+  },
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "God… section, Psalm 144:12 quotation",
+        "severity": "major",
+        "source_quote": "“that our daughters may be as cornerstones, polished after the similitude of a palace”",
+        "suggested_fix": "«οι κόρες μας να είναι σαν ακρογωνιαίοι λίθοι, λαξευμένοι σαν στολίδι παλατιού»",
+        "translation_quote": "«οι κόρες μας σαν γωνιακές κολόνες, σκαλισμένες σύμφωνα με την ομοιότητα ενός παλατιού»"
+      },
+      {
+        "location": "Final paragraph of the parable",
+        "severity": "minor",
+        "source_quote": "“I was content.”",
+        "suggested_fix": "Ήμουν ικανοποιημένη.",
+        "translation_quote": "Ήμουν ικανοποιημένος."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

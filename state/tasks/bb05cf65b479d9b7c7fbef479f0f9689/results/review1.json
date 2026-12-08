@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73376589-7ad0-49e1-b835-5b6521ce7c1e",
+    "response_id": "chatcmpl-EsYGNfL3A9y0GuAgOh8ANWqYEpPKL",
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5456,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4353,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6417
+    }
+  },
+  "received_at": "2026-12-08T08:41:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Another test”",
+        "severity": "major",
+        "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
+        "suggested_fix": "Replace the quoted Urdu text with a translation of only the printed source quotation, omitting the added opening phrase: ”تم نے میرے ان سب سے چھوٹے بھائیوں میں سے کسی ایک کے ساتھ جو کچھ کیا، وہ میرے ہی ساتھ کیا۔“",
+        "translation_quote": "”میں تم سے سچ کہتا ہوں کہ تم نے میرے ان سب سے چھوٹے بھائیوں میں سے کسی ایک کے ساتھ جو کچھ کیا، وہ میرے ہی ساتھ کیا۔“"
+      },
+      {
+        "location": "Paragraph beginning “تو ہمارا پیسہ کہاں گیا؟”",
+        "severity": "minor",
+        "source_quote": "Into mammon (wealth) or into people?",
+        "suggested_fix": "Use the conventional Urdu rendering of “mammon,” with its wealth gloss, for example: ”مال و دولت (مامون) کی طرف یا لوگوں کی طرف؟“",
+        "translation_quote": "مامون (دولت) کی طرف یا لوگوں کی طرف؟"
+      },
+      {
+        "location": "Final image alt text",
+        "severity": "minor",
+        "source_quote": "A city street filled with overhead utility wires",
+        "suggested_fix": "Remove the unsupported reference to communication wires: ”اوپر سے گزرتی بجلی کی تاروں سے بھری شہر کی ایک سڑک“",
+        "translation_quote": "بجلی اور مواصلات کی تاروں سے بھری شہر کی ایک سڑک"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

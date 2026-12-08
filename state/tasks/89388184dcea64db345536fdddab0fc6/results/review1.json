@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "641e6be6-6b64-4e14-831b-a5e74536630c",
+    "response_id": "chatcmpl-EsYFc1QFv5R24TDe9j6L8NKkpJunf",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6837
+    }
+  },
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "watching a young man in our prayer group turn his life around",
+        "suggested_fix": "watching a young man in our prayer group يغيّر مسار حياته",
+        "translation_quote": "مشاهدة شاب في مجموعة الصلاة يقلب حياته رأسًا على عقب"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

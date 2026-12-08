@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 61:10 quotation",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "Replace כחתן יכהן פאר with כחתן המתקשט בתכשיטים, preserving the sense that the bridegroom adorns himself with ornaments.",
+      "translation_quote": "כחתן יכהן פאר"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

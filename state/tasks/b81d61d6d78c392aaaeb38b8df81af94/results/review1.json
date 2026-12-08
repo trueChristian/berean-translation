@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "09da1a42-dbe9-4dbf-8527-bc043b78aa18",
+    "response_id": "chatcmpl-EsYnw0rst1qX2wH9zyo0UxI8H7zHT",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5952
+    }
+  },
+  "received_at": "2026-12-08T08:41:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning « En fait, lorsque nous avons un problème »",
+        "severity": "major",
+        "source_quote": "people stood in long lines for the privilege to get one immediately upon release",
+        "suggested_fix": "Remplacer « des gens ont fait la queue pendant des heures » par « des gens ont fait de longues queues » pour ne pas ajouter une durée absente de la source.",
+        "translation_quote": "des gens ont fait la queue pendant des heures pour avoir le privilège d’en obtenir un dès sa commercialisation"
+      },
+      {
+        "location": "Article, paragraphe commençant par « Et ainsi va la vie » (après le passage sur le hangar)",
+        "severity": "minor",
+        "source_quote": "(Good stewardship!)",
+        "suggested_fix": "Rendre explicitement l’idée de bonne gestion responsable des biens, par exemple : « (Quelle bonne gestion des biens !) »",
+        "translation_quote": "(Quel bon usage des biens !)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

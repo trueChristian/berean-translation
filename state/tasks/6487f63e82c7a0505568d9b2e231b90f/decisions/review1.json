@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "शीर्षक; अनुच्छेद 5; अंतिम अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“Preparing The Ground For REVIVAL”; “The present obvious dearth of revival”; “we had no great revival.”",
+      "suggested_fix": "इन सभी जगहों पर “पुनरुत्थान” के स्थान पर आत्मिक जागृति के अर्थ वाला “जागृति” (या “आत्मिक जागृति”) लिखें; उदाहरण: “जागृति के लिए भूमि तैयार करना,” “जागृति की स्पष्ट कमी,” और “कोई बड़ी जागृति नहीं हुई।”",
+      "translation_quote": "“पुनरुत्थान के लिए भूमि तैयार करना”; “आज पुनरुत्थान की स्पष्ट कमी”; “कोई बड़ा पुनरुत्थान नहीं हुआ।”"
+    },
+    {
+      "location": "अनुच्छेद 7",
+      "severity": "minor",
+      "source_quote": "“The Lord used His Word to create deep conviction of heart.”",
+      "suggested_fix": "“conviction” को हिंदी में अनुवाद करें, जैसे: “प्रभु ने अपने वचन के द्वारा हृदय में गहरी दोष-भावना उत्पन्न की।”",
+      "translation_quote": "“प्रभु ने अपने वचन के द्वारा हृदय में गहरी conviction उत्पन्न की।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

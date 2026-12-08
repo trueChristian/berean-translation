@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8acc8e6-93dc-487f-8041-b8341bf17486",
+    "response_id": "chatcmpl-EsYGYarwcJa4pLJlSY0k9jnm23zC5",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11880
+    }
+  },
+  "received_at": "2026-12-08T08:41:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“less than ten miles from Sidon”",
+        "suggested_fix": "Translate the distance using a Swedish-appropriate unit, for example: “mindre än 16 kilometer från Sidon”.",
+        "translation_quote": "“mindre än tio miles från Sidon”"
+      },
+      {
+        "location": "“Rädsla kontra kärlek”, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“along with its FEARFUL OBEDIENCE”",
+        "suggested_fix": "Use a phrase meaning obedience motivated by fear, for example: “tillsammans med den LYDNAD SOM BYGGER PÅ FRUKTAN”.",
+        "translation_quote": "“tillsammans med dess RÄDDA LYDNAD”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

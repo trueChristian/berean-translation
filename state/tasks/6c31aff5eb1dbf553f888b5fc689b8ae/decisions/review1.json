@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Punto 5, encabezado y párrafo; nota al pie 3",
+      "severity": "major",
+      "source_quote": "“free churches” / “free churches are necessary” / “Referring to the idea of rented pews, versus a chapel where first-come-first-served seating is used.”",
+      "suggested_fix": "En el encabezado y el párrafo, sustituir «iglesias de entrada gratuita» por «iglesias con bancos de uso gratuito» (o «sin bancos alquilados»). En la nota 3, precisar: «Se refiere a los bancos alquilados, en contraste con una capilla donde los asientos se ocupan por orden de llegada»",
+      "translation_quote": "«iglesias de entrada gratuita»; nota 3: «los bancos alquilados»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Headings “On which the Prince of Glory died...” and paragraph immediately below\",\"severity\":\"major\",\"source_quote\":\"“the Prince of Glory” / “the Prince of Heaven”\",\"suggested_fix\":\"Use a Kiswahili equivalent of “Prince” in both places, for example “Mkuu wa Utukufu” and “Mkuu wa Mbinguni,” rather than “Mfalme.”\",\"translation_quote\":\"“Mfalme wa Utukufu” / “Mfalme wa Mbinguni”\"},{\"location\":\"Paragraph under “Sorrow and love flow mingled down...,” fourth repeated clause\",\"severity\":\"major\",\"source_quote\":\"“sorrow that He had lost that intimate fellowship with man”\",\"suggested_fix\":\"Make Christ the subject explicitly, for example: “huzuni kwamba Yeye alikuwa amepoteza ushirika huo wa karibu na mwanadamu.”\",\"translation_quote\":\"“huzuni kwamba alikuwa amepoteza ushirika huo wa karibu na mwanadamu”\"},{\"location\":\"Paragraph under “See from His head, His hands, His feet...”\",\"severity\":\"minor\",\"source_quote\":\"“Marvel at such patience”\",\"suggested_fix\":\"Correct the wording to “Shangaa kwa uvumilivu huo!”\",\"translation_quote\":\"“Shanga na uvumilivu huo!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1206,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4735594092bb113f5749de20913f3dc219f4877792144905d11fddb35b14767",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5864
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

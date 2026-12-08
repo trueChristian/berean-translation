@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“a PDA”",
+      "suggested_fix": "Change «έναν PDA» to «ένα PDA», treating the device as neuter (or write «έναν προσωπικό ψηφιακό βοηθό»).",
+      "translation_quote": "«ένα iPod και έναν PDA»"
+    },
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "“A starved and puny soul.”",
+      "suggested_fix": "Replace «αξιοθρήνητη» with a term conveying smallness or weakness, such as «αδύναμη», to preserve “puny.”",
+      "translation_quote": "«Μια πεινασμένη και αξιοθρήνητη ψυχή.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

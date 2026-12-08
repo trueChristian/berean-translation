@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “On which the Prince of Glory died...” and paragraph beginning “This was no ordinary human.”\",\"severity\":\"major\",\"source_quote\":\"“the Prince of Glory” / “the Prince of Heaven”\",\"suggested_fix\":\"Change “Sang Raja Kemuliaan” to “Sang Pangeran Kemuliaan” and “Sang Raja Surga” to “Sang Pangeran Surga” to preserve “Prince” in both places.\",\"translation_quote\":\"“Di mana Sang Raja Kemuliaan wafat...” / “Dialah Sang Raja Surga yang telah menciptakan manusia”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 587,
+    "content_evidence_truncated": false,
+    "content_sha256": "dab6ba35517a7f363bee1c83a800a7bd9f9b6d45a635c2c31ddc20d331e58f2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4781,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3678,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5609
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

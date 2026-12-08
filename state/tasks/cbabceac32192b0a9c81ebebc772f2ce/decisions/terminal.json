@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "is worthy of our whole life!",
+      "suggested_fix": "… und unser ganzes Leben wert ist!",
+      "translation_quote": "und unser ganzes Leben verdient!"
+    },
+    {
+      "location": "Paragraph beginning “Denkt daran: Gott möchte …”",
+      "severity": "minor",
+      "source_quote": "when people see me and all they notice is my clothing and how great it looks",
+      "suggested_fix": "Wenn ich zum Beispiel bestimmte Kleidung anziehe und die Leute mich sehen und nur meine Kleidung bemerken und wie toll sie aussieht, dann bekomme ich die ganze Ehre.",
+      "translation_quote": "Wenn ich zum Beispiel eine bestimmte Kleidung anziehe und die Leute mich sehen und nur meine Kleidung und sehen, wie toll sie aussieht, dann bekomme ich die ganze Ehre."
+    },
+    {
+      "location": "Alt text for the third image",
+      "severity": "minor",
+      "source_quote": "Necklaces and pearl-like beads displayed on a jewelry bust",
+      "suggested_fix": "Halsketten und perlenähnliche Perlen auf einer Schmuckbüste präsentiert",
+      "translation_quote": "Halsketten und perlenähnliche Perlen auf einem Schmuckständer präsentiert"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

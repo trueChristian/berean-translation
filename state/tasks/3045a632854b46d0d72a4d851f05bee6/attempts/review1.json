@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1, line 2\",\"severity\":\"major\",\"source_quote\":\"In faith and love and every grace,\",\"suggested_fix\":\"In geloof en liefde en elke genade,\",\"translation_quote\":\"In geloof en liefde en elke deug,\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 284,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ea202cd4ad4baaafd47ba0da08cb681de9d07f2cad6e01292f6a185c8ca0384",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2865
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

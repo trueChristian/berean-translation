@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10727a2f-94cf-4b55-9a2d-ca5b20f91486",
+    "response_id": "chatcmpl-EsYGXTDlAL05sEk2lrihLluONMSEu",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1877,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 774,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2490
+    }
+  },
+  "received_at": "2026-12-08T08:41:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 3, line 4",
+        "severity": "minor",
+        "source_quote": "Before His awesome throne!",
+        "suggested_fix": "তাঁর শ্রদ্ধাজাগানো মহিমান্বিত সিংহাসনের সামনে!",
+        "translation_quote": "তাঁর মহিমাময় সিংহাসনের সামনে!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "268226c0-c060-4bd8-b3e1-dd68fcd49eb3",
+    "response_id": "chatcmpl-EsYiCcGWqkJTw5tWFgS3BRSlIqu9O",
+    "usage": {
+      "completion_tokens": 453,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 332,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1778,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1775
+      },
+      "total_tokens": 2231
+    }
+  },
+  "received_at": "2026-12-08T08:41:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“the whole life and force and strength of every man”",
+        "suggested_fix": "Replace «tutta la volontà e tutta la forza» with «tutta la forza e tutto il vigore» to retain the source’s emphasis on force and strength without adding “will.”",
+        "translation_quote": "«tutta la vita, tutta la volontà e tutta la forza»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

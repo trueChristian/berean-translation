@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:41:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“through mud and mire, for a whole league (3-1/2 miles)”\",\"suggested_fix\":\"Replace “een hele mijl (3,5 mijl)” with “een hele league (3,5 mijl)” to preserve the source’s stated unit and its parenthetical distance.\",\"translation_quote\":\"“door modder en slijk lopen, een hele mijl (3,5 mijl)”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 442,
+    "content_evidence_truncated": false,
+    "content_sha256": "b195301232640a5b6e8ee3290a0b53f18b933c242a1e73dabc4bff55f2901b34",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 835,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11485
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

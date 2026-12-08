@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Hans svar överraskade oss en aning”",
+      "severity": "major",
+      "source_quote": "“we had each been granted a CO release with Honorable Discharges”",
+      "suggested_fix": "Byt “med hedersbetygelser” mot “med hedervärdiga avsked”, till exempel: “att vi alla hade beviljats avsked som vapenvägrare av samvetsskäl med hedervärdiga avsked.”",
+      "translation_quote": "“vi alla hade beviljats avsked som vapenvägrare av samvetsskäl med hedersbetygelser”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
