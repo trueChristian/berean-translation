@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T16:13:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, παράγραφος «Πνεύμα πραότητας και ησυχίας»\",\"severity\":\"major\",\"source_quote\":\"“In our flesh we like to be the center of attention”\",\"suggested_fix\":\"Αντικαταστήστε με «Σάρκα μας αρέσει να είμαστε το επίκεντρο της προσοχής» με την ορθή γενική: «Στη σάρκα μας αρέσει να είμαστε το επίκεντρο της προσοχής» ή «Όταν ακολουθούμε τη σάρκα μας, μας αρέσει να είμαστε το επίκεντρο της προσοχής».\",\"translation_quote\":\"“Σάρκα μας αρέσει να είμαστε το επίκεντρο της προσοχής”\"},{\"location\":\"HTML, παράγραφος «Πώς αντιμετωπίζουμε τις προσβολές»\",\"severity\":\"major\",\"source_quote\":\"“Psalm 116:165.”\",\"suggested_fix\":\"Διατηρήστε την αναφορά όπως είναι τυπωμένη στην πηγή: «Ψαλμός 116:165».\",\"translation_quote\":\"“Ψαλμός 116:165.”\"},{\"location\":\"HTML, παράγραφος «Εντατικό ιατρικό πρόγραμμα για ιεραποστόλους»\",\"severity\":\"major\",\"source_quote\":\"“Christian MD’s”\",\"suggested_fix\":\"Αποδώστε το ως «χριστιανούς γιατρούς με πτυχίο ιατρικής (MD)» ή «χριστιανούς ιατρούς (MD)», χωρίς να προσθέσετε διδακτορικό.\",\"translation_quote\":\"“χριστιανούς γιατρούς με διδακτορικό στην ιατρική”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1748,
+    "content_evidence_truncated": false,
+    "content_sha256": "fafb24747aa5bf391fef047fc3e6ab700cd3258db4ed18e01c9f45e3addba993",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 398,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9780
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
