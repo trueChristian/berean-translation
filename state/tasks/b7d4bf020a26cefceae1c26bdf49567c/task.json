@@ -1,0 +1,142 @@
+{
+  "article_id": "f896076d-76e2-4e42-8532-6cb2a3c029f0",
+  "automatic_previous_task": "37403f85444676c080e53df1a32bd907",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-6f0219810c6b7059308e01bce6edc0b98e5c81c4b0c181f7aa4145c803e9a3b1",
+  "created_at": "2026-12-08T20:45:03+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "HTML, first paragraph; paragraphs beginning “Unknown to my father,” “That afternoon my father,” “When my father was converted,” and “One of these gentlemen”; paragraph beginning “One day when I was in London”; final paragraph",
+      "severity": "major",
+      "source_quote": "“We never saw such a thing as a real convert”; “this man had been converted”; “God converted him”; “until he was right soundly converted”; “many were converted”; “I knew then what it was to be born again”; “other blessings besides conversion”; “my brother right soundly converted”",
+      "suggested_fix": "Use contemporary Greek terms for conversion to Christian faith, such as «μεταστροφή» and «μεταστράφηκε», rather than «προσηλυτισμός/προσηλυτίστηκε», throughout these conversion-related passages. Preserve «αναγεννηθεί» where the source specifically says “born again.”",
+      "translation_quote": "Examples: «έναν αληθινά προσηλυτισμένο άνθρωπο», «είχε προσηλυτιστεί», «ο Θεός τον προσηλύτισε», «προσηλυτίστηκε πραγματικά και βαθιά», «πολλοί προσηλυτίστηκαν», «άλλες ευλογίες πέρα από τον προσηλυτισμό»"
+    },
+    {
+      "location": "Paragraph beginning “My father made me become of age at twenty-five”",
+      "severity": "major",
+      "source_quote": "“My father made me become of age at twenty-five.”",
+      "suggested_fix": "«Ο πατέρας μου με έκανε να αποκτήσω πλήρη νομική ενηλικίωση στα είκοσι πέντε μου.»",
+      "translation_quote": "«Ο πατέρας μου με έκανε να ενηλικιωθώ στα είκοσι πέντε μου.»"
+    },
+    {
+      "location": "Paragraph beginning “One day, as I was reading the harmony of the Gospels”",
+      "severity": "minor",
+      "source_quote": "“I needed to draw up papers giving the ‘power of attorney’”",
+      "suggested_fix": "Replace «έγγραφα που να μου δίνουν “πληρεξουσιότητα”» with «έγγραφα για την παραχώρηση πληρεξουσιότητας», preserving the sense that he was granting authority rather than receiving it.",
+      "translation_quote": "«Χρειαζόταν να συντάξω έγγραφα που να μου δίνουν “πληρεξουσιότητα”»"
+    }
+  ],
+  "id": "b7d4bf020a26cefceae1c26bdf49567c",
+  "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
+  "language": "ell",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/6787fee846694f72d833f4352ef327e83aee10bbd66c84077ba84aeb33384982.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.239704,
+      "review2": 0.375178
+    },
+    "total_reserved_usd": 0.614882,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "12ecac15cfbc01dc73c6465f6e9b62b72e07659904a3aab7621b587b0c2472e4",
+  "translation_model_actual": "gpt-6-luna"
+}
