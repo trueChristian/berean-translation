@@ -178590,6 +178590,38 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/swe/articles/fe13ba15-f33c-46ff-9d3c-f114f1b2f4d4.html",
+      "html_sha256": "a7870a1fb1022b070fe3da3de0391f7729ded9b578de1dae792a38d4c89e968b",
+      "human_reviewed": false,
+      "id": "fe13ba15-f33c-46ff-9d3c-f114f1b2f4d4",
+      "images": [
+        {
+          "alt": "",
+          "public_path": "/images/articles/fe13ba15-f33c-46ff-9d3c-f114f1b2f4d4-1.png"
+        },
+        {
+          "alt": "Ett bi på en vit blomma",
+          "public_path": "/images/articles/fe13ba15-f33c-46ff-9d3c-f114f1b2f4d4-2.jpg"
+        }
+      ],
+      "issue_id": "1933c1f0-be1f-561a-b470-79a5ced64c04",
+      "language": "swe",
+      "language_tag": "sv",
+      "metadata": "content/swe/articles/fe13ba15-f33c-46ff-9d3c-f114f1b2f4d4.json",
+      "metadata_sha256": "7929aae4d60dfece24e4dc12350eb9dd0ac07571ec9f7fca94be7e1e439aba16",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "Från redaktören",
+      "source_revision": "22388745ad7f149609e65f5e28cfcc1257cd689e",
+      "source_translation_key": "638ffc8e59099baf2aea4d3ff147935b68127324804d36e99f77026b29a9def3",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Från redaktören",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/swe/articles/fe2b9ab5-d770-4400-9bdc-6708d0cc1d01.html",
       "html_sha256": "7e40a94feedd558deafae7085da6feb53d178e1901b0b3bacbb8e2f82e7de5d1",
       "human_reviewed": false,
