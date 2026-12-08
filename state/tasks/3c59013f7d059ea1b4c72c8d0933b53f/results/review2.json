@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ece849e3-f47c-455e-b18f-a2025b2b1662",
+    "response_id": "chatcmpl-EswG7cRWBCBbhy7jX3kxh5G4hzN7p",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11610
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Petro 3:3-6, dondoo",
+        "severity": "major",
+        "source_quote": "“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel”",
+        "suggested_fix": "Rekebisha sehemu hii ili isiseme kwamba kuvaa mavazi yenyewe hakupaswi kuwa pambo: “Kujipamba kwenu kusiwe kwa mambo ya nje, kama kusuka nywele, kuvaa dhahabu au kuvaa mavazi...”",
+        "translation_quote": "“Kujipamba kwenu kusiwe kwa mambo ya nje, yaani, kusuka nywele, kuvaa dhahabu, au kuvaa mavazi”"
+      },
+      {
+        "location": "2 Timotheo 2:4, dondoo",
+        "severity": "major",
+        "source_quote": "“No man that warreth entangleth himself with the affairs of this life”",
+        "suggested_fix": "Tumia “Hakuna mtu anayepigana vita anayejinasisha na shughuli za maisha haya...” ili kuhifadhi wazo la mtu anayepigana vita kujiepusha na shughuli za maisha.",
+        "translation_quote": "“Hakuna askari anayejihusisha na shughuli za maisha haya”"
+      },
+      {
+        "location": "2 Timotheo 2:4, dondoo",
+        "severity": "major",
+        "source_quote": "“that he may please him who hath chosen him to be a soldier”",
+        "suggested_fix": "Rekebisha ili ionyeshe wazi kuwa anayepaswa kupendezwa ni yule aliyemchagua mtu kuwa askari, kwa mfano: “ili ampendeze yule aliyemchagua kuwa askari.”",
+        "translation_quote": "“ili ampendeze yule aliyemchagua awe askari”"
+      },
+      {
+        "location": "1 Timotheo 2:9-10, dondoo",
+        "severity": "major",
+        "source_quote": "“with shamefacedness and sobriety”",
+        "suggested_fix": "Tafsiri maneno haya kama “kwa haya/kujisitiri na kiasi” au maneno mengine yanayowasilisha staha na kiasi; “mavazi ya heshima” pekee hayahifadhi maana ya maneno yote mawili.",
+        "translation_quote": "“kwa mavazi ya heshima, pamoja na kiasi na adabu”"
+      },
+      {
+        "location": "Aya inayoanza “Basi tunapaswa kupambwa kwa adabu”",
+        "severity": "major",
+        "source_quote": "“So we should be adorned with shamefacedness and not giddiness or sensuality.”",
+        "suggested_fix": "Badili “ujinga” kuwa neno linalomaanisha uchangamfu wa kupitiliza au kutokuwa na kiasi, kwa mfano: “Basi tunapaswa kupambwa kwa staha na kiasi, si kwa tabia ya jazba au uasherati.”",
+        "translation_quote": "“Basi tunapaswa kupambwa kwa adabu, wala si kwa ujinga au uasherati.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "HTML, première section sous « Tania... » — paragraphe sur la mère et la foi de Tania",
+      "severity": "major",
+      "source_quote": "“I had given my heart to Him… Over many years, I slowly departed from Him in my heart.”",
+      "suggested_fix": "Rétablir la première personne masculine, cohérente avec le récit de Dean : « Je lui avais donné mon cœur… Au fil des ans, je me suis peu à peu éloigné de lui dans mon cœur. » Corriger également les formes féminines du paragraphe qui renvoient à Dean.",
+      "translation_quote": "« Je lui avais donné mon cœur… je me suis peu à peu éloignée de lui dans mon cœur. »"
+    },
+    {
+      "location": "HTML, paragraphe commençant par « Comme Dean… »",
+      "severity": "major",
+      "source_quote": "“Here I was a new wife and, instead of building a godly home, I was off throwing grenades, shooting machine guns, and repelling down 60-feet-high towers in combat boots.”",
+      "suggested_fix": "Rétablir le genre féminin du récit de Tania et traduire « repelling down » par la descente en rappel : « J’étais une jeune épouse et, au lieu de bâtir un foyer pieux, je partais lancer des grenades, tirer à la mitrailleuse et descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat. »",
+      "translation_quote": "« J’étais une jeune épouse et, au lieu de bâtir un foyer pieux, je partais lancer des grenades, tirer à la mitrailleuse et descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat. »"
+    },
+    {
+      "location": "HTML, paragraphe sur l’entretien avec la psychiatre",
+      "severity": "major",
+      "source_quote": "“As soon as I sat down in her office she said, ‘I’ve got you all figured out!’”",
+      "suggested_fix": "Rétablir la première personne masculine, puisque cette anecdote est racontée par Dean : remplacer « assis » par « assise » dans l’action du narrateur, et accorder les références ultérieures à Dean au masculin, notamment « convaincu ».",
+      "translation_quote": "« Dès que je me suis assis dans son bureau, elle m’a dit… » et « je suis convaincu »"
+    },
+    {
+      "location": "HTML, même paragraphe — propos attribués à la psychiatre",
+      "severity": "major",
+      "source_quote": "“I’ll have you know I’m a card-carrying Methodist!”",
+      "suggested_fix": "Traduire l’expression idiomatique sans lui attribuer une inscription officielle : « … et sachez que je suis méthodiste jusqu’au bout des ongles ! »",
+      "translation_quote": "« … et sachez que je suis une méthodiste dûment inscrite ! »"
+    },
+    {
+      "location": "HTML, paragraphe commençant par « Au cours de ce cheminement… » — citation finale",
+      "severity": "major",
+      "source_quote": "“... For I know whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day.” (II Timothy 1:12)",
+      "suggested_fix": "Rétablir le sens de « what I have committed unto Him » (ce que j’ai confié à Dieu) plutôt que « ce que je lui ai confié », qui inverse l’attribution : « … car je sais en qui j’ai cru, et je suis convaincu qu’il a le pouvoir de garder ce que je lui ai confié jusqu’à ce jour-là. »",
+      "translation_quote": "« … Car je sais en qui j’ai cru, et je suis convaincu qu’il a le pouvoir de garder ce que je lui ai confié jusqu’à ce jour-là. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

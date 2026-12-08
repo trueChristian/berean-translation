@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe commençant par « Et ainsi va la vie », phrase sur les publicités\",\"severity\":\"minor\",\"source_quote\":\"“No lack there because the advertisements continually remind us of what we need.”\",\"suggested_fix\":\"Remplacer par : « Les besoins ne manquent pas, car les publicités nous rappellent sans cesse ce dont nous avons besoin. »\",\"translation_quote\":\"« Ce ne sont pas les raisons qui manquent, car les publicités nous rappellent sans cesse ce dont nous avons besoin. »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 567,
+    "content_evidence_truncated": false,
+    "content_sha256": "291923b5ddb9c5ab9aeadd91a4f230e926ccc3c564c3a28ead61702ed9b97804",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3946,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5662
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 15761
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 852,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 706,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10756,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9653,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11608
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraphe commençant par « Le juge le pressa vivement… »",
+      "location": "Paragraph beginning « Ils le laissèrent alors suspendu à la corde… »",
       "severity": "major",
-      "source_quote": "“But since he would not confess to them, they returned him to prison”",
-      "suggested_fix": "« Mais puisqu’il refusait de leur révéler ces informations, ils le renvoyèrent en prison, pour voir ce qu’il déciderait de faire. »",
-      "translation_quote": "« Mais comme il ne voulait pas se confesser à eux, ils le renvoyèrent en prison, pour voir ce qu’il déciderait de faire. »"
+      "source_quote": "“In the meantime the officers assembled, and he was urged to confess”",
+      "suggested_fix": "Replace « on l’exhorta à se confesser » with « on le pressa d’avouer » to convey that they were demanding information, not religious confession.",
+      "translation_quote": "« Entre-temps, les officiers se rassemblèrent, et on l’exhorta à se confesser »"
     }
   ],
+  "finished_at": "2026-12-08T21:38:09+00:00",
   "id": "d18a6c6fbd76fe2967256545c36823e2",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "fra",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.09122,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ac5112f928d1bcbd0f1fef5f028fd16d25db08b2571f6df87c2bfd8a0b68e479",
   "translation_model_actual": "gpt-6-luna"

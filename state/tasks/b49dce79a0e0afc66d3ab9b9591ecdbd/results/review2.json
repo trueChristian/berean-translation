@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93cda59d-a631-4f83-adf2-68787877ace9",
+    "response_id": "chatcmpl-EswGKhCVw6azUyU27OHasdNkdcvk5",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11418,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10315,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12322
+    }
+  },
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Escape scene, paragraph beginning “یہ دیکھ کر بھائی...”",
+        "severity": "minor",
+        "source_quote": "“opened the door of the room and also the door of the house and locked them again”",
+        "suggested_fix": "“کمرے کا دروازہ اور گھر کا دروازہ کھولا، پھر انہیں دوبارہ تالا لگا کر چلا گیا۔”",
+        "translation_quote": "“کمرے کا دروازہ اور گھر کا دروازہ کھولا، پھر انہیں دوبارہ بند کر کے چلا گیا۔”"
+      },
+      {
+        "location": "Paragraph beginning “دو دن بعد خادم...”",
+        "severity": "minor",
+        "source_quote": "“fell asleep like a dumb beast”",
+        "suggested_fix": "“فوراً ہی ایک احمق جانور کی طرح سو گیا”",
+        "translation_quote": "“فوراً ہی بے حس و حرکت جانور کی طرح سو گیا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

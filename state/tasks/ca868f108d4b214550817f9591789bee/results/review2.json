@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "06500e25-426e-4999-8c2f-1b6a679c6bd2",
+    "response_id": "chatcmpl-EswFeIUu5hoOmFjtdb3Gy9bZAdNx0",
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14366,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13263,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15332
+    }
+  },
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jeremías 9:17-21, cita bíblica",
+        "severity": "major",
+        "source_quote": "“to cut off the children from without, and the young men from the streets.”",
+        "suggested_fix": "«para exterminar a los niños de fuera y a los jóvenes de las calles»",
+        "translation_quote": "«para exterminar a los niños en las calles y a los jóvenes en las plazas»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

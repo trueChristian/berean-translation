@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "678a46ba-7c95-46c1-9f30-da5bd29759b7",
+    "response_id": "chatcmpl-EswF5dBRikGRhzpbqVlTena1ZsqGo",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15611
+    }
+  },
+  "received_at": "2026-12-08T21:38:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jeremiah 9:17–21 quotation",
+        "severity": "minor",
+        "source_quote": "“teach your daughters wailing, and every one her neighbor lamentation”",
+        "suggested_fix": "«Lær døtrene deres klagesang, og lær hver av dem å sørge med sin neste.»",
+        "translation_quote": "«Lær døtrene deres klagesang, og lær hverandre sørgesang.»"
+      },
+      {
+        "location": "Jeremiah 9:17–21 quotation",
+        "severity": "minor",
+        "source_quote": "“to cut off the children from without, and the young men from the streets.”",
+        "suggested_fix": "«for å utrydde barna utenfor og de unge mennene fra gatene.»",
+        "translation_quote": "«for å utrydde barna på gaten og de unge mennene på torgene.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

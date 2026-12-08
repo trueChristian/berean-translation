@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "710a3196-d611-4949-8f75-b58ee0131de5",
+    "response_id": "chatcmpl-EswGA773u0JhN71ETm9kumy7XZLPu",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12683,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11580,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13473
+    }
+  },
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "I find this story inspiring",
+        "suggested_fix": "«Βρίσκω αυτή την ιστορία εμπνευστική»",
+        "translation_quote": "Βρίσκω αυτή την ιστορία εμπνευσμένη"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

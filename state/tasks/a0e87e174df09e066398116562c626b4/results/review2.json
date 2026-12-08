@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18609b20-2b80-40cb-b5ae-b19204fd4254",
+    "response_id": "chatcmpl-EswFQqkcdUTVVKSnAWSmLRAtKMhTj",
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11678
+    }
+  },
+  "received_at": "2026-12-08T21:38:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Bödlarna sade”",
+        "severity": "major",
+        "source_quote": "“the lady of the castle had interceded for him, that they should torture him no longer.”",
+        "suggested_fix": "Ändra till exempelvis: ”Då kom rådet tillbaka och sade att slottsfrun hade ingripit till hans förmån och begärt att de inte skulle tortera honom mer.”",
+        "translation_quote": "“slottsfrun hade bett för honom och att de inte skulle tortera honom mer.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

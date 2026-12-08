@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf die begint met “God vervulde genadig Zijn belofte”\",\"severity\":\"major\",\"source_quote\":\"“we were each able to answer with confidence and power”\",\"suggested_fix\":\"Vervang “we konden allebei met vertrouwen en kracht antwoorden” door “ieder van ons kon met vertrouwen en kracht antwoorden”.\",\"translation_quote\":\"“we konden allebei met vertrouwen en kracht antwoorden”\"},{\"location\":\"Paragraaf die begint met “Zijn antwoord verraste ons enigszins”\",\"severity\":\"major\",\"source_quote\":\"“we had each been granted a CO release with Honorable Discharges”\",\"suggested_fix\":\"Vervang “dat we allebei eervol ontslag als gewetensbezwaarden hadden gekregen” door “dat ieder van ons eervol ontslag als gewetensbezwaarde had gekregen”.\",\"translation_quote\":\"“dat we allebei eervol ontslag als gewetensbezwaarden hadden gekregen”\"},{\"location\":\"Paragraaf met de aanhaling van Matteüs 5:44\",\"severity\":\"minor\",\"source_quote\":\"“pray for them which despitefully use you, and persecute you”\",\"suggested_fix\":\"Geef “despitefully use you” expliciet weer, bijvoorbeeld: “bid voor wie u kwaadwillig behandelen en vervolgen”.\",\"translation_quote\":\"“bid voor wie u beledigen en vervolgen”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1308,
+    "content_evidence_truncated": false,
+    "content_sha256": "893615225856e9dd84960929661785d150a2370485ad783a9dbd3f9c70a10e21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1146,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13029
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aya ya kwanza chini ya “Dean...”\",\"severity\":\"major\",\"source_quote\":\"my only brother and I were raised\",\"suggested_fix\":\"Mimi na kaka yangu wa pekee tulilelewa\",\"translation_quote\":\"mimi na kaka yangu wa pekee tulilelewa\"},{\"location\":\"Aya ya kwanza chini ya “Dean...”\",\"severity\":\"major\",\"source_quote\":\"Confederate battlegrounds\",\"suggested_fix\":\"viwanja vya vita vya Muungano wa Majimbo ya Kusini (Confederacy)\",\"translation_quote\":\"viwanja vya vita vya Muungano wa Majimbo ya Muungano (Confederacy)\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 591,
+    "content_evidence_truncated": false,
+    "content_sha256": "adbf1b68ca5821e31144cf846c4e22e94b7589e12c354522f32889b7f2602108",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 156,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13096
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

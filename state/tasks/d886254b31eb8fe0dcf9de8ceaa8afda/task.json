@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 24460
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 966,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 824,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15968,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14865,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16934
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "인용문, 조지 뮬러와 선장의 대화",
-      "severity": "major",
-      "source_quote": "“I had been on the bridge twenty-four hours and never left it.”",
-      "suggested_fix": "“나는 24시간 동안 선교(船橋)에 있었고 한 번도 그곳을 떠나지 않았습니다.”",
-      "translation_quote": "“나는 24시간 동안 선교에 있었고 한 번도 떠나지 않았습니다.”"
+      "location": "시 첫째 연, 두 번째 행",
+      "severity": "minor",
+      "source_quote": "“We turn our thoughts as to a task with will constrained and rare.”",
+      "suggested_fix": "“우리는 마지못해, 드물게 해야 할 일처럼 기도에 마음을 돌립니다.”처럼 뜻을 분명히 다듬어 주세요.",
+      "translation_quote": "“우리는 의지가 억눌리고 드문드문한 채, 해야 할 일처럼 생각을 돌립니다.”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:09+00:00",
   "id": "d886254b31eb8fe0dcf9de8ceaa8afda",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "kor",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.130273,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

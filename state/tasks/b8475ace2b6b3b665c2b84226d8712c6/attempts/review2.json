@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 Corinthians 6:9 quotation\",\"severity\":\"major\",\"source_quote\":\"“neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind.”\",\"suggested_fix\":\"Replace “কোমলস্বভাবী” with “নারীসুলভ পুরুষ” so the quoted category does not read as a general trait of gentleness.\",\"translation_quote\":\"“ব্যভিচারী, প্রতিমাপূজক, পরস্ত্রীগামী, কোমলস্বভাবী, পুরুষের সঙ্গে অপকর্মকারী—কেউই নয়।”\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Optional Illusions\",\"suggested_fix\":\"Use “ঐচ্ছিক বিভ্রম” to convey “optional” rather than “alternative.”\",\"translation_quote\":\"বিকল্প বিভ্রম\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 967,
+    "content_evidence_truncated": false,
+    "content_sha256": "a9de76848f65a619fe83fe4124d03471fd96e82bb93b1125a4ae54e733e46eb8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1000,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10816,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9713,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11816
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

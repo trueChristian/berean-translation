@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7818
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 26,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5232,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4129,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5258
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf terakhir, kutipan 2 Kor. 7:1",
-      "severity": "major",
-      "source_quote": "“Having therefore these promises, dearly beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God”",
-      "suggested_fix": "Terjemahkan kutipan sesuai makna teks sumber, termasuk sapaan “saudara-saudaraku yang kekasih” dan hubungan “karena itu/karenanya” dari “therefore”; misalnya: “Karena kita memiliki janji-janji ini, Saudara-saudaraku yang kekasih, marilah kita menyucikan diri dari segala pencemaran jasmani dan rohani, sambil menyempurnakan kekudusan dalam takut akan Allah.”",
-      "translation_quote": "“Saudara-saudaraku yang kekasih, karena kita sekarang memiliki janji-janji itu, marilah kita menyucikan diri kita dari segala pencemaran jasmani dan rohani, dan dengan demikian menyempurnakan kekudusan kita dalam takut akan Allah”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T21:38:05+00:00",
   "id": "598a47c2a4e6a95e4b30b0951821505d",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a9dd4ce7e46240d2e12c8fef6ab979a3d9d2f59d3b1eab4d7a4c3faac62d1d74",
   "translation_model_actual": "gpt-6-luna"

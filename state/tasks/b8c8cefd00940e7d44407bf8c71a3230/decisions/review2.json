@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 1",
+      "severity": "major",
+      "source_quote": "I would not hold anything back from God that He asked of me.",
+      "suggested_fix": "Replace “sitamficha Mungu chochote atakachoniomba” with “sit anyima Mungu chochote atakachoniomba” (without the space: “sit amnyima” is not correct; use “sit amnyima” only if rephrasing). A clear correction is: “Nisingemnyima Mungu chochote ambacho angeniomba.”",
+      "translation_quote": "sit amficha Mungu chochote atakachoniomba."
+    },
+    {
+      "location": "Article, paragraph on Rick Leibee and Iwo Jima",
+      "severity": "major",
+      "source_quote": "He said that the battle of Iwo Jima was won one inch at a time",
+      "suggested_fix": "Replace “vita vya Iwo Jima vilishindwa kwa kusonga mbele inchi moja baada ya nyingine” with “ushindi katika vita vya Iwo Jima ulipatikana kwa kusonga mbele inchi moja baada ya nyingine.”",
+      "translation_quote": "Alisema kwamba vita vya Iwo Jima vilishindwa kwa kusonga mbele inchi moja baada ya nyingine"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

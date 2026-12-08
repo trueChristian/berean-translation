@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,60 +67,68 @@
         },
         "total_tokens": 18661
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 824,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12210,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11107,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13034
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraphe Tania sur l’enfance de son père",
+      "location": "HTML, première section sous « Tania... » — paragraphe sur la mère et la foi de Tania",
       "severity": "major",
-      "source_quote": "he was determined that this legacy would not continue with him",
-      "suggested_fix": "il était déterminé à ce que cet héritage ne se perpétue pas à travers lui",
-      "translation_quote": "il était déterminé à ne pas perpétuer cet héritage"
+      "source_quote": "“I had given my heart to Him… Over many years, I slowly departed from Him in my heart.”",
+      "suggested_fix": "Rétablir la première personne masculine, cohérente avec le récit de Dean : « Je lui avais donné mon cœur… Au fil des ans, je me suis peu à peu éloigné de lui dans mon cœur. » Corriger également les formes féminines du paragraphe qui renvoient à Dean.",
+      "translation_quote": "« Je lui avais donné mon cœur… je me suis peu à peu éloignée de lui dans mon cœur. »"
     },
     {
-      "location": "Paragraphe sur la formation de base",
-      "severity": "minor",
-      "source_quote": "repelling down 60-feet-high towers in combat boots",
-      "suggested_fix": "descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat",
-      "translation_quote": "descendre en rappel des tours de 60 pieds de haut, en bottes de combat"
-    },
-    {
-      "location": "Paragraphe sur la citation bibliographique « He Came Preaching Peace »",
-      "severity": "minor",
-      "source_quote": "For the first time ever, we heard clear teaching on the “Two-Kingdom Theory.”",
-      "suggested_fix": "Pour la première fois, nous avons entendu un enseignement clair sur la « théorie des deux royaumes ».",
-      "translation_quote": "Pour la première fois, nous avons entendu un enseignement clair sur la « théorie des deux royaumes »."
-    },
-    {
-      "location": "Paragraphe sur l’entretien avec le psychiatre",
+      "location": "HTML, paragraphe commençant par « Comme Dean… »",
       "severity": "major",
-      "source_quote": "The psychiatrist’s only purpose in this process was supposed to be assessing whether we were competent to stand trial.",
-      "suggested_fix": "Dans cette procédure, le psychiatre était uniquement censé évaluer si j’étais apte à comparaître en justice.",
-      "translation_quote": "Dans cette procédure, le psychiatre était uniquement censé évaluer si nous étions aptes à comparaître en justice."
+      "source_quote": "“Here I was a new wife and, instead of building a godly home, I was off throwing grenades, shooting machine guns, and repelling down 60-feet-high towers in combat boots.”",
+      "suggested_fix": "Rétablir le genre féminin du récit de Tania et traduire « repelling down » par la descente en rappel : « J’étais une jeune épouse et, au lieu de bâtir un foyer pieux, je partais lancer des grenades, tirer à la mitrailleuse et descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat. »",
+      "translation_quote": "« J’étais une jeune épouse et, au lieu de bâtir un foyer pieux, je partais lancer des grenades, tirer à la mitrailleuse et descendre en rappel le long de tours de 60 pieds de haut, en bottes de combat. »"
     },
     {
-      "location": "Paragraphe sur l’entretien avec le psychiatre",
-      "severity": "minor",
-      "source_quote": "I’ve got you all figured out!",
-      "suggested_fix": "« Je vous ai complètement cerné ! »",
-      "translation_quote": "« J’ai tout compris à votre sujet ! »"
-    },
-    {
-      "location": "Paragraphe sur les démarches suivant les audiences",
+      "location": "HTML, paragraphe sur l’entretien avec la psychiatre",
       "severity": "major",
-      "source_quote": "Standard military procedure mandated that we not be required to serve in any capacity that might violate our conviction",
-      "suggested_fix": "La procédure militaire habituelle exigeait que nous ne soyons pas tenus d’accomplir des tâches susceptibles de contrevenir à nos convictions",
-      "translation_quote": "La procédure militaire habituelle exigeait que nous ne soyons pas tenus d’accomplir des tâches susceptibles de contrevenir à nos convictions"
+      "source_quote": "“As soon as I sat down in her office she said, ‘I’ve got you all figured out!’”",
+      "suggested_fix": "Rétablir la première personne masculine, puisque cette anecdote est racontée par Dean : remplacer « assis » par « assise » dans l’action du narrateur, et accorder les références ultérieures à Dean au masculin, notamment « convaincu ».",
+      "translation_quote": "« Dès que je me suis assis dans son bureau, elle m’a dit… » et « je suis convaincu »"
     },
     {
-      "location": "Paragraphe final avant la signature",
-      "severity": "minor",
-      "source_quote": "His loving-kindness never fails.",
-      "suggested_fix": "Sa bonté ne fait jamais défaut.",
-      "translation_quote": "Sa bonté affectueuse ne fait jamais défaut."
+      "location": "HTML, même paragraphe — propos attribués à la psychiatre",
+      "severity": "major",
+      "source_quote": "“I’ll have you know I’m a card-carrying Methodist!”",
+      "suggested_fix": "Traduire l’expression idiomatique sans lui attribuer une inscription officielle : « … et sachez que je suis méthodiste jusqu’au bout des ongles ! »",
+      "translation_quote": "« … et sachez que je suis une méthodiste dûment inscrite ! »"
+    },
+    {
+      "location": "HTML, paragraphe commençant par « Au cours de ce cheminement… » — citation finale",
+      "severity": "major",
+      "source_quote": "“... For I know whom I have believed, and am persuaded that He is able to keep that which I have committed unto Him against that day.” (II Timothy 1:12)",
+      "suggested_fix": "Rétablir le sens de « what I have committed unto Him » (ce que j’ai confié à Dieu) plutôt que « ce que je lui ai confié », qui inverse l’attribution : « … car je sais en qui j’ai cru, et je suis convaincu qu’il a le pouvoir de garder ce que je lui ai confié jusqu’à ce jour-là. »",
+      "translation_quote": "« … Car je sais en qui j’ai cru, et je suis convaincu qu’il a le pouvoir de garder ce que je lui ai confié jusqu’à ce jour-là. »"
     }
   ],
+  "finished_at": "2026-12-08T21:38:08+00:00",
   "id": "b1f13b8288f674632096e4e26926b698",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "fra",
@@ -210,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +237,7 @@
     "total_reserved_usd": 0.128488,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f5c4e5d665a7a4769e2b6e84a9ad9c7b4e61298f37c6ece201fbed888da3701e",
   "translation_model_actual": "gpt-6-luna"

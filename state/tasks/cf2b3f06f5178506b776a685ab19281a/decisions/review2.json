@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Children need the opportunity…”",
+      "severity": "major",
+      "source_quote": "“When Rebecca was a small girl, she would rinse the dishes for me. I got to the point where I could wash faster when she rinsed them for me.”",
+      "suggested_fix": "Change the first sentence to “রেবেকা যখন ছোট ছিল, তখন সে আমার জন্য বাসনপত্র কুলি করে দিত।” Change the next sentence to “একসময় দেখলাম, সে বাসন কুলি করে দিলে আমি আরও দ্রুত সেগুলো ধুতে পারি।”",
+      "translation_quote": "“রেবেকা যখন ছোট ছিল, তখন সে আমার জন্য বাসনপত্র ধুয়ে দিত। একসময় দেখলাম, সে বাসন ধুয়ে দিলে আমি আরও দ্রুত সেগুলো পরিষ্কার করতে পারি।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

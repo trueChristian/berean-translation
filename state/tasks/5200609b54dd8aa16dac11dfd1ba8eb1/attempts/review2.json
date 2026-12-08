@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 Timothy 2:9-10 quotation\",\"severity\":\"minor\",\"source_quote\":\"“with shamefacedness and sobriety”\",\"suggested_fix\":\"Replace “בביישנות” with “בצניעות” to convey modesty rather than shyness.\",\"translation_quote\":\"“בביישנות ובמתינות”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 357,
+    "content_evidence_truncated": false,
+    "content_sha256": "46ecc4b9ae64476a5398f1d2b16c1a873330a9b7d020aae4c3590b0c8008163c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11495
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

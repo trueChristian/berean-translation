@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 19470
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 156,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12940,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11837,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13096
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article, first paragraph",
+      "location": "Aya ya kwanza chini ya “Dean...”",
       "severity": "major",
-      "source_quote": "“family vacations to the Alamo, Confederate battlegrounds”",
-      "suggested_fix": "Replace “viwanja vya vita vya Muungano” with “viwanja vya vita vya Muungano wa Mataifa ya Konfedereti” to distinguish the Confederate side from the Union.",
-      "translation_quote": "“likizo za familia kwenye Alamo, viwanja vya vita vya Muungano”"
+      "source_quote": "my only brother and I were raised",
+      "suggested_fix": "Mimi na kaka yangu wa pekee tulilelewa",
+      "translation_quote": "mimi na kaka yangu wa pekee tulilelewa"
+    },
+    {
+      "location": "Aya ya kwanza chini ya “Dean...”",
+      "severity": "major",
+      "source_quote": "Confederate battlegrounds",
+      "suggested_fix": "viwanja vya vita vya Muungano wa Majimbo ya Kusini (Confederacy)",
+      "translation_quote": "viwanja vya vita vya Muungano wa Majimbo ya Muungano (Confederacy)"
     }
   ],
+  "finished_at": "2026-12-08T21:38:10+00:00",
   "id": "f09d97db776e468512737450902950a5",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "swa",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.128476,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f5c4e5d665a7a4769e2b6e84a9ad9c7b4e61298f37c6ece201fbed888da3701e",
   "translation_model_actual": "gpt-6-luna"

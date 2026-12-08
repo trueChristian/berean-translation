@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Todas as coisas vãs que mais me encantam...”\",\"severity\":\"major\",\"source_quote\":\"“Is not even our life unworthy to be compared?”\",\"suggested_fix\":\"“Até mesmo a nossa vida não é digna de comparação?”\",\"translation_quote\":\"“Até mesmo a nossa vida não é indigna de comparação?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "e467005f8b8ee7c52485903c30a358b6d78a8ce9613b06e580c027ebd78ce097",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 428,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4538,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3435,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5071
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

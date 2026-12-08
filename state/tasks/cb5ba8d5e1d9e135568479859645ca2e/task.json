@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7017
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 615,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 447,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5092,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3989,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5707
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Absatz 8",
-      "severity": "major",
-      "source_quote": "“Christians were stirred to confession and repentance”",
-      "suggested_fix": "„Christen wurden dazu bewegt, ihre Sünden zu bekennen und umzukehren“",
-      "translation_quote": "„Christen wurden zur Beichte und Umkehr bewegt“"
+      "location": "HTML, paragraph beginning „Erinnern wir uns an die erste Arbeit“",
+      "severity": "minor",
+      "source_quote": "“Seed sown by the wayside, or in stony places, or among thorns, will have its prospects of life severely threatened almost immediately.”",
+      "suggested_fix": "„Samen, der am Wegesrand, auf steinigem Boden oder unter Dornen gesät wird, ist in seinen Lebensaussichten fast sofort stark gefährdet.“",
+      "translation_quote": "„Samen, der am Wegesrand, auf steinigem Boden oder unter Dornen gesät wird, dessen Lebensaussichten sind fast sofort stark gefährdet.“"
     }
   ],
+  "finished_at": "2026-12-08T21:38:09+00:00",
   "id": "cb5ba8d5e1d9e135568479859645ca2e",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "deu",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a9dd4ce7e46240d2e12c8fef6ab979a3d9d2f59d3b1eab4d7a4c3faac62d1d74",
   "translation_model_actual": "gpt-6-luna"

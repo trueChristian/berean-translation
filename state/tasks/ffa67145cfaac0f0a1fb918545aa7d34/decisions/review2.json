@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "«Frykt eller kjærlighet», avsnittet som begynner «Johannes forteller oss»",
+      "severity": "major",
+      "source_quote": "“fear hath torment.” Many of us know what this torment is all about.",
+      "suggested_fix": "Endre sitatet til «frykten innebærer pine» eller en tilsvarende formulering som bevarer betydningen av «torment», og endre «denne plagen» til «denne pinen».",
+      "translation_quote": "«frykten bærer straffen i seg». Mange av oss vet hva denne plagen handler om."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

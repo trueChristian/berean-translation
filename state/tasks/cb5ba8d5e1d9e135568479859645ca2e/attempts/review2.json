@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning „Erinnern wir uns an die erste Arbeit“\",\"severity\":\"minor\",\"source_quote\":\"“Seed sown by the wayside, or in stony places, or among thorns, will have its prospects of life severely threatened almost immediately.”\",\"suggested_fix\":\"„Samen, der am Wegesrand, auf steinigem Boden oder unter Dornen gesät wird, ist in seinen Lebensaussichten fast sofort stark gefährdet.“\",\"translation_quote\":\"„Samen, der am Wegesrand, auf steinigem Boden oder unter Dornen gesät wird, dessen Lebensaussichten sind fast sofort stark gefährdet.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 649,
+    "content_evidence_truncated": false,
+    "content_sha256": "fea66f1635f5067abaeac7bfa688307df3a078479b07b5e86767839499ae7731",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5707
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

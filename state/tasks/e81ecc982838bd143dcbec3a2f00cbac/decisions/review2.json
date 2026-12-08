@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة تحت عنوان «الأمان…»",
+      "severity": "minor",
+      "source_quote": "“That really ties strings.”",
+      "suggested_fix": "استبدلوا «هذا يترك أثرًا عميقًا فيهم» بعبارة أدق في معنى تقوية الروابط، مثل «وهذا يقوّي الروابط بينهم».",
+      "translation_quote": "«هذا يترك أثرًا عميقًا فيهم.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

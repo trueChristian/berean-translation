@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning « Ils le laissèrent alors suspendu à la corde… »\",\"severity\":\"major\",\"source_quote\":\"“In the meantime the officers assembled, and he was urged to confess”\",\"suggested_fix\":\"Replace « on l’exhorta à se confesser » with « on le pressa d’avouer » to convey that they were demanding information, not religious confession.\",\"translation_quote\":\"« Entre-temps, les officiers se rassemblèrent, et on l’exhorta à se confesser »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 545,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf106ce7d0a692c0c1ed95cf6b9c5195344f917b376821110ee24e286755014d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11608
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

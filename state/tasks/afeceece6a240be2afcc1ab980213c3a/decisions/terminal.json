@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ο Ιωάννης μάς λέει…»",
+      "severity": "major",
+      "source_quote": "“fear hath torment.”",
+      "suggested_fix": "Αντικαταστήστε το «ο φόβος φέρνει μαρτύριο» με «ο φόβος φέρνει βασανισμό» ή άλλη φυσική απόδοση της έννοιας «torment».",
+      "translation_quote": "«ο φόβος φέρνει μαρτύριο»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

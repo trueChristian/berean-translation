@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14702
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 590,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 448,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9999,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8896,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10589
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Last section, paragraph beginning « Mais ceux qui refusent… », quotation cited as Ap 22:14",
+      "location": "Illusion #3, paragraph on Paul and being a castaway",
       "severity": "major",
-      "source_quote": "“Blessed are they that do his commandments, that they may have right to the tree of life, and may enter in through the gates into the city.”",
-      "suggested_fix": "Remplacer par : « Heureux ceux qui observent ses commandements, afin d’avoir droit à l’arbre de vie et d’entrer par les portes dans la ville ! »",
-      "translation_quote": "« Heureux ceux qui lavent leurs robes, afin d’avoir droit à l’arbre de vie, et d’entrer par les portes dans la ville ! »"
+      "source_quote": "If the apostle Paul was concerned about being a castaway, how much more should we?",
+      "suggested_fix": "Si l’apôtre Paul craignait d’être disqualifié, à combien plus forte raison devrions-nous nous en préoccuper ?",
+      "translation_quote": "Si l’apôtre Paul craignait d’être disqualifié, à combien plus forte raison devrions-nous l’être ?"
     }
   ],
+  "finished_at": "2026-12-08T21:38:10+00:00",
   "id": "fcf2afdf074b319d1346d9294fac5f83",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "fra",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090593,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "297634720821724691ee6015e693dd17da9455326e05919315db43625b9540e9",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة تحت عنوان «الأمان…»\",\"severity\":\"minor\",\"source_quote\":\"“That really ties strings.”\",\"suggested_fix\":\"استبدلوا «هذا يترك أثرًا عميقًا فيهم» بعبارة أدق في معنى تقوية الروابط، مثل «وهذا يقوّي الروابط بينهم».\",\"translation_quote\":\"«هذا يترك أثرًا عميقًا فيهم.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa78a4da9f5333588be612273f9fc5b0f698a50ee328d6156bee36ccc492dff3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9831
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

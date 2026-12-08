@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd5de483-5de4-4947-b12f-84c9857f248f",
+    "response_id": "chatcmpl-EswoxfmBve5pEFU0yt6hD6k3LsxHd",
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6316
+    }
+  },
+  "received_at": "2026-12-08T21:38:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “Forbid it, Lord, that I should boast...”",
+        "severity": "minor",
+        "source_quote": "Forbid it, Lord, that I should glory in any other.",
+        "suggested_fix": "Ας μην το επιτρέψεις, Κύριε, να καυχηθώ για οτιδήποτε άλλο.",
+        "translation_quote": "Ας μην το επιτρέψεις, Κύριε, να δοξαστώ σε οτιδήποτε άλλο."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

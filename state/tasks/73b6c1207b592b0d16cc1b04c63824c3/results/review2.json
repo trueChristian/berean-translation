@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4e9c497-e203-46b3-a6e6-a81c5208f0a6",
+    "response_id": "chatcmpl-EswGICtGL0Okx7p7OTx5sknzzD4ZL",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11072,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9969,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12054
+    }
+  },
+  "received_at": "2026-12-08T21:38:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הפסקה תחת הכותרת ״אמונה או פחד״",
+        "severity": "minor",
+        "source_quote": "I found a bumper sticker that read “Faith or Fear.”",
+        "suggested_fix": "החליפו את ״מדבקה לפגוש״ ב״מדבקה לפגוש המכונית״ או ״מדבקת פגוש״.",
+        "translation_quote": "מצאתי מדבקה לפגוש שעליה נכתב: ״אמונה או פחד״."
+      },
+      {
+        "location": "הפסקה האחרונה לפני ״האם תצטרפו אליי?״",
+        "severity": "minor",
+        "source_quote": "Does it provide a way of escape when conviction comes?",
+        "suggested_fix": "החליפו את ״כשבאה ההרשעה״ ב״כשהתוכחה על החטא באה״.",
+        "translation_quote": "האם היא מציעה דרך מילוט כשבאה ההרשעה?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

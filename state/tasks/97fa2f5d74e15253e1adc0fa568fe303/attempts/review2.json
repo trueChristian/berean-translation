@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jeremiah 9:17–21 quotation\",\"severity\":\"major\",\"source_quote\":\"“because we have forsaken the land, because our dwellings have cast us out.”\",\"suggested_fix\":\"Ganti bagian tersebut menjadi: “sebab kita telah meninggalkan negeri ini, sebab tempat tinggal kita telah mengusir kita.”\",\"translation_quote\":\"“sebab kita telah meninggalkan negeri ini, dan tempat tinggal kita telah diruntuhkan.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "eae3dc871274ed980c452228b24973412e74892ecb0f1005f1bb07764f6c090c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 879,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15922
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

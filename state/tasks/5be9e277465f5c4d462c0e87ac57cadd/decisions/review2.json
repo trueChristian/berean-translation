@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo «Sicurezza…»",
+      "severity": "major",
+      "source_quote": "“That really ties strings.”",
+      "suggested_fix": "Sostituire con «Questo crea davvero un legame» (o altra resa che esprima il rafforzamento del legame affettivo).",
+      "translation_quote": "«Questo crea davvero un legame.»"
+    },
+    {
+      "location": "Parabola, primo paragrafo",
+      "severity": "major",
+      "source_quote": "“He would not put his hand in my Father’s hand.”",
+      "suggested_fix": "Correggere in «Non voleva mettere la mano nella mano di mio Padre» per mantenere il cambio di prospettiva del narratore.",
+      "translation_quote": "«Non voleva mettere la mano nella mano di mio Padre.»"
+    },
+    {
+      "location": "Parabola, terzo paragrafo",
+      "severity": "major",
+      "source_quote": "“He looked up lovingly, trustingly, and eagerly into the Father’s face.”",
+      "suggested_fix": "Correggere «con amore, fiducia e impazienza» in «con amore, fiducia e impaziente attesa» (o «con grande desiderio»), così da rendere il senso positivo di “eagerly”.",
+      "translation_quote": "«Guardò il Padre in volto con amore, fiducia e impazienza.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

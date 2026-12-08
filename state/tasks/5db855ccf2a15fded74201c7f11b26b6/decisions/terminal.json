@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraf tentang Denny Kenaston",
+      "severity": "major",
+      "source_quote": "“Follow Me and I will make you fishers of men”",
+      "suggested_fix": "“Ikutlah Aku, dan Aku akan menjadikan kamu penjala manusia.”",
+      "translation_quote": "“Ikutlah Aku, dan Aku akan menjadikan kamu penjala manusia”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

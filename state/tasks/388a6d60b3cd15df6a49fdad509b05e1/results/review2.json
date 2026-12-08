@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e74cf1f9-f348-4554-ac81-4ce82bb517b7",
+    "response_id": "chatcmpl-EswmEWabq8J06aat8W6NCP0BQE55j",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4796,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3693,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5476
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final letter, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“God is a merciful God that he sent someone to fellowship with us.”",
+        "suggested_fix": "Replace “להתאחד איתנו באמונה” with “לקיים איתנו אחווה” to convey fellowship rather than union in faith.",
+        "translation_quote": "“אלוהים רחום, והוא שלח מישהו להתאחד איתנו באמונה.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

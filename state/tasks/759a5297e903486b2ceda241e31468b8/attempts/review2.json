@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo de definición «Amazement»\",\"severity\":\"minor\",\"source_quote\":\"Amazement—astonishment; confusion or perplexity from a sudden impression of fear, surprise, or wonder\",\"suggested_fix\":\"<p><em>Asombro</em>—asombro; confusión o desconcierto ante una impresión repentina de miedo, sorpresa o admiración</p>\",\"translation_quote\":\"<p><em>Intimidación</em>—asombro; confusión o desconcierto ante una impresión repentina de miedo, sorpresa o admiración</p>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 551,
+    "content_evidence_truncated": false,
+    "content_sha256": "b98a56fc51656643dae851a5408740328cb8e7d8a094918e4a439cd31b5ae91b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10263,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9160,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11143
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

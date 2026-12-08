@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parabel, eerste alinea\",\"severity\":\"major\",\"source_quote\":\"“The Father has power to send them crashing down, struck by His thunderbolts.”\",\"suggested_fix\":\"‘De Vader kan ze met zijn bliksemstralen laten neerstorten.’\",\"translation_quote\":\"‘De Vader kan ze met zijn donderslagen laten neerstorten.’\"},{\"location\":\"Parabel, eerste alinea\",\"severity\":\"major\",\"source_quote\":\"“I wondered. I had been so serious and conscientious.”\",\"suggested_fix\":\"‘Ik vroeg me af. Ik was zo ernstig en gewetensvol geweest.’\",\"translation_quote\":\"‘Ik vroeg me af waarom. Ik was zo ernstig en gewetensvol geweest.’\"},{\"location\":\"Parabel, tweede alinea\",\"severity\":\"major\",\"source_quote\":\"“I wondered. I had taught him so many, many things.”\",\"suggested_fix\":\"‘Ik vroeg me af. Ik had hem zoveel, zoveel dingen geleerd.’\",\"translation_quote\":\"‘Ik vroeg me af waarom. Ik had hem zoveel, zoveel dingen geleerd.’\"},{\"location\":\"Liefde, alinea over vertrouwen\",\"severity\":\"major\",\"source_quote\":\"“I’ve heard in wedding ceremonies about ‘letting the arrow go.’”\",\"suggested_fix\":\"‘Ik heb tijdens huwelijksceremonies horen spreken over “de pijl loslaten”.’\",\"translation_quote\":\"‘Ik heb tijdens huwelijksceremonies horen spreken over ‘de pijl loslaten’.’\"},{\"location\":\"Liefde, alinea over ervaringen delen\",\"severity\":\"major\",\"source_quote\":\"“We don’t need money or gifts to show them love.”\",\"suggested_fix\":\"‘We hebben geen geld of geschenken nodig om hun onze liefde te tonen.’\",\"translation_quote\":\"‘We hebben geen geld of geschenken nodig om hun liefde te tonen.’\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1698,
+    "content_evidence_truncated": false,
+    "content_sha256": "606d269b55b3fe9166e53c8d480c4d6a2eccace97ab4e58550eada2f3a35c156",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 405,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8539
+      },
+      "total_tokens": 8947
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

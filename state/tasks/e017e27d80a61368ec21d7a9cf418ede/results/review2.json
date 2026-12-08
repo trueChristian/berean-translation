@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80cc62ad-f414-4919-aeb4-453dda26f16b",
+    "response_id": "chatcmpl-EswFaHDGVdpdf8X02qQ50P6JElm0m",
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10510,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9407,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11302
+    }
+  },
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Eens gebeurde het ook”",
+        "severity": "minor",
+        "source_quote": "The clerk quickly came to him, sat down, and asked him what he wanted, that he had sent for him.",
+        "suggested_fix": "De klerk kwam snel naar hem toe, ging zitten en vroeg wat hij wilde, aangezien hij hem had laten komen.",
+        "translation_quote": "De klerk kwam snel, ging zitten en vroeg hem wat hij wilde, dat hij hem had laten komen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

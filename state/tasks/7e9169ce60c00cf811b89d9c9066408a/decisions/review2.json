@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 5, paragraph 2",
+      "severity": "major",
+      "source_quote": "The Pentecostal Free Will Baptist Church.",
+      "suggested_fix": "Substitua «a Igreja Batista Pentecostal de Livre-Arbítrio» por «a Igreja Batista Pentecostal de Livre-Arbítrio» somente se esse for o nome oficial; caso contrário, preserve o nome próprio em inglês: «The Pentecostal Free Will Baptist Church» (ou use uma tradução que mantenha corretamente “Free Will Baptist”).",
+      "translation_quote": "a Igreja Batista Pentecostal de Livre-Arbítrio."
+    },
+    {
+      "location": "Section 5, paragraph 2",
+      "severity": "major",
+      "source_quote": "Others assured us to preach the gospel in the church.",
+      "suggested_fix": "Reformule para transmitir que outras pessoas lhes deram segurança/garantia quanto a pregar na igreja, sem acrescentar que lhes disseram que poderiam fazê-lo; por exemplo: «Outros nos asseguraram sobre pregar o evangelho na igreja.»",
+      "translation_quote": "Outros nos asseguraram que poderíamos pregar o evangelho na igreja."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

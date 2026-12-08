@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7595
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 706,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 607,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5281,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4178,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5987
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "शीर्षक; अनुच्छेद 5; अंतिम अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“Preparing The Ground For REVIVAL”; “The present obvious dearth of revival”; “we had no great revival.”",
-      "suggested_fix": "इन सभी जगहों पर “पुनरुत्थान” के स्थान पर आत्मिक जागृति के अर्थ वाला “जागृति” (या “आत्मिक जागृति”) लिखें; उदाहरण: “जागृति के लिए भूमि तैयार करना,” “जागृति की स्पष्ट कमी,” और “कोई बड़ी जागृति नहीं हुई।”",
-      "translation_quote": "“पुनरुत्थान के लिए भूमि तैयार करना”; “आज पुनरुत्थान की स्पष्ट कमी”; “कोई बड़ा पुनरुत्थान नहीं हुआ।”"
-    },
-    {
-      "location": "अनुच्छेद 7",
+      "location": "पाँचवाँ अनुच्छेद",
       "severity": "minor",
-      "source_quote": "“The Lord used His Word to create deep conviction of heart.”",
-      "suggested_fix": "“conviction” को हिंदी में अनुवाद करें, जैसे: “प्रभु ने अपने वचन के द्वारा हृदय में गहरी दोष-भावना उत्पन्न की।”",
-      "translation_quote": "“प्रभु ने अपने वचन के द्वारा हृदय में गहरी conviction उत्पन्न की।”"
+      "source_quote": "“a smoking heap of refuse”",
+      "suggested_fix": "“कचरे के धुएँ छोड़ते ढेर”",
+      "translation_quote": "“कचरे के धुएँ देते ढेर”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:05+00:00",
   "id": "6487f63e82c7a0505568d9b2e231b90f",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "hin",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087999,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a9dd4ce7e46240d2e12c8fef6ab979a3d9d2f59d3b1eab4d7a4c3faac62d1d74",
   "translation_model_actual": "gpt-6-luna"

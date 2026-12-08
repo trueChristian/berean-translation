@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph under “Forbid it, Lord, that I should boast...”\",\"severity\":\"minor\",\"source_quote\":\"Forbid it, Lord, that I should glory in any other.\",\"suggested_fix\":\"Ας μην το επιτρέψεις, Κύριε, να καυχηθώ για οτιδήποτε άλλο.\",\"translation_quote\":\"Ας μην το επιτρέψεις, Κύριε, να δοξαστώ σε οτιδήποτε άλλο.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 486,
+    "content_evidence_truncated": false,
+    "content_sha256": "18c90eacea21e9754e67e67fa8e1f33866665ddc9e8c795ab488fb2c863b0f25",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6316
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dfba4517-c4f6-4f52-aa02-3beff303fec4",
+    "response_id": "chatcmpl-EswFIGUebl6zY9FbSI8fD3HrEK7xN",
+    "usage": {
+      "completion_tokens": 156,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13096
+    }
+  },
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aya ya kwanza chini ya “Dean...”",
+        "severity": "major",
+        "source_quote": "my only brother and I were raised",
+        "suggested_fix": "Mimi na kaka yangu wa pekee tulilelewa",
+        "translation_quote": "mimi na kaka yangu wa pekee tulilelewa"
+      },
+      {
+        "location": "Aya ya kwanza chini ya “Dean...”",
+        "severity": "major",
+        "source_quote": "Confederate battlegrounds",
+        "suggested_fix": "viwanja vya vita vya Muungano wa Majimbo ya Kusini (Confederacy)",
+        "translation_quote": "viwanja vya vita vya Muungano wa Majimbo ya Muungano (Confederacy)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

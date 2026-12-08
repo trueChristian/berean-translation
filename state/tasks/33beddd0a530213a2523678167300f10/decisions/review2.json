@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Όσο αφορά τον στολισμό»",
+      "severity": "minor",
+      "source_quote": "Concerning adornment, are we sowing the thought…",
+      "suggested_fix": "Change «Όσο αφορά τον στολισμό» to «Όσον αφορά τον στολισμό».",
+      "translation_quote": "Όσο αφορά τον στολισμό, σπέρνουμε την ιδέα…"
+    },
+    {
+      "location": "Paragraph beginning «Όσο αφορά την ανοησία και την έκλυση»",
+      "severity": "minor",
+      "source_quote": "Concerning foolishness and looseness, if we are grounded…",
+      "suggested_fix": "Change «Όσο αφορά την ανοησία και την έκλυση» to «Όσον αφορά την ανοησία και την έκλυση».",
+      "translation_quote": "Όσο αφορά την ανοησία και την έκλυση, αν είμαστε θεμελιωμένοι…"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

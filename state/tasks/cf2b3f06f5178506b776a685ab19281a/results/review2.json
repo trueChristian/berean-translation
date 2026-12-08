@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d89a298-f541-4ae6-aefc-36d7340880bf",
+    "response_id": "chatcmpl-EswGE7f9jpmPPSbj1ZhxA4g3pKDXE",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10536
+    }
+  },
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Children need the opportunity…”",
+        "severity": "major",
+        "source_quote": "“When Rebecca was a small girl, she would rinse the dishes for me. I got to the point where I could wash faster when she rinsed them for me.”",
+        "suggested_fix": "Change the first sentence to “রেবেকা যখন ছোট ছিল, তখন সে আমার জন্য বাসনপত্র কুলি করে দিত।” Change the next sentence to “একসময় দেখলাম, সে বাসন কুলি করে দিলে আমি আরও দ্রুত সেগুলো ধুতে পারি।”",
+        "translation_quote": "“রেবেকা যখন ছোট ছিল, তখন সে আমার জন্য বাসনপত্র ধুয়ে দিত। একসময় দেখলাম, সে বাসন ধুয়ে দিলে আমি আরও দ্রুত সেগুলো পরিষ্কার করতে পারি।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

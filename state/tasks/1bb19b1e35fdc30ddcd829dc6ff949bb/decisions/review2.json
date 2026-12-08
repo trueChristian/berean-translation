@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "אשליה מס׳ 1, הציטוט מאפסים 1:6–7",
+      "severity": "major",
+      "source_quote": "“To the praise of the glory of his grace, wherein he hath made us accepted in the beloved.”",
+      "suggested_fix": "לתהילת כבוד חסדו, אשר בו קיבל אותנו לרצון באהובו. בו יש לנו פדות בדמו, סליחת החטאים, לפי עושר חסדו.",
+      "translation_quote": "״לתהילת חסדו, אשר העניק לנו את חסדו באהובו. בו יש לנו פדות בדמו, סליחת החטאים, לפי עושר חסדו.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

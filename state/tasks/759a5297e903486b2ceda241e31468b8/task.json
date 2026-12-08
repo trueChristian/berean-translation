@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 15044
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 880,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 715,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10263,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9160,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11143
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "1 Pedro 3:3-6, cita",
-      "severity": "major",
-      "source_quote": "“of wearing of apparel”",
-      "suggested_fix": "Sustituir «vestidos lujosos» por «ropa» o «vestimenta», sin añadir la idea de lujo.",
-      "translation_quote": "«oro o vestidos lujosos»"
-    },
-    {
-      "location": "Isaías 61:10, cita",
-      "severity": "major",
-      "source_quote": "“as a bridegroom decketh himself with ornaments”",
-      "suggested_fix": "Cambiar «con una corona» por «con adornos» para conservar la imagen de la cita fuente.",
-      "translation_quote": "«como el novio se adorna con una corona»"
+      "location": "Párrafo de definición «Amazement»",
+      "severity": "minor",
+      "source_quote": "Amazement—astonishment; confusion or perplexity from a sudden impression of fear, surprise, or wonder",
+      "suggested_fix": "<p><em>Asombro</em>—asombro; confusión o desconcierto ante una impresión repentina de miedo, sorpresa o admiración</p>",
+      "translation_quote": "<p><em>Intimidación</em>—asombro; confusión o desconcierto ante una impresión repentina de miedo, sorpresa o admiración</p>"
     }
   ],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "759a5297e903486b2ceda241e31468b8",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "spa",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.090858,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
   "translation_model_actual": "gpt-6-luna"

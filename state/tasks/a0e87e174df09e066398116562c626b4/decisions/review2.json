@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Bödlarna sade”",
+      "severity": "major",
+      "source_quote": "“the lady of the castle had interceded for him, that they should torture him no longer.”",
+      "suggested_fix": "Ändra till exempelvis: ”Då kom rådet tillbaka och sade att slottsfrun hade ingripit till hans förmån och begärt att de inte skulle tortera honom mer.”",
+      "translation_quote": "“slottsfrun hade bett för honom och att de inte skulle tortera honom mer.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

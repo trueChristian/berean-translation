@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “De predikant en een paar vrienden kwamen…”\",\"severity\":\"minor\",\"source_quote\":\"“The ministry and a few friends came to be with us”\",\"suggested_fix\":\"“Mensen van de gemeente en een paar vrienden kwamen bij ons zijn”\",\"translation_quote\":\"“De predikant en een paar vrienden kwamen bij ons zitten”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 413,
+    "content_evidence_truncated": false,
+    "content_sha256": "6974523ee0d3ad773e1416184695a402126b0ff5da2a223b4b5b766ffd35ef9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 931,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 816,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15233
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

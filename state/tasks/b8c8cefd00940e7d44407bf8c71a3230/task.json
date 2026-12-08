@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 9127
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 914,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 624,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6324,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5221,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7238
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph on Rick Leibee’s teachings, final sentence",
+      "location": "Article, paragraph 1",
       "severity": "major",
-      "source_quote": "“the battle of Iwo Jima was won one inch at a time”",
-      "suggested_fix": "Replace “vita vya Iwo Jima vilishindwa inchi moja baada ya nyingine” with “vita vya Iwo Jima vilishindwa kwa kusonga mbele inchi moja baada ya nyingine” to convey that the battle was won incrementally.",
-      "translation_quote": "“vita vya Iwo Jima vilishindwa inchi moja baada ya nyingine”"
+      "source_quote": "I would not hold anything back from God that He asked of me.",
+      "suggested_fix": "Replace “sitamficha Mungu chochote atakachoniomba” with “sit anyima Mungu chochote atakachoniomba” (without the space: “sit amnyima” is not correct; use “sit amnyima” only if rephrasing). A clear correction is: “Nisingemnyima Mungu chochote ambacho angeniomba.”",
+      "translation_quote": "sit amficha Mungu chochote atakachoniomba."
+    },
+    {
+      "location": "Article, paragraph on Rick Leibee and Iwo Jima",
+      "severity": "major",
+      "source_quote": "He said that the battle of Iwo Jima was won one inch at a time",
+      "suggested_fix": "Replace “vita vya Iwo Jima vilishindwa kwa kusonga mbele inchi moja baada ya nyingine” with “ushindi katika vita vya Iwo Jima ulipatikana kwa kusonga mbele inchi moja baada ya nyingine.”",
+      "translation_quote": "Alisema kwamba vita vya Iwo Jima vilishindwa kwa kusonga mbele inchi moja baada ya nyingine"
     }
   ],
+  "finished_at": "2026-12-08T21:38:08+00:00",
   "id": "b8c8cefd00940e7d44407bf8c71a3230",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "swa",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.088705,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2d8108a-cd8c-4790-91de-4a57ee2e470d",
+    "response_id": "chatcmpl-EswFnq5KrjOOq1EuEVCJ6jRN7evIw",
+    "usage": {
+      "completion_tokens": 93,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5065,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3962,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5158
+    }
+  },
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo 4",
+        "severity": "major",
+        "source_quote": "“What hath man wrought? I must have one!”",
+        "suggested_fix": "«Che cosa ha fatto l’uomo! Devo averne uno!»",
+        "translation_quote": "«Che cosa ha fatto l'uomo! Devo averne uno!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

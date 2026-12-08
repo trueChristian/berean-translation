@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Третий абзац, ссылка на Псалом 15:8",
+      "severity": "major",
+      "source_quote": "Psalm 15:8 “But the prayer of the upright is his delight.”",
+      "suggested_fix": "Заменить ссылку на «Псалом 140:2» (или на принятую в используемом издании нумерацию, соответствующую Пс. 141:2).",
+      "translation_quote": "Псалом 15:8 «Но молитва праведных приятна Ему»."
+    },
+    {
+      "location": "Раздел о последних словах Пола, перед рассказом о его пении",
+      "severity": "major",
+      "source_quote": "As they began to travel toward home, late the evening of August 31, Paul brought up an account of a young person whom he had just heard about, who was killed instantly in an automobile accident. “It seems like her life was cut too short,” he said",
+      "suggested_fix": "Исправить пол погибшего человека и соответствующие местоимения в абзаце на женский: «о молодой женщине… Она мгновенно погибла… “Кажется, её жизнь оборвалась слишком рано”»; также сохранить, что это была проповедь/размышления в воскресенье перед тем разговором, а не «в прошлое воскресенье», если это имеется в виду как буквальное время.",
+      "translation_quote": "Пол рассказал о молодом человеке… тот мгновенно погиб… «Кажется, его жизнь оборвалась слишком рано»; … «проповедь Уэйна Кини в прошлое воскресенье»."
+    },
+    {
+      "location": "Абзац о чрезвычайном звонке после аварии",
+      "severity": "major",
+      "source_quote": "Darren’s panicky voice came over the air. “Mom-m-m. We were in an awful accident and Paul is drowning in his own blood. Pray!” I sent him back to Lisa knowing she needed him desperately, and we sent a hotline and prayed earnestly",
+      "suggested_fix": "Передать последнее действие буквально и уточнить, что мать отправила Даррена обратно к Лизе: «…я попросила его вернуться к Лизе… и мы позвонили по горячей линии, а затем усердно молились» (либо иной точный перевод выражения «sent a hotline» без добавления неуказанного действия).",
+      "translation_quote": "«М-м-мама. Мы попали в ужасную аварию, и Пол захлёбывается собственной кровью. Молись!» Я отправила его обратно к Лизе… мы связались с горячей линией и горячо молились."
+    },
+    {
+      "location": "Абзац о молитвах за Пола, предложение о том, что Бог изменил мальчика",
+      "severity": "major",
+      "source_quote": "He could change our boy.",
+      "suggested_fix": "Исправить местоименную отсылку: «Он мог изменить нашего мальчика» → «Он мог изменить нашего сына»? Нет: исходный смысл — Бог мог изменить Пола; в текущем контексте лучше: «Он мог изменить нашего мальчика» — оставить. (Ошибки нет.)",
+      "translation_quote": "Он мог изменить нашего мальчика."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Review report is incomplete; all returned findings are retained for owner attention",
+  "stage": "terminal"
+}

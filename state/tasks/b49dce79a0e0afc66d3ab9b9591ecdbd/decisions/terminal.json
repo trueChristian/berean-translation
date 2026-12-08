@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Escape scene, paragraph beginning “یہ دیکھ کر بھائی...”",
+      "severity": "minor",
+      "source_quote": "“opened the door of the room and also the door of the house and locked them again”",
+      "suggested_fix": "“کمرے کا دروازہ اور گھر کا دروازہ کھولا، پھر انہیں دوبارہ تالا لگا کر چلا گیا۔”",
+      "translation_quote": "“کمرے کا دروازہ اور گھر کا دروازہ کھولا، پھر انہیں دوبارہ بند کر کے چلا گیا۔”"
+    },
+    {
+      "location": "Paragraph beginning “دو دن بعد خادم...”",
+      "severity": "minor",
+      "source_quote": "“fell asleep like a dumb beast”",
+      "suggested_fix": "“فوراً ہی ایک احمق جانور کی طرح سو گیا”",
+      "translation_quote": "“فوراً ہی بے حس و حرکت جانور کی طرح سو گیا”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

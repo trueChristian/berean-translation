@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Aya ya kwanza chini ya “Dean...”",
+      "severity": "major",
+      "source_quote": "my only brother and I were raised",
+      "suggested_fix": "Mimi na kaka yangu wa pekee tulilelewa",
+      "translation_quote": "mimi na kaka yangu wa pekee tulilelewa"
+    },
+    {
+      "location": "Aya ya kwanza chini ya “Dean...”",
+      "severity": "major",
+      "source_quote": "Confederate battlegrounds",
+      "suggested_fix": "viwanja vya vita vya Muungano wa Majimbo ya Kusini (Confederacy)",
+      "translation_quote": "viwanja vya vita vya Muungano wa Majimbo ya Muungano (Confederacy)"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6284372a-ce92-436b-8590-eed9d433c98e",
+    "response_id": "chatcmpl-EswFHEQuxHkvenKje3KnfXKJ3zEsI",
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6917
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «В тот вечер на служении…»",
+        "severity": "minor",
+        "source_quote": "“at 11:30 PM”",
+        "suggested_fix": "Уточнить ночное время: заменить «в 11:30» на «в 23:30».",
+        "translation_quote": "«в среду вечером, в 11:30»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Illusion #3, paragraph on Paul and being a castaway\",\"severity\":\"major\",\"source_quote\":\"If the apostle Paul was concerned about being a castaway, how much more should we?\",\"suggested_fix\":\"Si l’apôtre Paul craignait d’être disqualifié, à combien plus forte raison devrions-nous nous en préoccuper ?\",\"translation_quote\":\"Si l’apôtre Paul craignait d’être disqualifié, à combien plus forte raison devrions-nous l’être ?\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 519,
+    "content_evidence_truncated": false,
+    "content_sha256": "465a8c2d9bfb4e90a8304a3cfa943d34c423217f7c6d555f40baff0581142f7a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8896,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10589
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

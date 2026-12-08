@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद, संपादकीय भूमिका\",\"severity\":\"minor\",\"source_quote\":\"Tania helps with copyediting.\",\"suggested_fix\":\"“तानिया कॉपीएडिटिंग में मदद करती हैं।”\",\"translation_quote\":\"तानिया प्रूफ़रीडिंग में मदद करती हैं।\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 478,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f1583fe718fd5ebe107f4f5adfdc934bc93a896a8500b9b98db76f646927111",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12970,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11867,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13802
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

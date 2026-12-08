@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Illusion #3, paragraph beginning “Daar word vir ons gesê”\",\"severity\":\"minor\",\"source_quote\":\"A new convert was told that even if he went into a bank...\",\"suggested_fix\":\"Change “’n Nuwe bekeerling is vertel” to “Daar is vir ’n nuwe bekeerling gesê”.\",\"translation_quote\":\"’n Nuwe bekeerling is vertel dat selfs as hy ’n bank sou binnegaan\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "7fcb04f2d0550f28ee58dc36009e39390d2d471410a1d01f931ef232e33f0ada",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11061
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"we can thwart God’s plans and cheat ourselves and our families\",\"suggested_fix\":\"Foi-nos mostrado como podemos frustrar os planos de Deus e prejudicar a nós mesmos e às nossas famílias quando não encontramos uma comunidade de crentes da qual possamos fazer parte.\",\"translation_quote\":\"podemos frustrar os planos de Deus e privar a nós mesmos e às nossas famílias de bênçãos\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 514,
+    "content_evidence_truncated": false,
+    "content_sha256": "c0ed795929056f952e45d90e53a0e55959515541f2a5caa0aad250d74959f770",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6742
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

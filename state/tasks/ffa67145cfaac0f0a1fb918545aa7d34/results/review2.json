@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c90e27e5-1e83-49b6-bc9a-a736cdf50340",
+    "response_id": "chatcmpl-EswG5R7d8MEYHu7L3bZSKoEfBysew",
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 795,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11977
+    }
+  },
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Frykt eller kjærlighet», avsnittet som begynner «Johannes forteller oss»",
+        "severity": "major",
+        "source_quote": "“fear hath torment.” Many of us know what this torment is all about.",
+        "suggested_fix": "Endre sitatet til «frykten innebærer pine» eller en tilsvarende formulering som bevarer betydningen av «torment», og endre «denne plagen» til «denne pinen».",
+        "translation_quote": "«frykten bærer straffen i seg». Mange av oss vet hva denne plagen handler om."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c4ed045-3d50-41e5-8e20-4f4879dcacea",
+    "response_id": "chatcmpl-EswEqLWG3zrk3wJKD1l3I7LZdE5VX",
+    "usage": {
+      "completion_tokens": 249,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4544,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3441,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4793
+    }
+  },
+  "received_at": "2026-12-08T21:38:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 5, paragraph 2",
+        "severity": "major",
+        "source_quote": "The Pentecostal Free Will Baptist Church.",
+        "suggested_fix": "Substitua «a Igreja Batista Pentecostal de Livre-Arbítrio» por «a Igreja Batista Pentecostal de Livre-Arbítrio» somente se esse for o nome oficial; caso contrário, preserve o nome próprio em inglês: «The Pentecostal Free Will Baptist Church» (ou use uma tradução que mantenha corretamente “Free Will Baptist”).",
+        "translation_quote": "a Igreja Batista Pentecostal de Livre-Arbítrio."
+      },
+      {
+        "location": "Section 5, paragraph 2",
+        "severity": "major",
+        "source_quote": "Others assured us to preach the gospel in the church.",
+        "suggested_fix": "Reformule para transmitir que outras pessoas lhes deram segurança/garantia quanto a pregar na igreja, sem acrescentar que lhes disseram que poderiam fazê-lo; por exemplo: «Outros nos asseguraram sobre pregar o evangelho na igreja.»",
+        "translation_quote": "Outros nos asseguraram que poderíamos pregar o evangelho na igreja."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

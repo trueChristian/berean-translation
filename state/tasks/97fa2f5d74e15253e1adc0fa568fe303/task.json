@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 22333
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1011,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 879,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14911,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13808,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15922
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Ayat-ayat berikut berasal dari Perjanjian Lama”",
+      "location": "Jeremiah 9:17–21 quotation",
       "severity": "major",
-      "source_quote": "“These women and their daughters were called to weep for the salvation of their people.”",
-      "suggested_fix": "“Para perempuan itu dan anak-anak perempuan mereka dipanggil untuk meratap demi keselamatan bangsa mereka.”",
-      "translation_quote": "“Para perempuan itu dan anak-anak perempuan mereka dipanggil untuk meratapi keselamatan bangsa mereka.”"
+      "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
+      "suggested_fix": "Ganti bagian tersebut menjadi: “sebab kita telah meninggalkan negeri ini, sebab tempat tinggal kita telah mengusir kita.”",
+      "translation_quote": "“sebab kita telah meninggalkan negeri ini, dan tempat tinggal kita telah diruntuhkan.”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:07+00:00",
   "id": "97fa2f5d74e15253e1adc0fa568fe303",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "ind",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.13026,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

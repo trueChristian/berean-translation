@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 1",
+      "severity": "major",
+      "source_quote": "“Some iconoclasm was necessary.”",
+      "suggested_fix": "“Kupinga baadhi ya mifumo ya kimapokeo kulikuwa kwa lazima.”",
+      "translation_quote": "“Uharibifu fulani wa sanamu za ibada ulikuwa wa lazima.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

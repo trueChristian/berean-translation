@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 20697
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 833,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 693,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13175,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12072,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14008
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
       "location": "Paragraph beginning «Ο Ιωάννης μάς λέει…»",
       "severity": "major",
-      "source_quote": "“the end of the commandment,” which is “charity out of a pure heart,” our fear (the unhealthy kind) is displaced by agape love.",
-      "suggested_fix": "Αντικαταστήστε το «στο τέλος της εντολής» με «ο σκοπός της εντολής» και το «την αγάπη της αγάπης» με «την αγάπη άγαπη» ή «την αγάπη του Θεού».",
-      "translation_quote": "«στο τέλος της εντολής», που είναι «η αγάπη από καθαρή καρδιά», ο φόβος μας (ο ανθυγιεινός) παραμερίζεται από την αγάπη της αγάπης."
-    },
-    {
-      "location": "Paragraph beginning «Ο Ιωάννης μάς λέει…»",
-      "severity": "major",
       "source_quote": "“fear hath torment.”",
-      "suggested_fix": "Αντικαταστήστε το «ο φόβος έχει κόλαση» με «ο φόβος έχει μαρτύριο» ή «ο φόβος προκαλεί μαρτύριο».",
-      "translation_quote": "«ο φόβος έχει κόλαση»"
+      "suggested_fix": "Αντικαταστήστε το «ο φόβος φέρνει μαρτύριο» με «ο φόβος φέρνει βασανισμό» ή άλλη φυσική απόδοση της έννοιας «torment».",
+      "translation_quote": "«ο φόβος φέρνει μαρτύριο»"
     }
   ],
+  "finished_at": "2026-12-08T21:38:07+00:00",
   "id": "afeceece6a240be2afcc1ab980213c3a",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "ell",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.091166,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "92621598f582e11fe16fe317a53293e6ca168d459dd7f60ab0ce495441055424",
   "translation_model_actual": "gpt-6-luna"

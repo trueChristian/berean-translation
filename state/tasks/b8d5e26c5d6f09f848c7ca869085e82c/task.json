@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,89 @@
         },
         "total_tokens": 8378
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 844,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5956,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4853,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6800
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "title",
+      "location": "第5段，年轻人受洗后军职去向",
       "severity": "major",
-      "source_quote": "RISE UP, O MEN OF GOD!",
-      "suggested_fix": "起来吧，神的众男子！",
-      "translation_quote": "起来吧，神的子民！"
+      "source_quote": "officially giving up his position in the US Army to become a soldier in the army of the Lord Jesus Christ.",
+      "suggested_fix": "…正式辞去自己在美国陆军中的职务，成为主耶稣基督军队的一名士兵。",
+      "translation_quote": "正式放弃了自己在美国陆军中的职位，成为主耶稣基督军队的一名士兵。"
+    },
+    {
+      "location": "第7段，悔改与罪的权势",
+      "severity": "major",
+      "source_quote": "God is always willing not only to forgive but also to break the power of sin over us.",
+      "suggested_fix": "…神总是愿意不仅赦免我们，也打破罪对我们的权势。",
+      "translation_quote": "神总是愿意赦免我们，也愿意打破罪对我们的辖制。"
+    },
+    {
+      "location": "第9段，毛泽东与中国",
+      "severity": "major",
+      "source_quote": "used them to create an emptiness in people’s lives so that today Christ is being glorified in China.",
+      "suggested_fix": "…借着他们使人们的生命变得空虚，以致今天基督在中国得着荣耀。",
+      "translation_quote": "神如何借着毛泽东这样决心消灭一切宗教的人，使人们的生命变得空虚，以致今天基督在中国得着荣耀。"
+    },
+    {
+      "location": "第10段，服事基督",
+      "severity": "major",
+      "source_quote": "If Jesus Christ does not change your life, then you are not serving the Jesus of the Bible.",
+      "suggested_fix": "如果耶稣基督没有改变你的生命，那么你所事奉的就不是圣经所启示的耶稣。",
+      "translation_quote": "如果耶稣基督没有改变你的生命，那么你所事奉的就不是圣经中的耶稣。"
+    },
+    {
+      "location": "第12段，基督预备纯洁的教会",
+      "severity": "major",
+      "source_quote": "prepare for Himself a pure church.",
+      "suggested_fix": "…并为自己预备一间纯洁的教会。",
+      "translation_quote": "并为自己预备一间圣洁的教会。"
+    },
+    {
+      "location": "第13段，父亲所领受的异象",
+      "severity": "major",
+      "source_quote": "I pray that many more fathers would catch the vision of this man.",
+      "suggested_fix": "我祷告，愿更多父亲领会这位弟兄所传递的异象。",
+      "translation_quote": "我祷告，愿更多父亲领受这位弟兄所看见的异象。"
+    },
+    {
+      "location": "第14段，作为父亲的失败",
+      "severity": "major",
+      "source_quote": "I was convicted of my own failures as a parent, but also encouraged as he illustrated some of the beautiful things that we can give our children.",
+      "suggested_fix": "我因自己作为父亲的失败而深受提醒，但他举例说明我们能给予孩子的一些美好事物，也使我得到鼓励。",
+      "translation_quote": "我因自己作为父亲的失败而知罪，但他举例说明我们能给予孩子的一些美好事物，也使我得到鼓励。"
+    },
+    {
+      "location": "第15段，硫磺岛战役",
+      "severity": "major",
+      "source_quote": "the battle of Iwo Jima was won one inch at a time",
+      "suggested_fix": "他说，硫磺岛战役是一步一寸地赢下来的；如果他们在离山顶还有50码时就放弃，最终仍会输掉战役。",
+      "translation_quote": "他说，硫磺岛战役是一步一步赢下来的；如果他们在离山顶还有50码时就放弃，最终仍会输掉战役。"
     }
   ],
+  "finished_at": "2026-12-08T21:38:08+00:00",
   "id": "b8d5e26c5d6f09f848c7ca869085e82c",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "cmn",
@@ -168,7 +238,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +258,7 @@
     "total_reserved_usd": 0.088723,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
   "translation_model_actual": "gpt-6-luna"

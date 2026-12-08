@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6dd070e5-7db4-4fcc-9226-e104d240e31f",
+    "response_id": "chatcmpl-EswFGe12kLgtOuyv3l9XenciCBwaZ",
+    "usage": {
+      "completion_tokens": 854,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17014,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15911,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17868
+    }
+  },
+  "received_at": "2026-12-08T21:38:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 항목 15의 첫 번째 질문",
+        "severity": "minor",
+        "source_quote": "Are you making impressions in favor of religion",
+        "suggested_fix": "종교에 호의적인 영향을 끼치고 있습니까",
+        "translation_quote": "종교를 지지하는 인상을 주거나"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

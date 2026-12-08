@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d74a06e-3b42-4127-915b-702e8bf53d9f",
+    "response_id": "chatcmpl-EswEms7Luq4rACDVPVpOAl4RZJLvb",
+    "usage": {
+      "completion_tokens": 1134,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1002,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6048
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Or thorns compose so rich a crown?”",
+        "severity": "major",
+        "source_quote": "“that is self-righteousness in action.”",
+        "suggested_fix": "Replace “huo ndio uadilifu wa kujiona mwenyewe ukitenda” with “huko ndiko kujiona mwenye haki kukidhihirika kwa vitendo.”",
+        "translation_quote": "“huo ndio uadilifu wa kujiona mwenyewe ukitenda.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

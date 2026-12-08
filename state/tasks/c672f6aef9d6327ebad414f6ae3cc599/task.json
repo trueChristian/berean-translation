@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 22632
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1100,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 979,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14988,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13885,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16088
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “There are so many verses…”",
-      "severity": "major",
-      "source_quote": "“There are so many verses throughout the Bible that teach on prayer… The Bible is full of examples…”",
-      "suggested_fix": "Replace both instances of „התנ״ך“ with „כתבי הקודש“ so the reference includes the whole Bible, not only the Old Testament.",
-      "translation_quote": "„יש כל כך הרבה פסוקים לאורך התנ״ך המלמדים על תפילה… התנ״ך מלא בדוגמאות…“"
+      "location": "שיר, בית 2",
+      "severity": "minor",
+      "source_quote": "We turn our thoughts as to a task with will constrained and rare.",
+      "suggested_fix": "אנו פונות אל המשימה, אך רצוננו מוגבל ותפילותינו מעטות.",
+      "translation_quote": "אנו פונות במחשבותינו אל המשימה, ברצון מוגבל ולעיתים רחוקות."
     }
   ],
+  "finished_at": "2026-12-08T21:38:08+00:00",
   "id": "c672f6aef9d6327ebad414f6ae3cc599",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "heb",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.130274,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

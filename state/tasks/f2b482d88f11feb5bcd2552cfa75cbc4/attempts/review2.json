@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“We understand a mother’s heart, and most of us watch a father’s heart as our dear husbands work with our children.”\",\"suggested_fix\":\"“Tunauelewa moyo wa mama, na wengi wetu huona moyo wa baba wa waume zetu wapendwa wanaposhughulika na watoto wetu.”\",\"translation_quote\":\"“Tunauelewa moyo wa mama, na wengi wetu huuona moyo wa baba waume zetu wapendwa wanaposhughulika na watoto wetu.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "318ba3a4604253fabfd0847ab9ac5fc809d507f6bcafbbe474dad57f0f7e603b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 845,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14059,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16164
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

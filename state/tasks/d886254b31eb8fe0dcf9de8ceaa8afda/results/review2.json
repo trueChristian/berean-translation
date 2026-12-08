@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ebf3f25-4101-45b1-8697-1110e479c06f",
+    "response_id": "chatcmpl-EswFUkemmrjxYBbDvmznKCKeMBiTs",
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16934
+    }
+  },
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시 첫째 연, 두 번째 행",
+        "severity": "minor",
+        "source_quote": "“We turn our thoughts as to a task with will constrained and rare.”",
+        "suggested_fix": "“우리는 마지못해, 드물게 해야 할 일처럼 기도에 마음을 돌립니다.”처럼 뜻을 분명히 다듬어 주세요.",
+        "translation_quote": "“우리는 의지가 억눌리고 드문드문한 채, 해야 할 일처럼 생각을 돌립니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

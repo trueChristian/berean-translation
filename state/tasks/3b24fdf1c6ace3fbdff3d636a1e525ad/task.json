@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 18499
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 962,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 812,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12413,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11310,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13375
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 1",
+      "location": "Paragrafo che inizia «La sua risposta ci sorprese un po'.»",
       "severity": "minor",
-      "source_quote": "“we were also raised with a deep sense of patriotism”",
-      "suggested_fix": "Riformulare la coordinazione: «fummo educati a credere in Dio e a coltivare un profondo senso di patriottismo».",
-      "translation_quote": "“fummo educati a credere in Dio, ma anche con un profondo senso di patriottismo”"
-    },
-    {
-      "location": "HTML, paragraph 3 (Tania’s account)",
-      "severity": "major",
-      "source_quote": "“secured him a job as a machinist”",
-      "suggested_fix": "Sostituire «meccanico» con «operatore di macchine utensili».",
-      "translation_quote": "“gli procurò un lavoro da meccanico”"
+      "source_quote": "“we had each been granted a CO release with Honorable Discharges”",
+      "suggested_fix": "«a ciascuno di noi era stato concesso il congedo come obiettore di coscienza con onore»",
+      "translation_quote": "«a ciascuno di noi era stato concesso il congedo come obiettore di coscienza con congedo con onore»"
     }
   ],
+  "finished_at": "2026-12-08T21:38:04+00:00",
   "id": "3b24fdf1c6ace3fbdff3d636a1e525ad",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "ita",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.128482,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f5c4e5d665a7a4769e2b6e84a9ad9c7b4e61298f37c6ece201fbed888da3701e",
   "translation_model_actual": "gpt-6-luna"

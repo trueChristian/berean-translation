@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 16376
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 785,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 616,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10769,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9666,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11554
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph beginning “हमें बताया जाता है कि परिवर्तन के बाद…”",
-      "severity": "major",
-      "source_quote": "We are told we must never doubt our salvation after conversion.",
-      "suggested_fix": "हमें बताया जाता है कि नया जन्म पाने के बाद हमें कभी अपने उद्धार पर संदेह नहीं करना चाहिए।",
-      "translation_quote": "हमें बताया जाता है कि परिवर्तन के बाद हमें कभी अपने उद्धार पर संदेह नहीं करना चाहिए।"
-    },
-    {
-      "location": "Article, paragraph beginning “याकूब 1:21-22 कहता है…”",
-      "severity": "major",
-      "source_quote": "Wherefore lay apart all filthiness and superfluity of naughtiness",
-      "suggested_fix": "इसलिए सारी अशुद्धता और बुराई की बहुतायत को दूर करके",
-      "translation_quote": "इसलिये सारी मलिनता और बैरभाव की बढ़ती को दूर करके"
-    },
-    {
-      "location": "Article, concluding paragraph",
-      "severity": "major",
-      "source_quote": "As for me and my house, we will serve the Lord.",
-      "suggested_fix": "मैं तो अपने घराने समेत यहोवा की सेवा करूँगा।",
-      "translation_quote": "मैं तो अपने घराने समेत यहोवा ही की सेवा नित करूँगा।"
+      "location": "HTML, अंतिम खंड, प्रकाशितवाक्य 22:14 का उद्धरण",
+      "severity": "minor",
+      "source_quote": "“Blessed are they that do his commandments”",
+      "suggested_fix": "“धन्य हैं वे, जो उसकी आज्ञाओं का पालन करते हैं, क्योंकि उन्हें जीवन के वृक्ष के पास आने का अधिकार मिलेगा, और वे फाटकों से होकर नगर में प्रवेश करेंगे।”",
+      "translation_quote": "“धन्य हैं वे, जो उसके आज्ञा मानते हैं, क्योंकि उन्हें जीवन के वृक्ष के पास आने का अधिकार मिलेगा, और वे फाटकों से होकर नगर में प्रवेश करेंगे।”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "7cd075bf4745f95a4b1949f623153e70",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "hin",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.09059,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "297634720821724691ee6015e693dd17da9455326e05919315db43625b9540e9",
   "translation_model_actual": "gpt-6-luna"

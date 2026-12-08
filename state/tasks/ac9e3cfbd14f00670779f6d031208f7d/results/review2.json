@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f2b077e-6932-45ed-95ec-dd431698c4a0",
+    "response_id": "chatcmpl-EswFYdDTRM6HmL4lrLy1Klk4mRFFl",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9614
+    }
+  },
+  "received_at": "2026-12-08T21:38:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Love… section, paragraph beginning “Kjærlighet handler også om å dele opplevelser”",
+        "severity": "major",
+        "source_quote": "because they are each a unique gift to God.",
+        "suggested_fix": "Replace «en unik gave fra Gud» with «en unik gave til Gud».",
+        "translation_quote": "fordi hvert av dem er en unik gave fra Gud."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

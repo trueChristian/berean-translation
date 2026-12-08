@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Illusion #3, paragraph on Paul and being a castaway",
+      "severity": "major",
+      "source_quote": "If the apostle Paul was concerned about being a castaway, how much more should we?",
+      "suggested_fix": "Si l’apôtre Paul craignait d’être disqualifié, à combien plus forte raison devrions-nous nous en préoccuper ?",
+      "translation_quote": "Si l’apôtre Paul craignait d’être disqualifié, à combien plus forte raison devrions-nous l’être ?"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

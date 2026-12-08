@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "540cfdee-bb9c-4628-98ee-8d7aade0f626",
+    "response_id": "chatcmpl-EswFn3eDaFEOHUCDbJ5e9vMlAuHfh",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14008
+    }
+  },
+  "received_at": "2026-12-08T21:38:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Ο Ιωάννης μάς λέει…»",
+        "severity": "major",
+        "source_quote": "“fear hath torment.”",
+        "suggested_fix": "Αντικαταστήστε το «ο φόβος φέρνει μαρτύριο» με «ο φόβος φέρνει βασανισμό» ή άλλη φυσική απόδοση της έννοιας «torment».",
+        "translation_quote": "«ο φόβος φέρνει μαρτύριο»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

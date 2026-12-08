@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "547e1f3b-e727-4928-a9dd-5f3fe9c38748",
+    "response_id": "chatcmpl-EswfFhdE6xpbHAkD92TSwFYeoBvG5",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5349,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 5346
+      },
+      "total_tokens": 6208
+    }
+  },
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “विचार करने के लिए कुछ और सवाल”",
+        "severity": "minor",
+        "source_quote": "What happens to moral character that is yielded to suffering?",
+        "suggested_fix": "नैतिक चरित्र को दुख-दर्द के हवाले करने पर उसका क्या होता है?",
+        "translation_quote": "दुख-दर्द के आगे झुकने से नैतिक चरित्र का क्या होता है?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

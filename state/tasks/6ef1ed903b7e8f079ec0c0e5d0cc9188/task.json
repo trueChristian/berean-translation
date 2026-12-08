@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3744
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 663,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 625,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2872,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1769,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3535
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, final paragraph",
-      "severity": "major",
-      "source_quote": "“The only answer is a fresh, soul-stirring life-changing revival.”",
-      "suggested_fix": "“इसका एकमात्र उत्तर है नई, आत्मा को झकझोरने वाली और जीवन बदल देने वाली आत्मिक जागृति।”",
-      "translation_quote": "“इसका एकमात्र उत्तर है नया, आत्मा को झकझोरने वाला और जीवन बदल देने वाला पुनरुत्थान।”"
-    },
-    {
-      "location": "HTML, second paragraph",
-      "severity": "minor",
-      "source_quote": "“the descendants of Menno”",
-      "suggested_fix": "“मेननो के वंशजों”",
-      "translation_quote": "“मेनno के वंशजों”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T21:38:05+00:00",
   "id": "6ef1ed903b7e8f079ec0c0e5d0cc9188",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086528,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "99018b86cabad934a0ef9f63e598fdc9c13c6337cff0ba77ddbd73d041aacdfc",
   "translation_model_actual": "gpt-6-luna"

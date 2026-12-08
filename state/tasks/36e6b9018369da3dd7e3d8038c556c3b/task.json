@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 19637
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 832,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 729,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12970,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11867,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13802
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Tania section, paragraph beginning “At the age of 19”",
-      "severity": "major",
-      "source_quote": "“Seeing both his father and grandfather carried off to Siberian concentration camps”",
-      "suggested_fix": "“उन्होंने अपने पिता और दादा—दोनों को साइबेरिया के एकाग्रता शिविरों में ले जाते देखा था”",
-      "translation_quote": "“उन्होंने अपने पिता और दादा—दोनों को साइबेरिया के यातना शिविरों में ले जाते देखा था”"
-    },
-    {
-      "location": "Dean section, paragraph beginning “As we were joyously discovering new light”",
-      "severity": "major",
-      "source_quote": "“we were experiencing a great time of revival together”",
-      "suggested_fix": "“हम साथ मिलकर आत्मिक जागृति के एक महान दौर का अनुभव कर रहे थे”",
-      "translation_quote": "“हम साथ मिलकर पुनरुत्थान के एक महान समय का अनुभव कर रहे थे”"
+      "location": "अंतिम अनुच्छेद, संपादकीय भूमिका",
+      "severity": "minor",
+      "source_quote": "Tania helps with copyediting.",
+      "suggested_fix": "“तानिया कॉपीएडिटिंग में मदद करती हैं।”",
+      "translation_quote": "तानिया प्रूफ़रीडिंग में मदद करती हैं।"
     }
   ],
+  "finished_at": "2026-12-08T21:38:04+00:00",
   "id": "36e6b9018369da3dd7e3d8038c556c3b",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "hin",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.128485,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f5c4e5d665a7a4769e2b6e84a9ad9c7b4e61298f37c6ece201fbed888da3701e",
   "translation_model_actual": "gpt-6-luna"

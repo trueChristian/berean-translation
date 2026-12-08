@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 7027
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1134,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1002,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4914,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3811,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6048
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Headings “On which the Prince of Glory died...” and paragraph immediately below",
+      "location": "Paragraph under “Or thorns compose so rich a crown?”",
       "severity": "major",
-      "source_quote": "“the Prince of Glory” / “the Prince of Heaven”",
-      "suggested_fix": "Use a Kiswahili equivalent of “Prince” in both places, for example “Mkuu wa Utukufu” and “Mkuu wa Mbinguni,” rather than “Mfalme.”",
-      "translation_quote": "“Mfalme wa Utukufu” / “Mfalme wa Mbinguni”"
-    },
-    {
-      "location": "Paragraph under “Sorrow and love flow mingled down...,” fourth repeated clause",
-      "severity": "major",
-      "source_quote": "“sorrow that He had lost that intimate fellowship with man”",
-      "suggested_fix": "Make Christ the subject explicitly, for example: “huzuni kwamba Yeye alikuwa amepoteza ushirika huo wa karibu na mwanadamu.”",
-      "translation_quote": "“huzuni kwamba alikuwa amepoteza ushirika huo wa karibu na mwanadamu”"
-    },
-    {
-      "location": "Paragraph under “See from His head, His hands, His feet...”",
-      "severity": "minor",
-      "source_quote": "“Marvel at such patience”",
-      "suggested_fix": "Correct the wording to “Shangaa kwa uvumilivu huo!”",
-      "translation_quote": "“Shanga na uvumilivu huo!”"
+      "source_quote": "“that is self-righteousness in action.”",
+      "suggested_fix": "Replace “huo ndio uadilifu wa kujiona mwenyewe ukitenda” with “huko ndiko kujiona mwenye haki kukidhihirika kwa vitendo.”",
+      "translation_quote": "“huo ndio uadilifu wa kujiona mwenyewe ukitenda.”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:04+00:00",
   "id": "3f58dff4feb6357667bfea89b003975b",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "swa",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.087504,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1c2b7671bb9613ad1dc96776943c4654346748a0375ed82aa7c4708a11ce380a",
   "translation_model_actual": "gpt-6-luna"

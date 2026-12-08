@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 19432
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 994,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 772,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12447,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11344,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13441
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph following the definitions of «Φοβισμένος» and «Τρόμος»",
-      "severity": "major",
-      "source_quote": "God is not the author of confusion, because His way is perfect, converting the soul.",
-      "suggested_fix": "Ο Θεός δεν είναι Θεός σύγχυσης, γιατί ο δρόμος Του είναι τέλειος και μεταστρέφει την ψυχή.",
-      "translation_quote": "Ο Θεός δεν είναι Θεός ακαταστασίας, γιατί ο δρόμος Του είναι τέλειος και αναζωογονεί την ψυχή."
+      "location": "Paragraph beginning «Όσο αφορά τον στολισμό»",
+      "severity": "minor",
+      "source_quote": "Concerning adornment, are we sowing the thought…",
+      "suggested_fix": "Change «Όσο αφορά τον στολισμό» to «Όσον αφορά τον στολισμό».",
+      "translation_quote": "Όσο αφορά τον στολισμό, σπέρνουμε την ιδέα…"
     },
     {
-      "location": "Alt text of the third image",
+      "location": "Paragraph beginning «Όσο αφορά την ανοησία και την έκλυση»",
       "severity": "minor",
-      "source_quote": "Necklaces and pearl-like beads displayed on a jewelry bust",
-      "suggested_fix": "Κολιέ και χάντρες σαν μαργαριτάρια εκτεθειμένα σε ειδική προτομή προβολής κοσμημάτων",
-      "translation_quote": "Κολιέ και χάντρες σαν μαργαριτάρια εκτεθειμένα σε προτομή κοσμημάτων"
+      "source_quote": "Concerning foolishness and looseness, if we are grounded…",
+      "suggested_fix": "Change «Όσο αφορά την ανοησία και την έκλυση» to «Όσον αφορά την ανοησία και την έκλυση».",
+      "translation_quote": "Όσο αφορά την ανοησία και την έκλυση, αν είμαστε θεμελιωμένοι…"
     }
   ],
+  "finished_at": "2026-12-08T21:38:03+00:00",
   "id": "33beddd0a530213a2523678167300f10",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ell",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.090851,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
   "translation_model_actual": "gpt-6-luna"

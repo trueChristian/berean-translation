@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Eens gebeurde het ook”",
+      "severity": "minor",
+      "source_quote": "The clerk quickly came to him, sat down, and asked him what he wanted, that he had sent for him.",
+      "suggested_fix": "De klerk kwam snel naar hem toe, ging zitten en vroeg wat hij wilde, aangezien hij hem had laten komen.",
+      "translation_quote": "De klerk kwam snel, ging zitten en vroeg hem wat hij wilde, dat hij hem had laten komen."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

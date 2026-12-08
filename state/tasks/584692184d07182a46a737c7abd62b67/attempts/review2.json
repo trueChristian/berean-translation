@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 1\",\"severity\":\"minor\",\"source_quote\":\"“numbness slowly creeps over our hearts and minds”\",\"suggested_fix\":\"Ganti “kebasahan” dengan “rasa kebas” agar maknanya menjadi mati rasa, bukan kondisi basah.\",\"translation_quote\":\"“kebasahan perlahan merayapi hati dan pikiran kita”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 377,
+    "content_evidence_truncated": false,
+    "content_sha256": "7efba4c4a75a0417fdd61a7cb72f46650b7f93f117e3c524e5de964a1b9caab5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8238,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7135,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8946
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

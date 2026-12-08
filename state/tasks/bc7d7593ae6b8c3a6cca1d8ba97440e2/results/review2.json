@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2fb54632-7d2d-4954-b600-983355b27b3a",
+    "response_id": "chatcmpl-EswFEQ3hxPhlX62tDcRhz8QVYHP7O",
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17194
+    }
+  },
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 16, paragraph beginning «Их религия целиком эгоистична»",
+        "severity": "major",
+        "source_quote": "“sit on their handsome cushion, and have their minister feed them.”",
+        "suggested_fix": "Replace «получать пропитание от своего служителя» with «чтобы служитель духовно питал их»; the source means spiritual nourishment from the minister, not material support.",
+        "translation_quote": "«сидеть на красивой мягкой скамье и получать пропитание от своего служителя»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

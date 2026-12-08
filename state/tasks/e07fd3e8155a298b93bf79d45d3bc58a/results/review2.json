@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dbb5286f-1b18-4ccb-93fd-ef96db1a6013",
+    "response_id": "chatcmpl-EswFGVefJtCvXS8P5g5UPl6oeG2Fe",
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4683,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3580,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5453
+    }
+  },
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第8段",
+        "severity": "minor",
+        "source_quote": "I willingly accept with joy the contempt of a scornful world.",
+        "suggested_fix": "我甘心欢喜地承受那讥嘲世界所加给我的轻蔑。",
+        "translation_quote": "我甘心欢喜地接受这轻蔑世界的鄙夷。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

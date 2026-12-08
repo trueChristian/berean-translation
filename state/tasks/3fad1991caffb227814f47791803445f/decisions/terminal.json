@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Alors qu’ils reprenaient la route vers la maison »",
+      "severity": "major",
+      "source_quote": "Paul brought up an account of a young person whom he had just heard about, who was killed instantly in an automobile accident.",
+      "suggested_fix": "Remplacer par : « Paul a évoqué le cas d’une jeune personne dont il venait d’apprendre qu’elle avait été tuée sur le coup dans un accident de voiture. »",
+      "translation_quote": "Paul a évoqué l’histoire d’un jeune qui venait d’apprendre qu’une personne avait été tuée sur le coup dans un accident de voiture."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

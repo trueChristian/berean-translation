@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “My richest gain I count but loss...”\",\"severity\":\"minor\",\"source_quote\":\"My richest gain I count but loss...\",\"suggested_fix\":\"Tengo por pérdida mi mayor ganancia...\",\"translation_quote\":\"Todo mi mayor tesoro lo tengo por pérdida...\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 327,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5d5bb97c972352fa223fe52e7ff332c3592572963aa469344fe4a512f761a3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4577,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3474,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5306
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

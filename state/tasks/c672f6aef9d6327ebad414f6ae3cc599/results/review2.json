@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd247b48-e839-4f8d-9a2e-23b11d680d9a",
+    "response_id": "chatcmpl-EswFUXVrNVR97UJOhqN7ikI1lAOqS",
+    "usage": {
+      "completion_tokens": 1100,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 979,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13885,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16088
+    }
+  },
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "שיר, בית 2",
+        "severity": "minor",
+        "source_quote": "We turn our thoughts as to a task with will constrained and rare.",
+        "suggested_fix": "אנו פונות אל המשימה, אך רצוננו מוגבל ותפילותינו מעטות.",
+        "translation_quote": "אנו פונות במחשבותינו אל המשימה, ברצון מוגבל ולעיתים רחוקות."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

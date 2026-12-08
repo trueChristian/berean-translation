@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML، پیراگراف 9\",\"severity\":\"major\",\"source_quote\":\"“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”\",\"suggested_fix\":\"”چونکہ تم نے میرے ان سب سے چھوٹے بھائیوں میں سے کسی ایک کے ساتھ یہ کیا، اس لیے میرے ہی ساتھ کیا۔“\",\"translation_quote\":\"”تم نے میرے ان سب سے چھوٹے بھائیوں میں سے کسی ایک کے ساتھ جو کچھ کیا، وہ میرے ہی ساتھ کیا۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 625,
+    "content_evidence_truncated": false,
+    "content_sha256": "c82a200b8ae9a0c67c1939b4324a45695dcebceac5868c674a28e336be3b4638",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4344,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5589
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

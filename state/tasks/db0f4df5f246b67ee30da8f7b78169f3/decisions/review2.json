@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first poem stanza, line 6",
+      "severity": "minor",
+      "source_quote": "Of a wooing nighttime bird;",
+      "suggested_fix": "Wa ndege wa usiku anayevutia mwenzi kwa mwito wake;",
+      "translation_quote": "Wa ndege wa usiku anayevutia;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

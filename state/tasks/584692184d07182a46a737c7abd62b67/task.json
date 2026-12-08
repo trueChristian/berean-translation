@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 11841
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 708,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 589,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8238,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7135,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8946
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraf tentang pasangan di Iowa",
-      "severity": "major",
-      "source_quote": "“Their farm was almost all paid for in a nice community.”",
-      "suggested_fix": "“Lahan pertanian mereka hampir lunas dibayar, dan mereka tinggal di lingkungan yang baik.”",
-      "translation_quote": "“Hampir seluruh biaya pertanian mereka telah lunas, dan mereka tinggal di lingkungan yang baik.”"
+      "location": "Paragraf 1",
+      "severity": "minor",
+      "source_quote": "“numbness slowly creeps over our hearts and minds”",
+      "suggested_fix": "Ganti “kebasahan” dengan “rasa kebas” agar maknanya menjadi mati rasa, bukan kondisi basah.",
+      "translation_quote": "“kebasahan perlahan merayapi hati dan pikiran kita”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:05+00:00",
   "id": "584692184d07182a46a737c7abd62b67",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "ind",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089953,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "00f4098db4de1d02cc0ae67386f28506e1f07ffc8e7716816803aea851913d8b",
   "translation_model_actual": "gpt-6-luna"

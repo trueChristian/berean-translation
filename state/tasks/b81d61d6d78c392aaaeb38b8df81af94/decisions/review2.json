@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Et ainsi va la vie », phrase sur les publicités",
+      "severity": "minor",
+      "source_quote": "“No lack there because the advertisements continually remind us of what we need.”",
+      "suggested_fix": "Remplacer par : « Les besoins ne manquent pas, car les publicités nous rappellent sans cesse ce dont nous avons besoin. »",
+      "translation_quote": "« Ce ne sont pas les raisons qui manquent, car les publicités nous rappellent sans cesse ce dont nous avons besoin. »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

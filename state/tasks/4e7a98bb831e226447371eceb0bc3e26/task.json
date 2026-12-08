@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12176
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 745,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 707,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8454,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7351,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9199
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Parábola, terceiro parágrafo, frase final",
-      "severity": "major",
-      "source_quote": "I was, for the moment, forgotten. I was content.",
-      "suggested_fix": "Por um instante, fui esquecida. Eu estava contente.",
-      "translation_quote": "Por um instante, esqueci-me de mim. Eu estava contente."
-    },
-    {
-      "location": "Segurança, parágrafo sobre as luvas",
-      "severity": "minor",
-      "source_quote": "I asked him, “Do you want mine?” He didn’t really say that he wanted mine, but I just gave them to him.",
-      "suggested_fix": "Perguntei-lhe: “Quer as minhas?” Ele não chegou a dizer que as queria, mas eu simplesmente as dei a ele.",
-      "translation_quote": "Perguntei-lhe: “Quer as minhas?” Ela não chegou a dizer que queria as minhas, mas eu simplesmente as dei para ela."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T21:38:04+00:00",
   "id": "4e7a98bb831e226447371eceb0bc3e26",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "por",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090249,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e94a74dc99a278b87c626eb82e0ee4d29d50917cfa6c73e336fd366d55ad9d7d",
   "translation_model_actual": "gpt-6-luna"

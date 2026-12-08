@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "And seek more earnestly His face.",
+      "suggested_fix": "En sy aangesig yweriger mag soek.",
+      "translation_quote": "En sy aangesig ernstiger mag soek."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 16263
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "প্রবন্ধের শেষাংশ, যাকোব ১:২১-২২ উদ্ধৃতি",
-      "severity": "major",
-      "source_quote": "“the engrafted word, which is able to save your souls”",
-      "suggested_fix": "“রোপিত বাক্য গ্রহণ করো, যা তোমাদের আত্মাকে পরিত্রাণ দিতে পারে”",
-      "translation_quote": "“রোপিত বাক্য গ্রহণ করো, যা তোমাদের প্রাণ রক্ষা করতে পারে”"
     },
     {
-      "location": "শিরোনাম",
-      "severity": "minor",
-      "source_quote": "Optional Illusions",
-      "suggested_fix": "বাংলায় এমন শিরোনাম ব্যবহার করুন যা ‘optical illusions’-এর সঙ্গে মূলের শব্দখেলার ভাবটি যতটা সম্ভব ধরে রাখে।",
-      "translation_quote": "ঐচ্ছিক বিভ্রম"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1000,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 786,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10816,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9713,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11816
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "1 Corinthians 6:9 quotation",
+      "severity": "major",
+      "source_quote": "“neither fornicators, nor idolaters, nor adulterers, nor effeminate, nor abusers of themselves with mankind.”",
+      "suggested_fix": "Replace “কোমলস্বভাবী” with “নারীসুলভ পুরুষ” so the quoted category does not read as a general trait of gentleness.",
+      "translation_quote": "“ব্যভিচারী, প্রতিমাপূজক, পরস্ত্রীগামী, কোমলস্বভাবী, পুরুষের সঙ্গে অপকর্মকারী—কেউই নয়।”"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Optional Illusions",
+      "suggested_fix": "Use “ঐচ্ছিক বিভ্রম” to convey “optional” rather than “alternative.”",
+      "translation_quote": "বিকল্প বিভ্রম"
+    }
+  ],
+  "finished_at": "2026-12-08T21:38:08+00:00",
   "id": "b8475ace2b6b3b665c2b84226d8712c6",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "ben",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.090594,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "297634720821724691ee6015e693dd17da9455326e05919315db43625b9540e9",
   "translation_model_actual": "gpt-6-luna"

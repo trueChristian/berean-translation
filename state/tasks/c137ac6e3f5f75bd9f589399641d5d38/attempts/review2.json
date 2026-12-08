@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final stanza, first line\",\"severity\":\"minor\",\"source_quote\":\"“These inward trials I employ,\",\"suggested_fix\":\"״את הניסיונות הפנימיים האלה אני משתמש בהם,\",\"translation_quote\":\"״את הניסיונות הפנימיים האלה אני מעורר,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c3f2a8126536fb80d94bc98b4de0bc30ab67e2e9ee165895918df72996534a5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1036,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2901
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

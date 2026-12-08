@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Jeremiah 9:17–21 quotation",
+      "severity": "major",
+      "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
+      "suggested_fix": "Ändra till en formulering som återger den tryckta texten, till exempel: ”för vi har övergett landet, eftersom våra boningar har stött bort oss.”",
+      "translation_quote": "”för vi har övergett landet, våra bostäder har blivit förstörda.”"
+    },
+    {
+      "location": "Poem, second list item",
+      "severity": "minor",
+      "source_quote": "“We turn our thoughts as to a task with will constrained and rare.”",
+      "suggested_fix": "Översätt raden så att den uttrycker att tankarna vänds mot uppgiften trots begränsad och sällsynt villighet, utan formuleringen ”sällan till hands”.",
+      "translation_quote": "”Vi vänder våra tankar mot en uppgift med återhållen vilja och sällan till hands.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

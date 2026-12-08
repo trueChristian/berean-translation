@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6617
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 621,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 583,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4785,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3682,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5406
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Heading “On which the Prince of Glory died...” and paragraph beginning “This was no ordinary human.”",
-      "severity": "major",
-      "source_quote": "“the Prince of Glory” / “the Prince of Heaven”",
-      "suggested_fix": "Change “Sang Raja Kemuliaan” to “Sang Pangeran Kemuliaan” and “Sang Raja Surga” to “Sang Pangeran Surga” to preserve “Prince” in both places.",
-      "translation_quote": "“Di mana Sang Raja Kemuliaan wafat...” / “Dialah Sang Raja Surga yang telah menciptakan manusia”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "8eb416bb22ba1230c2fb55dedba831db",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087505,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1c2b7671bb9613ad1dc96776943c4654346748a0375ed82aa7c4708a11ce380a",
   "translation_model_actual": "gpt-6-luna"

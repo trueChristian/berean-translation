@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jeremiah 9:17–21 quotation\",\"severity\":\"major\",\"source_quote\":\"“because we have forsaken the land, because our dwellings have cast us out.”\",\"suggested_fix\":\"Ändra till en formulering som återger den tryckta texten, till exempel: ”för vi har övergett landet, eftersom våra boningar har stött bort oss.”\",\"translation_quote\":\"”för vi har övergett landet, våra bostäder har blivit förstörda.”\"},{\"location\":\"Poem, second list item\",\"severity\":\"minor\",\"source_quote\":\"“We turn our thoughts as to a task with will constrained and rare.”\",\"suggested_fix\":\"Översätt raden så att den uttrycker att tankarna vänds mot uppgiften trots begränsad och sällsynt villighet, utan formuleringen ”sällan till hands”.\",\"translation_quote\":\"”Vi vänder våra tankar mot en uppgift med återhållen vilja och sällan till hands.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 935,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9b8283b81eb554e6c9a3361e6c5b7e86c1fcb7b4ecbb58511e8cfb79e2ea058",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1046,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 799,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15981
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

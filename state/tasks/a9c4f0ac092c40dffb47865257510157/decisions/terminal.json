@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Forbid it, Lord, that I should boast...”",
+      "severity": "minor",
+      "source_quote": "“that I should think of my own righteousness”",
+      "suggested_fix": "Replace «برّي الذاتي» with «برّي أنا» to convey “my own righteousness” without shifting toward the distinct concept of self-righteousness.",
+      "translation_quote": "«أن أفكر في برّي الذاتي»"
+    },
+    {
+      "location": "Heading “I sacrifice them to His blood.”",
+      "severity": "minor",
+      "source_quote": "“I sacrifice them to His blood.”",
+      "suggested_fix": "Consider «أبذلها إكرامًا لدمه» to avoid suggesting that His blood is the means by which the things are sacrificed.",
+      "translation_quote": "«أضحّي بها بدمه.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

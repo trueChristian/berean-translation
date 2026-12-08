@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,53 +67,39 @@
         },
         "total_tokens": 23226
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1002,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 845,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15162,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14059,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16164
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Mungu alitumia yaliyotupata…”",
-      "severity": "major",
-      "source_quote": "“He can move any mountains.”",
-      "suggested_fix": "Replace “Anaweza kuhamisha milima yoyote” with “Anaweza kuondoa mlima wowote” (or another clear rendering of moving mountains).",
-      "translation_quote": "“Anaweza kuhamisha milima yoyote.”"
-    },
-    {
-      "location": "Paragraph beginning “Tunapoketi sote kuzunguka meza…”",
-      "severity": "major",
-      "source_quote": "“Over fifteen hundred people came to give us words of comfort…”",
-      "suggested_fix": "Change “Zaidi ya watu mia moja na hamsini” to “Zaidi ya watu elfu moja na mia tano.”",
-      "translation_quote": "“Zaidi ya watu mia moja na hamsini walikuja kutufariji…”"
-    },
-    {
-      "location": "Poem, final line",
-      "severity": "major",
-      "source_quote": "“That what I cannot see is in Your care—and leave it there.”",
-      "suggested_fix": "Change “Kwamba usichoweza kuona kiko chini ya uangalizi wako” to “Kwamba nisichoweza kuona kiko chini ya uangalizi wako,” preserving that the speaker cannot see it.",
-      "translation_quote": "“Kwamba usichoweza kuona kiko chini ya uangalizi wako—na nikiachie hapo.”"
-    },
-    {
-      "location": "Paragraph beginning “Mapema Jumamosi asubuhi…”",
+      "location": "Paragraph 2",
       "severity": "minor",
-      "source_quote": "“we sent a hotline and prayed earnestly”",
-      "suggested_fix": "Replace “tukatuma ujumbe wa dharura” with “tukapiga simu ya dharura” (or another wording that conveys sending/calling a hotline).",
-      "translation_quote": "“nasi tukatuma ujumbe wa dharura na kuomba kwa bidii”"
-    },
-    {
-      "location": "Paragraph beginning “Tukimwamini Mungu wetu…”",
-      "severity": "minor",
-      "source_quote": "“Psalm 15:8”",
-      "suggested_fix": "Use the conventional Kiswahili book name: “Zaburi 15:8.”",
-      "translation_quote": "“Zaburi 15:8”"
-    },
-    {
-      "location": "Paragraph beginning “Tunaweza tu kumshukuru Mungu…”",
-      "severity": "minor",
-      "source_quote": "“the extent of His tenderness” (in the preceding testimony) and “His love, His tenderness and His compassion”",
-      "suggested_fix": "Keep the distinction between tenderness and compassion clearer by rendering “tenderness” as “upole” rather than repeating “huruma” here: “upendo wake, upole wake na rehema zake.”",
-      "translation_quote": "“upendo wake, huruma yake na rehema zake”"
+      "source_quote": "“We understand a mother’s heart, and most of us watch a father’s heart as our dear husbands work with our children.”",
+      "suggested_fix": "“Tunauelewa moyo wa mama, na wengi wetu huona moyo wa baba wa waume zetu wapendwa wanaposhughulika na watoto wetu.”",
+      "translation_quote": "“Tunauelewa moyo wa mama, na wengi wetu huuona moyo wa baba waume zetu wapendwa wanaposhughulika na watoto wetu.”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:10+00:00",
   "id": "f2b482d88f11feb5bcd2552cfa75cbc4",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "swa",
@@ -203,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -223,7 +208,7 @@
     "total_reserved_usd": 0.130256,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

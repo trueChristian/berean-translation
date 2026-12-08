@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,46 +67,39 @@
         },
         "total_tokens": 8640
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 842,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 711,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5900,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4797,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6742
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, parágrafo sobre o batismo, frase sobre a cerimónia",
-      "severity": "major",
-      "source_quote": "if you don’t want to be baptized or think it has to be this perfect little ceremony at just the right time and place",
-      "suggested_fix": "... se não queres ser batizado ou pensas que isso tem de ser uma cerimónia perfeita, no momento e lugar certos ...",
-      "translation_quote": "se não queres ser batizado ou pensas que isso tem de ser uma cerimónia perfeita, no momento e lugar certos"
-    },
-    {
-      "location": "HTML, parágrafo sobre o batismo, frase após a conversa e oração",
-      "severity": "major",
-      "source_quote": "After discussing it with him and praying together he still was convinced that this is what God wanted him to do.",
-      "suggested_fix": "Depois de conversarem com ele e orarem juntos, o jovem continuava convencido de que era isso que Deus queria que fizesse.",
-      "translation_quote": "Depois de conversarem com ele e orarem juntos, continuou convencido de que era isso que Deus queria que fizesse."
-    },
-    {
-      "location": "HTML, parágrafo sobre o batismo, hora",
+      "location": "Paragraph 9",
       "severity": "minor",
-      "source_quote": "at 11:30 PM",
-      "suggested_fix": "às 11h30",
-      "translation_quote": "às 11:30"
-    },
-    {
-      "location": "HTML, parágrafo sobre Iwo Jima",
-      "severity": "major",
-      "source_quote": "if they would have given up 50 yards from the top they would have still lost",
-      "suggested_fix": "... e que, se tivessem desistido a 50 jardas do topo, ainda assim teriam perdido.",
-      "translation_quote": "... e que, se tivessem desistido a 50 jardas do cume, ainda assim teriam perdido."
-    },
-    {
-      "location": "Título do artigo",
-      "severity": "minor",
-      "source_quote": "RISE UP, O MEN OF GOD!",
-      "suggested_fix": "LEVANTAI-VOS, Ó HOMENS DE DEUS!",
-      "translation_quote": "LEVANTAI-VOS, Ó HOMENS DE DEUS!"
+      "source_quote": "we can thwart God’s plans and cheat ourselves and our families",
+      "suggested_fix": "Foi-nos mostrado como podemos frustrar os planos de Deus e prejudicar a nós mesmos e às nossas famílias quando não encontramos uma comunidade de crentes da qual possamos fazer parte.",
+      "translation_quote": "podemos frustrar os planos de Deus e privar a nós mesmos e às nossas famílias de bênçãos"
     }
   ],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "72d21887725c099d3367c96a41c4d496",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "por",
@@ -196,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +208,7 @@
     "total_reserved_usd": 0.088725,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Quando Darren richiamò, alle 5:00PM»",
+      "severity": "major",
+      "source_quote": "«when Paul fell asleep the vehicle hit the end of the guardrail and flipped end over end. Then they hit the huge exit sign and took it out. That made the car begin to roll.»",
+      "suggested_fix": "«A quanto pare, quando Paul si addormentò, il veicolo colpì l’estremità del guardrail e si capovolse più volte. Poi colpì il grande cartello dell’uscita e lo abbatté. Questo fece cominciare a rotolare l’auto.»",
+      "translation_quote": "«quando Paul si addormentò, il veicolo colpì l’estremità del guardrail e si capovolse più volte. Poi colpì il grande cartello dell’uscita, abbattendolo. Questo fece cominciare a rotolare l’auto.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

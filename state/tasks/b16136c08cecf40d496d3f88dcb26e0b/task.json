@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7981
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 872,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 737,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5444,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4341,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6316
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph under «Στον οποίο πέθανε ο Άρχοντας της δόξας...»",
-      "severity": "major",
-      "source_quote": "“...lest we should feel the wrath of the Father who dearly loves Him who died.”",
-      "suggested_fix": "Replace the English word «lest» with Greek so the clause reads: «...μας κάνει να φοβόμαστε μήπως παρακούσουμε και την παραμικρή εντολή ενός τέτοιου προσώπου και νιώσουμε την οργή του Πατέρα, που αγαπά βαθιά Εκείνον που πέθανε.»",
-      "translation_quote": "«...μας κάνει να φοβόμαστε μήπως παρακούσουμε και την παραμικρή εντολή ενός τέτοιου προσώπου, lest νιώσουμε την οργή του Πατέρα...»"
+      "location": "HTML, paragraph under “Forbid it, Lord, that I should boast...”",
+      "severity": "minor",
+      "source_quote": "Forbid it, Lord, that I should glory in any other.",
+      "suggested_fix": "Ας μην το επιτρέψεις, Κύριε, να καυχηθώ για οτιδήποτε άλλο.",
+      "translation_quote": "Ας μην το επιτρέψεις, Κύριε, να δοξαστώ σε οτιδήποτε άλλο."
     }
   ],
+  "finished_at": "2026-12-08T21:38:08+00:00",
   "id": "b16136c08cecf40d496d3f88dcb26e0b",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "ell",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087514,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1c2b7671bb9613ad1dc96776943c4654346748a0375ed82aa7c4708a11ce380a",
   "translation_model_actual": "gpt-6-luna"

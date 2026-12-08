@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a8bc1ab2-819e-4ad6-8a75-f74fbd982eb7",
+    "response_id": "chatcmpl-EswGFtZw6zp7f7jbEFUkLxEymBmKw",
+    "usage": {
+      "completion_tokens": 1056,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10851,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9748,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11907
+    }
+  },
+  "received_at": "2026-12-08T21:38:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "2 Timotius 2:4, kutipan",
+        "severity": "major",
+        "source_quote": "“No man that warreth entangleth himself with the affairs of this life”",
+        "suggested_fix": "Ubah “soal-soal penghidupannya” menjadi “urusan-urusan kehidupan ini” agar cakupannya tidak dipersempit menjadi perkara mata pencaharian.",
+        "translation_quote": "“Seorang prajurit yang sedang berjuang tidak memusingkan dirinya dengan soal-soal penghidupannya”"
+      },
+      {
+        "location": "Paragraf setelah definisi “Kebingungan”",
+        "severity": "major",
+        "source_quote": "“God is not the author of confusion, because His way is perfect, converting the soul.”",
+        "suggested_fix": "Ganti “memulihkan jiwa” dengan ungkapan yang menyampaikan bahwa jalan Allah mempertobatkan atau mengubahkan jiwa, misalnya “mempertobatkan jiwa”.",
+        "translation_quote": "“Allah bukanlah pencipta kekacauan, sebab jalan-Nya sempurna dan memulihkan jiwa.”"
+      },
+      {
+        "location": "2 Timotius 2:4,16,22, kutipan ayat 22",
+        "severity": "major",
+        "source_quote": "“follow righteousness, faith, charity, peace”",
+        "suggested_fix": "Ganti “keadilan” dengan “kebenaran” agar istilahnya selaras dengan makna “righteousness” dan definisi yang digunakan artikel.",
+        "translation_quote": "“kejarlah keadilan, kesetiaan, kasih dan damai”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

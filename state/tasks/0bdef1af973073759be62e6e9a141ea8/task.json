@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3501
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 325,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 293,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2663,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1560,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2988
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "본문 1문단의 인용과 대조 문장, 본문 마지막 문장",
-      "severity": "major",
-      "source_quote": "“Pray till you pray.” ... “praying till you pray” ... “We cannot afford to stop praying till we have actually prayed.”",
-      "suggested_fix": "‘기도가 이루어질 때까지’라는 표현을 각 해당 위치에서 ‘참으로 기도할 때까지’ 또는 ‘실제로 기도할 때까지’로 고치세요. 예: “참으로 기도할 때까지 기도하라.”",
-      "translation_quote": "“기도가 이루어질 때까지 기도하라.” ... 기도가 이루어질 때까지 기도하는 것 ... “실제로 기도가 이루어질 때까지 기도를 멈출 수는 없습니다.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T21:38:03+00:00",
   "id": "0bdef1af973073759be62e6e9a141ea8",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086455,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b6af7bc7a009b3954651d296dd51df8f6f3bf5eeee7fae273d038cfc87914193",
   "translation_model_actual": "gpt-6-luna"

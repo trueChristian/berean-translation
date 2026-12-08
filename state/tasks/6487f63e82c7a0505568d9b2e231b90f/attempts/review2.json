@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पाँचवाँ अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“a smoking heap of refuse”\",\"suggested_fix\":\"“कचरे के धुएँ छोड़ते ढेर”\",\"translation_quote\":\"“कचरे के धुएँ देते ढेर”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 363,
+    "content_evidence_truncated": false,
+    "content_sha256": "fbea530241b73bd0e63e1db5190d161d971019d7d03a15ea6b03309da765e6c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 706,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5987
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

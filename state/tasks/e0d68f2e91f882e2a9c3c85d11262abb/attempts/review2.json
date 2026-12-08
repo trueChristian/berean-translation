@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“Some iconoclasm was necessary.”\",\"suggested_fix\":\"“Kupinga baadhi ya mifumo ya kimapokeo kulikuwa kwa lazima.”\",\"translation_quote\":\"“Uharibifu fulani wa sanamu za ibada ulikuwa wa lazima.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "6fa44e3a788e2cc75126466bd41dd04892c42038bae58428cac442d6d672006f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6037
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

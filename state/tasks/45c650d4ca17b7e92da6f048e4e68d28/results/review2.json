@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71447b21-c91d-4825-8992-922078ad81db",
+    "response_id": "chatcmpl-EswFsPvQ90ehsyIH1XF7r0ZzKhehb",
+    "usage": {
+      "completion_tokens": 444,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12553
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraf dimulai “Sekali lagi, Tuhan menghadirkan sebuah buku”",
+        "severity": "major",
+        "source_quote": "“Jesus said that His servants were not to be citizens of a worldly kingdom, but rather that we are citizens of a heavenly kingdom.”",
+        "suggested_fix": "Ganti kalimat terkait menjadi: “Yesus berkata bahwa hamba-hamba-Nya bukanlah warga kerajaan duniawi, melainkan warga Kerajaan Surga.”",
+        "translation_quote": "“Yesus berkata bahwa para hamba-Nya bukanlah warga kerajaan duniawi, melainkan warga kerajaan surgawi.”"
+      },
+      {
+        "location": "HTML, paragraf dimulai “Setelah wawancara dengan pendeta itu”",
+        "severity": "major",
+        "source_quote": "“The psychiatrist’s only purpose in this process was supposed to be assessing whether we were competent to stand trial.”",
+        "suggested_fix": "Ubah bagian ini menjadi: “Satu-satunya tujuan psikiater dalam proses ini seharusnya adalah menilai apakah saya cakap untuk menjalani persidangan.”",
+        "translation_quote": "“Satu-satunya tujuan psikiater dalam proses ini seharusnya adalah menilai apakah kami cakap untuk menjalani persidangan.”"
+      },
+      {
+        "location": "HTML, paragraf dimulai “Akhirnya, delapan bulan setelah permohonan awal”",
+        "severity": "major",
+        "source_quote": "“He said that since the war was long over, we could still, at this point, choose to stay in our jobs, the results would simply be discarded, and all would be forgotten.”",
+        "suggested_fix": "Perjelas bahwa yang dapat mereka pilih adalah tetap di pekerjaan militer: “Katanya, karena perang sudah lama berakhir, pada saat itu kami masih bisa memilih untuk tetap menjalankan pekerjaan militer kami; hasilnya cukup dibuang, dan semuanya akan dilupakan.”",
+        "translation_quote": "“Katanya, karena perang sudah lama berakhir, pada saat itu kami masih bisa memilih untuk tetap bekerja, hasilnya cukup dibuang, dan semuanya akan dilupakan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7747
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 859,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 736,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5349,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 5346
+        },
+        "total_tokens": 6208
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "दूसरी कसौटी, यीशु का उद्धरण",
-      "severity": "major",
-      "source_quote": "“Inasmuch as ye have done it unto one of the least of these, my brethren, ye have done it unto Me.”",
-      "suggested_fix": "उद्धरण से “मैं तुम से सच कहता हूँ, कि” हटाएँ, क्योंकि यह स्रोत में नहीं है। उदाहरण: “तुम ने जो मेरे इन छोटे से छोटे भाइयों में से किसी एक के साथ किया, वह मेरे ही साथ किया।”",
-      "translation_quote": "“मैं तुम से सच कहता हूँ, कि तुम ने जो मेरे इन छोटे से छोटे भाइयों में से किसी एक के साथ किया, वह मेरे ही साथ किया।”"
-    },
-    {
-      "location": "आख़िरी चित्र का alt text",
+      "location": "HTML paragraph beginning “विचार करने के लिए कुछ और सवाल”",
       "severity": "minor",
-      "source_quote": "alt=\"A city street filled with overhead utility wires\"",
-      "suggested_fix": "संचार तारों का अतिरिक्त विवरण हटाकर लिखें: “ऊपर से गुज़रती उपयोगिता-तारों से भरी शहर की सड़क”।",
-      "translation_quote": "alt=\"बिजली और संचार की ऊपर से गुज़रती तारों से भरी शहर की सड़क\""
+      "source_quote": "What happens to moral character that is yielded to suffering?",
+      "suggested_fix": "नैतिक चरित्र को दुख-दर्द के हवाले करने पर उसका क्या होता है?",
+      "translation_quote": "दुख-दर्द के आगे झुकने से नैतिक चरित्र का क्या होता है?"
     }
   ],
+  "finished_at": "2026-12-08T21:38:08+00:00",
   "id": "b76e1ceebf5f24f8649a2bfed8540085",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "hin",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.0879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "012ae034c69b4109fd63b20d214ace176e4d5d7735c69011ec32cedaffe5f5b9",
   "translation_model_actual": "gpt-6-luna"

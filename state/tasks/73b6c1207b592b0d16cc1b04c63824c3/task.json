@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 16314
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 745,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11072,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9969,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12054
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Let us be like Benaiah”",
-      "severity": "major",
-      "source_quote": "“Went down also and slew a lion in the midst of a pit in a time of snow.”",
-      "suggested_fix": "Change the quotation to: ״ירד גם הוא והרג אריה בתוך הבור ביום שלג״.",
-      "translation_quote": "״הוא הכה את הארי בתוך הבור ביום השלג״"
+      "location": "הפסקה תחת הכותרת ״אמונה או פחד״",
+      "severity": "minor",
+      "source_quote": "I found a bumper sticker that read “Faith or Fear.”",
+      "suggested_fix": "החליפו את ״מדבקה לפגוש״ ב״מדבקה לפגוש המכונית״ או ״מדבקת פגוש״.",
+      "translation_quote": "מצאתי מדבקה לפגוש שעליה נכתב: ״אמונה או פחד״."
+    },
+    {
+      "location": "הפסקה האחרונה לפני ״האם תצטרפו אליי?״",
+      "severity": "minor",
+      "source_quote": "Does it provide a way of escape when conviction comes?",
+      "suggested_fix": "החליפו את ״כשבאה ההרשעה״ ב״כשהתוכחה על החטא באה״.",
+      "translation_quote": "האם היא מציעה דרך מילוט כשבאה ההרשעה?"
     }
   ],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "73b6c1207b592b0d16cc1b04c63824c3",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "heb",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.09117,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "92621598f582e11fe16fe317a53293e6ca168d459dd7f60ab0ce495441055424",
   "translation_model_actual": "gpt-6-luna"

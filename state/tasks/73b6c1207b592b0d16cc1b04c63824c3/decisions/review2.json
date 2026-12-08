@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "הפסקה תחת הכותרת ״אמונה או פחד״",
+      "severity": "minor",
+      "source_quote": "I found a bumper sticker that read “Faith or Fear.”",
+      "suggested_fix": "החליפו את ״מדבקה לפגוש״ ב״מדבקה לפגוש המכונית״ או ״מדבקת פגוש״.",
+      "translation_quote": "מצאתי מדבקה לפגוש שעליה נכתב: ״אמונה או פחד״."
+    },
+    {
+      "location": "הפסקה האחרונה לפני ״האם תצטרפו אליי?״",
+      "severity": "minor",
+      "source_quote": "Does it provide a way of escape when conviction comes?",
+      "suggested_fix": "החליפו את ״כשבאה ההרשעה״ ב״כשהתוכחה על החטא באה״.",
+      "translation_quote": "האם היא מציעה דרך מילוט כשבאה ההרשעה?"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

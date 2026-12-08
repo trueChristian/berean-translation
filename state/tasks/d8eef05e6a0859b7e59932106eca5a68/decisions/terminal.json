@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “এভাবেই তিনি গ্রীষ্মকালজুড়ে”",
+      "severity": "minor",
+      "source_quote": "“There he had to sit with one hand and one foot in the stocks for thirty seven weeks, being unable to lie or sit properly, but only to stand.”",
+      "suggested_fix": "Change “এক হাত ও এক পা বেড়িতে আটকে বসে থাকতে হয়েছিল” to “এক হাত ও এক পা বেড়িতে আটকে থাকতে হয়েছিল” to avoid implying that he was required to sit, which conflicts with the following clause.",
+      "translation_quote": "“তাঁকে সাঁইত্রিশ সপ্তাহ এক হাত ও এক পা বেড়িতে আটকে বসে থাকতে হয়েছিল; ঠিকমতো শোয়া বা বসা সম্ভব ছিল না, শুধু দাঁড়িয়ে থাকা যেত।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

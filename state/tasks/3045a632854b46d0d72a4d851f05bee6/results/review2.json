@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98fc8df6-db0d-4407-8161-3270c9e02d26",
+    "response_id": "chatcmpl-EswEdu4iKlHJTFzT4ybZMV5Btzqv3",
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2117,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2793
+    }
+  },
+  "received_at": "2026-12-08T21:38:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 4",
+        "severity": "minor",
+        "source_quote": "And seek more earnestly His face.",
+        "suggested_fix": "En sy aangesig yweriger mag soek.",
+        "translation_quote": "En sy aangesig ernstiger mag soek."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d1d12578-a2a3-4b8a-b11f-615685cf1d0e",
+    "response_id": "chatcmpl-EswExfQ18mgGmkLC84Ev0bEQxV2vk",
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1036,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2901
+    }
+  },
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final stanza, first line",
+        "severity": "minor",
+        "source_quote": "“These inward trials I employ,",
+        "suggested_fix": "״את הניסיונות הפנימיים האלה אני משתמש בהם,",
+        "translation_quote": "״את הניסיונות הפנימיים האלה אני מעורר,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

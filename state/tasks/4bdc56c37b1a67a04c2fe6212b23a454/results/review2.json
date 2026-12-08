@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ad8f781-cd8b-49d6-8321-db83f7b309a7",
+    "response_id": "chatcmpl-EswEnRatbabv5zloLejdbzSevciY1",
+    "usage": {
+      "completion_tokens": 1130,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1003,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14593,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13490,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15723
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Dieses kurze Zeugnis umfasst ein Jahr“",
+        "severity": "minor",
+        "source_quote": "“We surrendered Paul and ALL the details surrounding his lack of surrender to God.”",
+        "suggested_fix": "Wir übergaben Paul und ALLE Einzelheiten rund um seine fehlende Hingabe Gott.",
+        "translation_quote": "„Wir übergaben Paul und ALLE Einzelheiten rund um seine fehlende Hingabe an Gott Gott.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

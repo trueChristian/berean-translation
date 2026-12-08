@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "正文第1段",
+      "severity": "minor",
+      "source_quote": "“We’ve come a long way, baby!”",
+      "suggested_fix": "可译为“我们已经取得了长足进步！”以传达这句口号所表达的进步之意。",
+      "translation_quote": "“我们已经走了很长一段路了，宝贝！”"
+    },
+    {
+      "location": "正文第1段",
+      "severity": "minor",
+      "source_quote": "“the leftist and pluralistic doctrines of men”",
+      "suggested_fix": "可改为“左倾、多元主义的人为教义”，避免把“多元主义”误读为修饰“人”。",
+      "translation_quote": "“左派和多元主义者的人为教义”"
+    },
+    {
+      "location": "正文第2段",
+      "severity": "minor",
+      "source_quote": "“the descendants of Menno”",
+      "suggested_fix": "可改为“门诺派的后人”或“门诺派群体”，避免读者误以为是门诺本人血缘上的后裔。",
+      "translation_quote": "“门诺的后裔”"
+    },
+    {
+      "location": "正文第4段",
+      "severity": "minor",
+      "source_quote": "“a fresh, soul-stirring life-changing revival”",
+      "suggested_fix": "可将“清新”改为“焕然一新”，如“一场焕然一新、触动灵魂、改变生命的复兴”。",
+      "translation_quote": "“一场清新、触动灵魂、改变生命的复兴”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

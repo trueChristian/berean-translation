@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 21916
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 866,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 656,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14745,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13642,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15611
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Jeremia 9:17–21 quotation",
-      "severity": "major",
-      "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
-      "suggested_fix": "«for vi har forlatt landet, for boligene våre har støtt oss ut.»",
-      "translation_quote": "«for vi har forlatt landet, og våre boliger er revet ned.»"
+      "location": "Jeremiah 9:17–21 quotation",
+      "severity": "minor",
+      "source_quote": "“teach your daughters wailing, and every one her neighbor lamentation”",
+      "suggested_fix": "«Lær døtrene deres klagesang, og lær hver av dem å sørge med sin neste.»",
+      "translation_quote": "«Lær døtrene deres klagesang, og lær hverandre sørgesang.»"
+    },
+    {
+      "location": "Jeremiah 9:17–21 quotation",
+      "severity": "minor",
+      "source_quote": "“to cut off the children from without, and the young men from the streets.”",
+      "suggested_fix": "«for å utrydde barna utenfor og de unge mennene fra gatene.»",
+      "translation_quote": "«for å utrydde barna på gaten og de unge mennene på torgene.»"
     }
   ],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "95c1cfae38406b8750ecf2b03ae63c81",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "nob",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.13027,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

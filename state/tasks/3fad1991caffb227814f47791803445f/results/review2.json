@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c5844181-fbbd-45f8-b94f-d7c1a71e72c7",
+    "response_id": "chatcmpl-EswEtpHvIzGSOuMd01JAWxgEaVqLn",
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14937,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13834,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15614
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe commençant par « Alors qu’ils reprenaient la route vers la maison »",
+        "severity": "major",
+        "source_quote": "Paul brought up an account of a young person whom he had just heard about, who was killed instantly in an automobile accident.",
+        "suggested_fix": "Remplacer par : « Paul a évoqué le cas d’une jeune personne dont il venait d’apprendre qu’elle avait été tuée sur le coup dans un accident de voiture. »",
+        "translation_quote": "Paul a évoqué l’histoire d’un jeune qui venait d’apprendre qu’une personne avait été tuée sur le coup dans un accident de voiture."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

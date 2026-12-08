@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning « Ils le laissèrent alors suspendu à la corde… »",
+      "severity": "major",
+      "source_quote": "“In the meantime the officers assembled, and he was urged to confess”",
+      "suggested_fix": "Replace « on l’exhorta à se confesser » with « on le pressa d’avouer » to convey that they were demanding information, not religious confession.",
+      "translation_quote": "« Entre-temps, les officiers se rassemblèrent, et on l’exhorta à se confesser »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

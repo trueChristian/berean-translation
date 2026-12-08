@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 22409
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “When Darren called next at 5:00PM”",
-      "severity": "major",
-      "source_quote": "“Paul was thrown out and lay about 60 feet from where the car landed.”",
-      "suggested_fix": "« Paul a été éjecté et gisait à environ 18 mètres de l’endroit où la voiture s’est immobilisée. »",
-      "translation_quote": "« Paul a été éjecté et gisait à environ 60 pieds de l’endroit où la voiture s’est immobilisée. »"
     },
     {
-      "location": "Paragraph beginning “My mother heart welled up”",
-      "severity": "major",
-      "source_quote": "“This time Paul answered, ‘My heart is clear!’”",
-      "suggested_fix": "« Cette fois, Paul a répondu : “Ma conscience est nette !” »",
-      "translation_quote": "« Cette fois, Paul a répondu : “Mon cœur est en paix !” »"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 677,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14937,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13834,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15614
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Alors qu’ils reprenaient la route vers la maison »",
+      "severity": "major",
+      "source_quote": "Paul brought up an account of a young person whom he had just heard about, who was killed instantly in an automobile accident.",
+      "suggested_fix": "Remplacer par : « Paul a évoqué le cas d’une jeune personne dont il venait d’apprendre qu’elle avait été tuée sur le coup dans un accident de voiture. »",
+      "translation_quote": "Paul a évoqué l’histoire d’un jeune qui venait d’apprendre qu’une personne avait été tuée sur le coup dans un accident de voiture."
+    }
+  ],
+  "finished_at": "2026-12-08T21:38:04+00:00",
   "id": "3fad1991caffb227814f47791803445f",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "fra",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.130267,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

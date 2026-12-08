@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf die begint met “God vervulde genadig Zijn belofte”",
+      "severity": "major",
+      "source_quote": "“we were each able to answer with confidence and power”",
+      "suggested_fix": "Vervang “we konden allebei met vertrouwen en kracht antwoorden” door “ieder van ons kon met vertrouwen en kracht antwoorden”.",
+      "translation_quote": "“we konden allebei met vertrouwen en kracht antwoorden”"
+    },
+    {
+      "location": "Paragraaf die begint met “Zijn antwoord verraste ons enigszins”",
+      "severity": "major",
+      "source_quote": "“we had each been granted a CO release with Honorable Discharges”",
+      "suggested_fix": "Vervang “dat we allebei eervol ontslag als gewetensbezwaarden hadden gekregen” door “dat ieder van ons eervol ontslag als gewetensbezwaarde had gekregen”.",
+      "translation_quote": "“dat we allebei eervol ontslag als gewetensbezwaarden hadden gekregen”"
+    },
+    {
+      "location": "Paragraaf met de aanhaling van Matteüs 5:44",
+      "severity": "minor",
+      "source_quote": "“pray for them which despitefully use you, and persecute you”",
+      "suggested_fix": "Geef “despitefully use you” expliciet weer, bijvoorbeeld: “bid voor wie u kwaadwillig behandelen en vervolgen”.",
+      "translation_quote": "“bid voor wie u beledigen en vervolgen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

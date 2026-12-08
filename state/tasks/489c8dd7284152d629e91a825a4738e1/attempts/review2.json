@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“Acceptance…” खंड, तीसरा अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"our children will face things we may never need to face in regards to persecution\",\"suggested_fix\":\"“साथ ही, मुझे लगता है कि हमारे बच्चों को उत्पीड़न का सामना करना पड़ सकता है, जबकि शायद हमें कभी ऐसा न करना पड़े।”\",\"translation_quote\":\"हमारे बच्चों को ऐसे अत्याचारों का सामना करना पड़ सकता है जिनका सामना हमें शायद कभी न करना पड़े।\"},{\"location\":\"दृष्टांत, तीसरा अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"We watched it build its nest, and saw the eggs that were laid.\",\"suggested_fix\":\"“हमने उसे अपना घोंसला बनाते देखा और वहाँ दिए गए अंडे देखे।”\",\"translation_quote\":\"हमने उसे घोंसला बनाते देखा और अंडे रखे जाते देखे।\"},{\"location\":\"“Discipline…” खंड\",\"severity\":\"minor\",\"source_quote\":\"If we have no boundaries or visions of what we want for our children\",\"suggested_fix\":\"“अगर हमारे बच्चों के लिए कोई सीमाएँ या कोई दृष्टि न हो कि हम उनके लिए क्या चाहते हैं…”\",\"translation_quote\":\"अगर हमारे बच्चों के लिए कोई सीमाएँ या लक्ष्य न हों\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1901,
+    "content_evidence_truncated": false,
+    "content_sha256": "3dadd90af592cae9fc4fefa140b3a011526f968576461ee47985761ea87221e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9462,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8359,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9751
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

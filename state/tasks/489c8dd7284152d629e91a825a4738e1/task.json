@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 14169
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “That reminds me of when we were courting”",
-      "severity": "major",
-      "source_quote": "“That reminds me of when we were courting.”",
-      "suggested_fix": "“इससे मुझे उस समय की याद आती है जब हमारा प्रेम-प्रसंग चल रहा था।”",
-      "translation_quote": "“इससे मुझे उस समय की याद आती है जब हमारी सगाई हुई थी।”"
     },
     {
-      "location": "Parable, second paragraph",
-      "severity": "major",
-      "source_quote": "“Feverish spots burned on his cheeks”",
-      "suggested_fix": "“उसके गालों पर बुखार की तपिश से लाल धब्बे उभर आए थे”",
-      "translation_quote": "“उसके गालों पर थकावट की लालिमा थी”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 289,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9462,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8359,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9751
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "“Acceptance…” खंड, तीसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "our children will face things we may never need to face in regards to persecution",
+      "suggested_fix": "“साथ ही, मुझे लगता है कि हमारे बच्चों को उत्पीड़न का सामना करना पड़ सकता है, जबकि शायद हमें कभी ऐसा न करना पड़े।”",
+      "translation_quote": "हमारे बच्चों को ऐसे अत्याचारों का सामना करना पड़ सकता है जिनका सामना हमें शायद कभी न करना पड़े।"
+    },
+    {
+      "location": "दृष्टांत, तीसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "We watched it build its nest, and saw the eggs that were laid.",
+      "suggested_fix": "“हमने उसे अपना घोंसला बनाते देखा और वहाँ दिए गए अंडे देखे।”",
+      "translation_quote": "हमने उसे घोंसला बनाते देखा और अंडे रखे जाते देखे।"
+    },
+    {
+      "location": "“Discipline…” खंड",
+      "severity": "minor",
+      "source_quote": "If we have no boundaries or visions of what we want for our children",
+      "suggested_fix": "“अगर हमारे बच्चों के लिए कोई सीमाएँ या कोई दृष्टि न हो कि हम उनके लिए क्या चाहते हैं…”",
+      "translation_quote": "अगर हमारे बच्चों के लिए कोई सीमाएँ या लक्ष्य न हों"
+    }
+  ],
+  "finished_at": "2026-12-08T21:38:04+00:00",
   "id": "489c8dd7284152d629e91a825a4738e1",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "hin",
@@ -175,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.090235,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e94a74dc99a278b87c626eb82e0ee4d29d50917cfa6c73e336fd366d55ad9d7d",
   "translation_model_actual": "gpt-6-luna"

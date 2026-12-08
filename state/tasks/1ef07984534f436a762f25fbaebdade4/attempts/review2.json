@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"God Needs Praying Mothers\",\"suggested_fix\":\"প্রার্থনাকারী মায়েদের ঈশ্বরের প্রয়োজন\",\"translation_quote\":\"প্রার্থনারত মায়েদের ঈশ্বরের প্রয়োজন\"},{\"location\":\"HTML paragraph beginning “What a wonderful God we serve!”\",\"severity\":\"major\",\"source_quote\":\"“out under the huge starry sky, all alone, with timber wolves howling in the background.”\",\"suggested_fix\":\"“বিশাল তারাভরা আকাশের নিচে, একা, পেছনে বন নেকড়েদের ডাকের মধ্যে।”\",\"translation_quote\":\"“বিশাল তারাভরা আকাশের নিচে একা, পেছনে কাঠবিড়াল নেকড়েদের ডাকের মধ্যে ঘুমিয়েছিল।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1052,
+    "content_evidence_truncated": false,
+    "content_sha256": "71796e645590c5c66d7486ec6f9723d86f208df9a1871050abc24a8697d3c0e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16251,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15148,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17203
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,32 +67,89 @@
         },
         "total_tokens": 9086
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 621,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6231,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5128,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6852
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 2",
+      "location": "paragraph 2",
       "severity": "major",
-      "source_quote": "“meeting together Sunday morning for worship”",
-      "suggested_fix": "Replace “לתפילה” with “לעבודת אלוהים” (or another clear rendering of worship), e.g. “התכנסנו כולנו לעבודת אלוהים ביום ראשון בבוקר.”",
-      "translation_quote": "“התכנסנו לתפילה ביום ראשון בבוקר”"
+      "source_quote": "It is our privilege to learn to know the very seat of God’s emotions and desires.",
+      "suggested_fix": "זכותנו ללמוד להכיר את מקור רגשותיו ורצונותיו של אלוהים.",
+      "translation_quote": "זכותנו ללמוד להכיר את לב לבם של רגשותיו ורצונותיו של אלוהים."
     },
     {
-      "location": "Paragraph 8",
+      "location": "paragraph 4",
       "severity": "major",
-      "source_quote": "“Christ expected us to follow His example as a missionary”",
-      "suggested_fix": "Replace “כמבשר” with “כשליח” to preserve the reference to Christ as a missionary.",
-      "translation_quote": "“המשיח ציפה שנלך בעקבות דוגמתו כמבשר”"
+      "source_quote": "he found what it meant to be truly born again",
+      "suggested_fix": "הוא הבין מה פירוש הדבר להיוולד מחדש באמת.",
+      "translation_quote": "הוא סיפר לי שהבין מה פירוש הדבר להיוולד מחדש באמת."
     },
     {
-      "location": "Paragraph 9",
+      "location": "paragraph 6",
       "severity": "major",
-      "source_quote": "“you are not serving the Jesus of the Bible”",
-      "suggested_fix": "Replace “של התנ״ך” with “של כתבי הקודש” to refer to the Bible as a whole, rather than specifically the Hebrew Bible.",
-      "translation_quote": "“אינך עובד את ישוע של התנ״ך”"
+      "source_quote": "The one night God convicted me that I needed to confess a particular sin that I had been hiding.",
+      "suggested_fix": "לילה אחד אלוהים הוכיח אותי שעליי להתוודות על חטא מסוים שהסתרתי.",
+      "translation_quote": "באחד הלילות אלוהים הוכיח אותי שעליי להתוודות על חטא מסוים שהסתרתי."
+    },
+    {
+      "location": "paragraph 7",
+      "severity": "major",
+      "source_quote": "the spirit of brokenness that was felt throughout the week",
+      "suggested_fix": "רוח של לב נשבר שהורגשה לאורך כל השבוע.",
+      "translation_quote": "רוח השברון שהורגשה לאורך כל השבוע."
+    },
+    {
+      "location": "paragraph 8",
+      "severity": "major",
+      "source_quote": "used them to create an emptiness in people’s lives so that today Christ is being glorified in China",
+      "suggested_fix": "והשתמש בהם כדי ליצור ריקנות בחייהם של אנשים, כך שכיום המשיח זוכה לתהילה בסין.",
+      "translation_quote": "והשתמש בהם כדי ליצור ריקנות בחייהם של אנשים, כך שכיום המשיח זוכה לתהילה בסין."
+    },
+    {
+      "location": "paragraph 9",
+      "severity": "major",
+      "source_quote": "If we are not fishers of men, can we be followers of Jesus?",
+      "suggested_fix": "אם איננו דייגי אדם, האם אנו יכולים להיות חסידיו של ישוע?",
+      "translation_quote": "אם איננו דייגי אדם, האם אנו יכולים להיות תלמידיו של ישוע?"
+    },
+    {
+      "location": "paragraph 12",
+      "severity": "major",
+      "source_quote": "the first 12 years are only a warm-up for the teen years",
+      "suggested_fix": "12 השנים הראשונות הן רק חימום לקראת שנות העשרה.",
+      "translation_quote": "12 השנים הראשונות הן רק חימום לקראת שנות ההתבגרות."
+    },
+    {
+      "location": "paragraph 15",
+      "severity": "major",
+      "source_quote": "as far away as South Africa",
+      "suggested_fix": "מכל רחבי היבשת ומרחוק, עד דרום אפריקה",
+      "translation_quote": "מכל רחבי היבשת ומרחוק, עד דרום אפריקה"
     }
   ],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "80fb39cb8380d9dc5c2a35366960aed1",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "heb",
@@ -182,7 +238,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +258,7 @@
     "total_reserved_usd": 0.088719,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
   "translation_model_actual": "gpt-6-luna"

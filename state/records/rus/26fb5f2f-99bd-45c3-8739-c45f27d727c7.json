@@ -7,6 +7,12 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "32878a19500c5d787f0f0679fcc1b5c4"
+    },
+    {
+      "at": "2026-12-08T21:38:03+00:00",
+      "event": "not_ready",
+      "reason": "Review report is incomplete; all returned findings are retained for owner attention",
+      "task": "32878a19500c5d787f0f0679fcc1b5c4"
     }
   ],
   "language": "rus",

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first poem stanza, line 6\",\"severity\":\"minor\",\"source_quote\":\"Of a wooing nighttime bird;\",\"suggested_fix\":\"Wa ndege wa usiku anayevutia mwenzi kwa mwito wake;\",\"translation_quote\":\"Wa ndege wa usiku anayevutia;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 297,
+    "content_evidence_truncated": false,
+    "content_sha256": "393c86067d162abf6ae6b59a74b7e7f34ada7870b265e02232900e50d6f7f9cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2516
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

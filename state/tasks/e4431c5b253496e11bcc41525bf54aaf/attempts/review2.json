@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"I find this story inspiring\",\"suggested_fix\":\"«Βρίσκω αυτή την ιστορία εμπνευστική»\",\"translation_quote\":\"Βρίσκω αυτή την ιστορία εμπνευσμένη\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "20c481c94ad1acb7560bb39cfec4f7604b47ce97a6a961d76d29921c5a94d4f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12683,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11580,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13473
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

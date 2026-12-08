@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b3cb96c-b8fa-41be-9491-9a4f035bd471",
+    "response_id": "chatcmpl-EswExn52uA7vsEBaq64pUhosn50rQ",
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6037
+    }
+  },
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 1",
+        "severity": "major",
+        "source_quote": "“Some iconoclasm was necessary.”",
+        "suggested_fix": "“Kupinga baadhi ya mifumo ya kimapokeo kulikuwa kwa lazima.”",
+        "translation_quote": "“Uharibifu fulani wa sanamu za ibada ulikuwa wa lazima.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d965326c-c95c-4dbb-ad76-61c0da30b735",
+    "response_id": "chatcmpl-EswFKVIqGhAimKYX1vggJBqfd8FSc",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12970,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11867,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13802
+    }
+  },
+  "received_at": "2026-12-08T21:38:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, संपादकीय भूमिका",
+        "severity": "minor",
+        "source_quote": "Tania helps with copyediting.",
+        "suggested_fix": "“तानिया कॉपीएडिटिंग में मदद करती हैं।”",
+        "translation_quote": "तानिया प्रूफ़रीडिंग में मदद करती हैं।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

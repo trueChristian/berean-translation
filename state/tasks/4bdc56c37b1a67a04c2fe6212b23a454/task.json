@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 21718
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1130,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1003,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14593,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13490,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15723
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Jeremiah 9:17–21 quotation",
-      "severity": "major",
-      "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
-      "suggested_fix": "„denn wir haben das Land verlassen, weil unsere Wohnstätten uns vertrieben haben.“",
-      "translation_quote": "„denn wir haben das Land verlassen, weil man unsere Wohnstätten niedergerissen hat.“"
-    },
-    {
-      "location": "Paragraph beginning “Dieses kurze Zeugnis umfasst ein Jahr”",
+      "location": "Absatz beginnend „Dieses kurze Zeugnis umfasst ein Jahr“",
       "severity": "minor",
       "source_quote": "“We surrendered Paul and ALL the details surrounding his lack of surrender to God.”",
-      "suggested_fix": "„Wir übergaben Paul und ALLE Einzelheiten rund um seine fehlende Hingabe an Gott Gott.“",
-      "translation_quote": "„Wir überließen Paul und ALLE Einzelheiten rund um seine fehlende Hingabe an Gott Gott.“"
+      "suggested_fix": "Wir übergaben Paul und ALLE Einzelheiten rund um seine fehlende Hingabe Gott.",
+      "translation_quote": "„Wir übergaben Paul und ALLE Einzelheiten rund um seine fehlende Hingabe an Gott Gott.“"
     }
   ],
+  "finished_at": "2026-12-08T21:38:04+00:00",
   "id": "4bdc56c37b1a67a04c2fe6212b23a454",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "deu",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.13026,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b8be8417f656b843faf2cad7d177c33cc73aed753227cd5c3fe48407a3c05002",
   "translation_model_actual": "gpt-6-luna"

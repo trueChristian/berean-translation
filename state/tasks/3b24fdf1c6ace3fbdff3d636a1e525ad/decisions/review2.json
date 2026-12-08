@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «La sua risposta ci sorprese un po'.»",
+      "severity": "minor",
+      "source_quote": "“we had each been granted a CO release with Honorable Discharges”",
+      "suggested_fix": "«a ciascuno di noi era stato concesso il congedo come obiettore di coscienza con onore»",
+      "translation_quote": "«a ciascuno di noi era stato concesso il congedo come obiettore di coscienza con congedo con onore»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

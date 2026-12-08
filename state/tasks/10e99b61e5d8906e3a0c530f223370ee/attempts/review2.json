@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening Scripture quotation, 2 Timothy 1:7\",\"severity\":\"minor\",\"source_quote\":\"“and of a sound mind.”\",\"suggested_fix\":\"“এবং সুস্থ মনের আত্মা দিয়েছেন।”\",\"translation_quote\":\"“এবং সুস্থ বিবেকের আত্মা দিয়েছেন।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "87de82d94b29693e77fa7d059bfba45a311576af53be3b6615429317a4912efa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12791
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:33+00:00",
   "events": [
@@ -68,46 +67,54 @@
         },
         "total_tokens": 16313
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1056,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 693,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10851,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9748,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11907
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Kutipan 2 Timotius 2:4",
+      "location": "2 Timotius 2:4, kutipan",
       "severity": "major",
-      "source_quote": "“that he may please him who hath chosen him to be a soldier”",
-      "suggested_fix": "Ganti bagian akhir ayat 4 menjadi “supaya ia berkenan kepada Dia yang telah memilihnya menjadi prajurit.”",
-      "translation_quote": "“supaya dengan demikian ia berkenan kepada komandannya”"
+      "source_quote": "“No man that warreth entangleth himself with the affairs of this life”",
+      "suggested_fix": "Ubah “soal-soal penghidupannya” menjadi “urusan-urusan kehidupan ini” agar cakupannya tidak dipersempit menjadi perkara mata pencaharian.",
+      "translation_quote": "“Seorang prajurit yang sedang berjuang tidak memusingkan dirinya dengan soal-soal penghidupannya”"
     },
     {
-      "location": "Kutipan 1 Timotius 4:12-13",
+      "location": "Paragraf setelah definisi “Kebingungan”",
       "severity": "major",
-      "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
-      "suggested_fix": "Cantumkan seluruh unsur yang disebutkan dalam sumber, termasuk “dalam roh”; misalnya, “dalam perkataan, tingkah laku, kasih, roh, iman, dan kesucian.”",
-      "translation_quote": "“dalam perkataanmu, dalam tingkah lakumu, dalam kasihmu, dalam kesetiaanmu dan dalam kesucianmu”"
+      "source_quote": "“God is not the author of confusion, because His way is perfect, converting the soul.”",
+      "suggested_fix": "Ganti “memulihkan jiwa” dengan ungkapan yang menyampaikan bahwa jalan Allah mempertobatkan atau mengubahkan jiwa, misalnya “mempertobatkan jiwa”.",
+      "translation_quote": "“Allah bukanlah pencipta kekacauan, sebab jalan-Nya sempurna dan memulihkan jiwa.”"
     },
     {
-      "location": "Kutipan Yesaya 61:10",
-      "severity": "minor",
-      "source_quote": "“as a bridegroom decketh himself with ornaments”",
-      "suggested_fix": "Ganti “perhiasan kepala” dengan “perhiasan” agar tidak menambahkan rincian yang tidak ada dalam sumber.",
-      "translation_quote": "“seperti pengantin laki-laki yang mengenakan perhiasan kepala”"
-    },
-    {
-      "location": "Kutipan Wahyu 21:2-3",
+      "location": "2 Timotius 2:4,16,22, kutipan ayat 22",
       "severity": "major",
-      "source_quote": "“And I heard a great voice out of heaven saying”",
-      "suggested_fix": "Ganti “dari takhta itu” menjadi “dari surga” agar lokasi suara sesuai dengan sumber.",
-      "translation_quote": "“Lalu aku mendengar suara yang nyaring dari takhta itu berkata”"
-    },
-    {
-      "location": "Paragraf tentang pita dan pakaian",
-      "severity": "minor",
-      "source_quote": "“ribbons, bows, frills, laces, expensive and attractive clothing”",
-      "suggested_fix": "Hindari pengulangan “renda” dan terjemahkan “frills” secara terpisah, misalnya “pita, simpul hias, rumbai, renda, pakaian mahal dan menarik.”",
-      "translation_quote": "“pita, simpul hias, renda-renda, renda, pakaian mahal dan menarik”"
+      "source_quote": "“follow righteousness, faith, charity, peace”",
+      "suggested_fix": "Ganti “keadilan” dengan “kebenaran” agar istilahnya selaras dengan makna “righteousness” dan definisi yang digunakan artikel.",
+      "translation_quote": "“kejarlah keadilan, kesetiaan, kasih dan damai”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:07+00:00",
   "id": "a4e83b84480c4d73da0b644bc49bf068",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ind",
@@ -216,7 +223,7 @@
     "total_reserved_usd": 0.090845,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
   "translation_model_actual": "gpt-6-luna"

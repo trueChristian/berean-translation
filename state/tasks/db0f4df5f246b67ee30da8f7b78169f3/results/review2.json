@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2176fbaa-8fd6-4a3d-8789-9eb7fac2d55b",
+    "response_id": "chatcmpl-EswG4TP64QOaKwigVIKL8O6bash4T",
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2516
+    }
+  },
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first poem stanza, line 6",
+        "severity": "minor",
+        "source_quote": "Of a wooing nighttime bird;",
+        "suggested_fix": "Wa ndege wa usiku anayevutia mwenzi kwa mwito wake;",
+        "translation_quote": "Wa ndege wa usiku anayevutia;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

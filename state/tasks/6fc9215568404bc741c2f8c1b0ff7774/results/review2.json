@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3fe71b7-c432-4ebc-9df3-1f37a48f45e2",
+    "response_id": "chatcmpl-EswEov81wRhbZEt95fhVaRXzyWF9k",
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13095,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15114
+    }
+  },
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jeremias 9:17–21, citação",
+        "severity": "major",
+        "source_quote": "“because we have forsaken the land, because our dwellings have cast us out.”",
+        "suggested_fix": "“pois abandonamos a terra, porque nossas moradas nos expulsaram.”",
+        "translation_quote": "“pois abandonamos a terra, porque nossas moradas foram derrubadas.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

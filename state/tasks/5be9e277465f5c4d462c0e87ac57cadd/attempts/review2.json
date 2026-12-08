@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo «Sicurezza…»\",\"severity\":\"major\",\"source_quote\":\"“That really ties strings.”\",\"suggested_fix\":\"Sostituire con «Questo crea davvero un legame» (o altra resa che esprima il rafforzamento del legame affettivo).\",\"translation_quote\":\"«Questo crea davvero un legame.»\"},{\"location\":\"Parabola, primo paragrafo\",\"severity\":\"major\",\"source_quote\":\"“He would not put his hand in my Father’s hand.”\",\"suggested_fix\":\"Correggere in «Non voleva mettere la mano nella mano di mio Padre» per mantenere il cambio di prospettiva del narratore.\",\"translation_quote\":\"«Non voleva mettere la mano nella mano di mio Padre.»\"},{\"location\":\"Parabola, terzo paragrafo\",\"severity\":\"major\",\"source_quote\":\"“He looked up lovingly, trustingly, and eagerly into the Father’s face.”\",\"suggested_fix\":\"Correggere «con amore, fiducia e impazienza» in «con amore, fiducia e impaziente attesa» (o «con grande desiderio»), così da rendere il senso positivo di “eagerly”.\",\"translation_quote\":\"«Guardò il Padre in volto con amore, fiducia e impazienza.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1151,
+    "content_evidence_truncated": false,
+    "content_sha256": "eba56cbeae95708c24d59495e86224f3691fa037004ca43afbe7adefb267a856",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 297,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9192
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Escape scene, paragraph beginning “یہ دیکھ کر بھائی...”\",\"severity\":\"minor\",\"source_quote\":\"“opened the door of the room and also the door of the house and locked them again”\",\"suggested_fix\":\"“کمرے کا دروازہ اور گھر کا دروازہ کھولا، پھر انہیں دوبارہ تالا لگا کر چلا گیا۔”\",\"translation_quote\":\"“کمرے کا دروازہ اور گھر کا دروازہ کھولا، پھر انہیں دوبارہ بند کر کے چلا گیا۔”\"},{\"location\":\"Paragraph beginning “دو دن بعد خادم...”\",\"severity\":\"minor\",\"source_quote\":\"“fell asleep like a dumb beast”\",\"suggested_fix\":\"“فوراً ہی ایک احمق جانور کی طرح سو گیا”\",\"translation_quote\":\"“فوراً ہی بے حس و حرکت جانور کی طرح سو گیا”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 937,
+    "content_evidence_truncated": false,
+    "content_sha256": "f64295a7c2aa24892f44c9c747ec3687d504532ba63024f00d1a7135d5902577",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11418,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10315,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12322
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

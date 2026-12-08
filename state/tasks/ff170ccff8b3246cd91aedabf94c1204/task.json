@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 13120
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8845,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7742,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9389
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 7, the narrator’s first gambling experience",
-      "severity": "major",
-      "source_quote": "“They were playing with pennies”",
-      "suggested_fix": "“वे पेनी के सिक्कों का दाँव लगाकर खेल रहे थे”",
-      "translation_quote": "“वे पैसों के लिए नहीं, केवल पेनी के दाँव पर खेल रहे थे”"
-    },
-    {
-      "location": "Paragraph 3, quoted article’s gambling-spending total",
-      "severity": "major",
-      "source_quote": "“well of three quarters of a trillion dollars”",
-      "suggested_fix": "“सात खरब पचास अरब डॉलर से भी अधिक”",
-      "translation_quote": "“तीन-चौथाई खरब डॉलर से भी अधिक रकम”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T21:38:10+00:00",
   "id": "ff170ccff8b3246cd91aedabf94c1204",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089955,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "00f4098db4de1d02cc0ae67386f28506e1f07ffc8e7716816803aea851913d8b",
   "translation_model_actual": "gpt-6-luna"

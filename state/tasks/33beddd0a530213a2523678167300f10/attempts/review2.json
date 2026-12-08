@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Όσο αφορά τον στολισμό»\",\"severity\":\"minor\",\"source_quote\":\"Concerning adornment, are we sowing the thought…\",\"suggested_fix\":\"Change «Όσο αφορά τον στολισμό» to «Όσον αφορά τον στολισμό».\",\"translation_quote\":\"Όσο αφορά τον στολισμό, σπέρνουμε την ιδέα…\"},{\"location\":\"Paragraph beginning «Όσο αφορά την ανοησία και την έκλυση»\",\"severity\":\"minor\",\"source_quote\":\"Concerning foolishness and looseness, if we are grounded…\",\"suggested_fix\":\"Change «Όσο αφορά την ανοησία και την έκλυση» to «Όσον αφορά την ανοησία και την έκλυση».\",\"translation_quote\":\"Όσο αφορά την ανοησία και την έκλυση, αν είμαστε θεμελιωμένοι…\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 971,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e9183714734a35c89c456359f04d98cbf2c85c8594c6f8458d46ac4103c8a47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12447,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11344,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13441
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

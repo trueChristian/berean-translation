@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “এভাবেই তিনি গ্রীষ্মকালজুড়ে”\",\"severity\":\"minor\",\"source_quote\":\"“There he had to sit with one hand and one foot in the stocks for thirty seven weeks, being unable to lie or sit properly, but only to stand.”\",\"suggested_fix\":\"Change “এক হাত ও এক পা বেড়িতে আটকে বসে থাকতে হয়েছিল” to “এক হাত ও এক পা বেড়িতে আটকে থাকতে হয়েছিল” to avoid implying that he was required to sit, which conflicts with the following clause.\",\"translation_quote\":\"“তাঁকে সাঁইত্রিশ সপ্তাহ এক হাত ও এক পা বেড়িতে আটকে বসে থাকতে হয়েছিল; ঠিকমতো শোয়া বা বসা সম্ভব ছিল না, শুধু দাঁড়িয়ে থাকা যেত।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1085,
+    "content_evidence_truncated": false,
+    "content_sha256": "4537476f5df3696e29f3405f0959dd1cb73fdb69017bd813b83aadc175916354",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11700,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10597,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12674
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

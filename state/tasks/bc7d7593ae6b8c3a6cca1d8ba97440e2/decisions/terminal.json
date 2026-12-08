@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section 16, paragraph beginning «Их религия целиком эгоистична»",
+      "severity": "major",
+      "source_quote": "“sit on their handsome cushion, and have their minister feed them.”",
+      "suggested_fix": "Replace «получать пропитание от своего служителя» with «чтобы служитель духовно питал их»; the source means spiritual nourishment from the minister, not material support.",
+      "translation_quote": "«сидеть на красивой мягкой скамье и получать пропитание от своего служителя»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

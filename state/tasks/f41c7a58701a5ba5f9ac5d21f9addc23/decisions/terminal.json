@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «ثم قال القاضي»",
+      "severity": "major",
+      "source_quote": "“we also want to know where those are who they send out into this country”",
+      "suggested_fix": "«ونريد أيضًا أن نعرف أين يوجد أولئك الذين يُرسَلون إلى هذا البلد»",
+      "translation_quote": "«فنحن أيضًا نريد أن نعرف أين يوجد الذين يرسلونهم إلى هذا البلد»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

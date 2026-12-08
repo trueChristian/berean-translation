@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"God Needs Praying Mothers\",\"suggested_fix\":\"خدا کو دعا کرنے والی ماؤں کی ضرورت ہے\",\"translation_quote\":\"دعا کرنے والی ماؤں کی خدا کو ضرورت ہے\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 321,
+    "content_evidence_truncated": false,
+    "content_sha256": "4cc60868fc2c459ebe6027a3495276b8906cba2331d31b72b6d17d9507ca1b99",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16705
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

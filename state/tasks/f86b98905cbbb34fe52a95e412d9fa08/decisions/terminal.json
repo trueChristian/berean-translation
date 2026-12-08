@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "1. Petersbrev 3,3–6, sitat",
+      "severity": "major",
+      "source_quote": "“whose daughters ye are, as long as ye do well, and are not afraid with any amazement”",
+      "suggested_fix": "Erstatt med: «Dere er hennes døtre så lenge dere gjør det gode og ikke lar dere skremme av noe.»",
+      "translation_quote": "«Dere er hennes døtre så lenge dere gjør det gode og ikke lar dere skremme av noe.»"
+    },
+    {
+      "location": "Avsnitt etter forklaringen av «Tro»",
+      "severity": "major",
+      "source_quote": "“Abraham believed God that he was able to sacrifice his only son Isaac through whom Abraham’s descendants would be counted.”",
+      "suggested_fix": "Endre «sin eneste sønn Isak, gjennom hvem Abrahams etterkommere skulle telles» til «sin eneste sønn Isak, gjennom hvem Abrahams etterkommere skulle bli regnet» for å uttrykke at etterkommerne skulle regnes gjennom Isak.",
+      "translation_quote": "«sin eneste sønn Isak, gjennom hvem Abrahams etterkommere skulle telles»"
+    },
+    {
+      "location": "Sitat, 1. Timoteus 4,12–13",
+      "severity": "major",
+      "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
+      "suggested_fix": "Gjengi «in spirit» særskilt; for eksempel: «i ord og liv, i kjærlighet, i ånd, i tro og i renhet».",
+      "translation_quote": "«i ord og liv, i kjærlighet, ånd, tro og renhet»"
+    },
+    {
+      "location": "Avsnitt om smykkene av dyder",
+      "severity": "major",
+      "source_quote": "“But if we are surrendered to the prince of the air, we will have the ornaments of pride, envy, hate, jealousy, and so forth.”",
+      "suggested_fix": "Endre «vil vi ha stolthetens, misunnelsens, hatets, sjalusiens og så videre sine smykker» til «vil vi smykke oss med stolthet, misunnelse, hat, sjalusi og så videre».",
+      "translation_quote": "«vil vi ha stolthetens, misunnelsens, hatets, sjalusiens og så videre sine smykker»"
+    },
+    {
+      "location": "Bildebeskrivelse, tredje figur",
+      "severity": "minor",
+      "source_quote": "“Necklaces and pearl-like beads displayed on a jewelry bust”",
+      "suggested_fix": "«Halskjeder og perlelignende perler utstilt på en smykkebyste» kan forenkles til «Halskjeder og perlelignende perler utstilt på en smykkeholder».",
+      "translation_quote": "«Halskjeder og perlelignende perler utstilt på en smykkebyste»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 6144
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 249,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4544,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3441,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4793
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "First paragraph",
+      "location": "Section 5, paragraph 2",
       "severity": "major",
-      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
-      "suggested_fix": "Replace “interesse” with a rendering of “burden,” such as “preocupações” or “fardos”: “um fluxo livre de edificação, inspiração e compartilhamento de preocupações entre nós e vocês, e entre vocês e nós.”",
-      "translation_quote": "“um fluxo livre de edificação, inspiração e interesse entre nós e vocês, e entre vocês e nós”"
+      "source_quote": "The Pentecostal Free Will Baptist Church.",
+      "suggested_fix": "Substitua «a Igreja Batista Pentecostal de Livre-Arbítrio» por «a Igreja Batista Pentecostal de Livre-Arbítrio» somente se esse for o nome oficial; caso contrário, preserve o nome próprio em inglês: «The Pentecostal Free Will Baptist Church» (ou use uma tradução que mantenha corretamente “Free Will Baptist”).",
+      "translation_quote": "a Igreja Batista Pentecostal de Livre-Arbítrio."
+    },
+    {
+      "location": "Section 5, paragraph 2",
+      "severity": "major",
+      "source_quote": "Others assured us to preach the gospel in the church.",
+      "suggested_fix": "Reformule para transmitir que outras pessoas lhes deram segurança/garantia quanto a pregar na igreja, sem acrescentar que lhes disseram que poderiam fazê-lo; por exemplo: «Outros nos asseguraram sobre pregar o evangelho na igreja.»",
+      "translation_quote": "Outros nos asseguraram que poderíamos pregar o evangelho na igreja."
     }
   ],
+  "finished_at": "2026-12-08T21:38:06+00:00",
   "id": "7e9169ce60c00cf811b89d9c9066408a",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "por",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.087584,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1af4338b0f120c6436a1eecfa004297ead123fcdcf38e4991cfb20ea14e0d76e",
   "translation_model_actual": "gpt-6-luna"

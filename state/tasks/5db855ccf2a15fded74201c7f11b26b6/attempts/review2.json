@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraf tentang Denny Kenaston\",\"severity\":\"major\",\"source_quote\":\"“Follow Me and I will make you fishers of men”\",\"suggested_fix\":\"“Ikutlah Aku, dan Aku akan menjadikan kamu penjala manusia.”\",\"translation_quote\":\"“Ikutlah Aku, dan Aku akan menjadikan kamu penjala manusia”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9c9fc1db101d7eab001e92a9b68664567cf0a728e748f5e4e4f3169a9512459",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 101,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5103,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6307
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:38:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"אשליה מס׳ 1, הציטוט מאפסים 1:6–7\",\"severity\":\"major\",\"source_quote\":\"“To the praise of the glory of his grace, wherein he hath made us accepted in the beloved.”\",\"suggested_fix\":\"לתהילת כבוד חסדו, אשר בו קיבל אותנו לרצון באהובו. בו יש לנו פדות בדמו, סליחת החטאים, לפי עושר חסדו.\",\"translation_quote\":\"״לתהילת חסדו, אשר העניק לנו את חסדו באהובו. בו יש לנו פדות בדמו, סליחת החטאים, לפי עושר חסדו.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 650,
+    "content_evidence_truncated": false,
+    "content_sha256": "546979deb4ef25e18225490d96be064e34143349be7a61902f4eed0562c28ab6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1045,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11041
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

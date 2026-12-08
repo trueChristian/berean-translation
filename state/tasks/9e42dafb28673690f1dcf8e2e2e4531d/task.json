@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:35+00:00",
   "events": [
@@ -68,32 +67,60 @@
         },
         "total_tokens": 3642
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 683,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 333,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2663,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1560,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3346
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph 1, sentence beginning “下面刊出的这篇文章”",
-      "severity": "major",
-      "source_quote": "The article, printed below, fits our burden in this magazine.",
-      "suggested_fix": "将“正契合本杂志所承载的忧 burden”改为“正契合本杂志所承载的忧虑”。",
-      "translation_quote": "下面刊出的这篇文章，正契合本杂志所承载的忧 burden。"
-    },
-    {
-      "location": "HTML paragraph 3, sentence beginning “在某些圈子里”",
-      "severity": "major",
-      "source_quote": "When one plays with this one, he is quite literally playing with fire!",
-      "suggested_fix": "将“人若拿这件事开玩笑，简直就是在玩火！”改为“人若轻率地对待这件事，简直就是在玩火！”",
-      "translation_quote": "人若拿这件事开玩笑，简直就是在玩火！"
-    },
-    {
-      "location": "HTML paragraph 1, sentence beginning “下面刊出的这篇文章”",
+      "location": "正文第1段",
       "severity": "minor",
-      "source_quote": "fits our burden in this magazine",
-      "suggested_fix": "可将“正契合本杂志所承载的忧虑”调整为“正切合本杂志的负担”。",
-      "translation_quote": "正契合本杂志所承载的忧 burden"
+      "source_quote": "“We’ve come a long way, baby!”",
+      "suggested_fix": "可译为“我们已经取得了长足进步！”以传达这句口号所表达的进步之意。",
+      "translation_quote": "“我们已经走了很长一段路了，宝贝！”"
+    },
+    {
+      "location": "正文第1段",
+      "severity": "minor",
+      "source_quote": "“the leftist and pluralistic doctrines of men”",
+      "suggested_fix": "可改为“左倾、多元主义的人为教义”，避免把“多元主义”误读为修饰“人”。",
+      "translation_quote": "“左派和多元主义者的人为教义”"
+    },
+    {
+      "location": "正文第2段",
+      "severity": "minor",
+      "source_quote": "“the descendants of Menno”",
+      "suggested_fix": "可改为“门诺派的后人”或“门诺派群体”，避免读者误以为是门诺本人血缘上的后裔。",
+      "translation_quote": "“门诺的后裔”"
+    },
+    {
+      "location": "正文第4段",
+      "severity": "minor",
+      "source_quote": "“a fresh, soul-stirring life-changing revival”",
+      "suggested_fix": "可将“清新”改为“焕然一新”，如“一场焕然一新、触动灵魂、改变生命的复兴”。",
+      "translation_quote": "“一场清新、触动灵魂、改变生命的复兴”"
     }
   ],
+  "finished_at": "2026-12-08T21:38:07+00:00",
   "id": "9e42dafb28673690f1dcf8e2e2e4531d",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "cmn",
@@ -182,7 +209,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +229,7 @@
     "total_reserved_usd": 0.086539,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "99018b86cabad934a0ef9f63e598fdc9c13c6337cff0ba77ddbd73d041aacdfc",
   "translation_model_actual": "gpt-6-luna"

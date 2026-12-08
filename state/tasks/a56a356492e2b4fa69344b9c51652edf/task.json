@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c458d277d0744958acf1ba07448fda60",
   "campaign": "auto-3786e9b3602f533b8ceea74ded3022ee0b0f191055018c09d4a563717f1d8e7e",
   "created_at": "2026-12-04T10:24:34+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9251
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 504,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 472,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6332,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5229,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6836
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Several men commented…”",
-      "severity": "major",
-      "source_quote": "“as we repent of our sins”",
-      "suggested_fix": "Change “wanneer ons ons sondes bely” to “wanneer ons ons van ons sondes bekeer” to preserve the source’s meaning of repentance.",
-      "translation_quote": "“wanneer ons ons sondes bely”"
-    },
-    {
-      "location": "Paragraph beginning “I was convicted of my own failures…”",
-      "severity": "minor",
-      "source_quote": "“I was convicted of my own failures as a parent”",
-      "suggested_fix": "Consider “Ek is deur my eie mislukkings as ouer oortuig” or another rendering that conveys the speaker’s sense of conviction, rather than merely being convinced of the failures.",
-      "translation_quote": "“Ek is van my eie mislukkings as ouer oortuig”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T21:38:07+00:00",
   "id": "a56a356492e2b4fa69344b9c51652edf",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "afr",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08871,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd5b0a3fb638f90fcf1405ac4db32d700ec1776473bc60237ac8f1369cfecab6",
   "translation_model_actual": "gpt-6-luna"
