@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "fd3a0fb1-3009-462a-81fb-67ca241740fc",
+    "response_id": "chatcmpl-Esw3Y6SoX6lQ59APndpeaonjXc4Z7",
+    "usage": {
+      "completion_tokens": 227,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8643
+    }
+  },
+  "received_at": "2026-12-08T20:28:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, avsnittet under «Håp»",
+        "severity": "minor",
+        "source_quote": "While he has not a pittance of the wealth to leave them that Egypt offers",
+        "suggested_fix": "Endre «en øre» til «ett øre», og fjern kommaet etter «tilby»: «Selv om han ikke har så mye som ett øre av den rikdommen Egypt kan tilby å etterlate dem».",
+        "translation_quote": "Selv om han ikke har så mye som en øre av den rikdommen Egypt kan tilby, å etterlate dem"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

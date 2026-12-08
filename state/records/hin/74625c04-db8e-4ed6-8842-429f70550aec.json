@@ -33,9 +33,32 @@
       "event": "automatic_requested",
       "previous_task": "3fa5f5ff8839ac2852e4e878c97357c4",
       "task": "0cc1dca83f5d70cfe13da23182ef4be3"
+    },
+    {
+      "at": "2026-12-08T20:28:02+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "0cc1dca83f5d70cfe13da23182ef4be3"
     }
   ],
   "language": "hin",
   "latest_task": "0cc1dca83f5d70cfe13da23182ef4be3",
-  "published": null
+  "published": {
+    "html_path": "content/hin/articles/74625c04-db8e-4ed6-8842-429f70550aec.html",
+    "html_sha256": "f27a486acac2b81bb53dfcac57544f54e3cf1639d89df591bef45c625d78a208",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
+    "metadata_path": "content/hin/articles/74625c04-db8e-4ed6-8842-429f70550aec.json",
+    "metadata_sha256": "2e8cc8a418e74f83cff2afce452d55fc084ac03cb105a70424748a1e50d0b506",
+    "model": "gpt-6-astra",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"hi\" dir=\"ltr\" role=\"note\">\n  <p>इस लेख का अनुवाद OpenAI (मॉडल: gpt-6-astra) द्वारा कृत्रिम बुद्धिमत्ता से किया गया है और अभी इसकी मानवीय समीक्षा नहीं हुई है। अंग्रेज़ी मूल पाठ ही प्रामाणिक संस्करण है। अर्थ के बारे में संदेह होने पर कृपया अंग्रेज़ी मूल पाठ देखें। <a href=\"/en/articles/74625c04-db8e-4ed6-8842-429f70550aec/\" data-source-article-id=\"74625c04-db8e-4ed6-8842-429f70550aec\" hreflang=\"en\">अंग्रेज़ी मूल पाठ</a></p>\n</aside>",
+    "published_at": "2026-12-08T20:28:02+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-astra",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/29e3a450f2d43b4cb6cbc19ab6e45c49b360930fd7e4af291ae8285ca6cfefda.json",
+    "task": "0cc1dca83f5d70cfe13da23182ef4be3",
+    "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661"
+  }
 }

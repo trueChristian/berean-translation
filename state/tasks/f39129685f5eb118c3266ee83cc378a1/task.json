@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "bbd21b32512d454ea1edf9116680a903",
   "campaign": "auto-1182c6da647215bbb077faf580d9e20d22264d1cce15f1ce9810225f1d5a650d",
   "created_at": "2026-12-08T19:30:19+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 12599
       }
+    },
+    {
+      "model": "gpt-6-astra",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 227,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 41,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8416,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7313,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8643
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "html, avsnittet som begynner «Hele livet satte Jakob seg opp mot Guds grenser», sitatet fra 1. Mosebok 37:35",
-      "severity": "major",
-      "source_quote": "For I will go down into the grave unto my son mourning",
-      "suggested_fix": "Erstatt «Jeg vil gå sørgende ned til graven til min sønn» med «Jeg vil gå sørgende ned i graven til min sønn der nede».",
-      "translation_quote": "Jeg vil gå sørgende ned til graven til min sønn"
+      "location": "translation.html, avsnittet under «Håp»",
+      "severity": "minor",
+      "source_quote": "While he has not a pittance of the wealth to leave them that Egypt offers",
+      "suggested_fix": "Endre «en øre» til «ett øre», og fjern kommaet etter «tilby»: «Selv om han ikke har så mye som ett øre av den rikdommen Egypt kan tilby å etterlate dem».",
+      "translation_quote": "Selv om han ikke har så mye som en øre av den rikdommen Egypt kan tilby, å etterlate dem"
     }
   ],
+  "finished_at": "2026-12-08T20:28:02+00:00",
   "id": "f39129685f5eb118c3266ee83cc378a1",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nob",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-astra",
+  "review_model_actual": "gpt-6-astra",
   "source_snapshot": "state/sources/59c1f4157b82d6ed9734eb438cae5b0f263e9c82bf1543bc104ff57c05de9b9c.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 2.92642,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-astra"

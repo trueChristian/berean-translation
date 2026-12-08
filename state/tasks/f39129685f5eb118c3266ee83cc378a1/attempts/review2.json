@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T20:28:02+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, avsnittet under «Håp»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"While he has not a pittance of the wealth to leave them that Egypt offers\",\n      \"suggested_fix\": \"Endre «en øre» til «ett øre», og fjern kommaet etter «tilby»: «Selv om han ikke har så mye som ett øre av den rikdommen Egypt kan tilby å etterlate dem».\",\n      \"translation_quote\": \"Selv om han ikke har så mye som en øre av den rikdommen Egypt kan tilby, å etterlate dem\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 601,
+    "content_evidence_truncated": false,
+    "content_sha256": "b26cf87f75c4e223101d8bcb0f0aecd91be2287161ce97b298306388cb1d59b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 227,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8643
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}
