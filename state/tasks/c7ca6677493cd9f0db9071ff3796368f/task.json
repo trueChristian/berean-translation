@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": "b07329b714205f84c88b5fe07debe668177d2177392a24e4a9fda0777b77d0b9",
   "base_metadata_sha256": "a058321720d35c386d98783af41e485b93213b3197ce4667dfa15389037dd001",
-  "batch": "3ca95c3fbcc94c44b5930370baaf4865",
   "campaign": "auto-4511d79c5066927da7aa916a7b304d74322283847c5b0acc294f53e4b5700aea",
   "created_at": "2026-12-08T18:30:51+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 4043,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8752,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7717,
+          "cached_tokens": 1032
+        },
+        "total_tokens": 12795
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [
     {
       "location": "正文，“请留意经文如何论及纯洁”段落；腓立比书 1:10 引文",
@@ -117,7 +138,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6.1-sol",
   "source_snapshot": "state/sources/772042d7089acee87a7ef59fb7e9547142b1dd04bf75839a39dbc648e10df8bf.json",
-  "stage": "correct",
+  "stage": "review2",
   "stage_budget": {
     "initial_stage": "correct",
     "max_candidate_bytes": 120000,
@@ -129,8 +150,8 @@
     "total_reserved_usd": 0.586154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
-  "translation_model_actual": "gpt-6-luna"
+  "translation_model_actual": "gpt-6.1-sol"
 }
