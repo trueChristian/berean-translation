@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b3dbc20adc844028b4f7d74d1cac98e7",
   "campaign": "auto-425b9880159e812df4bca9adbba78168cff03421463a890ebfbd11c9bd820ddb",
   "created_at": "2026-12-07T10:00:10+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 18141
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, opening paragraph",
-      "severity": "major",
-      "source_quote": "“after a time I was confirmed”",
-      "suggested_fix": "Replace «επικυρώθηκε το βάπτισμά μου» with «έπειτα από κάποιο διάστημα επικυρώθηκα» or, more idiomatically, «έπειτα από κάποιο διάστημα έλαβα το χρίσμα»; the source refers to confirmation, not confirmation of baptism.",
-      "translation_quote": "«έπειτα από κάποιο διάστημα επικυρώθηκε το βάπτισμά μου»"
     },
     {
-      "location": "HTML, opening paragraph",
-      "severity": "major",
-      "source_quote": "“The Sabbath was the dullest day of the whole week”",
-      "suggested_fix": "Replace «Το Σάββατο» with «Η Κυριακή» to preserve the day meant in context: the day before Monday.",
-      "translation_quote": "«Το Σάββατο ήταν η πιο ανιαρή μέρα ολόκληρης της εβδομάδας»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1413,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 865,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11643,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11640,
+          "cached_tokens": 0
+        },
+        "total_tokens": 13056
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, first paragraph; paragraphs beginning “Unknown to my father,” “That afternoon my father,” “When my father was converted,” and “One of these gentlemen”; paragraph beginning “One day when I was in London”; final paragraph",
+      "severity": "major",
+      "source_quote": "“We never saw such a thing as a real convert”; “this man had been converted”; “God converted him”; “until he was right soundly converted”; “many were converted”; “I knew then what it was to be born again”; “other blessings besides conversion”; “my brother right soundly converted”",
+      "suggested_fix": "Use contemporary Greek terms for conversion to Christian faith, such as «μεταστροφή» and «μεταστράφηκε», rather than «προσηλυτισμός/προσηλυτίστηκε», throughout these conversion-related passages. Preserve «αναγεννηθεί» where the source specifically says “born again.”",
+      "translation_quote": "Examples: «έναν αληθινά προσηλυτισμένο άνθρωπο», «είχε προσηλυτιστεί», «ο Θεός τον προσηλύτισε», «προσηλυτίστηκε πραγματικά και βαθιά», «πολλοί προσηλυτίστηκαν», «άλλες ευλογίες πέρα από τον προσηλυτισμό»"
+    },
+    {
+      "location": "Paragraph beginning “My father made me become of age at twenty-five”",
+      "severity": "major",
+      "source_quote": "“My father made me become of age at twenty-five.”",
+      "suggested_fix": "«Ο πατέρας μου με έκανε να αποκτήσω πλήρη νομική ενηλικίωση στα είκοσι πέντε μου.»",
+      "translation_quote": "«Ο πατέρας μου με έκανε να ενηλικιωθώ στα είκοσι πέντε μου.»"
+    },
+    {
+      "location": "Paragraph beginning “One day, as I was reading the harmony of the Gospels”",
+      "severity": "minor",
+      "source_quote": "“I needed to draw up papers giving the ‘power of attorney’”",
+      "suggested_fix": "Replace «έγγραφα που να μου δίνουν “πληρεξουσιότητα”» with «έγγραφα για την παραχώρηση πληρεξουσιότητας», preserving the sense that he was granting authority rather than receiving it.",
+      "translation_quote": "«Χρειαζόταν να συντάξω έγγραφα που να μου δίνουν “πληρεξουσιότητα”»"
+    }
+  ],
+  "finished_at": "2026-12-08T20:41:07+00:00",
   "id": "37403f85444676c080e53df1a32bd907",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "ell",
@@ -175,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.09074,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "12ecac15cfbc01dc73c6465f6e9b62b72e07659904a3aab7621b587b0c2472e4",
   "translation_model_actual": "gpt-6-luna"

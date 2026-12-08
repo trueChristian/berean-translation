@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph; paragraphs beginning “Unknown to my father,” “That afternoon my father,” “When my father was converted,” and “One of these gentlemen”; paragraph beginning “One day when I was in London”; final paragraph",
+      "severity": "major",
+      "source_quote": "“We never saw such a thing as a real convert”; “this man had been converted”; “God converted him”; “until he was right soundly converted”; “many were converted”; “I knew then what it was to be born again”; “other blessings besides conversion”; “my brother right soundly converted”",
+      "suggested_fix": "Use contemporary Greek terms for conversion to Christian faith, such as «μεταστροφή» and «μεταστράφηκε», rather than «προσηλυτισμός/προσηλυτίστηκε», throughout these conversion-related passages. Preserve «αναγεννηθεί» where the source specifically says “born again.”",
+      "translation_quote": "Examples: «έναν αληθινά προσηλυτισμένο άνθρωπο», «είχε προσηλυτιστεί», «ο Θεός τον προσηλύτισε», «προσηλυτίστηκε πραγματικά και βαθιά», «πολλοί προσηλυτίστηκαν», «άλλες ευλογίες πέρα από τον προσηλυτισμό»"
+    },
+    {
+      "location": "Paragraph beginning “My father made me become of age at twenty-five”",
+      "severity": "major",
+      "source_quote": "“My father made me become of age at twenty-five.”",
+      "suggested_fix": "«Ο πατέρας μου με έκανε να αποκτήσω πλήρη νομική ενηλικίωση στα είκοσι πέντε μου.»",
+      "translation_quote": "«Ο πατέρας μου με έκανε να ενηλικιωθώ στα είκοσι πέντε μου.»"
+    },
+    {
+      "location": "Paragraph beginning “One day, as I was reading the harmony of the Gospels”",
+      "severity": "minor",
+      "source_quote": "“I needed to draw up papers giving the ‘power of attorney’”",
+      "suggested_fix": "Replace «έγγραφα που να μου δίνουν “πληρεξουσιότητα”» with «έγγραφα για την παραχώρηση πληρεξουσιότητας», preserving the sense that he was granting authority rather than receiving it.",
+      "translation_quote": "«Χρειαζόταν να συντάξω έγγραφα που να μου δίνουν “πληρεξουσιότητα”»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
