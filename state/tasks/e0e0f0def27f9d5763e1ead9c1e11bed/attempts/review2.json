@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"IV. Separation, paragraph beginning “From this we should learn…”\",\"severity\":\"major\",\"source_quote\":\"“By this is meant all Catholic and Protestant works and church services, meetings and church attendance…”\",\"suggested_fix\":\"Replace “все католические и протестантские обряды и церковные службы” with “все католические и протестантские дела и церковные службы”, preserving the separate reference to works and church services.\",\"translation_quote\":\"“все католические и протестантские обряды и церковные службы, собрания и посещение церкви”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 820,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf8f2c34d47fc7a636ad921229ea56947ccc73826bffe26bc11f9ea1c72fec8f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1229,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1058,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10761
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

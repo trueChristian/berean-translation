@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe commençant par « Il y aurait beaucoup plus à dire »\",\"severity\":\"minor\",\"source_quote\":\"“we see Evangelicalism (kingdomless gospel) as the biggest hindrance to God’s remnant in these days of ours.”\",\"suggested_fix\":\"Remplacer « le reste de Dieu » par « le reste fidèle de Dieu » pour rendre plus clairement l’idée biblique de remnant.\",\"translation_quote\":\"« nous considérons l’évangélisme (un évangile sans le royaume) comme le plus grand obstacle pour le reste de Dieu en ces temps »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 602,
+    "content_evidence_truncated": false,
+    "content_sha256": "df4965d22f052c0c5b6dfe7ac32b386a371ddeaf5a9fbadadc8865cc3e566275",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5691
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

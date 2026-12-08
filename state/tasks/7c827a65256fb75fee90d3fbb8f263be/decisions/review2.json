@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Il y aurait beaucoup plus à dire »",
+      "severity": "minor",
+      "source_quote": "“we see Evangelicalism (kingdomless gospel) as the biggest hindrance to God’s remnant in these days of ours.”",
+      "suggested_fix": "Remplacer « le reste de Dieu » par « le reste fidèle de Dieu » pour rendre plus clairement l’idée biblique de remnant.",
+      "translation_quote": "« nous considérons l’évangélisme (un évangile sans le royaume) comme le plus grand obstacle pour le reste de Dieu en ces temps »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

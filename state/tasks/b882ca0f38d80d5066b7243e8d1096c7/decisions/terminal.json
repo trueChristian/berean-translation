@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문의 잠언 인용 문단",
+      "severity": "major",
+      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+      "suggested_fix": "인용에서 빠진 “그녀는 평생 동안 그에게 선을 행하며”에 해당하는 구절을 복원하고, 출처의 인용 표기와 절 번호를 유지해 인용문을 수정하세요.",
+      "translation_quote": "“그녀는 평생 동안 그에게 선을 행하며… 자기 집안일을 잘 살피고 게으름의 양식을 먹지 아니하나니”(잠언 31:12, 27)."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

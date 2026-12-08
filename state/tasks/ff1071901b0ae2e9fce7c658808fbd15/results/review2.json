@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ad063f0-0e20-43ac-89b4-a7652599820f",
+    "response_id": "chatcmpl-EsrdZT9RVpaI0j8dIsU3Xa8U0ncFR",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7246
+    }
+  },
+  "received_at": "2026-12-08T18:27:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Manner Of It, item 2",
+        "severity": "major",
+        "source_quote": "“because his sons made themselves vile, and he restrained them not”!",
+        "suggested_fix": "«porque seus filhos se tornaram desprezíveis, e ele não os conteve»!",
+        "translation_quote": "«porque seus filhos se fizeram desprezíveis, e ele não os repreendeu»!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

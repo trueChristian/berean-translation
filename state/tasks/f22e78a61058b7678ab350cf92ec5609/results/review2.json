@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2696eec-78c9-474a-ac2b-f96ee34d4869",
+    "response_id": "chatcmpl-Esr7mBiWUxtjXoIzNOJUfioYqBROA",
+    "usage": {
+      "completion_tokens": 1025,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13358
+    }
+  },
+  "received_at": "2026-12-08T18:27:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Body, section Love Relationship with Christ, message title",
+        "severity": "minor",
+        "source_quote": "“A Purchased Possession,”",
+        "suggested_fix": "Replace “Milki Iliyokombolewa” with “Milki Iliyonunuliwa” to preserve the meaning of “purchased.”",
+        "translation_quote": "“Milki Iliyokombolewa,”"
+      },
+      {
+        "location": "Body, section End Reward, quoted song lyric",
+        "severity": "minor",
+        "source_quote": "“It will be worth it all when we see Jesus.”",
+        "suggested_fix": "Use “Yote yatakuwa na thamani tutakapomwona Yesu.”",
+        "translation_quote": "“Itakuwa na thamani yote tutakapomwona Yesu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7524af8b-73ac-48fa-9004-9a69cadbc738",
+    "response_id": "chatcmpl-EsrhIqJQgZBCXTzvQIhJnj9OOfCrV",
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9558,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8455,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10272
+    }
+  },
+  "received_at": "2026-12-08T18:27:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Раздел «Отмена лекарств», абзац о противосудорожных препаратах",
+        "severity": "major",
+        "source_quote": "Having a seizure disorder seems to increase the risk of dementia",
+        "suggested_fix": "Заменить «Похоже, что эпилепсия повышает риск деменции» на «Похоже, что судорожное расстройство повышает риск деменции»",
+        "translation_quote": "Похоже, что эпилепсия повышает риск деменции"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

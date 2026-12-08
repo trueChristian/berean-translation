@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7e238d4-e45b-4502-8320-b7f4314bb930",
+    "response_id": "chatcmpl-Esr7cPdnEwWYwof1PeMiW4hEJuHNX",
+    "usage": {
+      "completion_tokens": 1069,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9209
+    }
+  },
+  "received_at": "2026-12-08T18:27:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „In 1968“",
+        "severity": "major",
+        "source_quote": "“In 2025, the United Methodist Church in the United States split from the worldwide conference to allow it to accept same sex marriages into membership.”",
+        "suggested_fix": "„2025 spaltete sich die United Methodist Church in den Vereinigten Staaten von der weltweiten Konferenz ab, um gleichgeschlechtlich verheiratete Paare als Mitglieder aufnehmen zu können.“",
+        "translation_quote": "„2025 spaltete sich die United Methodist Church in den Vereinigten Staaten von der weltweiten Konferenz ab, um gleichgeschlechtliche Ehen unter ihren Mitgliedern zulassen zu können.“"
+      },
+      {
+        "location": "Titel",
+        "severity": "minor",
+        "source_quote": "“Evaluating the Fruit of Revival”",
+        "suggested_fix": "„Die Frucht der Erweckung beurteilen“",
+        "translation_quote": "„Die Früchte der Erweckung beurteilen“"
+      },
+      {
+        "location": "Absatz beginnend „Diese erste Generation“",
+        "severity": "minor",
+        "source_quote": "“they earned the nickname: ‘Shouting UBs’”",
+        "suggested_fix": "„… sodass sie den Spitznamen ‚jubelnde UBs‘ erhielten.“",
+        "translation_quote": "„… dass sie den Spitznamen ‚rufende UBs‘ erhielten.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

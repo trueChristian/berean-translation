@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 9203
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 812,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 678,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6380,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5277,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7192
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraf tentang suhu musim kemarau",
+      "location": "Article paragraph beginning “Recently our compound in the village…”",
       "severity": "major",
-      "source_quote": "It’s cold (45 degrees or colder in the morning).",
-      "suggested_fix": "Udara dingin (7 derajat Celsius atau lebih dingin pada pagi hari).",
-      "translation_quote": "Udara dingin (45 derajat atau lebih dingin pada pagi hari)."
+      "source_quote": "“our compound in the village was taken over by the local army”",
+      "suggested_fix": "Ganti “markas kami di desa” dengan “kompleks tempat tinggal kami di desa” agar tidak menyiratkan bahwa tempat itu adalah markas atau kantor pusat.",
+      "translation_quote": "“markas kami di desa diambil alih oleh tentara setempat”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:29+00:00",
   "id": "af46b86e63209c2acdb88a8e7d407726",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ind",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.088745,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "acbad956acbc0ba297dd9987580b31ba6d564249f37c4797bf87680f76b1dffc",
   "translation_model_actual": "gpt-6-luna"

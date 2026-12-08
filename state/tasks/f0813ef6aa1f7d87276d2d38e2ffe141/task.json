@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 4732
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 203,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3528,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2425,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3731
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraf ilustrasi tentang surat kakek",
+      "location": "Paragraf 7, kalimat 2",
       "severity": "major",
-      "source_quote": "“what Grandpa would want me to do”",
-      "suggested_fix": "“apa yang kakek ingin saya lakukan”",
-      "translation_quote": "“apa yang ingin kakek lakukan”"
+      "source_quote": "I would consider Grandpa’s life and ponder what his council would be.",
+      "suggested_fix": "Saya akan mempertimbangkan kehidupan kakek dan merenungkan apa yang akan beliau nasihatkan.",
+      "translation_quote": "Saya akan mempertimbangkan kehidupan kakek dan merenungkan apa nasihat beliau."
+    },
+    {
+      "location": "Paragraf 8, kalimat 1",
+      "severity": "minor",
+      "source_quote": "And draw close to God, but don’t get confused and become superstitious with the Bible.",
+      "suggested_fix": "Dan mendekatlah kepada Allah, tetapi jangan menjadi bingung dan bersikap takhayul terhadap Alkitab.",
+      "translation_quote": "Dan mendekatlah kepada Allah, tetapi jangan bingung lalu menjadi takhayul terhadap Alkitab."
     }
   ],
+  "finished_at": "2026-12-08T18:27:42+00:00",
   "id": "f0813ef6aa1f7d87276d2d38e2ffe141",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ind",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.086914,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0513e3948a8f733fd845ede34608a29c5a547cfe9e6ae1d23d0e1dcc5167d215",
   "translation_model_actual": "gpt-6-luna"

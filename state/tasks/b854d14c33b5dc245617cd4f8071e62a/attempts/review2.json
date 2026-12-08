@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, judul puisi\",\"severity\":\"minor\",\"source_quote\":\"Three Dollars’ Worth of God\",\"suggested_fix\":\"Tiga Dolar Nilai Allah\",\"translation_quote\":\"Tiga Dolar’ Nilai Allah\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 252,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec5a728f5738adc1e16e5dbba327aa37c6f070cfc434c7594df3a97f084a5d02",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9910
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

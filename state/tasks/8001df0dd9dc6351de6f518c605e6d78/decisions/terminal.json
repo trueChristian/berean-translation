@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "प्रथम अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Purity is being free from moral fault or guilt, marked by chastity, which is personal integrity.",
+      "suggested_fix": "पवित्रता का अर्थ नैतिक दोष या अपराधबोध से मुक्त होना है; यह शुचिता से चिह्नित होती है, जो व्यक्तिगत अखंडता है।",
+      "translation_quote": "पवित्रता का अर्थ नैतिक दोष या अपराधबोध से मुक्त होना है; यह शील से चिह्नित होती है, जो व्यक्तिगत अखंडता है।"
+    },
+    {
+      "location": "इब्रानियों 4:13 वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "all things are naked and opened unto the eyes of him with whom (we will give account to)",
+      "suggested_fix": "“...जिसके सामने हमें लेखा देना है, उसकी आँखों के सामने सब कुछ खुला और बेपरदा है।”",
+      "translation_quote": "“...जिसके साथ हमें लेखा देना है, उसकी आँखों के सामने सब कुछ खुला और बेपरदा है।”"
+    },
+    {
+      "location": "“अपने आप से सच कहें” अनुच्छेद",
+      "severity": "major",
+      "source_quote": "If you saw your brother doing what you are going after, how would it look?",
+      "suggested_fix": "यदि आप अपने भाई को वही करते देखें जिसके पीछे आप जा रहे हैं, तो यह कैसा लगेगा?",
+      "translation_quote": "यदि आप अपने भाई को वही करते देखें जिसके पीछे आप जा रहे हैं, तो यह कैसा लगेगा?"
+    },
+    {
+      "location": "“अपने बच्चों को सिखाएँ” अनुच्छेद",
+      "severity": "major",
+      "source_quote": "God made us in the image of Himself, which needs to be kept pure",
+      "suggested_fix": "परमेश्वर ने हमें अपने स्वरूप में बनाया है, जिसे शुद्ध रखा जाना चाहिए।",
+      "translation_quote": "परमेश्वर ने हमें अपने स्वरूप में बनाया है और उस स्वरूप को पवित्र रखा जाना चाहिए"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

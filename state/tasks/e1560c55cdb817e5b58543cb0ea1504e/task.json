@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 7706
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 3",
-      "severity": "minor",
-      "source_quote": "I had better pray more, rather than less.",
-      "suggested_fix": "È meglio che preghi di più, anziché di meno.",
-      "translation_quote": "Fare meglio a pregare di più, anziché di meno."
     },
     {
-      "location": "HTML, paragraph 9",
-      "severity": "major",
-      "source_quote": "you will be left of God to dark, if not to damning sin—perhaps to endless ruin.",
-      "suggested_fix": "sarai lasciato da Dio in balia di un peccato oscuro, se non addirittura dannato — forse destinato alla rovina eterna.",
-      "translation_quote": "sarai lasciato da Dio in balia del peccato oscuro, se non dannato, forse alla rovina eterna."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 566,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 390,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5481,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4378,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6047
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “I must pray in secret, for if I sin by neglecting my closet”",
+      "severity": "major",
+      "source_quote": "“left of God to dark, if not to damning sin—perhaps to endless ruin”",
+      "suggested_fix": "Sostituire «a peccati tenebrosi, se non addirittura dannosi per la tua anima» con «a peccati tenebrosi, se non addirittura degni di dannazione — forse alla rovina eterna»",
+      "translation_quote": "“lasciato da Dio a peccati tenebrosi, se non addirittura dannosi per la tua anima — forse destinato alla rovina eterna”"
+    }
+  ],
+  "finished_at": "2026-12-08T18:27:39+00:00",
   "id": "e1560c55cdb817e5b58543cb0ea1504e",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ita",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08804,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4456fd1d607bdf844a5dfdb008457a1a25252d286d983ab951de468adb0676b9",
   "translation_model_actual": "gpt-6-luna"

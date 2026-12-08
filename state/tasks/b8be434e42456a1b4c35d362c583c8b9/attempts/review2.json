@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre los menonitas y Boehm\",\"severity\":\"major\",\"source_quote\":\"Boehm, like Boehm and Otterbein, wasn’t trying to create another denomination\",\"suggested_fix\":\"No es necesario corregirlo: el texto fuente dice «Hoffman, like Boehm and Otterbein»; véase la corrección de sujeto indicada en la traducción.\",\"translation_quote\":\"Hoffman, al igual que Boehm y Otterbein, no intentaba crear otra denominación\"},{\"location\":\"Párrafo sobre la conferencia de 1860\",\"severity\":\"major\",\"source_quote\":\"a desire to start a college of higher learning (Lebanon Valley College) to train young men to become preachers\",\"suggested_fix\":\"Para algunos, el deseo de fundar una institución de educación superior (Lebanon Valley College) para formar a jóvenes como predicadores fue la gota que colmó el vaso; algunos la llamaban una «fábrica de predicadores».\",\"translation_quote\":\"el deseo de fundar una institución de educación superior (Lebanon Valley College) para formar a jóvenes como predicadores fue la gota que colmó el vaso; algunos la llamaban una «fábrica de predicadores».\"},{\"location\":\"Párrafo sobre el cisma de 2025\",\"severity\":\"major\",\"source_quote\":\"to allow it to accept same sex marriages into membership\",\"suggested_fix\":\"En 2025, la Iglesia Metodista Unida de Estados Unidos se separó de la conferencia mundial para permitir que se aceptara como miembros a personas casadas con alguien de su mismo sexo.\",\"translation_quote\":\"para poder aceptar como miembros a personas del mismo sexo casadas.\"},{\"location\":\"Párrafo sobre la reflexión a 225 años\",\"severity\":\"major\",\"source_quote\":\"when looking back at our life’s work 225 years from now\",\"suggested_fix\":\"Estoy seguro de que cada uno de nosotros, y yo en especial, al mirar dentro de 225 años la obra de toda nuestra vida, lamentaría algunas de las decisiones que tomamos y el rumbo que seguimos.\",\"translation_quote\":\"al mirar dentro de 225 años la obra de toda nuestra vida\"},{\"location\":\"Título\",\"severity\":\"minor\",\"source_quote\":\"Evaluating the Fruit of Revival\",\"suggested_fix\":\"Evaluar el fruto del avivamiento\",\"translation_quote\":\"Evaluar los frutos del avivamiento\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2249,
+    "content_evidence_truncated": false,
+    "content_sha256": "aef94590fa3cfd4adb068d57eae6e0f3019ff2b53d8382c74c40d6be52afe003",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 529,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8099,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6996,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8628
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

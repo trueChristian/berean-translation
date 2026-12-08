@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47d02f15-248e-4c63-9494-54f39f87db22",
+    "response_id": "chatcmpl-Esr88GGQGbm3NEgGkIqpsfABWYGgp",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12789
+    }
+  },
+  "received_at": "2026-12-08T18:27:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Guds löften, tabellen med löfte 2 (1 Kor. 1:26–29)",
+        "severity": "minor",
+        "source_quote": "“not many wise men after the flesh, not many mighty, not many noble, are called”",
+        "suggested_fix": "Ändra till exempelvis: ”inte många av er var visa enligt världens sätt att se, inte många var mäktiga och inte många var av förnäm börd.”",
+        "translation_quote": "“inte många av er var visa enligt världens sätt att se, inte många var mäktiga, inte många var av förnäm börd är kallade.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 20935
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 791,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 753,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13686,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12583,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14477
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening blockquote (1 Corinthians 6:19)",
-      "severity": "major",
-      "source_quote": "“your body is the temple of the Holy Ghost which is in you, which ye have of God, and ye are not your own”",
-      "suggested_fix": "“너희 몸이 너희 안에 계신 성령의 전인 줄을 알지 못하느냐? 너희 몸은 하나님께로부터 받은 것이며 너희 자신의 것이 아니니라.”",
-      "translation_quote": "“너희 몸이 너희 안에 계신 성령의 전인 줄을 알지 못하느냐? 너희는 하나님께로부터 성령을 받았으며, 너희 자신의 것이 아니니라.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:44+00:00",
   "id": "fee692f8cf61c29c9733408e8139084a",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

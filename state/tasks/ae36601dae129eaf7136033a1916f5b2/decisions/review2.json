@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section « Œuvres », paragraphe expliquant « not of works »",
+      "severity": "major",
+      "source_quote": "“Not of works” tells us that this whole thing of salvation does not originate from works.",
+      "suggested_fix": "Remplacer « “Non <em>par</em> les œuvres” nous apprend » par « “Non <em>des</em> œuvres” nous apprend » afin de préserver le lien avec l’idée d’origine expliqué dans la phrase.",
+      "translation_quote": "« Non <em>par</em> les œuvres » nous apprend que le salut ne tire pas son origine des œuvres."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

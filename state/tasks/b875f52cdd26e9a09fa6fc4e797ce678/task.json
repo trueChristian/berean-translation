@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 3423
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 471,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 439,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2387,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 2384
+        },
+        "total_tokens": 2858
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, third paragraph",
-      "severity": "major",
-      "source_quote": "“everything; without Whom He could do nothing.”",
-      "suggested_fix": "Ändra till: ”allt; utan honom kunde han inte göra någonting.” Då syftar ”honom” på Fadern, liksom ”Whom” i källtexten.",
-      "translation_quote": "”allt; utan vilken han inte kunde göra någonting.”"
-    },
-    {
-      "location": "HTML, first paragraph",
-      "severity": "minor",
-      "source_quote": "“picked up a bucket of paint and threw it on the freshly painted picture”",
-      "suggested_fix": "Ändra till: ”tog upp en färghink och kastade den på den nymålade bilden.”",
-      "translation_quote": "”tog han upp en färghink och kastade färgen över den nymålade bilden.”"
-    },
-    {
-      "location": "HTML, first paragraph",
-      "severity": "minor",
-      "source_quote": "“Yes, sir, I spoiled your picture—but I saved your life!”",
-      "suggested_fix": "Överväg en naturligare svensk tilltalad form, till exempel: ”Ja, jag förstörde er bild – men jag räddade ert liv!”",
-      "translation_quote": "”Ja, herrn, jag förstörde er bild – men jag räddade ert liv!”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:31+00:00",
   "id": "b875f52cdd26e9a09fa6fc4e797ce678",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "swe",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.08629,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5a7cb5588298b06a3afe82b6a8836ecbf06e1d2638683b15378de3191e8a0118",
   "translation_model_actual": "gpt-6-luna"

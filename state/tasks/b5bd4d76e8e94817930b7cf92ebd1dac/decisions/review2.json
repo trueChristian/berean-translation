@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo 26, citação de Romanos 12:19",
+      "severity": "major",
+      "source_quote": "“give place unto wrath: for it is written, Vengeance is mine, I will repay saith the Lord”",
+      "suggested_fix": "«Amados, não vos vingueis a vós mesmos, mas dai lugar à ira; porque está escrito: Minha é a vingança, eu retribuirei, diz o Senhor»",
+      "translation_quote": "“Amados, não vos vingueis a vós mesmos, mas dai lugar à ira, porque está escrito: Minha é a vingança; eu recompensarei, diz o Senhor”"
+    },
+    {
+      "location": "Parágrafo 26, explicação atribuída a Deus",
+      "severity": "major",
+      "source_quote": "“Your repayment isn’t enough. My vengeance is what they deserve; I will repay.”",
+      "suggested_fix": "«A sua retribuição não basta. Eles merecem a minha vingança; eu retribuirei.»",
+      "translation_quote": "“A sua recompensa não é suficiente. Eles merecem a minha vingança; eu os recompensarei.”"
+    },
+    {
+      "location": "Lista de definições, terceiro item",
+      "severity": "minor",
+      "source_quote": "“To bear in mind with intent to reward or punish 3 John 10. Jer 31”",
+      "suggested_fix": "“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31.”",
+      "translation_quote": "“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

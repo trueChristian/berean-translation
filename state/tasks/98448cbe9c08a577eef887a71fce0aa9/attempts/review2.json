@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artikel, paragraf kutipan Filipi 4:11–13\",\"severity\":\"major\",\"source_quote\":\"“I can do all things through Christ which strengtheneth me”\",\"suggested_fix\":\"Ganti bagian akhir kutipan dengan “Segala perkara dapat kulakukan di dalam Kristus yang memberi kekuatan kepadaku” agar tetap menyebut Kristus, sesuai teks sumber.\",\"translation_quote\":\"“Segala perkara dapat kutanggung di dalam Dia yang memberi kekuatan kepadaku”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 513,
+    "content_evidence_truncated": false,
+    "content_sha256": "b5277d1a0ad5dd8af7fc46992723007ae0b92d595251ee9ed2daa0831b7d71ac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8936
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تعليق الصورة الثانية، واقتباس رؤيا 1:13 في الفقرة التي تبدأ «وفي الإشارة إلى الشهداء»\",\"severity\":\"minor\",\"source_quote\":\"“clothed with a garment down to the foot.”\",\"suggested_fix\":\"في الموضعين، استبدل «إلى الرجلين» بـ«إلى القدمين» لتوضيح أن الثوب يمتد إلى القدمين.\",\"translation_quote\":\"«متسربلًا بثوب إلى الرجلين»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 562,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d4a6fb30751765cc40dccff9312807e73b3e4ad93d8e7c0a26c0f293a8dd77e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13742
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

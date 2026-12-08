@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "877dc7f8-0b11-4212-bd6f-c07fba65f512",
+    "response_id": "chatcmpl-Esr7sZveJZbYtavbIcDPKTYsZKUrb",
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15082
+    }
+  },
+  "received_at": "2026-12-08T18:27:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“images of Pharisees with long phylacteries”",
+        "suggested_fix": "“लंबे तावीज़ पहने फरीसियों की छवियाँ”",
+        "translation_quote": "“लंबे धर्मग्रंथ-पात्र ... फरीसियों की छवियाँ”"
+      },
+      {
+        "location": "शीर्षक: How would God dress me?",
+        "severity": "minor",
+        "source_quote": "“How would God dress me?”",
+        "suggested_fix": "“परमेश्वर मुझे कैसे कपड़े पहनने की शिक्षा देगा?”",
+        "translation_quote": "“परमेश्वर मुझे कैसे वस्त्र पहनाएगा?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Aya ya nukuu, Mwanzo 18:19",
+      "severity": "major",
+      "source_quote": "“that the LORD may bring upon Abraham that which he hath spoken of him.”",
+      "suggested_fix": "Badilisha mwisho wa nukuu kuwa: “ili BWANA amletee Ibrahimu yale aliyomwahidi.”",
+      "translation_quote": "“ili BWANA apate kumletea Ibrahimu yale aliyomwahidi.”"
+    },
+    {
+      "location": "Chimbuko La Wajibu Huu, aya ya kwanza",
+      "severity": "major",
+      "source_quote": "“He willingly spares a little to send the Gospel to the Jew and the perishing Hindus.”",
+      "suggested_fix": "Rekebisha usemi wa umoja wa “the Jew” ili uonyeshe kwamba Injili inapelekwa kwa Myahudi na Wahindu wanaoangamia, kwa mfano: “Myahudi na Wahindu wanaoangamia.”",
+      "translation_quote": "“Kwa hiari yake hujinyima kidogo ili kuipeleka Injili kwa Wayahudi na Wahindu wanaoangamia.”"
+    },
+    {
+      "location": "Mifano Yake Katika Maandiko, aya ya Eunike",
+      "severity": "major",
+      "source_quote": "“(2 Timothy 3:15, 1:5)”",
+      "suggested_fix": "Rekebisha marejeo kuwa “(2 Timotheo 3:15; 1:5)” ili namba ya sura na mistari ibaki sahihi na idadi ya marejeo mawili ihifadhiwe.",
+      "translation_quote": "“(2 Timotheo 3:15, 1:5)”"
+    },
+    {
+      "location": "Baraka Inayofuata > Kuitimiza, aya ya kwanza",
+      "severity": "major",
+      "source_quote": "“These houses are over hell.”",
+      "suggested_fix": "Tafsiri picha ya kuwa nyumba hizo ziko juu ya kuzimu, kwa mfano: “Nyumba hizi ziko juu ya kuzimu.”",
+      "translation_quote": "“Nyumba hizi ziko juu ya kuzimu.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c8613bf-17b8-482e-a254-694ff3a21daf",
+    "response_id": "chatcmpl-Esr7gvCs94NaYTEOfhCG4aJYQEBE9",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4914
+    }
+  },
+  "received_at": "2026-12-08T18:27:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "teaching the necessary ways for a godly home to function",
+        "suggested_fix": "Replace “mambo muhimu yanayofanya familia ya kiungu iishi” with “mambo yanayohitajika ili familia iishi kwa utauwa.”",
+        "translation_quote": "kufundisha mambo muhimu yanayofanya familia ya kiungu iishi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

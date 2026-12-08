@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Captions and heading: faithful/doubtful servant KSP equations",
+      "severity": "minor",
+      "source_quote": "“Faithful Servant’s KSP Equation”; “Doubtful Servant’s KSP Equation”",
+      "suggested_fix": "Change “کا KSP مساوات” to “کی KSP مساوات” in both captions and the corresponding heading, to agree grammatically with feminine “مساوات”.",
+      "translation_quote": "“وفادار خادم کا KSP مساوات”; “شک میں مبتلا خادم کا KSP مساوات”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

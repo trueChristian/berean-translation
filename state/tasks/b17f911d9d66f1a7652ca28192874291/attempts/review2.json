@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, first stanza, line 1\",\"severity\":\"minor\",\"source_quote\":\"When peace like a river, attendeth my way,\",\"suggested_fix\":\"Amani kama mto inayoambatana na njia yangu,\",\"translation_quote\":\"Amani kama mto, inapotuliza njia yangu,\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 311,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c2eb360fe43d88a60f78460ca7e80ade0608ddbcbec489fc2cd9105cdd8b87e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6307,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8104
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

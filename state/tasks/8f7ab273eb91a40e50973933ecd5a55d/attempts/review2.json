@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final poem stanza, first line\",\"severity\":\"minor\",\"source_quote\":\"A human judges fellow-men—\",\"suggested_fix\":\"Mwanadamu huw ahukumu wanadamu wenzake—\",\"translation_quote\":\"Mwanadamu huwapa hukumu wanadamu wenzake—\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 306,
+    "content_evidence_truncated": false,
+    "content_sha256": "0549f16bcd3c9104cca1b736ae221d667b7aba3c2759dfc725509e5243f89549",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1247,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3253
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

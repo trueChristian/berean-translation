@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading “...Self-Consciousness” and paragraph below it\",\"severity\":\"major\",\"source_quote\":\"“…Self-Consciousness” … “Self-conscious people are insecure because they long for the praise of men.”\",\"suggested_fix\":\"Replace the heading with “...Rädsla för människors omdömen” and revise “Självmedvetna människor” to “Människor som är rädda för andras omdömen” so the section clearly concerns fear of others’ opinions, not self-awareness.\",\"translation_quote\":\"“…Självmedvetenhet” … “Självmedvetna människor är osäkra eftersom de längtar efter människors beröm.”\"},{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“After tossing the envied Joseph into a pit”\",\"suggested_fix\":\"Change “brunn” to “grop” to preserve the source’s description of a pit.\",\"translation_quote\":\"“Efter att ha kastat den avundade Josef i en brunn”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 988,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdafdc00d939c45e2610b90816a08c6334f19b75a708bc55310b448b10d846f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 971,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10229
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

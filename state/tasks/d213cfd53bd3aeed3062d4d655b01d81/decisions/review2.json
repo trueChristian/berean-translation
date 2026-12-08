@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5, Romans 13:2 quotation",
+      "severity": "major",
+      "source_quote": "“they that resist shall receive to themselves damnation”",
+      "suggested_fix": "“Wie hom dan teen die gesag versit, weerstaan die instelling van God; en die wat dit weerstaan, sal hulle veroordeling ontvang”",
+      "translation_quote": "“Wie hom dan teen die gesag versit, weerstaan die instelling van God; en die wat dit weerstaan, sal hulle oordeel ontvang”"
+    },
+    {
+      "location": "Paragraph 9, account of Jacob’s schemes",
+      "severity": "major",
+      "source_quote": "“supplanted his father’s blessing”",
+      "suggested_fix": "“sy vader se seën toegeëien”",
+      "translation_quote": "“sy vader die seën ontneem”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

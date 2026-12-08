@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 5708
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 770,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4020,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2917,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4914
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article paragraph 7",
-      "severity": "major",
-      "source_quote": "“when they were converted by God’s Spirit on the same night”",
-      "suggested_fix": "Replace “walipogeuzwa na Roho wa Mungu” with “walipoongoka kwa Roho wa Mungu.”",
-      "translation_quote": "“walipogeuzwa na Roho wa Mungu usiku huohuo”"
-    },
-    {
-      "location": "Title",
+      "location": "Paragraph 6",
       "severity": "minor",
-      "source_quote": "“Featured Board Member—Joe & Liz Tindall”",
-      "suggested_fix": "Replace “Mjumbe Maarufu wa Bodi” with “Mjumbe wa Bodi Aliyeangaziwa” to convey that the member is featured, not necessarily famous.",
-      "translation_quote": "“Mjumbe Maarufu wa Bodi—Joe na Liz Tindall”"
+      "source_quote": "teaching the necessary ways for a godly home to function",
+      "suggested_fix": "Replace “mambo muhimu yanayofanya familia ya kiungu iishi” with “mambo yanayohitajika ili familia iishi kwa utauwa.”",
+      "translation_quote": "kufundisha mambo muhimu yanayofanya familia ya kiungu iishi"
     }
   ],
+  "finished_at": "2026-12-08T18:27:20+00:00",
   "id": "7c1f9938d07e2c335d3dd3ffda10c426",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swa",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08728,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f7ee05e3b6654418c7585322bb1787f5a74b54fd0f71e19b2e6a5f61737389a6",
   "translation_model_actual": "gpt-6-luna"

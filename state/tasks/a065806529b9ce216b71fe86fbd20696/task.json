@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 11921
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 107,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8025,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6922,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8132
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraphe sur l’audience et la condamnation",
+      "location": "HTML, paragraphe sur les prières en Haïti",
       "severity": "major",
-      "source_quote": "“Whose will do you want to be done?”",
-      "suggested_fix": "Remplacer par « La volonté de qui veux-tu voir s’accomplir ? » afin de conserver la question sur la volonté que le narrateur souhaite voir faite.",
-      "translation_quote": "« Que ta volonté soit faite, ou la mienne ? »"
-    },
-    {
-      "location": "Références bibliques dans les citations",
-      "severity": "minor",
-      "source_quote": "“Mat 27:46”; “Mar 12:30”; “Joh 4:35”; “Psa 145:18”; “Luk 21:36”; “Jas 4:3”; “Joh 18:11”; “Jas 4:8”",
-      "suggested_fix": "Employer les abréviations françaises conventionnelles en conservant exactement les numéros : « Mt 27:46 », « Mc 12:30 », « Jn 4:35 », « Ps 145:18 », « Lc 21:36 », « Jc 4:3 », « Jn 18:11 » et « Jc 4:8 ».",
-      "translation_quote": "« Mat 27:46 »; « Mar 12:30 »; « Joh 4:35 »; « Psa 145:18 »; « Luk 21:36 »; « Jas 4:3 »; « Joh 18:11 »; « Jas 4:8 »"
-    },
-    {
-      "location": "Premier paragraphe, passage sur le veau",
-      "severity": "minor",
-      "source_quote": "“a calf that had broken loose from the rope that she had been tied with”",
-      "suggested_fix": "Accorder la formulation au féminin, par exemple : « une génisse qui s’était détachée de la corde à laquelle elle était attachée ».",
-      "translation_quote": "« un veau qui s’était détaché de la corde avec laquelle il était attaché »"
+      "source_quote": "Praying for the praise of men is a stench to God",
+      "suggested_fix": "« Prier pour recevoir les louanges des hommes est une puanteur pour Dieu »",
+      "translation_quote": "Prier pour être loué par les hommes est une puanteur pour Dieu"
     }
   ],
+  "finished_at": "2026-12-08T18:27:26+00:00",
   "id": "a065806529b9ce216b71fe86fbd20696",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "fra",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.08957,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8cde7d4f3d5592de723355f1da1d2b96699049656aa84aa9248ab4121f72785d",
   "translation_model_actual": "gpt-6-luna"

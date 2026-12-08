@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,39 +67,46 @@
         },
         "total_tokens": 21614
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 989,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 809,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14093,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12990,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15082
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Babylon prophecy quotation, Isaiah 47:2",
-      "severity": "major",
-      "source_quote": "“uncover thy locks, make bare the leg, uncover the thigh.”",
-      "suggested_fix": "“अपनी जुल्फें खोल, टाँगें उघाड़, जाँघें खोल।”",
-      "translation_quote": "“अपना घूँघट उठा, अपना पाँव खोल, जाँघ उघाड़।”"
-    },
-    {
-      "location": "1 Timothy 2:9-10 quotation",
-      "severity": "major",
-      "source_quote": "“that women adorn themselves in modest apparel”",
-      "suggested_fix": "“स्त्रियाँ भी शालीन वस्त्रों से अपने आप को संवारेँ”",
-      "translation_quote": "“स्त्रियाँ भी संकोच और संयम के साथ सुहावने वस्त्रों से अपने आप को संवारेँ”"
-    },
-    {
-      "location": "Menno Simons quotation, section “6. Gold, pearls, and costly array”",
-      "severity": "major",
-      "source_quote": "“silver belts”",
-      "suggested_fix": "“चाँदी के कमरबंद”",
-      "translation_quote": "“चाँदी की पेटियों”"
-    },
-    {
-      "location": "Opening paragraph",
+      "location": "पहला अनुच्छेद",
       "severity": "minor",
-      "source_quote": "“Pharisees with long phylacteries”",
-      "suggested_fix": "“लंबे ताबीज़ों (धर्मग्रंथ रखने के छोटे डिब्बों) वाले फरीसी”",
-      "translation_quote": "“लंबे ताबीज़”"
+      "source_quote": "“images of Pharisees with long phylacteries”",
+      "suggested_fix": "“लंबे तावीज़ पहने फरीसियों की छवियाँ”",
+      "translation_quote": "“लंबे धर्मग्रंथ-पात्र ... फरीसियों की छवियाँ”"
+    },
+    {
+      "location": "शीर्षक: How would God dress me?",
+      "severity": "minor",
+      "source_quote": "“How would God dress me?”",
+      "suggested_fix": "“परमेश्वर मुझे कैसे कपड़े पहनने की शिक्षा देगा?”",
+      "translation_quote": "“परमेश्वर मुझे कैसे वस्त्र पहनाएगा?”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:22+00:00",
   "id": "84134f0f99dd757ca09e22fa3ed839fd",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "hin",
@@ -189,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +215,7 @@
     "total_reserved_usd": 0.128992,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

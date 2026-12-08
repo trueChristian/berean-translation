@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f57440b-0a74-4b5a-9b23-75ece97b61bc",
+    "response_id": "chatcmpl-Esr7zNxnSnhFMzGlrTsRGGh7KrNRO",
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8703,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7600,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9359
+    }
+  },
+  "received_at": "2026-12-08T18:27:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “In 1968, the EUB merged…”",
+        "severity": "major",
+        "source_quote": "“Eventually, even fornication was overlooked among the young people.”",
+        "suggested_fix": "Replace זנות with a term for sexual immorality outside marriage, for example: «לבסוף החלו להעלים עין אפילו מיחסי מין מחוץ לנישואים בקרב הצעירים.»",
+        "translation_quote": "“לבסוף החלו להעלים עין אפילו מזנות בקרב הצעירים.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

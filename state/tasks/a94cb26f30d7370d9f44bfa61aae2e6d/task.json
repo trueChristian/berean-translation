@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 19117
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 863,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12879,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11776,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13742
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «تقول تثنية 22:5»; quoted Deuteronomy 22:5",
-      "severity": "major",
-      "source_quote": "“The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment”",
-      "suggested_fix": "Replace the first clause with «لا تلبس المرأة ما يخص الرجل»، preserving the second clause’s prohibition on a man wearing a woman’s garment.",
-      "translation_quote": "«لا يكن متاع امرأة على رجل، ولا يلبس رجل ثوب امرأة»"
-    },
-    {
-      "location": "Paragraph under «1. التزيّن والاحتشام»",
+      "location": "تعليق الصورة الثانية، واقتباس رؤيا 1:13 في الفقرة التي تبدأ «وفي الإشارة إلى الشهداء»",
       "severity": "minor",
-      "source_quote": "“react by rejecting the worldly styles”",
-      "suggested_fix": "Correct «فكثيرًا ما نبالغ ... فيرفضنا للأزياء الدنيوية» to «فكثيرًا ما نبالغ ... فنرفض الأزياء الدنيوية».",
-      "translation_quote": "«فكثيرًا ما نبالغ، عندما نقتنع للمرة الأولى بفساد الملابس الدنيوية، فيرفضنا للأزياء الدنيوية»"
+      "source_quote": "“clothed with a garment down to the foot.”",
+      "suggested_fix": "في الموضعين، استبدل «إلى الرجلين» بـ«إلى القدمين» لتوضيح أن الثوب يمتد إلى القدمين.",
+      "translation_quote": "«متسربلًا بثوب إلى الرجلين»"
     }
   ],
+  "finished_at": "2026-12-08T18:27:28+00:00",
   "id": "a94cb26f30d7370d9f44bfa61aae2e6d",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.128993,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

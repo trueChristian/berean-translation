@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6930
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 461,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 429,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4679,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3576,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5140
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article paragraph 8",
-      "severity": "major",
-      "source_quote": "He served as a minister in several different churches in the United States for 26 years.",
-      "suggested_fix": "Υπηρέτησε ως λειτουργός σε διάφορες εκκλησίες στις Ηνωμένες Πολιτείες επί 26 χρόνια.",
-      "translation_quote": "Υπηρέτησε ως διάκονος σε διάφορες εκκλησίες στις Ηνωμένες Πολιτείες επί 26 χρόνια."
-    },
-    {
-      "location": "Title",
-      "severity": "minor",
-      "source_quote": "Featured Board Member—Joe & Liz Tindall",
-      "suggested_fix": "Προβεβλημένο μέλος του διοικητικού συμβουλίου—Τζο και Λιζ Τίνταλ",
-      "translation_quote": "Προβεβλημένα μέλη του διοικητικού συμβουλίου—Τζο και Λιζ Τίνταλ"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:44+00:00",
   "id": "fe4738a7a60ce65c84852470abc33db6",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08729,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f7ee05e3b6654418c7585322bb1787f5a74b54fd0f71e19b2e6a5f61737389a6",
   "translation_model_actual": "gpt-6-luna"

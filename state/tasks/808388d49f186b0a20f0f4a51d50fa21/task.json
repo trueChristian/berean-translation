@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 13584
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 642,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 604,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9378,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9375,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10020
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Lead paragraph",
-      "severity": "major",
-      "source_quote": "The Reformation, now a little over 10 years since Luther nailed his 95 theses on the Wittenberg door, had quickly become a state church of their own.",
-      "suggested_fix": "De Reformatie was inmiddels iets meer dan tien jaar verder sinds Luther zijn 95 stellingen op de deur in Wittenberg had gespijkerd, en was al snel zelf een staatskerk geworden.",
-      "translation_quote": "De Reformatie, die iets meer dan tien jaar geleden begon toen Luther zijn 95 stellingen op de deur in Wittenberg spijkerde, was al snel zelf een staatskerk geworden."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:21+00:00",
   "id": "808388d49f186b0a20f0f4a51d50fa21",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "nld",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.090625,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9fe7553d37252f89a4b2aefd4d1355c2eca089cdfe0ac72dbe17eb43b5533d7",
   "translation_model_actual": "gpt-6-luna"

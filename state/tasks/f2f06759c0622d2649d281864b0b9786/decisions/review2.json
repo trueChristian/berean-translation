@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “My husband is exhausted”",
+      "severity": "major",
+      "source_quote": "“It’s our reasonable service.”",
+      "suggested_fix": "Replace with “Det er vår gudstjeneste.”",
+      "translation_quote": "“Det er vår rimelige tjeneste.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

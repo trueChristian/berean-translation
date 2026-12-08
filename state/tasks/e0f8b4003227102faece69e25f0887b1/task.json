@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 15775
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 616,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 578,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10512,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9409,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11128
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Lesson Focus, paragraph 2",
-      "severity": "major",
-      "source_quote": "“emotions are not retained when a person is converted”",
-      "suggested_fix": "Remplacer « les émotions ne disparaissent pas lorsqu’une personne se convertit » par « les émotions ne sont pas conservées lorsqu’une personne se convertit », afin de ne pas inverser l’affirmation de la source.",
-      "translation_quote": "« les émotions ne disparaissent pas lorsqu’une personne se convertit »"
-    },
-    {
-      "location": "Applying the Lesson: heading “AVOIDING THE SNARE OF FOOLISHNESS” and the three paragraphs beneath it",
-      "severity": "major",
-      "source_quote": "“AVOIDING THE SNARE OF FOOLISHNESS”; “a natural default mood that tends toward either foolishness or depression”; “foolishness is a counterfeit of true joy”; “The Book of Proverbs tells us about its source and the course of foolishness.”",
-      "suggested_fix": "Remplacer « frivolité » par « folie » dans le titre et les passages concernés (notamment « la folie ou la dépression », « la folie est une imitation de la joie véritable » et « l’origine et l’évolution de la folie »). La source parle de foolishness, associée à des comportements pécheurs et rebelles, pas simplement de légèreté ou de frivolité.",
-      "translation_quote": "« ÉVITER LE PIÈGE DE LA FRIVOLITÉ »; « tend soit vers la frivolité, soit vers la dépression »; « la frivolité est une imitation de la joie véritable »; « l’origine et l’évolution de la frivolité »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:39+00:00",
   "id": "e0f8b4003227102faece69e25f0887b1",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "fra",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.09087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

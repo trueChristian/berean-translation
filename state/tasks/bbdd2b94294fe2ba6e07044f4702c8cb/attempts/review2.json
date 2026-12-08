@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bildtexten till bilden av biljardbord\",\"severity\":\"minor\",\"source_quote\":\"I would not want to spend my life on such a vanity as building pool tables!\",\"suggested_fix\":\"Lägg till bildtexten: <figcaption>Jag skulle inte vilja tillbringa livet med något så fåfängligt som att bygga biljardbord!</figcaption>\",\"translation_quote\":\"Bildtext saknas.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 428,
+    "content_evidence_truncated": false,
+    "content_sha256": "95325e685049a8fa35f610a1c54c0c6d6b8de6ff7b5eed980f1acecfb2809ba7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16367
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

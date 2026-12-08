@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4763
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 709,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 671,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3522,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2419,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4231
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Final paragraph",
-      "severity": "major",
-      "source_quote": "“Let God liberate self”",
-      "suggested_fix": "Replace the opening clause with “Mruhusu Mungu akukomboe kutoka katika ubinafsi,” so it means letting God free you from self-centeredness, not freeing self-centeredness.",
-      "translation_quote": "“Mruhusu Mungu aweke ubinafsi huru”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:26+00:00",
   "id": "9f75153e8a6f48c782d823569f077903",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "swa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08678,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "44eba36b61fc4cfd7b8d0e13ff4197ace507fa621574d7b5bf1e8c46bfe0d44c",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5309
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 476,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 444,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3834,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2731,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4310
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article paragraph 3",
-      "severity": "major",
-      "source_quote": "“We have also printed over 50,000 MP3 messages on over 2,600 discs.”",
-      "suggested_fix": "Replace “تیار کیے ہیں” with “چھاپے ہیں” so the sentence says the MP3 messages were printed onto the discs.",
-      "translation_quote": "“ہم نے 2,600 سے زیادہ ڈسکس پر 50,000 سے زائد ایم پی 3 پیغامات بھی تیار کیے ہیں۔”"
-    },
-    {
-      "location": "Article paragraph 4",
-      "severity": "major",
-      "source_quote": "“A few dedicated men and women here in the office did not accomplish this alone.”",
-      "suggested_fix": "Translate “dedicated” into Urdu, for example: “یہ کام یہاں دفتر میں چند مخلص مردوں اور عورتوں نے اکیلے انجام نہیں دیا۔”",
-      "translation_quote": "“یہ کام یہاں دفتر میں چند dedicated مردوں اور عورتوں نے اکیلے انجام نہیں دیا۔”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:41+00:00",
   "id": "ee27553b7134525d7a62d507c6431955",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "urd",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08688,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f053280945e35394594640880d1740eb7325c7eb929638ba0acb40c67528b25e",
   "translation_model_actual": "gpt-6-luna"

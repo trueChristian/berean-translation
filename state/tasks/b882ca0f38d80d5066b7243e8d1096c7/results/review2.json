@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0442d76e-1d8d-423e-beb5-43fa447e074e",
+    "response_id": "chatcmpl-Esr8Ieevnk5pX0qG081SGWasdZf7d",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7196
+    }
+  },
+  "received_at": "2026-12-08T18:27:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문의 잠언 인용 문단",
+        "severity": "major",
+        "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+        "suggested_fix": "인용에서 빠진 “그녀는 평생 동안 그에게 선을 행하며”에 해당하는 구절을 복원하고, 출처의 인용 표기와 절 번호를 유지해 인용문을 수정하세요.",
+        "translation_quote": "“그녀는 평생 동안 그에게 선을 행하며… 자기 집안일을 잘 살피고 게으름의 양식을 먹지 아니하나니”(잠언 31:12, 27)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 13587
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 971,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 716,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9258,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8155,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10229
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Sista avsnittet, citerad text från Apg 10:14",
+      "location": "Heading “...Self-Consciousness” and paragraph below it",
       "severity": "major",
-      "source_quote": "Not so, Lord; for I have never eaten any thing that is common or unclean",
-      "suggested_fix": "Byt «orent eller orent» mot «vanligt eller orent» så att de två skilda kategorierna i citatet bevaras.",
-      "translation_quote": "…Nej, Herre! Jag har aldrig ätit något orent eller orent –Apg 10:14."
+      "source_quote": "“…Self-Consciousness” … “Self-conscious people are insecure because they long for the praise of men.”",
+      "suggested_fix": "Replace the heading with “...Rädsla för människors omdömen” and revise “Självmedvetna människor” to “Människor som är rädda för andras omdömen” so the section clearly concerns fear of others’ opinions, not self-awareness.",
+      "translation_quote": "“…Självmedvetenhet” … “Självmedvetna människor är osäkra eftersom de längtar efter människors beröm.”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“After tossing the envied Joseph into a pit”",
+      "suggested_fix": "Change “brunn” to “grop” to preserve the source’s description of a pit.",
+      "translation_quote": "“Efter att ha kastat den avundade Josef i en brunn”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:43+00:00",
   "id": "f5d8c6d17e7c6de5abb422936d389ef6",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.090245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7b44abea6c766f990a54f96ecf95fd3e8eec472335bd23c7647a651b76f9bc33",
   "translation_model_actual": "gpt-6-luna"

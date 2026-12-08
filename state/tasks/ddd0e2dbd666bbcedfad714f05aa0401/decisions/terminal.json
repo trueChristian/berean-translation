@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Το τελευταίο και μοιραίο λάθος του…»",
+      "severity": "major",
+      "source_quote": "“saved Agag alive and the best of the cattle ‘for sacrifice’.”",
+      "suggested_fix": "Αφαιρέστε το «δήθεν», που προσθέτει αμφισβήτηση της αιτιολογίας: «…και άφησε ζωντανό τον Αγάγ και τα καλύτερα ζώα “για θυσία”.»",
+      "translation_quote": "«…άφησε ζωντανό τον Αγάγ και τα καλύτερα ζώα, δήθεν “για θυσία”.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"शीर्षक के नीचे पहला मुख्य अनुच्छेद, बिंदु 1; “इस कर्तव्य का स्रोत” अनुच्छेद; “सभी प्रतिभाओं...” अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“his household after him”\",\"suggested_fix\":\"इन तीनों स्थानों पर “अपने बाद अपने घराने को” के बजाय “अपने पीछे अपने घराने को” करें, ताकि आशय हो कि उसके बाद आने वाले लोग भी यहोवा के मार्ग पर चलें।\",\"translation_quote\":\"“अपने बाद अपने घराने को आज्ञा देगा”\"},{\"location\":\"“इसे करने का तरीका” में पहला बिंदु\",\"severity\":\"minor\",\"source_quote\":\"“Some clip off the psalm”\",\"suggested_fix\":\"“कुछ लोग भजन का कुछ भाग काट देते हैं” करें; “भजन छोड़ देते हैं” से पूरा भजन छोड़ने का अर्थ निकलता है।\",\"translation_quote\":\"“कुछ लोग भजन छोड़ देते हैं”\"},{\"location\":\"“इसके बाद मिलने वाला आशीर्वाद” में दूसरा बिंदु, अंतिम वाक्य\",\"severity\":\"minor\",\"source_quote\":\"“Dear unconverted souls”\",\"suggested_fix\":\"“प्रिय अविश्वासी जनो” या “प्रिय जनो, जिन्होंने अभी मन नहीं फिराया है” करें; “अनपरिवर्तित आत्माओ” स्वाभाविक हिंदी नहीं है।\",\"translation_quote\":\"“प्रिय अनपरिवर्तित आत्माओ”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 2150,
+    "content_evidence_truncated": false,
+    "content_sha256": "b579e0e9fa9765f353793c16c4893f434d95568ea26d88fa4eb2e3c345ec17b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5986,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8082
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41cd8a67-2f38-49de-a18e-aafd0ebb7939",
+    "response_id": "chatcmpl-Esr7bHTqhPkIUs8V6Kp6iP4JM8sXz",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8738
+    }
+  },
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Genesis 18:19 quotation; first numbered point; “Η Πηγή αυτού του Καθήκοντος,” first point",
+        "severity": "major",
+        "source_quote": "“he will command his children and his household after him”",
+        "suggested_fix": "Στα τρία σημεία, αποδώστε το «after him» ως αναφορά σε όσους θα τον διαδεχθούν, όχι ως «να ακολουθήσουν το παράδειγμά του». Για παράδειγμα: «θα δώσει εντολές στα παιδιά του και στο σπιτικό του που θα τον διαδεχθεί» (και αντίστοιχα «Έδινε εντολές στα παιδιά του και στο σπιτικό του που θα τον διαδεχόταν»).",
+        "translation_quote": "«θα διατάξει τα παιδιά του και το σπιτικό του να ακολουθήσουν το παράδειγμά του»; «Έδινε εντολές στα παιδιά του και στο σπιτικό του»; «Δίνει εντολές στα παιδιά του και στο σπιτικό του, ώστε να ακολουθήσουν το παράδειγμά του»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

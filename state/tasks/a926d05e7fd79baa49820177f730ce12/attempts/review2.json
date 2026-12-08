@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph under “…Att röja undan från alla plana ytor”\",\"severity\":\"minor\",\"source_quote\":\"It makes the clean floor all the more amazing and thankworthy\",\"suggested_fix\":\"Då känns det rena golvet ännu mer fantastiskt och ännu mer som något att vara tacksam för, eftersom det är en sällsynt upplevelse.\",\"translation_quote\":\"Då känns det rena golvet ännu mer fantastiskt och tacksamt, eftersom det är en sällsynt upplevelse.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "a14a2f68a5ce68db930105effe6788acedb4f446db5c30f2e9a1e108768d2be3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7156
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

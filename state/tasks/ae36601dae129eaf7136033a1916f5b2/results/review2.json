@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85ac9228-82dc-479a-8112-4a1d4b2ffec1",
+    "response_id": "chatcmpl-Esr7dCZQo4NzziiuVNXAxeOokK8Zb",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21552
+    }
+  },
+  "received_at": "2026-12-08T18:27:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section « Œuvres », paragraphe expliquant « not of works »",
+        "severity": "major",
+        "source_quote": "“Not of works” tells us that this whole thing of salvation does not originate from works.",
+        "suggested_fix": "Remplacer « “Non <em>par</em> les œuvres” nous apprend » par « “Non <em>des</em> œuvres” nous apprend » afin de préserver le lien avec l’idée d’origine expliqué dans la phrase.",
+        "translation_quote": "« Non <em>par</em> les œuvres » nous apprend que le salut ne tire pas son origine des œuvres."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

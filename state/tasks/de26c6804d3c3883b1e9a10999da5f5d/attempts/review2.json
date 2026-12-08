@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац с цитатой из Псалма\",\"severity\":\"major\",\"source_quote\":\"(Psalm 100:4)\",\"suggested_fix\":\"Заменить ссылку на «(Псалом 100:4)», сохранив номер главы и стиха, указанный в источнике.\",\"translation_quote\":\"(Псалом 99:4)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 394,
+    "content_evidence_truncated": false,
+    "content_sha256": "33050c3793347368486fdfe75c745d5dcc18caf6d019349d6f0ea0b014f4ee1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9597
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

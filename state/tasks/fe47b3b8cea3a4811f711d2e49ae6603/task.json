@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,32 +67,75 @@
         },
         "total_tokens": 13244
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 667,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8861,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7758,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9528
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 2, Philippians 1:10 quotation",
+      "location": "الفقرة 7",
       "severity": "major",
-      "source_quote": "“That ye may approve things that are excellent”",
-      "suggested_fix": "Translate the printed meaning, for example: «لكي تميزوا الأمور الفاضلة»",
-      "translation_quote": "«لكي تميزوا الأمور المتخالفة»"
+      "source_quote": "“the devil wants to steal, kill, and destroy. He wants to steal your purity, kill your character, and destroy” all godly relationships.",
+      "suggested_fix": "«يريد الشيطان أن يسرق ويقتل ويهلك. يريد أن يسرق طهارتك، ويقتل شخصيتك، ويدمر كل العلاقات التقية»",
+      "translation_quote": "«يريد الشيطان أن يسرق ويقتل ويهلك. يريد أن يسرق طهارتك، ويقتل شخصيتك، ويدمر» كل العلاقات التقية."
     },
     {
-      "location": "Paragraph 2, Psalm 24:3-4 quotation",
+      "location": "الفقرة 8",
       "severity": "major",
-      "source_quote": "Psalm 24:3-4 asks “Who shall see God?”",
-      "suggested_fix": "Keep the question as printed: «من يرى الله؟»",
-      "translation_quote": "«من يصعد إلى جبل الرب؟»"
+      "source_quote": "“Hiding results is a double life”",
+      "suggested_fix": "«إخفاء الأمور يؤدي إلى حياة مزدوجة»",
+      "translation_quote": "«إن إخفاء النتائج هو حياة مزدوجة»"
     },
     {
-      "location": "Paragraph 8, Hebrews 4:13 quotation",
+      "location": "الفقرة 11",
       "severity": "major",
-      "source_quote": "“unto the eyes of him with whom (we will give account to)”",
-      "suggested_fix": "Replace the ending with wording that conveys giving account to God, such as: «الذي سنعطيه حسابًا»",
-      "translation_quote": "«لعيني ذلك الذي معه أمرنا»"
+      "source_quote": "“Promise Keepers said 65% of men in their survey were addicted.”",
+      "suggested_fix": "«وذكرت منظمة «حافظو العهد» أن 65% من الرجال في استطلاعها كانوا مدمنين على الإباحية.»",
+      "translation_quote": "«وذكرت منظمة «حافظو العهد» أن 65% من الرجال في استطلاعها كانوا مدمنين.»"
+    },
+    {
+      "location": "الفقرة 20، عنوان «كونوا منفتحين»",
+      "severity": "major",
+      "source_quote": "“Those hidden things can be sent before to judgment”",
+      "suggested_fix": "«يمكن تقديم تلك الأمور الخفية للدينونة»",
+      "translation_quote": "«يمكن عرض تلك الأمور الخفية مسبقًا أمام الدينونة»"
+    },
+    {
+      "location": "الفقرة 22، عنوان «درّبوا أعينكم على أن ترتدّ»",
+      "severity": "major",
+      "source_quote": "“You can't help what you look at the first time”",
+      "suggested_fix": "«لا تستطيعون منع أعينكم مما تقع عليه أول مرة، لكنكم تستطيعون التحكم فيما تنظرون إليه مرة ثانية.»",
+      "translation_quote": "«لا تستطيعون التحكم فيما تقع عليه أعينكم أول مرة، لكنكم تستطيعون التحكم فيما تنظرون إليه مرة ثانية.»"
+    },
+    {
+      "location": "الفقرة 23، عنوان «علّموا أبناءكم»",
+      "severity": "major",
+      "source_quote": "“If we don’t teach our children that God made us in the image of Himself, which needs to be kept pure, someone else will teach them to be secretive”",
+      "suggested_fix": "«إن لم نعلّم أبناءنا أن الله خلقنا على صورته، وأن هذه الصورة ينبغي أن تُحفظ طاهرة، فسيعلمهم شخص آخر أن يكونوا كتومين ويجعلهم يشعرون بأنهم غير طاهرين.»",
+      "translation_quote": "«إن لم نعلّم أبناءنا أن الله خلقنا على صورته، وأن هذه الصورة ينبغي أن تُحفظ طاهرة، فسيعلمهم شخص آخر أن يكتموا الأمور ويجعلهم يشعرون بأنهم غير طاهرين.»"
     }
   ],
+  "finished_at": "2026-12-08T18:27:44+00:00",
   "id": "fe47b3b8cea3a4811f711d2e49ae6603",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "ara",
@@ -182,7 +224,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +244,7 @@
     "total_reserved_usd": 0.090134,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6-luna"

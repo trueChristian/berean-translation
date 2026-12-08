@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"PG promises table, item 2, 1 Corinthians 1:26–29\",\"severity\":\"minor\",\"source_quote\":\"“God hath chosen the weak things of the world to confound the things which are mighty”\",\"suggested_fix\":\"Replace “die swakhede van die wêreld” with “die swakke dinge van die wêreld” to retain the source’s reference to weak things rather than abstract weaknesses.\",\"translation_quote\":\"“God het die swakhede van die wêreld uitgekies om die sterkes te beskaam”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 546,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e1f9dc74dce6cb0db95a23c30b0edaf9a6bfe0c63bbfb6fc93996c2af56c9aa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12123
+      },
+      "total_tokens": 12780
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

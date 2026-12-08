@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9458
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 721,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 683,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6500,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5397,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7221
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 3, 1 Timothy quotation",
-      "severity": "major",
-      "source_quote": "“I will that the younger women marry”",
-      "suggested_fix": "“मैं चाहती हूँ कि जवान स्त्रियाँ विवाह करें”",
-      "translation_quote": "“मैं चाहती हूँ कि जवान विधवाएँ विवाह करें”"
-    },
-    {
-      "location": "Paragraph 9, husband’s trust",
-      "severity": "major",
-      "source_quote": "“he knows we won’t keep any permanent secret from him”",
-      "suggested_fix": "“वह जानता है कि हम उससे कोई भी राज़ हमेशा के लिए गुप्त नहीं रखेंगी”",
-      "translation_quote": "“वह जानता है कि हम उससे कोई भी स्थायी बात गुप्त नहीं रखेंगे”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:29+00:00",
   "id": "ad1979e4ea691f01a9b4214dd33ef653",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
   "translation_model_actual": "gpt-6-luna"

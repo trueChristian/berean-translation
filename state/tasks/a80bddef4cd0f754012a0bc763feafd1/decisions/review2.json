@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section VII, paragraph beginning «Άλλοι πάλι λένε»",
+      "severity": "major",
+      "source_quote": "«as Christ was promised to Abraham, whom we a long time afterwards received.»",
+      "suggested_fix": "Replace «όπως ο Χριστός υποσχέθηκε στον Αβραάμ, τον οποίο εμείς δεχτήκαμε πολύ αργότερα» with «όπως ο Χριστός, που είχε υποσχεθεί στον Αβραάμ και τον οποίο δεχτήκαμε πολύ αργότερα».",
+      "translation_quote": "«όπως ο Χριστός υποσχέθηκε στον Αβραάμ, τον οποίο εμείς δεχτήκαμε πολύ αργότερα»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21c0ff60-baf6-4fc7-a993-d72dcaf5b4c8",
+    "response_id": "chatcmpl-Esr7SwEGmqEPQxJgyMXmsQgazxE2Y",
+    "usage": {
+      "completion_tokens": 1111,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 963,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6608
+    }
+  },
+  "received_at": "2026-12-08T18:27:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Я должен молиться наедине, потому что Бог повелевает это»",
+        "severity": "major",
+        "source_quote": "“He seeth in secret,” ... “will reward me openly.”",
+        "suggested_fix": "Заменить цитаты на «Он видит тайное» и «воздаст мне явно», сохранив напечатанное в источнике лицо местоимения.",
+        "translation_quote": "«Отец твой, видящий тайное» ... «воздаст тебе явно»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

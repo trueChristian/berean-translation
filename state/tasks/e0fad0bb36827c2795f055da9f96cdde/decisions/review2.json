@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Я должен молиться наедине, потому что Бог повелевает это»",
+      "severity": "major",
+      "source_quote": "“He seeth in secret,” ... “will reward me openly.”",
+      "suggested_fix": "Заменить цитаты на «Он видит тайное» и «воздаст мне явно», сохранив напечатанное в источнике лицо местоимения.",
+      "translation_quote": "«Отец твой, видящий тайное» ... «воздаст тебе явно»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

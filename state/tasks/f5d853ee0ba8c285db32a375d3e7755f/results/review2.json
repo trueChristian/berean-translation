@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac58fc2c-92fe-4651-8b6a-9db91fe04c64",
+    "response_id": "chatcmpl-Esr7w0Q9cuU2xpiIgOiMxCCwnznRn",
+    "usage": {
+      "completion_tokens": 1043,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 909,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11576,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13722
+    }
+  },
+  "received_at": "2026-12-08T18:27:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Hetzelfde kan worden gezegd over onze spraak.”",
+        "severity": "minor",
+        "source_quote": "“wrath, profanity, slandering, and blasphemies”",
+        "suggested_fix": "Vertaal de opsomming met afzonderlijke termen, bijvoorbeeld ‘woede, gevloek, kwaadsprekerij en godslastering’.",
+        "translation_quote": "“woede, godslastering, kwaadsprekerij en laster”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

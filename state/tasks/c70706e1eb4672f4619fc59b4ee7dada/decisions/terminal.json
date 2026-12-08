@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "第3段；《提摩太前书》5:14引文",
+      "severity": "major",
+      "source_quote": "“I will that the younger women marry”",
+      "suggested_fix": "将引文改为“我愿年轻的妇人嫁人”，避免把原文表达的意愿误作婚姻誓词。",
+      "translation_quote": "“我愿意年轻的妇人嫁人”"
+    },
+    {
+      "location": "第4段",
+      "severity": "major",
+      "source_quote": "“I was asked to be his wife!”",
+      "suggested_fix": "改为“我受邀成为他的妻子！”或“他向我求婚了！”，以表达他邀请她嫁给他的意思。",
+      "translation_quote": "“我因此受邀成为他的妻子！”"
+    },
+    {
+      "location": "第4段",
+      "severity": "major",
+      "source_quote": "“God chose to snuff his life out through a vehicle accident, a day after he had given me his engagement gift, and we had gotten our engagement pictures back.”",
+      "suggested_fix": "改为“上帝却选择借一场车祸夺去他的生命；就在前一天，他送给我订婚礼物，我们也刚拿到订婚照。”",
+      "translation_quote": "“上帝却借着一场车祸结束了他的生命——就在他送给我订婚礼物、而我们拿到订婚照的第二天。”"
+    },
+    {
+      "location": "第7段",
+      "severity": "major",
+      "source_quote": "“It The hum-drum of cooking, baking, gardening, canning, washing, mending, ironing, scrubbing, cleaning, sewing, mending, stretching dollars and/or pinching penny’s, plus bearing children is and endless list of plain, simple, boring, demanding, exhausting, and dirty work, BUT it is great, and I love it because of choosing to stay focused, doing the hard work of dying to self and not going on feelings.”",
+      "suggested_fix": "在现有译文中补出原文明确的评价与缘由，例如在“但这工作很有意义”后补“而且我热爱这工作，因为我选择专注于此，努力舍己，不凭感觉行事”。",
+      "translation_quote": "“但这工作很有意义，我也热爱它，因为我选择专注其上，努力舍己，不凭感觉行事。”"
+    },
+    {
+      "location": "第8段",
+      "severity": "major",
+      "source_quote": "“Building costs too much, is way too taxing, demanding, exhausting, and difficult to be without it.”",
+      "suggested_fix": "改为“建造的代价太高，过程太劳累、要求太多、令人精疲力竭又艰难，不能没有蓝图。”",
+      "translation_quote": "“建造的代价太高、负担太重，过程太劳累、艰难，若没有蓝图就无法进行。”"
+    },
+    {
+      "location": "第10段",
+      "severity": "major",
+      "source_quote": "“May we daily keep the ‘Fear of the Lord’ in our hearts, the basis of our beauty”",
+      "suggested_fix": "将“敬畏主”后的说明改为“这是我们美丽的根基”，明确原文指敬畏主是美丽的根基。",
+      "translation_quote": "“愿我们每天都把‘敬畏主’存记在心，作为我们美丽的根基”"
+    },
+    {
+      "location": "第12段；《以弗所书》5:23-23, 33",
+      "severity": "major",
+      "source_quote": "“(Ephesians 5:23-23, 33)”",
+      "suggested_fix": "按原文所印的经文范围保留为《以弗所书》5:23-23, 33；该编号虽有疑似笔误，译文不得将其静默改为其他章节或范围。",
+      "translation_quote": "“（《以弗所书》5:23-23, 33）”"
+    },
+    {
+      "location": "第13段",
+      "severity": "major",
+      "source_quote": "“all supplies needed to build and ALL supplies found in God’s warehouse.”",
+      "suggested_fix": "改为“建造所需的一切供应，以及上帝仓库里的一切供应”，保留两处“供应”的对应表达。",
+      "translation_quote": "“建造所需的一切供应，都能在上帝的仓库里找到。”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"পরনিন্দা-সংক্রান্ত অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"Nor does it honor God by true, Christlike forgiveness which seeks Him first and does not reveal sins of others to more than the necessary persons.\",\"suggested_fix\":\"এভাবে অন্যদের পাপ প্রয়োজনের অতিরিক্ত লোকের কাছে প্রকাশ করাও ঈশ্বরকে সম্মান করে না; বরং প্রকৃত খ্রিষ্টসুলভ ক্ষমা ঈশ্বরকে প্রথমে অন্বেষণ করে এবং অন্যদের পাপ কেবল প্রয়োজনীয় ব্যক্তিদের কাছেই প্রকাশ করে।\",\"translation_quote\":\"এভাবে অন্যদের পাপ প্রয়োজনের অতিরিক্ত লোকের কাছে প্রকাশ করা, কিংবা প্রথমে ঈশ্বরের অন্বেষণ করে প্রকৃত খ্রিষ্টসুলভ ক্ষমা করা—কোনোটাই ঈশ্বরকে সম্মানিত করে না।\"},{\"location\":\"কৃষিকাজ-সংক্রান্ত অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"serving tailgate suppers with a smile\",\"suggested_fix\":\"হাসিমুখে পিকআপ ট্রাকের টেলগেটে রাতের খাবার পরিবেশন করা\",\"translation_quote\":\"হাসিমুখে গাড়ির পেছনের দরজায় রাতের খাবার পরিবেশন করা\"},{\"location\":\"কবিতার দ্বিতীয় স্তবক\",\"severity\":\"minor\",\"source_quote\":\"Nor lay thine armor down,\",\"suggested_fix\":\"কিংবা তোমার বর্ম নামিয়ে রেখো না,\",\"translation_quote\":\"কিংবা তোমার বর্ম নামিয়ে রেখো,\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2192,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e4fa57ed423f02f1ed6cd911c8cf1fa5d5e1ca8e3f01d9928a5668b1d9edeb0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 353,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6604,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5501,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6957
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

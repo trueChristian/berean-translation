@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "269d57b6-d21c-4694-aaba-13b377c19a77",
+    "response_id": "chatcmpl-Esr83X9pWgAXNXbrgWqC71ESnMxpD",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8188,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7085,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8781
+    }
+  },
+  "received_at": "2026-12-08T18:27:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Kama mwanangu asingewahi…”",
+        "severity": "major",
+        "source_quote": "“Late nights equal late mornings.”",
+        "suggested_fix": "Replace “Kulala usiku sana kunamaanisha kuamka asubuhi sana” with “Kulala usiku sana kunamaanisha kuamka asubuhi kwa kuchelewa.”",
+        "translation_quote": "“Kulala usiku sana kunamaanisha kuamka asubuhi sana.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

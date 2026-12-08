@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 18689
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 769,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 614,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12647,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11544,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13416
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "段落“上帝审判巴比伦时……”（以赛亚书 47:2-3 引文）",
-      "severity": "major",
-      "source_quote": "“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.” (Is. 47:3) … “…uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)",
-      "suggested_fix": "将引文改为忠实表达原文，例如：“你的赤身必被揭露，你的羞耻必被看见；我要报仇，不以人为对手。”以及“揭去你的发饰，露出腿，露出大腿。”删除原文没有的“谁也不宽容”“脱去长衣”和“趟河”。",
-      "translation_quote": "“你的下体必被露出，你的丑陋必被看见；我要报仇，谁也不宽容。”（以赛亚书 47:3）……“揭去你的头巾，脱去长衣，露腿趟河，露出你的大腿。”（以赛亚书 47:2）"
+      "location": "“上帝把什么称为不端庄和赤身露体？”段落，引用以赛亚书 47:2",
+      "severity": "minor",
+      "source_quote": "“uncover thy locks, make bare the leg, uncover the thigh.”",
+      "suggested_fix": "将“揭去你的发饰”改为“露出你的头发”或“揭开你的头发”，以对应原文的“uncover thy locks”。",
+      "translation_quote": "“揭去你的发饰，露出腿来，露出大腿。”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:21+00:00",
   "id": "813176acdb23fd2950f43db9d17e3cb5",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "cmn",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.129007,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 10492
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 791,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 753,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7164,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6061,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7955
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph under «صلّين من أجل بعضكن»",
-      "severity": "major",
-      "source_quote": "that He would heal them when they hurt",
-      "suggested_fix": "استبدلي «وأن يشفيهن حين يتألمين» بـ«وأن يشفيهن حين يتألمن».",
-      "translation_quote": "وأن يشفيهن حين يتألمين"
-    },
-    {
-      "location": "Heading «Don’t Be Easily Offended»",
-      "severity": "minor",
-      "source_quote": "Don’t Be Easily Offended",
-      "suggested_fix": "استبدلي «لا يسهل استياؤك» بـ«لا تستائي بسهولة».",
-      "translation_quote": "لا يسهل استياؤك"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:23+00:00",
   "id": "8b63e0bc7def81a41c463de856115871",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ara",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3186106331d59a5f0271e8677490e153e1fe6ddc7290a148ed846dc4eaa5e16c",
   "translation_model_actual": "gpt-6-luna"

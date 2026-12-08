@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “In 1968, the EUB merged…”",
+      "severity": "major",
+      "source_quote": "“Eventually, even fornication was overlooked among the young people.”",
+      "suggested_fix": "Replace זנות with a term for sexual immorality outside marriage, for example: «לבסוף החלו להעלים עין אפילו מיחסי מין מחוץ לנישואים בקרב הצעירים.»",
+      "translation_quote": "“לבסוף החלו להעלים עין אפילו מזנות בקרב הצעירים.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

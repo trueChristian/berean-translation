@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphe sur les prières en Haïti\",\"severity\":\"major\",\"source_quote\":\"Praying for the praise of men is a stench to God\",\"suggested_fix\":\"« Prier pour recevoir les louanges des hommes est une puanteur pour Dieu »\",\"translation_quote\":\"Prier pour être loué par les hommes est une puanteur pour Dieu\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 390,
+    "content_evidence_truncated": false,
+    "content_sha256": "dbaf1023ae16c94ca63b2bc2886d71abbb1be4b1687b20ea308ab5c1b2e50166",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 107,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8132
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 13118
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 128,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8808,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7705,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8936
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Artikel, paragraf tentang tekanan darah",
+      "location": "Artikel, paragraf kutipan Filipi 4:11–13",
       "severity": "major",
-      "source_quote": "People who rated themselves as more grateful on a screening questionnaire averaged blood pressures that were about 10% lower than those who were less thankful.",
-      "suggested_fix": "Ubah menjadi: “Orang-orang yang menilai diri mereka lebih bersyukur dalam kuesioner penyaringan memiliki rata-rata tekanan darah sekitar 10% lebih rendah daripada mereka yang kurang bersyukur.”",
-      "translation_quote": "Orang-orang yang menilai diri mereka lebih bersyukur dalam kuesioner penyaringan memiliki rata-rata tekanan darah sekitar 10% lebih rendah daripada mereka yang kurang bersyukur."
-    },
-    {
-      "location": "Artikel, paragraf tentang hubungan pernikahan",
-      "severity": "major",
-      "source_quote": "if you are simply trying to keep the number of times you criticize your spouse to the same number of times a day that you tell them you appreciate them, you are undershooting your appreciation level by about eighty percent.",
-      "suggested_fix": "Ubah menjadi: “Artinya, jika Anda hanya berusaha menyamakan jumlah kritik terhadap pasangan Anda dengan jumlah ucapan bahwa Anda menghargainya setiap hari, jumlah ungkapan penghargaan Anda masih kurang sekitar delapan puluh persen.”",
-      "translation_quote": "Artinya, jika Anda hanya berusaha menyamakan jumlah kritik terhadap pasangan Anda dengan jumlah ucapan bahwa Anda menghargainya setiap hari, tingkat penghargaan Anda masih kurang sekitar delapan puluh persen."
-    },
-    {
-      "location": "Artikel, paragraf tentang perawat di Harvard",
-      "severity": "minor",
-      "source_quote": "In the Harvard Nurses Trial, the most grateful people had 9% fewer deaths than the least grateful people.",
-      "suggested_fix": "Pertahankan terjemahan, tetapi gunakan nama penelitian yang lebih setia: “Dalam Harvard Nurses’ Health Study, kelompok yang paling bersyukur mengalami 9% lebih sedikit kematian daripada kelompok yang paling tidak bersyukur.”",
-      "translation_quote": "Dalam penelitian terhadap perawat perempuan di Harvard, jumlah kematian pada kelompok yang paling bersyukur 9% lebih sedikit daripada kelompok yang paling tidak bersyukur."
+      "source_quote": "“I can do all things through Christ which strengtheneth me”",
+      "suggested_fix": "Ganti bagian akhir kutipan dengan “Segala perkara dapat kulakukan di dalam Kristus yang memberi kekuatan kepadaku” agar tetap menyebut Kristus, sesuai teks sumber.",
+      "translation_quote": "“Segala perkara dapat kutanggung di dalam Dia yang memberi kekuatan kepadaku”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:25+00:00",
   "id": "98448cbe9c08a577eef887a71fce0aa9",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ind",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.090244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6-luna"

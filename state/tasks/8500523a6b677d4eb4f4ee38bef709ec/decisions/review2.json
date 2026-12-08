@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第9段，太10:1引文",
+      "severity": "minor",
+      "source_quote": "to heal all manner of sickness and all manner of disease",
+      "suggested_fix": "将“并医治各样的病症”改为“并医治各样的疾病和病症”，以保留原文并列的两项。",
+      "translation_quote": "并医治各样的病症"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

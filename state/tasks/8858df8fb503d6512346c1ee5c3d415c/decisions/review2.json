@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "But properly speaking, education in the true and higher import of the term",
+      "suggested_fix": "Αλλά, με την ακριβή σημασία του όρου, η εκπαίδευση, με την αληθινή και ανώτερη σημασία του όρου,",
+      "translation_quote": "Αλλά, κυριολεκτικά μιλώντας, η εκπαίδευση, με την αληθινή και ανώτερη σημασία του όρου,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

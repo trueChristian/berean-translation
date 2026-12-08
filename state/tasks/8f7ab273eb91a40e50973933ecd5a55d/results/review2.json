@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d5a83e7-f2b7-48af-a694-63203a0c9fa8",
+    "response_id": "chatcmpl-Esr8Nfmo5FCtpy6NM3bfPBZ0rth9U",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2350,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1247,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3253
+    }
+  },
+  "received_at": "2026-12-08T18:27:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final poem stanza, first line",
+        "severity": "minor",
+        "source_quote": "A human judges fellow-men—",
+        "suggested_fix": "Mwanadamu huw ahukumu wanadamu wenzake—",
+        "translation_quote": "Mwanadamu huwapa hukumu wanadamu wenzake—"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,46 +67,31 @@
         },
         "total_tokens": 2962
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 585,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 547,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1967,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 864,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2552
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "בית 1, שורה 2",
-      "severity": "major",
-      "source_quote": "“And render forth in worship strong A thousand voices raise.”",
-      "suggested_fix": "Replace with wording that says a thousand voices are raised in strong worship, e.g. «ובפולחן עז נישא אליך אלף קולות.»",
-      "translation_quote": "«ונרים אליך בקול תפילה אלף קולות.»"
-    },
-    {
-      "location": "בית 2, שורה 2",
-      "severity": "major",
-      "source_quote": "“And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.”",
-      "suggested_fix": "Restore the plea addressed to the King of Heaven to bring hearts to bow, for example: «ולפני כסאך, מלך השמים, הבא את הלבבות להשתחוות ולהיכנע.»",
-      "translation_quote": "«ומול כסאך, מלך השמים, הבא את הלבבות להשתחוות ולהיכנע.»"
-    },
-    {
-      "location": "בית 2, שורה 3",
-      "severity": "major",
-      "source_quote": "“You rule and reign in majesty, Man moves at Thy command.”",
-      "suggested_fix": "Use «בהוד» to describe God's majesty rather than implying rule and control are themselves majestic, e.g. «אתה מולך ושולט בהוד; האדם פועל לפי ציוויך.»",
-      "translation_quote": "«אתה מולך ושולט בהוד, האדם נע לפי ציוויך.»"
-    },
-    {
-      "location": "בית 3, שורה 1",
-      "severity": "major",
-      "source_quote": "“We come into Thy presence, Lord, With cheerful hearts to bring,”",
-      "suggested_fix": "Restore the sense that they come with cheerful hearts in order to bring their gifts and praise: «אנו באים אל נוכחותך, אדון, בלב שמח, להביא»",
-      "translation_quote": "«אנו באים אל נוכחותך, אדון, בלב שמח להביא»"
-    },
-    {
-      "location": "בית 3, שורה 4",
-      "severity": "major",
-      "source_quote": "“Oh, nevermore from Thee to wander, Nevermore to roam.”",
-      "suggested_fix": "Use a rendering of wandering away from God and roaming, e.g. «אה, לעולם לא נסטה ממך, לעולם לא ננדוד.»",
-      "translation_quote": "«אה, לעולם לא נתרחק ממך, לעולם לא נתעה.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:44+00:00",
   "id": "fe8fcd3e574180433d70379a7dd0e5e2",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "heb",
@@ -196,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +200,7 @@
     "total_reserved_usd": 0.085994,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f8c01131370d193a9d8861638f71e5d078df46904b122954745179bae3abe31e",
   "translation_model_actual": "gpt-6-luna"

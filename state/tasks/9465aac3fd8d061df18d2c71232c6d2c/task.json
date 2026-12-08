@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,39 +67,31 @@
         },
         "total_tokens": 2903
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 26,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1979,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 876,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2005
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, lyrics, stanza 1, line 2",
-      "severity": "major",
-      "source_quote": "“And render forth in worship strong A thousand voices raise.”",
-      "suggested_fix": "Replace «в крепкой молитве» with wording that conveys strong worship, for example: «И в мощном поклонении тысячи голосов возносят хвалу»; preserve the meaning of worship rather than changing it to prayer.",
-      "translation_quote": "«И в крепкой молитве возносят хвалу тысячи голосов.»"
-    },
-    {
-      "location": "HTML, lyrics, stanza 1, line 4",
-      "severity": "minor",
-      "source_quote": "“And by Thy mercies and Thy grace, Our wounded spirits nursed.”",
-      "suggested_fix": "Use «поддерживаются» or «получают заботу» instead of «исцеляются», to convey that wounded spirits are nurtured rather than healed.",
-      "translation_quote": "«И Твоими милостями и благодатью исцеляются наши израненные души.»"
-    },
-    {
-      "location": "HTML, lyrics, stanza 2, line 2",
-      "severity": "minor",
-      "source_quote": "“And at Thy throne, O King of Heav’n, Cause hearts to bow and bend.”",
-      "suggested_fix": "Keep the image of hearts bowing and bending without adding the idea of humbling them; for example: «У Твоего престола, Царь Небесный, склони сердца и преклони их».",
-      "translation_quote": "«У Твоего престола, Царь Небесный, склони сердца и смири их.»"
-    },
-    {
-      "location": "HTML, lyrics, stanza 3, line 4",
-      "severity": "minor",
-      "source_quote": "“Oh, nevermore from Thee to wander, Nevermore to roam.”",
-      "suggested_fix": "Use «отдаляться от Тебя» or «уходить от Тебя» rather than «отлучаться», which can imply being excluded or separated by another.",
-      "translation_quote": "«О, больше никогда не отлучаться от Тебя, никогда не блуждать.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:24+00:00",
   "id": "9465aac3fd8d061df18d2c71232c6d2c",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "rus",
@@ -189,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +200,7 @@
     "total_reserved_usd": 0.085984,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f8c01131370d193a9d8861638f71e5d078df46904b122954745179bae3abe31e",
   "translation_model_actual": "gpt-6-luna"

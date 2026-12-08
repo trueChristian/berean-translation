@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5dd050d4-bb2e-4001-97d6-641443c028dd",
+    "response_id": "chatcmpl-Esrdi8ujyZR7RNwKAauvTrYh9zuJ1",
+    "usage": {
+      "completion_tokens": 203,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3731
+    }
+  },
+  "received_at": "2026-12-08T18:27:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 7, kalimat 2",
+        "severity": "major",
+        "source_quote": "I would consider Grandpa’s life and ponder what his council would be.",
+        "suggested_fix": "Saya akan mempertimbangkan kehidupan kakek dan merenungkan apa yang akan beliau nasihatkan.",
+        "translation_quote": "Saya akan mempertimbangkan kehidupan kakek dan merenungkan apa nasihat beliau."
+      },
+      {
+        "location": "Paragraf 8, kalimat 1",
+        "severity": "minor",
+        "source_quote": "And draw close to God, but don’t get confused and become superstitious with the Bible.",
+        "suggested_fix": "Dan mendekatlah kepada Allah, tetapi jangan menjadi bingung dan bersikap takhayul terhadap Alkitab.",
+        "translation_quote": "Dan mendekatlah kepada Allah, tetapi jangan bingung lalu menjadi takhayul terhadap Alkitab."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

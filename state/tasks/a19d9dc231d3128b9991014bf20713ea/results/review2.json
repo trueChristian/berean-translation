@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97e1b44d-8b6a-45f1-83f0-433b80b51fb6",
+    "response_id": "chatcmpl-Esr7YmBA7gmhYJkFV4imsf73UoKrq",
+    "usage": {
+      "completion_tokens": 264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12134
+    }
+  },
+  "received_at": "2026-12-08T18:27:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Felles tema, første avsnitt",
+        "severity": "major",
+        "source_quote": "“Any religious practice that you are involved in that is not directly focused on the person of Jesus is nothing more than mutilation.”",
+        "suggested_fix": "«Enhver religiøs praksis du deltar i, som ikke er direkte rettet mot Jesu person, er ikke annet enn lemlestelse.»",
+        "translation_quote": "«Enhver religiøs praksis du deltar i, som ikke er direkte rettet mot Jesu person, er ikke annet enn lemlestelse.»"
+      },
+      {
+        "location": "Jesu ydmykhet, avsnittet etter sitatet fra Filipperne 2",
+        "severity": "major",
+        "source_quote": "He went from the throne of heaven and equality with His Father to a cruel death as a criminal",
+        "suggested_fix": "Erstatt «fra himmelens trone og likestillingen med sin Far» med «fra himmelens trone og sin likestilling med sin Far».",
+        "translation_quote": "Han gikk fra himmelens trone og likestillingen med sin Far til en grusom død som en forbryter"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 10278
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 993,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 652,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7089,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5986,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8082
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "इस कर्तव्य का स्रोत → आत्माओं के प्रति प्रेम",
-      "severity": "major",
-      "source_quote": "“Again, he begins to care for the Church at home—for his neighbors—all living in sin.”",
-      "suggested_fix": "“फिर वह अपने देश की कलीसिया की—अपने पड़ोसियों की, जो सभी पाप में जी रहे हैं—परवाह करने लगता है।”",
-      "translation_quote": "“फिर वह घर की कलीसिया की—अपने पड़ोसियों की—जो सभी पाप में जी रहे हैं, परवाह करने लगता है।”"
+      "location": "शीर्षक के नीचे पहला मुख्य अनुच्छेद, बिंदु 1; “इस कर्तव्य का स्रोत” अनुच्छेद; “सभी प्रतिभाओं...” अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“his household after him”",
+      "suggested_fix": "इन तीनों स्थानों पर “अपने बाद अपने घराने को” के बजाय “अपने पीछे अपने घराने को” करें, ताकि आशय हो कि उसके बाद आने वाले लोग भी यहोवा के मार्ग पर चलें।",
+      "translation_quote": "“अपने बाद अपने घराने को आज्ञा देगा”"
+    },
+    {
+      "location": "“इसे करने का तरीका” में पहला बिंदु",
+      "severity": "minor",
+      "source_quote": "“Some clip off the psalm”",
+      "suggested_fix": "“कुछ लोग भजन का कुछ भाग काट देते हैं” करें; “भजन छोड़ देते हैं” से पूरा भजन छोड़ने का अर्थ निकलता है।",
+      "translation_quote": "“कुछ लोग भजन छोड़ देते हैं”"
+    },
+    {
+      "location": "“इसके बाद मिलने वाला आशीर्वाद” में दूसरा बिंदु, अंतिम वाक्य",
+      "severity": "minor",
+      "source_quote": "“Dear unconverted souls”",
+      "suggested_fix": "“प्रिय अविश्वासी जनो” या “प्रिय जनो, जिन्होंने अभी मन नहीं फिराया है” करें; “अनपरिवर्तित आत्माओ” स्वाभाविक हिंदी नहीं है।",
+      "translation_quote": "“प्रिय अनपरिवर्तित आत्माओ”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:37+00:00",
   "id": "d5af59ef039df19ab00a6fb5975b2217",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "hin",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.088689,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6-luna"

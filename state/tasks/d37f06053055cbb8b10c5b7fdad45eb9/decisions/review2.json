@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Gledens fylde”",
+      "severity": "major",
+      "source_quote": "“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasse: and he set Ephraim before Manasse ... but God shall be with you, and bring you again unto the land of your fathers” (Genesis 48:20-22).",
+      "suggested_fix": "Restore the omitted clause about Ephraim being set before Manasse in the translated quotation, preserving the ellipsis and reference.",
+      "translation_quote": "«Med deg skal Israel velsigne og si: ‘Gud gjøre deg lik Efraim og Manasse!’» ... «Men Gud skal være med dere og føre dere tilbake til deres fedres land» (1. Mosebok 48:20–22)."
+    },
+    {
+      "location": "Paragraph beginning “Opprørske hjerter”",
+      "severity": "minor",
+      "source_quote": "“Bands and cords, reins and restrictions, lines and limitations.”",
+      "suggested_fix": "Replace «tømmer» with «tømmer» only if intended as “reins”; a clearer rendering here is «tøyler og begrensninger».",
+      "translation_quote": "«Bånd og rep, tømmer og begrensninger, grenser og skranker.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Under the New Covenant”",
+      "severity": "minor",
+      "source_quote": "taken from Zechariah 14:20-21",
+      "suggested_fix": "Change «το Ζαχαρίας 14:20-21» to «τον Ζαχαρία 14:20-21».",
+      "translation_quote": "φράση από το Ζαχαρίας 14:20-21"
+    },
+    {
+      "location": "HTML, paragraph beginning “Brother Denny defined virtue”",
+      "severity": "minor",
+      "source_quote": "in Philippians 3:7-8",
+      "suggested_fix": "Change «στα Φιλιππησίους 3:7-8» to «στους Φιλιππησίους 3:7-8».",
+      "translation_quote": "στα Φιλιππησίους 3:7-8"
+    },
+    {
+      "location": "HTML, paragraph beginning “In Brother Dean’s message on Friday”",
+      "severity": "minor",
+      "source_quote": "“A Purchased Possession,”",
+      "suggested_fix": "Add the accent: «Κτήμα που αποκτήθηκε με τίμημα».",
+      "translation_quote": "«Κτημα που αποκτήθηκε με τίμημα»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

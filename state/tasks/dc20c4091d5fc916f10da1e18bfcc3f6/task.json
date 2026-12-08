@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 13563
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 659,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 621,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9192,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8089,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9851
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragrafo che cita Romani 12:19, interpretazione finale del versetto",
-      "severity": "major",
-      "source_quote": "“Your repayment isn’t enough. My vengeance is what they deserve; I will repay.”",
-      "suggested_fix": "Sostituire «La tua punizione non basta» con «La tua retribuzione non basta» per mantenere il senso di “repayment” nel contesto del versetto.",
-      "translation_quote": "«La tua punizione non basta. Meritano la mia vendetta; sarò io a ripagarli»."
-    },
-    {
-      "location": "Paragrafo sulla telefonata dell’amico",
-      "severity": "minor",
-      "source_quote": "“He prayed against unforgiveness and depression”",
-      "suggested_fix": "Rendere «unforgiveness» con «mancanza di perdono» o «rifiuto di perdonare», ad esempio: «Pregò contro la mancanza di perdono e la depressione».",
-      "translation_quote": "«Pregò contro il rancore e la depressione»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:38+00:00",
   "id": "dc20c4091d5fc916f10da1e18bfcc3f6",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ita",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090289,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fc8b06f54059b02794784360a712e2291222e1747a28dc33feaa9c8533204fa1",
   "translation_model_actual": "gpt-6-luna"

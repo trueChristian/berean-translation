@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Bildtexten till bilden av biljardbord",
+      "severity": "minor",
+      "source_quote": "I would not want to spend my life on such a vanity as building pool tables!",
+      "suggested_fix": "Lägg till bildtexten: <figcaption>Jag skulle inte vilja tillbringa livet med något så fåfängligt som att bygga biljardbord!</figcaption>",
+      "translation_quote": "Bildtext saknas."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

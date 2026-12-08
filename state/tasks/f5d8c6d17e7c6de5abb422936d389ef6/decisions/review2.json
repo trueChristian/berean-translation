@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading “...Self-Consciousness” and paragraph below it",
+      "severity": "major",
+      "source_quote": "“…Self-Consciousness” … “Self-conscious people are insecure because they long for the praise of men.”",
+      "suggested_fix": "Replace the heading with “...Rädsla för människors omdömen” and revise “Självmedvetna människor” to “Människor som är rädda för andras omdömen” so the section clearly concerns fear of others’ opinions, not self-awareness.",
+      "translation_quote": "“…Självmedvetenhet” … “Självmedvetna människor är osäkra eftersom de längtar efter människors beröm.”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“After tossing the envied Joseph into a pit”",
+      "suggested_fix": "Change “brunn” to “grop” to preserve the source’s description of a pit.",
+      "translation_quote": "“Efter att ha kastat den avundade Josef i en brunn”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

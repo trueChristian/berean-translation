@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation, Jeremiah 8:20-22",
+      "severity": "major",
+      "source_quote": "“I am black; astonishment hath taken hold on me.”",
+      "suggested_fix": "Replace «πενθώ» with wording that conveys “I am black/darkened,” for example: «είμαι σκοτεινιασμένος· φρίκη με κυρίευσε».",
+      "translation_quote": "«πενθώ, φρίκη με κυρίευσε»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

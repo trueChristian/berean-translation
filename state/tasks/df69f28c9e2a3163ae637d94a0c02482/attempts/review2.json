@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"List after “What would Boehm and Otterbein say today?” — item 5\",\"severity\":\"minor\",\"source_quote\":\"“Shame on us if we make it less than that.”\",\"suggested_fix\":\"“Dit sal ’n skande wees as ons dit tot minder as dit maak.”\",\"translation_quote\":\"“Skaam ons as ons dit minder as dit maak.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "99ec005cfe42c0806bd7ad6d991ecf62695ae946596da82b9ee2dc111356b998",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9602
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

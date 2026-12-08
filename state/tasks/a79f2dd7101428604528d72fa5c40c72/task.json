@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 11998
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Opening Scripture quotation; first numbered point; “Love to souls”; “Desire to use all talents for Christ”",
-      "severity": "major",
-      "source_quote": "“he will command his children and his household after him”",
-      "suggested_fix": "Replace «ύστερα απ’ αυτόν» with «που θα ακολουθήσουν το παράδειγμά του» in these occurrences, so the phrase conveys following Abraham’s lead rather than occurring after his death.",
-      "translation_quote": "«θα διατάξει τα παιδιά του και το σπιτικό του ύστερα απ’ αυτόν»"
     },
     {
-      "location": "The Manner Of It — “Worship God in your family”",
-      "severity": "major",
-      "source_quote": "“How vain and silly all your excuses will appear, when you look back from hell!”",
-      "suggested_fix": "Replace «όταν κοιτάξεις πίσω από την κόλαση» with «όταν, από την κόλαση, αναλογιστείς το παρελθόν» to preserve the sense of looking back while in hell.",
-      "translation_quote": "«όταν κοιτάξεις πίσω από την κόλαση»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 691,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7771,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6668,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8738
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Genesis 18:19 quotation; first numbered point; “Η Πηγή αυτού του Καθήκοντος,” first point",
+      "severity": "major",
+      "source_quote": "“he will command his children and his household after him”",
+      "suggested_fix": "Στα τρία σημεία, αποδώστε το «after him» ως αναφορά σε όσους θα τον διαδεχθούν, όχι ως «να ακολουθήσουν το παράδειγμά του». Για παράδειγμα: «θα δώσει εντολές στα παιδιά του και στο σπιτικό του που θα τον διαδεχθεί» (και αντίστοιχα «Έδινε εντολές στα παιδιά του και στο σπιτικό του που θα τον διαδεχόταν»).",
+      "translation_quote": "«θα διατάξει τα παιδιά του και το σπιτικό του να ακολουθήσουν το παράδειγμά του»; «Έδινε εντολές στα παιδιά του και στο σπιτικό του»; «Δίνει εντολές στα παιδιά του και στο σπιτικό του, ώστε να ακολουθήσουν το παράδειγμά του»"
+    }
+  ],
+  "finished_at": "2026-12-08T18:27:28+00:00",
   "id": "a79f2dd7101428604528d72fa5c40c72",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ell",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088694,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6-luna"

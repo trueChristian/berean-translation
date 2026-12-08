@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 7, kalimat 2",
+      "severity": "major",
+      "source_quote": "I would consider Grandpa’s life and ponder what his council would be.",
+      "suggested_fix": "Saya akan mempertimbangkan kehidupan kakek dan merenungkan apa yang akan beliau nasihatkan.",
+      "translation_quote": "Saya akan mempertimbangkan kehidupan kakek dan merenungkan apa nasihat beliau."
+    },
+    {
+      "location": "Paragraf 8, kalimat 1",
+      "severity": "minor",
+      "source_quote": "And draw close to God, but don’t get confused and become superstitious with the Bible.",
+      "suggested_fix": "Dan mendekatlah kepada Allah, tetapi jangan menjadi bingung dan bersikap takhayul terhadap Alkitab.",
+      "translation_quote": "Dan mendekatlah kepada Allah, tetapi jangan bingung lalu menjadi takhayul terhadap Alkitab."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

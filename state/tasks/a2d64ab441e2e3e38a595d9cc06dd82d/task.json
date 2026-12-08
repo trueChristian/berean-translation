@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4791
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 470,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 350,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3663,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2560,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4133
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph 3",
-      "severity": "major",
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
       "source_quote": "We have also printed over 50,000 MP3 messages on over 2,600 discs.",
-      "suggested_fix": "Replace «hemos grabado» with «hemos impreso»: «También hemos impreso más de 50,000 mensajes MP3 en más de 2,600 discos.»",
-      "translation_quote": "También hemos grabado más de 50,000 mensajes MP3 en más de 2,600 discos."
+      "suggested_fix": "También hemos grabado más de 50,000 mensajes MP3 en más de 2,600 discos.",
+      "translation_quote": "También hemos impreso más de 50,000 mensajes MP3 en más de 2,600 discos."
     }
   ],
+  "finished_at": "2026-12-08T18:27:27+00:00",
   "id": "a2d64ab441e2e3e38a595d9cc06dd82d",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "spa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086888,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f053280945e35394594640880d1740eb7325c7eb929638ba0acb40c67528b25e",
   "translation_model_actual": "gpt-6-luna"

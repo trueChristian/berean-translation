@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57483a7c-c3fb-43ac-9663-0f206fe8f1d4",
+    "response_id": "chatcmpl-EsrhWKNTzJqVdUEMTtg9WjUx0o0RU",
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11692,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10589,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12260
+    }
+  },
+  "received_at": "2026-12-08T18:27:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Mose Stoltzfus section, paragraph citing 1 Samuel 15:23",
+        "severity": "major",
+        "source_quote": "“rebellion is as the sin of witchcraft.”",
+        "suggested_fix": "Vervang “waarzeggerij” door “toverij” of “hekserij”, bijvoorbeeld: “opstandigheid gelijk is aan de zonde van toverij.”",
+        "translation_quote": "“opstandigheid gelijk is aan de zonde van waarzeggerij.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

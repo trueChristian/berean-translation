@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Tabel SW Daud, kolom kelemahan",
+      "severity": "major",
+      "source_quote": "Small",
+      "suggested_fix": "Kecil perawakan",
+      "translation_quote": "Kecil"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

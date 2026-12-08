@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 13392
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 290,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9227,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8124,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9517
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Section IV, paragraph beginning «De esto debemos aprender…»",
+      "location": "Lead, primera oración",
       "severity": "major",
-      "source_quote": "“they are the cause of our being hated before our Christ Jesus”",
-      "suggested_fix": "Replace «hacen que seamos odiados por nuestro Cristo Jesús» with «son la causa de que seamos objeto de odio delante de Cristo Jesús» to avoid changing who is doing the hating.",
-      "translation_quote": "«hacen que seamos odiados por nuestro Cristo Jesús»"
+      "source_quote": "Since Glendon Fox submitted the article “Revival in Schleitheim”",
+      "suggested_fix": "«Desde que Glendon Fox envió el artículo «Avivamiento en Schleitheim»»",
+      "translation_quote": "Desde que Glendon Fox presentó el artículo «Avivamiento en Schleitheim»"
+    },
+    {
+      "location": "Sección IV, párrafo sobre las armas",
+      "severity": "major",
+      "source_quote": "Therefore there will also unquestionably fall from us the unchristian, devilish weapons of force",
+      "suggested_fix": "«Por tanto, también abandonaremos sin duda las armas anticristianas y diabólicas de la fuerza»",
+      "translation_quote": "Por tanto, también se apartarán sin duda de nosotros las armas anticristianas y diabólicas de la fuerza"
+    },
+    {
+      "location": "Sección VII, párrafo sobre el juramento de Dios a Abraham",
+      "severity": "major",
+      "source_quote": "when He promised him that He would be with him and that He would be his God if he would keep His commandments",
+      "suggested_fix": "«cuando le prometió que estaría con él y sería su Dios si Abraham guardaba sus mandamientos»",
+      "translation_quote": "cuando le prometió que estaría con él y que sería su Dios si guardaba sus mandamientos"
     }
   ],
+  "finished_at": "2026-12-08T18:27:26+00:00",
   "id": "9ff7be3ef4432687c80ae17c6fb3ceb7",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "spa",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.090639,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b9fe7553d37252f89a4b2aefd4d1355c2eca089cdfe0ac72dbe17eb43b5533d7",
   "translation_model_actual": "gpt-6-luna"

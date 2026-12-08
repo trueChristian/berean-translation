@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ce8b0a0-affe-491e-8a86-e8651c71cc9e",
+    "response_id": "chatcmpl-Esr7wf7ZYHCDIXvq1ngtzArWQbiXR",
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7486
+    }
+  },
+  "received_at": "2026-12-08T18:27:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Orem umas pelas outras”",
+        "severity": "minor",
+        "source_quote": "“When a friend has a weak area, pray about it instead of talking to others about it or instead of becoming frustrated about it.”",
+        "suggested_fix": "Change “ou de se frustrar com ela” to “ou de se frustrar com isso” so the phrase refers to the friend’s area of weakness, as in the source.",
+        "translation_quote": "“Quando uma amiga tem uma área de fraqueza, ore a respeito disso em vez de falar sobre o assunto com outras pessoas ou de se frustrar com ela.”"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "“Building Up Relationships”",
+        "suggested_fix": "Consider “Fortalecendo relacionamentos” to convey the sense of building up or strengthening relationships.",
+        "translation_quote": "“Construindo relacionamentos”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

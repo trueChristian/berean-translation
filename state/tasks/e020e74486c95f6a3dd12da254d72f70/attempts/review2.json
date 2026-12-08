@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Kama mwanangu asingewahi…”\",\"severity\":\"major\",\"source_quote\":\"“Late nights equal late mornings.”\",\"suggested_fix\":\"Replace “Kulala usiku sana kunamaanisha kuamka asubuhi sana” with “Kulala usiku sana kunamaanisha kuamka asubuhi kwa kuchelewa.”\",\"translation_quote\":\"“Kulala usiku sana kunamaanisha kuamka asubuhi sana.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "6569f9ff0fda70fff338537b8f814317571a6eccdcd0d7be0a24b859e57e985e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8188,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7085,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8781
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

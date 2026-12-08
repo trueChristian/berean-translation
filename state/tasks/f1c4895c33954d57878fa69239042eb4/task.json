@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 4235
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 766,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 648,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3211,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2108,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3977
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Quoted speech, first blockquote paragraph",
+      "location": "Paragraph 2",
       "severity": "major",
-      "source_quote": "Get back to the very place you ran from",
-      "suggested_fix": "Gaan terug na die einste plek waarvandaan jy gevlug het",
-      "translation_quote": "Gaan terug na die einste plek waarvoor jy gevlug het"
+      "source_quote": "“...that came up with little cruises of water from nothing...”",
+      "suggested_fix": "Replace “klein stroompies water” with “klein kruike water” to preserve the image of water provided in small vessels.",
+      "translation_quote": "“...wat klein stroompies water uit niks te voorskyn gebring het...”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:42+00:00",
   "id": "f1c4895c33954d57878fa69239042eb4",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "afr",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086699,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e525bc68278c1455127f699d9e5ba84f69506c53a728fe4ae11b3b1b932eb3ca",
   "translation_model_actual": "gpt-6-luna"

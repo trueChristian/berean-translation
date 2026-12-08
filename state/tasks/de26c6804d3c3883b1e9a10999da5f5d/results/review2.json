@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "333827f7-81ce-4a32-b10e-fba3f51c6671",
+    "response_id": "chatcmpl-Esr7TilMjiYZ16G1WM9vuHIpvGfrh",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9597
+    }
+  },
+  "received_at": "2026-12-08T18:27:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац с цитатой из Псалма",
+        "severity": "major",
+        "source_quote": "(Psalm 100:4)",
+        "suggested_fix": "Заменить ссылку на «(Псалом 100:4)», сохранив номер главы и стиха, указанный в источнике.",
+        "translation_quote": "(Псалом 99:4)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Раздел «Отмена лекарств», абзац о противосудорожных препаратах",
+      "severity": "major",
+      "source_quote": "Having a seizure disorder seems to increase the risk of dementia",
+      "suggested_fix": "Заменить «Похоже, что эпилепсия повышает риск деменции» на «Похоже, что судорожное расстройство повышает риск деменции»",
+      "translation_quote": "Похоже, что эпилепсия повышает риск деменции"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

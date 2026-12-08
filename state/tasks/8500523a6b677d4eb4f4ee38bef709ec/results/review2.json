@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a9a01c0c-124d-43ae-9453-17f3ce7992b9",
+    "response_id": "chatcmpl-Esr7PxxUsBetyOOYj7zvgC5n8Tyd3",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9404
+    }
+  },
+  "received_at": "2026-12-08T18:27:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第9段，太10:1引文",
+        "severity": "minor",
+        "source_quote": "to heal all manner of sickness and all manner of disease",
+        "suggested_fix": "将“并医治各样的病症”改为“并医治各样的疾病和病症”，以保留原文并列的两项。",
+        "translation_quote": "并医治各样的病症"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

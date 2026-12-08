@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 12809
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 806,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8791,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7688,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9597
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Абзац под заголовком «Библейское повеление», цитата Псалма 99:4",
+      "location": "Абзац с цитатой из Псалма",
       "severity": "major",
-      "source_quote": "“Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name”",
-      "suggested_fix": "Заменить «Славьте Его» на «Благодарите Его», чтобы сохранить отдельное повеление благодарить Бога, после которого следует «благословляйте имя Его».",
-      "translation_quote": "«Входите во врата Его со славословием, во дворы Его — с хвалою. Славьте Его, благословляйте имя Его»"
+      "source_quote": "(Psalm 100:4)",
+      "suggested_fix": "Заменить ссылку на «(Псалом 100:4)», сохранив номер главы и стиха, указанный в источнике.",
+      "translation_quote": "(Псалом 99:4)"
     }
   ],
+  "finished_at": "2026-12-08T18:27:38+00:00",
   "id": "de26c6804d3c3883b1e9a10999da5f5d",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "rus",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6-luna"

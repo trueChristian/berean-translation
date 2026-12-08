@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Josef tog dem båda” (Genesis 48:14–15 quotation)",
+      "severity": "minor",
+      "source_quote": "“the God which fed me all my life long unto this day”",
+      "suggested_fix": "Replace “den Gud som har varit min herde hela mitt liv ända till denna dag” with “den Gud som har försörjt mig hela mitt liv ända till denna dag” to preserve the source’s wording and meaning.",
+      "translation_quote": "“den Gud som har varit min herde hela mitt liv ända till denna dag”"
+    },
+    {
+      "location": "Paragraph beginning “Ängeln som har räddat mig”",
+      "severity": "minor",
+      "source_quote": "“he had been given the avid promises”",
+      "suggested_fix": "Replace “de ivriga löftena” with “de storslagna löftena” or “de rikliga löftena”.",
+      "translation_quote": "“de ivriga löftena”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

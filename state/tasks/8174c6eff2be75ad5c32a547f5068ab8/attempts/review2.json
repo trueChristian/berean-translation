@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph quoting 2 Corinthians 6:16\",\"severity\":\"minor\",\"source_quote\":\"–2Co 6:16.\",\"suggested_fix\":\"Use the conventional Italian abbreviation: «–2 Cor 6:16.»\",\"translation_quote\":\"–2Co 6:16.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 288,
+    "content_evidence_truncated": false,
+    "content_sha256": "a0057883c6fa58720ed3f90bb2b0afcef44b147e960e7e0b37161c244aaadbfc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6135,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5032,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6824
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 4857
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Samuel Oladipo letter, greeting paragraph and subscription-renewal paragraph",
-      "severity": "major",
-      "source_quote": "“I greet you in the name of the Lord Jesus Christ.” / “I will therefore love to have my subscription renewed.”",
-      "suggested_fix": "सैमुअल ओलाडिपो के पुरुष वक्ता के अनुरूप स्त्रीलिंग क्रियाओं को पुल्लिंग करें: “मैं ... आपका अभिवादन करता हूँ” और “मैं अपनी सदस्यता का नवीनीकरण करवाना चाहूँगा।”",
-      "translation_quote": "“मैं प्रभु यीशु मसीह के नाम में आपका अभिवादन करती हूँ।” / “मैं अपनी सदस्यता का नवीनीकरण करवाना चाहूँगी।”"
     },
     {
-      "location": "Denny Kenaston letter, second paragraph",
-      "severity": "minor",
-      "source_quote": "“Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.”",
-      "suggested_fix": "“आपकी ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।” लिखें; “लिखी” जोड़कर स्रोत में न कही गई बात न बताएं।",
-      "translation_quote": "“आपके द्वारा लिखी ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 646,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 492,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3482,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2379,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4128
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "अंतिम पत्र, दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.",
+      "suggested_fix": "“आपके द्वारा लिखी गई ‘पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता’ पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।”",
+      "translation_quote": "“पवित्र आत्मा का बपतिस्मा और नए नियम की वास्तविकता” पढ़ने और यहाँ प्रचार करने के लिए अद्भुत है।"
+    }
+  ],
+  "finished_at": "2026-12-08T18:27:32+00:00",
   "id": "bd29aae2b6dd4e1ed607c55e99fd6127",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "hin",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08675,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3ce2d1fa2c4b0a4ea6b1cf56ea8c8060cb6c2b2f98cf781e98c368a7513601b1",
   "translation_model_actual": "gpt-6-luna"

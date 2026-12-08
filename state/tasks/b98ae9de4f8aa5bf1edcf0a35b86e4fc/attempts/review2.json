@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Josef tog dem båda” (Genesis 48:14–15 quotation)\",\"severity\":\"minor\",\"source_quote\":\"“the God which fed me all my life long unto this day”\",\"suggested_fix\":\"Replace “den Gud som har varit min herde hela mitt liv ända till denna dag” with “den Gud som har försörjt mig hela mitt liv ända till denna dag” to preserve the source’s wording and meaning.\",\"translation_quote\":\"“den Gud som har varit min herde hela mitt liv ända till denna dag”\"},{\"location\":\"Paragraph beginning “Ängeln som har räddat mig”\",\"severity\":\"minor\",\"source_quote\":\"“he had been given the avid promises”\",\"suggested_fix\":\"Replace “de ivriga löftena” with “de storslagna löftena” or “de rikliga löftena”.\",\"translation_quote\":\"“de ivriga löftena”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 878,
+    "content_evidence_truncated": false,
+    "content_sha256": "572d01c2dff60cec2547e8544a092faa316338249fda1ccfe426405feeff4c85",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1054,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9781
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

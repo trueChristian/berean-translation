@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f8abc22-1d80-4608-8d76-af1b8762bcf2",
+    "response_id": "chatcmpl-EsrgsGag9MG5eiM1kH5OeCdX0JeI3",
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 350,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3663,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2560,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4133
+    }
+  },
+  "received_at": "2026-12-08T18:27:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "We have also printed over 50,000 MP3 messages on over 2,600 discs.",
+        "suggested_fix": "También hemos grabado más de 50,000 mensajes MP3 en más de 2,600 discos.",
+        "translation_quote": "También hemos impreso más de 50,000 mensajes MP3 en más de 2,600 discos."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

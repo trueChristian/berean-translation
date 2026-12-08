@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 10975
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1036,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 849,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7148,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 7145
+        },
+        "total_tokens": 8184
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “The snare of gossip lies at our door”",
-      "severity": "major",
-      "source_quote": "“Nor does it honor God by true, Christlike forgiveness which seeks Him first and does not reveal sins of others to more than the necessary persons.”",
-      "suggested_fix": "Revise to make clear that gossiping does not honor God, whereas true, Christlike forgiveness seeks Him first and avoids unnecessary disclosure; for example: «Ούτε έτσι τιμάμε τον Θεό· η αληθινή, χριστοειδής συγχώρηση αναζητά πρώτα Εκείνον και δεν αποκαλύπτει τις αμαρτίες των άλλων σε περισσότερους ανθρώπους απ’ όσους είναι απαραίτητο.»",
-      "translation_quote": "«Ούτε τιμά τον Θεό η αληθινή, χριστοειδής συγχώρηση, η οποία αναζητά πρώτα Εκείνον και δεν αποκαλύπτει τις αμαρτίες των άλλων σε περισσότερους ανθρώπους απ’ όσους είναι απαραίτητο.»"
-    },
-    {
-      "location": "Paragraph beginning “Oh, let us not walk into it!”",
-      "severity": "major",
-      "source_quote": "“husbands to help in family life and whatever other ministry the Lord has him involved in.”",
-      "suggested_fix": "Clarify that the husband is involved in the ministry, not the Lord; for example: «και σύζυγοι που χρειάζονται τη βοήθειά μας στην οικογενειακή ζωή και σε κάθε άλλη διακονία στην οποία τον έχει εμπλέξει ο Κύριος.»",
-      "translation_quote": "«και σύζυγοι που χρειάζονται τη βοήθειά μας στην οικογενειακή ζωή και σε κάθε άλλη διακονία στην οποία συμμετέχει ο Κύριος.»"
+      "location": "Paragraph beginning «Ο σύζυγός μου είναι αγρότης»",
+      "severity": "minor",
+      "source_quote": "“serving tailgate suppers with a smile”",
+      "suggested_fix": "Replace «σερβίροντας με χαμόγελο φαγητό στην πίσω πόρτα του αγροτικού» with «σερβίροντας με χαμόγελο γεύματα στην πίσω πόρτα του αγροτικού»; tailgate suppers are meals served at the rear of a pickup, not at a back door.",
+      "translation_quote": "«σερβίροντας με χαμόγελο φαγητό στην πίσω πόρτα του αγροτικού»"
     }
   ],
+  "finished_at": "2026-12-08T18:27:25+00:00",
   "id": "968aa6064105227aa5128a75ffefb6b4",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ell",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.0884,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3a8c117da9efc97418bc6f93db5838a1cb5b0cad03314d287231a81c3b483235",
   "translation_model_actual": "gpt-6-luna"

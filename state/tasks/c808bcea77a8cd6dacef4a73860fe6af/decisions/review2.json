@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Still another sobering example…”; quotation of Isaiah 47:3",
+      "severity": "major",
+      "source_quote": "“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.”",
+      "suggested_fix": "Replace «non risparmierò nessuno» with a rendering that preserves the source’s wording and meaning, such as «non ti verrò incontro come un uomo» or «non userò riguardi da uomo».",
+      "translation_quote": "«La tua nudità sarà scoperta, sì, si vedrà la tua vergogna; io farò vendetta e non risparmierò nessuno»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

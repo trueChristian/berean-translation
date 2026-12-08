@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 12472
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 356,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8704,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7601,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9060
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Mais tarde, seus discípulos...”",
+      "location": "Parágrafo 26, citação de Romanos 12:19",
       "severity": "major",
-      "source_quote": "“...only for them to sin against you again and quickly seek restitution?”",
-      "suggested_fix": "Replace “e logo exigir que você a reembolse” with “e logo procurar reparar o dano” to preserve the offender as the one seeking to make amends.",
-      "translation_quote": "“...só para essa pessoa pecar contra você de novo e logo exigir que você a reembolse?”"
+      "source_quote": "“give place unto wrath: for it is written, Vengeance is mine, I will repay saith the Lord”",
+      "suggested_fix": "«Amados, não vos vingueis a vós mesmos, mas dai lugar à ira; porque está escrito: Minha é a vingança, eu retribuirei, diz o Senhor»",
+      "translation_quote": "“Amados, não vos vingueis a vós mesmos, mas dai lugar à ira, porque está escrito: Minha é a vingança; eu recompensarei, diz o Senhor”"
+    },
+    {
+      "location": "Parágrafo 26, explicação atribuída a Deus",
+      "severity": "major",
+      "source_quote": "“Your repayment isn’t enough. My vengeance is what they deserve; I will repay.”",
+      "suggested_fix": "«A sua retribuição não basta. Eles merecem a minha vingança; eu retribuirei.»",
+      "translation_quote": "“A sua recompensa não é suficiente. Eles merecem a minha vingança; eu os recompensarei.”"
+    },
+    {
+      "location": "Lista de definições, terceiro item",
+      "severity": "minor",
+      "source_quote": "“To bear in mind with intent to reward or punish 3 John 10. Jer 31”",
+      "suggested_fix": "“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31.”",
+      "translation_quote": "“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:30+00:00",
   "id": "b5bd4d76e8e94817930b7cf92ebd1dac",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "por",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.090305,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fc8b06f54059b02794784360a712e2291222e1747a28dc33feaa9c8533204fa1",
   "translation_model_actual": "gpt-6-luna"

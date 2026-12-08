@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eab5a828-ac5f-4e41-8cc0-82fe9362f0ad",
+    "response_id": "chatcmpl-Esrcx2iXgUbFCCo5t6GKRHlbo7yyR",
+    "usage": {
+      "completion_tokens": 290,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9517
+    }
+  },
+  "received_at": "2026-12-08T18:27:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead, primera oración",
+        "severity": "major",
+        "source_quote": "Since Glendon Fox submitted the article “Revival in Schleitheim”",
+        "suggested_fix": "«Desde que Glendon Fox envió el artículo «Avivamiento en Schleitheim»»",
+        "translation_quote": "Desde que Glendon Fox presentó el artículo «Avivamiento en Schleitheim»"
+      },
+      {
+        "location": "Sección IV, párrafo sobre las armas",
+        "severity": "major",
+        "source_quote": "Therefore there will also unquestionably fall from us the unchristian, devilish weapons of force",
+        "suggested_fix": "«Por tanto, también abandonaremos sin duda las armas anticristianas y diabólicas de la fuerza»",
+        "translation_quote": "Por tanto, también se apartarán sin duda de nosotros las armas anticristianas y diabólicas de la fuerza"
+      },
+      {
+        "location": "Sección VII, párrafo sobre el juramento de Dios a Abraham",
+        "severity": "major",
+        "source_quote": "when He promised him that He would be with him and that He would be his God if he would keep His commandments",
+        "suggested_fix": "«cuando le prometió que estaría con él y sería su Dios si Abraham guardaba sus mandamientos»",
+        "translation_quote": "cuando le prometió que estaría con él y que sería su Dios si guardaba sus mandamientos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

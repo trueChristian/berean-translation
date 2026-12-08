@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section “2. Bygger det opp?”, quotation citing Proverbs 31:6\",\"severity\":\"minor\",\"source_quote\":\"“wine unto those that be of heavy hearts”\",\"suggested_fix\":\"Endre «vin til dem som har et bittert hjerte» til «vin til dem som har tungt hjerte».\",\"translation_quote\":\"«vin til dem som har et bittert hjerte»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 404,
+    "content_evidence_truncated": false,
+    "content_sha256": "0612f0937b6546884f2737208c73b4c43d04aaebd6695e3a2b013f8d8973bca7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14257
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

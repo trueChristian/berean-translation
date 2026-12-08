@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 11592
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7655,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6552,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8199
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Heading «Don’t Be Easily Offended» and paragraphs under it (including the paragraphs beginning «ہم کئی طریقوں» and «ہم مسیح میں جتنے» )",
-      "severity": "major",
-      "source_quote": "“Don’t Be Easily Offended”; “When we are offended, we do things that damage friendships”; “The more secure in Christ and selfless we are, the less likely we will be offended.”",
-      "suggested_fix": "اس عنوان اور متعلقہ نثری مقامات میں «رنجیدہ ہونا» کی جگہ سیاق کے مطابق «برا ماننا» یا «دل میں رنجش رکھنا» استعمال کریں؛ مثلاً عنوان «آسانی سے برا نہ مانیں» اور جملہ «جب ہم برا مانتے ہیں تو ایسے کام کرتے ہیں جو دوستیوں کو نقصان پہنچاتے ہیں۔»",
-      "translation_quote": "«آسانی سے رنجیدہ نہ ہوں»؛ «جب ہم رنجیدہ ہوتے ہیں تو ایسے کام کرتے ہیں جو دوستیوں کو نقصان پہنچاتے ہیں»؛ «اتنا ہی کم امکان ہوگا کہ ہم رنجیدہ ہوں»"
-    },
-    {
-      "location": "دوستوں کو ملامت کرنے سے متعلق پیراگراف، حوالہ امثال 27:6",
-      "severity": "major",
-      "source_quote": "“Faithful are the wounds of a friend” (Proverbs 27:6).",
-      "suggested_fix": "«دوست کی لگائی ہوئی چوٹیں وفاداری کی علامت ہیں» (امثال 27:6)",
-      "translation_quote": "«دوست کے زخم وفاداری کے زخم ہیں» (امثال 27:6)"
-    },
-    {
-      "location": "«حساس مزاج بنیں» کے تحت، چڑچڑے شخص کے بارے میں پیراگراف",
-      "severity": "minor",
-      "source_quote": "“Many times, people are like this because they are insecure, because they have had difficult circumstances”",
-      "suggested_fix": "«اکثر لوگ ایسے اس لیے ہوتے ہیں کہ وہ عدم تحفظ کا شکار ہوتے ہیں یا ان کے حالات مشکل رہے ہوتے ہیں»",
-      "translation_quote": "«اکثر لوگ ایسے اس لیے ہوتے ہیں کہ وہ عدم تحفظ کا شکار ہوتے ہیں، انہوں نے مشکل حالات دیکھے ہوتے ہیں»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:22+00:00",
   "id": "83d93da749b929e815298ca3725f130f",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "urd",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.089175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3186106331d59a5f0271e8677490e153e1fe6ddc7290a148ed846dc4eaa5e16c",
   "translation_model_actual": "gpt-6-luna"

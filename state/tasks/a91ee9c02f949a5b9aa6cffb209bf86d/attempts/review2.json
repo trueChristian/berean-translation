@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, абзац о Билли Санди, цитата\",\"severity\":\"major\",\"source_quote\":\"“The man who breaks all the rules but at last dies fighting in the trenches is better than you God-forsaken mutts who won’t enlist.”\",\"suggested_fix\":\"«Человек, нарушающий все правила, но в конце концов умирающий в бою в окопах, лучше вас, богом забытых мерзавцев, которые не хотят вступать в армию».\" ,\"translation_quote\":\"«Человек, который нарушает все правила, но в конце концов погибает, сражаясь в окопах, лучше вас, богом забытых ублюдков, которые не хотят записываться в армию».\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 915,
+    "content_evidence_truncated": false,
+    "content_sha256": "271228c913e9db7cf44a4ee8ac60b4066dd4327e65b0445dc1ab81d528223f05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 188,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5138
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

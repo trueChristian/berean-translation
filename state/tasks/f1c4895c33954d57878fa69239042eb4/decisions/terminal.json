@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“...that came up with little cruises of water from nothing...”",
+      "suggested_fix": "Replace “klein stroompies water” with “klein kruike water” to preserve the image of water provided in small vessels.",
+      "translation_quote": "“...wat klein stroompies water uit niks te voorskyn gebring het...”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

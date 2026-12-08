@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац с цитатой из Псалма",
+      "severity": "major",
+      "source_quote": "(Psalm 100:4)",
+      "suggested_fix": "Заменить ссылку на «(Псалом 100:4)», сохранив номер главы и стиха, указанный в источнике.",
+      "translation_quote": "(Псалом 99:4)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

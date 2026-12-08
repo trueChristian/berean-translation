@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lead, primera oración",
+      "severity": "major",
+      "source_quote": "Since Glendon Fox submitted the article “Revival in Schleitheim”",
+      "suggested_fix": "«Desde que Glendon Fox envió el artículo «Avivamiento en Schleitheim»»",
+      "translation_quote": "Desde que Glendon Fox presentó el artículo «Avivamiento en Schleitheim»"
+    },
+    {
+      "location": "Sección IV, párrafo sobre las armas",
+      "severity": "major",
+      "source_quote": "Therefore there will also unquestionably fall from us the unchristian, devilish weapons of force",
+      "suggested_fix": "«Por tanto, también abandonaremos sin duda las armas anticristianas y diabólicas de la fuerza»",
+      "translation_quote": "Por tanto, también se apartarán sin duda de nosotros las armas anticristianas y diabólicas de la fuerza"
+    },
+    {
+      "location": "Sección VII, párrafo sobre el juramento de Dios a Abraham",
+      "severity": "major",
+      "source_quote": "when He promised him that He would be with him and that He would be his God if he would keep His commandments",
+      "suggested_fix": "«cuando le prometió que estaría con él y sería su Dios si Abraham guardaba sus mandamientos»",
+      "translation_quote": "cuando le prometió que estaría con él y que sería su Dios si guardaba sus mandamientos"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

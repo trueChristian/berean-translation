@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz zum Paulus-Zitat über Zufriedenheit; Philipper 4,13\",\"severity\":\"major\",\"source_quote\":\"“I can do all things through Christ which strengtheneth me”\",\"suggested_fix\":\"„Alles vermag ich durch Christus, der mich stärkt.“\",\"translation_quote\":\"„Alles vermag ich durch den, der mich stärkt“\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 388,
+    "content_evidence_truncated": false,
+    "content_sha256": "d851a54e85439bf81dff5aba0c3755cbbc37bec22b0827dd022ca3d37a025a8d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 446,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9224
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

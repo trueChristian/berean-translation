@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Denny Kenaston section, “Soldiers, Not ‘Casual Christians’”\",\"severity\":\"minor\",\"source_quote\":\"“knock down giants”\",\"suggested_fix\":\"“विशालकाय योद्धाओं को गिराने”\",\"translation_quote\":\"“दानवों को गिराने”\"},{\"location\":\"John D. Martin section, “Joy”\",\"severity\":\"minor\",\"source_quote\":\"“the things (tangible or intangible) we possess or do not possess”\",\"suggested_fix\":\"“जिन वस्तुओं (मूर्त या अमूर्त) के हम स्वामी हैं या नहीं हैं”\",\"translation_quote\":\"“जिन वस्तुओं (दृश्य या अदृश्य) के हम स्वामी हैं या नहीं हैं”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 886,
+    "content_evidence_truncated": false,
+    "content_sha256": "2902b1befccfc3a80b9096141bec966edbd86c5941d69b1ee30dadbc245007bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 728,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13574
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

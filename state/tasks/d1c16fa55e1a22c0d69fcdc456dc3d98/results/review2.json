@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e885c515-fdc4-46d9-aed1-9134647fd505",
+    "response_id": "chatcmpl-Esr861sAvpe9bTBsNtTlPYuYpshhu",
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3012,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1909,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3655
+    }
+  },
+  "received_at": "2026-12-08T18:27:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML image alt text, second figure",
+        "severity": "minor",
+        "source_quote": "Yellow birdhouse on a frost-covered fence post in a snowy field.",
+        "suggested_fix": "برفیلے کھیت میں پالے سے ڈھکے باڑ کے کھمبے پر پرندوں کا پیلا گھر۔",
+        "translation_quote": "برفیلے کھیت میں کہر سے ڈھکے باڑ کے کھمبے پر پیلا پرندوں کا گھر۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

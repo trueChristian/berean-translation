@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 17453
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Heiligheid, paragraph beginning “Wees heilig”",
-      "severity": "major",
-      "source_quote": "“all of our holiness is actually the holiness of Jesus imparted to us as we yield ourselves to Him.”",
-      "suggested_fix": "Vervang “die ons wordt toegerekend” door “die ons wordt meegedeeld” of “die ons wordt geschonken” om het overdragen van Jezus’ heiligheid te behouden.",
-      "translation_quote": "“al onze heiligheid is in werkelijkheid de heiligheid van Jezus, die ons wordt toegerekend wanneer we ons aan Hem overgeven.”"
     },
     {
-      "location": "Afbeelding 3, alt-tekst en bijschrift",
-      "severity": "major",
-      "source_quote": "alt=\"Principals and matrons of Charity Youth Bible School\"; caption: “Charity Youth Bible School 2007 • Principals & Matrons”",
-      "suggested_fix": "Vertaal “matrons” als vrouwelijke toezichthouders of begeleidsters; bijvoorbeeld: “Directeuren en vrouwelijke begeleidsters van Charity Youth Bible School” en “Directeuren &amp; begeleidsters”.",
-      "translation_quote": "alt=\"Directeuren en echtgenotes van directeuren van Charity Youth Bible School\"; caption: “Charity Youth Bible School 2007 • Directeuren &amp; echtgenotes van directeuren”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 568,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 433,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11692,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10589,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12260
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Mose Stoltzfus section, paragraph citing 1 Samuel 15:23",
+      "severity": "major",
+      "source_quote": "“rebellion is as the sin of witchcraft.”",
+      "suggested_fix": "Vervang “waarzeggerij” door “toverij” of “hekserij”, bijvoorbeeld: “opstandigheid gelijk is aan de zonde van toverij.”",
+      "translation_quote": "“opstandigheid gelijk is aan de zonde van waarzeggerij.”"
+    }
+  ],
+  "finished_at": "2026-12-08T18:27:35+00:00",
   "id": "d11dfda7340836af8414e852602c93ce",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "nld",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.091821,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8f866c2ea8cfd79b5cb510d43ce201f06e473914308a88859653bf9b64f60149",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5601f60-74cf-4a5b-aa54-2c053b80e58d",
+    "response_id": "chatcmpl-Esr8EAixm9QcdBShDrCOmBDD2BUKM",
+    "usage": {
+      "completion_tokens": 386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14686
+    }
+  },
+  "received_at": "2026-12-08T18:27:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अन्य विचारणीय बातें, प्रश्न 1 और अनुभाग “1. क्या यह…”",
+        "severity": "major",
+        "source_quote": "Is it expedient? (If so, think twice!)",
+        "suggested_fix": "क्या यह विवेकपूर्ण/उचित है? (यदि हाँ, तो दो बार सोचें!)",
+        "translation_quote": "क्या यह तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक है? (यदि हाँ, तो दो बार सोचें!)"
+      },
+      {
+        "location": "अन्य विचारणीय बातें, उद्धरण (1 कुरिन्थियों 10:23) और आसपास की व्याख्या; समान अनुवादित उद्धरणों सहित",
+        "severity": "major",
+        "source_quote": "“All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.”",
+        "suggested_fix": "उद्धरण में “expedient” का अनुवाद “उचित/लाभकारी” जैसे अर्थ में करें—जैसे: “सब कुछ मेरे लिए वैध है, पर सब कुछ उचित नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।” इसी अर्थ को संबंधित प्रश्नों और व्याख्या में भी बनाए रखें।",
+        "translation_quote": "“सब कुछ मेरे लिए वैध है, पर सब कुछ तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।”"
+      },
+      {
+        "location": "शीर्षक",
+        "severity": "major",
+        "source_quote": "CBD–Illegal No More",
+        "suggested_fix": "CBD—अब और गैरकानूनी नहीं",
+        "translation_quote": "CBD—अब और गैरकानूनी नहीं"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 7714
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1111,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 963,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5497,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4394,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6608
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML paragraph 9",
+      "location": "HTML, paragraph beginning «Я должен молиться наедине, потому что Бог повелевает это»",
       "severity": "major",
-      "source_quote": "“Away from God’s presence,” He will “take His Holy Spirit from us.”",
-      "suggested_fix": "Replace «Отдалилась от Бога душа наша» with wording that conveys moving away from God’s presence, for example: «Когда мы удаляемся от присутствия Божьего, Он „отнимет от нас Святого Духа Своего“»; retain the following sentence.",
-      "translation_quote": "«Отдалилась от Бога душа наша», и Он «отнимет от нас Святого Духа Своего»."
+      "source_quote": "“He seeth in secret,” ... “will reward me openly.”",
+      "suggested_fix": "Заменить цитаты на «Он видит тайное» и «воздаст мне явно», сохранив напечатанное в источнике лицо местоимения.",
+      "translation_quote": "«Отец твой, видящий тайное» ... «воздаст тебе явно»"
     }
   ],
+  "finished_at": "2026-12-08T18:27:39+00:00",
   "id": "e0fad0bb36827c2795f055da9f96cdde",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "rus",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08804,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4456fd1d607bdf844a5dfdb008457a1a25252d286d983ab951de468adb0676b9",
   "translation_model_actual": "gpt-6-luna"

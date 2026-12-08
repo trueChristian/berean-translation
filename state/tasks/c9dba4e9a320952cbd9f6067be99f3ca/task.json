@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 21734
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 386,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14300,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13197,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14686
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "“OTHER CONSIDERATIONS” प्रश्न-सूची; “1. Is it Expedient?” अनुभाग; इसके बाद के प्रश्न और निष्कर्ष जहाँ “expedient” आता है",
+      "location": "अन्य विचारणीय बातें, प्रश्न 1 और अनुभाग “1. क्या यह…”",
       "severity": "major",
-      "source_quote": "“Is it expedient?”; “Webster’s dictionary describes expedient this way: governed by self-interest, something done to achieve a quick solution”; “purchasing medical marijuana or CBD products is indeed expedient”",
-      "suggested_fix": "इन सभी संदर्भों में “लाभदायक” को ऐसा शब्द/वाक्यांश बनाएं जो मूल के “expedient” का भाव दे—जैसे “तात्कालिक रूप से सुविधाजनक/स्वार्थसाधक”—और Webster की परिभाषा को उसी के अनुरूप रखें। उदाहरण: “क्या यह तात्कालिक रूप से सुविधाजनक है?” तथा “तो ... खरीदना सचमुच तात्कालिक रूप से सुविधाजनक है—इसलिए सावधान रहें!”",
-      "translation_quote": "“क्या यह लाभदायक है?”; “वेब्स्टर शब्दकोश ‘लाभदायक’ का वर्णन इस तरह करता है: स्वार्थ से संचालित; शीघ्र समाधान पाने के लिए किया गया कोई काम”; “खरीदना सचमुच लाभदायक है—इसलिए सावधान रहें!”"
+      "source_quote": "Is it expedient? (If so, think twice!)",
+      "suggested_fix": "क्या यह विवेकपूर्ण/उचित है? (यदि हाँ, तो दो बार सोचें!)",
+      "translation_quote": "क्या यह तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक है? (यदि हाँ, तो दो बार सोचें!)"
+    },
+    {
+      "location": "अन्य विचारणीय बातें, उद्धरण (1 कुरिन्थियों 10:23) और आसपास की व्याख्या; समान अनुवादित उद्धरणों सहित",
+      "severity": "major",
+      "source_quote": "“All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.”",
+      "suggested_fix": "उद्धरण में “expedient” का अनुवाद “उचित/लाभकारी” जैसे अर्थ में करें—जैसे: “सब कुछ मेरे लिए वैध है, पर सब कुछ उचित नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।” इसी अर्थ को संबंधित प्रश्नों और व्याख्या में भी बनाए रखें।",
+      "translation_quote": "“सब कुछ मेरे लिए वैध है, पर सब कुछ तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।”"
+    },
+    {
+      "location": "शीर्षक",
+      "severity": "major",
+      "source_quote": "CBD–Illegal No More",
+      "suggested_fix": "CBD—अब और गैरकानूनी नहीं",
+      "translation_quote": "CBD—अब और गैरकानूनी नहीं"
     }
   ],
+  "finished_at": "2026-12-08T18:27:34+00:00",
   "id": "c9dba4e9a320952cbd9f6067be99f3ca",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "hin",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.128558,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6-luna"

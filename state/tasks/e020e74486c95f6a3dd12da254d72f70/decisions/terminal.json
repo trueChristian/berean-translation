@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Kama mwanangu asingewahi…”",
+      "severity": "major",
+      "source_quote": "“Late nights equal late mornings.”",
+      "suggested_fix": "Replace “Kulala usiku sana kunamaanisha kuamka asubuhi sana” with “Kulala usiku sana kunamaanisha kuamka asubuhi kwa kuchelewa.”",
+      "translation_quote": "“Kulala usiku sana kunamaanisha kuamka asubuhi sana.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

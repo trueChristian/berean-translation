@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,68 @@
         },
         "total_tokens": 11843
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Párrafo sobre la rebelión de 1776",
-      "severity": "major",
-      "source_quote": "Some German Protestants were eventually persuaded to help with the revolt.",
-      "suggested_fix": "Añadir al final del párrafo: «Con el tiempo, algunos protestantes alemanes fueron persuadidos de ayudar en la rebelión.»",
-      "translation_quote": "El párrafo termina después de «amar a sus enemigos y hacer el bien a quienes los maltratan» y omite esta oración."
     },
     {
-      "location": "Párrafo sobre el avivamiento original",
-      "severity": "minor",
-      "source_quote": "a rifle that fires only 1/16” off sight",
-      "suggested_fix": "«un rifle cuya mira está desviada apenas 1/16 de pulgada»",
-      "translation_quote": "un rifle cuya mira está desviada apenas 1/16 de pulgada"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 529,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8099,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6996,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8628
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Párrafo sobre los menonitas y Boehm",
+      "severity": "major",
+      "source_quote": "Boehm, like Boehm and Otterbein, wasn’t trying to create another denomination",
+      "suggested_fix": "No es necesario corregirlo: el texto fuente dice «Hoffman, like Boehm and Otterbein»; véase la corrección de sujeto indicada en la traducción.",
+      "translation_quote": "Hoffman, al igual que Boehm y Otterbein, no intentaba crear otra denominación"
+    },
+    {
+      "location": "Párrafo sobre la conferencia de 1860",
+      "severity": "major",
+      "source_quote": "a desire to start a college of higher learning (Lebanon Valley College) to train young men to become preachers",
+      "suggested_fix": "Para algunos, el deseo de fundar una institución de educación superior (Lebanon Valley College) para formar a jóvenes como predicadores fue la gota que colmó el vaso; algunos la llamaban una «fábrica de predicadores».",
+      "translation_quote": "el deseo de fundar una institución de educación superior (Lebanon Valley College) para formar a jóvenes como predicadores fue la gota que colmó el vaso; algunos la llamaban una «fábrica de predicadores»."
+    },
+    {
+      "location": "Párrafo sobre el cisma de 2025",
+      "severity": "major",
+      "source_quote": "to allow it to accept same sex marriages into membership",
+      "suggested_fix": "En 2025, la Iglesia Metodista Unida de Estados Unidos se separó de la conferencia mundial para permitir que se aceptara como miembros a personas casadas con alguien de su mismo sexo.",
+      "translation_quote": "para poder aceptar como miembros a personas del mismo sexo casadas."
+    },
+    {
+      "location": "Párrafo sobre la reflexión a 225 años",
+      "severity": "major",
+      "source_quote": "when looking back at our life’s work 225 years from now",
+      "suggested_fix": "Estoy seguro de que cada uno de nosotros, y yo en especial, al mirar dentro de 225 años la obra de toda nuestra vida, lamentaría algunas de las decisiones que tomamos y el rumbo que seguimos.",
+      "translation_quote": "al mirar dentro de 225 años la obra de toda nuestra vida"
+    },
+    {
+      "location": "Título",
+      "severity": "minor",
+      "source_quote": "Evaluating the Fruit of Revival",
+      "suggested_fix": "Evaluar el fruto del avivamiento",
+      "translation_quote": "Evaluar los frutos del avivamiento"
+    }
+  ],
+  "finished_at": "2026-12-08T18:27:31+00:00",
   "id": "b8be434e42456a1b4c35d362c583c8b9",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "spa",
@@ -175,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +237,7 @@
     "total_reserved_usd": 0.089976,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

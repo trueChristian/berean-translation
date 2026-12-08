@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “By this time Zwingli…”",
+      "severity": "major",
+      "source_quote": "“the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen”",
+      "suggested_fix": "Replace “غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے” with “غیر نجات یافتہ شخص، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”؛ “غیر نیاجنما” is not an idiomatic rendering of “unregenerate.”",
+      "translation_quote": "“غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”"
+    },
+    {
+      "location": "Paragraph beginning “It was this loving pastor’s concern…”",
+      "severity": "major",
+      "source_quote": "“his flock”",
+      "suggested_fix": "Replace “اپنے گلے کے لوگوں” with “اپنی جماعت” or “اپنے ریوڑ” to convey the pastor’s congregation; the current wording means people around his neck.",
+      "translation_quote": "“اپنے گلے کے لوگوں کے لیے اس شفیق پادری کی فکر”"
+    },
+    {
+      "location": "Paragraph beginning “As the sentence was read…”",
+      "severity": "major",
+      "source_quote": "“They understood that this was not an end, but a beginning!”",
+      "suggested_fix": "Replace “وہ سمجھ گئے تھے” with “وہ دونوں سمجھتے تھے” or “میاں بیوی سمجھتے تھے” to retain the source’s reference to Sattler and his wife.",
+      "translation_quote": "“وہ سمجھ گئے تھے کہ یہ اختتام نہیں، بلکہ ایک آغاز ہے!”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Hetzelfde kan worden gezegd over onze spraak.”",
+      "severity": "minor",
+      "source_quote": "“wrath, profanity, slandering, and blasphemies”",
+      "suggested_fix": "Vertaal de opsomming met afzonderlijke termen, bijvoorbeeld ‘woede, gevloek, kwaadsprekerij en godslastering’.",
+      "translation_quote": "“woede, godslastering, kwaadsprekerij en laster”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

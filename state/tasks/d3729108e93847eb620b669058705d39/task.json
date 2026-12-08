@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,32 +67,54 @@
         },
         "total_tokens": 12112
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1069,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 760,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9209
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Absatz beginnend „1860, weniger als 50 Jahre …“",
+      "location": "Absatz beginnend „In 1968“",
       "severity": "major",
-      "source_quote": "less than 50 years after these two men passed from the scene",
-      "suggested_fix": "less than 50 Jahre nach dem Tod dieser beiden Männer",
-      "translation_quote": "weniger als 50 Jahre nachdem diese beiden Männer von der Bildfläche verschwunden waren"
+      "source_quote": "“In 2025, the United Methodist Church in the United States split from the worldwide conference to allow it to accept same sex marriages into membership.”",
+      "suggested_fix": "„2025 spaltete sich die United Methodist Church in den Vereinigten Staaten von der weltweiten Konferenz ab, um gleichgeschlechtlich verheiratete Paare als Mitglieder aufnehmen zu können.“",
+      "translation_quote": "„2025 spaltete sich die United Methodist Church in den Vereinigten Staaten von der weltweiten Konferenz ab, um gleichgeschlechtliche Ehen unter ihren Mitgliedern zulassen zu können.“"
     },
     {
-      "location": "Absatz beginnend „Ich bin sicher, dass jeder von uns …“",
-      "severity": "major",
-      "source_quote": "when looking back at our life’s work 225 years from now",
-      "suggested_fix": "wenn wir in 225 Jahren auf unser Lebenswerk zurückblicken",
-      "translation_quote": "mit Blick auf das Lebenswerk, das wir in 225 Jahren hinterlassen"
-    },
-    {
-      "location": "Absatz beginnend „Leider drängte der Weggang …“",
+      "location": "Titel",
       "severity": "minor",
-      "source_quote": "the Victorian or “Gilded Age” of prosperity",
-      "suggested_fix": "das viktorianische Zeitalter oder das „Gilded Age“ des Wohlstands",
-      "translation_quote": "das viktorianische Zeitalter oder das „Goldene Zeitalter“ des Wohlstands"
+      "source_quote": "“Evaluating the Fruit of Revival”",
+      "suggested_fix": "„Die Frucht der Erweckung beurteilen“",
+      "translation_quote": "„Die Früchte der Erweckung beurteilen“"
+    },
+    {
+      "location": "Absatz beginnend „Diese erste Generation“",
+      "severity": "minor",
+      "source_quote": "“they earned the nickname: ‘Shouting UBs’”",
+      "suggested_fix": "„… sodass sie den Spitznamen ‚jubelnde UBs‘ erhielten.“",
+      "translation_quote": "„… dass sie den Spitznamen ‚rufende UBs‘ erhielten.“"
     }
   ],
+  "finished_at": "2026-12-08T18:27:36+00:00",
   "id": "d3729108e93847eb620b669058705d39",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "deu",
@@ -182,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +223,7 @@
     "total_reserved_usd": 0.089964,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

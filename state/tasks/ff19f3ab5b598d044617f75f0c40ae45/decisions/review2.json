@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Medical Treatments, paragraph on lecanemab",
+      "severity": "major",
+      "source_quote": "This medication is very expensive ($26,500 per year)",
+      "suggested_fix": "이 약은 매우 비싸며(연간 26,500달러), 뇌졸중 증가와 관련이 있다.",
+      "translation_quote": "이 약은 매우 비싸며, 뇌졸중 증가와 관련이 있다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

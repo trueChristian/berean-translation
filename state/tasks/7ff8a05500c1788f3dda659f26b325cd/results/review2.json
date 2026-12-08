@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42d682ca-97f7-4ce0-8ccc-86a0b775c8c4",
+    "response_id": "chatcmpl-Esr82Ogad0oh6lAe4PdzSedwvHtjk",
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7277
+    }
+  },
+  "received_at": "2026-12-08T18:27:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aya ya nukuu, Mwanzo 18:19",
+        "severity": "major",
+        "source_quote": "“that the LORD may bring upon Abraham that which he hath spoken of him.”",
+        "suggested_fix": "Badilisha mwisho wa nukuu kuwa: “ili BWANA amletee Ibrahimu yale aliyomwahidi.”",
+        "translation_quote": "“ili BWANA apate kumletea Ibrahimu yale aliyomwahidi.”"
+      },
+      {
+        "location": "Chimbuko La Wajibu Huu, aya ya kwanza",
+        "severity": "major",
+        "source_quote": "“He willingly spares a little to send the Gospel to the Jew and the perishing Hindus.”",
+        "suggested_fix": "Rekebisha usemi wa umoja wa “the Jew” ili uonyeshe kwamba Injili inapelekwa kwa Myahudi na Wahindu wanaoangamia, kwa mfano: “Myahudi na Wahindu wanaoangamia.”",
+        "translation_quote": "“Kwa hiari yake hujinyima kidogo ili kuipeleka Injili kwa Wayahudi na Wahindu wanaoangamia.”"
+      },
+      {
+        "location": "Mifano Yake Katika Maandiko, aya ya Eunike",
+        "severity": "major",
+        "source_quote": "“(2 Timothy 3:15, 1:5)”",
+        "suggested_fix": "Rekebisha marejeo kuwa “(2 Timotheo 3:15; 1:5)” ili namba ya sura na mistari ibaki sahihi na idadi ya marejeo mawili ihifadhiwe.",
+        "translation_quote": "“(2 Timotheo 3:15, 1:5)”"
+      },
+      {
+        "location": "Baraka Inayofuata > Kuitimiza, aya ya kwanza",
+        "severity": "major",
+        "source_quote": "“These houses are over hell.”",
+        "suggested_fix": "Tafsiri picha ya kuwa nyumba hizo ziko juu ya kuzimu, kwa mfano: “Nyumba hizi ziko juu ya kuzimu.”",
+        "translation_quote": "“Nyumba hizi ziko juu ya kuzimu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

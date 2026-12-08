@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83cfb376-44bc-42b8-9ece-30b893013594",
+    "response_id": "chatcmpl-Esr7PLM8sWDKM1TBMC44fEfIjZsgf",
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 370,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2858
+    }
+  },
+  "received_at": "2026-12-08T18:27:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "But properly speaking, education in the true and higher import of the term",
+        "suggested_fix": "Αλλά, με την ακριβή σημασία του όρου, η εκπαίδευση, με την αληθινή και ανώτερη σημασία του όρου,",
+        "translation_quote": "Αλλά, κυριολεκτικά μιλώντας, η εκπαίδευση, με την αληθινή και ανώτερη σημασία του όρου,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

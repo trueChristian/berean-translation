@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fddf5ee9-13f8-48c7-a99b-c93fe5904171",
+    "response_id": "chatcmpl-Esr7Qe7gePAt9ywKy9t5cOFARBpSj",
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7156
+    }
+  },
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “…Att röja undan från alla plana ytor”",
+        "severity": "minor",
+        "source_quote": "It makes the clean floor all the more amazing and thankworthy",
+        "suggested_fix": "Då känns det rena golvet ännu mer fantastiskt och ännu mer som något att vara tacksam för, eftersom det är en sällsynt upplevelse.",
+        "translation_quote": "Då känns det rena golvet ännu mer fantastiskt och tacksamt, eftersom det är en sällsynt upplevelse."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

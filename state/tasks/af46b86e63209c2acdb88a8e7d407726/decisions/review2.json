@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Recently our compound in the village…”",
+      "severity": "major",
+      "source_quote": "“our compound in the village was taken over by the local army”",
+      "suggested_fix": "Ganti “markas kami di desa” dengan “kompleks tempat tinggal kami di desa” agar tidak menyiratkan bahwa tempat itu adalah markas atau kantor pusat.",
+      "translation_quote": "“markas kami di desa diambil alih oleh tentara setempat”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "We have also printed over 50,000 MP3 messages on over 2,600 discs.",
+      "suggested_fix": "También hemos grabado más de 50,000 mensajes MP3 en más de 2,600 discos.",
+      "translation_quote": "También hemos impreso más de 50,000 mensajes MP3 en más de 2,600 discos."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

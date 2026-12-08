@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“the burying of one ‘foundation’”",
+      "suggested_fix": "Replace «una “fondamenta”» with «un “fondamento”» to keep the singular metaphor grammatical in Italian.",
+      "translation_quote": "“a seppellire una «fondamenta»”"
+    },
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“precious wood and stones of brokenness, humility, love”",
+      "suggested_fix": "Replace «pietre di fragilità» with «pietre di fragilità interiore» or another rendering that conveys spiritual brokenness, rather than fragility alone.",
+      "translation_quote": "“legni preziosi e pietre di fragilità, umiltà e amore”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

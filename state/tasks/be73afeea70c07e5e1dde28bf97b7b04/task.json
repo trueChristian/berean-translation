@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 22635
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 950,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 669,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14387,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13284,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15337
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article body, paragraph beginning “Αυτό που έκανε το θέμα ιδιαίτερα σημαντικό”",
-      "severity": "major",
-      "source_quote": "“losing his teenage son Geoffrey”",
-      "suggested_fix": "Replace «της απώλειας του εφηβικής ηλικίας γιου του Τζέφρι» with «της απώλειας του έφηβου γιου του, Τζέφρι»; the current Greek has a grammatical gender error that obscures the relationship.",
-      "translation_quote": "«της απώλειας του εφηβικής ηλικίας γιου του Τζέφρι»"
+      "location": "HTML, paragraph beginning “Under the New Covenant”",
+      "severity": "minor",
+      "source_quote": "taken from Zechariah 14:20-21",
+      "suggested_fix": "Change «το Ζαχαρίας 14:20-21» to «τον Ζαχαρία 14:20-21».",
+      "translation_quote": "φράση από το Ζαχαρίας 14:20-21"
+    },
+    {
+      "location": "HTML, paragraph beginning “Brother Denny defined virtue”",
+      "severity": "minor",
+      "source_quote": "in Philippians 3:7-8",
+      "suggested_fix": "Change «στα Φιλιππησίους 3:7-8» to «στους Φιλιππησίους 3:7-8».",
+      "translation_quote": "στα Φιλιππησίους 3:7-8"
+    },
+    {
+      "location": "HTML, paragraph beginning “In Brother Dean’s message on Friday”",
+      "severity": "minor",
+      "source_quote": "“A Purchased Possession,”",
+      "suggested_fix": "Add the accent: «Κτήμα που αποκτήθηκε με τίμημα».",
+      "translation_quote": "«Κτημα που αποκτήθηκε με τίμημα»"
     }
   ],
+  "finished_at": "2026-12-08T18:27:32+00:00",
   "id": "be73afeea70c07e5e1dde28bf97b7b04",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ell",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 97,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.09183,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8f866c2ea8cfd79b5cb510d43ce201f06e473914308a88859653bf9b64f60149",
   "translation_model_actual": "gpt-6-luna"

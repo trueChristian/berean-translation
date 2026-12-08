@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Sepanjang hidupnya, Yakub…”",
+      "severity": "major",
+      "source_quote": "“swindled Laban’s flock”",
+      "suggested_fix": "Ganti “menipu kawanan Laban” dengan “menipu Laban hingga memperoleh kawanan ternaknya” agar jelas bahwa Yakub menipu Laban untuk mendapatkan ternaknya.",
+      "translation_quote": "“menipu kawanan Laban”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

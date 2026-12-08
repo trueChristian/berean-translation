@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a8f94bfd-b986-432c-bec9-2b3df0ad3317",
+    "response_id": "chatcmpl-Esr8lc3GLAgA8F06eRYa8jJGwPANU",
+    "usage": {
+      "completion_tokens": 1008,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7229
+    }
+  },
+  "received_at": "2026-12-08T18:27:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Watu walio maskini wa roho huacha…”",
+        "severity": "minor",
+        "source_quote": "“I gave Him something. He owes me something bigger and better than what I got.”",
+        "suggested_fix": "Replace “Ananawia kitu kikubwa na bora zaidi kuliko kile nilichopata” with “Ana deni langu la kitu kikubwa na bora zaidi kuliko kile nilichopata.”",
+        "translation_quote": "“Nilimpa kitu. Ananawia kitu kikubwa na bora zaidi kuliko kile nilichopata.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

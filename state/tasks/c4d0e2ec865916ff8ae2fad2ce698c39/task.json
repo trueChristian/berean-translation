@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 2864
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 758,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 586,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2313,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1210,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3071
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, poem, first stanza, lines 8–10",
+      "location": "HTML, poem, third stanza",
       "severity": "major",
-      "source_quote": "“But intellect / Without respect / For men.”",
-      "suggested_fix": "Ersätt raderna med: “men hade förstånd / utan respekt / för människor.”",
-      "translation_quote": "“men saknade respekt / för människor.”"
+      "source_quote": "A human judges fellow-men— / Our God, His saints, / Although He waits / Upon His timing—how and when.",
+      "suggested_fix": "Byt ut ”vår Gud dömer sina heliga” mot ”vår Gud skipar rätt åt sina heliga”. I sammanhanget med Lukas 18:7 handlar det om att Gud griper in för sina utvalda, inte dömer dem.",
+      "translation_quote": "En människa dömer sina medmänniskor – / vår Gud dömer sina heliga, / fastän han väntar"
     }
   ],
+  "finished_at": "2026-12-08T18:27:33+00:00",
   "id": "c4d0e2ec865916ff8ae2fad2ce698c39",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5f7ff2dd95dfadaee289cb7a9a34b694217678685be5cd2761a9fcd0200edc04",
   "translation_model_actual": "gpt-6-luna"

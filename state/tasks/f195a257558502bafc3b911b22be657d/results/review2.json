@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c1c8772-11e2-4dcb-b8ca-797f8543f033",
+    "response_id": "chatcmpl-Esr7d8TDrcISJJjq2LAa1R7V3I0Tv",
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11247
+    }
+  },
+  "received_at": "2026-12-08T18:27:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Christian and His Emotion",
+        "suggested_fix": "Den kristne och hans känsla",
+        "translation_quote": "Den kristne och hans känslor"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2fc52986-d1ff-4e61-8977-da5edff401c2",
+    "response_id": "chatcmpl-Esr7PYPL3fY2GBsMrOnoN81OsAsE7",
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12647,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11544,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13416
+    }
+  },
+  "received_at": "2026-12-08T18:27:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“上帝把什么称为不端庄和赤身露体？”段落，引用以赛亚书 47:2",
+        "severity": "minor",
+        "source_quote": "“uncover thy locks, make bare the leg, uncover the thigh.”",
+        "suggested_fix": "将“揭去你的发饰”改为“露出你的头发”或“揭开你的头发”，以对应原文的“uncover thy locks”。",
+        "translation_quote": "“揭去你的发饰，露出腿来，露出大腿。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

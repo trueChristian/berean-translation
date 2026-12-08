@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "अन्य विचारणीय बातें, प्रश्न 1 और अनुभाग “1. क्या यह…”",
+      "severity": "major",
+      "source_quote": "Is it expedient? (If so, think twice!)",
+      "suggested_fix": "क्या यह विवेकपूर्ण/उचित है? (यदि हाँ, तो दो बार सोचें!)",
+      "translation_quote": "क्या यह तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक है? (यदि हाँ, तो दो बार सोचें!)"
+    },
+    {
+      "location": "अन्य विचारणीय बातें, उद्धरण (1 कुरिन्थियों 10:23) और आसपास की व्याख्या; समान अनुवादित उद्धरणों सहित",
+      "severity": "major",
+      "source_quote": "“All things are lawful for me, but all things are not expedient: all things are lawful for me, but all things edify not.”",
+      "suggested_fix": "उद्धरण में “expedient” का अनुवाद “उचित/लाभकारी” जैसे अर्थ में करें—जैसे: “सब कुछ मेरे लिए वैध है, पर सब कुछ उचित नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।” इसी अर्थ को संबंधित प्रश्नों और व्याख्या में भी बनाए रखें।",
+      "translation_quote": "“सब कुछ मेरे लिए वैध है, पर सब कुछ तात्कालिक रूप से सुविधाजनक या स्वार्थसाधक नहीं; सब कुछ मेरे लिए वैध है, पर सब कुछ उन्नति नहीं करता।”"
+    },
+    {
+      "location": "शीर्षक",
+      "severity": "major",
+      "source_quote": "CBD–Illegal No More",
+      "suggested_fix": "CBD—अब और गैरकानूनी नहीं",
+      "translation_quote": "CBD—अब और गैरकानूनी नहीं"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

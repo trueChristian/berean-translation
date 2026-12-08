@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 11900
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 593,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 469,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8188,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7085,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8781
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Kama mwanangu asingewahi kunipata siku ile”",
+      "location": "Paragraph beginning “Kama mwanangu asingewahi…”",
       "severity": "major",
-      "source_quote": "Late nights equal late mornings.",
-      "suggested_fix": "Kulala usiku sana kunamaanisha kuamka asubuhi sana.",
-      "translation_quote": "Kulala usiku sana kunamaanisha kuamka asubuhi sana."
+      "source_quote": "“Late nights equal late mornings.”",
+      "suggested_fix": "Replace “Kulala usiku sana kunamaanisha kuamka asubuhi sana” with “Kulala usiku sana kunamaanisha kuamka asubuhi kwa kuchelewa.”",
+      "translation_quote": "“Kulala usiku sana kunamaanisha kuamka asubuhi sana.”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:38+00:00",
   "id": "e020e74486c95f6a3dd12da254d72f70",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swa",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08956,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8cde7d4f3d5592de723355f1da1d2b96699049656aa84aa9248ab4121f72785d",
   "translation_model_actual": "gpt-6-luna"

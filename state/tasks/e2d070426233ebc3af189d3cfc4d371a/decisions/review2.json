@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "正文，“请留意经文如何论及纯洁”段落；腓立比书 1:10 引文",
+      "severity": "major",
+      "source_quote": "“That ye may approve things that are excellent; that ye may be sincere (pure) and without offense till the day of Christ”",
+      "suggested_fix": "将引文改为：“使你们能察验何为美善，作诚实（纯洁）无过的人，直到基督的日子。”",
+      "translation_quote": "“使你们能分辨是非，作诚实无过的人，直到基督的日子”"
+    },
+    {
+      "location": "“要谦卑”段落；雅各书第5章引文",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another that ye may be healed.”",
+      "suggested_fix": "将引文改为：“你们要彼此认罪，使你们可以得医治。”",
+      "translation_quote": "“你们要彼此认罪，互相代求，使你们可以得医治。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

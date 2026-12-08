@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f138c98d-3f21-4cd8-a61a-977c7adb9360",
+    "response_id": "chatcmpl-Esr89tXritLDCFOoBT33qvcNlEuij",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5592
+    }
+  },
+  "received_at": "2026-12-08T18:27:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Blodsförsoningen och den nya födelsen…”",
+        "severity": "minor",
+        "source_quote": "We are reunited (at-oned) with Christ",
+        "suggested_fix": "Vi återförenas (försonas) med Kristus",
+        "translation_quote": "Vi återförenas med Kristus"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

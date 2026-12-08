@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 7",
+      "severity": "major",
+      "source_quote": "“the devil wants to steal, kill, and destroy. He wants to steal your purity, kill your character, and destroy” all godly relationships.",
+      "suggested_fix": "«يريد الشيطان أن يسرق ويقتل ويهلك. يريد أن يسرق طهارتك، ويقتل شخصيتك، ويدمر كل العلاقات التقية»",
+      "translation_quote": "«يريد الشيطان أن يسرق ويقتل ويهلك. يريد أن يسرق طهارتك، ويقتل شخصيتك، ويدمر» كل العلاقات التقية."
+    },
+    {
+      "location": "الفقرة 8",
+      "severity": "major",
+      "source_quote": "“Hiding results is a double life”",
+      "suggested_fix": "«إخفاء الأمور يؤدي إلى حياة مزدوجة»",
+      "translation_quote": "«إن إخفاء النتائج هو حياة مزدوجة»"
+    },
+    {
+      "location": "الفقرة 11",
+      "severity": "major",
+      "source_quote": "“Promise Keepers said 65% of men in their survey were addicted.”",
+      "suggested_fix": "«وذكرت منظمة «حافظو العهد» أن 65% من الرجال في استطلاعها كانوا مدمنين على الإباحية.»",
+      "translation_quote": "«وذكرت منظمة «حافظو العهد» أن 65% من الرجال في استطلاعها كانوا مدمنين.»"
+    },
+    {
+      "location": "الفقرة 20، عنوان «كونوا منفتحين»",
+      "severity": "major",
+      "source_quote": "“Those hidden things can be sent before to judgment”",
+      "suggested_fix": "«يمكن تقديم تلك الأمور الخفية للدينونة»",
+      "translation_quote": "«يمكن عرض تلك الأمور الخفية مسبقًا أمام الدينونة»"
+    },
+    {
+      "location": "الفقرة 22، عنوان «درّبوا أعينكم على أن ترتدّ»",
+      "severity": "major",
+      "source_quote": "“You can't help what you look at the first time”",
+      "suggested_fix": "«لا تستطيعون منع أعينكم مما تقع عليه أول مرة، لكنكم تستطيعون التحكم فيما تنظرون إليه مرة ثانية.»",
+      "translation_quote": "«لا تستطيعون التحكم فيما تقع عليه أعينكم أول مرة، لكنكم تستطيعون التحكم فيما تنظرون إليه مرة ثانية.»"
+    },
+    {
+      "location": "الفقرة 23، عنوان «علّموا أبناءكم»",
+      "severity": "major",
+      "source_quote": "“If we don’t teach our children that God made us in the image of Himself, which needs to be kept pure, someone else will teach them to be secretive”",
+      "suggested_fix": "«إن لم نعلّم أبناءنا أن الله خلقنا على صورته، وأن هذه الصورة ينبغي أن تُحفظ طاهرة، فسيعلمهم شخص آخر أن يكونوا كتومين ويجعلهم يشعرون بأنهم غير طاهرين.»",
+      "translation_quote": "«إن لم نعلّم أبناءنا أن الله خلقنا على صورته، وأن هذه الصورة ينبغي أن تُحفظ طاهرة، فسيعلمهم شخص آخر أن يكتموا الأمور ويجعلهم يشعرون بأنهم غير طاهرين.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

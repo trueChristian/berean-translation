@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ο σύζυγός μου είναι αγρότης»",
+      "severity": "minor",
+      "source_quote": "“serving tailgate suppers with a smile”",
+      "suggested_fix": "Replace «σερβίροντας με χαμόγελο φαγητό στην πίσω πόρτα του αγροτικού» with «σερβίροντας με χαμόγελο γεύματα στην πίσω πόρτα του αγροτικού»; tailgate suppers are meals served at the rear of a pickup, not at a back door.",
+      "translation_quote": "«σερβίροντας με χαμόγελο φαγητό στην πίσω πόρτα του αγροτικού»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

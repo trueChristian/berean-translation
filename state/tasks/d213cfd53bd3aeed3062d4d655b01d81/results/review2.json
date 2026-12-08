@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52833ddc-1b71-4030-a4f4-1b1408805715",
+    "response_id": "chatcmpl-Esr7TBlGDJ13l2PkcidytB8pgqDce",
+    "usage": {
+      "completion_tokens": 957,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9556
+    }
+  },
+  "received_at": "2026-12-08T18:27:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, Romans 13:2 quotation",
+        "severity": "major",
+        "source_quote": "“they that resist shall receive to themselves damnation”",
+        "suggested_fix": "“Wie hom dan teen die gesag versit, weerstaan die instelling van God; en die wat dit weerstaan, sal hulle veroordeling ontvang”",
+        "translation_quote": "“Wie hom dan teen die gesag versit, weerstaan die instelling van God; en die wat dit weerstaan, sal hulle oordeel ontvang”"
+      },
+      {
+        "location": "Paragraph 9, account of Jacob’s schemes",
+        "severity": "major",
+        "source_quote": "“supplanted his father’s blessing”",
+        "suggested_fix": "“sy vader se seën toegeëien”",
+        "translation_quote": "“sy vader die seën ontneem”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

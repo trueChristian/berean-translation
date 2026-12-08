@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अनाम उपस्थित लोगों वाला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“put them to practice in their home community”\",\"suggested_fix\":\"“अपने स्थानीय समुदाय में”\",\"translation_quote\":\"“अपने घर-समुदाय में अपनाने”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "8265cea361206d643c1d4e7734b75d650e2721887482790c3653ab391945ac89",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5541
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

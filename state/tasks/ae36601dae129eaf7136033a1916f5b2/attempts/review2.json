@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section « Œuvres », paragraphe expliquant « not of works »\",\"severity\":\"major\",\"source_quote\":\"“Not of works” tells us that this whole thing of salvation does not originate from works.\",\"suggested_fix\":\"Remplacer « “Non <em>par</em> les œuvres” nous apprend » par « “Non <em>des</em> œuvres” nous apprend » afin de préserver le lien avec l’idée d’origine expliqué dans la phrase.\",\"translation_quote\":\"« Non <em>par</em> les œuvres » nous apprend que le salut ne tire pas son origine des œuvres.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 610,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ace09985c8fd151538b5c4338beed893f950d9597adec3f0baaa6ee85957e0d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21552
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

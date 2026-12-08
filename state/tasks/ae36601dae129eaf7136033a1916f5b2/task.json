@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 31124
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 838,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 672,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20714,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19611,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21552
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Section « Sauvés », citation d’Habacuc 3:13",
+      "location": "Section « Œuvres », paragraphe expliquant « not of works »",
       "severity": "major",
-      "source_quote": "“Thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck.”",
-      "suggested_fix": "Remplacer la citation par une traduction qui conserve les éléments du texte imprimé, par exemple : « Tu as blessé le chef de la maison du méchant, en mettant à nu les fondations jusqu’au cou. »",
-      "translation_quote": "« tu as écrasé le chef de la maison du méchant, tu l’as mis à nu de la tête aux pieds. »"
+      "source_quote": "“Not of works” tells us that this whole thing of salvation does not originate from works.",
+      "suggested_fix": "Remplacer « “Non <em>par</em> les œuvres” nous apprend » par « “Non <em>des</em> œuvres” nous apprend » afin de préserver le lien avec l’idée d’origine expliqué dans la phrase.",
+      "translation_quote": "« Non <em>par</em> les œuvres » nous apprend que le salut ne tire pas son origine des œuvres."
     }
   ],
+  "finished_at": "2026-12-08T18:27:29+00:00",
   "id": "ae36601dae129eaf7136033a1916f5b2",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "fra",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.134351,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "61d187f05981036600ab486982955539f2b8709b6dab002656d529dc8cb61606",
   "translation_model_actual": "gpt-6-luna"

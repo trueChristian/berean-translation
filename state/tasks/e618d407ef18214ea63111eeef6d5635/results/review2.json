@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "811a2046-2ea0-43a8-8562-1146f8191f31",
+    "response_id": "chatcmpl-Esr8hoMJXiPVhOX7TEod0WT3EoXYa",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11692
+    }
+  },
+  "received_at": "2026-12-08T18:27:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lesson Texts, paragraph beginning “Katika somo letu lililopita”",
+        "severity": "major",
+        "source_quote": "“emotions are not retained when a person is converted.”",
+        "suggested_fix": "Replace “hisia hazibaki vilevile mtu anapookoka” with “hisia hazidumishwi mtu anapookoka” to preserve the source’s assertion that emotions are not retained upon conversion.",
+        "translation_quote": "“hisia hazibaki vilevile mtu anapookoka”"
+      },
+      {
+        "location": "Final lyrics, first line",
+        "severity": "major",
+        "source_quote": "“Saviour, if of Zion’s city I through grace a member am,”",
+        "suggested_fix": "Revise this line to convey being a member of Zion’s city through grace, for example: “Mwokozi, ikiwa kwa neema mimi ni raia wa mji wa Sayuni,”",
+        "translation_quote": "“Mwokozi, nikiwa kwa neema miongoni mwa wa Zion,”"
+      },
+      {
+        "location": "Applying the Lesson, “THE BENEFITS OF A JOYFUL OUTLOOK” paragraph",
+        "severity": "minor",
+        "source_quote": "“They avoid many psychosomatic illnesses and other nervous disorders”",
+        "suggested_fix": "Replace “magonjwa mengi ya kisaikolojia na kimwili” with “magonjwa mengi ya kisaikosomatiki” to retain the specific meaning of psychosomatic illnesses.",
+        "translation_quote": "“Huepuka magonjwa mengi ya kisaikolojia na kimwili na matatizo mengine ya neva”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

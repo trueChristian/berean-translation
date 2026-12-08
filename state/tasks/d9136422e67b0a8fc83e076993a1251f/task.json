@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 22396
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 661,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 623,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15138,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14035,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15799
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "1 Thessalonicenzen 5:22-23, citaat",
-      "severity": "major",
-      "source_quote": "“Abstain from all appearance of evil.”",
-      "suggested_fix": "Vertaal hier de betekenis van ‘appearance’ als schijn, bijvoorbeeld: ‘Onthoud u van elke schijn van kwaad.’ Zo blijft de aansluiting met de uitleg erna behouden: ‘Dat ziet er niet goed uit.’",
-      "translation_quote": "‘Onthoud u van elke vorm van kwaad.’"
-    },
-    {
-      "location": "1 Petrus 4:11, citaat",
-      "severity": "major",
-      "source_quote": "“to whom be praise and dominion for ever and ever. Amen.”",
-      "suggested_fix": "Herstel de betekenis van ‘praise and dominion’, bijvoorbeeld: ‘Hem zij lof en heerschappij, tot in alle eeuwigheid. Amen.’",
-      "translation_quote": "‘Hem komt de heerlijkheid en de kracht toe, tot in alle eeuwigheid. Amen.’"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:37+00:00",
   "id": "d9136422e67b0a8fc83e076993a1251f",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "nld",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.131108,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
   "translation_model_actual": "gpt-6-luna"

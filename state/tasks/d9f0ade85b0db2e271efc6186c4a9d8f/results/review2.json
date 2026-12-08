@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f17b45b5-a253-4f8f-8cb6-66cad6d9f9d9",
+    "response_id": "chatcmpl-Esr89nvx8WsKbEfaZ1UvDg4Roav1G",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8923
+    }
+  },
+  "received_at": "2026-12-08T18:27:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第3段，提摩太后书3:7引文",
+        "severity": "major",
+        "source_quote": "“ever learning, and never able to come to the knowledge of the truth”",
+        "suggested_fix": "将““不常学习，终久不能明白真道””改为““常常学习，终久不能明白真道””。",
+        "translation_quote": "“不常学习，终久不能明白真道”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

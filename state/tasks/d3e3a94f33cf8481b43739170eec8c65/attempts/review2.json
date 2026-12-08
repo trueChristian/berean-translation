@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“precious wood and stones of brokenness, humility, love”\",\"suggested_fix\":\"Replace «sårbarhet» with «sønderbrutthet» to preserve the source’s image of brokenness.\",\"translation_quote\":\"«kostbart treverk og steiner av sårbarhet, ydmykhet og kjærlighet»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "5624da9b6c3a227bec43ac73936206712d4b117797f493a341e65dfa4dfaafc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 854,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4984,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6941
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

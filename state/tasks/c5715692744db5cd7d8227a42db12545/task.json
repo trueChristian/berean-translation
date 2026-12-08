@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5407
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 617,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 495,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4014,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2911,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4631
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraf 10",
-      "severity": "major",
-      "source_quote": "Cole plopped the kitten by the shed and it scampered back to its mama.",
-      "suggested_fix": "Cole meletakkan anak kucing itu di dekat gudang, lalu anak kucing itu berlari kecil kembali kepada induknya.",
-      "translation_quote": "Cole meletakkan anak kucing itu di dekat gudang, lalu ia berlari kecil kembali ke induknya."
+      "location": "Paragraph beginning “Cole held the kitten every day.”",
+      "severity": "minor",
+      "source_quote": "“while he snipped out the burrs that knotted her white fur”",
+      "suggested_fix": "“sambil menggunting keluar biji-biji berduri yang tersangkut di bulu putihnya”",
+      "translation_quote": "“sambil menggunting duri-duri kecil yang kusut di bulu putihnya”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:33+00:00",
   "id": "c5715692744db5cd7d8227a42db12545",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ind",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087084,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9ef47680000448bfdfcf65c4bd9cfbe558492200c3fba8a067b539111e3f8a7e",
   "translation_model_actual": "gpt-6-luna"

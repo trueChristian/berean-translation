@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,61 @@
         },
         "total_tokens": 9382
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 661,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6659,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5556,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7320
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "“实行的方式”第2项，以利的引文",
+      "location": "首段经文引文；第一项第1段的引文",
       "severity": "major",
-      "source_quote": "“because his sons made themselves vile, and he restrained them not”",
-      "suggested_fix": "将引文改为：“因为他的两个儿子使自己败坏，他却没有约束他们”",
-      "translation_quote": "“他的两个儿子作恶自取灭亡，他却没有约束他们”"
+      "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD, to do justice and judgment; that the LORD may bring upon Abraham that which he hath spoken of him.”",
+      "suggested_fix": "将经文引文完整译出，补上“行公义、秉公义断”和“使耶和华将所应许亚伯拉罕的话带给他”的意思；第一项中的节引也应相应补足其所引用的内容。",
+      "translation_quote": "“我知道他，必吩咐他的众子和他的眷属遵守耶和华的道，秉公行义，使耶和华所应许亚伯拉罕的话都成就。”；“我知道他，必吩咐他的众子和他的眷属遵守耶和华的道。”"
+    },
+    {
+      "location": "“这项责任的根源”第一项",
+      "severity": "major",
+      "source_quote": "“He willingly spares a little to send the Gospel to the Jew and the perishing Hindus.”",
+      "suggested_fix": "将“犹太人和走向灭亡的印度教徒”改为“犹太人和濒临灭亡的印度人”，保留原文所指的人群。",
+      "translation_quote": "“他甘愿省下一点钱，把福音传给犹太人和走向灭亡的印度教徒。”"
+    },
+    {
+      "location": "“实行的方式”第二项",
+      "severity": "major",
+      "source_quote": "“Restrain them with cords of love. From wicked books—from wicked companions—from wicked amusements—from untimely hours, restrain them.”",
+      "suggested_fix": "将末句改为明确表达“约束他们，使他们远离邪恶的书籍、邪恶的同伴、邪恶的娱乐和不合时宜的时辰/作息”；不要把“untimely hours”省去或仅改作“作息”。",
+      "translation_quote": "“要用爱的绳索约束他们，使他们远离邪恶的书籍、邪恶的同伴、邪恶的娱乐和不合时宜的作息。”"
+    },
+    {
+      "location": "“履行这责任”第一项",
+      "severity": "major",
+      "source_quote": "“Pour out thy fury upon the heathen that know thee not, and upon the families that call not on thy name:”",
+      "suggested_fix": "把引文恢复为“将你的愤怒倾倒在不认识你的外邦人身上，也倾倒在不求告你名的家族身上”，保留“heathen”与“families”的对象和对应关系。",
+      "translation_quote": "“求你将愤怒倾倒在不认识你的列国中，和不求告你名的各族中。”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:30+00:00",
   "id": "b7df5b81fbed28e193711ae333ef2e42",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "cmn",
@@ -168,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +230,7 @@
     "total_reserved_usd": 0.0887,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5275267221c2d72e03631572812d78d30937568a59c959f201b3c3c77dfaa40f",
   "translation_model_actual": "gpt-6-luna"

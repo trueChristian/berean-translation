@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "IV. Separation, paragraph beginning “From this we should learn…”",
+      "severity": "major",
+      "source_quote": "“By this is meant all Catholic and Protestant works and church services, meetings and church attendance…”",
+      "suggested_fix": "Replace “все католические и протестантские обряды и церковные службы” with “все католические и протестантские дела и церковные службы”, preserving the separate reference to works and church services.",
+      "translation_quote": "“все католические и протестантские обряды и церковные службы, собрания и посещение церкви”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

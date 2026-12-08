@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98918cd7-053b-4c28-81f9-74413f62f599",
+    "response_id": "chatcmpl-Esr7bC4GDBI0VMinXB4CGrvxOYpR0",
+    "usage": {
+      "completion_tokens": 1229,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1058,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10761
+    }
+  },
+  "received_at": "2026-12-08T18:27:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "IV. Separation, paragraph beginning “From this we should learn…”",
+        "severity": "major",
+        "source_quote": "“By this is meant all Catholic and Protestant works and church services, meetings and church attendance…”",
+        "suggested_fix": "Replace “все католические и протестантские обряды и церковные службы” with “все католические и протестантские дела и церковные службы”, preserving the separate reference to works and church services.",
+        "translation_quote": "“все католические и протестантские обряды и церковные службы, собрания и посещение церкви”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

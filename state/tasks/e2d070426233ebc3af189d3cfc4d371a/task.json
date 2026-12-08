@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "b07329b714205f84c88b5fe07debe668177d2177392a24e4a9fda0777b77d0b9",
   "base_metadata_sha256": "a058321720d35c386d98783af41e485b93213b3197ce4667dfa15389037dd001",
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 12377
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 933,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 667,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8568,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7465,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9501
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "第8段，希伯来书 4:13 引文",
+      "location": "正文，“请留意经文如何论及纯洁”段落；腓立比书 1:10 引文",
       "severity": "major",
-      "source_quote": "“all things are naked and opened unto the eyes of him with whom (we will give account to)”",
-      "suggested_fix": "在引文末尾补出向神交账的意思，例如：“万物在那与我们有关系的主眼前，都是赤露敞开的；我们都要向他交账。”",
-      "translation_quote": "“万物在那与我们有关系的主眼前，都是赤露敞开的。”"
+      "source_quote": "“That ye may approve things that are excellent; that ye may be sincere (pure) and without offense till the day of Christ”",
+      "suggested_fix": "将引文改为：“使你们能察验何为美善，作诚实（纯洁）无过的人，直到基督的日子。”",
+      "translation_quote": "“使你们能分辨是非，作诚实无过的人，直到基督的日子”"
+    },
+    {
+      "location": "“要谦卑”段落；雅各书第5章引文",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another that ye may be healed.”",
+      "suggested_fix": "将引文改为：“你们要彼此认罪，使你们可以得医治。”",
+      "translation_quote": "“你们要彼此认罪，互相代求，使你们可以得医治。”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:39+00:00",
   "id": "e2d070426233ebc3af189d3cfc4d371a",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "cmn",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.090141,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6-luna"

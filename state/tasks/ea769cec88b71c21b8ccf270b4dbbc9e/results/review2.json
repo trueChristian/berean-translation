@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2231ec0c-93c9-4f86-947e-f8523ec7cd1b",
+    "response_id": "chatcmpl-Esr7dfBZwaw69s2pqgAzLLwruesnw",
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3647,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5510
+    }
+  },
+  "received_at": "2026-12-08T18:27:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, heading “Biblical Answers meetings in Lebanon, PA”, paragraph listing topics",
+        "severity": "minor",
+        "source_quote": "Mental, Emotional & Marriage Struggles",
+        "suggested_fix": "Replace „התמודדויות נפשיות, רגשיות וזוגיות” with „התמודדויות נפשיות, רגשיות וזוגיות/נישואין” or „קשיים נפשיים, רגשיים ובנישואין” to specify marital struggles.",
+        "translation_quote": "התמודדויות נפשיות, רגשיות וזוגיות"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

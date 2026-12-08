@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Body, section Love Relationship with Christ, message title",
+      "severity": "minor",
+      "source_quote": "“A Purchased Possession,”",
+      "suggested_fix": "Replace “Milki Iliyokombolewa” with “Milki Iliyonunuliwa” to preserve the meaning of “purchased.”",
+      "translation_quote": "“Milki Iliyokombolewa,”"
+    },
+    {
+      "location": "Body, section End Reward, quoted song lyric",
+      "severity": "minor",
+      "source_quote": "“It will be worth it all when we see Jesus.”",
+      "suggested_fix": "Use “Yote yatakuwa na thamani tutakapomwona Yesu.”",
+      "translation_quote": "“Itakuwa na thamani yote tutakapomwona Yesu.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 8819
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 810,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6051,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4948,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6861
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 3",
-      "severity": "major",
-      "source_quote": "“I will that the younger women marry”(1 Timothy 5:14).",
-      "suggested_fix": "«Желаю, чтобы молодые женщины вступали в брак» (1 Тимофею 5:14).",
-      "translation_quote": "«Желаю, чтобы молодые вдовы вступали в брак» (1 Тимофею 5:14)."
-    },
-    {
-      "location": "HTML, paragraph 10",
-      "severity": "major",
-      "source_quote": "“he knows we won’t keep any permanent secret from him.”",
-      "suggested_fix": "«он знает, что мы не будем хранить от него никаких тайн».",
-      "translation_quote": "«он знает, что мы не станем скрывать от него ничего, что должно оставаться открытым»."
+      "location": "HTML, абзац 7",
+      "severity": "minor",
+      "source_quote": "It gives great strength to our shoulders to carry things the way God would have us to build on them throughout our lives.",
+      "suggested_fix": "Он придаёт нашим плечам огромную силу, помогая нести бремя и всю жизнь строить так, как желает Бог.",
+      "translation_quote": "Он придаёт нашим плечам огромную силу, чтобы нести всё так, как Бог желает, чтобы мы строили на этом протяжении всей жизни."
     }
   ],
+  "finished_at": "2026-12-08T18:27:43+00:00",
   "id": "fa9cfe05c954cb51678c6aa21f86162d",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088539,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
   "translation_model_actual": "gpt-6-luna"

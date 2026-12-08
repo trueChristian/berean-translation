@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 15951
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 898,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 860,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10495,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9392,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11393
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Leksjonens fokus, avsnitt 2",
-      "severity": "major",
-      "source_quote": "“emotions are not retained when a person is converted”",
-      "suggested_fix": "Bytt «følelsene ikke blir borte» med «følelsene ikke blir bevart» for å gjengi «are not retained».",
-      "translation_quote": "«følelsene ikke blir borte når en person blir omvendt»"
-    },
-    {
-      "location": "Bruk av leksjonen, avsnittet som begynner «Å se det store bildet er tro»",
-      "severity": "major",
-      "source_quote": "“this holy trio of faith, hope, and joy”",
-      "suggested_fix": "Bytt «denne hellige treenigheten» med «denne hellige trioen»; kilden omtaler tre dyder som en trio, ikke som den teologiske treenigheten.",
-      "translation_quote": "«denne hellige treenigheten av tro, håp og glede»"
-    },
-    {
-      "location": "Sammendrag av leksjonen, avsnitt 3; metadata: subtitle",
-      "severity": "minor",
-      "source_quote": "“Joy yields cheer, an emotion repeatedly called upon when believers face times of hardship or distress”; subtitle: “Hope, Joy, & Cheer”",
-      "suggested_fix": "Bruk et ord for oppmuntring eller godt mot i avsnittet og i undertittelen, slik at «cheer» ikke blir forstått som frimodighet i betydningen mot eller fryktløshet.",
-      "translation_quote": "«Glede gir frimodighet, en følelse som gjentatte ganger blir oppfordret til»; subtitle: «Håp, glede og frimodighet»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:35+00:00",
   "id": "cc45048f10b5351bd9e27752c8f704df",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nob",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.090875,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

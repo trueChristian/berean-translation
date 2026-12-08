@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "PG promises table, item 2, 1 Corinthians 1:26–29",
+      "severity": "minor",
+      "source_quote": "“God hath chosen the weak things of the world to confound the things which are mighty”",
+      "suggested_fix": "Replace “die swakhede van die wêreld” with “die swakke dinge van die wêreld” to retain the source’s reference to weak things rather than abstract weaknesses.",
+      "translation_quote": "“God het die swakhede van die wêreld uitgekies om die sterkes te beskaam”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

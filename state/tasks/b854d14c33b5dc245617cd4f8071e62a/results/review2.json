@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5566e57a-942f-400b-9f94-4242bcbe7308",
+    "response_id": "chatcmpl-Esr7QOtr51RUUoCB9OXdD5lVudcVn",
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9910
+    }
+  },
+  "received_at": "2026-12-08T18:27:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, judul puisi",
+        "severity": "minor",
+        "source_quote": "Three Dollars’ Worth of God",
+        "suggested_fix": "Tiga Dolar Nilai Allah",
+        "translation_quote": "Tiga Dolar’ Nilai Allah"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, item 1, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Paul is teaching the Philippians about contentment",
+      "suggested_fix": "Replace „הסתפקות במועט” with „הסתפקות” to convey contentment without narrowing it to being satisfied with little.",
+      "translation_quote": "פאולוס מלמד את הפיליפים על הסתפקות במועט"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

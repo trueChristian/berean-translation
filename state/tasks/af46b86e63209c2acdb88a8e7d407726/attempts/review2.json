@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Recently our compound in the village…”\",\"severity\":\"major\",\"source_quote\":\"“our compound in the village was taken over by the local army”\",\"suggested_fix\":\"Ganti “markas kami di desa” dengan “kompleks tempat tinggal kami di desa” agar tidak menyiratkan bahwa tempat itu adalah markas atau kantor pusat.\",\"translation_quote\":\"“markas kami di desa diambil alih oleh tentara setempat”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 513,
+    "content_evidence_truncated": false,
+    "content_sha256": "1c8bbb7855285ee968d919527f9adb3d030cdf436f187ff99134930977e724f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6380,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5277,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7192
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

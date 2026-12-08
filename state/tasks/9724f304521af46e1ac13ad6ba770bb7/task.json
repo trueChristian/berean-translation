@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 10083
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 848,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6554,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5451,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7402
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“Through this, to my delight, I was asked to be his wife!”",
-      "suggested_fix": "Replace with: ״דרך כל אלה, לשמחתי, הוא ביקש ממני להיות אשתו!״",
-      "translation_quote": "״דרך כל אלה, לשמחתי, ביקשתי להיות אשתו!״"
-    },
-    {
-      "location": "Paragraph 11, Scripture reference",
+      "location": "Paragraph beginning “Our husband has perfect confidence” — Scripture reference",
       "severity": "major",
       "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
-      "suggested_fix": "Correct the reference to the passages quoted: ״(משלי ל״א:12, 27)״.",
-      "translation_quote": "״...״ (משלי י״ג–ט״ז, כ״ד, כ״ז)."
+      "suggested_fix": "Preserve the reference as printed, without supplying a chapter or changing the verse numbers: ״(משלי 13–16, 24, 27)״.",
+      "translation_quote": "״הִיא תְּגָמְלֵהוּ טוֹב... כֹּל יְמֵי חַיֶּיהָ... צֹפִיָּה הִלְּכוֹת בֵּיתָהּ, וְלֶחֶם עַצְלוּת לֹא תֹאכֵל״ (משלי ל״א:12–16, 24, 27)."
     },
     {
-      "location": "Paragraph 13, Scripture reference",
+      "location": "Paragraph beginning “Being submissive” — Ephesians reference",
       "severity": "major",
-      "source_quote": "“For the husband is the head of the wife ... Therefore as the church is subject unto Christ, so let the wives be to their own husbands in every thing. 33 Nevertheless let every one of you ...” (Ephesians 5:23-23, 33).",
-      "suggested_fix": "Correct the reference to ״(אפסים ה׳:23–24, 33)״, matching the quoted verses.",
-      "translation_quote": "״...״ (אפסים ה׳:23–23, 33)."
-    },
-    {
-      "location": "Paragraph 13, final clause of the Ephesians quotation",
-      "severity": "major",
-      "source_quote": "“and the wife see that she reverence her husband”",
-      "suggested_fix": "Use wording that conveys respect or honor, for example: ״וְהָאִשָּׁה תְּכַבֵּד אֶת בַּעֲלָהּ״.",
-      "translation_quote": "״וְהָאִשָּׁה תִּירָא אֶת בַּעֲלָהּ״"
+      "source_quote": "(Ephesians 5:23-23, 33)",
+      "suggested_fix": "Keep the printed verse range and reference numbers: ״(אפסים ה׳:23–23, 33)״.",
+      "translation_quote": "(אפסים ה׳:23–24, 33)"
     }
   ],
+  "finished_at": "2026-12-08T18:27:25+00:00",
   "id": "9724f304521af46e1ac13ad6ba770bb7",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "heb",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.088549,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "007ec7889e4a89c2aba2e946258bcb52014cc5fb10b970a5d89aca14fa03a839",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,39 +67,39 @@
         },
         "total_tokens": 10500
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 510,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 355,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7168,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 7165
+        },
+        "total_tokens": 7678
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragrafo sotto “La sicurezza in Cristo”",
-      "severity": "major",
-      "source_quote": "“she says things to try to gain security in the people around her”",
-      "suggested_fix": "Sostituisci con: “dice cose nel tentativo di trovare sicurezza nelle persone che ha intorno.”",
-      "translation_quote": "“dice cose nel tentativo di sentirsi più sicura delle persone che ha intorno”"
-    },
-    {
-      "location": "Paragrafo introduttivo, secondo paragrafo",
+      "location": "Paragraph under “Come costruire relazioni appaganti”",
       "severity": "minor",
-      "source_quote": "“to desire for each other to be perfected in our Christian lives”",
-      "suggested_fix": "Per mantenere l’idea di perfezionamento nella vita cristiana, sostituisci “maturi nella vita cristiana” con “si perfezioni nella vita cristiana”.",
-      "translation_quote": "“desiderare che ciascuna di noi maturi nella vita cristiana”"
-    },
-    {
-      "location": "Paragrafo sotto “Come costruire relazioni appaganti”",
-      "severity": "minor",
-      "source_quote": "“the more selfless we are”",
-      "suggested_fix": "Correggi “più siamo altruista” in “più siamo altruiste”.",
-      "translation_quote": "“più siamo altruista”"
-    },
-    {
-      "location": "Paragrafo sotto “Non possiamo dare ciò che non abbiamo”",
-      "severity": "minor",
-      "source_quote": "“we can be truly selfless”",
-      "suggested_fix": "Correggi “possiamo essere davvero altruista” in “possiamo essere davvero altruiste”.",
-      "translation_quote": "“possiamo essere davvero altruista”"
+      "source_quote": "“the more selfless we are, the more loved and trusted we will become”",
+      "suggested_fix": "Replace “più diventeremo amate e degne di fiducia” with “più saremo amate e meriteremo fiducia” or “più saremo amate e godremo della fiducia altrui” to convey that others will trust us.",
+      "translation_quote": "“più siamo altruiste, più diventeremo amate e degne di fiducia”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:39+00:00",
   "id": "e32e5f33183f0541c6d434da0893ded1",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ita",
@@ -189,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +208,7 @@
     "total_reserved_usd": 0.08917,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3186106331d59a5f0271e8677490e153e1fe6ddc7290a148ed846dc4eaa5e16c",
   "translation_model_actual": "gpt-6-luna"

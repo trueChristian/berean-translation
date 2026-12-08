@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 6214
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 510,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4460,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3357,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4970
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Sponsorship section, paragraphs 1–2",
-      "severity": "major",
-      "source_quote": "“for those who would not otherwise be able to get them”; “persons who might not be able to otherwise get them”",
-      "suggested_fix": "Replace both affordability claims with wording that preserves the source’s broader meaning, for example: “für Menschen, die die Zeitschrift sonst nicht erhalten könnten” and “an Menschen geschickt werden, die sie sonst vielleicht nicht erhalten könnten.”",
-      "translation_quote": "“für Menschen, die sie sich sonst nicht leisten könnten”; “die sie sich sonst vielleicht nicht leisten könnten”"
-    },
-    {
-      "location": "Paragraph describing the refugee camp",
-      "severity": "minor",
-      "source_quote": "“Men, women, and children were violated.”",
-      "suggested_fix": "Use “Männer, Frauen und Kinder wurden Opfer von Übergriffen” to preserve the source’s broad wording without narrowing it to mistreatment.",
-      "translation_quote": "“Männer, Frauen und Kinder wurden misshandelt.”"
-    },
-    {
-      "location": "Paragraph describing the refugee camp",
-      "severity": "minor",
-      "source_quote": "“Utter hopelessness. Eternal despair.”",
-      "suggested_fix": "Correct the adjective ending: “Völlige Hoffnungslosigkeit. Ewige Verzweiflung.”",
-      "translation_quote": "“Völliger Hoffnungslosigkeit. Ewiger Verzweiflung.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:39+00:00",
   "id": "e3e42bbd5589309a515a23a1316f2742",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "deu",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.087715,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "67ee2ea83458a2f43cbd709eb87191e3f7099f0193d3874c88bb89a4e44be371",
   "translation_model_actual": "gpt-6-luna"

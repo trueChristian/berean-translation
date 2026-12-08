@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d017f7e1-527a-44a8-ac27-636083766445",
+    "response_id": "chatcmpl-EsraLPxP3uzOkRHisR15uJqJ40QVP",
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 355,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7165
+      },
+      "total_tokens": 7678
+    }
+  },
+  "received_at": "2026-12-08T18:27:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Come costruire relazioni appaganti”",
+        "severity": "minor",
+        "source_quote": "“the more selfless we are, the more loved and trusted we will become”",
+        "suggested_fix": "Replace “più diventeremo amate e degne di fiducia” with “più saremo amate e meriteremo fiducia” or “più saremo amate e godremo della fiducia altrui” to convey that others will trust us.",
+        "translation_quote": "“più siamo altruiste, più diventeremo amate e degne di fiducia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

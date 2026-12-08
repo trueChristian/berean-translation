@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "369e9d93-e486-4e30-8fe4-7110a071695e",
+    "response_id": "chatcmpl-Esr7dh1I2wcl8mQyb0kREgEmyS3qo",
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11987
+    }
+  },
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section VII, paragraph beginning «Άλλοι πάλι λένε»",
+        "severity": "major",
+        "source_quote": "«as Christ was promised to Abraham, whom we a long time afterwards received.»",
+        "suggested_fix": "Replace «όπως ο Χριστός υποσχέθηκε στον Αβραάμ, τον οποίο εμείς δεχτήκαμε πολύ αργότερα» with «όπως ο Χριστός, που είχε υποσχεθεί στον Αβραάμ και τον οποίο δεχτήκαμε πολύ αργότερα».",
+        "translation_quote": "«όπως ο Χριστός υποσχέθηκε στον Αβραάμ, τον οποίο εμείς δεχτήκαμε πολύ αργότερα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

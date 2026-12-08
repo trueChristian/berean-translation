@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 8968
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 507,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 475,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6240,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5137,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6747
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz über Tims erneute Reise ins Dorf",
-      "severity": "major",
-      "source_quote": "“heap on coals of fire” by giving the angry army officer a solar panel and a transformer",
-      "suggested_fix": "Ersetze die Stelle durch: „um dem wütenden Armeeoffizier ‚feurige Kohlen aufs Haupt zu sammeln‘, indem er ihm zusätzlich zu den anderen geforderten Dingen ein Solarpanel und einen Transformator gab.“",
-      "translation_quote": "um „feurige Kohlen auf“ den wütenden Armeeoffizier zu „sammeln“: Er wollte ihm zusätzlich zu den anderen geforderten Dingen ein Solarpanel und einen Transformator geben."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T18:27:25+00:00",
   "id": "97521d691808138c37c899b67b6eb299",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088745,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "acbad956acbc0ba297dd9987580b31ba6d564249f37c4797bf87680f76b1dffc",
   "translation_model_actual": "gpt-6-luna"

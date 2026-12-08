@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, third stanza",
+      "severity": "major",
+      "source_quote": "A human judges fellow-men— / Our God, His saints, / Although He waits / Upon His timing—how and when.",
+      "suggested_fix": "Byt ut ”vår Gud dömer sina heliga” mot ”vår Gud skipar rätt åt sina heliga”. I sammanhanget med Lukas 18:7 handlar det om att Gud griper in för sina utvalda, inte dömer dem.",
+      "translation_quote": "En människa dömer sina medmänniskor – / vår Gud dömer sina heliga, / fastän han väntar"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 7000
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 699,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 605,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4842,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3739,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5541
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "तीसरा उद्धरण, मनोदैहिक दवाओं वाला वाक्य",
-      "severity": "major",
-      "source_quote": "“psychotropic drug usage and its affect upon the mind and brain”",
-      "suggested_fix": "“मनोप्रभावी दवाओं के उपयोग और मन तथा मस्तिष्क पर उनके प्रभाव”",
-      "translation_quote": "“मन और मस्तिष्क पर मनोदैहिक दवाओं के प्रभाव”"
-    },
-    {
-      "location": "‘द हार्टबीट ऑफ़ द रेमनेंट के प्रायोजन’ अनुभाग, पहला अनुच्छेद",
+      "location": "अनाम उपस्थित लोगों वाला अनुच्छेद",
       "severity": "minor",
-      "source_quote": "“and even onto an Indian reservation”",
-      "suggested_fix": "“और यहाँ तक कि अमेरिकी मूलनिवासियों के एक आरक्षण-क्षेत्र में भी”",
-      "translation_quote": "“और यहाँ तक कि एक इंडियन रिज़र्वेशन तक”"
+      "source_quote": "“put them to practice in their home community”",
+      "suggested_fix": "“अपने स्थानीय समुदाय में”",
+      "translation_quote": "“अपने घर-समुदाय में अपनाने”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:28+00:00",
   "id": "a806c45c63024e528736317604085dfe",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "hin",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08772,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "67ee2ea83458a2f43cbd709eb87191e3f7099f0193d3874c88bb89a4e44be371",
   "translation_model_actual": "gpt-6-luna"

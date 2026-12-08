@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab37141a-7a07-4cb9-8eb9-fccf116443f9",
+    "response_id": "chatcmpl-Esr7pAhklaHhQI76DfyiOhy7yB97m",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13233,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12130,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14086
+    }
+  },
+  "received_at": "2026-12-08T18:27:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Still another sobering example…”; quotation of Isaiah 47:3",
+        "severity": "major",
+        "source_quote": "“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.”",
+        "suggested_fix": "Replace «non risparmierò nessuno» with a rendering that preserves the source’s wording and meaning, such as «non ti verrò incontro come un uomo» or «non userò riguardi da uomo».",
+        "translation_quote": "«La tua nudità sarà scoperta, sì, si vedrà la tua vergogna; io farò vendetta e non risparmierò nessuno»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

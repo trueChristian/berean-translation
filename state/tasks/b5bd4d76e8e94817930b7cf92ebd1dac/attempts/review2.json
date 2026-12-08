@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo 26, citação de Romanos 12:19\",\"severity\":\"major\",\"source_quote\":\"“give place unto wrath: for it is written, Vengeance is mine, I will repay saith the Lord”\",\"suggested_fix\":\"«Amados, não vos vingueis a vós mesmos, mas dai lugar à ira; porque está escrito: Minha é a vingança, eu retribuirei, diz o Senhor»\",\"translation_quote\":\"“Amados, não vos vingueis a vós mesmos, mas dai lugar à ira, porque está escrito: Minha é a vingança; eu recompensarei, diz o Senhor”\"},{\"location\":\"Parágrafo 26, explicação atribuída a Deus\",\"severity\":\"major\",\"source_quote\":\"“Your repayment isn’t enough. My vengeance is what they deserve; I will repay.”\",\"suggested_fix\":\"«A sua retribuição não basta. Eles merecem a minha vingança; eu retribuirei.»\",\"translation_quote\":\"“A sua recompensa não é suficiente. Eles merecem a minha vingança; eu os recompensarei.”\"},{\"location\":\"Lista de definições, terceiro item\",\"severity\":\"minor\",\"source_quote\":\"“To bear in mind with intent to reward or punish 3 John 10. Jer 31”\",\"suggested_fix\":\"“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31.”\",\"translation_quote\":\"“Ter em mente com a intenção de recompensar ou punir. 3 João 10. Jr 31”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1339,
+    "content_evidence_truncated": false,
+    "content_sha256": "c18875adbd6b7efe4be8d3624774c93b816028b949be710f71734aba5d22314e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 356,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7601,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9060
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

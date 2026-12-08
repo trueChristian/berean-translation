@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81e79fbf-5658-4421-9669-f9bca3106171",
+    "response_id": "chatcmpl-Esr7QKH1po0tWup2DXE1YlSid2hgf",
+    "usage": {
+      "completion_tokens": 188,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5138
+    }
+  },
+  "received_at": "2026-12-08T18:27:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, абзац о Билли Санди, цитата",
+        "severity": "major",
+        "source_quote": "“The man who breaks all the rules but at last dies fighting in the trenches is better than you God-forsaken mutts who won’t enlist.”",
+        "suggested_fix": "«Человек, нарушающий все правила, но в конце концов умирающий в бою в окопах, лучше вас, богом забытых мерзавцев, которые не хотят вступать в армию».",
+        "translation_quote": "«Человек, который нарушает все правила, но в конце концов погибает, сражаясь в окопах, лучше вас, богом забытых ублюдков, которые не хотят записываться в армию»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

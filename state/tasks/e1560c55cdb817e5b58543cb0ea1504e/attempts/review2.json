@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “I must pray in secret, for if I sin by neglecting my closet”\",\"severity\":\"major\",\"source_quote\":\"“left of God to dark, if not to damning sin—perhaps to endless ruin”\",\"suggested_fix\":\"Sostituire «a peccati tenebrosi, se non addirittura dannosi per la tua anima» con «a peccati tenebrosi, se non addirittura degni di dannazione — forse alla rovina eterna»\",\"translation_quote\":\"“lasciato da Dio a peccati tenebrosi, se non addirittura dannosi per la tua anima — forse destinato alla rovina eterna”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 626,
+    "content_evidence_truncated": false,
+    "content_sha256": "84fecefaf28adf866cffd7df900b8c27a27635a762de34ee37d39919e4e05d01",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 566,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5481,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4378,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6047
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

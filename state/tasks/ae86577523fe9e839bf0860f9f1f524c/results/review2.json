@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ea499a83-4754-4a03-89f8-baecf99f5a74",
+    "response_id": "chatcmpl-Esr7jNO71ryolnwse9nWRragAXb6H",
+    "usage": {
+      "completion_tokens": 416,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8383
+    }
+  },
+  "received_at": "2026-12-08T18:27:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “By this time Zwingli…”",
+        "severity": "major",
+        "source_quote": "“the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen”",
+        "suggested_fix": "Replace “غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے” with “غیر نجات یافتہ شخص، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”؛ “غیر نیاجنما” is not an idiomatic rendering of “unregenerate.”",
+        "translation_quote": "“غیر نیاجنما روح، جسے اس کی مرضی کے خلاف کلیسیا کا حصہ بننے پر مجبور کیا جائے، غیر مسیحی کی طرح ہی ملعون ہے”"
+      },
+      {
+        "location": "Paragraph beginning “It was this loving pastor’s concern…”",
+        "severity": "major",
+        "source_quote": "“his flock”",
+        "suggested_fix": "Replace “اپنے گلے کے لوگوں” with “اپنی جماعت” or “اپنے ریوڑ” to convey the pastor’s congregation; the current wording means people around his neck.",
+        "translation_quote": "“اپنے گلے کے لوگوں کے لیے اس شفیق پادری کی فکر”"
+      },
+      {
+        "location": "Paragraph beginning “As the sentence was read…”",
+        "severity": "major",
+        "source_quote": "“They understood that this was not an end, but a beginning!”",
+        "suggested_fix": "Replace “وہ سمجھ گئے تھے” with “وہ دونوں سمجھتے تھے” or “میاں بیوی سمجھتے تھے” to retain the source’s reference to Sattler and his wife.",
+        "translation_quote": "“وہ سمجھ گئے تھے کہ یہ اختتام نہیں، بلکہ ایک آغاز ہے!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad28a501-45c3-4e27-98ec-5e3df7b2164b",
+    "response_id": "chatcmpl-Esre4xQT0ngu7RfgzGP6NeU35XVdI",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6861
+    }
+  },
+  "received_at": "2026-12-08T18:27:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, абзац 7",
+        "severity": "minor",
+        "source_quote": "It gives great strength to our shoulders to carry things the way God would have us to build on them throughout our lives.",
+        "suggested_fix": "Он придаёт нашим плечам огромную силу, помогая нести бремя и всю жизнь строить так, как желает Бог.",
+        "translation_quote": "Он придаёт нашим плечам огромную силу, чтобы нести всё так, как Бог желает, чтобы мы строили на этом протяжении всей жизни."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:27:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, ‘격려와 꾸짖음 사이에서 균형을 찾으십시오’ 단락\",\"severity\":\"major\",\"source_quote\":\"“Faithful are the wounds of a friend” (Proverbs 27:6).\",\"suggested_fix\":\"“친구가 주는 상처는 신실합니다” (잠언 27:6).\",\"translation_quote\":\"“친구의 상처는 신실하다” (잠언 27:6).\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 413,
+    "content_evidence_truncated": false,
+    "content_sha256": "868378ac58717be1b583b794f9f618659ffdf7110c3053f7948a8126aca27c9b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 447,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 314,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6386,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7936
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

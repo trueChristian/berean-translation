@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13fdbe0b-9d37-4499-bccb-b1bf36520f43",
+    "response_id": "chatcmpl-Esr7qPFxXdtSWf0n2GToXYdG0P7oj",
+    "usage": {
+      "completion_tokens": 1298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1054,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9781
+    }
+  },
+  "received_at": "2026-12-08T18:27:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Josef tog dem båda” (Genesis 48:14–15 quotation)",
+        "severity": "minor",
+        "source_quote": "“the God which fed me all my life long unto this day”",
+        "suggested_fix": "Replace “den Gud som har varit min herde hela mitt liv ända till denna dag” with “den Gud som har försörjt mig hela mitt liv ända till denna dag” to preserve the source’s wording and meaning.",
+        "translation_quote": "“den Gud som har varit min herde hela mitt liv ända till denna dag”"
+      },
+      {
+        "location": "Paragraph beginning “Ängeln som har räddat mig”",
+        "severity": "minor",
+        "source_quote": "“he had been given the avid promises”",
+        "suggested_fix": "Replace “de ivriga löftena” with “de storslagna löftena” or “de rikliga löftena”.",
+        "translation_quote": "“de ivriga löftena”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

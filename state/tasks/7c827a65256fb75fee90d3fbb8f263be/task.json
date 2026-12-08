@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6919
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 796,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 633,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4895,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3792,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5691
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning « Il y aurait beaucoup plus à dire… »",
-      "severity": "major",
-      "source_quote": "« nous considérons l’évangélisme (… ) comme le plus grand obstacle à Dieu’s remnant in these days of ours »",
-      "suggested_fix": "Remplacer « le principal obstacle à l’œuvre de Dieu parmi son reste en ces temps » par « le plus grand obstacle pour le reste de Dieu en ces temps » afin de préserver la cible de l’obstacle, le reste de Dieu lui-même.",
-      "translation_quote": "« nous considérons l’évangélisme (un évangile sans le royaume) comme le principal obstacle à l’œuvre de Dieu parmi son reste en ces temps »"
+      "location": "Paragraphe commençant par « Il y aurait beaucoup plus à dire »",
+      "severity": "minor",
+      "source_quote": "“we see Evangelicalism (kingdomless gospel) as the biggest hindrance to God’s remnant in these days of ours.”",
+      "suggested_fix": "Remplacer « le reste de Dieu » par « le reste fidèle de Dieu » pour rendre plus clairement l’idée biblique de remnant.",
+      "translation_quote": "« nous considérons l’évangélisme (un évangile sans le royaume) comme le plus grand obstacle pour le reste de Dieu en ces temps »"
     }
   ],
+  "finished_at": "2026-12-08T18:27:20+00:00",
   "id": "7c827a65256fb75fee90d3fbb8f263be",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "fra",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

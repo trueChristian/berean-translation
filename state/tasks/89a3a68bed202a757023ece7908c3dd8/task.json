@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "dd33cf59134246aab4301c233a9f92f9",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 18808
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 660,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12505,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11402,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13165
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "PG: Promises of God, item 6 (Romans 8:1)",
-      "severity": "major",
-      "source_quote": "“There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.”",
-      "suggested_fix": "”پس اب جو مسیح یسوع میں ہیں اور جسم کے مطابق نہیں بلکہ روح کے مطابق چلتے ہیں، اُن پر سزا کا حکم نہیں۔“",
-      "translation_quote": "”پس اب جو مسیح یسوع میں ہیں اُن پر سزا کا حکم نہیں۔“"
-    },
-    {
-      "location": "PG: Promises of God, item 9 (1 Corinthians 10:13)",
-      "severity": "major",
-      "source_quote": "“There hath no temptation taken you but such as is common to man: but God is faithful, who will not suffer you to be tempted above that ye are able;”",
-      "suggested_fix": "”تم پر کوئی ایسی آزمائش نہیں آئی جو انسانوں پر عام طور پر نہیں آتی؛ لیکن خدا سچا ہے، وہ تمہیں تمہاری طاقت سے بڑھ کر آزمائش میں نہیں پڑنے دے گا؛“",
-      "translation_quote": "”تم کسی ایسی آزمائش میں نہیں پڑے جو انسان کی برداشت سے باہر ہو اور خدا سچا ہے۔ وہ تم کو تمہاری طاقت سے زیادہ آزمائش میں نہ پڑنے دے گا“"
+      "location": "Captions and heading: faithful/doubtful servant KSP equations",
+      "severity": "minor",
+      "source_quote": "“Faithful Servant’s KSP Equation”; “Doubtful Servant’s KSP Equation”",
+      "suggested_fix": "Change “کا KSP مساوات” to “کی KSP مساوات” in both captions and the corresponding heading, to agree grammatically with feminine “مساوات”.",
+      "translation_quote": "“وفادار خادم کا KSP مساوات”; “شک میں مبتلا خادم کا KSP مساوات”"
     }
   ],
+  "finished_at": "2026-12-08T18:27:23+00:00",
   "id": "89a3a68bed202a757023ece7908c3dd8",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "urd",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.091175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

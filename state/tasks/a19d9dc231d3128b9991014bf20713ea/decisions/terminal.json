@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Felles tema, første avsnitt",
+      "severity": "major",
+      "source_quote": "“Any religious practice that you are involved in that is not directly focused on the person of Jesus is nothing more than mutilation.”",
+      "suggested_fix": "«Enhver religiøs praksis du deltar i, som ikke er direkte rettet mot Jesu person, er ikke annet enn lemlestelse.»",
+      "translation_quote": "«Enhver religiøs praksis du deltar i, som ikke er direkte rettet mot Jesu person, er ikke annet enn lemlestelse.»"
+    },
+    {
+      "location": "Jesu ydmykhet, avsnittet etter sitatet fra Filipperne 2",
+      "severity": "major",
+      "source_quote": "He went from the throne of heaven and equality with His Father to a cruel death as a criminal",
+      "suggested_fix": "Erstatt «fra himmelens trone og likestillingen med sin Far» med «fra himmelens trone og sin likestilling med sin Far».",
+      "translation_quote": "Han gikk fra himmelens trone og likestillingen med sin Far til en grusom død som en forbryter"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
