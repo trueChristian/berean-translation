@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "html, andra stycket, citatet ur Filipperbrevet 4:11–13",
+      "severity": "major",
+      "source_quote": "I can do all things through Christ which strengtheneth me.",
+      "suggested_fix": "Ändra meningen till: ”Allt förmår jag genom Kristus som ger mig kraft.”",
+      "translation_quote": "Allt förmår jag i honom som ger mig kraft."
+    },
+    {
+      "location": "html, fjärde stycket, trafikstockningens längd",
+      "severity": "major",
+      "source_quote": "stop-and-go traffic for a mile or more",
+      "suggested_fix": "Ersätt ”i en kilometer eller mer” med ”i omkring 1,6 kilometer eller mer”.",
+      "translation_quote": "ryckig trafik i en kilometer eller mer"
+    },
+    {
+      "location": "html, sjätte stycket, beskrivningen av kyrkorna i kolonialtidens Amerika",
+      "severity": "minor",
+      "source_quote": "the struggle of the “peace” churches in colonial America",
+      "suggested_fix": "Ersätt ”de ’fredliga’ kyrkornas kamp” med ”fredskyrkornas kamp” för att återge beteckningen på kyrkor med fredsteologisk inriktning.",
+      "translation_quote": "de ”fredliga” kyrkornas kamp i det koloniala Amerika"
+    },
+    {
+      "location": "html, stycket som börjar ”I vår värld i dag”, sista meningen",
+      "severity": "minor",
+      "source_quote": "make “knee-jerk” reactionary decisions",
+      "suggested_fix": "Ersätt ”fatta impulsiva, reaktionära beslut” med ”fatta impulsiva, reflexmässiga beslut”. ”Reaktionära” antyder här en politisk inriktning som sammanhanget inte anger.",
+      "translation_quote": "fatta impulsiva, reaktionära beslut"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

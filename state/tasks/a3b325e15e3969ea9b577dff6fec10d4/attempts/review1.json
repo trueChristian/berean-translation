@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T15:34:58+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, andra stycket, citatet ur Filipperbrevet 4:11–13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I can do all things through Christ which strengtheneth me.\",\n      \"suggested_fix\": \"Ändra meningen till: ”Allt förmår jag genom Kristus som ger mig kraft.”\",\n      \"translation_quote\": \"Allt förmår jag i honom som ger mig kraft.\"\n    },\n    {\n      \"location\": \"html, fjärde stycket, trafikstockningens längd\",\n      \"severity\": \"major\",\n      \"source_quote\": \"stop-and-go traffic for a mile or more\",\n      \"suggested_fix\": \"Ersätt ”i en kilometer eller mer” med ”i omkring 1,6 kilometer eller mer”.\",\n      \"translation_quote\": \"ryckig trafik i en kilometer eller mer\"\n    },\n    {\n      \"location\": \"html, sjätte stycket, beskrivningen av kyrkorna i kolonialtidens Amerika\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the struggle of the “peace” churches in colonial America\",\n      \"suggested_fix\": \"Ersätt ”de ’fredliga’ kyrkornas kamp” med ”fredskyrkornas kamp” för att återge beteckningen på kyrkor med fredsteologisk inriktning.\",\n      \"translation_quote\": \"de ”fredliga” kyrkornas kamp i det koloniala Amerika\"\n    },\n    {\n      \"location\": \"html, stycket som börjar ”I vår värld i dag”, sista meningen\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"make “knee-jerk” reactionary decisions\",\n      \"suggested_fix\": \"Ersätt ”fatta impulsiva, reaktionära beslut” med ”fatta impulsiva, reflexmässiga beslut”. ”Reaktionära” antyder här en politisk inriktning som sammanhanget inte anger.\",\n      \"translation_quote\": \"fatta impulsiva, reaktionära beslut\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1774,
+    "content_evidence_truncated": false,
+    "content_sha256": "795bf05c2a74d6ce48bd25aa407b1072363c7618be4137ad4e5a28b28512b573",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 131,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5984,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6610
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
