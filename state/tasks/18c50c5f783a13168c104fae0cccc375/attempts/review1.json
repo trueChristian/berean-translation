@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T21:00:59+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, paragraphe sur l’évasion de Soleure\",\n      \"severity\": \"major\",\n      \"source_quote\": \"a file was secretly slipped into their cell in Solothurn\",\n      \"suggested_fix\": \"Remplacer « un limaçon » par « une lime ».\",\n      \"translation_quote\": \"un limaçon fut secrètement glissé dans leur cellule à Soleure\"\n    },\n    {\n      \"location\": \"html, dernière intervention de Hans lors du débat\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Oh, dear sirs, let us remain by what we believe.\",\n      \"suggested_fix\": \"Remplacer la citation par « Oh, chers seigneurs, laissez-nous rester fidèles à ce que nous croyons. »\",\n      \"translation_quote\": \"Oh, chers seigneurs, laissons-nous rester dans ce que nous croyons.\"\n    },\n    {\n      \"location\": \"html, premier paragraphe, citation de 2 Timothée 3:7\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"ever learning, and never able to come to the knowledge of the truth\",\n      \"suggested_fix\": \"Remplacer par « toujours en train d’apprendre, sans jamais pouvoir parvenir à la connaissance de la vérité ».\",\n      \"translation_quote\": \"toujours en train d’apprendre, et qui n’arrive jamais à la connaissance de la vérité\"\n    },\n    {\n      \"location\": \"html, paragraphe sur l’expansion du mouvement\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"It spread and grew throughout Moravia\",\n      \"suggested_fix\": \"Remplacer « Il se répandit et croîtra » par « Il se répandit et se développa ».\",\n      \"translation_quote\": \"Il se répandit et croîtra en Moravie\"\n    },\n    {\n      \"location\": \"html, paragraphe sur l’enquête antérieure\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the Taufer held a general fund\",\n      \"suggested_fix\": \"Remplacer « les Taufer tenait » par « les Taufer tenaient ».\",\n      \"translation_quote\": \"les Taufer tenait un fonds général\"\n    },\n    {\n      \"location\": \"html, description des conditions de vie aux galères\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"starvation, exposure, beatings, and exhaustion\",\n      \"suggested_fix\": \"Remplacer « de famine, d’expositions, de coups et d’épuisement » par « de famine, d’exposition aux intempéries, de coups et d’épuisement ».\",\n      \"translation_quote\": \"de famine, d’expositions, de coups et d’épuisement\"\n    },\n    {\n      \"location\": \"html, réaction de Hans à l’annonce de sa condamnation\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"thought it only another ploy\",\n      \"suggested_fix\": \"Remplacer « qu’il ne s’agissait encore qu’un stratagème » par « qu’il ne s’agissait encore que d’un stratagème ».\",\n      \"translation_quote\": \"pensa qu’il ne s’agissait encore qu’un stratagème\"\n    },\n    {\n      \"location\": \"html, dernière déclaration de Hans\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I do not know what more I should say than that I wish\",\n      \"suggested_fix\": \"Remplacer « Je ne sais pas quoi dire de plus que que je souhaite » par « Je ne sais que dire de plus, sinon que je souhaite ».\",\n      \"translation_quote\": \"Je ne sais pas quoi dire de plus que que je souhaite\"\n    },\n    {\n      \"location\": \"html, description de l’exécution\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"The sword flashed downward\",\n      \"suggested_fix\": \"Remplacer « L’épée scintilla » par « L’épée s’abattit dans un éclair ».\",\n      \"translation_quote\": \"L’épée scintilla\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 3601,
+    "content_evidence_truncated": false,
+    "content_sha256": "78a062d8dda0a0977c3c6a32fa81dcc8eac56d16cfb39283cfed22e136c53198",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 973,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9291,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10267
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

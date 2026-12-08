@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "09fceafd-cb37-4161-a7ce-9fc71bed1d7d",
+    "response_id": "chatcmpl-EswZMAHZXT888fI10c5IPvn85GOYc",
+    "usage": {
+      "completion_tokens": 973,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 54,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9291,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10267
+    }
+  },
+  "received_at": "2026-12-08T21:00:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, paragraphe sur l’évasion de Soleure",
+        "severity": "major",
+        "source_quote": "a file was secretly slipped into their cell in Solothurn",
+        "suggested_fix": "Remplacer « un limaçon » par « une lime ».",
+        "translation_quote": "un limaçon fut secrètement glissé dans leur cellule à Soleure"
+      },
+      {
+        "location": "html, dernière intervention de Hans lors du débat",
+        "severity": "major",
+        "source_quote": "Oh, dear sirs, let us remain by what we believe.",
+        "suggested_fix": "Remplacer la citation par « Oh, chers seigneurs, laissez-nous rester fidèles à ce que nous croyons. »",
+        "translation_quote": "Oh, chers seigneurs, laissons-nous rester dans ce que nous croyons."
+      },
+      {
+        "location": "html, premier paragraphe, citation de 2 Timothée 3:7",
+        "severity": "minor",
+        "source_quote": "ever learning, and never able to come to the knowledge of the truth",
+        "suggested_fix": "Remplacer par « toujours en train d’apprendre, sans jamais pouvoir parvenir à la connaissance de la vérité ».",
+        "translation_quote": "toujours en train d’apprendre, et qui n’arrive jamais à la connaissance de la vérité"
+      },
+      {
+        "location": "html, paragraphe sur l’expansion du mouvement",
+        "severity": "minor",
+        "source_quote": "It spread and grew throughout Moravia",
+        "suggested_fix": "Remplacer « Il se répandit et croîtra » par « Il se répandit et se développa ».",
+        "translation_quote": "Il se répandit et croîtra en Moravie"
+      },
+      {
+        "location": "html, paragraphe sur l’enquête antérieure",
+        "severity": "minor",
+        "source_quote": "the Taufer held a general fund",
+        "suggested_fix": "Remplacer « les Taufer tenait » par « les Taufer tenaient ».",
+        "translation_quote": "les Taufer tenait un fonds général"
+      },
+      {
+        "location": "html, description des conditions de vie aux galères",
+        "severity": "minor",
+        "source_quote": "starvation, exposure, beatings, and exhaustion",
+        "suggested_fix": "Remplacer « de famine, d’expositions, de coups et d’épuisement » par « de famine, d’exposition aux intempéries, de coups et d’épuisement ».",
+        "translation_quote": "de famine, d’expositions, de coups et d’épuisement"
+      },
+      {
+        "location": "html, réaction de Hans à l’annonce de sa condamnation",
+        "severity": "minor",
+        "source_quote": "thought it only another ploy",
+        "suggested_fix": "Remplacer « qu’il ne s’agissait encore qu’un stratagème » par « qu’il ne s’agissait encore que d’un stratagème ».",
+        "translation_quote": "pensa qu’il ne s’agissait encore qu’un stratagème"
+      },
+      {
+        "location": "html, dernière déclaration de Hans",
+        "severity": "minor",
+        "source_quote": "I do not know what more I should say than that I wish",
+        "suggested_fix": "Remplacer « Je ne sais pas quoi dire de plus que que je souhaite » par « Je ne sais que dire de plus, sinon que je souhaite ».",
+        "translation_quote": "Je ne sais pas quoi dire de plus que que je souhaite"
+      },
+      {
+        "location": "html, description de l’exécution",
+        "severity": "minor",
+        "source_quote": "The sword flashed downward",
+        "suggested_fix": "Remplacer « L’épée scintilla » par « L’épée s’abattit dans un éclair ».",
+        "translation_quote": "L’épée scintilla"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}
