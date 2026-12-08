@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a6951d5f4dd6468e91c99acdb4e1447e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -48,9 +47,30 @@
         },
         "total_tokens": 16617
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 10490,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15655,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15652,
+          "cached_tokens": 0
+        },
+        "total_tokens": 26145
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[183]: source /article[1]/aside[1] ('start', 'aside', ()); translation /article[1]/figure[5] ('start', 'figure', ())",
+  "failure_kind": "invalid_result",
   "findings": [
     {
       "location": "الاندفاع إلى الملكوت، لوقا 16:16",
@@ -67,6 +87,7 @@
       "translation_quote": "«وأنتم إذ رأيتم لم تندموا أخيرًا لتؤمنوا به»."
     }
   ],
+  "finished_at": "2026-12-08T14:19:32+00:00",
   "id": "c091123597d1125abb23ddf1d5e39426",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ara",
@@ -175,7 +196,7 @@
     "total_reserved_usd": 0.131117,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
   "translation_model_actual": "gpt-6-luna"

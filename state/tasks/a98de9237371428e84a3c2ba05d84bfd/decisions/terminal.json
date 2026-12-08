@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning „Es gehört zur haitianischen Kultur …“",
+      "severity": "major",
+      "source_quote": "“Praying for the praise of men is a stench to God”",
+      "suggested_fix": "<p>Es gehört zur haitianischen Kultur, in der Kirche lange, laute, wiederholende Gebete zu sprechen. Manche sind kraftvoll, aber leider habe ich festgestellt, dass sich das gewöhnlich nicht ins stille Kämmerlein überträgt. <em>Für Gott ist es ein Gestank, wenn man um des Lobes der Menschen willen betet</em>, während das Beten im Verborgenen den Himmel öffnet.</p>",
+      "translation_quote": "„Um des Lobes der Menschen willen zu beten, ist Gott ein Gestank“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[42]: source /article[1]/p[16] ('end', 'p'); translation /article[1]/p[16]/em[1] ('start', 'em', ())",
+  "stage": "terminal"
+}

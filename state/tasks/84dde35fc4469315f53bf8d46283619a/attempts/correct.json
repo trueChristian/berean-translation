@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T14:19:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"9b698649-bc80-4909-bdb5-ac16d0c029c9\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/9b698649-bc80-4909-bdb5-ac16d0c029c9-1.jpg\\\" alt=\\\"Falmede hender foldet i bønn på en pergamentlignende bakgrunn med utsmykkede hjørner\\\">\\n  </figure>\\n\\n  <p class=\\\"epigraph\\\"><em>Hold ut i bønnen, våk i den med takk ... – Kolosserne 4:2</em></p>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Dommeren som enken bønnfalt<br>\\n    ville ha oversett henne,<br>\\n    men hun tryglet<br>\\n    ham om å skaffe henne rett. Så sa han<br>\\n    at han ville høre henne<br>\\n    og dekke hennes behov.<br>\\n    Han fryktet ikke Gud,<br>\\n    men han var klok,<br>\\n    uten respekt<br>\\n    for mennesker. Han var lei av hennes stadige mas<br>\\n    og engstelige rop;<br>\\n    hennes tårevåte øyne.</p>\\n\\n    <p>Vi kristne bør rope i bønn<br>\\n    høyt til Gud,<br>\\n    med bare føtter<br>\\n    på hellig grunn, der bekymringer legges bort:<br>\\n    «La din vilje skje» –<br>\\n    vår egen forsaker vi;<br>\\n    vi bør be uten opphør,<br>\\n    med takk eller bønn om hjelp,<br>\\n    på knærne;<br>\\n    gjennom alt vårt arbeid hver dag;<br>\\n    hjemme og borte –<br>\\n    vi taler med Gud.</p>\\n\\n    <p>Et menneske dømmer sine medmennesker –<br>\\n    vår Gud dømmer sine hellige,<br>\\n    selv om han venter<br>\\n    til sin tid – hvordan og når.<br>\\n    Guds folk må<br>\\n    bøye seg og stole på ham:<br>\\n    Han ser det vi ikke kan få øye på,<br>\\n    og vet best,<br>\\n    så la oss finne ro.<br>\\n    Guds veier er høye; hans metoder sikre …<br>\\n    I enighet<br>\\n    taler vi til vår Herre.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"(Lukas 18)\",\"title\":\"Vedvarende utholdenhet\"}",
+    "content_bytes": 1759,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ff4d24f321cff7b1ffbc5c2da328d790bec0c5c967140ecf3fe1e0954acf2d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 226,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2165,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3011
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

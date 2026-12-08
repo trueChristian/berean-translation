@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T14:19:28+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"9b698649-bc80-4909-bdb5-ac16d0c029c9\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/9b698649-bc80-4909-bdb5-ac16d0c029c9-1.jpg\\\" alt=\\\"Mikono iliyofifia ikiwa katika sala, kwenye mandhari inayofanana na ngozi ya kuandikia yenye pembe zilizopambwa kwa nakshi\\\">\\n  </figure>\\n\\n  <p class=\\\"epigraph\\\"><em>Dumuni katika sala, mkikesha katika sala hiyo hiyo kwa shukrani... -Wakolosai 4:2</em></p>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Hakimu ambaye mjane alimsihi<br>\\n    Angempuuza,<br>\\n    Lakini alimsihi<br>\\n    Amlipizie kisasi. Ndipo akasema<br>\\n    Atamsikiliza<br>\\n    Na kumtimizia haja.<br>\\n    Hakumcha Mungu,<br>\\n    Lakini akili<br>\\n    Bila heshima<br>\\n    Kwa watu. Alikichukia kero yake ya mara kwa mara<br>\\n    Na vilio vyake vya wasiwasi;<br>\\n    Machozi yakimtoka machoni.</p>\\n\\n    <p>Sisi Wakristo twapaswa kuomba kwa sauti<br>\\n    Kwa Mungu<br>\\n    Tukiwa peku<br>\\n    Katika ardhi takatifu iondoayo mahangaiko:<br>\\n    “Mapenzi yako yatimizwe”—<br>\\n    Yetu tuyakane;<br>\\n    Twapaswa kuomba bila kukoma<br>\\n    Kwa shukrani au dua<br>\\n    Tukiwa tumepiga magoti;<br>\\n    Katika shughuli zetu kila siku;<br>\\n    Nyumbani, ugenini—<br>\\n    Twazungumza na Mungu.</p>\\n\\n    <p>Mwanadamu huwapa hukumu wanadamu wenzake—<br>\\n    Mungu wetu, watakatifu Wake,<br>\\n    Ingawa Yeye hungoja<br>\\n    Wakati Wake—jinsi na lini.<br>\\n    Watu wa Mungu lazima<br>\\n    Wanyenyekee na kutumaini:<br>\\n    Huona yale ambayo sisi hatuyaoni wazi<br>\\n    Naye ajua lililo bora,<br>\\n    Basi na tupumzike.<br>\\n    Njia za Mungu ni za juu; mbinu Zake ni za hakika…<br>\\n    Kwa moyo mmoja,<br>\\n    Tuseme na Bwana wetu.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":\"(Luka 18)\",\"title\":\"Kudumu kwa Ustahimilivu\"}",
+    "content_bytes": 1800,
+    "content_evidence_truncated": false,
+    "content_sha256": "573a6481509f214c85a34c0efd741133813e20154ef70644aeeb2ef5127ec0d9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 220,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2121,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2118,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2997
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
