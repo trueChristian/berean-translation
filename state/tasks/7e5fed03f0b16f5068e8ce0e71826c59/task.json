@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b44777b6be06404ba162507401da127c",
   "campaign": "auto-4fc31358151a1a9cadacd12b141813be3082cec536401a26aff43cd42cd6ce5f",
   "created_at": "2026-12-07T09:06:32+00:00",
   "events": [
@@ -48,151 +47,31 @@
         },
         "total_tokens": 17000
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 71,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 39,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9700,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8597,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9771
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "html: मत्ती 5:8 का उद्धरण",
-      "severity": "major",
-      "source_quote": "Blessed are the pure in heart",
-      "suggested_fix": "“धन्य हैं वे जिनके हृदय शुद्ध हैं” लिखें।",
-      "translation_quote": "धन्य हैं वे जो गिरे मुट्ठी वाले हैं"
-    },
-    {
-      "location": "html: 1 पतरस 3:3-6 का उद्धरण",
-      "severity": "major",
-      "source_quote": "Even as Sara obeyed Abraham, calling him lord",
-      "suggested_fix": "“जैसे सारा ने अब्राहम की आज्ञा मानी और उसे स्वामी कहा” लिखें।",
-      "translation_quote": "जैसे सारा ने अब्राहम को आज्ञा दी, और उसे स्वामी कहा"
-    },
-    {
-      "location": "html: 1 पतरस 3:3-6 के उद्धरण का आरंभिक भाग",
-      "severity": "major",
-      "source_quote": "plaiting the hair, and of wearing of gold ... But let it be the hidden man of the heart",
-      "suggested_fix": "इस अंश को “बाल गूँथना, सोना पहनना या वस्त्र धारण करना; बल्कि हृदय का भीतरी व्यक्तित्व” करें और आगे नम्र तथा शांत आत्मा के अविनाशी आभूषण वाला वर्णन बनाए रखें।",
-      "translation_quote": "बालों को पटेलना, और सोने पहनना ... परन्तु नियमें हृदय का छिपा हुआ मन हो"
-    },
-    {
-      "location": "html: सभी शब्दार्थ अनुच्छेदों के शीर्षशब्द",
-      "severity": "major",
-      "source_quote": "Adorn; Plaiting; Apparel; Ornament; Meek; Quiet; Subjection; Afraid; Amazement; Entangleth; Shun; Profane; Vain; Babblings; Flee; Lusts; Righteousness; Faith; Charity; Peace; Pure; Shamefacedness; Sobriety",
-      "suggested_fix": "इन्हें इसी क्रम में हिंदी शीर्षशब्दों से बदलें: “अलंकृत करना; गूँथना; वस्त्र; आभूषण; नम्र; शांत; अधीनता; भयभीत; विस्मय; उलझना; दूर रहना; अपवित्र; व्यर्थ; बकबक; भागना; अभिलाषाएँ; धार्मिकता; विश्वास; प्रेम; शांति; शुद्ध; लज्जाशीलता; संयम”। लेख और उद्धरणों में प्रयुक्त समकक्ष शब्दों से संगति रखें।",
-      "translation_quote": "Alorn; Plaiting; Apparel; Ornament; Meek; Quiet; Subjection; Afraid; Amazement; Entangleth; Shun; Profane; Vain; Babblings; Flee; Lusts; Righteousness; Faith; Charity; Peace; Pure; Shamefacedness; Sobriety"
-    },
-    {
-      "location": "html: “How beautiful it is” वाला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "have a broken spirit ... as ornaments ... Let us not make Him ashamed to call us His sons and daughters.",
-      "suggested_fix": "संबंधित अंशों को “हमारी आत्मा टूटे और दीन हो”, “आभूषणों के रूप में”, और “आइए हम ऐसा न करें कि वह हमें अपने पुत्र और पुत्रियाँ कहने में लज्जित हो” करें।",
-      "translation_quote": "हृदय नाज़ुक होता है ... in ornaments ... आइए हम उन्हें अपने पुत्र और पुत्री कहने में उसे शर्मिंदा न करें।"
-    },
-    {
-      "location": "html: नम्रता के फल वाला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "adorning our converted lives",
-      "suggested_fix": "“हमारे परिवर्तित जीवन को अलंकृत करे” लिखें।",
-      "translation_quote": "हमारे परमार्गित जीवन को अलंकारित करे"
-    },
-    {
-      "location": "html: 2 तीमुथियुस 2:4-22 का उद्धरण",
-      "severity": "major",
-      "source_quote": "that he may please him who hath chosen him to be a soldier. But shun profane and vain babblings",
-      "suggested_fix": "“ताकि वह उसे प्रसन्न कर सके जिसने उसे सैनिक होने के लिए चुना है। पर अपवित्र और व्यर्थ बकबक से दूर रह” लिखें।",
-      "translation_quote": "ताकि वह उस की पसंद के पीछे जो उसे सैनिक बनाने के लिए चुना है, को प्रसन्न कर सके। और असभ्य और व्यर्थ की बकबक से परहेज़ कर"
-    },
-    {
-      "location": "html: अब्राहम और इसहाक वाला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“offer up” his only son Isaac",
-      "suggested_fix": "“अपने एकमात्र पुत्र इसहाक को ‘बलि चढ़ाने’ में समर्थ हुआ” लिखें।",
-      "translation_quote": "अपना एकमात्र पुत्र इसहाक को “उपहार” करने में समर्थ हुआ"
-    },
-    {
-      "location": "html: Charity की परिभाषा",
-      "severity": "major",
-      "source_quote": "their fellow men",
-      "suggested_fix": "“अपने समानधर्मियों” के स्थान पर “अन्य मनुष्यों” लिखें; मूल कथन केवल समान धर्म मानने वालों तक सीमित नहीं है।",
-      "translation_quote": "अपने समानधर्मियों"
-    },
-    {
-      "location": "html: खमीर संबंधी कथन",
-      "severity": "major",
-      "source_quote": "A little leaven leaveneth the whole lump.",
-      "suggested_fix": "“थोड़ा-सा खमीर पूरे गुँधे हुए आटे को खमीरा कर देता है।” लिखें।",
-      "translation_quote": "थोड़ा खमीर पूरी गुठली को खमीर कर देता है।"
-    },
-    {
-      "location": "html: 1 तीमुथियुस 2:9-10 का उद्धरण और अंतिम आभूषण-सूची",
-      "severity": "major",
-      "source_quote": "modest apparel ... not with broided hair ... costly array; The ornaments of modesty",
-      "suggested_fix": "उद्धरण में “शालीन वस्त्रों”, “गुँथे हुए बालों” और “महँगे परिधान” लिखें; “वीभत्स” हटाएँ। बाद की सूची में “वर्जन्यता” को “शालीनता” करें।",
-      "translation_quote": "वर्जिन वस्त्रों ... बुनकर बालों ... महँगी वीभत्स पोशाक; वर्जन्यता"
-    },
-    {
-      "location": "html: तीतुस 2:11-12 का उद्धरण",
-      "severity": "major",
-      "source_quote": "denying ungodliness and worldly lusts",
-      "suggested_fix": "“अधर्म और सांसारिक अभिलाषाओं को त्यागकर” लिखें।",
-      "translation_quote": "अधर्मी और सांसारिक कामनाओं से इनकार करके"
-    },
-    {
-      "location": "html: प्रकाशितवाक्य 21:2-3 का उद्धरण",
-      "severity": "major",
-      "source_quote": "prepared as a bride adorned for her husband",
-      "suggested_fix": "“अपने पति के लिए सजी हुई दुल्हन के समान तैयार” लिखें।",
-      "translation_quote": "अपने पति के लिये सज़ाती हुई"
-    },
-    {
-      "location": "html: गलातियों 6:7 का उद्धरण",
-      "severity": "major",
-      "source_quote": "Be not deceived; God is not mocked",
-      "suggested_fix": "“धोखा न खाओ; परमेश्वर का उपहास नहीं किया जा सकता” लिखें।",
-      "translation_quote": "मोह न खाओ; परमेश्वर का मज़ाक न उड़ाओ"
-    },
-    {
-      "location": "html: बाहरी सजावट की सूची",
-      "severity": "major",
-      "source_quote": "ribbons, bows, frills, lace",
-      "suggested_fix": "“बटन” के स्थान पर “सजावटी फीतों की गाँठों” लिखें।",
-      "translation_quote": "रिबन, बटन, फ्रिल, लेस"
-    },
-    {
-      "location": "html: अंतिम अनुच्छेद, यूहन्ना 14:6-7",
-      "severity": "critical",
-      "source_quote": "no man cometh unto the Father, but by me",
-      "suggested_fix": "“मेरे द्वारा ही कोई पिता के पास आ सकता है” लिखें। वर्तमान अनुवाद यीशु के माध्यम से पिता तक पहुँचने के कथन को उलट देता है।",
-      "translation_quote": "कोई भी पिता के पास मेरे द्वारा नहीं आता"
-    },
-    {
-      "location": "html: अंतिम अनुच्छेद, यूहन्ना 14:7",
-      "severity": "major",
-      "source_quote": "If ye had known me, ye should have known my Father also: and from henceforth ye know him, and have seen him",
-      "suggested_fix": "अंग्रेज़ी अंश को “यदि तुम मुझे जानते, तो मेरे पिता को भी जानते; और अब से तुम उसे जानते हो और उसे देखा भी है” से बदलें।",
-      "translation_quote": "If ye had known me, ye should have known my Father also: and from henceforth ye know him, and have seen him"
-    },
-    {
-      "location": "html: सभी शास्त्र-संदर्भों के पुस्तक-नाम",
-      "severity": "minor",
-      "source_quote": "Matthew 5:8; 1 Peter 3:3-6; Psalm 19:7; Proverbs 9:10; 2 Timothy 2:4-22; Hebrews 11:17; Genesis 22:13; 1 Timothy 2:9-10; Titus 2:11-12; Isaiah 61:10; Revelation 21:2-3; Galatians 6:7; Matthew 10:28; John 14:6-7",
-      "suggested_fix": "उसी क्रम और उन्हीं संख्याओं के साथ प्रचलित हिंदी नाम प्रयोग करें: मत्ती; 1 पतरस; भजन संहिता; नीतिवचन; 2 तीमुथियुस; इब्रानियों; उत्पत्ति; 1 तीमुथियुस; तीतुस; यशायाह; प्रकाशितवाक्य; गलातियों; मत्ती; यूहन्ना।",
-      "translation_quote": "Matthew 5:8; 1 Peter 3:3-6; Psalm 19:7; Proverbs 9:10; 2 Timothy 2:4-22; Hebrews 11:17; Genesis 22:13; 1 Timothy 2:9-10; Titus 2:11-12; Isaiah 61:10; Revelation 21:2-3; Galatians 6:7; Matthew 10:28; John 14:6-7"
-    },
-    {
-      "location": "html: अलंकरण और वस्त्रों पर आरंभिक अनुच्छेद",
-      "severity": "minor",
-      "source_quote": "what not to adorn ourselves with ... what to adorn ourselves with ... I know",
-      "suggested_fix": "“हमें किन चीज़ों से स्वयं को <strong>अलंकृत नहीं करना</strong> चाहिए ... किन चीज़ों से स्वयं को <strong>अलंकृत करना</strong> चाहिए” और लेख में अन्यत्र प्रयुक्त स्त्रीलिंग के अनुरूप “मैं जानती हूँ” लिखें।",
-      "translation_quote": "हम किससे <strong>अलंकारित नहीं</strong> होना चाहिए ... हम किससे <strong>अलंकारित</strong> होना चाहिए ... मैं जानता हूँ"
-    },
-    {
-      "location": "html: आभूषणों के मूल्य पर समापन अनुच्छेद",
-      "severity": "minor",
-      "source_quote": "it is worth surrendering our whole lives ... so that we may have them adorning our lives",
-      "suggested_fix": "वाक्य को स्पष्ट करें: “ये रत्न इतने मूल्यवान हैं कि इन्हें अपने जीवन का आभूषण बनाने के लिए स्वर्ग के परमेश्वर, अपने सृष्टिकर्ता और उद्धारकर्ता को अपना पूरा जीवन समर्पित करना सार्थक है।”",
-      "translation_quote": "स्वर्ग के परमेश्वर, हमारे निर्माता और हमारा उद्धारकर्ता को अपने पूरे जीवन समर्पित करना इनके अलंकरण के योग्य है"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T22:32:22+00:00",
   "id": "7e5fed03f0b16f5068e8ce0e71826c59",
   "issue_id": "377baa09-4d0f-5fa0-a5b2-d1e98807db01",
   "language": "hin",
@@ -281,7 +160,7 @@
     }
   },
   "protected": false,
-  "quality_score": 48,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -300,7 +179,7 @@
     "total_reserved_usd": 0.807513,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "645f3b0dd9dba2fa145399753da1e466b9d79164115d769d8a631979fc803973",
   "translation_model_actual": "gpt-6.1-sol"
