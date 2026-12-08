@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T17:26:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html: एक ईसाई पुरुष की मृत्यु-संबंधी पसंद वाला अनुच्छेद\",\n      \"severity\": \"major\",\n      \"source_quote\": \"he would choose almost any other way to go than to die of cancer\",\n      \"suggested_fix\": \"“वह कैंसर से मरने के बजाय लगभग किसी भी अन्य तरीके से मरना पसंद करेगा” लिखें।\",\n      \"translation_quote\": \"वह कैंसर से मरने के अलावा शायद ही किसी अन्य तरीके को पसंद करेगा।\"\n    },\n    {\n      \"location\": \"html: हिज़किय्याह और फ़िलीस्तियों वाला अनुच्छेद\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Hezekiah’s “boil” could have been some kind of cancerous growth ... when the ark of the covenant was in their land\",\n      \"suggested_fix\": \"“कैंसरयुक्त ऊदय” को “कैंसरयुक्त वृद्धि” और “धर्मगृह का ताबूत” को “वाचा का सन्दूक” से बदलें।\",\n      \"translation_quote\": \"हिज़किय्याह का “फोड़ा” किसी प्रकार का कैंसरयुक्त ऊदय रहा हो ... जब धर्मगृह का ताबूत फ़िलीस्तियों के देश में था\"\n    },\n    {\n      \"location\": \"html: मत्ती 6:31-34 का उद्धरण\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Therefore take no thought, saying ... (For after all these things do the Gentiles seek:) ... Sufficient unto the day is the evil thereof\",\n      \"suggested_fix\": \"आरंभ को “इसलिए यह कहकर चिंता मत करो कि हम क्या खाएँगे, क्या पिएँगे या क्या पहनेंगे” करें; कोष्ठक में “क्योंकि अन्यजाति के लोग इन सब वस्तुओं की खोज में लगे रहते हैं” लिखें; अंतिम वाक्य को “हर दिन के लिए उस दिन का कष्ट ही पर्याप्त है” करें।\",\n      \"translation_quote\": \"सो निश्चिन्त हो जाओ, कहकर, हम क्या खाएँगे? ... (इन सब बातों के लिए विदेशी लोग तड़पते हैं:) ... प्रतिदिन के लिये अपने बुरे की मात्रा पर्याप्त है\"\n    },\n    {\n      \"location\": \"html: अंतिम विचार, भाग्यवाद वाला अनुच्छेद\",\n      \"severity\": \"major\",\n      \"source_quote\": \"we should fatalistically allow anything to happen that might, simply because it is “God’s will.”\",\n      \"suggested_fix\": \"वाक्य को “मुझे नहीं लगता कि हमें भाग्यवादी होकर जो कुछ भी हो सकता है उसे केवल यह मानकर होने देना चाहिए कि यह ‘परमेश्वर की इच्छा’ है।” करें।\",\n      \"translation_quote\": \"हमें भाग्यवश किसी भी चीज़ को ऐसा होने देना चाहिए क्योंकि वह “परमेश्वर की इच्छा” है।\"\n    },\n    {\n      \"location\": \"html: दोनों शास्त्र-उद्धरणों के संदर्भ\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Isaiah 41:10; Matthew 6:31-34\",\n      \"suggested_fix\": \"पुस्तकों के नाम क्रमशः “यशायाह 41:10” और “मत्ती 6:31-34” करें; संख्याएँ और संदर्भों का स्थान अपरिवर्तित रखें।\",\n      \"translation_quote\": \"Isaiah 41:10; Matthew 6:31-34\"\n    },\n    {\n      \"location\": \"html: यशायाह 41:10 का उद्धरण\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"yea, I will help thee\",\n      \"suggested_fix\": \"“हाँ, मैं तेरी सहायता करूँगा” लिखें।\",\n      \"translation_quote\": \"हाँ, मैं तुझे सहायक बनूँगा\"\n    },\n    {\n      \"location\": \"html: कैंसर की शुरुआत और कोशिका-विभाजन वाले अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"trace the beginnings of cancer back to the fall of man in the Garden of Eden; copy their DNA into the daughter cells\",\n      \"suggested_fix\": \"पहले अंश को “कैंसर की शुरुआत को अदन की वाटिका में मनुष्य के पतन से जोड़ सकते हैं” करें। दूसरे में “अपनी DNA की प्रतिलिपि बेटा कोशिकाओं में” के स्थान पर “अपने डीएनए की प्रतिलिपि संतति कोशिकाओं में” लिखें।\",\n      \"translation_quote\": \"कैंसर की शुरुआत को मानव के पतन तक, एडेन् के बगीचे में वापस trace कर सकते हैं; अपनी DNA की प्रतिलिपि बेटा कोशिकाओं में\"\n    },\n    {\n      \"location\": \"html: जलप्रलय से पहले की आयु वाला अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"often into their 900s ... closer ... than ours is in the 21st century (AD)\",\n      \"suggested_fix\": \"“अक्सर 900 वर्ष तक” को “अक्सर नौ सौ से अधिक वर्ष” करें। तुलना को “उनका डीएनए मानवता के मूल आनुवंशिक नमूने (और इस प्रकार परिपूर्णता) के उतना अधिक निकट था, जितना ईस्वी 21<sup>वीं</sup> सदी में हमारा डीएनए नहीं है” के रूप में स्पष्ट करें।\",\n      \"translation_quote\": \"अक्सर 900 वर्ष तक ... निकट था जितना 21<sup>st</sup> सदी (AD) में हमारा है\"\n    },\n    {\n      \"location\": \"html: पूर्व-कैंसर अवस्थाओं और कोलन कैंसर वाले लगातार दो अनुच्छेद\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a long progression through precancerous stages; precancerous polyps\",\n      \"suggested_fix\": \"“पूर्व-कैंसरous अवस्थाओं के माध्यम से लंबा प्रसार” को “कैंसर-पूर्व अवस्थाओं से गुजरते हुए लंबे समय में विकास” और “पूर्व-कैंसरous पॉलीप्स” को “कैंसर-पूर्व पॉलीप्स” करें।\",\n      \"translation_quote\": \"पूर्व-कैंसरous अवस्थाओं के माध्यम से लंबा प्रसार; पूर्व-कैंसरous पॉलीप्स\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 83\n}",
+    "content_bytes": 8133,
+    "content_evidence_truncated": false,
+    "content_sha256": "65e4bbd03cbf02a46e5ed75b481de97b08704a1eb4bc928ec55888ac96f7e2fd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1530,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9245,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10778
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
