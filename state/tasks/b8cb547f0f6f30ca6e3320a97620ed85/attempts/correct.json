@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:47:57+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a796463b-e5b4-45fe-bf64-af91daa42aed\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a796463b-e5b4-45fe-bf64-af91daa42aed-1.jpg\\\" alt=\\\"Stenen trappen die door een bosrijk landschap lopen.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Ik vroeg de Heer of ik mocht groeien<br>\\nin geloof en liefde en elke genade,<br>\\nmeer van zijn heil mocht kennen,<br>\\nen zijn aangezicht ernstiger zoeken.</p>\\n  <p class=\\\"poem\\\">Ik hoopte dat Hij op een bevoorrecht uur<br>\\nmeteen mijn verzoek zou beantwoorden,<br>\\nen door de dwingende kracht van zijn liefde<br>\\nmijn zonden zou bedwingen en mij rust geven.</p>\\n  <p class=\\\"poem\\\">In plaats daarvan liet Hij mij voelen<br>\\nhet verborgen kwaad in mijn hart,<br>\\nen liet Hij de woedende machten van de hel<br>\\nmijn ziel aan alle kanten aanvallen.</p>\\n  <p class=\\\"poem\\\">Ja, meer nog, met zijn eigen hand leek Hij<br>\\nhet erop toe te leggen mijn leed te verergeren;<br>\\nHij doorkruiste al mijn fraaie plannen,<br>\\nverwoestte mijn hoop en sloeg mij neer.</p>\\n  <p class=\\\"poem\\\">‘Heer, waarom is dit?’ riep ik bevend,<br>\\n‘Wilt U Uw worm tot de dood vervolgen?’<br>\\n‘Op deze manier,’ antwoordde de Heer,<br>\\n‘verhoor Ik gebeden om genade en geloof;</p>\\n  <p class=\\\"poem\\\">Deze innerlijke beproevingen gebruik Ik<br>\\nom je van jezelf en je trots te bevrijden,<br>\\nen je plannen voor aardse vreugde te breken,<br>\\nzodat je alles in Mij zoekt.’</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Gebed verhoord door kruisen\"}",
+    "content_bytes": 1531,
+    "content_evidence_truncated": false,
+    "content_sha256": "9debb416756a29cab330008c613588719d7f0cf4cb27459c228ab54e5b8e3876",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 285,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1890,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1887,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2656
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

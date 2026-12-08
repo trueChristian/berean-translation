@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:47:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"Mti ulioonekana kama kivuli chini ya mwezi mwandamo wakati wa machweo\\\"></figure>\\n  <p class=\\\"poem\\\">Usiku ni wa giza, lakini nyota zimetapakaa<br>\\n  Kama vito angani usiku wa manane,<br>\\n  Mawingu membamba yamepeperushwa<br>\\n  Na pumzi ya jioni ya upepo;<br>\\n  Upepo wabeba mwito mpole<br>\\n  Wa ndege wa usiku anayevutia;<br>\\n  Umande, bado wadondoka, wadondoka kwa utamu,<br>\\n  Huakisi mwezi kama fedha iliyofifia.</p>\\n  <p class=\\\"poem\\\">Lo, usiku ni wa giza! Lakini ukuu wake<br>\\n  Ni mpole na mtulivu, mtamu, wa ajabu,<br>\\n  Mwangaza wa mwezi wametameta kwa fahari ya kimya,<br>\\n  Chembe za wakati zadondoka polepole;<br>\\n  Bwana aweza kupunguza ukali wa giza la usiku wa manane–<br>\\n  Hadi mapambazuko, jua lichomoze wazi,<br>\\n  Yuko pamoja nasi gizani,<br>\\n  Na katika majaribu yetu...Mungu yu karibu.</p>\\n  <p>Claudia Esh<br>\\n  Juni 23, 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Hadi Mapambazuko\"}",
+    "content_bytes": 1114,
+    "content_evidence_truncated": false,
+    "content_sha256": "46ebcae50d51ac167fcc3112ea79547df9870449345e5814eda1a0301c62db78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 155,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1713,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1710,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2298
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

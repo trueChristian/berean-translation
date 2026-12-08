@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:47:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2\\\">\\n  <figure><img src=\\\"/images/articles/7b9b3fa0-a09b-4c5b-9389-0c0bb47500e2-1.jpg\\\" alt=\\\"ستة مشاهد محفورة لأشخاص يمارسون أنشطة الحياة اليومية\\\"></figure>\\n  <p>إما أن تكون المسيحية أفظع خدعة دُسَّت على البشرية، وإما أن تكون جديرة بأن يهبها كل إنسان نال بركتها حياته كلها وقوته كلها وعزيمته كلها!</p>\\n  <p>يعيش بعض المسيحيين كما لو أن الحق كذب، وكأن العقائد التي أعلنها الله ليست سوى وهم وادعاء!</p>\\n  <p>في ضوء الأبدية، كل الأشياء، ما عدا خدمة الله، ليست سوى لعب أطفال، ومسرحيات، وتمويهات. إنها مجرد عروض كرنفالية، ونكات كوميدية، وضحكات في مسرحية صامتة. وحدها «خدمة الله» هي العمل الذي يدوم إلى الأبد؛ وحدها الحياة من أجل المسيح هي الحياة حقًا!</p>\\n</article>\",\"section\":null,\"subtitle\":null,\"title\":\"الحياة بجدية\"}",
+    "content_bytes": 1229,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f9174f4a7d45c4289903088f2ff6a9df400f787809424999d7893db61d4ee30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1567,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1999
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

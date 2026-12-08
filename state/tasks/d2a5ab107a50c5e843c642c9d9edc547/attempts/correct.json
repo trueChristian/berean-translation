@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:47:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c88e3f3c-2294-4058-b853-a4d8e98944f2\\\">\\n  <figure><img src=\\\"/images/articles/c88e3f3c-2294-4058-b853-a4d8e98944f2-1.jpg\\\" alt=\\\"Ett träd i silhuett under en månskära i skymningen\\\"></figure>\\n  <p class=\\\"poem\\\">Natten är mörk, men stjärnor strödda<br>\\n  Som juveler på midnattshimlen,<br>\\n  Tussar av tunna moln har ilat<br>\\n  Bort på kvällsbrisens suck;<br>\\n  I vinden hörs en mild kallelse<br>\\n  Från en kurtiserande nattfågel;<br>\\n  Dagg som faller, faller ljuvligt,<br>\\n  Speglar månen, silverdimmig.</p>\\n  <p class=\\\"poem\\\">Ack, natten är mörk! Och ändå är dess storhet<br>\\n  Mjuk och mild, ljuv och sublim,<br>\\n  Månljuset glänser i stilla prakt,<br>\\n  Tidens sand rinner långsamt;<br>\\n  Herren kan mildra midnattens karghet –<br>\\n  Tills gryningen kommer, soluppgången klar,<br>\\n  Är han med oss i mörkret,<br>\\n  Och genom våra prövningar ... är Gud nära.</p>\\n  <p>Claudia Esh<br>\\n  23 juni 2007</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Fram till gryningen\"}",
+    "content_bytes": 1070,
+    "content_evidence_truncated": false,
+    "content_sha256": "72d6487a88eb4b770501841785fbce70ebd1a53577c6b8a20630507b8a44c094",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 208,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1679,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2302
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
