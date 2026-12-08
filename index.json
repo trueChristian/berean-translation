@@ -12351,6 +12351,46 @@
     {
       "ai_notice_required": true,
       "direction": "rtl",
+      "html": "content/ara/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5.html",
+      "html_sha256": "20f30d5bce2fbb1d88803ba1e8edebf5ce1fdc98e2fbba2f09e68791ed54639e",
+      "human_reviewed": false,
+      "id": "423a2c6e-a716-4b25-a80c-3bfd399858d5",
+      "images": [
+        {
+          "alt": "طائرة تمر عبر مصفاة مطبخ",
+          "public_path": "/images/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5-1.png"
+        },
+        {
+          "alt": "أربع مصافٍ للمطبخ ترشّح تيارًا من الماء إلى كأس للشرب",
+          "public_path": "/images/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5-2.png"
+        },
+        {
+          "alt": "سيارة رياضية سوداء",
+          "public_path": "/images/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5-3.jpg"
+        },
+        {
+          "alt": "طاولات بلياردو في قاعة للبلياردو",
+          "public_path": "/images/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5-4.jpg"
+        }
+      ],
+      "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
+      "language": "ara",
+      "language_tag": "ar",
+      "metadata": "content/ara/articles/423a2c6e-a716-4b25-a80c-3bfd399858d5.json",
+      "metadata_sha256": "7a17432874b18898639b7d7bb9f6fa0ab987c13bb2f38a739a79f16db491db90",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
+      "status": "ready",
+      "subtitle": null,
+      "title": "تركيب مُرشِّح للملكوت",
+      "translation_model": "gpt-6.1-sol"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "rtl",
       "html": "content/ara/articles/43153834-8298-4c82-b7f2-b003c96499da.html",
       "html_sha256": "8261bc016fdc0d24d02571e12f187c97430d4a2965f3f8419ac47b0a8c539837",
       "human_reviewed": false,
@@ -43630,6 +43670,29 @@
       "subtitle": null,
       "title": "Wenn es den Himmel wirklich gibt",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/deu/articles/99e60906-2552-408c-a36c-14e4098d4a55.html",
+      "html_sha256": "820fad229d7a3058667189d5051a4307b9740f99f31cd653616dd1c5db670ef4",
+      "human_reviewed": false,
+      "id": "99e60906-2552-408c-a36c-14e4098d4a55",
+      "images": [],
+      "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
+      "language": "deu",
+      "language_tag": "de",
+      "metadata": "content/deu/articles/99e60906-2552-408c-a36c-14e4098d4a55.json",
+      "metadata_sha256": "53a7a383e7d6fd6d5f79f8b6650b5779f3ec9dddc6bdd81148dbe0229e563ecd",
+      "provider": "OpenAI",
+      "review_model": "gpt-6.1-sol",
+      "section": "NACHDENKLICHES EINES MISSIONARS",
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "8cde7d4f3d5592de723355f1da1d2b96699049656aa84aa9248ab4121f72785d",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Abba, Vater",
+      "translation_model": "gpt-6.1-sol"
     },
     {
       "ai_notice_required": true,

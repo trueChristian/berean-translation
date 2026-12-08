@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f272791b0440495281f1f4c8b32af732",
   "campaign": "auto-302c752b1be51c44fc13a9c18a7ae6705a3ae0bf8184cd62f13631b931070a6b",
   "created_at": "2026-12-08T14:22:18+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 26554
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 82,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 50,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15695,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15692,
+          "cached_tokens": 0
+        },
+        "total_tokens": 15777
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الاندفاع إلى الملكوت، لوقا 16:16",
-      "severity": "major",
-      "source_quote": "“The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it.”",
-      "suggested_fix": "استبدل «وكل واحد يغتصب نفسه إليه» بعبارة تفيد اقتحام الملكوت أو الاندفاع إليه، مثل: «ومن ذلك الوقت يُبشَّر بملكوت الله، وكل واحد يقتحم فيه»؛ فالنص لا يقول إن كل شخص «يغتصب نفسه».",
-      "translation_quote": "«الناموس والأنبياء إلى يوحنا. ومن ذلك الوقت يُبشَّر بملكوت الله، وكل واحد يغتصب نفسه إليه»."
-    },
-    {
-      "location": "الاندفاع إلى الملكوت، متى 21:32",
-      "severity": "major",
-      "source_quote": "“and ye, when ye had seen it, repented not afterward, that ye might believe him.”",
-      "suggested_fix": "استبدل «لم تندموا أخيرًا» بعبارة تفيد عدم التوبة، مثل: «لم تتوبوا بعد ذلك لتؤمنوا به»؛ فالمصدر يتحدث عن التوبة لا مجرد الندم.",
-      "translation_quote": "«وأنتم إذ رأيتم لم تندموا أخيرًا لتؤمنوا به»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T14:48:20+00:00",
   "id": "35af26c7610fbd16b827a1c5ce034bc8",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ara",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/11d7f935dfe538603aa15af390d41559a229c4a73a1f0edf27ff4be03b0ec732.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 1.036227,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
   "translation_model_actual": "gpt-6.1-sol"
