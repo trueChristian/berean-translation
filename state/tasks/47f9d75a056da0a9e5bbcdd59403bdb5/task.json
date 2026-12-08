@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6b30e1d4813943ba9f6f901f3386817a",
   "campaign": "auto-3898016b929df9b645276183e773d8af9d943581959e6a90ad18ea9f8f3e65c9",
   "created_at": "2026-12-07T10:19:53+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 14819
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 651,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9381,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9378,
+          "cached_tokens": 0
+        },
+        "total_tokens": 10032
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, παράγραφος «Πνεύμα πραότητας και ησυχίας»",
+      "location": "Paragraph beginning “It seems that in Titus…”",
       "severity": "major",
-      "source_quote": "“In our flesh we like to be the center of attention”",
-      "suggested_fix": "Αντικαταστήστε με «Σάρκα μας αρέσει να είμαστε το επίκεντρο της προσοχής» με την ορθή γενική: «Στη σάρκα μας αρέσει να είμαστε το επίκεντρο της προσοχής» ή «Όταν ακολουθούμε τη σάρκα μας, μας αρέσει να είμαστε το επίκεντρο της προσοχής».",
-      "translation_quote": "“Σάρκα μας αρέσει να είμαστε το επίκεντρο της προσοχής”"
-    },
-    {
-      "location": "HTML, παράγραφος «Πώς αντιμετωπίζουμε τις προσβολές»",
-      "severity": "major",
-      "source_quote": "“Psalm 116:165.”",
-      "suggested_fix": "Διατηρήστε την αναφορά όπως είναι τυπωμένη στην πηγή: «Ψαλμός 116:165».",
-      "translation_quote": "“Ψαλμός 116:165.”"
-    },
-    {
-      "location": "HTML, παράγραφος «Εντατικό ιατρικό πρόγραμμα για ιεραποστόλους»",
-      "severity": "major",
-      "source_quote": "“Christian MD’s”",
-      "suggested_fix": "Αποδώστε το ως «χριστιανούς γιατρούς με πτυχίο ιατρικής (MD)» ή «χριστιανούς ιατρούς (MD)», χωρίς να προσθέσετε διδακτορικό.",
-      "translation_quote": "“χριστιανούς γιατρούς με διδακτορικό στην ιατρική”"
+      "source_quote": "“a Christian residential home for the disabled, orphaned or elderly”",
+      "suggested_fix": "Replace «χριστιανικό οικοτροφείο» with «χριστιανική μονάδα φροντίδας» or another term for a residential care facility.",
+      "translation_quote": "«σε ένα χριστιανικό οικοτροφείο για άτομα με αναπηρία, ορφανά ή ηλικιωμένους»"
     }
   ],
+  "finished_at": "2026-12-08T19:48:10+00:00",
   "id": "47f9d75a056da0a9e5bbcdd59403bdb5",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "ell",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.089545,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0e0d3461779cb69fe2b7abdcf38f790945684497a7280f617caa1679f055a962",
   "translation_model_actual": "gpt-6-luna"

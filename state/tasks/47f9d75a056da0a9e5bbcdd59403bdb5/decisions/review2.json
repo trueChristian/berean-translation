@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “It seems that in Titus…”",
+      "severity": "major",
+      "source_quote": "“a Christian residential home for the disabled, orphaned or elderly”",
+      "suggested_fix": "Replace «χριστιανικό οικοτροφείο» with «χριστιανική μονάδα φροντίδας» or another term for a residential care facility.",
+      "translation_quote": "«σε ένα χριστιανικό οικοτροφείο για άτομα με αναπηρία, ορφανά ή ηλικιωμένους»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

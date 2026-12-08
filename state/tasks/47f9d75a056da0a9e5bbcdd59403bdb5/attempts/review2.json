@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T19:48:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “It seems that in Titus…”\",\"severity\":\"major\",\"source_quote\":\"“a Christian residential home for the disabled, orphaned or elderly”\",\"suggested_fix\":\"Replace «χριστιανικό οικοτροφείο» with «χριστιανική μονάδα φροντίδας» or another term for a residential care facility.\",\"translation_quote\":\"«σε ένα χριστιανικό οικοτροφείο για άτομα με αναπηρία, ορφανά ή ηλικιωμένους»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c936d6bba719667bb9291cdff50672206afc680f97d75ec415b7b0076aa577f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9381,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9378,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10032
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
