@@ -2570,7 +2570,10 @@
     "total_reserved_usd": 9.841588,
     "version": 2
   },
-  "status": "active",
+  "status": "finished",
+  "task_counts": {
+    "not_ready": 1
+  },
   "tasks": [
     "185366813b3de083a24e5b086742e8c8"
   ]
