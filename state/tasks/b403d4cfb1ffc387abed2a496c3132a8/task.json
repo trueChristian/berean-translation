@@ -1,0 +1,135 @@
+{
+  "article_id": "2401fac7-62e1-4d07-bf34-cde5ed2c5ae5",
+  "automatic_previous_task": "529762ea14c9c7af99865b8c3de0ae93",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
+  "created_at": "2026-12-08T16:17:06+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "अनुच्छेद 16",
+      "severity": "major",
+      "source_quote": "“I delight to do thy will.,O God.”",
+      "suggested_fix": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” के बाद पौलुस के बारे में अगला वाक्य अनुवाद करें: “नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और श्रम-क्षेत्र के लिए अपनी बाँहें नंगी कर लीं।”",
+      "translation_quote": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” क्या यह प्रेरित पौलुस का स्वभाव है? नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और मेहनत के मैदान के लिए अपनी बाँहें खोल दीं।"
+    },
+    {
+      "location": "टिप्पणी 5",
+      "severity": "major",
+      "source_quote": "“But we let this point in the text, as seeking the lost is an important part of glorifying Christ.”",
+      "suggested_fix": "“फिर भी हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।” में “रहने दिया है” की जगह “जाने दिया है” या “छोड़ दिया है” लिखें।",
+      "translation_quote": "“लेकिन हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।”"
+    }
+  ],
+  "id": "b403d4cfb1ffc387abed2a496c3132a8",
+  "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
+  "language": "hin",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/f91529a1a8aad01c503d5a291e2c623604607aa597576aca838728de3db5c963.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.30765,
+      "review2": 0.762883
+    },
+    "total_reserved_usd": 1.070533,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "c484290bdffe3e11fafeded4a436bbd01559b8db71c7203ee8e5292badc6db11",
+  "translation_model_actual": "gpt-6-luna"
+}

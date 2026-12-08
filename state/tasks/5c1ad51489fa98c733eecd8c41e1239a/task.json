@@ -1,0 +1,170 @@
+{
+  "article_id": "33c775e0-8571-46c9-8899-61716137ed49",
+  "automatic_previous_task": "35e50d316c559aa6bed32f2d36b6a71d",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
+  "created_at": "2026-12-08T16:17:06+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "1 तीमुथियुस 4:12-13 की उद्धरण-पंक्ति",
+      "severity": "major",
+      "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
+      "suggested_fix": "आत्मा के लिए “आत्मा में” की जगह “आत्मिक जीवन में” लिखें, ताकि मूल सूची का अर्थ बना रहे।",
+      "translation_quote": "“वचन, चालचलन, प्रेम, आत्मा, विश्वास और पवित्रता में”"
+    },
+    {
+      "location": "यशायाह 61:10 उद्धरण",
+      "severity": "major",
+      "source_quote": "“as a bridegroom decketh himself with ornaments”",
+      "suggested_fix": "“जैसे दूल्हा अपने आभूषणों से सजता है” लिखें।",
+      "translation_quote": "“जैसे दूल्हा फूलों का सेहरा बाँधता है”"
+    },
+    {
+      "location": "रत्नों और आभूषणों वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“if we are surrendered to the prince of the air”",
+      "suggested_fix": "“यदि हम वायु के अधिकारी के अधीन समर्पित हैं” लिखें।",
+      "translation_quote": "“यदि हम आकाश के अधिकारी के अधीन समर्पित हैं”"
+    },
+    {
+      "location": "प्रकाशितवाक्य 21:2-3 उद्धरण",
+      "severity": "major",
+      "source_quote": "“prepared as a bride adorned for her husband”",
+      "suggested_fix": "“अपने दूल्हे के लिए सजी हुई दुल्हन के समान तैयार” लिखें।",
+      "translation_quote": "“अपने पति के लिए सजी हुई दुल्हन के समान तैयार”"
+    },
+    {
+      "location": "प्रकाशितवाक्य 21:2-3 उद्धरण",
+      "severity": "major",
+      "source_quote": "“And I John saw the holy city, new Jerusalem”",
+      "suggested_fix": "“और मैंने, यूहन्ना ने, पवित्र नगर, नए यरूशलेम को देखा” लिखें।",
+      "translation_quote": "“और मैंने यूहन्ना ने पवित्र नगर, नए यरूशलेम को ... देखा”"
+    },
+    {
+      "location": "अनुच्छेद ‘परमेश्वर का उपहास नहीं किया जा सकता’",
+      "severity": "major",
+      "source_quote": "“not just for the unconverted”",
+      "suggested_fix": "“केवल उन लोगों के लिए नहीं जो अभी तक परिवर्तित नहीं हुए हैं” लिखें।",
+      "translation_quote": "“केवल उन लोगों के लिए नहीं जिन्होंने अभी विश्वास नहीं किया”"
+    },
+    {
+      "location": "अनुच्छेद ‘मूर्खता और ढीले-ढाले आचरण के विषय में’",
+      "severity": "major",
+      "source_quote": "“cast body and soul into eternal torment”",
+      "suggested_fix": "“शरीर और आत्मा दोनों को अनंत यातना में डालने” लिखें।",
+      "translation_quote": "“शरीर और प्राण दोनों को अनंत यातना में डालने”"
+    }
+  ],
+  "id": "5c1ad51489fa98c733eecd8c41e1239a",
+  "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
+  "language": "hin",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/fbfe063cbd4b793ac936ce69bc07b6ce429062bf48418550a186962816dba089.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.251772,
+      "review2": 0.375607
+    },
+    "total_reserved_usd": 0.627379,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
+  "translation_model_actual": "gpt-6-luna"
+}
