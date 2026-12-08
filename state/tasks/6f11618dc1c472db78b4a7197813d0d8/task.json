@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3064
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 397,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 365,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2389,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1286,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2786
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz 5, Psalm 56,8",
-      "severity": "major",
-      "source_quote": "“You keep track of all my sorrows. You have collected all my tears in Your bottle.”",
-      "suggested_fix": "„Du zählst meine ruhelosen Wanderungen. Lege meine Tränen in deinen Schlauch.“ (oder eine andere Übersetzung, die den Sinn des gedruckten englischen Wortlauts wiedergibt)",
-      "translation_quote": "„Du behältst all mein Leid im Blick. Du hast alle meine Tränen in deinem Schlauch gesammelt.“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:36+00:00",
   "id": "6f11618dc1c472db78b4a7197813d0d8",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086159,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fbc0091f2e5803c99340fb23dac146c309c3737dc2b6d50f5a32644d1875dee3",
   "translation_model_actual": "gpt-6-luna"

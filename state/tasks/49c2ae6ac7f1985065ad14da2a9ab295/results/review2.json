@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8be660c-5e4b-4c3b-a17d-2b0eb21a626f",
+    "response_id": "chatcmpl-EscnNjIK7jkyCHExoF4bTORfKWB1E",
+    "usage": {
+      "completion_tokens": 77,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4549
+    }
+  },
+  "received_at": "2026-12-08T08:42:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 단락",
+        "severity": "major",
+        "source_quote": "Caleb shook his head.",
+        "suggested_fix": "케일럽은 고개를 끄덕였습니다.",
+        "translation_quote": "케일럽은 고개를 저었습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

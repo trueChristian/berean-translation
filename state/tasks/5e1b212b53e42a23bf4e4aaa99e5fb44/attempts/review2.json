@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"If we don’t take control of our schedule, others will.\",\"suggested_fix\":\"अगर हम अपनी समय-सारिणी पर नियंत्रण नहीं रखेंगे, तो दूसरे लोग रखेंगे।\",\"translation_quote\":\"अगर हम अपने समय-सारिणी पर नियंत्रण नहीं रखेंगे, तो दूसरे लोग रखेंगे।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 588,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1fbb639991e60c45b612bec9978233ac0cfab4005e09ae632dfe23bc56d65cf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3560
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

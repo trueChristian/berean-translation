@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Αυτό το θέμα αφορά και τις αδελφές μας»",
+      "severity": "major",
+      "source_quote": "Is your emotional connection secure where God has planned it to be?",
+      "suggested_fix": "Is your emotional connection secure where God has planned it to be? → «Είναι ασφαλής ο συναισθηματικός σου δεσμός στο σημείο όπου έχει σχεδιάσει ο Θεός να βρίσκεται;»",
+      "translation_quote": "Είναι ασφαλής ο συναισθηματικός σου δεσμός εκεί όπου έχει σχεδιάσει να βρίσκεται ο Θεός;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

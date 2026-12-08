@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "345e3f44-8b92-4783-bd03-06d21f1ca11e",
+    "response_id": "chatcmpl-EscmI5T2w8SNMPYUaMsdBwUIwdJsT",
+    "usage": {
+      "completion_tokens": 1053,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14485
+    }
+  },
+  "received_at": "2026-12-08T08:42:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Разделы «1. Полезно ли это?» и далее: вопросы об expedientness и вывод о покупке",
+        "severity": "major",
+        "source_quote": "“Is it expedient?” ... “If the answers to the above are ‘Yes,’ then purchasing medical marijuana or CBD products is indeed expedient”",
+        "suggested_fix": "Последовательно передайте expedient как «целесообразно» или «выгодно», сохраняя «полезно» в цитате из 1 Кор. 10:23. Например: «Целесообразно ли это?» и «покупка ... действительно целесообразна — так что будьте осторожны». Это также согласует формулировки с приведёнными определениями expedient как личной выгоды и быстрого решения.",
+        "translation_quote": "«Полезно ли это?»; «Если на приведённые выше вопросы вы отвечаете „да“, то покупка медицинской марихуаны или продуктов с CBD и впрямь полезна в этом смысле»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

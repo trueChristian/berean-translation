@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97aca4df-518a-4fe3-9a7b-eaf6dbc748c0",
+    "response_id": "chatcmpl-Escl2y1sJw4HgemCaIj8GhjuirgN2",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8309
+    }
+  },
+  "received_at": "2026-12-08T08:42:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Quella sera...”",
+        "severity": "minor",
+        "source_quote": "One man, George Blaurock, finalized the group’s rejection of infant baptism by requesting to be baptized as a believer.",
+        "suggested_fix": "Un uomo, George Blaurock, diede compimento al rifiuto del battesimo infantile da parte del gruppo chiedendo di essere battezzato come credente.",
+        "translation_quote": "Un uomo, George Blaurock, sancì il rifiuto del gruppo del battesimo infantile chiedendo di essere battezzato come credente."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

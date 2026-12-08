@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "The following paragraphs are adapted from that description.",
+      "suggested_fix": "Следующие абзацы основаны на этом описании.",
+      "translation_quote": "Следующие абзацы взяты из этого описания."
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "It is honoring to her to hear you praise her for her qualities to others",
+      "suggested_fix": "Для неё это знак уважения, когда она слышит, как вы хвалите её качества перед другими",
+      "translation_quote": "Ей почётно слышать, как вы хвалите её качества перед другими."
+    },
+    {
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "was written with a deep burden to see that the hymn is not replaced",
+      "suggested_fix": "была написана с глубокой заботой о том, чтобы гимн не заменяли",
+      "translation_quote": "была написана с глубоким стремлением не допустить, чтобы ... гимн заменяли"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

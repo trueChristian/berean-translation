@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1fcff825-c420-4bc9-830f-a56f0e1cc436",
+    "response_id": "chatcmpl-EscpIgJX0nYDZAbUR8ZF0t91h3gu3",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8048,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6945,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8672
+    }
+  },
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Em 1968”",
+        "severity": "major",
+        "source_quote": "“to allow it to accept same sex marriages into membership”",
+        "suggested_fix": "“para permitir que aceitasse em seu rol de membros pessoas em casamentos entre pessoas do mesmo sexo”",
+        "translation_quote": "“para permitir que aceitasse casamentos entre pessoas do mesmo sexo como membros”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

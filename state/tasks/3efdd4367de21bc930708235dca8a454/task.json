@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 6878
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 734,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 569,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4836,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3733,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5570
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Quoted letter, first paragraph",
-      "severity": "major",
-      "source_quote": "“ministering to criminals in prison is encouraging them in their crimes”",
-      "suggested_fix": "Replace with: “dat pastorale zorg verlenen aan criminelen in de gevangenis hen aanmoedigt tot hun misdaden”",
-      "translation_quote": "“criminelen in de gevangenis pastorale zorg bieden hen aanmoedigt tot hun misdaden”"
-    },
-    {
-      "location": "Engine-starter analogy",
-      "severity": "major",
-      "source_quote": "“what if you take the starter by itself and call it the engine?”",
-      "suggested_fix": "Replace with: “Maar wat als je de startmotor op zichzelf neemt en die de motor noemt?”",
-      "translation_quote": "“Maar wat als je de startmotor eruit haalt en die de motor noemt?”"
-    },
-    {
-      "location": "Paragraph beginning “Voor zover ik me kan herinneren”",
-      "severity": "major",
-      "source_quote": "“at worst a total perversion and ‘another gospel.’”",
-      "suggested_fix": "Replace “een totale verdorvenheid” with “een totale verdraaiing” (or another Dutch rendering that conveys a complete perversion of the message).",
-      "translation_quote": "“in het slechtste geval een totale verdorvenheid en ‘een ander evangelie’”"
+      "location": "Paragraaf beginnend ‘En ten slotte het belangrijkste punt’",
+      "severity": "minor",
+      "source_quote": "“not as an all-exclusive nor all-inclusive statement of condemnation or approbation of everyone”",
+      "suggested_fix": "Vervang de slotformulering door bijvoorbeeld: “en niet als een uitspraak die iedereen die deze termen mogelijk gebruikt om zichzelf te beschrijven zonder uitzondering veroordeelt of goedkeurt.”",
+      "translation_quote": "“en niet als een allesomvattende of juist uitsluitend veroordelende of lovende uitspraak over iedereen die deze termen mogelijk gebruikt om zichzelf te beschrijven.”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:27+00:00",
   "id": "3efdd4367de21bc930708235dca8a454",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "nld",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.08775,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

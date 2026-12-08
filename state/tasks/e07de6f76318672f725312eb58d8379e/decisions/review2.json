@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “Salvos,” Luke 1:77 quotation",
+      "severity": "major",
+      "source_quote": "To give knowledge of salvation unto his people by the remission of their sins.",
+      "suggested_fix": "En la cita, sustituir «por el perdón de sus pecados» por «por la remisión de sus pecados», para conservar el término que el párrafo siguiente analiza.",
+      "translation_quote": "Para dar conocimiento de salvación a su pueblo, por el perdón de sus pecados."
+    },
+    {
+      "location": "HTML, section “Salvos,” 1 Pedro 3:21 quotation",
+      "severity": "major",
+      "source_quote": "the answer of a good conscience toward God",
+      "suggested_fix": "Sustituir «como la aspiración de una buena conciencia hacia Dios» por una traducción que exprese «la respuesta de una buena conciencia hacia Dios».",
+      "translation_quote": "como la aspiración de una buena conciencia hacia Dios"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

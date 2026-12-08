@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац под заголовком «Святы во всей полноте»; цитата 1 Фессалоникийцам 5:22",
+      "severity": "major",
+      "source_quote": "“Abstain from all appearance of evil.”",
+      "suggested_fix": "Переведите “appearance of evil” с сохранением смысла «вида/видимости зла», например: «Удерживайтесь от всего, что выглядит как зло»; согласуйте формулировку с последующим пояснением автора о неподобающем впечатлении.",
+      "translation_quote": "«Удерживайтесь от всякого рода зла.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f70a018-2ff9-4429-96a8-5379be23ad60",
+    "response_id": "chatcmpl-EscmB6IYxUJbyvZpzhwOzUn5rjIjE",
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8658
+    }
+  },
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 20",
+        "severity": "major",
+        "source_quote": "Those who had been spectators on the day of the execution",
+        "suggested_fix": "जो लोग मृत्युदंड दिए जाने के दिन तमाशबीन बने खड़े थे",
+        "translation_quote": "जो लोग फाँसी के दिन तमाशबीन बने खड़े थे"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

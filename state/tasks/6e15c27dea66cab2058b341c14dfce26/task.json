@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 11792
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 806,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 768,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8131,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7028,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8937
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraaf over de EUB en de Koreaanse Oorlog",
-      "severity": "major",
-      "source_quote": "as society kept raising its hem while lowering its norms and standards.",
-      "suggested_fix": "Vervang de betreffende passage door: “terwijl de samenleving haar rokken steeds korter maakte en haar normen en maatstaven steeds verder liet zakken.”",
-      "translation_quote": "terwijl de samenleving haar normen en maatstaven steeds verder liet zakken"
-    },
-    {
-      "location": "Paragraaf over de splitsing van de United Methodist Church in 2025",
-      "severity": "minor",
-      "source_quote": "to allow it to accept same sex marriages into membership.",
-      "suggested_fix": "Vertaal dit als: “om het mogelijk te maken dat ook mensen in een gelijkgeslachtelijk huwelijk lid konden worden.”",
-      "translation_quote": "om homoseksuele huwelijken als lidmaatschapsgrond te kunnen aanvaarden"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:36+00:00",
   "id": "6e15c27dea66cab2058b341c14dfce26",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nld",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089964,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "33b844bc4b149131ffb3b6bf8a7147291e0ca92e7865e0539804793d0489dfcd",
   "translation_model_actual": "gpt-6-luna"

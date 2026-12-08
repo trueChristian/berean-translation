@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c6b001d1-3240-43fa-be17-5d018248d7fd",
+    "response_id": "chatcmpl-EsclwF7vzVgyzFyvNCAoXHLkQNWS6",
+    "usage": {
+      "completion_tokens": 580,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9323
+    }
+  },
+  "received_at": "2026-12-08T08:42:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading: The Biblical Imperative",
+        "severity": "minor",
+        "source_quote": "“The Biblical Imperative”",
+        "suggested_fix": "«الواجب بحسب الكتاب المقدس»",
+        "translation_quote": "«الواجب الكتابي»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

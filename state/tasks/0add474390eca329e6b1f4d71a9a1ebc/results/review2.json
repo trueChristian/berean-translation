@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d37b0d4-1743-4dc6-960c-106d5ce087a4",
+    "response_id": "chatcmpl-EscmovbQpQGCXwc6KARr3hWAnG0sE",
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 545,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4437,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3334,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5121
+    }
+  },
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে…”",
+        "severity": "minor",
+        "source_quote": "She took Caleb to the bedroom and gave him a spanking.",
+        "suggested_fix": "তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তার পাছায় চড় মেরে শাস্তি দিলেন।",
+        "translation_quote": "তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তাকে চড় দিয়ে শাস্তি দিলেন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

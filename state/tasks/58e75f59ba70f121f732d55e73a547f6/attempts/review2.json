@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “…Kufanya jambo la kufurahisha pamoja na watoto wangu”\",\"severity\":\"major\",\"source_quote\":\"Tucked into corners here and there I find all the common flowers I was used to seeing in the states.\",\"suggested_fix\":\"Yakiwa yamejisitiri kwenye pembe huku na kule, ninakuta maua yote ya kawaida ambayo nilizoea kuyaona Marekani.\",\"translation_quote\":\"Nikiwa nimejificha kwenye pembe huku na kule, ninapata maua yote ya kawaida ambayo nilizoea kuyaona Marekani.\"},{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A close-up of a pink flower spanning the article’s two-page background\",\"suggested_fix\":\"Picha ya karibu ya ua la rangi ya waridi linaloenea kwenye mandhari ya kurasa mbili za makala\",\"translation_quote\":\"Picha ya karibu ya ua la waridi linaloenea kwenye mandhari ya kurasa mbili za makala\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 913,
+    "content_evidence_truncated": false,
+    "content_sha256": "43df00fee660597702d4c61aa5dcf343f4a13bd1037cc5cdaea7c1e998145316",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1004,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6575,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5472,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7579
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

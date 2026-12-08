@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf beginnend ‘En ten slotte het belangrijkste punt’",
+      "severity": "minor",
+      "source_quote": "“not as an all-exclusive nor all-inclusive statement of condemnation or approbation of everyone”",
+      "suggested_fix": "Vervang de slotformulering door bijvoorbeeld: “en niet als een uitspraak die iedereen die deze termen mogelijk gebruikt om zichzelf te beschrijven zonder uitzondering veroordeelt of goedkeurt.”",
+      "translation_quote": "“en niet als een allesomvattende of juist uitsluitend veroordelende of lovende uitspraak over iedereen die deze termen mogelijk gebruikt om zichzelf te beschrijven.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 8923
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 732,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 577,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6209,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5106,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6941
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "首段",
+      "location": "段落“Recently our compound…”",
       "severity": "major",
-      "source_quote": "I was wallowing in emotional and physical burn out",
-      "suggested_fix": "几年前，我深陷身心俱疲的状态，努力适应……",
-      "translation_quote": "几年前，我身心俱疲，陷入了自怜之中"
+      "source_quote": "Recently our compound in the village was taken over by the local army, just weeks after two Tanzanian missionary families moved in.",
+      "suggested_fix": "最近，村里的院落被当地军队占用；就在此事发生前几周，有两个坦桑尼亚宣教士家庭搬了进去。",
+      "translation_quote": "最近，村里的院落被当地军队占用；就在几周前，有两个坦桑尼亚宣教士家庭搬了进去。"
     }
   ],
+  "finished_at": "2026-12-08T08:42:26+00:00",
   "id": "3c32fa9a3c09a486dcf619b85bac66f6",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "cmn",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08876,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "acbad956acbc0ba297dd9987580b31ba6d564249f37c4797bf87680f76b1dffc",
   "translation_model_actual": "gpt-6-luna"

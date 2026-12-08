@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artikel utama, bagian IV, paragraf tentang senjata kekerasan\",\"severity\":\"major\",\"source_quote\":\"“and all their use (either) for friends or against one’s enemies”\",\"suggested_fix\":\"Ganti “serta segala penggunaannya, baik untuk teman maupun untuk melawan musuh” menjadi “serta segala penggunaannya, baik untuk membela teman maupun untuk melawan musuh”.\",\"translation_quote\":\"“serta segala penggunaannya, baik untuk teman maupun untuk melawan musuh”\"},{\"location\":\"Artikel utama, bagian VI, paragraf tentang perlengkapan senjata\",\"severity\":\"major\",\"source_quote\":\"“the Christian’s weapons are spiritual, against the fortification of the devil”\",\"suggested_fix\":\"Ganti “melawan benteng Iblis” menjadi “melawan kubu pertahanan Iblis”.\",\"translation_quote\":\"“senjata orang Kristen bersifat rohani, melawan benteng Iblis”\"},{\"location\":\"Artikel utama, bagian VII, paragraf kutipan Kitab Suci tentang sumpah Allah kepada Abraham\",\"severity\":\"major\",\"source_quote\":\"“if he would keep His commandments”\",\"suggested_fix\":\"Ganti “jika Abraham menaati perintah-perintah-Nya” menjadi “jika ia menaati perintah-perintah-Nya”.\",\"translation_quote\":\"“jika Abraham menaati perintah-perintah-Nya”\"},{\"location\":\"Metadata: subtitle\",\"severity\":\"minor\",\"source_quote\":\"“AD 1527”\",\"suggested_fix\":\"Ganti “Masehi 1527” menjadi “Tahun 1527 M”.\",\"translation_quote\":\"“Masehi 1527”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1506,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ed66dcf340d6fee1648ab36ee300b87a9df26d5e843fb419778a77836bb10b9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 370,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9921
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"I have secret trials and sorrow which the world may never know\",\"suggested_fix\":\"Nina dhiki na huzuni za siri ambazo huenda ulimwengu usizijue kamwe\",\"translation_quote\":\"Nina majaribu na huzuni za siri ambazo huenda ulimwengu usizijue kamwe\"},{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"this trial which rends my heart be taken away\",\"suggested_fix\":\"dhiki hii inayonipasua moyo iondolewe\",\"translation_quote\":\"jaribu hili linalonipasua moyo liondolewe\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 598,
+    "content_evidence_truncated": false,
+    "content_sha256": "4e4eb38d020c12baea768b55f11f5b8c96bfc853fb54e90555804e8f69946f51",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6506
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

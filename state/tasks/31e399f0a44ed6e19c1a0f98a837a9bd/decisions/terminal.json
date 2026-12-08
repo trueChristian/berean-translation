@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, first stanza, final line",
+      "severity": "minor",
+      "source_quote": "“Her tear-filled eyes.”",
+      "suggested_fix": "“उसकी आँसुओं से भरी आँखें।”",
+      "translation_quote": "“उसकी आँसुओं से भरी आँखों से।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

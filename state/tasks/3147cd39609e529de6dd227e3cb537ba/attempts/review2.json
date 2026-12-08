@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning « Il est des plus précaires… »\",\"severity\":\"minor\",\"source_quote\":\"“It is a most tenuous position to be in a place of leadership and to be left to our own devices.”\",\"suggested_fix\":\"« Il est très précaire d’occuper un poste de direction tout en étant livré à soi-même. »\",\"translation_quote\":\"« Il est des plus précaires de se trouver à un poste de direction et d’être laissé à ses propres ressources. »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 541,
+    "content_evidence_truncated": false,
+    "content_sha256": "61c8b4109451a0d0e7633bdaad699424bb2315d2efa8ee447f637c9e52b1e650",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8963,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7860,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9538
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

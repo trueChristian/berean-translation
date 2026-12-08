@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 9799
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 530,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 498,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6654,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5551,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7184
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "자연의 아름다움을 감상하며 시간 보내기 단락",
-      "severity": "major",
-      "source_quote": "It’s cold (45 degrees or colder in the morning).",
-      "suggested_fix": "“날씨는 춥다(아침에는 45도 이하로 내려간다).”처럼 온도 수치와 단위를 원문대로 옮기십시오.",
-      "translation_quote": "날씨는 춥다(아침에는 화씨 45도, 혹은 그보다 더 춥다)."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:31+00:00",
   "id": "535e0a852dfabfa2c429006f56597855",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "acbad956acbc0ba297dd9987580b31ba6d564249f37c4797bf87680f76b1dffc",
   "translation_model_actual": "gpt-6-luna"

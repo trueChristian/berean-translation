@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פתיחת המכתב המצוטט; פסקה ראשונה",
+      "severity": "minor",
+      "source_quote": "“God grant that I write this with the same burden and spirit.”",
+      "suggested_fix": "אפשר לתרגם את “burden” כ״עול״ או ״תחושת אחריות״, למשל: ״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותו עול ובאותה רוח.״",
+      "translation_quote": "״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותה תחושת שליחות ורוח.״"
+    },
+    {
+      "location": "הפסקה הפותחת „זו הסיבה שאנו מזהירים”; השם E. M. Bounds",
+      "severity": "minor",
+      "source_quote": "“men like E. M. Bounds”",
+      "suggested_fix": "לאחד את תעתיק השם עם צורתו בפסקה המצוטטת: ״אי. אם. באונדס״.",
+      "translation_quote": "״אי. מ. באונדס״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

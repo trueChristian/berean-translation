@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "68739860-312f-4736-be07-6b368eb846d4",
+    "response_id": "chatcmpl-EsckfmyRKslETPCTsUPjj5LeejEna",
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14119
+    }
+  },
+  "received_at": "2026-12-08T08:42:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ännu ett allvarligt exempel…”; Isaiah 47:3 quotation",
+        "severity": "minor",
+        "source_quote": "“I will take vengeance, and I will not meet thee as a man.”",
+        "suggested_fix": "Överväg att återge slutet närmare källtexten, till exempel: ”Jag ska hämnas och inte bemöta dig som en människa.”",
+        "translation_quote": "”Jag ska hämnas och inte skona någon.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc2c96a8-4986-48b6-a6f2-aed1623463f8",
+    "response_id": "chatcmpl-Escl1ZzV1zSvmRiWA8jfW8hVo5vLF",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2318,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1215,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3076
+    }
+  },
+  "received_at": "2026-12-08T08:42:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, third stanza",
+        "severity": "minor",
+        "source_quote": "He sees the view we find obscure",
+        "suggested_fix": "Hy sien die perspektief wat vir ons onduidelik is",
+        "translation_quote": "Hy sien die uitsig wat vir ons onduidelik is"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

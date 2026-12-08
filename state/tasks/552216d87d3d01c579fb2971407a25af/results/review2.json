@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71ae3bdf-743e-419c-8741-172a31c61b41",
+    "response_id": "chatcmpl-Escl5uBu424fiGVPlL6iI9gM7ez6Y",
+    "usage": {
+      "completion_tokens": 1152,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 943,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8607,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7504,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9759
+    }
+  },
+  "received_at": "2026-12-08T08:42:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Kwa imani Yakobo alipokuwa anakufa…”",
+        "severity": "minor",
+        "source_quote": "Here is the accompaniment to Jacob’s induction into the Hall of Faith.",
+        "suggested_fix": "Huu ndio ushahidi unaoandamana na kuingizwa kwa Yakobo katika Ukumbi wa Imani.",
+        "translation_quote": "Huu ndio msindikizaji wa Yakobo kuingizwa katika Ukumbi wa Imani."
+      },
+      {
+        "location": "Paragraph beginning “Hivi karibuni wazazi wangu…”",
+        "severity": "minor",
+        "source_quote": "They will leave a convincing legacy of contentment to their offspring",
+        "suggested_fix": "Watawaachia watoto wao urithi unaothibitisha kwamba kuridhika kunawezekana",
+        "translation_quote": "Watawaachia watoto wao urithi wenye kushawishi wa kuridhika"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

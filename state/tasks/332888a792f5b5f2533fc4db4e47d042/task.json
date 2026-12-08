@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 8536
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Párrafo sobre el joven boxeador",
-      "severity": "major",
-      "source_quote": "“he predicted that he would one day become a heavyweight boxer.”",
-      "suggested_fix": "«predijo que algún día se convertiría en boxeador de peso pesado»",
-      "translation_quote": "“predijo que algún día se convertiría en campeón de boxeo de peso pesado.”"
     },
     {
-      "location": "Párrafo sobre la familia conservadora",
-      "severity": "major",
-      "source_quote": "“You will be found unfaithful and unfit.”",
-      "suggested_fix": "«Se descubrirá que son infieles y que no están preparados»",
-      "translation_quote": "“Se descubrirá que hemos sido infieles e indignos.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 840,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 719,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6063,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4960,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6903
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Párrafo 2",
+      "severity": "major",
+      "source_quote": "Felix Manz was killed for Christ at the young age of 29.",
+      "suggested_fix": "Felix Manz fue asesinado por causa de su fe en Cristo a la temprana edad de 29 años.",
+      "translation_quote": "Felix Manz fue asesinado por Cristo a la temprana edad de 29 años."
+    }
+  ],
+  "finished_at": "2026-12-08T08:42:24+00:00",
   "id": "332888a792f5b5f2533fc4db4e47d042",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "spa",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088615,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fe88de4889565d6bc965eba72b73a9cb0154fddd16d0b99c43e52465f3ee3e64",
   "translation_model_actual": "gpt-6-luna"

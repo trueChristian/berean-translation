@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 11463
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 514,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 482,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7971,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6868,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8485
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Åpningsavsnitt",
-      "severity": "major",
-      "source_quote": "(Haiti is one of the easiest places for a child to be kidnapped.)",
-      "suggested_fix": "(Haiti er et av de enkleste stedene der et barn kan bli bortført.)",
-      "translation_quote": "(Haiti er et av de enkleste stedene å bortføre et barn.)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:20+00:00",
   "id": "1877b4d7a406081d90552a747b200e5f",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "nob",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.089574,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8cde7d4f3d5592de723355f1da1d2b96699049656aa84aa9248ab4121f72785d",
   "translation_model_actual": "gpt-6-luna"

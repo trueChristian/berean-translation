@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e63bb511-9d2e-4144-a1fb-5ce23bf3e0d8",
+    "response_id": "chatcmpl-Esckg037X8siUhI3FqUYYQALq83FV",
+    "usage": {
+      "completion_tokens": 996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 823,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7115
+    }
+  },
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "George Blaurock made it to 38 before giving his life for the Savior.",
+        "suggested_fix": "George Blaurock was 38 toen hij zijn leven voor de Heiland gaf.",
+        "translation_quote": "George Blaurock werd 38 voordat hij zijn leven voor de Heiland gaf."
+      },
+      {
+        "location": "Paragraph 16",
+        "severity": "minor",
+        "source_quote": "But one taste of Heavenly Manna was all I needed.",
+        "suggested_fix": "Maar één voorproefje van het hemelse manna was alles wat ik nodig had.",
+        "translation_quote": "Maar één smaak van hemels manna was alles wat ik nodig had."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

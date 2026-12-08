@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "89827955-4b56-4d06-9baa-73d17ea0056c",
+    "response_id": "chatcmpl-EscptZS2M3YEv68GhdTQbJd104P8B",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13600
+    }
+  },
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "John D. Martin section, Joy paragraph",
+        "severity": "major",
+        "source_quote": "“Celebrate King Jesus!”",
+        "suggested_fix": "“রাজা যিশুকে উদ্‌যাপন করো!”",
+        "translation_quote": "“রাজা যিশুর আনন্দ উদ্‌যাপন করো!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

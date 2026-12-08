@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a44aede6-3e24-438b-aaf0-c71180b72c85",
+    "response_id": "chatcmpl-Escom6kIDrwmbgwZ4kQ97gQMzYtrG",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3304
+    }
+  },
+  "received_at": "2026-12-08T08:42:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "minor",
+        "source_quote": "“made Himself of no reputation. Literally translated, He made Himself all that He knew man to be apart from God—nothing.”",
+        "suggested_fix": "Разведите формулировку исходной фразы и последующее пояснение: например, «уничижил Себя. В буквальном смысле Он сделал Себя всем тем, чем, как Он знал, является человек без Бога, — ничем»",
+        "translation_quote": "«сделал Себя ничем. В буквальном смысле Он сделал Себя всем тем, чем, как Он знал, является человек без Бога, — ничем»"
+      },
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“reduces you to all that God intended you to be apart from Him—nothing.”",
+        "suggested_fix": "Замените неидиоматичное «до ничто» на «до полного ничтожества» или «до состояния ничто», сохранив смысл фразы.",
+        "translation_quote": "«низводит нас до того, чем Бог предназначил нам быть без Него, — до ничто»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

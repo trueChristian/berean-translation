@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 13750
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 972,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 796,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9303,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8200,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10275
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Jambo hili lilitokea Jumamosi.”",
+      "location": "Paragraph beginning “Hili ni jambo nililopitia katika safari yangu.”",
       "severity": "major",
-      "source_quote": "“I had never been depressed in my life before. I didn’t understand what people were talking about when they said they were depressed, until that day.”",
-      "suggested_fix": "Replace “Sikuwa nimewahi kushuka moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wamekata tamaa, hadi siku hiyo.” with “Sikuwa nimewahi kuwa na mshuko wa moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wana mshuko wa moyo, hadi siku hiyo.”",
-      "translation_quote": "“Sikuwa nimewahi kushuka moyo maishani mwangu. Sikuwa ninaelewa watu walimaanisha nini waliposema wamekata tamaa, hadi siku hiyo.”"
+      "source_quote": "“I would still delight just a bit if those who hurt me were proven wrong and brought to judgment.”",
+      "suggested_fix": "Replace “ikiwa wale walioniumiza wangeshindwa kuthibitisha walichodai na kuadhibiwa” with “ikiwa wale walioniumiza wangeonekana kuwa wamekosea na kufikishwa hukumuni.”",
+      "translation_quote": "“bado ningefurahi kidogo tu ikiwa wale walioniumiza wangeshindwa kuthibitisha walichodai na kuadhibiwa.”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:34+00:00",
   "id": "607b3db0bea68e6ab387b60e5b7d9945",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "swa",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090285,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "fc8b06f54059b02794784360a712e2291222e1747a28dc33feaa9c8533204fa1",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 30488
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 973,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 744,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20178,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19075,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21151
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[372]: source /article[1]/p[63]/em[1] ('start', 'em', ()); translation /article[1]/p[63] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML, section “Salvos,” Luke 1:77 quotation",
+      "severity": "major",
+      "source_quote": "To give knowledge of salvation unto his people by the remission of their sins.",
+      "suggested_fix": "En la cita, sustituir «por el perdón de sus pecados» por «por la remisión de sus pecados», para conservar el término que el párrafo siguiente analiza.",
+      "translation_quote": "Para dar conocimiento de salvación a su pueblo, por el perdón de sus pecados."
+    },
+    {
+      "location": "HTML, section “Salvos,” 1 Pedro 3:21 quotation",
+      "severity": "major",
+      "source_quote": "the answer of a good conscience toward God",
+      "suggested_fix": "Sustituir «como la aspiración de una buena conciencia hacia Dios» por una traducción que exprese «la respuesta de una buena conciencia hacia Dios».",
+      "translation_quote": "como la aspiración de una buena conciencia hacia Dios"
     }
   ],
+  "finished_at": "2026-12-08T08:42:40+00:00",
   "id": "e07de6f76318672f725312eb58d8379e",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "spa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/196edcb89c27751a00f3bbfece2e7d39fc2739e16f6d3153fd69cbc2becdacf3.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.134362,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "61d187f05981036600ab486982955539f2b8709b6dab002656d529dc8cb61606",
   "translation_model_actual": "gpt-6-luna"

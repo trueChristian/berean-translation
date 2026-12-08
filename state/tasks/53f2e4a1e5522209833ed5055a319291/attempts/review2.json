@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"“molested by a family member”\",\"suggested_fix\":\"“dilecehkan secara seksual oleh seorang anggota keluarga”\",\"translation_quote\":\"“seorang anggota keluarga melecehkan Anda”\"},{\"location\":\"Paragraf setelah pilihan untuk mengampuni\",\"severity\":\"minor\",\"source_quote\":\"“The floor I was rolling on earlier, I was now leaping on with joy.”\",\"suggested_fix\":\"“Di lantai tempat saya berguling-guling sebelumnya, kini saya melompat-lompat dengan sukacita.”\",\"translation_quote\":\"“Lantai tempat saya berguling-guling sebelumnya, kini saya lompati dengan sukacita.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 704,
+    "content_evidence_truncated": false,
+    "content_sha256": "ded539f49eebfb8ccbb9cd625d6198815bc93f30bfe6ff3a9f4de8eed4cfe741",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 853,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9131,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8028,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10172
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

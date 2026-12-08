@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "56e48b3b-ff0c-4b87-9ff2-33ea05681a4e",
+    "response_id": "chatcmpl-Esckg4Qz9JgrP8rh6EKNyLDQoQxMg",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11680,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10577,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12284
+    }
+  },
+  "received_at": "2026-12-08T08:42:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Common Theme: Focus on the Person of Jesus; title in the list of John D. Martin’s messages",
+        "severity": "minor",
+        "source_quote": "“Christ is the Believer’s Mind”",
+        "suggested_fix": "„Christus ist das Denken des Gläubigen“",
+        "translation_quote": "„Christus ist der Sinn des Gläubigen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 3",
+      "severity": "major",
+      "source_quote": "“molested by a family member”",
+      "suggested_fix": "Αντικαταστήστε το «σε παρενόχλησε σεξουαλικά κάποιο μέλος της οικογένειάς σου» με «σε κακοποίησε σεξουαλικά κάποιο μέλος της οικογένειάς σου».",
+      "translation_quote": "“σε παρενόχλησε σεξουαλικά κάποιο μέλος της οικογένειάς σου”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

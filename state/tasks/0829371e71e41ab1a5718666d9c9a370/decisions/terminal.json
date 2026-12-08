@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "“Michael Sattler, was tortured and burned at the stake!”",
+      "suggested_fix": "Replace “kwenye mti wa mateso” with “kwenye mti wa kuchomewa” or “kwenye kigingi cha kuchomewa” to convey execution by burning at the stake.",
+      "translation_quote": "“Michael Sattler, aliteswa na kuchomwa kwenye mti wa mateso!”"
+    },
+    {
+      "location": "Section III, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“All who lie in evil have no part in the good.”",
+      "suggested_fix": "Replace “wanaolala katika uovu” with “wanaoishi katika uovu” to avoid suggesting literal sleep.",
+      "translation_quote": "“Wote wanaolala katika uovu hawana sehemu katika mema.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second letter, poem title",
+      "severity": "minor",
+      "source_quote": "the poem called A Modest Dress",
+      "suggested_fix": "Es hat mich wirklich ermutigt, an dem festzuhalten, was der Herr mir als Überzeugungen ins Herz gelegt hat, nachdem du in der Juli-/August-/September-Ausgabe 2007 das Gedicht „Ein bescheidenes Kleid“ veröffentlicht hast.",
+      "translation_quote": "das Gedicht „Ein schlichtes Kleid“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

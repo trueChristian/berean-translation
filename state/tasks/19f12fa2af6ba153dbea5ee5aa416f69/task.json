@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 7886
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 940,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 646,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5551,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4448,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6491
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph 9",
-      "severity": "major",
-      "source_quote": "“and then, perhaps, the sanctuary”",
-      "suggested_fix": "Replace “המקדש” with “הכנסייה” or another context-appropriate term for a Christian place of worship.",
-      "translation_quote": "“ואולי גם המקדש”"
+      "location": "Paragraphs 1–2, 5–6, and 8",
+      "severity": "minor",
+      "source_quote": "“Prayer is my communion with God” / “communion with heaven”",
+      "suggested_fix": "Replace the repeated שותפות wording with התייחדות or קשר, as appropriate, to convey spiritual communion rather than partnership.",
+      "translation_quote": "“התפילה היא השותפות שלי עם אלוהים” / “השותפות עם השמיים”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“if a minister, for each of my people according to their peculiar case”",
+      "suggested_fix": "Use רועה קהילה or משרת בקהילה instead of כומר, which may imply a priestly role not specified by the source.",
+      "translation_quote": "“ואם אני כומר, למען כל אחד מבני קהילתי”"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "minor",
+      "source_quote": "“Mine is that ‘calm and heavenly frame’”",
+      "suggested_fix": "Use a word for state or disposition, such as מצב רוח רגוע ושמימי, rather than אווירה.",
+      "translation_quote": "“זוהי אותה ‘שלווה ואווירה שמימית’”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:20+00:00",
   "id": "19f12fa2af6ba153dbea5ee5aa416f69",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "heb",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 95,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.08805,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4456fd1d607bdf844a5dfdb008457a1a25252d286d983ab951de468adb0676b9",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "PG promises table, 2 Corinthians 1:20",
+      "severity": "major",
+      "source_quote": "“For all the promises of God in Him (Christ) are yea, and in Him Amen, unto the glory of God by us.”",
+      "suggested_fix": "«Όλες οι υποσχέσεις του Θεού είναι “ναι” εν Χριστώ, και σ’ Αυτόν είναι “αμήν”, προς δόξα του Θεού μέσω ημών.»",
+      "translation_quote": "«Όλες οι υποσχέσεις του Θεού βρίσκουν το “ναι” τους σ’ Αυτόν (τον Χριστό), και μέσω Αυτού λέμε το “αμήν” προς δόξα του Θεού.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

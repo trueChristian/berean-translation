@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 17489
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Table « Promesses de Dieu », promesse 21 (Ps 139:17,18)",
-      "severity": "major",
-      "source_quote": "“How precious also are thy thoughts unto me, O God!”",
-      "suggested_fix": "Remplacer par une formulation qui conserve le sens de « précieuses », par exemple : « Que tes pensées me sont précieuses, ô Dieu ! »",
-      "translation_quote": "« Que tes pensées, ô Dieu, me semblent impénétrables ! »"
     },
     {
-      "location": "Table « Promesses de Dieu », promesse 4 (Rm 8:18)",
-      "severity": "major",
-      "source_quote": "“the glory which shall be revealed in us.”",
-      "suggested_fix": "Remplacer « révélée pour nous » par « révélée en nous » afin de préserver le sens de la phrase source.",
-      "translation_quote": "« la gloire à venir qui sera révélée pour nous. »"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 840,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 666,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11860,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10757,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12700
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Table « PD : promesses de Dieu », citation 2 Co 1:20",
+      "severity": "major",
+      "source_quote": "“For all the promises of God in Him (Christ) are yea, and in Him Amen, unto the glory of God by us.”",
+      "suggested_fix": "« Car toutes les promesses de Dieu en lui [le Christ] sont oui, et en lui amen, à la gloire de Dieu par nous. »",
+      "translation_quote": "« Car toutes les promesses de Dieu trouvent leur oui en lui [le Christ] ; c’est donc aussi par lui que nous disons amen à Dieu, pour sa gloire. »"
+    }
+  ],
+  "finished_at": "2026-12-08T08:42:22+00:00",
   "id": "28a166971d73ccd3ce8985c9609833d4",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "fra",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.091175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "John D. Martin section, Joy paragraph",
+      "severity": "major",
+      "source_quote": "“Celebrate King Jesus!”",
+      "suggested_fix": "“রাজা যিশুকে উদ্‌যাপন করো!”",
+      "translation_quote": "“রাজা যিশুর আনন্দ উদ্‌যাপন করো!”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

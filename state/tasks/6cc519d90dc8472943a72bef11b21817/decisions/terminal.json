@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Kom ons dink so daaroor” (Luke 6:27–28 quotation)",
+      "severity": "major",
+      "source_quote": "“Bless them that curse you, and pray for them which despitefully use you.”",
+      "suggested_fix": "Replace “dié wat julle beledig” with “dié wat julle kwaadwillig behandel” or “dié wat julle misbruik” to preserve the meaning of “despitefully use you.”",
+      "translation_quote": "“dié seën wat julle vervloek, en bid vir dié wat julle beledig”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

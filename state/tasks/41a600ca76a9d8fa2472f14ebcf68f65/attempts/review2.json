@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الثانية من الرد؛ تشبيه القسيس في بيت الدعارة\",\"severity\":\"minor\",\"source_quote\":\"“not teach against fornication and adultery”\",\"suggested_fix\":\"استبدل «الزنى والفجور» بـ«الزنى والخيانة الزوجية» لتمييز معنى adultery في العبارة.\",\"translation_quote\":\"«ولا يعلّم ضد الزنى والفجور»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 498,
+    "content_evidence_truncated": false,
+    "content_sha256": "07a1fac85e60ab438c30979a8e5e4ea124b91d7268f6a91a1e9cc26103a26d46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5612
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

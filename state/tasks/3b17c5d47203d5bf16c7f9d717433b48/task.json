@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 19710
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1060,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 830,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13008,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11905,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14068
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Абзац о пророчестве против Вавилона, цитата Исайи 47:3",
+      "location": "Абзац о различиях мужской и женской одежды; предложение о «breeches»",
       "severity": "major",
-      "source_quote": "“I will take vengeance, and I will not meet thee as a man.”",
-      "suggested_fix": "Заменить окончание цитаты на перевод смысла оригинала: «Я отомщу и не встречу тебя как человек» (или другой точный русский эквивалент).",
-      "translation_quote": "«отмщу, и никто не защитит тебя»."
+      "source_quote": "These pants were called “breeches” in the KJV.",
+      "suggested_fix": "В Синодальном переводе Библии они называются «портами»; в переводе короля Якова (KJV) — “breeches”.",
+      "translation_quote": "В Синодальном переводе Библии они называются «порты»."
     },
     {
-      "location": "Абзац о пророчестве против Вавилона, цитата Исайи 47:2",
+      "location": "Абзац о мужской одежде; цитата из Исхода 28:42",
       "severity": "major",
-      "source_quote": "“…uncover thy locks, make bare the leg, uncover the thigh.”",
-      "suggested_fix": "Перевести приведённый в источнике текст, сохранив смысл каждого действия, например: «…открой свои волосы, обнажи ногу, открой бедро».",
-      "translation_quote": "«Открой голени, переходи реки. Откроется нагота твоя, виден будет и срам твой»."
-    },
-    {
-      "location": "Абзац «Одежда», описание греческой katastole",
-      "severity": "minor",
-      "source_quote": "“the ‘katastole’ was a free-flowing dress worn over a stole”",
-      "suggested_fix": "Заменить непонятное «поверх столы» на ясное обозначение одежды, например: «свободно ниспадающее платье, которое носили поверх другой одежды».",
-      "translation_quote": "«свободно ниспадающим платьем, которое носили поверх столы»"
+      "source_quote": "from the loins even unto the thighs they shall reach.",
+      "suggested_fix": "Заменить «от чресл до голеней» на «от чресл до бедер».",
+      "translation_quote": "от чресл до голеней должны быть они"
     }
   ],
+  "finished_at": "2026-12-08T08:42:26+00:00",
   "id": "3b17c5d47203d5bf16c7f9d717433b48",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "rus",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.128986,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

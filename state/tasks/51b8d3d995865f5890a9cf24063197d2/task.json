@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 16863
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 727,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 689,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11113,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10010,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11840
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "পাঠের মূল বিষয়, দ্বিতীয় অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“emotions are not retained when a person is converted.”",
-      "suggested_fix": "“একজন ব্যক্তি ধর্মান্তরিত হলে তার আবেগগুলো বজায় থাকে না।”",
-      "translation_quote": "“একজন ব্যক্তি ধর্মান্তরিত হলে তার আবেগগুলো দূর হয়ে যায় না।”"
-    },
-    {
-      "location": "নির্বুদ্ধিতার ফাঁদ এড়ানো, প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“People with a sanguine nature might feel they are better than those with a melancholy temperament”",
-      "suggested_fix": "“উচ্ছল/প্রফুল্ল মেজাজের মানুষেরা হয়তো ভাবতে পারেন, বিষণ্ন প্রকৃতির মানুষদের চেয়ে তারা ভালো”",
-      "translation_quote": "“উদাসীন মেজাজের মানুষেরা হয়তো ভাবতে পারেন, বিষণ্ন প্রকৃতির মানুষদের চেয়ে তারা ভালো”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:31+00:00",
   "id": "51b8d3d995865f5890a9cf24063197d2",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ben",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090871,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

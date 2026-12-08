@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 21098
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 871,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13583,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12480,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14454
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "PG promises table, item 2, 1 Corinthians 1:26–29",
+      "location": "PG promises table, 2 Corinthians 1:20",
       "severity": "major",
-      "source_quote": "“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called”",
-      "suggested_fix": "Revise the opening to preserve the reference to God’s calling, for example: «Βλέπετε, αδελφοί, την κλήση σας: δεν κλήθηκαν πολλοί σοφοί κατά τα ανθρώπινα κριτήρια, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενικής καταγωγής.»",
-      "translation_quote": "«Βλέπετε, αδελφοί, την κλήση σας: δεν είναι πολλοί ανάμεσά σας σοφοί κατά τα ανθρώπινα κριτήρια, ούτε πολλοί δυνατοί, ούτε πολλοί ευγενικής καταγωγής.»"
+      "source_quote": "“For all the promises of God in Him (Christ) are yea, and in Him Amen, unto the glory of God by us.”",
+      "suggested_fix": "«Όλες οι υποσχέσεις του Θεού είναι “ναι” εν Χριστώ, και σ’ Αυτόν είναι “αμήν”, προς δόξα του Θεού μέσω ημών.»",
+      "translation_quote": "«Όλες οι υποσχέσεις του Θεού βρίσκουν το “ναι” τους σ’ Αυτόν (τον Χριστό), και μέσω Αυτού λέμε το “αμήν” προς δόξα του Θεού.»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:24+00:00",
   "id": "32b98e29d660469740c130c5a12e22a0",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ell",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091178,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "facbd7a4-c116-442a-af21-1eed48f36144",
+    "response_id": "chatcmpl-Escm6idMCR2SGAPC31sEFfP9Q3Ke7",
+    "usage": {
+      "completion_tokens": 128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9521
+    }
+  },
+  "received_at": "2026-12-08T08:42:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "paragraph 5",
+        "severity": "major",
+        "source_quote": "“a more perfect consciousness of salvation in Christ” (likely his genuine conversion)",
+        "suggested_fix": "“খ্রিস্টে পরিত্রাণ সম্পর্কে আরও পূর্ণতর সচেতনতা” (সম্ভবত তাঁর প্রকৃত ধর্মান্তর)",
+        "translation_quote": "“খ্রিস্টে পরিত্রাণ সম্পর্কে আরও পূর্ণতর সচেতনতা” (সম্ভবত তাঁর প্রকৃত ধর্মান্তর) লাভ করেন"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

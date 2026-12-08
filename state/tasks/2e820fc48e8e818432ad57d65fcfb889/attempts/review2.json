@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, “Wees nederig” paragraph; quotation attributed to Jakobus 5\",\"severity\":\"major\",\"source_quote\":\"“Confess your faults one to another that ye may be healed.”\",\"suggested_fix\":\"“Bely mekaar julle misdade, sodat julle gesond kan word.”\",\"translation_quote\":\"“Bely mekaar julle misdade en bid vir mekaar, sodat julle gesond kan word.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":95}",
+    "content_bytes": 435,
+    "content_evidence_truncated": false,
+    "content_sha256": "20b0ef8be2454c2357bda59f682da333867a052a05a28e1bf4e605baff0171bc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9640
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

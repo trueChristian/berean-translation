@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "083d187f-7941-4e49-b8f0-29fe4ec29413",
+    "response_id": "chatcmpl-Escn1pgE0PbiYsHANbeZr5UcjSS53",
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9024,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7921,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9714
+    }
+  },
+  "received_at": "2026-12-08T08:42:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, Biblical Imperative, Philippians 4:11–13 quotation",
+        "severity": "major",
+        "source_quote": "“I can do all things through Christ which strengtheneth me”",
+        "suggested_fix": "Replace the quotation’s final phrase with: ״הכול אני יכול במשיח המחזק אותי״",
+        "translation_quote": "״הכול אני יכול בעזרתו של המחזק אותי״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

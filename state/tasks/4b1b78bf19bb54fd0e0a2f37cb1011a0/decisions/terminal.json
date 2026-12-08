@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "“love your enemies and do good to them that despitefully use you”",
+      "suggested_fix": "Replace “kuwatendea mema wale wanaowatendea kwa chuki” with “kuwatendea mema wale wanaowatesa” to convey “despitefully use you.”",
+      "translation_quote": "“kuwapenda adui zenu na kuwatendea mema wale wanaowatendea kwa chuki”"
+    },
+    {
+      "location": "Second figure caption",
+      "severity": "minor",
+      "source_quote": "“He was a large-framed man, well refined and highly educated”",
+      "suggested_fix": "Add “mstaarabu” or an equivalent for “well refined,” for example: “Alikuwa na umbo kubwa, mstaarabu na mwenye elimu ya juu...”",
+      "translation_quote": "“Alikuwa na umbo kubwa, msomi na mwenye elimu ya juu, tofauti kabisa na Martin.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

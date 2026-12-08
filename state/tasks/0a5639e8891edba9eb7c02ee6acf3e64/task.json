@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5764
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 553,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 454,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4124,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3021,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4677
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "अनुच्छेद 6",
+      "location": "आठवाँ अनुच्छेद",
       "severity": "major",
-      "source_quote": "invited Joe and Liz to attend their upcoming revival meetings",
-      "suggested_fix": "जो और लिज़ को अपनी आने वाली जागृति सभाओं में शामिल होने का निमंत्रण दिया",
-      "translation_quote": "जो और लिज़ को अपनी आने वाली पुनरुत्थान सभाओं में शामिल होने का निमंत्रण दिया"
+      "source_quote": "he was ordained to the ministry three years later.",
+      "suggested_fix": "तीन वर्ष बाद उन्हें सेवकाई के लिए अभिषिक्त किया गया।",
+      "translation_quote": "तीन वर्ष बाद उन्हें सेवकाई के लिए नियुक्त किया गया।"
     }
   ],
+  "finished_at": "2026-12-08T08:42:18+00:00",
   "id": "0a5639e8891edba9eb7c02ee6acf3e64",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "hin",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087288,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f7ee05e3b6654418c7585322bb1787f5a74b54fd0f71e19b2e6a5f61737389a6",
   "translation_model_actual": "gpt-6-luna"

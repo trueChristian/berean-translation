@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 34617
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 760,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 722,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 22440,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 21337,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 23200
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Grace section, list item citing Hebrews 10:29",
-      "severity": "major",
-      "source_quote": "Grace gives us the Spirit. Hebrews 10:29",
-      "suggested_fix": "অনুগ্রহ আমাদের পবিত্র আত্মা দান করে। ইব্রীয় ১০:২৯",
-      "translation_quote": "অনুগ্রহ আমাদের আত্মা দেয়। ইব্রীয় ১০:২৯"
-    },
-    {
-      "location": "“But wait, there’s more …” section, paragraph on Ephesians 2:10",
-      "severity": "major",
-      "source_quote": "Yes, “workmanship” is a translation for the Greek word poiema!",
-      "suggested_fix": "হ্যাঁ, “সৃষ্টিকর্ম” হলো গ্রিক পোয়েমা শব্দের একটি অনুবাদ!",
-      "translation_quote": "হ্যাঁ, “কর্ম” হলো গ্রিক পোয়েমা শব্দের একটি অনুবাদ!"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:16+00:00",
   "id": "029d2f08d087422727b961f3da36225d",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ben",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.134351,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "61d187f05981036600ab486982955539f2b8709b6dab002656d529dc8cb61606",
   "translation_model_actual": "gpt-6-luna"

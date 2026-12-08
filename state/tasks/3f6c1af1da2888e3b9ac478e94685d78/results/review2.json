@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bd7b1dc-147a-4ed9-98f9-84cff6f90854",
+    "response_id": "chatcmpl-EsckfKAur922l8tXN4ISwCb5CD0DB",
+    "usage": {
+      "completion_tokens": 1269,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 947,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17975
+    }
+  },
+  "received_at": "2026-12-08T08:42:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Children of the kingdom / Matthew 11:12 quotation and explanation",
+        "severity": "minor",
+        "source_quote": "“the kingdom of heaven suffereth violence, and the violent take it by force.” ... “The word violent, as used here, does not refer to violence as we normally use it today, but to a very energetic movement.”",
+        "suggested_fix": "In the quotation use wording that conveys “the violent” (for example, “बलपूर्वक प्रवेश करने वाले”), and revise the explanation to refer to that wording rather than “बलवान.”",
+        "translation_quote": "“स्वर्ग का राज्य हिंसा सहता है, और बलवान उसे बलपूर्वक ले लेते हैं।” ... “यहाँ प्रयुक्त ‘बलवान’ शब्द का अर्थ आज की सामान्य समझ के अनुसार हिंसा नहीं, बल्कि बहुत ऊर्जावान गति है।”"
+      },
+      {
+        "location": "Paragraph beginning “On the other hand, there are a few men…”",
+        "severity": "minor",
+        "source_quote": "“they have taken the gospel to the Indian reservations way up north in Canada.”",
+        "suggested_fix": "Replace “आदिवासी आरक्षणों” with “आदिवासी आरक्षित क्षेत्रों” or “आदिवासी बस्तियों” to avoid suggesting government affirmative-action reservations.",
+        "translation_quote": "“कनाडा के बहुत उत्तर में स्थित आदिवासी आरक्षणों तक सुसमाचार पहुँचाया है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

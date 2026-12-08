@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"source.subtitle / translation.subtitle\",\"severity\":\"minor\",\"source_quote\":\"“thou maintainest my lot”\",\"suggested_fix\":\"“তুমি আমার নির্ধারিত অংশ বজায় রাখ”\",\"translation_quote\":\"“তুমি আমার অধিকার রক্ষা কর”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 394,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2fe7341a99b3aefd871c5d69fd07d52431e29624092c1b9b7232f001bd36f8a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1010,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 916,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9351,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8248,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10361
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

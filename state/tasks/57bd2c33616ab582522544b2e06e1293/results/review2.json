@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a2e5096-4f33-4ac7-b79c-cd677cf32b7c",
+    "response_id": "chatcmpl-EsclVnA9EBQyu6dlwnSt94USIzGm5",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7951
+    }
+  },
+  "received_at": "2026-12-08T08:42:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Anna’s statement after the sinking",
+        "severity": "minor",
+        "source_quote": "“He will make me understand and accept His will.”",
+        "suggested_fix": "”Han ska få mig att förstå och acceptera sin vilja.”",
+        "translation_quote": "”Han ska hjälpa mig att förstå och acceptera hans vilja.”"
+      },
+      {
+        "location": "Third hymn stanza",
+        "severity": "minor",
+        "source_quote": "“My sin, not in part but the whole,”",
+        "suggested_fix": "”Min synd, inte till en del utan helt och hållet,”",
+        "translation_quote": "”Min synd, inte bara delvis, utan allihop,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ca3e2c1-d953-4c70-b212-64dae1a36f0d",
+    "response_id": "chatcmpl-EsckfEh0bmHpSRkiRi3qS3bb26tsC",
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7581
+    }
+  },
+  "received_at": "2026-12-08T08:42:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 2, 4, 5, 10, 11, 17항",
+        "severity": "major",
+        "source_quote": "“Young men were converted”; “young men” (repeated throughout the article); “Young men have something unique”; “My desire is to speak directly to our young men.”",
+        "suggested_fix": "해당 문맥에서 성별을 특정하는 “young men”은 “젊은 남성들” 또는 문맥에 맞는 “젊은이들”로 옮겨, 글의 반복되는 남성 청년 대상 호소를 보존하십시오. 특히 5항의 “젊은이들”은 “젊은 남성들”로 수정하십시오.",
+        "translation_quote": "“젊은이들은 회심하여”; “젊은이들에게는 특별한 무언가가 있습니다”; “제가 직접 이야기하고 싶은 대상은 바로 젊은이들입니다.”"
+      },
+      {
+        "location": "본문 18항",
+        "severity": "minor",
+        "source_quote": "“whose young boys did not look plain. They wore worldly clothes”",
+        "suggested_fix": "“그 집의 어린 아들들은 수수하게 차려입지 않았습니다”처럼 옷차림이 수수하지 않았다는 뜻을 분명히 하십시오.",
+        "translation_quote": "“그 집의 어린 아들들은 단정하게 보이지 않았습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

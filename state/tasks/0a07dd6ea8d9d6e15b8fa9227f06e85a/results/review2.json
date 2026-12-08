@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f07157f1-0f21-485b-8aff-f0c5474a1439",
+    "response_id": "chatcmpl-Escm1y8KZOYuotPMf5tyhL1cLlwCE",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9751
+    }
+  },
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sul centurione, frase citata di Gesù",
+        "severity": "minor",
+        "source_quote": "“I have not found so great faith, no, not in Israel”.",
+        "suggested_fix": "«Non ho trovato una fede così grande, neppure in Israele».",
+        "translation_quote": "«In verità vi dico, in nessuno in Israele ho trovato una fede così grande»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

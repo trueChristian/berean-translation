@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12808
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 860,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 740,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8827,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7724,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9687
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Wat heeft dit te maken met exousia?”, quotation of 1 Corinthians 11:10",
-      "severity": "major",
-      "source_quote": "For this cause ought the woman to have power [exousia] on her head because of the angels.",
-      "suggested_fix": "Vervang in de citaattekst “een teken van gezag [exousia] op haar hoofd” door “gezag [exousia] op haar hoofd”, zodat de vertaling geen uitleg (“een teken”) aan de geciteerde tekst toevoegt.",
-      "translation_quote": "Daarom moet de vrouw een teken van gezag [exousia] op haar hoofd hebben, vanwege de engelen."
+      "location": "Article, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“from anger to callousness”",
+      "suggested_fix": "Vervang “onverschilligheid” door “ongevoeligheid” of “hardvochtigheid” om de betekenis van “callousness” preciezer weer te geven.",
+      "translation_quote": "“van woede tot onverschilligheid”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:33+00:00",
   "id": "59fc2ba643ab3b882d18946847da1dfb",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "nld",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090219,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2d43baa162eaf3fe0b59c44ca1a3bcb64076330324ff709e67b0e16a1d66ce62",
   "translation_model_actual": "gpt-6-luna"

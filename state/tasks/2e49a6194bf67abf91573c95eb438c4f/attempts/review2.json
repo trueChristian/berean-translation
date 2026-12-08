@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“a more perfect consciousness of salvation in Christ” (likely his genuine conversion)\",\"suggested_fix\":\"“খ্রিস্টে পরিত্রাণ সম্পর্কে আরও পূর্ণতর সচেতনতা” (সম্ভবত তাঁর প্রকৃত ধর্মান্তর)\",\"translation_quote\":\"“খ্রিস্টে পরিত্রাণ সম্পর্কে আরও পূর্ণতর সচেতনতা” (সম্ভবত তাঁর প্রকৃত ধর্মান্তর) লাভ করেন\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 713,
+    "content_evidence_truncated": false,
+    "content_sha256": "57af75f5cfd6912ed5136dd4790cdbd75dbdcbf1d2a20fcf5ce40c5a17316b9c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9521
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Denny Kenaston section: heading “Soldiers, Not ‘Casual Christians’” and the paragraph and quotation beneath it",
+      "severity": "major",
+      "source_quote": "“soldiers,” not “casual Christians.” ... put away this “casual” mindset. It is not casual; it is not at ease in Zion.",
+      "suggested_fix": "Vervang “toevallige Christene” en “toevallige Christenskap” deur ’n weergawe wat ’n laks of ongeërde houding uitdruk, byvoorbeeld “gemaklike Christene” en “gemaklike Christenskap”; vertaal “casual mindset” as “gemaklike ingesteldheid” en “It is not casual” as “Dit is nie ’n gemaklike saak nie.”",
+      "translation_quote": "“soldate” te wees, nie “toevallige Christene” nie ... hierdie “toevallige” ingesteldheid aflê. Dit is nie iets toevalligs nie; dit is nie om rustig in Sion te wees nie."
+    },
+    {
+      "location": "Mose Stoltzfus section, paragraph on rebellion (1 Samuel 15:23)",
+      "severity": "major",
+      "source_quote": "“rebellion is as the sin of witchcraft.”",
+      "suggested_fix": "Vervang “waarsêery” met “toordery” in die aangehaalde frase: “weerspannigheid soos die sonde van toordery is.”",
+      "translation_quote": "“weerspannigheid soos die sonde van waarsêery is.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

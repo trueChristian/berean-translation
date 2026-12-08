@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8642e5c-b3ce-40ad-a847-27b6ef91cfc7",
+    "response_id": "chatcmpl-EsclbLNu1Zl1mkS4VJW1J3eWhRxiK",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3688
+    }
+  },
+  "received_at": "2026-12-08T08:42:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "While idleness is the devil’s workshop, busyness can be his tranquilizer.",
+        "suggested_fix": "בעוד שהבטלה היא בית המלאכה של השטן, העיסוק הבלתי פוסק יכול להיות חומר ההרגעה שלו.",
+        "translation_quote": "אם הבטלה היא בית המלאכה של השטן, העיסוק הבלתי פוסק יכול להיות חומר ההרגעה שלו."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

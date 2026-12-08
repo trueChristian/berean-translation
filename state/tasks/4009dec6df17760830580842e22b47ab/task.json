@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5041
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 413,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 381,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3720,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2617,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4133
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragrafo 3",
-      "severity": "major",
-      "source_quote": "We are humbled as we view the magnitude of how far and wide the gospel has been spread for the Kingdom.",
-      "suggested_fix": "Siamo profondamente grati e umili nel constatare quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno.",
-      "translation_quote": "Siamo umiliati nel vedere quanto lontano e in quanti luoghi si sia diffuso il Vangelo per il Regno."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:27+00:00",
   "id": "4009dec6df17760830580842e22b47ab",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ita",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086875,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f053280945e35394594640880d1740eb7325c7eb929638ba0acb40c67528b25e",
   "translation_model_actual": "gpt-6-luna"

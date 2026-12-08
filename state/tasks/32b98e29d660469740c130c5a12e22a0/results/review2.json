@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1861521a-fa11-403a-9f4b-a0809383526b",
+    "response_id": "chatcmpl-EscmvODnwT6FPUoTxtaxayopeLMbK",
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13583,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12480,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14454
+    }
+  },
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "PG promises table, 2 Corinthians 1:20",
+        "severity": "major",
+        "source_quote": "“For all the promises of God in Him (Christ) are yea, and in Him Amen, unto the glory of God by us.”",
+        "suggested_fix": "«Όλες οι υποσχέσεις του Θεού είναι “ναι” εν Χριστώ, και σ’ Αυτόν είναι “αμήν”, προς δόξα του Θεού μέσω ημών.»",
+        "translation_quote": "«Όλες οι υποσχέσεις του Θεού βρίσκουν το “ναι” τους σ’ Αυτόν (τον Χριστό), και μέσω Αυτού λέμε το “αμήν” προς δόξα του Θεού.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

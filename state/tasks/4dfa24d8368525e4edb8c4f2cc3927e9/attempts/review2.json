@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Em 1968”\",\"severity\":\"major\",\"source_quote\":\"“to allow it to accept same sex marriages into membership”\",\"suggested_fix\":\"“para permitir que aceitasse em seu rol de membros pessoas em casamentos entre pessoas do mesmo sexo”\",\"translation_quote\":\"“para permitir que aceitasse casamentos entre pessoas do mesmo sexo como membros”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 451,
+    "content_evidence_truncated": false,
+    "content_sha256": "2130908a7380babbe03996fe432cdd2b227f3ad6372dcb9cf262646197d4e076",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8048,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6945,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8672
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

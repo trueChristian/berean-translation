@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7614194-0fc0-4510-ad2e-a8c371d63c4d",
+    "response_id": "chatcmpl-Escll3Q9XnQE5HSgAuq1iKHpRdQMN",
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5691
+    }
+  },
+  "received_at": "2026-12-08T08:42:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo final, “It’s that serious!”",
+        "severity": "minor",
+        "source_quote": "“It’s that serious!”",
+        "suggested_fix": "“É sério assim!”",
+        "translation_quote": "“É algo tão sério quanto isso!”"
+      },
+      {
+        "location": "Parágrafo sobre o crescimento do Reino",
+        "severity": "minor",
+        "source_quote": "“The kingdom of God began with Pentecost, will grow exponentially greater with the second coming of Christ”",
+        "suggested_fix": "“O Reino de Deus começou no Pentecostes, crescerá exponencialmente e se tornará muito maior com a segunda vinda de Cristo”",
+        "translation_quote": "“O Reino de Deus começou no Pentecostes, crescerá exponencialmente com a segunda vinda de Cristo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

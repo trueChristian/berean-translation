@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "442c884a-7294-4c9a-82e9-224fe871b583",
+    "response_id": "chatcmpl-EsclGGX5K6ReQtCGPQiMZ5zjxu3Wd",
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2527
+    }
+  },
+  "received_at": "2026-12-08T08:42:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "“pray over that text”",
+        "suggested_fix": "Consider «προσευχήσου πάνω σε εκείνο το κείμενο» or «προσευχήσου γι’ αυτό το κείμενο», depending on the intended sense, to avoid suggesting only praying for the text.",
+        "translation_quote": "«προσευχήσου για εκείνο το κείμενο»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

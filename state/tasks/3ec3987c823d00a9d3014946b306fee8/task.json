@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 16806
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 983,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 714,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11111,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10008,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12094
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "पाठ का सारांश, पहली अनुच्छेद",
+      "location": "पाठ को लागू करना > मूर्खता के जाल से बचना, पहला अनुच्छेद",
       "severity": "major",
-      "source_quote": "“rejoice in hope of the glory of God.” Romans 5:2b",
-      "suggested_fix": "“परमेश्वर की महिमा की आशा में आनन्दित होते हैं।” रोमियों 5:2ख",
-      "translation_quote": "“परमेश्वर की महिमा की आशा में आनन्दित” भी करता है। रोमियों 5:2ख"
+      "source_quote": "“People with a sanguine nature might feel they are better than those with a melancholy temperament”",
+      "suggested_fix": "“आशावादी स्वभाव के लोग सोच सकते हैं कि वे उदास स्वभाव वालों से बेहतर हैं”",
+      "translation_quote": "“गंभीर स्वभाव के लोग सोच सकते हैं कि वे उदास स्वभाव वालों से बेहतर हैं”"
+    },
+    {
+      "location": "पाठ को लागू करना, अपने न्यायी से मेल-मिलाप वाले अनुच्छेद का अंतिम वाक्य",
+      "severity": "major",
+      "source_quote": "“If we hear ‘Well done, good and faithful servant,’ then all of life will have been worth it.”",
+      "suggested_fix": "“यदि हम सुनें, ‘शाबाश, अच्छे और विश्वासयोग्य दास,’ तो जीवन का सब कुछ सार्थक रहा होगा।”",
+      "translation_quote": "“यदि हम सुनें, ‘धन्य, अच्छे और विश्वासयोग्य दास,’ तो जीवन का सब कुछ सार्थक रहा होगा।”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:27+00:00",
   "id": "3ec3987c823d00a9d3014946b306fee8",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "hin",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.09087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

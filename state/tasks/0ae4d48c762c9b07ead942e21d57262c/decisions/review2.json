@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, Biblical Imperative, Philippians 4:11–13 quotation",
+      "severity": "major",
+      "source_quote": "“I can do all things through Christ which strengtheneth me”",
+      "suggested_fix": "Replace the quotation’s final phrase with: ״הכול אני יכול במשיח המחזק אותי״",
+      "translation_quote": "״הכול אני יכול בעזרתו של המחזק אותי״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

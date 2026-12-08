@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Nuestro esposo confía plenamente…»",
+      "severity": "major",
+      "source_quote": "“She will do him good . . . ALL the days of her life. . .She looks well to the ways of her household, and eateth not the bread of idleness” (Proverbs13-16, 24, 27).",
+      "suggested_fix": "«Ella le hará bien... TODOS los días de su vida... Observa la marcha de su casa, y no come el pan de la ociosidad» (Proverbios 13-16, 24, 27).",
+      "translation_quote": "«Ella le hará bien... TODOS los días de su vida... Observa la marcha de su casa, y no come el pan de la ociosidad» (Proverbios 31:12-16, 24, 27)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

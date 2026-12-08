@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Speak cheerfully”—produce vendor",
+      "severity": "minor",
+      "source_quote": "“the produce vendor”",
+      "suggested_fix": "Replace «η πωλήτρια των προϊόντων» with «η πωλήτρια φρούτων και λαχανικών» to specify a vendor selling produce.",
+      "translation_quote": "«η πωλήτρια των προϊόντων»"
+    },
+    {
+      "location": "Paragraph beginning “With a very busy husband”—mat",
+      "severity": "minor",
+      "source_quote": "“sitting on a mat with the girls”",
+      "suggested_fix": "Replace «σε ένα ψάθινο χαλάκι» with «σε ένα χαλάκι»; the source does not specify that the mat is woven from straw.",
+      "translation_quote": "«σε ένα ψάθινο χαλάκι»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

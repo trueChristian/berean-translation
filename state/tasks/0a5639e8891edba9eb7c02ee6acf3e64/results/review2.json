@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "40ca19d8-f256-47c1-864d-14f445f0b2b3",
+    "response_id": "chatcmpl-EscmaMa0oqoO6ydZgJnbbK9LGI7pH",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4124,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3021,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4677
+    }
+  },
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "आठवाँ अनुच्छेद",
+        "severity": "major",
+        "source_quote": "he was ordained to the ministry three years later.",
+        "suggested_fix": "तीन वर्ष बाद उन्हें सेवकाई के लिए अभिषिक्त किया गया।",
+        "translation_quote": "तीन वर्ष बाद उन्हें सेवकाई के लिए नियुक्त किया गया।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, heading and discussion of expediency; also the questions and concluding sentence in the numbered list under “Basi turudi kwenye onyo la Paulo”",
+      "severity": "major",
+      "source_quote": "“Is it expedient?”; “If they are not expedient, watch out!”; “governed by self-interest, something done to achieve a quick solution.”",
+      "suggested_fix": "Use a Kiswahili term conveying “expedient” in this context, such as “inayofaa kwa maslahi binafsi / inayotafuta suluhisho la haraka,” rather than “manufaa.” Apply it consistently in the heading, questions, and conclusion, while retaining the source’s warning and its definition.",
+      "translation_quote": "“Je, kina manufaa?”; “Ikiwa hayana manufaa, jihadhari!”; “kuongozwa na maslahi binafsi; jambo linalofanywa ili kupata suluhisho la haraka.”"
+    },
+    {
+      "location": "Section “2. Je, Kinajenga?”, paragraph beginning “Kwanza, THC na CBD…”",
+      "severity": "major",
+      "source_quote": "“both THC and CBD have valid medical uses. Just because THC is mind-altering, does not make it invalid.”",
+      "suggested_fix": "Render “valid” as medically legitimate or justified, not as “halali” in the legal sense; for example: “THC na CBD zote zina matumizi yanayokubalika kitabibu. Ukweli kwamba THC hubadili akili haumaanishi kuwa matumizi yake hayafai.”",
+      "translation_quote": "“THC na CBD zote zina matumizi halali ya kitabibu. Ukweli kwamba THC hubadili akili hauumaanishi kuwa matumizi yake si halali.”"
+    },
+    {
+      "location": "Section “2. Je, Kinajenga?”, paragraph beginning “Kwanza, THC na CBD…”",
+      "severity": "major",
+      "source_quote": "“In my practice as a physician, I frequently use mind-altering narcotics for the control of the extreme pain associated with extreme conditions—a legitimate use.”",
+      "suggested_fix": "Translate “narcotics” here as medical pain-relieving drugs, not drugs of abuse; for example: “Katika kazi yangu ya udaktari, mara nyingi mimi hutumia dawa za kutuliza maumivu zinazobadili akili…”",
+      "translation_quote": "“Katika kazi yangu ya udaktari, mara nyingi mimi hutumia dawa za kulevya zinazobadili akili kudhibiti maumivu makali…”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b01ee6f9-6dae-4d48-b467-bc939e37493e",
+    "response_id": "chatcmpl-EsclvUoFpyFNAMd2ODkdXYd0lx4DE",
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10002
+    }
+  },
+  "received_at": "2026-12-08T08:42:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “Sikumjua Edith alipokuwa msichana”",
+        "severity": "minor",
+        "source_quote": "“upbringing and life experiences play major factors in the attitudes with which people face their life events.”",
+        "suggested_fix": "Replace “katika mitazamo ambayo watu hukabiliana nayo na matukio ya maisha yao” with “katika mitazamo ambayo watu hukabiliana nayo na matukio ya maisha yao” — more clearly: “katika mitazamo ambayo watu huwa nayo wanapokabiliana na matukio ya maisha yao.”",
+        "translation_quote": "“malezi na tajriba za maisha huchangia pakubwa katika mitazamo ambayo watu hukabiliana nayo na matukio ya maisha yao.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, “Wees nederig” paragraph; quotation attributed to Jakobus 5",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another that ye may be healed.”",
+      "suggested_fix": "“Bely mekaar julle misdade, sodat julle gesond kan word.”",
+      "translation_quote": "“Bely mekaar julle misdade en bid vir mekaar, sodat julle gesond kan word.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c3bc2c1-889e-4516-beed-7cf9a56e97d4",
+    "response_id": "chatcmpl-Esclzbzg8NoqVymfZVUtrFjXV6T8A",
+    "usage": {
+      "completion_tokens": 1138,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1013,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11112,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10009,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12250
+    }
+  },
+  "received_at": "2026-12-08T08:42:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "سبق کے حوالے، عنوان “THE ELUSIVE NATURE OF JOY”; repeated under “غور و گفتگو کے سوالات”",
+        "severity": "minor",
+        "source_quote": "THE ELUSIVE NATURE OF JOY",
+        "suggested_fix": "دونوں مقامات پر عنوان کو “خوشی کا حصول کیوں دشوار ہے” کریں۔",
+        "translation_quote": "خوشی کی غیر یقینی نوعیت"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

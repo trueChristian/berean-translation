@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Kom ons dink so daaroor” (Luke 6:27–28 quotation)\",\"severity\":\"major\",\"source_quote\":\"“Bless them that curse you, and pray for them which despitefully use you.”\",\"suggested_fix\":\"Replace “dié wat julle beledig” with “dié wat julle kwaadwillig behandel” or “dié wat julle misbruik” to preserve the meaning of “despitefully use you.”\",\"translation_quote\":\"“dié seën wat julle vervloek, en bid vir dié wat julle beledig”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 564,
+    "content_evidence_truncated": false,
+    "content_sha256": "81697dd8dfb8c7d8db3899c2ce86c4ca0c3068ba8a1881e73688603738783bb7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10152
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

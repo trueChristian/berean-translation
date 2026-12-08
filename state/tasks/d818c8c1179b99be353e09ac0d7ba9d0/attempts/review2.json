@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פתיחת המכתב המצוטט; פסקה ראשונה\",\"severity\":\"minor\",\"source_quote\":\"“God grant that I write this with the same burden and spirit.”\",\"suggested_fix\":\"אפשר לתרגם את “burden” כ״עול״ או ״תחושת אחריות״, למשל: ״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותו עול ובאותה רוח.״\",\"translation_quote\":\"״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותה תחושת שליחות ורוח.״\"},{\"location\":\"הפסקה הפותחת „זו הסיבה שאנו מזהירים”; השם E. M. Bounds\",\"severity\":\"minor\",\"source_quote\":\"“men like E. M. Bounds”\",\"suggested_fix\":\"לאחד את תעתיק השם עם צורתו בפסקה המצוטטת: ״אי. אם. באונדס״.\",\"translation_quote\":\"״אי. מ. באונדס״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 957,
+    "content_evidence_truncated": false,
+    "content_sha256": "f2799e63b526f3249e92ba13a4e42aedc3909ae9e936d30a7c5da8bcc4ae9129",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3849,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6012
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

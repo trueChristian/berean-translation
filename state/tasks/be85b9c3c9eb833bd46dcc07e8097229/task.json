@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -48,18 +47,53 @@
         },
         "total_tokens": 3991
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 911,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 669,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2930,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1827,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3841
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[20]: source /article[1]/p[4]/em[2] ('start', 'em', ()); translation /article[1]/p[4] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "The following paragraphs are adapted from that description.",
+      "suggested_fix": "Следующие абзацы основаны на этом описании.",
+      "translation_quote": "Следующие абзацы взяты из этого описания."
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "It is honoring to her to hear you praise her for her qualities to others",
+      "suggested_fix": "Для неё это знак уважения, когда она слышит, как вы хвалите её качества перед другими",
+      "translation_quote": "Ей почётно слышать, как вы хвалите её качества перед другими."
+    },
+    {
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "was written with a deep burden to see that the hymn is not replaced",
+      "suggested_fix": "была написана с глубокой заботой о том, чтобы гимн не заменяли",
+      "translation_quote": "была написана с глубоким стремлением не допустить, чтобы ... гимн заменяли"
     }
   ],
+  "finished_at": "2026-12-08T08:42:39+00:00",
   "id": "be85b9c3c9eb833bd46dcc07e8097229",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "rus",
@@ -148,9 +182,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/422e537c2f0de418e92322af2dd9886da6df009db770243062c8d517f4e42586.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +202,7 @@
     "total_reserved_usd": 0.086544,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3313efd8d677d4cad3a1ec05e684e2880613fb51193f0810f0c9d2b1eb7b9b2e",
   "translation_model_actual": "gpt-6-luna"

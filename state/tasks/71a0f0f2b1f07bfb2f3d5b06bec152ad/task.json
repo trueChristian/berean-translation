@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 31517
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1006,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 890,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 20764,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 19661,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 21770
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Saved section, Luke 1:77 discussion",
-      "severity": "major",
-      "source_quote": "“remission” means to release in some cases",
-      "suggested_fix": "Change the discussion to preserve the lexical point, for example: «Ordet som her er oversatt med ‘syndenes forlatelse’, kan i noen tilfeller bety ‘frigivelse’ eller ‘frihet’ (se Lukas 4:18 ...)».",
-      "translation_quote": "Ordet «tilgivelse» betyr i noen tilfeller å sette fri"
-    },
-    {
-      "location": "Saved section, quotation and discussion of 1 Peter 3:21",
-      "severity": "major",
-      "source_quote": "“the answer of a good conscience toward God”",
-      "suggested_fix": "Translate the quoted phrase as «en bekjennelse/tilslutning fra en god samvittighet overfor Gud» (or another faithful rendering of «answer»), and adjust the following explanation accordingly; do not render it as a prayer asking for a good conscience.",
-      "translation_quote": "«en bønn til Gud om en god samvittighet»"
+      "location": "Nåde section, quoted definition",
+      "severity": "minor",
+      "source_quote": "“death in the Lake of Fire”",
+      "suggested_fix": "Replace «Ild- og svovelsjøen» with «Ildsjøen» to preserve the source’s wording without adding sulfur.",
+      "translation_quote": "«døden i Ild- og svovelsjøen»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:37+00:00",
   "id": "71a0f0f2b1f07bfb2f3d5b06bec152ad",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "nob",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.134355,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "61d187f05981036600ab486982955539f2b8709b6dab002656d529dc8cb61606",
   "translation_model_actual": "gpt-6-luna"

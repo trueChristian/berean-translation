@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "source.subtitle / translation.subtitle",
+      "severity": "minor",
+      "source_quote": "“thou maintainest my lot”",
+      "suggested_fix": "“তুমি আমার নির্ধারিত অংশ বজায় রাখ”",
+      "translation_quote": "“তুমি আমার অধিকার রক্ষা কর”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

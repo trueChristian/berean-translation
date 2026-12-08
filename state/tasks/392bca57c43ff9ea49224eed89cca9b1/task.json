@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5103
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 401,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 369,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3752,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2649,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4153
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “If you were a pagan…”",
-      "severity": "major",
-      "source_quote": "“If you were a pagan living in the Roman Empire…”",
-      "suggested_fix": "Replace “غیر قوم پرست” with “بت پرست” to convey the religious meaning of “pagan” in this context.",
-      "translation_quote": "“رومی سلطنت میں رہنے والے ایک غیر قوم پرست ہوتے”"
-    },
-    {
-      "location": "HTML, paragraph beginning “I have found that many well-meaning Christians…”",
-      "severity": "major",
-      "source_quote": "“those pagan Romans”",
-      "suggested_fix": "Replace “غیر قوم رومیوں” with “بت پرست رومیوں” to preserve the source’s religious distinction.",
-      "translation_quote": "“اُن غیر قوم رومیوں”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:25+00:00",
   "id": "392bca57c43ff9ea49224eed89cca9b1",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "urd",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086919,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0513e3948a8f733fd845ede34608a29c5a547cfe9e6ae1d23d0e1dcc5167d215",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 1\",\"severity\":\"minor\",\"source_quote\":\"“with amazing presence of mind”\",\"suggested_fix\":\"Ganti “Dengan ketenangan pikiran yang luar biasa” dengan “Dengan sigap dan penuh kecerdikan” agar menekankan kesigapan asistennya dalam menghadapi bahaya.\",\"translation_quote\":\"“Dengan ketenangan pikiran yang luar biasa”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 413,
+    "content_evidence_truncated": false,
+    "content_sha256": "7164a7323d57da35180eaac117e045d5696780b75d017ea8e5b99baac308988d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2971
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

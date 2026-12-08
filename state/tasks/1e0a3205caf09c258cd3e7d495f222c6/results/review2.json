@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "922839c0-f025-4d21-b137-bce88277f719",
+    "response_id": "chatcmpl-Esclifnfs9CF9LBbQqbdFhLTVpAKM",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10049
+    }
+  },
+  "received_at": "2026-12-08T08:42:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under «…Selvtilstrekkelighet»",
+        "severity": "minor",
+        "source_quote": "The self-made man who will say to his soul",
+        "suggested_fix": "Mannen som har skapt seg selv, og som sier til sin sjel",
+        "translation_quote": "Den selvskapte mannen som sier til sin sjel"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

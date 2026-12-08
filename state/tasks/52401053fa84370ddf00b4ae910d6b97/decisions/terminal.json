@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, quotation from 1 Peter 4:1",
+      "severity": "major",
+      "source_quote": "“armed himself … likewise with the same mind”",
+      "suggested_fix": "Replace «тем же оружием» with «тем же образом мыслей» or another rendering of “the same mind.”",
+      "translation_quote": "«вооружился … тем же оружием»"
+    },
+    {
+      "location": "Final paragraph, description of Peter",
+      "severity": "major",
+      "source_quote": "“swore in public”",
+      "suggested_fix": "Use «клялся публично» or another wording that conveys swearing an oath, rather than using profanity.",
+      "translation_quote": "«публично сквернословил»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

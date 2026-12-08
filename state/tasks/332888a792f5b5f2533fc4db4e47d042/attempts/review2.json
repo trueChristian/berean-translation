@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 2\",\"severity\":\"major\",\"source_quote\":\"Felix Manz was killed for Christ at the young age of 29.\",\"suggested_fix\":\"Felix Manz fue asesinado por causa de su fe en Cristo a la temprana edad de 29 años.\",\"translation_quote\":\"Felix Manz fue asesinado por Cristo a la temprana edad de 29 años.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 378,
+    "content_evidence_truncated": false,
+    "content_sha256": "bd0a240ca40fd41e2a80a0cc32347afa81648f8c608561d174ee73a35a30737c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6063,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4960,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6903
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 7208
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 770,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 643,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4842,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3739,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5612
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "الاقتباس الافتتاحي؛ الفقرة التي تبدأ «إن القول إن إي. إم. باوندز...»",
-      "severity": "major",
-      "source_quote": "Take off those Anabaptist glasses.",
-      "suggested_fix": "استبدل «النظارات المعمدانية الجديدة» بـ«نظارات القائلين بتجديد المعمودية» أو تعبير عربي مكافئ يحافظ على معنى Anabaptist، لا «المعمدانيين الجدد».",
-      "translation_quote": "اخلعوا تلك النظارات المعمدانية الجديدة."
-    },
-    {
-      "location": "الفقرة التي تبدأ «أولًا، سنتناول بإيجاز شديد...»؛ والفقرتان اللتان تبدآن «وأخيرًا، وهذه هي النقطة الأهم...» و«يمكن قول الكثير أيضًا...»",
-      "severity": "major",
-      "source_quote": "Anabaptism had a “kingdom gospel.” ... Evangelicalism has a different gospel than Anabaptism and other “kingdom Christians.” ... people of Anabaptist heritage. ... among Anabaptist people.",
-      "suggested_fix": "وحّد ترجمة Anabaptism وAnabaptist في هذه المواضع بصيغة عربية دقيقة مثل «القائلون بتجديد المعمودية» و«حركة القائلين بتجديد المعمودية»، بدل «حركة تجديد المعمودية» و«المعمدانيين الجدد»، حتى لا يُفهم المصطلح على أنه معمدانيون جدد أو حركة تجديد للمعمودية.",
-      "translation_quote": "«حركة تجديد المعمودية»؛ «المعمدانيين الجدد»؛ «ذوي التراث المعمداني الجديد»؛ «بين المعمدانيين الجدد»."
-    },
-    {
-      "location": "الفقرة التي تبدأ «لهذا نصدر تحذيرات بشأن رجال مثل إي. إم. باوندز...»؛ الاقتباس المنسوب إلى بيلي صنداي",
-      "severity": "major",
-      "source_quote": "“The man who breaks all the rules but at last dies fighting in the trenches is better than you God-forsaken mutts who won’t enlist.”",
-      "suggested_fix": "صحح وصف المخاطَبين بحيث يفيد أنهم «ممن تخلى الله عنهم» أو «الذين هجرهم الله»، لا أنهم هم الذين تخلوا عن الله؛ مثل: «أفضل منكم، أيها الأوغاد الذين تخلى الله عنهم ولا تريدون الالتحاق بالجيش».",
-      "translation_quote": "«أفضل منكم أيها الأوغاد الذين تخليتم عن الله ولا تريدون الالتحاق بالجيش»."
+      "location": "الفقرة الثانية من الرد؛ تشبيه القسيس في بيت الدعارة",
+      "severity": "minor",
+      "source_quote": "“not teach against fornication and adultery”",
+      "suggested_fix": "استبدل «الزنى والفجور» بـ«الزنى والخيانة الزوجية» لتمييز معنى adultery في العبارة.",
+      "translation_quote": "«ولا يعلّم ضد الزنى والفجور»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:28+00:00",
   "id": "41a600ca76a9d8fa2472f14ebcf68f65",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ara",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

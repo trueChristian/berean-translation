@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Sacred Picklocks\",\"suggested_fix\":\"أدوات مقدسة لانتزاع الأقفال\",\"translation_quote\":\"أدوات مقدسة لفتح الأقفال\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 276,
+    "content_evidence_truncated": false,
+    "content_sha256": "05f89077c1c1c2299802e2c7398c6a324e7c2498e0a2638663e406590d97580b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 385,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 307,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2167
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

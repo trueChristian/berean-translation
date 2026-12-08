@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4723
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 710,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 618,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3553,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2450,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4263
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "अंतिम अनुच्छेद",
-      "severity": "major",
-      "source_quote": "Let God liberate self",
-      "suggested_fix": "परमेश्वर को आपको आत्म-केंद्रितता से मुक्त करने दें",
-      "translation_quote": "परमेश्वर को आत्म-केंद्रितता से मुक्त करने दें"
+      "location": "HTML paragraph 7",
+      "severity": "minor",
+      "source_quote": "we’ve lived preoccupied with ourselves",
+      "suggested_fix": "हम अपने ही बारे में सोचने में डूबे रहे",
+      "translation_quote": "हम अपने ही विचारों में डूबे रहे"
     }
   ],
+  "finished_at": "2026-12-08T08:42:26+00:00",
   "id": "3d75e3697b67b553d8a350c4bf640ded",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "hin",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086786,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "44eba36b61fc4cfd7b8d0e13ff4197ace507fa621574d7b5bf1e8c46bfe0d44c",
   "translation_model_actual": "gpt-6-luna"

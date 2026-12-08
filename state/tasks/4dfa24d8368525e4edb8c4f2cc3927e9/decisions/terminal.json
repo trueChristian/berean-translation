@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Em 1968”",
+      "severity": "major",
+      "source_quote": "“to allow it to accept same sex marriages into membership”",
+      "suggested_fix": "“para permitir que aceitasse em seu rol de membros pessoas em casamentos entre pessoas do mesmo sexo”",
+      "translation_quote": "“para permitir que aceitasse casamentos entre pessoas do mesmo sexo como membros”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 9676
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1004,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 766,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6575,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5472,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7579
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "html, paragraph beginning “Hivi karibuni jeshi…”",
+      "location": "Paragraph under “…Kufanya jambo la kufurahisha pamoja na watoto wangu”",
       "severity": "major",
-      "source_quote": "“our compound in the village was taken over by the local army”",
-      "suggested_fix": "Badilisha “jeshi la eneo hilo lilichukua makazi yetu kwenye kijiji” kuwa “jeshi la eneo hilo lilichukua udhibiti wa kiwanja chetu kijijini” ili kuhifadhi maana ya compound kuchukuliwa na jeshi.",
-      "translation_quote": "“jeshi la eneo hilo lilichukua makazi yetu kwenye kijiji”"
+      "source_quote": "Tucked into corners here and there I find all the common flowers I was used to seeing in the states.",
+      "suggested_fix": "Yakiwa yamejisitiri kwenye pembe huku na kule, ninakuta maua yote ya kawaida ambayo nilizoea kuyaona Marekani.",
+      "translation_quote": "Nikiwa nimejificha kwenye pembe huku na kule, ninapata maua yote ya kawaida ambayo nilizoea kuyaona Marekani."
     },
     {
-      "location": "html, paragraph beginning “Mume wangu amechoka…”",
-      "severity": "major",
-      "source_quote": "“to ‘heap on coals of fire’ by giving the angry army officer a solar panel and a transformer”",
-      "suggested_fix": "Rekebisha “kumkusanyia makaa ya moto” kuwa “kumwekea makaa ya moto” au msemo mwingine wa Kiswahili unaowasilisha maana ya kumtendea adui wema kwa kumpa paneli ya sola na transfoma.",
-      "translation_quote": "“ili ‘kumkusanyia makaa ya moto’ afisa wa jeshi aliyekasirika”"
-    },
-    {
-      "location": "html, paragraph beginning “Mume wangu amechoka…”",
-      "severity": "major",
-      "source_quote": "“It’s our reasonable service.”",
-      "suggested_fix": "Badilisha “Hiyo ndiyo huduma yetu ya busara” kuwa “Hiyo ndiyo wajibu wetu unaofaa” ili kuwasilisha maana ya reasonable service, si huduma inayotolewa kwa busara.",
-      "translation_quote": "“Hiyo ndiyo huduma yetu ya busara.”"
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A close-up of a pink flower spanning the article’s two-page background",
+      "suggested_fix": "Picha ya karibu ya ua la rangi ya waridi linaloenea kwenye mandhari ya kurasa mbili za makala",
+      "translation_quote": "Picha ya karibu ya ua la waridi linaloenea kwenye mandhari ya kurasa mbili za makala"
     }
   ],
+  "finished_at": "2026-12-08T08:42:32+00:00",
   "id": "58e75f59ba70f121f732d55e73a547f6",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swa",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.088741,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "acbad956acbc0ba297dd9987580b31ba6d564249f37c4797bf87680f76b1dffc",
   "translation_model_actual": "gpt-6-luna"

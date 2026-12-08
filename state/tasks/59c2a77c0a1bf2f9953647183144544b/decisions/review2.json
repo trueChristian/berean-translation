@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 1",
+      "severity": "minor",
+      "source_quote": "on the underside of the cathedral dome",
+      "suggested_fix": "החליפו ל„בצדה התחתון של כיפת הקתדרלה” כדי להתאים את כינוי השייכות למין הדקדוקי של „כיפה”.",
+      "translation_quote": "על צדו התחתון של כיפת הקתדרלה"
+    },
+    {
+      "location": "פסקה 3",
+      "severity": "minor",
+      "source_quote": "made Himself of no reputation",
+      "suggested_fix": "שקלו „ויתר על מעמדו” במקום „הפך את עצמו לחסר מוניטין”, כדי לבטא את הרעיון של ויתור על מעמד ולא של היעדר מוניטין.",
+      "translation_quote": "הפך את עצמו לחסר מוניטין"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

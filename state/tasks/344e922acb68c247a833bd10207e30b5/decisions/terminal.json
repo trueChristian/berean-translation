@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "section",
+      "severity": "minor",
+      "source_quote": "ENCOURAGEMENT FOR YOUNGER SISTERS",
+      "suggested_fix": "ПОДДЕРЖКА МЛАДШИХ СЕСТЁР",
+      "translation_quote": "НАСТАВЛЕНИЯ ДЛЯ МЛАДШИХ СЕСТЁР"
+    },
+    {
+      "location": "html, paragraph beginning “Before we can have properly meaningful relationships”",
+      "severity": "minor",
+      "source_quote": "Sister A is not secure, so she says things to try to gain security in the people around her.",
+      "suggested_fix": "Сестра А не обрела уверенности во Христе и говорит что-то, пытаясь найти уверенность в окружающих.",
+      "translation_quote": "Сестра А не уверена в себе и говорит что-то, пытаясь обрести уверенность в окружающих."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

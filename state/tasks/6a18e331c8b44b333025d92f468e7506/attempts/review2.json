@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Baada ya wiki 11 gerezani”\",\"severity\":\"major\",\"source_quote\":\"“on the march to the execution site”\",\"suggested_fix\":\"Replace “mahali pa kunyong’wa” with “mahali pa kutekeleza hukumu” so the location is not specifically described as a place of hanging.\",\"translation_quote\":\"“wakati wa safari ya kwenda mahali pa kunyong’wa”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ac5c2a23fd00b90f41d41fda5612cf99c64ae1064b8ab745b9f5c158cdaac86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8503
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

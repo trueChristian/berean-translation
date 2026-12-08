@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Gedicht, zweite Strophe",
+      "severity": "minor",
+      "source_quote": "Ne’er think the vic’try won, / Nor lay thine armor down, / Thy arduous work will not be done / ‘Til thou obtain thy crown.",
+      "suggested_fix": "Die Anrede durchgehend angleichen, zum Beispiel: „Denk nie, der Sieg sei errungen, / leg niemals deine Rüstung ab. / Deine mühevolle Arbeit wird nicht getan sein, / bis du deine Krone erhältst.“",
+      "translation_quote": "Denkt nie, der Sieg sei errungen, / legt niemals eure Rüstung ab. / Deine mühevolle Arbeit wird nicht getan sein, / bis du deine Krone erhältst."
+    },
+    {
+      "location": "Absatz beginnend „All das erfordert …“",
+      "severity": "minor",
+      "source_quote": "so that I am prayed up, rested up",
+      "suggested_fix": "„damit ich genug gebetet habe und ausgeruht bin“",
+      "translation_quote": "damit ich gebetsbereit und ausgeruht bin"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

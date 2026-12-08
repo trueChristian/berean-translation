@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 10056
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 805,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 692,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6842,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5739,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7647
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[92]: source /article[1]/p[29] ('end', 'p'); translation /article[1]/p[29]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Párrafo sobre el hundimiento del Ville du Havre",
+      "severity": "major",
+      "source_quote": "“on November 22 at 2:00 a.m.”",
+      "suggested_fix": "“el 22 de noviembre a las 2:00 de la madrugada”",
+      "translation_quote": "“el 22 de noviembre a las 2:00”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:39+00:00",
   "id": "9abc152e4e02f2270262284107e965f6",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "spa",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/36ee7ff4e8430e4e9abde2f3cb89180e77cc36e5a8fb287cd6efd8bcc20cf234.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.08899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8b1a3427fc872210ad92a7a74ab275fa1687d523ea7b6468ae66a8303bc7900a",
   "translation_model_actual": "gpt-6-luna"

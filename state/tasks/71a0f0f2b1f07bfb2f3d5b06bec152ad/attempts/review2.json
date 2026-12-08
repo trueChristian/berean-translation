@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Nåde section, quoted definition\",\"severity\":\"minor\",\"source_quote\":\"“death in the Lake of Fire”\",\"suggested_fix\":\"Replace «Ild- og svovelsjøen» with «Ildsjøen» to preserve the source’s wording without adding sulfur.\",\"translation_quote\":\"«døden i Ild- og svovelsjøen»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "391ee851311b2394f374ec6630efee807c9979efecb9647d467e94ba8beed833",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21770
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

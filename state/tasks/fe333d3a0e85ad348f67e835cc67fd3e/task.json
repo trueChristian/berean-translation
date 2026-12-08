@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 13667
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1193,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 828,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9084,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7981,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10277
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[136]: source /article[1]/p[18]/em[4] ('start', 'em', ()); translation /article[1]/p[18] ('end', 'p')",
-      "translation_quote": ""
+      "location": "首段引文（耶利米书 8:20-22）",
+      "severity": "major",
+      "source_quote": "“I am black; astonishment hath taken hold on me.”",
+      "suggested_fix": "将“我哀痛惊惶，抓住了我”改为“我面色发黑；惊骇抓住了我”，保留原文的“发黑”意象及惊骇临到的意思。",
+      "translation_quote": "“我哀痛惊惶，抓住了我”"
+    },
+    {
+      "location": "诗篇 32:3-4 引文",
+      "severity": "major",
+      "source_quote": "“my moisture is turned into the drought of summer”",
+      "suggested_fix": "将“我的精液耗尽，如同夏天的干旱”改为“我的精力枯竭，如同夏天干旱”，避免把泛指身体水分或精力的“moisture”误译为“精液”。",
+      "translation_quote": "“我的精液耗尽，如同夏天的干旱”"
+    },
+    {
+      "location": "第二段，约瑟与以实玛利人的叙述",
+      "severity": "minor",
+      "source_quote": "“the envied Joseph”",
+      "suggested_fix": "将“令人羡慕的约瑟”改为“被人嫉妒的约瑟”，以保留原文中约瑟是遭嫉妒对象的意思。",
+      "translation_quote": "“令人羡慕的约瑟”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:40+00:00",
   "id": "fe333d3a0e85ad348f67e835cc67fd3e",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "cmn",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/028c28ca6f2245812ec758aa00931a1427c824d59f5c7ed5ffb52205e0a0ad10.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.090259,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7b44abea6c766f990a54f96ecf95fd3e8eec472335bd23c7647a651b76f9bc33",
   "translation_model_actual": "gpt-6-luna"

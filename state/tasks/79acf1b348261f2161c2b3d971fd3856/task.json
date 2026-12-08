@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 13149
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 797,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 628,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8923,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7820,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9720
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Biblical Imperative, Philippians 4:11–13 quotation",
-      "severity": "major",
-      "source_quote": "“I can do all things through Christ which strengtheneth me”",
-      "suggested_fix": "End the quotation with «Alt makter jeg i Kristus, som gjør meg sterk» so the explicit reference to Christ is preserved.",
-      "translation_quote": "«Alt makter jeg i ham som gjør meg sterk»"
+      "location": "Article paragraph 3",
+      "severity": "minor",
+      "source_quote": "in her rapidly advancing years",
+      "suggested_fix": "«i takt med at hun ble eldre»",
+      "translation_quote": "i sin raskt fremskridende alderdom"
+    },
+    {
+      "location": "Article paragraph 10",
+      "severity": "minor",
+      "source_quote": "few silver linings present themselves without a dark cloud somewhere nearby",
+      "suggested_fix": "«det sjelden dukker opp et lyspunkt uten at det også finnes en mørk sky et sted i nærheten»",
+      "translation_quote": "det sjelden viser seg en sølvkant uten at det finnes en mørk sky et sted i nærheten"
     }
   ],
+  "finished_at": "2026-12-08T08:42:38+00:00",
   "id": "79acf1b348261f2161c2b3d971fd3856",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nob",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090253,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6-luna"

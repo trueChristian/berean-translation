@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"ইশাইয় ৪৭:৩-এর উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“I will take vengeance, and I will not meet thee as a man.”\",\"suggested_fix\":\"“আমি প্রতিশোধ নেব, তোমার সঙ্গে মানুষের মতো আচরণ করব না।”\",\"translation_quote\":\"“আমি প্রতিশোধ নেব, কারও সঙ্গে সদয়ভাবে সাক্ষাৎ করব না।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 576,
+    "content_evidence_truncated": false,
+    "content_sha256": "3bc638d64189aea895971693644433f8d77ee98791d64a1aca8e1b4c1398fb1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1027,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 901,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15308
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

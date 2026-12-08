@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, opening line",
+      "severity": "major",
+      "source_quote": "O, Lord, breathe your life in each word that I speak;",
+      "suggested_fix": "يا رب، انفخ حياتك في كل كلمة أنطق بها؛",
+      "translation_quote": "يا رب، أنفخ حياتك في كل كلمة أنطق بها؛"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Warm sunset sky behind silhouetted palm fronds",
+      "suggested_fix": "سماء غروب دافئة خلف سعف نخيل تظهر كظلال",
+      "translation_quote": "سماء غروب دافئة خلف سعف نخيل تبدو ظلية"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

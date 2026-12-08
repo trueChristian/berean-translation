@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “…Kufanya jambo la kufurahisha pamoja na watoto wangu”",
+      "severity": "major",
+      "source_quote": "Tucked into corners here and there I find all the common flowers I was used to seeing in the states.",
+      "suggested_fix": "Yakiwa yamejisitiri kwenye pembe huku na kule, ninakuta maua yote ya kawaida ambayo nilizoea kuyaona Marekani.",
+      "translation_quote": "Nikiwa nimejificha kwenye pembe huku na kule, ninapata maua yote ya kawaida ambayo nilizoea kuyaona Marekani."
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A close-up of a pink flower spanning the article’s two-page background",
+      "suggested_fix": "Picha ya karibu ya ua la rangi ya waridi linaloenea kwenye mandhari ya kurasa mbili za makala",
+      "translation_quote": "Picha ya karibu ya ua la waridi linaloenea kwenye mandhari ya kurasa mbili za makala"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

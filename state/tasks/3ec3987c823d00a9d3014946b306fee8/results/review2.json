@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "32fee2db-8808-4d2f-9039-79a2628d83a4",
+    "response_id": "chatcmpl-EsckgDaaAJtUuRPHr3DmEx1oqBLI9",
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10008,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12094
+    }
+  },
+  "received_at": "2026-12-08T08:42:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पाठ को लागू करना > मूर्खता के जाल से बचना, पहला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“People with a sanguine nature might feel they are better than those with a melancholy temperament”",
+        "suggested_fix": "“आशावादी स्वभाव के लोग सोच सकते हैं कि वे उदास स्वभाव वालों से बेहतर हैं”",
+        "translation_quote": "“गंभीर स्वभाव के लोग सोच सकते हैं कि वे उदास स्वभाव वालों से बेहतर हैं”"
+      },
+      {
+        "location": "पाठ को लागू करना, अपने न्यायी से मेल-मिलाप वाले अनुच्छेद का अंतिम वाक्य",
+        "severity": "major",
+        "source_quote": "“If we hear ‘Well done, good and faithful servant,’ then all of life will have been worth it.”",
+        "suggested_fix": "“यदि हम सुनें, ‘शाबाश, अच्छे और विश्वासयोग्य दास,’ तो जीवन का सब कुछ सार्थक रहा होगा।”",
+        "translation_quote": "“यदि हम सुनें, ‘धन्य, अच्छे और विश्वासयोग्य दास,’ तो जीवन का सब कुछ सार्थक रहा होगा।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

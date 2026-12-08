@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 14557
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1047,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 833,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9773,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8670,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10820
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "VI, paragraphs beginning “Tatu, kuhusu upanga…” and “Mwishowe…”",
-      "severity": "major",
-      "source_quote": "“Shall one be a magistrate if one should be chosen as such?”; “The government magistracy is according to the flesh”",
-      "suggested_fix": "Tumia “mtawala/afisa wa serikali” badala ya “hakimu” katika swali kuhusu kushika wadhifa huo, na badala ya “Mahakama ya serikali” tumia “utawala wa serikali” katika ulinganisho wa wadhifa wa serikali na ule wa Mkristo.",
-      "translation_quote": "“Je, mtu atakuwa hakimu iwapo atachaguliwa kuwa hivyo?”; “Mahakama ya serikali ni ya kimwili”"
+      "location": "Lead paragraph",
+      "severity": "minor",
+      "source_quote": "“Michael Sattler, was tortured and burned at the stake!”",
+      "suggested_fix": "Replace “kwenye mti wa mateso” with “kwenye mti wa kuchomewa” or “kwenye kigingi cha kuchomewa” to convey execution by burning at the stake.",
+      "translation_quote": "“Michael Sattler, aliteswa na kuchomwa kwenye mti wa mateso!”"
+    },
+    {
+      "location": "Section III, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“All who lie in evil have no part in the good.”",
+      "suggested_fix": "Replace “wanaolala katika uovu” with “wanaoishi katika uovu” to avoid suggesting literal sleep.",
+      "translation_quote": "“Wote wanaolala katika uovu hawana sehemu katika mema.”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:18+00:00",
   "id": "0829371e71e41ab1a5718666d9c9a370",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090623,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9fe7553d37252f89a4b2aefd4d1355c2eca089cdfe0ac72dbe17eb43b5533d7",
   "translation_model_actual": "gpt-6-luna"

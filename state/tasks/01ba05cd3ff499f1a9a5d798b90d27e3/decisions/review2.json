@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First letter, paragraph 2",
+      "severity": "major",
+      "source_quote": "We have had some of the articles translated into the language of the Basotho people.",
+      "suggested_fix": "Έχουμε φροντίσει να μεταφραστούν μερικά από τα άρθρα στη γλώσσα των Μπάσοτο.",
+      "translation_quote": "Έχουμε μεταφράσει μερικά από τα άρθρα στη γλώσσα των Μπάσοτο."
+    },
+    {
+      "location": "Second letter, paragraph 2",
+      "severity": "minor",
+      "source_quote": "they are a great encouragement to me in my ‘plain walk’.",
+      "suggested_fix": "και αποτελούν μεγάλη ενθάρρυνση για μένα στην απλή, σεμνή χριστιανική μου πορεία.",
+      "translation_quote": "και με ενθαρρύνουν πολύ στον «απλό τρόπο ζωής» μου."
+    },
+    {
+      "location": "Second letter, paragraph 2",
+      "severity": "minor",
+      "source_quote": "With no likeminded brotherhood of brothers and sisters nearby for regular Sunday worship",
+      "suggested_fix": "Χωρίς κοντά μου μια αδελφότητα ομοϊδεατών, αδελφών εν Χριστώ, για τακτική λατρεία τις Κυριακές",
+      "translation_quote": "Χωρίς κοντινή αδελφότητα αδελφών και αδελφών εν Χριστώ για τακτική λατρεία τις Κυριακές"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

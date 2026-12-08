@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第3项末段，提摩太前书 1:20 引文\",\"severity\":\"minor\",\"source_quote\":\"“that they may learn not to blaspheme.”\",\"suggested_fix\":\"将引文末句改为“使他们学会不再亵渎上帝。”，以保留“学会”的意思。\",\"translation_quote\":\"“使他们受管教，不再亵渎上帝。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 392,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ff6b301f50654ec6e04935d1dc3cae4e3921b08db62cc16265fe0649c33ba80",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 522,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 395,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3904
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

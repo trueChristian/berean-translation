@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 2431
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 640,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1887,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 784,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2527
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, final paragraph",
-      "severity": "major",
-      "source_quote": "“for He is an ever-present tutor … and He is at our side”",
-      "suggested_fix": "Replace both instances of “Εκείνο” with a personal reference to the Spirit, such as “γιατί είναι πάντοτε παρών δάσκαλος … και βρίσκεται στο πλευρό μας,” preserving the sentence’s existing structure.",
-      "translation_quote": "“γιατί Εκείνο είναι ένας πάντοτε παρών δάσκαλος … και Εκείνο βρίσκεται στο πλευρό μας”"
-    },
-    {
-      "location": "Title and final paragraph",
+      "location": "Paragraph 1",
       "severity": "minor",
-      "source_quote": "“Sacred Picklocks”; “Prayer and faith are sacred picklocks”",
-      "suggested_fix": "Use a term specifically meaning lock picks, such as “Ιερά εργαλεία παραβίασης κλειδαριών” in the title and “ιερά εργαλεία παραβίασης κλειδαριών” in the paragraph.",
-      "translation_quote": "“Ιερά εργαλεία διάρρηξης”; “ιερά εργαλεία διάρρηξης”"
+      "source_quote": "“pray over that text”",
+      "suggested_fix": "Consider «προσευχήσου πάνω σε εκείνο το κείμενο» or «προσευχήσου γι’ αυτό το κείμενο», depending on the intended sense, to avoid suggesting only praying for the text.",
+      "translation_quote": "«προσευχήσου για εκείνο το κείμενο»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:17+00:00",
   "id": "02ceaee584fde5bf5c291375751b0cf8",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ell",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.0859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "993727d456db61a03bb587e6d73eda789c6ce282571077c9e9f700b88be3565d",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 8811
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 801,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 763,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6166,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5063,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6967
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Final blockquote, 1 Pet. 4:7",
-      "severity": "major",
-      "source_quote": "“be ye therefore sober, and watch unto prayer.”",
-      "suggested_fix": "Vervang die aangehaalde sin met: “wees daarom nugter en waak in gebed.”",
-      "translation_quote": "“wees daarom ingetoë en nugter, sodat julle kan bid.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:32+00:00",
   "id": "58e029ac479614e88843b552f982b2ae",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "afr",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088395,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3a8c117da9efc97418bc6f93db5838a1cb5b0cad03314d287231a81c3b483235",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Psalm 23:2 quotation\",\"severity\":\"major\",\"source_quote\":\"“He maketh me to lie down in green pastures: he leadeth me beside the still waters”\",\"suggested_fix\":\"”وہ مجھے ہری ہری چراگاہوں میں لٹا دیتا ہے۔ وہ مجھے پُرسکون پانیوں کے پاس لے جاتا ہے“\",\"translation_quote\":\"”وہ مجھے ہری ہری چراگاہوں میں بٹھاتا ہے۔ وہ مجھے راحت کے چشموں کے پاس لے جاتا ہے“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 567,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b17f4fccf5b0b15836583fda7d26f865a18a6597d01bacdf2a4e6673db0de59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3541
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

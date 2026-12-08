@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 16645
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 833,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 729,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11459,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10356,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12292
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Sección «Santidad», cita de Romanos 12:1",
-      "severity": "major",
-      "source_quote": "“which is your reasonable service”",
-      "suggested_fix": "Añadir al final de la cita, antes de la referencia, una traducción de esta cláusula, por ejemplo: «que es su culto racional»; conservar la etiqueta de referencia «(Romanos 12:1)».",
-      "translation_quote": "La cita termina con «santo y agradable a Dios» y no incluye el sentido de “which is your reasonable service”. "
+      "location": "Denny Kenaston > End Reward, quotation of Matthew 25:21",
+      "severity": "minor",
+      "source_quote": "“Well done, thou good and faithful servant”",
+      "suggested_fix": "«¡Bien hecho, siervo bueno y fiel!»",
+      "translation_quote": "«Bien, buen siervo y fiel»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:18+00:00",
   "id": "0ad76ed8d73e272dc8eedea716e77479",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "spa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.091835,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8f866c2ea8cfd79b5cb510d43ce201f06e473914308a88859653bf9b64f60149",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 20\",\"severity\":\"major\",\"source_quote\":\"Those who had been spectators on the day of the execution\",\"suggested_fix\":\"जो लोग मृत्युदंड दिए जाने के दिन तमाशबीन बने खड़े थे\",\"translation_quote\":\"जो लोग फाँसी के दिन तमाशबीन बने खड़े थे\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "54e60e8699f8f0ad1ba2b755ba736a2e53e61c29ca57fb219163758e6720651f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8658
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

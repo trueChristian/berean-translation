@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "पाँचवाँ अनुच्छेद, रोमियों 13:2 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation”",
+      "suggested_fix": "“इसलिये जो कोई अधिकार का विरोध करता है, वह परमेश्वर की स्थापित व्यवस्था का विरोध करता है; और जो विरोध करते हैं वे अपने ऊपर दण्डाज्ञा लाते हैं” (रोमियों 13:2)।",
+      "translation_quote": "“इसलिये जो कोई अधिकार का विरोध करता है, वह परमेश्वर की आज्ञा का विरोध करता है; और जो विरोध करते हैं वे दण्ड पाएँगे”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

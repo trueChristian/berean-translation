@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 5680
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 526,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 494,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4128,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3025,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4654
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning «Lo so»",
-      "severity": "major",
-      "source_quote": "The phone didn’t open up. It was locked with a password.",
-      "suggested_fix": "Replace «Il telefono non si accese» with «Il telefono non si sbloccò»: the issue was that the phone was locked, not that it failed to turn on.",
-      "translation_quote": "Il telefono non si accese. Era bloccato con una password."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:21+00:00",
   "id": "2377a10477924a135f68751ec428a259",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ita",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087111,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "750cd136435e7f47140831183d132f119aa09f2607b366e72357cf45610f9bb0",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, অনুচ্ছেদ ২",
+      "severity": "major",
+      "source_quote": "“I must have a time for this duty, and stated time”",
+      "suggested_fix": "এই কর্তব্যের জন্য আমার একটি নির্দিষ্ট সময়—নিয়মিত নির্ধারিত সময়—থাকতেই হবে।",
+      "translation_quote": "“এই কর্তব্য পালনের জন্য আমার একটি নির্দিষ্ট সময় চাই”"
+    },
+    {
+      "location": "HTML, অনুচ্ছেদ ৭",
+      "severity": "major",
+      "source_quote": "“if I do not, I shall not grow in grace”",
+      "suggested_fix": "“তা না করলে আমি অনুগ্রহে বেড়ে উঠব না।”",
+      "translation_quote": "“তা না করলে আমি অনুগ্রহে বেড়ে উঠব না।”"
+    },
+    {
+      "location": "HTML, অনুচ্ছেদ ৮",
+      "severity": "major",
+      "source_quote": "“Declension, inconsistency, formality, and backsliding, all begin in the closet”",
+      "suggested_fix": "“আত্মিক অবনতি, অসংগতি, আচারসর্বস্বতা ও বিশ্বাসচ্যুতি—সবকিছুর শুরু নির্জন প্রার্থনার স্থানেই”",
+      "translation_quote": "“আত্মিক অবনতি, অসংগতি, আচারসর্বস্বতা ও বিশ্বাসচ্যুতি—সবকিছুর শুরু নির্জন কক্ষে”"
+    },
+    {
+      "location": "HTML, অনুচ্ছেদ ৮",
+      "severity": "major",
+      "source_quote": "“Away from God’s presence,” He will “take His Holy Spirit from us.”",
+      "suggested_fix": "“ঈশ্বরের উপস্থিতি থেকে দূরে” গেলে, তিনি “আমাদের কাছ থেকে তাঁর পবিত্র আত্মাকে নিয়ে নেবেন।”",
+      "translation_quote": "“ঈশ্বরের উপস্থিতি থেকে দূরে” গেলে, তিনি “আমাদের কাছ থেকে তাঁর পবিত্র আত্মাকে নিয়ে নেবেন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

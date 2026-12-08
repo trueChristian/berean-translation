@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5315
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 627,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 589,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3606,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2503,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4233
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 2 (Elijah’s quoted answer)",
-      "severity": "major",
-      "source_quote": "“I have been very jealous for the Lord God of hosts”",
-      "suggested_fix": "Replace «Έχω ζηλέψει πολύ για τον Κύριο» with «Έχω μεγάλο ζήλο για τον Κύριο, τον Θεό των δυνάμεων» so the line conveys Elijah’s zeal for God rather than envy.",
-      "translation_quote": "«Έχω ζηλέψει πολύ για τον Κύριο, τον Θεό των δυνάμεων»"
-    },
-    {
-      "location": "HTML, paragraph 4",
-      "severity": "minor",
-      "source_quote": "“burn the dross from your gold”",
-      "suggested_fix": "Replace «να κάψει τις σκουριές από το χρυσάφι σου» with «να κάψει τις ακαθαρσίες από το χρυσάφι σου» to preserve the image of refining gold by burning away impurities.",
-      "translation_quote": "«να κάψει τις σκουριές από το χρυσάφι σου»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:37+00:00",
   "id": "7732ea1cd8ffab853a701505f1eea413",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086704,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e525bc68278c1455127f699d9e5ba84f69506c53a728fe4ae11b3b1b932eb3ca",
   "translation_model_actual": "gpt-6-luna"

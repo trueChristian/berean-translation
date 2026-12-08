@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre el hundimiento del Ville du Havre\",\"severity\":\"major\",\"source_quote\":\"“on November 22 at 2:00 a.m.”\",\"suggested_fix\":\"“el 22 de noviembre a las 2:00 de la madrugada”\",\"translation_quote\":\"“el 22 de noviembre a las 2:00”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 327,
+    "content_evidence_truncated": false,
+    "content_sha256": "9748c1f93f7d9e0e6861c6dcef3f0fc64770c917d92face4d0d5dff7d2a7d70e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7647
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

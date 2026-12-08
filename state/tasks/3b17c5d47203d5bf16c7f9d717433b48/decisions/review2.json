@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о различиях мужской и женской одежды; предложение о «breeches»",
+      "severity": "major",
+      "source_quote": "These pants were called “breeches” in the KJV.",
+      "suggested_fix": "В Синодальном переводе Библии они называются «портами»; в переводе короля Якова (KJV) — “breeches”.",
+      "translation_quote": "В Синодальном переводе Библии они называются «порты»."
+    },
+    {
+      "location": "Абзац о мужской одежде; цитата из Исхода 28:42",
+      "severity": "major",
+      "source_quote": "from the loins even unto the thighs they shall reach.",
+      "suggested_fix": "Заменить «от чресл до голеней» на «от чресл до бедер».",
+      "translation_quote": "от чресл до голеней должны быть они"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

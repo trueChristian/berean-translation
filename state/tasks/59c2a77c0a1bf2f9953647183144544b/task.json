@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 3307
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 682,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2400,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1297,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3299
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“made Himself of no reputation”",
-      "suggested_fix": "Replace „חסר שם” with „חסר מוניטין” to convey that he made himself of no reputation, not that he became nameless.",
-      "translation_quote": "„והפך את עצמו לחסר שם”"
+      "location": "פסקה 1",
+      "severity": "minor",
+      "source_quote": "on the underside of the cathedral dome",
+      "suggested_fix": "החליפו ל„בצדה התחתון של כיפת הקתדרלה” כדי להתאים את כינוי השייכות למין הדקדוקי של „כיפה”.",
+      "translation_quote": "על צדו התחתון של כיפת הקתדרלה"
     },
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“So that He in us might be all that He allowed the Father to be in Him—everything; without Whom He could do nothing.”",
-      "suggested_fix": "Replace „וכך, באמצעותנו, הוא יהיה כל מה שאפשר לאב להיות בו — הכול; ובלעדיו לא היה יכול לעשות דבר” with „כדי שהוא, בתוכנו, יהיה כל מה שאִפשר לאב להיות בו — הכול; בלעדיו הוא לא יכול היה לעשות דבר.”",
-      "translation_quote": "„וכך, באמצעותנו, הוא יהיה כל מה שאפשר לאב להיות בו — הכול; ובלעדיו לא היה יכול לעשות דבר.”"
+      "location": "פסקה 3",
+      "severity": "minor",
+      "source_quote": "made Himself of no reputation",
+      "suggested_fix": "שקלו „ויתר על מעמדו” במקום „הפך את עצמו לחסר מוניטין”, כדי לבטא את הרעיון של ויתור על מעמד ולא של היעדר מוניטין.",
+      "translation_quote": "הפך את עצמו לחסר מוניטין"
     }
   ],
+  "finished_at": "2026-12-08T08:42:33+00:00",
   "id": "59c2a77c0a1bf2f9953647183144544b",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "heb",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.0863,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5a7cb5588298b06a3afe82b6a8836ecbf06e1d2638683b15378de3191e8a0118",
   "translation_model_actual": "gpt-6-luna"

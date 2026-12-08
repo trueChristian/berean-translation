@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“that baked little miracle cakes out of thin air”",
+      "suggested_fix": "«que coció pequeños pasteles milagrosos de la nada»",
+      "translation_quote": "«que hizo aparecer pequeños pasteles milagrosos de la nada»"
+    },
+    {
+      "location": "HTML, blockquote, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“the gates of hell shall not prevail against it!”",
+      "suggested_fix": "«¡las puertas del infierno no prevalecerán contra ella!»",
+      "translation_quote": "«las puertas del Hades no prevalecerán contra ella»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

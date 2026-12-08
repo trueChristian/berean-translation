@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Anna’s statement after the sinking",
+      "severity": "minor",
+      "source_quote": "“He will make me understand and accept His will.”",
+      "suggested_fix": "”Han ska få mig att förstå och acceptera sin vilja.”",
+      "translation_quote": "”Han ska hjälpa mig att förstå och acceptera hans vilja.”"
+    },
+    {
+      "location": "Third hymn stanza",
+      "severity": "minor",
+      "source_quote": "“My sin, not in part but the whole,”",
+      "suggested_fix": "”Min synd, inte till en del utan helt och hållet,”",
+      "translation_quote": "”Min synd, inte bara delvis, utan allihop,”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

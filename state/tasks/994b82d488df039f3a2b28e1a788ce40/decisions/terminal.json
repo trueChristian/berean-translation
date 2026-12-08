@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Humility of Jesus, Philippians 2:5–11 quotation",
+      "severity": "major",
+      "source_quote": "“thought it not robbery to be equal with God”",
+      "suggested_fix": "Replace with a rendering conveying that he did not regard equality with God as something to seize or cling to, for example: ״לא ראה בשוויון עם אלוהים דבר שיש להיאחז בו״.",
+      "translation_quote": "״לא חשב לשלול לעצמו את השוויון עם אלוהים״"
+    },
+    {
+      "location": "Lord Jesus—“the Benevolent Despot,” Psalm 16:11 quotation",
+      "severity": "major",
+      "source_quote": "“In thy presence is fulness of joy”",
+      "suggested_fix": "Translate the meaning as joy found in God’s presence, for example: ״בִּנְוכחותך שובע שמחות״.",
+      "translation_quote": "״מלא שמחה את פניך״"
+    },
+    {
+      "location": "Lord Jesus—“the Benevolent Despot,” paragraph after Psalm 16:11",
+      "severity": "major",
+      "source_quote": "“to live is Christ”",
+      "suggested_fix": "Use wording that means that living is Christ, for example: ״לחיות — פירושו המשיח״.",
+      "translation_quote": "״החיים הם המשיח״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,75 @@
         },
         "total_tokens": 15255
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 812,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10406,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9303,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11218
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "محور الدرس، الفقرة الثانية",
+      "location": "نصوص الدرس، مزمور 42:3-6",
       "severity": "major",
-      "source_quote": "“emotions are not retained when a person is converted”",
-      "suggested_fix": "استبدل «أن مشاعر الإنسان لا تتبدل حين يهتدي» بـ«أن مشاعر الإنسان لا تبقى كما هي حين يهتدي» ليحافظ النص على معنى المصدر.",
-      "translation_quote": "«أن مشاعر الإنسان لا تتبدل حين يهتدي»"
+      "source_quote": "“My tears have been my meat day and night, while they continually say unto me, Where is thy God?”",
+      "suggested_fix": "استبدل عبارة «إذ قيل لي كل يوم: أين إلهك؟» بعبارة «إذ يقولون لي كل يوم: أين إلهك؟» للحفاظ على معنى تكرار قولهم له ذلك.",
+      "translation_quote": "«صارت دموعي لي خبزًا نهارًا وليلًا، إذ قيل لي كل يوم: أين إلهك؟»"
+    },
+    {
+      "location": "نصوص الدرس، يوحنا 16:33",
+      "severity": "major",
+      "source_quote": "“but be of good cheer; I have overcome the world.”",
+      "suggested_fix": "استبدل «ولكن ثقوا» بعبارة مثل «ولكن تشجّعوا» أو «كونوا ذوي قلوب طيبة»؛ فالنص يأمرهم بالابتهاج/التشجع، لا بمجرد الثقة.",
+      "translation_quote": "«في العالم سيكون لكم ضيق، ولكن ثقوا: أنا قد غلبت العالم.»"
+    },
+    {
+      "location": "تطبيق الدرس، فقرة رفض لذات الخطية",
+      "severity": "major",
+      "source_quote": "“There are pleasures in instant gratification. The glutton enjoys the flavors that please his taste buds. The fornicator has his fun.”",
+      "suggested_fix": "صحّح العبارة إلى ما يفيد أن الإشباع الفوري يمنح ملذات، مثل: «في الإشباع الفوري ملذات؛ فالنهم يستمتع بالنكهات التي ترضي براعم تذوقه، والزاني يستمتع بملذاته».",
+      "translation_quote": "«فالإشباع الفوري ينطوي على ملذات. يستمتع النهم بالنكهات التي ترضي براعم تذوقه. والزاني يلهو بملذاته.»"
+    },
+    {
+      "location": "تطبيق الدرس، فقرة قراءة روايات قديسي العهد القديم",
+      "severity": "major",
+      "source_quote": "“chose to trust Jehovah despite great odds.”",
+      "suggested_fix": "استبدل «أن تثق بالرب يهوه على الرغم من الصعاب الجمة» بما يفيد أنهم وثقوا به رغم أن فرصهم كانت ضئيلة أو الظروف كانت ضدهم، مثل: «أن يثقوا بيهوه رغم الاحتمالات المعاكسة الكبيرة».",
+      "translation_quote": "«اختارت ... أن تثق بالرب يهوه على الرغم من الصعاب الجمة.»"
+    },
+    {
+      "location": "تطبيق الدرس، فقرة فوائد النظرة المفعمة بالفرح",
+      "severity": "major",
+      "source_quote": "“When we have a hope and joy, that are harnessed into a positive and cheerful outlook on life”",
+      "suggested_fix": "استبدل «يُسخّران لتكوين» بما يفيد توجيه الرجاء والفرح أو تسخيرهما لإظهار نظرة إيجابية ومبتهجة، مثل: «عندما نوجّه رجاءنا وفرحنا إلى نظرة إيجابية ومبتهجة للحياة».",
+      "translation_quote": "«عندما يكون لدينا رجاء وفرح يُسخّران لتكوين نظرة إيجابية ومبتهجة إلى الحياة»"
+    },
+    {
+      "location": "البيانات الوصفية، العنوان الفرعي",
+      "severity": "minor",
+      "source_quote": "“Hope, Joy, & Cheer”",
+      "suggested_fix": "ترجمة «Cheer» هنا أقرب إلى «التشجّع» أو «الابتهاج»؛ يمكن أن يكون العنوان الفرعي: «الرجاء والفرح والتشجّع».",
+      "translation_quote": "«الرجاء والفرح والبهجة»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:21+00:00",
   "id": "22b05bf7907d465616316f0343bfc4eb",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ara",
@@ -168,7 +224,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +244,7 @@
     "total_reserved_usd": 0.09087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

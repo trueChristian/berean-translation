@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e56680fc-f24c-49e3-bfc0-b865f194af5a",
+    "response_id": "chatcmpl-EscnSBpwl7S1oMFEUtNv5EuFYhj7h",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7686,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6583,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8301
+    }
+  },
+  "received_at": "2026-12-08T08:42:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "“or face prosecution by the emperor”",
+        "suggested_fix": "Replace “anders sou hulle deur die keiser vervolg word” with “anders sou hulle deur die keiser strafregtelik vervolg word”.",
+        "translation_quote": "“anders sou hulle deur die keiser vervolg word”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

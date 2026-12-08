@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3105b712-b705-4302-9ae5-2cd75b4104cd",
+    "response_id": "chatcmpl-EsclNC3hOjAWF5WjpPK7FHE9yoIOu",
+    "usage": {
+      "completion_tokens": 1047,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9773,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8670,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10820
+    }
+  },
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead paragraph",
+        "severity": "minor",
+        "source_quote": "“Michael Sattler, was tortured and burned at the stake!”",
+        "suggested_fix": "Replace “kwenye mti wa mateso” with “kwenye mti wa kuchomewa” or “kwenye kigingi cha kuchomewa” to convey execution by burning at the stake.",
+        "translation_quote": "“Michael Sattler, aliteswa na kuchomwa kwenye mti wa mateso!”"
+      },
+      {
+        "location": "Section III, paragraph 1",
+        "severity": "minor",
+        "source_quote": "“All who lie in evil have no part in the good.”",
+        "suggested_fix": "Replace “wanaolala katika uovu” with “wanaoishi katika uovu” to avoid suggesting literal sleep.",
+        "translation_quote": "“Wote wanaolala katika uovu hawana sehemu katika mema.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

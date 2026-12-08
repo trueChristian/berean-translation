@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12884
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 477,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 445,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8745,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7642,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9222
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "« L’impératif biblique », citation de Psaume 100:4",
-      "severity": "major",
-      "source_quote": "“be thankful unto him, and bless his name”",
-      "suggested_fix": "Remplacer « célébrez-le, bénissez son nom » par « soyez reconnaissants envers lui et bénissez son nom » afin de restituer les deux propositions de la citation.",
-      "translation_quote": "« célébrez-le, bénissez son nom »"
-    },
-    {
-      "location": "« L’impératif biblique », citation de Philippiens 4:11-13",
-      "severity": "major",
-      "source_quote": "“I can do all things through Christ which strengtheneth me”",
-      "suggested_fix": "Rendre explicitement « Christ » dans cette proposition, par exemple : « Je peux tout par Christ, qui me fortifie. »",
-      "translation_quote": "« Je peux tout par celui qui me fortifie »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:19+00:00",
   "id": "158fc1dcf418b748aac833783ac8becf",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "fra",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090249,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "036d68ff-3805-47f6-acb3-7a01b3a25efb",
+    "response_id": "chatcmpl-EscqVAkF4Z3SUHY95sUkSqc0Ffhff",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13914
+    }
+  },
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph quoting 1 Timothy 2:9–10",
+        "severity": "minor",
+        "source_quote": "“that women adorn themselves in modest apparel”",
+        "suggested_fix": "«Likeså skal kvinnene pynte seg med sømmelige klær, med bluferdighet og måtehold …»",
+        "translation_quote": "«Likeså skal kvinnene pynte seg med sømmelig klær, med bluferdighet og måtehold …»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

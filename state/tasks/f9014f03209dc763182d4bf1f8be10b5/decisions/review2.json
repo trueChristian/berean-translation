@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“He knows every one of their names.”",
+      "suggested_fix": "Anajua <strong>majina</strong> ya kila mmoja wao.",
+      "translation_quote": "Anajua <strong>majina.</strong> ya kila mmoja wao."
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "“My groaning is not hidden from You.”",
+      "suggested_fix": "“Kuguna kwangu hakukufichika kwako.”",
+      "translation_quote": "“Kuguna kwangu hakukufichika.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

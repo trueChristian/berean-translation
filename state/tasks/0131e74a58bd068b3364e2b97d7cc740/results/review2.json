@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8af4726f-3146-4af0-8bf4-7517bce81c1a",
+    "response_id": "chatcmpl-Esckhc2MQvHw7QrBimlyEqP5YVfTD",
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5672
+    }
+  },
+  "received_at": "2026-12-08T08:42:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Diese Botschaft vom Reich fehlt …”",
+        "severity": "minor",
+        "source_quote": "“today’s modern American corner church”",
+        "suggested_fix": "Ersetze „amerikanischen Eckkirche“ durch eine idiomatischere Formulierung, etwa „durchschnittlichen amerikanischen Ortsgemeinde“.",
+        "translation_quote": "„in der heutigen modernen amerikanischen Eckkirche“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

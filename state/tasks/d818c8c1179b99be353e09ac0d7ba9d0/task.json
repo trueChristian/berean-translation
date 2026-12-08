@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 7128
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1060,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 809,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4952,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3849,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6012
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[26]: source /article[1]/p[7]/em[2] ('start', 'em', ()); translation /article[1]/p[7] ('end', 'p')",
-      "translation_quote": ""
+      "location": "פתיחת המכתב המצוטט; פסקה ראשונה",
+      "severity": "minor",
+      "source_quote": "“God grant that I write this with the same burden and spirit.”",
+      "suggested_fix": "אפשר לתרגם את “burden” כ״עול״ או ״תחושת אחריות״, למשל: ״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותו עול ובאותה רוח.״",
+      "translation_quote": "״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותה תחושת שליחות ורוח.״"
+    },
+    {
+      "location": "הפסקה הפותחת „זו הסיבה שאנו מזהירים”; השם E. M. Bounds",
+      "severity": "minor",
+      "source_quote": "“men like E. M. Bounds”",
+      "suggested_fix": "לאחד את תעתיק השם עם צורתו בפסקה המצוטטת: ״אי. אם. באונדס״.",
+      "translation_quote": "״אי. מ. באונדס״"
     }
   ],
+  "finished_at": "2026-12-08T08:42:40+00:00",
   "id": "d818c8c1179b99be353e09ac0d7ba9d0",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "heb",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8c32f46a6f0b797d8f378e39a9924c449ace593d3adfceebe411e0406ecaf1fb.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.08776,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

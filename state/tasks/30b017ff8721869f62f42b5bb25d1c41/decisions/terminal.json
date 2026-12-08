@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“picked up a bucket of paint and threw it on the freshly painted picture”",
+      "suggested_fix": "Replace «πήρε έναν κουβά με μπογιά και τον πέταξε πάνω στη φρεσκοζωγραφισμένη εικόνα» with «πήρε έναν κουβά με μπογιά και πέταξε τη μπογιά πάνω στη φρεσκοζωγραφισμένη εικόνα».",
+      "translation_quote": "«πήρε έναν κουβά με μπογιά και τον πέταξε πάνω στη φρεσκοζωγραφισμένη εικόνα»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

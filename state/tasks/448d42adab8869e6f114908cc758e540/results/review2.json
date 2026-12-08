@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e0865ba-f634-4a08-a71f-5fcc23cc0027",
+    "response_id": "chatcmpl-EscliyzzvXaD0zuTa5sQIdmtY4wFZ",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 839,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16204
+    }
+  },
+  "received_at": "2026-12-08T08:42:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted paragraph about learning to fly",
+        "severity": "minor",
+        "source_quote": "Eventually I received my flying lessons.",
+        "suggested_fix": "Ich nahm schließlich Flugstunden.",
+        "translation_quote": "Schließlich erhielt ich meinen Flugunterricht."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

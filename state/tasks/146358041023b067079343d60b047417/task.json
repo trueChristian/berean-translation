@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5165
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 432,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 400,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3613,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2510,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4045
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 7",
-      "severity": "major",
-      "source_quote": "“we’ve embezzled God’s great gift of life”",
-      "suggested_fix": "Replace “خدا کی زندگی کی عظیم نعمت” with “خدا کی عطا کردہ زندگی کی عظیم نعمت” to convey that life is God’s gift to us.",
-      "translation_quote": "“ہم نے خدا کی زندگی کی عظیم نعمت کو غبن کیا”"
-    },
-    {
-      "location": "Final paragraph",
-      "severity": "major",
-      "source_quote": "“Let God liberate self”",
-      "suggested_fix": "Replace “خدا کو خودی سے آزاد کرانے دیں” with “خدا کو آپ کو خودی کی قید سے آزاد کرنے دیں” so God is the one liberating the person from self-centeredness.",
-      "translation_quote": "“خدا کو خودی سے آزاد کرانے دیں”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:19+00:00",
   "id": "146358041023b067079343d60b047417",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "urd",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086789,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "44eba36b61fc4cfd7b8d0e13ff4197ace507fa621574d7b5bf1e8c46bfe0d44c",
   "translation_model_actual": "gpt-6-luna"

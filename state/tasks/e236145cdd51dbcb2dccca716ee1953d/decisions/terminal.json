@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Psalm 23:2 quotation",
+      "severity": "major",
+      "source_quote": "“He maketh me to lie down in green pastures: he leadeth me beside the still waters”",
+      "suggested_fix": "”وہ مجھے ہری ہری چراگاہوں میں لٹا دیتا ہے۔ وہ مجھے پُرسکون پانیوں کے پاس لے جاتا ہے“",
+      "translation_quote": "”وہ مجھے ہری ہری چراگاہوں میں بٹھاتا ہے۔ وہ مجھے راحت کے چشموں کے پاس لے جاتا ہے“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

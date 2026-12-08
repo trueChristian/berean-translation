@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "952c1fd4-31e2-42b6-bd9d-b72c7b5b559e",
+    "response_id": "chatcmpl-EsckqGfQBuno8gpckczvHmq7yMraR",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4265
+    }
+  },
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, item 1, example paragraph",
+        "severity": "minor",
+        "source_quote": "“We can triumph in a beauty pageant”",
+        "suggested_fix": "”ہم حسنِ مقابلے میں کامیابی حاصل کر سکتے ہیں“",
+        "translation_quote": "”ہم حسنِ مقابلۂ حسن میں کامیابی حاصل کر سکتے ہیں“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

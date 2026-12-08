@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7020
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 765,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 621,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4998,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3895,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5763
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "첫 번째 본문 문단",
-      "severity": "major",
+      "location": "본문, 군목과 교도소 군목의 차이를 설명하는 문단",
+      "severity": "minor",
       "source_quote": "being a chaplain in a whorehouse and not teach against fornication and adultery",
-      "suggested_fix": "‘간음과 음행을 반대하는 가르침을 하지 않는 매춘업소의 군목’에서 ‘매춘업소의 군목’이 아니라 ‘매춘업소에서 군목으로 일하면서’라는 뜻이 드러나도록 고치십시오. 예: ‘매춘업소에서 음행과 간음에 반대하는 가르침을 하지 않는 군목이 되는 것’",
-      "translation_quote": "간음과 음행을 반대하는 가르침을 하지 않는 매춘업소의 군목이 되는 것은"
+      "suggested_fix": "매춘업소에서 음행과 간음에 반대하는 가르침을 하지 않는 목회자가 되는 것",
+      "translation_quote": "매춘업소에서 음행과 간음에 반대하는 가르침을 하지 않는 군목이 되는 것"
     }
   ],
+  "finished_at": "2026-12-08T08:42:32+00:00",
   "id": "5884e5f7b3f995f2fcfaa7b9048d7d1f",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "kor",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08776,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

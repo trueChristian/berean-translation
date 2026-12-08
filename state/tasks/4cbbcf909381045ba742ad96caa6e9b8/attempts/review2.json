@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Moralische Sünde ist so beschämend …”\",\"severity\":\"major\",\"source_quote\":\"God loves you too much to let you keep hiding what needs to be brought out and forgiven.\",\"suggested_fix\":\"Gott liebt dich zu sehr, als dass er zuließe, dass du weiterhin verbirgst, was ans Licht gebracht und vergeben werden muss.\",\"translation_quote\":\"Gott liebt dich zu sehr, als dass er dich weiterhin verbergen ließe, was ans Licht gebracht und vergeben werden muss.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 556,
+    "content_evidence_truncated": false,
+    "content_sha256": "49a6e9e1227a866271139288709ed5bf03b9097c9a18f22cb824f43299d1167d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9556
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

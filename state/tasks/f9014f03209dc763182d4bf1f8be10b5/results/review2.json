@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b70f77c7-2aeb-4896-b361-10d3e6244bc1",
+    "response_id": "chatcmpl-Esckp1he8BR1eNnm66ozB5EJ8q21O",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3053
+    }
+  },
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“He knows every one of their names.”",
+        "suggested_fix": "Anajua <strong>majina</strong> ya kila mmoja wao.",
+        "translation_quote": "Anajua <strong>majina.</strong> ya kila mmoja wao."
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "“My groaning is not hidden from You.”",
+        "suggested_fix": "“Kuguna kwangu hakukufichika kwako.”",
+        "translation_quote": "“Kuguna kwangu hakukufichika.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

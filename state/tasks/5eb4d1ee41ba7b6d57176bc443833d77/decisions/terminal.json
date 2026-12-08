@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “É nessa atmosfera celestial...”",
+      "severity": "major",
+      "source_quote": "“When He receives us in this place, the Bible tells us that He will house us, feed us, and yes, even clothe us there as well.”",
+      "suggested_fix": "Replace “nos acolherá” with “nos dará morada” to preserve the meaning that he will provide us with a dwelling.",
+      "translation_quote": "“Quando ele nos receber nesse lugar, a Bíblia nos diz que nos acolherá, nos alimentará e, sim, também nos vestirá ali.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

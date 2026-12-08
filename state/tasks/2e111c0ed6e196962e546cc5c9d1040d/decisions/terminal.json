@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "the wife, mother, and daughter we have been created to be",
+      "suggested_fix": "Je, tunaweza kuwa wake, akina mama, na binti tulioumbwa kuwa ikiwa tunatumia dakika nyingi za siku kwenye Facebook au Google+?",
+      "translation_quote": "wake, akina mama, na binti tuliochukuliwa kuwa"
+    },
+    {
+      "location": "List item 6",
+      "severity": "minor",
+      "source_quote": "In our attitudes when the plans we made for today fall to pieces by the intrusion of other circumstances?",
+      "suggested_fix": "Katika mitazamo yetu wakati mipango tuliyofanya kwa leo inapovurugika kwa sababu ya hali nyingine kuingilia kati?",
+      "translation_quote": "Katika mitazamo yetu mipango tuliyofanya kwa leo inapovurugika kwa sababu ya hali nyingine kuingilia kati?"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

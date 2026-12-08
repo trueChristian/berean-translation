@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b302e1cc-3c84-4a2f-962c-e9f6e40ac98c",
+    "response_id": "chatcmpl-EsckfDIUIPzT76iEyF68ueE979o8a",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11020
+    }
+  },
+  "received_at": "2026-12-08T08:42:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "课程经文 > “我的心为何忧闷？”诗篇 42:3-6",
+        "severity": "minor",
+        "source_quote": "“When I remember these things, I pour out my soul in me: for I had gone with the multitude, I went with them to the house of God, with the voice of joy and praise...”",
+        "suggested_fix": "将对应部分改为：“我想起这些事，心里就倾倒出来；我曾与众人同行，和他们一同到神的殿里，听见欢呼称赞的声音……”",
+        "translation_quote": "“我追想这些事，心里便极其悲伤；我从前与众人同往，用欢呼称赞的声音领他们到神的殿里，大家守节。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

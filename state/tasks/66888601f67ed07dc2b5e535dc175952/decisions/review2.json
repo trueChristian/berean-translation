@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Liz was two years younger and one of two children.",
+      "suggested_fix": "Endre «ett av to barn» til «en av to barn».",
+      "translation_quote": "Liz var to år yngre og ett av to barn."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

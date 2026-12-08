@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ee735c2-758d-4559-bb85-d20174696831",
+    "response_id": "chatcmpl-EsckvuGv0gxNnQkh8toRMtRi9COg2",
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6543,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5440,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7475
+    }
+  },
+  "received_at": "2026-12-08T08:42:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "منبع هذا الواجب، الفقرة الأولى",
+        "severity": "minor",
+        "source_quote": "If you but felt the preciousness of Christ",
+        "suggested_fix": "لو كنت تشعر بقيمة المسيح",
+        "translation_quote": "لو كنت تشعر بغلاء المسيح"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

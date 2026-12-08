@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,75 @@
         },
         "total_tokens": 10179
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 601,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7147,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6044,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7748
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "第一段，君士坦丁的统治策略",
+      "location": "正文，第1段",
       "severity": "major",
-      "source_quote": "“if he could somehow unite the utter commitment of the Christian to his earthly kingdom”",
-      "suggested_fix": "将“属天国度”改为“尘世王国”或“地上的王国”，准确表达基督徒对尘世王国的全心委身。",
-      "translation_quote": "“如果他能设法把基督徒对其属天国度的全心委身联合起来”"
+      "source_quote": "Everyone was now ordered to worship Jesus as their God or face prosecution by the emperor.",
+      "suggested_fix": "如今，人人都被命令要敬拜耶稣为他们的神，否则就要面对皇帝的惩罚。",
+      "translation_quote": "如今，人人都被命令要敬拜耶稣为他们的神，否则就要面对皇帝的起诉。"
+    },
+    {
+      "location": "正文，第2段",
+      "severity": "major",
+      "source_quote": "anyone who disagreed with her was forced to recant of their deceptive and erroneous opinions",
+      "suggested_fix": "任何不同意她的人，都被迫撤回其欺骗性、错误的观点",
+      "translation_quote": "任何不同意她的人，都被迫放弃其欺骗性、错误的观点"
+    },
+    {
+      "location": "正文，第5段",
+      "severity": "major",
+      "source_quote": "Zwingli began preaching through the New Testament chapter by chapter, book by book.",
+      "suggested_fix": "慈运理开始逐章、逐卷宣讲新约。",
+      "translation_quote": "慈运理开始按章、按卷讲解新约。"
+    },
+    {
+      "location": "正文，第7段",
+      "severity": "major",
+      "source_quote": "the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen",
+      "suggested_fix": "一个未重生的人若被迫违背自己的意愿成为教会的一员，其结局与异教徒一样是沉沦的。",
+      "translation_quote": "一个未重生的人若被迫违背自己的意愿成为教会的一员，其结局与异教徒一样是受咒诅的。"
+    },
+    {
+      "location": "正文，第15段",
+      "severity": "major",
+      "source_quote": "The trial was so unjust that even the court chronicler was horrified at the proceedings.",
+      "suggested_fix": "这场审判极其不公，连法庭编年记录者都对审理过程感到震惊。",
+      "translation_quote": "这场审判极其不公，连法庭书记都对审理过程感到震惊。"
+    },
+    {
+      "location": "正文，第15段",
+      "severity": "major",
+      "source_quote": "on the march to the execution site he should have a piece of his tongue cut out and five times have pieces of his flesh torn out with glowing hot tongs.",
+      "suggested_fix": "押往刑场途中，他们要割掉他的一块舌头，还要用烧红的火钳五次撕下他身上的肉块。",
+      "translation_quote": "押往刑场途中，他们要割掉他的一块舌头，还要用烧红的火钳五次撕下他身上的肉块。"
     }
   ],
+  "finished_at": "2026-12-08T08:42:34+00:00",
   "id": "63d708838eaecbe48ac938efd0bd568d",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "cmn",
@@ -168,7 +224,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +244,7 @@
     "total_reserved_usd": 0.089439,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
   "translation_model_actual": "gpt-6-luna"

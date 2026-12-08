@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 14124
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 918,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 740,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9333,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8230,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10251
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Абзац о песне надежды",
+      "location": "Final paragraph, quotation from 1 Peter 4:1",
       "severity": "major",
-      "source_quote": "“Sin has plagued mankind since it first entered the Garden of Eden, and its contagious nature has left no one exempt.”",
-      "suggested_fix": "Заменить на: «Грех мучает человечество с тех пор, как впервые вошёл в Эдемский сад, и его заразительная природа не пощадила никого» или «и никто не избежал его воздействия».",
-      "translation_quote": "«Грех мучает человечество с тех пор, как впервые вошёл в Эдемский сад, и его заразительная природа не оставила безучастным никого»"
+      "source_quote": "“armed himself … likewise with the same mind”",
+      "suggested_fix": "Replace «тем же оружием» with «тем же образом мыслей» or another rendering of “the same mind.”",
+      "translation_quote": "«вооружился … тем же оружием»"
     },
     {
-      "location": "Абзац о сыновьях Иакова и Иосифе",
+      "location": "Final paragraph, description of Peter",
       "severity": "major",
-      "source_quote": "“After tossing the envied Joseph into a pit”",
-      "suggested_fix": "Заменить «завистного Иосифа» на «Иосифа, которому завидовали» или «Иосифа, вызывавшего зависть».",
-      "translation_quote": "«После того как сыновья Иакова бросили завистного Иосифа в яму»"
-    },
-    {
-      "location": "Заголовок перед абзацем «Христос был веден, как овца…»",
-      "severity": "major",
-      "source_quote": "“…Self-Defense”",
-      "suggested_fix": "Заменить заголовок «…Самооправдание» на «…Самозащита» или «…Защита себя», чтобы сохранить тему самообороны и отказа от ответной реакции.",
-      "translation_quote": "«…Самооправдание»"
-    },
-    {
-      "location": "Цитата Откровения 18:2–3",
-      "severity": "minor",
-      "source_quote": "“Babylon the great is fallen, is fallen”",
-      "suggested_fix": "Убрать добавленное пояснение «[город]» и передать фразу, например, как «пал, пал Вавилон великий».",
-      "translation_quote": "«пал, пал Вавилон, великая [город]»"
+      "source_quote": "“swore in public”",
+      "suggested_fix": "Use «клялся публично» or another wording that conveys swearing an oath, rather than using profanity.",
+      "translation_quote": "«публично сквернословил»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:31+00:00",
   "id": "52401053fa84370ddf00b4ae910d6b97",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "rus",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.090245,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7b44abea6c766f990a54f96ecf95fd3e8eec472335bd23c7647a651b76f9bc33",
   "translation_model_actual": "gpt-6-luna"

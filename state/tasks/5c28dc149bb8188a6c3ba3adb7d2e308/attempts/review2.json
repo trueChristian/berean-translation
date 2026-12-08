@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأخيرة تحت عنوان «ملء الفرح»\",\"severity\":\"minor\",\"source_quote\":\"the most advanced kingdom on earth\",\"suggested_fix\":\"مع أن هذين الفتيين نشآ في أكثر مملكة تقدمًا على الأرض\",\"translation_quote\":\"في أكثر الممالك تقدمًا على الأرض\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "ccadf96cc0ab3368ed9820207a35dec3920090b77d87cb4164391b4ef9a91287",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8153,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7050,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9069
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

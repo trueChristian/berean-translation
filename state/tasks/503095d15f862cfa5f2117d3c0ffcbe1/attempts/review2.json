@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"George Blaurock made it to 38 before giving his life for the Savior.\",\"suggested_fix\":\"George Blaurock was 38 toen hij zijn leven voor de Heiland gaf.\",\"translation_quote\":\"George Blaurock werd 38 voordat hij zijn leven voor de Heiland gaf.\"},{\"location\":\"Paragraph 16\",\"severity\":\"minor\",\"source_quote\":\"But one taste of Heavenly Manna was all I needed.\",\"suggested_fix\":\"Maar één voorproefje van het hemelse manna was alles wat ik nodig had.\",\"translation_quote\":\"Maar één smaak van hemels manna was alles wat ik nodig had.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 657,
+    "content_evidence_truncated": false,
+    "content_sha256": "3810f55df6db5415b19777b7d27a2f1cd5a9eba819e9cd7b45ef016eaa4befad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 996,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 823,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7115
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

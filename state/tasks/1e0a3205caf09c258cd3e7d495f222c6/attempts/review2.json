@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under «…Selvtilstrekkelighet»\",\"severity\":\"minor\",\"source_quote\":\"The self-made man who will say to his soul\",\"suggested_fix\":\"Mannen som har skapt seg selv, og som sier til sin sjel\",\"translation_quote\":\"Den selvskapte mannen som sier til sin sjel\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 342,
+    "content_evidence_truncated": false,
+    "content_sha256": "91264fac92e608bb7efd1024e8a2fea043ddad2c1d6c5cc43f8f3bf978c62112",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10049
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

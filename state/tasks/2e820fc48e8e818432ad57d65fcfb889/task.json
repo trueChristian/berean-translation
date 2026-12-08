@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 13607
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Satan paragraph",
-      "severity": "major",
-      "source_quote": "“the devil wants to steal, kill, and destroy. He wants to steal your purity, kill your character, and destroy” all godly relationships.",
-      "suggested_fix": "“Die duiwel wil steel, doodmaak en verwoes. Hy wil jou suiwerheid steel, jou karakter vernietig en alle godvrugtige verhoudings verwoes.”",
-      "translation_quote": "“Die duiwel wil steel, doodmaak en verwoes. Hy wil jou suiwerheid steel, jou karakter vernietig en” alle godvrugtige verhoudings verwoes."
     },
     {
-      "location": "Paragraph beginning “Be transparent”",
-      "severity": "major",
-      "source_quote": "“Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.”",
-      "suggested_fix": "“Daardie verborge dinge kan vooraf voor die oordeel gebring word, en ’n skuldvrye lewe kan vandag reeds werklikheid wees.”",
-      "translation_quote": "“Daardie verborge dinge kan vooraf vir die oordeel gebring word, en ’n skuldvrye lewe kan vandag reeds werklikheid wees.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 622,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 499,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9018,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7915,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9640
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Article, “Wees nederig” paragraph; quotation attributed to Jakobus 5",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another that ye may be healed.”",
+      "suggested_fix": "“Bely mekaar julle misdade, sodat julle gesond kan word.”",
+      "translation_quote": "“Bely mekaar julle misdade en bid vir mekaar, sodat julle gesond kan word.”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:42:24+00:00",
   "id": "2e820fc48e8e818432ad57d65fcfb889",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "afr",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6-luna"

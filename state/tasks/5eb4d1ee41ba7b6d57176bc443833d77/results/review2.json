@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa732389-d530-4e51-b7db-d78d646ae119",
+    "response_id": "chatcmpl-EscnMcFLXPDcdiUbWhheVjL1UM5Li",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13451
+    }
+  },
+  "received_at": "2026-12-08T08:42:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “É nessa atmosfera celestial...”",
+        "severity": "major",
+        "source_quote": "“When He receives us in this place, the Bible tells us that He will house us, feed us, and yes, even clothe us there as well.”",
+        "suggested_fix": "Replace “nos acolherá” with “nos dará morada” to preserve the meaning that he will provide us with a dwelling.",
+        "translation_quote": "“Quando ele nos receber nesse lugar, a Bíblia nos diz que nos acolherá, nos alimentará e, sim, também nos vestirá ali.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 18650
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 727,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12565,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11462,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13292
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Párrafo sobre el juicio contra Babilonia; cita de Isaías 47:2-3",
-      "severity": "major",
-      "source_quote": "“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.” (Is. 47:3) … “uncover thy locks, make bare the leg, uncover the thigh.” (Is. 47:2)",
-      "suggested_fix": "Corrige las frases de la cita para conservar su sentido: «Tu desnudez será descubierta, y también se verá tu vergüenza; tomaré venganza y no me encontraré contigo como un hombre» y «descubre tus cabellos, deja al descubierto la pierna, descubre el muslo».",
-      "translation_quote": "«Tu desnudez será descubierta, y también tu vergüenza será vista; tomaré venganza, y no tendré misericordia de nadie». (Is. 47:3) … «… descubre los cabellos, descalza las piernas, descubre los muslos». (Is. 47:2)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:22+00:00",
   "id": "24f39cb77b74f87673167e0f8c0a63f4",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "spa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.129003,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Hili ni jambo nililopitia katika safari yangu.”\",\"severity\":\"major\",\"source_quote\":\"“I would still delight just a bit if those who hurt me were proven wrong and brought to judgment.”\",\"suggested_fix\":\"Replace “ikiwa wale walioniumiza wangeshindwa kuthibitisha walichodai na kuadhibiwa” with “ikiwa wale walioniumiza wangeonekana kuwa wamekosea na kufikishwa hukumuni.”\",\"translation_quote\":\"“bado ningefurahi kidogo tu ikiwa wale walioniumiza wangeshindwa kuthibitisha walichodai na kuadhibiwa.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "918aa83a4231233342f0d96082fdf8e43869a98ce6b53475e6684d53b3c1af66",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9303,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8200,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10275
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

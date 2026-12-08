@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 10608
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 672,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 634,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7181,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6078,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7853
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "فقرة 15، وصف غرق آنا",
-      "severity": "major",
-      "source_quote": "She watched helplessly as her child disappeared into the vortex.",
-      "suggested_fix": "وشاهدت ابنتها تختفي في الدوامة وهي عاجزة عن إنقاذها.",
-      "translation_quote": "وشاهدت ابنتها تختفي في الدوامة دون أن تستطيع فعل شيء."
-    },
-    {
-      "location": "البيت الرابع من كلمات الترنيمة",
-      "severity": "major",
-      "source_quote": "If Jordan above me shall roll,",
-      "suggested_fix": "وإن تدحرج الأردن فوقي،",
-      "translation_quote": "وإن فاض الأردن فوقي،"
-    },
-    {
-      "location": "البيت الخامس من كلمات الترنيمة",
-      "severity": "major",
-      "source_quote": "Blessed hope, blessed rest of my soul.",
-      "suggested_fix": "يا رجاء نفسي المبارك، يا راحتها المباركة.",
-      "translation_quote": "يا رجاء نفسي المبارك وراحتها المباركة."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:23+00:00",
   "id": "295783d52ef5006f92daa9640858d31c",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ara",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.088984,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8b1a3427fc872210ad92a7a74ab275fa1687d523ea7b6468ae66a8303bc7900a",
   "translation_model_actual": "gpt-6-luna"

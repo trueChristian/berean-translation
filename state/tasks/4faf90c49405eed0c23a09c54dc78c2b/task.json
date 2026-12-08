@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,53 +67,40 @@
         },
         "total_tokens": 20610
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12993,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11890,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13600
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Introduction, sentence beginning “One good example”",
+      "location": "John D. Martin section, Joy paragraph",
       "severity": "major",
-      "source_quote": "“Any religious practice that you are involved in that is not directly focused on the person of Jesus is nothing more than mutilation.”",
-      "suggested_fix": "“আপনি যে ধর্মীয় অনুশীলনেই যুক্ত থাকুন না কেন, তা যদি সরাসরি যিশুর ব্যক্তিসত্তার ওপর কেন্দ্রীভূত না হয়, তবে তা নিছক বিকৃতকরণ।”",
-      "translation_quote": "“আপনি যে কোনো ধর্মীয় অনুশীলনে যুক্ত থাকুন না কেন, তা যদি সরাসরি যিশুর ব্যক্তিসত্তার প্রতি কেন্দ্রীভূত না হয়, তবে তা বিকৃত করার চেয়ে বেশি কিছু নয়।”"
-    },
-    {
-      "location": "Denny Kenaston, Soldiers, Not “Casual Christians,” quoted sermon",
-      "severity": "major",
-      "source_quote": "“It is not casual; it is not at ease in Zion. It is not sitting here, in the glorious land of Canaan, and enjoying all the good things of God.”",
-      "suggested_fix": "“এটি নামমাত্র নয়; সিয়োনে নিশ্চিন্তে থাকার বিষয় নয়। এখানে, কনানের মহিমান্বিত দেশে বসে ঈশ্বরের সব ভালো বিষয় উপভোগ করার বিষয়ও নয়।”",
-      "translation_quote": "“এটি নামমাত্র নয়; সিয়োনে নিশ্চিন্তে বসে থাকার ব্যাপার নয়। এখানে, কনানের মহিমান্বিত দেশে বসে ঈশ্বরের সব ভালো উপহার উপভোগ করার ব্যাপার নয়।”"
-    },
-    {
-      "location": "Denny Kenaston, End Reward, quoted sermon",
-      "severity": "major",
-      "source_quote": "“Heaven is Jesus: He whom you have known, whom you have read about, whom you sensed, whom you listened to; now you see Him.”",
-      "suggested_fix": "“স্বর্গ হলেন যিশু: যাঁকে তুমি চিনেছ, যাঁর বিষয়ে পড়েছ, যাঁর উপস্থিতি অনুভব করেছ, যাঁর কথা শুনেছ; এখন তুমি তাঁকে দেখবে।”",
-      "translation_quote": "“স্বর্গ হলেন যিশু: যাঁকে তুমি চিনেছ, যাঁর বিষয়ে পড়েছ, যাঁর উপস্থিতি অনুভব করেছ, যাঁর কথা শুনেছ; এখন তুমি তাঁকে দেখবে।”"
-    },
-    {
-      "location": "John D. Martin, Joy, paragraph on the speaker’s example",
-      "severity": "major",
-      "source_quote": "“In spite of, or perhaps because of, the experience of losing his teenage son Geoffrey (and the death of his beloved pastor)…”",
-      "suggested_fix": "“তাঁর কিশোর ছেলে জিওফ্রিকে হারানোর অভিজ্ঞতা (এবং তাঁর প্রিয় পালকের মৃত্যুর অভিজ্ঞতা) সত্ত্বেও—অথবা হয়তো সেই অভিজ্ঞতার কারণেই—…”",
-      "translation_quote": "“তাঁর কিশোর ছেলে জিওফ্রিকে হারানোর অভিজ্ঞতা (এবং তাঁর প্রিয় পালকের মৃত্যু) সত্ত্বেও—অথবা হয়তো সেই অভিজ্ঞতার কারণেই—…”"
-    },
-    {
-      "location": "John D. Martin, Lord Jesus—“Benevolent Despot,” first paragraph",
-      "severity": "major",
-      "source_quote": "“The word carries the meaning of an absolute authority, one whose every wish and command is not to be questioned but simply obeyed. It means a dictator, a tyrant, a despot—someone who has absolute control over one’s life.”",
-      "suggested_fix": "“শব্দটির অর্থ পরম কর্তৃত্বসম্পন্ন এমন একজন, যার প্রতিটি ইচ্ছা ও আদেশ নিয়ে প্রশ্ন না তুলে কেবল পালন করতে হয়। এর অর্থ একনায়ক, অত্যাচারী, স্বৈরশাসক—এমন একজন, যাঁর নিজের জীবনের ওপর সম্পূর্ণ নিয়ন্ত্রণ রয়েছে।”",
-      "translation_quote": "“শব্দটির অর্থ পরম কর্তৃত্বসম্পন্ন এমন একজন, যার প্রতিটি ইচ্ছা ও আদেশ নিয়ে প্রশ্ন করা নয়, বরং সরলভাবে তা পালন করতে হয়। এর অর্থ একনায়ক, অত্যাচারী, স্বৈরশাসক—এমন একজন, যাঁর কারও জীবনের ওপর সম্পূর্ণ নিয়ন্ত্রণ রয়েছে।”"
-    },
-    {
-      "location": "Mose Stoltzfus, Path of Rebellion",
-      "severity": "major",
-      "source_quote": "“Brother Mose said that rebellion is ‘what I believe to be the biggest and worst stone that can be in our soil.’”",
-      "suggested_fix": "“ভাই মোজ বলেছিলেন, বিদ্রোহ হলো ‘আমার বিশ্বাসে, আমাদের মাটিতে থাকতে পারে এমন সবচেয়ে বড় ও সবচেয়ে খারাপ পাথর।’”",
-      "translation_quote": "“ভাই মোজ বলেছিলেন, বিদ্রোহ হলো ‘আমার বিশ্বাসে, আমাদের মাটিতে থাকতে পারে এমন সবচেয়ে বড় ও সবচেয়ে খারাপ পাথর।’”"
+      "source_quote": "“Celebrate King Jesus!”",
+      "suggested_fix": "“রাজা যিশুকে উদ্‌যাপন করো!”",
+      "translation_quote": "“রাজা যিশুর আনন্দ উদ্‌যাপন করো!”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:30+00:00",
   "id": "4faf90c49405eed0c23a09c54dc78c2b",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ben",
@@ -203,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -223,7 +209,7 @@
     "total_reserved_usd": 0.091829,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8f866c2ea8cfd79b5cb510d43ce201f06e473914308a88859653bf9b64f60149",
   "translation_model_actual": "gpt-6-luna"

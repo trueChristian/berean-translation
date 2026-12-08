@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "正文，第1段",
+      "severity": "major",
+      "source_quote": "Everyone was now ordered to worship Jesus as their God or face prosecution by the emperor.",
+      "suggested_fix": "如今，人人都被命令要敬拜耶稣为他们的神，否则就要面对皇帝的惩罚。",
+      "translation_quote": "如今，人人都被命令要敬拜耶稣为他们的神，否则就要面对皇帝的起诉。"
+    },
+    {
+      "location": "正文，第2段",
+      "severity": "major",
+      "source_quote": "anyone who disagreed with her was forced to recant of their deceptive and erroneous opinions",
+      "suggested_fix": "任何不同意她的人，都被迫撤回其欺骗性、错误的观点",
+      "translation_quote": "任何不同意她的人，都被迫放弃其欺骗性、错误的观点"
+    },
+    {
+      "location": "正文，第5段",
+      "severity": "major",
+      "source_quote": "Zwingli began preaching through the New Testament chapter by chapter, book by book.",
+      "suggested_fix": "慈运理开始逐章、逐卷宣讲新约。",
+      "translation_quote": "慈运理开始按章、按卷讲解新约。"
+    },
+    {
+      "location": "正文，第7段",
+      "severity": "major",
+      "source_quote": "the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen",
+      "suggested_fix": "一个未重生的人若被迫违背自己的意愿成为教会的一员，其结局与异教徒一样是沉沦的。",
+      "translation_quote": "一个未重生的人若被迫违背自己的意愿成为教会的一员，其结局与异教徒一样是受咒诅的。"
+    },
+    {
+      "location": "正文，第15段",
+      "severity": "major",
+      "source_quote": "The trial was so unjust that even the court chronicler was horrified at the proceedings.",
+      "suggested_fix": "这场审判极其不公，连法庭编年记录者都对审理过程感到震惊。",
+      "translation_quote": "这场审判极其不公，连法庭书记都对审理过程感到震惊。"
+    },
+    {
+      "location": "正文，第15段",
+      "severity": "major",
+      "source_quote": "on the march to the execution site he should have a piece of his tongue cut out and five times have pieces of his flesh torn out with glowing hot tongs.",
+      "suggested_fix": "押往刑场途中，他们要割掉他的一块舌头，还要用烧红的火钳五次撕下他身上的肉块。",
+      "translation_quote": "押往刑场途中，他们要割掉他的一块舌头，还要用烧红的火钳五次撕下他身上的肉块。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

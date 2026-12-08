@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a26beab-fef9-4d39-b71d-a356327e48a9",
+    "response_id": "chatcmpl-Escl3SSqwhEeww4ULQT3PbwxWAyXM",
+    "usage": {
+      "completion_tokens": 918,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10251
+    }
+  },
+  "received_at": "2026-12-08T08:42:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, quotation from 1 Peter 4:1",
+        "severity": "major",
+        "source_quote": "“armed himself … likewise with the same mind”",
+        "suggested_fix": "Replace «тем же оружием» with «тем же образом мыслей» or another rendering of “the same mind.”",
+        "translation_quote": "«вооружился … тем же оружием»"
+      },
+      {
+        "location": "Final paragraph, description of Peter",
+        "severity": "major",
+        "source_quote": "“swore in public”",
+        "suggested_fix": "Use «клялся публично» or another wording that conveys swearing an oath, rather than using profanity.",
+        "translation_quote": "«публично сквернословил»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

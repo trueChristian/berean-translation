@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “In Him old things are passed away”\",\"severity\":\"major\",\"source_quote\":\"“In Him old things are passed away, including the old habits that must die, the past painful experiences that do not need to plague us year after year with sinful habits and bitterness.”\",\"suggested_fix\":\"그분 안에서 옛것은 지나갔습니다. 반드시 죽어야 하는 옛 습관도 지나갔으며, 과거의 고통스러운 경험 역시 죄악된 습관과 쓰라림으로 해마다 우리를 괴롭힐 필요는 없습니다.\",\"translation_quote\":\"“그분 안에서 옛것은 지나갔습니다. 반드시 죽어야 하는 옛 습관도, 죄악된 습관과 쓰라림을 안고 해마다 우리를 괴롭힐 필요가 없는 과거의 고통스러운 경험도 지나갔습니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 888,
+    "content_evidence_truncated": false,
+    "content_sha256": "f54f9344c6e9cfd8785ca10fd0e609e78220a77b6a660cd4ad374ab465eace94",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1044,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7377
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c298592-474e-410a-8a81-000a5fa3d861",
+    "response_id": "chatcmpl-EsckfmUArumujjWosD7AXGlYerLpK",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4824,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3721,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5561
+    }
+  },
+  "received_at": "2026-12-08T08:42:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quoted letter, final sentence of first paragraph",
+        "severity": "minor",
+        "source_quote": "God grant that I write this with the same burden and spirit.",
+        "suggested_fix": "Må Gud gi meg å skrive dette med den samme byrden og ånden.",
+        "translation_quote": "Må Gud gi at jeg skriver dette med den samme byrden og ånden."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

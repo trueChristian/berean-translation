@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f9d703f1-b53e-4bdd-8424-6489bd51ff74",
+    "response_id": "chatcmpl-Escn5dhIypMmwb2DsNJ0tHwyyXD3U",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12265,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11162,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13086
+    }
+  },
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Mlinganyo wa KSP wa Mtumishi Mwaminifu; sehemu za SG: Ukuu wa Mungu; jedwali la SG la Daudi; ahadi ya 20; jedwali la KSE",
+        "severity": "major",
+        "source_quote": "“SG: Sovereignty of God”; “he multiplies his strengths and weaknesses by the sovereignty of God”; “God’s Sovereignty”",
+        "suggested_fix": "Tumia “Enzi kuu ya Mungu” au “Utawala mkuu wa Mungu” badala ya “Ukuu wa Mungu” katika sehemu zote hizi, ili kueleza mamlaka na enzi kuu ya Mungu, si ukuu au utukufu wake kwa ujumla.",
+        "translation_quote": "“SG: Ukuu wa Mungu”; “anazidisha uwezo na udhaifu wake kwa ukuu wa Mungu”; “Ukuu wa Mungu”"
+      },
+      {
+        "location": "Ahadi za Mungu, jedwali la PG, kipengee cha 2 (1 Kor. 1:26-29)",
+        "severity": "major",
+        "source_quote": "“But God hath chosen the foolish things of the world to confound the wise; and God hath chosen the weak things of the world to confound the things which are mighty”",
+        "suggested_fix": "Ongeza sehemu iliyokosekana, kwa mfano: “bali Mungu ameyachagua mambo ya upumbavu ya dunia ili awaaibishe wenye hekima;” kabla ya “Mungu aliyachagua mambo manyonge ya dunia…”.",
+        "translation_quote": "“bali Mungu aliyachagua mambo manyonge ya dunia ili awaaibishe wenye nguvu;”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

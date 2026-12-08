@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Il est des plus précaires… »",
+      "severity": "minor",
+      "source_quote": "“It is a most tenuous position to be in a place of leadership and to be left to our own devices.”",
+      "suggested_fix": "« Il est très précaire d’occuper un poste de direction tout en étant livré à soi-même. »",
+      "translation_quote": "« Il est des plus précaires de se trouver à un poste de direction et d’être laissé à ses propres ressources. »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

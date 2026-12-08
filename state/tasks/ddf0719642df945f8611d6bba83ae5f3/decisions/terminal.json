@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Armi nucleari, paragrafo che paragona i falsi profeti a una bomba nucleare",
+      "severity": "major",
+      "source_quote": "They are not Moslems, Buddhists, or Hindus. They come to us from within.",
+      "suggested_fix": "They are not Moslems, Buddhists, or Hindus. They come to us from within.",
+      "translation_quote": "Non sono musulmani, buddisti o indù. Vengono da dentro di noi."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

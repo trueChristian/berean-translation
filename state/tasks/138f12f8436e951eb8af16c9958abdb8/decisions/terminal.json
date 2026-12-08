@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ännu ett allvarligt exempel…”; Isaiah 47:3 quotation",
+      "severity": "minor",
+      "source_quote": "“I will take vengeance, and I will not meet thee as a man.”",
+      "suggested_fix": "Överväg att återge slutet närmare källtexten, till exempel: ”Jag ska hämnas och inte bemöta dig som en människa.”",
+      "translation_quote": "”Jag ska hämnas och inte skona någon.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

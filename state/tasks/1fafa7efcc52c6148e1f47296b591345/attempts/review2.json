@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"We go through the motions of “having church,”\",\"suggested_fix\":\"אנחנו מקיימים את ״האספה בכנסייה״ באופן מכני,\",\"translation_quote\":\"אנחנו עוברים את התנועות של ״קיום אספה בכנסייה״,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "161a2f940fb63a94634852cd0ae984d5d834306c306dd819ea7acef19db29283",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 815,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3887
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

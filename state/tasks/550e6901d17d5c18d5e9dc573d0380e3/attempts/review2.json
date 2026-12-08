@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 2문단\",\"severity\":\"minor\",\"source_quote\":\"reduces you to all that God intended you to be apart from Him—nothing.\",\"suggested_fix\":\"하나님을 떠나서는 아무것도 아닌 존재, 곧 하나님께서 의도하신 모습으로 우리를 낮출 때\",\"translation_quote\":\"하나님을 떠나서는 우리가 아무것도 아니라는, 하나님께서 의도하신 모습 그대로의 존재로 우리를 낮출 때\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 507,
+    "content_evidence_truncated": false,
+    "content_sha256": "97d2fc41a67de6dbc0d6773282f34904354411816015f063c7f0979464a15a19",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3193
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

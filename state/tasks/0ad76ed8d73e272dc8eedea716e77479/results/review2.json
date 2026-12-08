@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17598613-ba2c-4ab3-95b5-2a4228e8c37c",
+    "response_id": "chatcmpl-Escm36sHyz1pYyblmQHFJ1kZ5O4H1",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12292
+    }
+  },
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Denny Kenaston > End Reward, quotation of Matthew 25:21",
+        "severity": "minor",
+        "source_quote": "“Well done, thou good and faithful servant”",
+        "suggested_fix": "«¡Bien hecho, siervo bueno y fiel!»",
+        "translation_quote": "«Bien, buen siervo y fiel»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

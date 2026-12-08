@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 2264
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 665,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 539,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1907,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 804,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2572
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, lines 15–16",
-      "severity": "major",
+      "location": "Poem, stanza beginning «Å, gi meg mot»",
+      "severity": "minor",
       "source_quote": "To lift up your name and the things you have taught;",
-      "suggested_fix": "løfte fram ditt navn og det du har lært oss;",
-      "translation_quote": "løfte fram ditt navn og det du har lært;"
+      "suggested_fix": "Change «det du har lært oss» to «det du har lært» to avoid adding an explicit «us» not present in the source.",
+      "translation_quote": "løfte fram ditt navn og det du har lært oss;"
     }
   ],
+  "finished_at": "2026-12-08T08:42:29+00:00",
   "id": "47d9d7732b25018ee01c249892b457ff",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "nob",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08594,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8f44a1ff7dcfadb658f68e6df1a559932ac33a3f7dc953135ba7a9c105b34c0f",
   "translation_model_actual": "gpt-6-luna"

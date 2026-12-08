@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"השיר, בית ראשון ושני\",\"severity\":\"minor\",\"source_quote\":\"“Oh, watch and fight and pray”; “Ne’er think the vic’try won, / Nor lay thine armor down”\",\"suggested_fix\":\"לשמור על הפנייה היחידנית לנפש לאורך השיר, למשל: \\\"הו, שִׁקְדִי, הִילָּחֲמִי וְהִתְפַּלְּלִי\\\" וכן \\\"אל תחשבי שהניצחון כבר הושג, ואל תניחי את שריונך\\\".\",\"translation_quote\":\"“הו, שקדו, הילחמו והתפללו”; “אל תחשבו שהניצחון כבר הושג, ואל תניחו את שריונכם”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 705,
+    "content_evidence_truncated": false,
+    "content_sha256": "01ffde0a1b9e124e510808966f3429ae318090d2dc5e9690f3c48dfd9cbf91f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5122,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7170
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

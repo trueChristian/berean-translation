@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,46 +67,46 @@
         },
         "total_tokens": 14145
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1041,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 853,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9131,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8028,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10172
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraf tentang Yesus mengajar doa, kutipan Matius 6",
-      "severity": "major",
-      "source_quote": "“But if you forgive not men their trespasses, neither will your heavenly Father forgive your trespasses.”",
-      "suggested_fix": "Ganti akhir kutipan dengan makna sumber yang tepat, misalnya: “Tetapi jika kamu tidak mengampuni kesalahan orang, Bapamu yang di surga juga tidak akan mengampuni kesalahanmu.”",
-      "translation_quote": "“Tetapi jikalau kamu tidak mengampuni orang, Bapamu juga tidak akan mengampuni kesalahanmu.”"
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "“molested by a family member”",
+      "suggested_fix": "“dilecehkan secara seksual oleh seorang anggota keluarga”",
+      "translation_quote": "“seorang anggota keluarga melecehkan Anda”"
     },
     {
-      "location": "Paragraf “It doesn’t change our responsibility at all,” kutipan Matius 6:14-15",
-      "severity": "major",
-      "source_quote": "“For if ye forgive men their trespasses, your heavenly Father will also forgive you: But if ye forgive not men their trespasses, neither will your Father forgive your trespasses: (Matthew 6:14-15).”",
-      "suggested_fix": "Perbaiki bagian kutipan pertama agar berbunyi bahwa Bapa di surga juga akan mengampuni, bukan “Bapamu yang di surga akan mengampuni kamu juga,” dan tutup tanda kutip sebelum rujukan ayat. Contoh: “Karena jika kamu mengampuni kesalahan orang, Bapamu yang di surga juga akan mengampuni kamu. Tetapi jika kamu tidak mengampuni kesalahan orang, Bapamu juga tidak akan mengampuni kesalahanmu” (Matius 6:14-15).",
-      "translation_quote": "“Karena jikalau kamu mengampuni kesalahan orang, Bapamu yang di surga akan mengampuni kamu juga. Tetapi jikalau kamu tidak mengampuni kesalahan orang, Bapamu juga tidak akan mengampuni kesalahanmu: (Matius 6:14-15)."
-    },
-    {
-      "location": "Paragraf pengalaman penulis tentang Roma 12:19",
-      "severity": "major",
-      "source_quote": "“...I would still delight just a bit if those who hurt me were proven wrong and brought to judgment.”",
-      "suggested_fix": "Ganti “terbukti bersalah” menjadi “terbukti salah” agar menyatakan bahwa mereka terbukti keliru, bukan bahwa mereka terbukti bersalah.",
-      "translation_quote": "“...saya masih akan sedikit merasa senang jika orang-orang yang menyakiti saya terbukti bersalah dan dijatuhi hukuman.”"
-    },
-    {
-      "location": "Paragraf pengalaman penulis tentang Roma 12:19",
-      "severity": "major",
-      "source_quote": "“Oh God, please have mercy! The judgment of God is so terrible, I can’t wish it on my worst enemy!”",
-      "suggested_fix": "Ganti “saya tidak bisa mengharapkannya terjadi” dengan “saya tidak bisa menginginkannya terjadi,” sesuai makna bahwa penulis tidak ingin penghakiman itu menimpa musuh terburuknya.",
-      "translation_quote": "“Ya Allah, mohon kasihanilah mereka! Penghakiman Allah begitu mengerikan, saya tidak bisa mengharapkannya terjadi bahkan kepada musuh terburuk saya!”"
-    },
-    {
-      "location": "Paragraf tentang kepercayaan, contoh anak yang dianiaya",
-      "severity": "major",
-      "source_quote": "“If someone abuses my child, it would not be wise to allow a situation to occur that would put your child and the other person in the same place by themselves.”",
-      "suggested_fix": "Pertahankan sudut pandang orang pertama: “Jika seseorang menganiaya anak saya, tidaklah bijaksana membiarkan situasi yang menempatkan anak saya dan orang itu berdua saja di tempat yang sama.”",
-      "translation_quote": "“Jika seseorang menganiaya anak saya, tidaklah bijaksana membiarkan situasi yang menempatkan anak Anda dan orang itu berdua saja di tempat yang sama.”"
+      "location": "Paragraf setelah pilihan untuk mengampuni",
+      "severity": "minor",
+      "source_quote": "“The floor I was rolling on earlier, I was now leaping on with joy.”",
+      "suggested_fix": "“Di lantai tempat saya berguling-guling sebelumnya, kini saya melompat-lompat dengan sukacita.”",
+      "translation_quote": "“Lantai tempat saya berguling-guling sebelumnya, kini saya lompati dengan sukacita.”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:31+00:00",
   "id": "53f2e4a1e5522209833ed5055a319291",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ind",
@@ -196,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +215,7 @@
     "total_reserved_usd": 0.090289,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fc8b06f54059b02794784360a712e2291222e1747a28dc33feaa9c8533204fa1",
   "translation_model_actual": "gpt-6-luna"

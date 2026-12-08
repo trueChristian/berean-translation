@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section\",\"severity\":\"minor\",\"source_quote\":\"ENCOURAGEMENT FOR YOUNGER SISTERS\",\"suggested_fix\":\"ПОДДЕРЖКА МЛАДШИХ СЕСТЁР\",\"translation_quote\":\"НАСТАВЛЕНИЯ ДЛЯ МЛАДШИХ СЕСТЁР\"},{\"location\":\"html, paragraph beginning “Before we can have properly meaningful relationships”\",\"severity\":\"minor\",\"source_quote\":\"Sister A is not secure, so she says things to try to gain security in the people around her.\",\"suggested_fix\":\"Сестра А не обрела уверенности во Христе и говорит что-то, пытаясь найти уверенность в окружающих.\",\"translation_quote\":\"Сестра А не уверена в себе и говорит что-то, пытаясь обрести уверенность в окружающих.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 908,
+    "content_evidence_truncated": false,
+    "content_sha256": "f63dbfa821a360dd47fec474d2e245121015e0dd4219b3a861dd1ef7800b2645",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7080,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5977,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8052
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

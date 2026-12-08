@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5382
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 593,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 499,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3895,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2792,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4488
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 7",
-      "severity": "major",
-      "source_quote": "Joe and Liz both responded to God’s personal call in each of their hearts",
-      "suggested_fix": "Joe og Liz svarte begge på Guds personlige kall i hver sine hjerter",
-      "translation_quote": "både Joe og Liz svarte på Guds personlige kall i hverandres hjerter"
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Liz was two years younger and one of two children.",
+      "suggested_fix": "Endre «ett av to barn» til «en av to barn».",
+      "translation_quote": "Liz var to år yngre og ett av to barn."
     }
   ],
+  "finished_at": "2026-12-08T08:42:35+00:00",
   "id": "66888601f67ed07dc2b5e535dc175952",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "nob",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087293,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f7ee05e3b6654418c7585322bb1787f5a74b54fd0f71e19b2e6a5f61737389a6",
   "translation_model_actual": "gpt-6-luna"

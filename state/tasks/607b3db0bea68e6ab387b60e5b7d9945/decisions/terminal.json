@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Hili ni jambo nililopitia katika safari yangu.”",
+      "severity": "major",
+      "source_quote": "“I would still delight just a bit if those who hurt me were proven wrong and brought to judgment.”",
+      "suggested_fix": "Replace “ikiwa wale walioniumiza wangeshindwa kuthibitisha walichodai na kuadhibiwa” with “ikiwa wale walioniumiza wangeonekana kuwa wamekosea na kufikishwa hukumuni.”",
+      "translation_quote": "“bado ningefurahi kidogo tu ikiwa wale walioniumiza wangeshindwa kuthibitisha walichodai na kuadhibiwa.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

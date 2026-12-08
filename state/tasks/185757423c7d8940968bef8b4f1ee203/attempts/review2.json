@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 2문단\",\"severity\":\"major\",\"source_quote\":\"“I have been very jealous for the Lord God of hosts”\",\"suggested_fix\":\"“내가 만군의 주 하나님을 위하여 크게 열심을 내었사오니”로 고쳐 ‘주님을 위한 열심’이라는 뜻을 살려 주세요.\",\"translation_quote\":\"“내가 만군의 주 하나님을 위하여 크게 질투하였사오니”\"},{\"location\":\"본문 2문단\",\"severity\":\"major\",\"source_quote\":\"“that gave you the stamina to run for miles with the speed of the antelope”\",\"suggested_fix\":\"“네게 영양(羚羊)처럼 수 킬로미터를 달릴 기력을 주신 하나님”으로 고쳐 주세요.\",\"translation_quote\":\"“네게 영양처럼 수 킬로미터를 달릴 기력을 주신 하나님”\"},{\"location\":\"본문 2문단\",\"severity\":\"minor\",\"source_quote\":\"“that came up with little cruises of water from nothing”\",\"suggested_fix\":\"‘cruses’(작은 물병들)를 뜻하는 문맥이라면 “아무것도 없는 곳에서 작은 물병에 물을 채워 주신 하나님”처럼 옮겨 주세요.\",\"translation_quote\":\"“아무것도 없는 곳에서 작은 물줄기를 내신 하나님”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1250,
+    "content_evidence_truncated": false,
+    "content_sha256": "6058db66d43ca9b06ce38432a1a43f064795c309b4fc28c9b1a6f0978d2fa69c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4105
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

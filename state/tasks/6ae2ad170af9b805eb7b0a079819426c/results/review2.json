@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c6fac42-2d25-445e-8d0a-9f49e28d679a",
+    "response_id": "chatcmpl-Escl92aK7nFupum9nVjPQ3H6ZHzNy",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9237
+    }
+  },
+  "received_at": "2026-12-08T08:42:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, „Fülle der Freude“ paragraph; Genesis 48:20 quotation",
+        "severity": "minor",
+        "source_quote": "“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasseh”",
+        "suggested_fix": "„In deinem Namen wird Israel segnen und sagen: Gott mache dich wie Ephraim und Manasse!“",
+        "translation_quote": "„Mit dir wird Israel segnen und sagen: Gott mache dich wie Ephraim und Manasse!“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

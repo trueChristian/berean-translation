@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted Scripture: Ecclesiastes 12:1–7, Deuteronomy 6:7, and Galatians 5:22–23\",\"severity\":\"major\",\"source_quote\":\"Ecclesiastes: “Remember now thy Creator in the days of thy youth…”; Deuteronomy: “And thou shalt teach them diligently unto thy children…”; Galatians: “But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance…”\",\"suggested_fix\":\"Translate each printed quotation into contemporary Hebrew, preserving its meaning as printed in the English source; do not substitute the wording of an existing Hebrew Bible version. Keep the same Scripture identities and verse numbers.\",\"translation_quote\":\"The quotations use existing biblical Hebrew wording, for example Ecclesiastes: “זכור את בוראך בימי בחורותיך…”; Deuteronomy: “ושננתם לבניך…”; Galatians: “פרי הרוח הוא אהבה, שמחה, שלום…”\"},{\"location\":\"Section “היעזרו באחרים,” first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“It is easy to become frustrated.”\",\"suggested_fix\":\"״קל לחוש תסכול.״\",\"translation_quote\":\"״קל להתעייף ולתסכל את עצמך.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1289,
+    "content_evidence_truncated": false,
+    "content_sha256": "c43555056bd5f7e087b3472fb5cf4d5e2356cc4ea0272f4a7d57eeb2717f93f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1231,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 911,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11077
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

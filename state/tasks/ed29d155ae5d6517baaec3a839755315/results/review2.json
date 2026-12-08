@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf63fb2a-5345-4cc2-b03b-4874816274a9",
+    "response_id": "chatcmpl-EsckgJUxYXkzaPjg0Gy2nx3fEQHF8",
+    "usage": {
+      "completion_tokens": 522,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 395,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3904
+    }
+  },
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第3项末段，提摩太前书 1:20 引文",
+        "severity": "minor",
+        "source_quote": "“that they may learn not to blaspheme.”",
+        "suggested_fix": "将引文末句改为“使他们学会不再亵渎上帝。”，以保留“学会”的意思。",
+        "translation_quote": "“使他们受管教，不再亵渎上帝。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

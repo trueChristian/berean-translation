@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12070
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 948,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 808,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8289,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7186,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9237
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Hope section, paragraph beginning “Der Engel, der mich …”",
-      "severity": "major",
-      "source_quote": "“Though his outward man is perishing, his inward man is being renewed day by day.”",
-      "suggested_fix": "„Obwohl sein äußerer Mensch vergeht, wird sein innerer Mensch Tag für Tag erneuert.“",
-      "translation_quote": "„Obwohl sein äußerer Mensch vergeht, wird sein innerer Tag für Tag erneuert.“"
+      "location": "HTML, „Fülle der Freude“ paragraph; Genesis 48:20 quotation",
+      "severity": "minor",
+      "source_quote": "“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasseh”",
+      "suggested_fix": "„In deinem Namen wird Israel segnen und sagen: Gott mache dich wie Ephraim und Manasse!“",
+      "translation_quote": "„Mit dir wird Israel segnen und sagen: Gott mache dich wie Ephraim und Manasse!“"
     }
   ],
+  "finished_at": "2026-12-08T08:42:35+00:00",
   "id": "6ae2ad170af9b805eb7b0a079819426c",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "deu",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090031,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-luna"

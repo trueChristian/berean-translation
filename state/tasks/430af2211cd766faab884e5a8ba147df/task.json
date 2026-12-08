@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "6ffd72cd86cdc0c3c9acb55e43c8be2c44f5f1dfe92664f9ecf9f3770ed16569",
   "base_metadata_sha256": "65b24aafd65944b4a1e33094cb3c44122dba1d7dcc244e183dea01eced9dfcb7",
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 13519
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 26,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9343,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8240,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9369
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "《传道书》12:1-7 引文",
-      "severity": "major",
-      "source_quote": "“and desire shall fail”",
-      "suggested_fix": "将“人也失去食欲”改为“人的欲望也消失”或“人也失去欲望”，以保留原文“欲望消退”的意思。",
-      "translation_quote": "“人也失去食欲”"
-    },
-    {
-      "location": "“停用相关药物”部分，Beers List",
-      "severity": "minor",
-      "source_quote": "“called the Beers List”",
-      "suggested_fix": "将“啤酒标准”（Beers List）改为“Beers药物清单”或“比尔斯标准”，避免将专名误解为普通的啤酒标准。",
-      "translation_quote": "“啤酒标准”（Beers List）"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:28+00:00",
   "id": "430af2211cd766faab884e5a8ba147df",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.090704,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7e7b348e9386f6077f978add31035d06ae1a4b2d2fd977ccd4abc8bad69bd443",
   "translation_model_actual": "gpt-6-luna"

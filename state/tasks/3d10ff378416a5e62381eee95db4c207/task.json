@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 19825
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 952,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 915,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13293,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12190,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14245
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph quoting 1 Timothy 2:9–10",
-      "severity": "major",
-      "source_quote": "“that women adorn themselves in modest apparel, with shamefacedness and sobriety”",
-      "suggested_fix": "Revise the phrase to distinguish all three ideas, for example: ״שהנשים תקשטנה את עצמן בלבוש צנוע, בבושת פנים ובאיפוק״.",
-      "translation_quote": "״וכן גם הנשים תקשטנה את עצמן בלבוש צנוע, בצניעות ובאיפוק״"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:26+00:00",
   "id": "3d10ff378416a5e62381eee95db4c207",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "heb",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

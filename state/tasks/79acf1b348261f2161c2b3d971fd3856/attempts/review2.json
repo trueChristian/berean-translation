@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"in her rapidly advancing years\",\"suggested_fix\":\"«i takt med at hun ble eldre»\",\"translation_quote\":\"i sin raskt fremskridende alderdom\"},{\"location\":\"Article paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"few silver linings present themselves without a dark cloud somewhere nearby\",\"suggested_fix\":\"«det sjelden dukker opp et lyspunkt uten at det også finnes en mørk sky et sted i nærheten»\",\"translation_quote\":\"det sjelden viser seg en sølvkant uten at det finnes en mørk sky et sted i nærheten\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 645,
+    "content_evidence_truncated": false,
+    "content_sha256": "6f0f23413d048d5ca484d8f120154db5b9698c8fa971382820c72aecc333bdb6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9720
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

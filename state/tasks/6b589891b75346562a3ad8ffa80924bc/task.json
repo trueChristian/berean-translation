@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 14929
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 688,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9997,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8894,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10685
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Medical Treatments, paragraph beginning “Both of these medications…”",
-      "severity": "major",
-      "source_quote": "“Both of these medications are generic”",
-      "suggested_fix": "Replace “ni za kawaida” with “ni dawa zisizo za chapa” (or another standard Kiswahili term for generic medicines), so the sentence means these medicines are available as generics.",
-      "translation_quote": "“Dawa hizi zote mbili ni za kawaida”"
-    },
-    {
-      "location": "Caring For Someone with Dementia, paragraph beginning “The danger of driving…”",
-      "severity": "major",
-      "source_quote": "“The danger of driving a car or a buggy is twofold.”",
-      "suggested_fix": "Translate “buggy” as a horse-drawn carriage, for example “gari linalokokotwa na farasi,” rather than a small vehicle used in the countryside.",
-      "translation_quote": "“Hatari za kuendesha gari au gari dogo la mashambani ni za aina mbili.”"
-    },
-    {
-      "location": "Conclusion, paragraph beginning “The key is to put…”",
-      "severity": "minor",
-      "source_quote": "“The key is to put the fruit of the Spirit into practice.”",
-      "suggested_fix": "Use the singular “tunda la Roho” to match the source and the wording of the Scripture quotation that follows.",
-      "translation_quote": "“Jambo kuu ni kuyatekeleza matunda ya Roho.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:35+00:00",
   "id": "6b589891b75346562a3ad8ffa80924bc",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "swa",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.090685,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7e7b348e9386f6077f978add31035d06ae1a4b2d2fd977ccd4abc8bad69bd443",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Gedicht, zweite Strophe\",\"severity\":\"minor\",\"source_quote\":\"Ne’er think the vic’try won, / Nor lay thine armor down, / Thy arduous work will not be done / ‘Til thou obtain thy crown.\",\"suggested_fix\":\"Die Anrede durchgehend angleichen, zum Beispiel: „Denk nie, der Sieg sei errungen, / leg niemals deine Rüstung ab. / Deine mühevolle Arbeit wird nicht getan sein, / bis du deine Krone erhältst.“\",\"translation_quote\":\"Denkt nie, der Sieg sei errungen, / legt niemals eure Rüstung ab. / Deine mühevolle Arbeit wird nicht getan sein, / bis du deine Krone erhältst.\"},{\"location\":\"Absatz beginnend „All das erfordert …“\",\"severity\":\"minor\",\"source_quote\":\"so that I am prayed up, rested up\",\"suggested_fix\":\"„damit ich genug gebetet habe und ausgeruht bin“\",\"translation_quote\":\"damit ich gebetsbereit und ausgeruht bin\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 922,
+    "content_evidence_truncated": false,
+    "content_sha256": "0823f60fdbaa533f0867fe88523b80709be77338297d4e9ec5929f93d36c06bd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4897,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6877
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

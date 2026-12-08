@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,74 +67,39 @@
         },
         "total_tokens": 13569
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 904,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 790,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8389,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7286,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9293
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraphe 5, citation de Romains 13:2",
-      "severity": "major",
-      "source_quote": "“Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation”",
-      "suggested_fix": "« C’est pourquoi celui qui résiste à l’autorité résiste à l’institution de Dieu, et ceux qui résistent attireront la condamnation sur eux-mêmes »",
-      "translation_quote": "« C’est pourquoi celui qui s’oppose à l’autorité résiste à l’ordre établi par Dieu, et ceux qui résistent attireront une condamnation sur eux-mêmes »"
-    },
-    {
-      "location": "Paragraphe 5, citation de Psaume 2:2-3",
-      "severity": "major",
-      "source_quote": "“The kings of the earth set themselves, and the rulers take counsel together, against the LORD, and against his anointed, saying, Let us break their bands asunder, and cast away their cords from us”",
-      "suggested_fix": "« Les rois de la terre se dressent, et les princes tiennent conseil ensemble contre l’Éternel et contre son oint : “Brisons leurs liens, et rejetons loin de nous leurs chaînes !” »",
-      "translation_quote": "« Les rois de la terre se soulèvent, et les princes se liguent avec eux contre l’Éternel et contre son oint. Brisons leurs liens, délivrons-nous de leurs chaînes ! »"
-    },
-    {
-      "location": "Paragraphe 5, citation biblique après « Comme les méchants vignerons »",
-      "severity": "major",
-      "source_quote": "“Like the wicked husbandmen who will not have this man rule over us. . . The Lord shall have them in derision.”",
-      "suggested_fix": "« Comme les méchants vignerons qui ne veulent pas que cet homme règne sur nous… Le Seigneur les tiendra en dérision. »",
-      "translation_quote": "« Comme les méchants vignerons qui ne veulent pas que cet homme règne sur eux… Le Seigneur se moquera d’eux. »"
-    },
-    {
-      "location": "Paragraphe 6, citation de Psaume 16:11",
-      "severity": "major",
-      "source_quote": "“Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore”",
-      "suggested_fix": "« Tu me feras connaître le sentier de la vie ; il y a une plénitude de joie en ta présence, des délices éternelles à ta droite »",
-      "translation_quote": "« Tu me feras connaître le sentier de la vie ; il y a d’abondantes joies devant ta face, des délices éternelles à ta droite »"
-    },
-    {
-      "location": "Paragraphe « Héritage », citation de Genèse 37:35",
-      "severity": "major",
-      "source_quote": "“For I will go down into the grave unto my son mourning”",
-      "suggested_fix": "« Car c’est en pleurant que je descendrai vers mon fils au séjour des morts »",
-      "translation_quote": "« C’est en pleurant que je descendrai vers mon fils au séjour des morts »"
-    },
-    {
-      "location": "Paragraphe « Héritage », citation de Genèse 48:14-15",
-      "severity": "major",
-      "source_quote": "“And Joseph took them both, Ephraim in his right hand toward Israel’s left hand, and Manasseh in his left ... And Israel ... blessed Joseph, and said, God, before whom my fathers Abraham and Isaac did walk, the God which fed me all my life long unto this day” (Genesis 48:14-15)",
-      "suggested_fix": "« Joseph les prit tous deux, Éphraïm de sa main droite, du côté de la gauche d’Israël, et Manassé de sa main gauche […] Israël […] bénit Joseph et dit : “Le Dieu devant lequel ont marché mes pères Abraham et Isaac, le Dieu qui m’a nourri toute ma vie jusqu’à ce jour” » (Genèse 48:14-15).",
-      "translation_quote": "« Joseph les prit tous deux, Éphraïm de sa main droite vers la gauche d’Israël, et Manassé de sa main gauche […] Et Israël […] bénit Joseph, et dit : Le Dieu devant lequel ont marché mes pères Abraham et Isaac, le Dieu qui m’a nourri depuis que j’existe jusqu’à ce jour » « Genèse 48:14-15 »"
-    },
-    {
-      "location": "Paragraphe « Espérance », citation de Genèse 48:16",
-      "severity": "major",
-      "source_quote": "“The Angel which redeemed me from all evil, bless the lads”",
-      "suggested_fix": "« Que l’ange qui m’a délivré de tout mal bénisse ces garçons »",
-      "translation_quote": "« Que l’ange qui m’a délivré de tout mal bénisse ces enfants ! »"
-    },
-    {
-      "location": "Paragraphe « Vision », phrase sur le traitement des enfants",
-      "severity": "major",
-      "source_quote": "“Many parents try to reason and ascertain that each child is given exact equal treatment so as to settle all disputes among them.”",
-      "suggested_fix": "« Beaucoup de parents essaient de veiller à ce que chaque enfant reçoive exactement le même traitement afin de régler tous leurs différends. »",
-      "translation_quote": "« Beaucoup de parents essaient de s’assurer que chaque enfant reçoit exactement le même traitement afin de régler tous les différends entre eux. »"
-    },
-    {
-      "location": "Paragraphe « Plénitude de la joie », citation de Genèse 48:20-22",
-      "severity": "major",
-      "source_quote": "“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasseh: and he set Ephraim before Manasseh ...”",
-      "suggested_fix": "« C’est par toi qu’Israël bénira, en disant : “Que Dieu te rende semblable à Éphraïm et à Manassé !” Et il plaça Éphraïm avant Manassé […] »",
-      "translation_quote": "« C’est par toi qu’Israël bénira, en disant : Que Dieu te traite comme Éphraïm et comme Manassé ! » […]"
+      "location": "Final section, paragraph beginning « Bien que ces deux garçons… »",
+      "severity": "minor",
+      "source_quote": "“become despised shepherds instead”",
+      "suggested_fix": "Remplacer « deviennent plutôt de méprisés bergers » par « deviennent plutôt des bergers méprisés ».",
+      "translation_quote": "« deviennent plutôt de méprisés bergers »"
     }
   ],
+  "finished_at": "2026-12-08T08:42:29+00:00",
   "id": "479cb5186345643cbd1ac5fa04fc9cf6",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "fra",
@@ -224,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -244,7 +208,7 @@
     "total_reserved_usd": 0.090036,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-luna"

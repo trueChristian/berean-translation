@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cf25606-b6b3-46e6-a8ea-9a19d49708dd",
+    "response_id": "chatcmpl-EsclMqEuSHOMw3Fnmz2B32hXfvAgU",
+    "usage": {
+      "completion_tokens": 1274,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1173,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22548
+    }
+  },
+  "received_at": "2026-12-08T08:42:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 5 alt text",
+        "severity": "minor",
+        "source_quote": "The words Of works with an arrow",
+        "suggested_fix": "Die woorde “Uit werke” met ’n pyl",
+        "translation_quote": "Die woorde Nie uit werke nie met ’n pyl"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

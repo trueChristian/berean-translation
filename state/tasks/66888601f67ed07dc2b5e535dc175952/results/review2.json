@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f8ec797-d0ff-409f-87bf-115b84e15376",
+    "response_id": "chatcmpl-EscksQgaYlP5EEfsAfKTwf8tRkbo7",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4488
+    }
+  },
+  "received_at": "2026-12-08T08:42:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "Liz was two years younger and one of two children.",
+        "suggested_fix": "Endre «ett av to barn» til «en av to barn».",
+        "translation_quote": "Liz var to år yngre og ett av to barn."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

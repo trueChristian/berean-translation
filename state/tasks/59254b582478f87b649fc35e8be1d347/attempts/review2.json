@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second letter, poem title\",\"severity\":\"minor\",\"source_quote\":\"the poem called A Modest Dress\",\"suggested_fix\":\"Es hat mich wirklich ermutigt, an dem festzuhalten, was der Herr mir als Überzeugungen ins Herz gelegt hat, nachdem du in der Juli-/August-/September-Ausgabe 2007 das Gedicht „Ein bescheidenes Kleid“ veröffentlicht hast.\",\"translation_quote\":\"das Gedicht „Ein schlichtes Kleid“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "17ab7dbe460730721ba82c0ca5df955f6a65fd046b81eee4f0d7ff29b84cdc30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 641,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3855
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

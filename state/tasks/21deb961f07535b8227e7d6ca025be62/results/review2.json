@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af8c1b5f-4689-4f19-905b-c7a868674aa3",
+    "response_id": "chatcmpl-Esclhlzx0Cs2OYyDmifnDvgQUPoAG",
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4543,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6506
+    }
+  },
+  "received_at": "2026-12-08T08:42:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "I have secret trials and sorrow which the world may never know",
+        "suggested_fix": "Nina dhiki na huzuni za siri ambazo huenda ulimwengu usizijue kamwe",
+        "translation_quote": "Nina majaribu na huzuni za siri ambazo huenda ulimwengu usizijue kamwe"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "this trial which rends my heart be taken away",
+        "suggested_fix": "dhiki hii inayonipasua moyo iondolewe",
+        "translation_quote": "jaribu hili linalonipasua moyo liondolewe"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Guds løfter, punkt 2 «Tjenere Gud bruker» (1. Kor. 1:26–29)\",\"severity\":\"major\",\"source_quote\":\"“For ye see your calling, brethren, how that not many wise men after the flesh, not many mighty, not many noble, are called:”\",\"suggested_fix\":\"Ta med den utelatte påstanden om at ikke mange er kalt, for eksempel: «For se på deres kall, søsken: Ikke mange vise etter menneskelig målestokk, ikke mange mektige, ikke mange av fornem ætt er kalt.»\",\"translation_quote\":\"«For se på deres kall, søsken: Ikke mange vise etter menneskelig målestokk, ikke mange mektige, ikke mange av fornem ætt. Men det som er uforstandig i verden, det utvalgte Gud ...»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 746,
+    "content_evidence_truncated": false,
+    "content_sha256": "c524c8fb4e3b9a811349333bf8a388006f9a77244f9c347a0e10ccccc1927c34",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10923,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12899
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

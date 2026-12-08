@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Sikumjua Edith alipokuwa msichana”",
+      "severity": "minor",
+      "source_quote": "“upbringing and life experiences play major factors in the attitudes with which people face their life events.”",
+      "suggested_fix": "Replace “katika mitazamo ambayo watu hukabiliana nayo na matukio ya maisha yao” with “katika mitazamo ambayo watu hukabiliana nayo na matukio ya maisha yao” — more clearly: “katika mitazamo ambayo watu huwa nayo wanapokabiliana na matukio ya maisha yao.”",
+      "translation_quote": "“malezi na tajriba za maisha huchangia pakubwa katika mitazamo ambayo watu hukabiliana nayo na matukio ya maisha yao.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

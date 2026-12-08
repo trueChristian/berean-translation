@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "마지막 단락",
+      "severity": "major",
+      "source_quote": "Caleb shook his head.",
+      "suggested_fix": "케일럽은 고개를 끄덕였습니다.",
+      "translation_quote": "케일럽은 고개를 저었습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

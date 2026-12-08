@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 9046
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 996,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 823,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6119,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5016,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7115
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Alinea 6",
-      "severity": "major",
-      "source_quote": "“So then every one of us shall give account of himself to God”",
-      "suggested_fix": "“Zo zal dan ieder van ons voor zichzelf rekenschap afleggen aan God” is geen getrouwe weergave van “of himself”: vertaal dit als “rekenschap afleggen van zichzelf aan God” (bijvoorbeeld: “Zo zal dan ieder van ons aan God rekenschap afleggen van zichzelf”).",
-      "translation_quote": "“Zo zal dan ieder van ons voor zichzelf rekenschap afleggen aan God”"
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "George Blaurock made it to 38 before giving his life for the Savior.",
+      "suggested_fix": "George Blaurock was 38 toen hij zijn leven voor de Heiland gaf.",
+      "translation_quote": "George Blaurock werd 38 voordat hij zijn leven voor de Heiland gaf."
     },
     {
-      "location": "Alinea 12",
-      "severity": "major",
-      "source_quote": "“I once asked a group of young men how they spent their spare time. Their answers troubled me—skydiving, four-wheeling, golfing, knee-boarding, skiing, and more.”",
-      "suggested_fix": "Vertaal “four-wheeling” als offroad rijden/rijden met een terreinwagen of quad, niet als “rijden op quads” zonder context? (The source does not specify quads.)",
-      "translation_quote": "“Hun antwoorden baarden me zorgen—parachutespringen, rijden op quads, golfen, kneeboarden, skiën en meer.”"
-    },
-    {
-      "location": "Alinea 18",
-      "severity": "major",
-      "source_quote": "“gird up your loins”",
-      "suggested_fix": "Gebruik de Nederlandse idiomatische aansporing “gord uw lendenen” of “maak u klaar voor de strijd”; vermijd de grammaticaal foutieve gebiedende wijs “gord de lendenen”.",
-      "translation_quote": "“gord de lendenen”"
+      "location": "Paragraph 16",
+      "severity": "minor",
+      "source_quote": "But one taste of Heavenly Manna was all I needed.",
+      "suggested_fix": "Maar één voorproefje van het hemelse manna was alles wat ik nodig had.",
+      "translation_quote": "Maar één smaak van hemels manna was alles wat ik nodig had."
     }
   ],
+  "finished_at": "2026-12-08T08:42:30+00:00",
   "id": "503095d15f862cfa5f2117d3c0ffcbe1",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "nld",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.088603,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "fe88de4889565d6bc965eba72b73a9cb0154fddd16d0b99c43e52465f3ee3e64",
   "translation_model_actual": "gpt-6-luna"

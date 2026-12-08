@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 3",
+      "severity": "minor",
+      "source_quote": "in her rapidly advancing years",
+      "suggested_fix": "«i takt med at hun ble eldre»",
+      "translation_quote": "i sin raskt fremskridende alderdom"
+    },
+    {
+      "location": "Article paragraph 10",
+      "severity": "minor",
+      "source_quote": "few silver linings present themselves without a dark cloud somewhere nearby",
+      "suggested_fix": "«det sjelden dukker opp et lyspunkt uten at det også finnes en mørk sky et sted i nærheten»",
+      "translation_quote": "det sjelden viser seg en sølvkant uten at det finnes en mørk sky et sted i nærheten"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

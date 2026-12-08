@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 11339
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 3",
-      "severity": "minor",
-      "source_quote": "then God would forgive them of their sins and bail them out of hell.",
-      "suggested_fix": "…basi Mungu angew asamehe dhambi zao na kuwaokoa na jehanamu.",
-      "translation_quote": "basi Mungu angew samehe dhambi zao na kuwaokoa na jehanamu."
     },
     {
-      "location": "Paragraph 19",
-      "severity": "major",
-      "source_quote": "She was drowned in the river eight days later, although she would have preferred to be burned alongside her husband.",
-      "suggested_fix": "Alizama mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake.",
-      "translation_quote": "Aliz drownishwa mtoni siku nane baadaye, ingawa angependelea kuchomwa pamoja na mume wake."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 873,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 744,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7630,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6527,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8503
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph beginning “Baada ya wiki 11 gerezani”",
+      "severity": "major",
+      "source_quote": "“on the march to the execution site”",
+      "suggested_fix": "Replace “mahali pa kunyong’wa” with “mahali pa kutekeleza hukumu” so the location is not specifically described as a place of hanging.",
+      "translation_quote": "“wakati wa safari ya kwenda mahali pa kunyong’wa”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:42:35+00:00",
   "id": "6a18e331c8b44b333025d92f468e7506",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "swa",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08942,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
   "translation_model_actual": "gpt-6-luna"

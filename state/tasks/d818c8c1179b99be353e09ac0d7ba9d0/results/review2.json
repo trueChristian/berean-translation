@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e4f8ce76-b535-46ee-89af-a9f6b5de2026",
+    "response_id": "chatcmpl-EsckgB8cu0AkmwsQrnVZkfURxfaF6",
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3849,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6012
+    }
+  },
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פתיחת המכתב המצוטט; פסקה ראשונה",
+        "severity": "minor",
+        "source_quote": "“God grant that I write this with the same burden and spirit.”",
+        "suggested_fix": "אפשר לתרגם את “burden” כ״עול״ או ״תחושת אחריות״, למשל: ״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותו עול ובאותה רוח.״",
+        "translation_quote": "״מי ייתן ואלוהים יעזור לי לכתוב דברים אלה באותה תחושת שליחות ורוח.״"
+      },
+      {
+        "location": "הפסקה הפותחת „זו הסיבה שאנו מזהירים”; השם E. M. Bounds",
+        "severity": "minor",
+        "source_quote": "“men like E. M. Bounds”",
+        "suggested_fix": "לאחד את תעתיק השם עם צורתו בפסקה המצוטטת: ״אי. אם. באונדס״.",
+        "translation_quote": "״אי. מ. באונדס״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

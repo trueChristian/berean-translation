@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d85869dd-1667-4937-b85f-cf1a04dd2fcb",
+    "response_id": "chatcmpl-EsckgoTR0uxMDC8XPU4Jsu4thEagn",
+    "usage": {
+      "completion_tokens": 931,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10626,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9523,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11557
+    }
+  },
+  "received_at": "2026-12-08T08:42:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Nuclear Weapons section, paragraph beginning “A nuclear bomb is dropped...”",
+        "severity": "minor",
+        "source_quote": "The survivors were few and far between.",
+        "suggested_fix": "Οι επιζώντες ήταν ελάχιστοι.",
+        "translation_quote": "Οι επιζώντες ήταν ελάχιστοι και αραιοί."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

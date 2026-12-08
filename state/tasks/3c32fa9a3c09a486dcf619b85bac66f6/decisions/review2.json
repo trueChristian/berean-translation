@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "段落“Recently our compound…”",
+      "severity": "major",
+      "source_quote": "Recently our compound in the village was taken over by the local army, just weeks after two Tanzanian missionary families moved in.",
+      "suggested_fix": "最近，村里的院落被当地军队占用；就在此事发生前几周，有两个坦桑尼亚宣教士家庭搬了进去。",
+      "translation_quote": "最近，村里的院落被当地军队占用；就在几周前，有两个坦桑尼亚宣教士家庭搬了进去。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce926222-ab2b-4b09-be7e-5a57ebd107b4",
+    "response_id": "chatcmpl-EscksLjoid3uTEj6A5JVuPhuTkcks",
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3946
+    }
+  },
+  "received_at": "2026-12-08T08:42:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“that baked little miracle cakes out of thin air”",
+        "suggested_fix": "«que coció pequeños pasteles milagrosos de la nada»",
+        "translation_quote": "«que hizo aparecer pequeños pasteles milagrosos de la nada»"
+      },
+      {
+        "location": "HTML, blockquote, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the gates of hell shall not prevail against it!”",
+        "suggested_fix": "«¡las puertas del infierno no prevalecerán contra ella!»",
+        "translation_quote": "«las puertas del Hades no prevalecerán contra ella»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

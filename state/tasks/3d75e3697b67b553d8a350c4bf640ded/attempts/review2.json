@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"we’ve lived preoccupied with ourselves\",\"suggested_fix\":\"हम अपने ही बारे में सोचने में डूबे रहे\",\"translation_quote\":\"हम अपने ही विचारों में डूबे रहे\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 394,
+    "content_evidence_truncated": false,
+    "content_sha256": "35888f0dd03ac4b57e5f73e8b9690f96cc2a0d0dbbc980ca5ac1531552a21cce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3553,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2450,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4263
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

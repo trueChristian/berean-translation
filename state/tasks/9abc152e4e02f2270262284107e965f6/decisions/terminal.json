@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre el hundimiento del Ville du Havre",
+      "severity": "major",
+      "source_quote": "“on November 22 at 2:00 a.m.”",
+      "suggested_fix": "“el 22 de noviembre a las 2:00 de la madrugada”",
+      "translation_quote": "“el 22 de noviembre a las 2:00”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

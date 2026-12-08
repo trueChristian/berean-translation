@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, „Fülle der Freude“ paragraph; Genesis 48:20 quotation",
+      "severity": "minor",
+      "source_quote": "“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasseh”",
+      "suggested_fix": "„In deinem Namen wird Israel segnen und sagen: Gott mache dich wie Ephraim und Manasse!“",
+      "translation_quote": "„Mit dir wird Israel segnen und sagen: Gott mache dich wie Ephraim und Manasse!“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

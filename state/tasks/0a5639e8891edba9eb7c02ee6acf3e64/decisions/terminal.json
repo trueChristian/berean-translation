@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "आठवाँ अनुच्छेद",
+      "severity": "major",
+      "source_quote": "he was ordained to the ministry three years later.",
+      "suggested_fix": "तीन वर्ष बाद उन्हें सेवकाई के लिए अभिषिक्त किया गया।",
+      "translation_quote": "तीन वर्ष बाद उन्हें सेवकाई के लिए नियुक्त किया गया।"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

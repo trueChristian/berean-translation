@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,60 +67,39 @@
         },
         "total_tokens": 13454
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 580,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 499,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8743,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7640,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9323
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "الفقرة 5، حكاية مسابقة التهجئة",
-      "severity": "major",
-      "source_quote": "“The winning word was chrysanthemum – I can still spell it today!”",
-      "suggested_fix": "«كانت الكلمة التي فزت بتهجئتها هي chrysanthemum، وما زلت أستطيع تهجئتها اليوم!»",
-      "translation_quote": "«كانت الكلمة الفائزة chrysanthemum، وما زلت أستطيع تهجئتها اليوم!»"
-    },
-    {
-      "location": "الفقرة 10، وصف التشاؤم",
-      "severity": "major",
-      "source_quote": "“few silver linings present themselves without a dark cloud somewhere nearby.”",
-      "suggested_fix": "«يوقن آخرون أن بصيص الأمل لا يظهر إلا إذا كانت في الجوار غيمة داكنة.»",
-      "translation_quote": "«يوقن آخرون أن بصيص الأمل لا يظهر إلا إذا كانت في الجوار غيمة داكنة.»"
-    },
-    {
-      "location": "الفقرة 21، الفوائد الصحية",
-      "severity": "major",
-      "source_quote": "“Optimistic people tend to rate the worst parts of their day better than pessimists”",
-      "suggested_fix": "«يميل المتفائلون إلى تقييم أسوأ جوانب يومهم تقييمًا أفضل مما يفعله المتشائمون؛ وكأن لحظات انخفاضهم ليست بالانخفاض نفسه الذي يشعر به الآخرون.»",
-      "translation_quote": "«يميل المتفائلون إلى تقييم أسوأ جوانب يومهم على نحو أفضل من المتشائمين؛ وكأن لحظات انخفاضهم ليست بالانخفاض نفسه الذي يشعر به الآخرون.»"
-    },
-    {
-      "location": "الفقرة 23، الفوائد النفسية",
-      "severity": "major",
-      "source_quote": "“Depression and anxiety do seem to be reduced among those who live lives filled with gratitude.”",
-      "suggested_fix": "«ويبدو أن الاكتئاب والقلق ينخفضان لدى من يعيشون حياة مفعمة بالامتنان.»",
-      "translation_quote": "«ويبدو أن الاكتئاب والقلق ينخفضان لدى من يعيشون حياة مفعمة بالامتنان.»"
-    },
-    {
-      "location": "الفقرة 26، العلاقات الزوجية",
-      "severity": "major",
-      "source_quote": "“you are undershooting your appreciation level by about eighty percent.”",
-      "suggested_fix": "«فأنت لا تُظهر إلا نحو خُمس القدر الذي ينبغي أن تُظهره من التقدير، أي إنك تقل عنه بنحو ثمانين بالمئة.»",
-      "translation_quote": "«فأنت تقلل من مقدار التقدير بنحو ثمانين بالمئة.»"
-    },
-    {
-      "location": "الفقرة 39، الحسد والطمع",
-      "severity": "major",
-      "source_quote": "“Envy and covetousness also lead to a lack of thankfulness.”",
-      "suggested_fix": "«ويؤدي الحسد واشتهاء ما لدى الآخرين أيضًا إلى نقص الشكر.»",
-      "translation_quote": "«ويؤدي الحسد والطمع أيضًا إلى نقص الشكر.»"
-    },
-    {
-      "location": "الفقرة 45، الخاتمة",
-      "severity": "major",
-      "source_quote": "“When we realize that this kind of attitude will not only lift our spirits but also help our physical and emotional well-being, then maybe we would work harder on it.”",
-      "suggested_fix": "«حين ندرك أن هذا النوع من المواقف لن يرفع معنوياتنا فحسب، بل سيساعد أيضًا على تعزيز صحتنا الجسدية والنفسية، فربما نبذل جهدًا أكبر لتنميته.»",
-      "translation_quote": "«حين ندرك أن هذا النوع من المواقف لن يرفع معنوياتنا فحسب، بل سيساعد أيضًا على تعزيز صحتنا الجسدية والعاطفية، فربما نبذل جهدًا أكبر لتنميته.»"
+      "location": "Heading: The Biblical Imperative",
+      "severity": "minor",
+      "source_quote": "“The Biblical Imperative”",
+      "suggested_fix": "«الواجب بحسب الكتاب المقدس»",
+      "translation_quote": "«الواجب الكتابي»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:23+00:00",
   "id": "2e3183d26329674627a929f1a2b99748",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ara",
@@ -210,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +208,7 @@
     "total_reserved_usd": 0.09025,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6-luna"

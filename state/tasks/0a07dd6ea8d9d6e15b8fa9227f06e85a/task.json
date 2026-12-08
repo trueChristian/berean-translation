@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 13335
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 682,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 556,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9069,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7966,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9751
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “Permettimi di sostenere le mie affermazioni”",
-      "severity": "major",
-      "source_quote": "“I stand upon the Word of God.”",
-      "suggested_fix": "Replace “Mi fondò sulla Parola di Dio” with “Mi baso sulla Parola di Dio” or “Mi fondo sulla Parola di Dio.”",
-      "translation_quote": "“Mi fondò sulla Parola di Dio.”"
-    },
-    {
-      "location": "Paragraph beginning “Che cosa ha a che fare questo con exousia?”; quotation of 1 Corinzi 11:10",
-      "severity": "major",
-      "source_quote": "“For this cause ought the woman to have power [exousia] on her head because of the angels.”",
-      "suggested_fix": "Translate the quoted phrase as “Perciò la donna deve avere potere [exousia] sul capo, a motivo degli angeli”, without adding “un segno di”.",
-      "translation_quote": "“Perciò la donna deve avere sul capo un segno di autorità [exousia], a motivo degli angeli.”"
+      "location": "Paragrafo sul centurione, frase citata di Gesù",
+      "severity": "minor",
+      "source_quote": "“I have not found so great faith, no, not in Israel”.",
+      "suggested_fix": "«Non ho trovato una fede così grande, neppure in Israele».",
+      "translation_quote": "«In verità vi dico, in nessuno in Israele ho trovato una fede così grande»."
     }
   ],
+  "finished_at": "2026-12-08T08:42:18+00:00",
   "id": "0a07dd6ea8d9d6e15b8fa9227f06e85a",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "ita",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.09022,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2d43baa162eaf3fe0b59c44ca1a3bcb64076330324ff709e67b0e16a1d66ce62",
   "translation_model_actual": "gpt-6-luna"

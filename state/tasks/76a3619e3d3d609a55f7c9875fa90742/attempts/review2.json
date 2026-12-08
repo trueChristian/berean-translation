@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz nach der Einführung der Demenz-Herausforderungen\",\"severity\":\"minor\",\"source_quote\":\"I could tell that Al’s heart was breaking.\",\"suggested_fix\":\"Ändern zu: „aber ich konnte erkennen, dass ihm das Herz brach.“\",\"translation_quote\":\"aber ich konnte erkennen, dass Al das Herz brach.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "c420ecfd805027680273715ba7fd3a5a6458dc161c20de08ad25d70117e2c5a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9477,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8374,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10231
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

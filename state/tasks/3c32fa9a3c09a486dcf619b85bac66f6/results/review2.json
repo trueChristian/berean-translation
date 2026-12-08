@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9616f52f-d5a2-45fe-bf2c-8761982604ab",
+    "response_id": "chatcmpl-EsckfH4ZJAa5CPDQID4kyFOC4L0j9",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5106,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6941
+    }
+  },
+  "received_at": "2026-12-08T08:42:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "段落“Recently our compound…”",
+        "severity": "major",
+        "source_quote": "Recently our compound in the village was taken over by the local army, just weeks after two Tanzanian missionary families moved in.",
+        "suggested_fix": "最近，村里的院落被当地军队占用；就在此事发生前几周，有两个坦桑尼亚宣教士家庭搬了进去。",
+        "translation_quote": "最近，村里的院落被当地军队占用；就在几周前，有两个坦桑尼亚宣教士家庭搬了进去。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

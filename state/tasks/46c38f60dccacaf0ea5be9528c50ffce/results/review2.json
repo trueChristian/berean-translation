@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7fa9af66-683d-41d5-a9e5-b7bb713cf210",
+    "response_id": "chatcmpl-EscmWiALkAP3kku4gcTHSPQtuLUiI",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7644,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6541,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8567
+    }
+  },
+  "received_at": "2026-12-08T08:42:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Speak cheerfully”—produce vendor",
+        "severity": "minor",
+        "source_quote": "“the produce vendor”",
+        "suggested_fix": "Replace «η πωλήτρια των προϊόντων» with «η πωλήτρια φρούτων και λαχανικών» to specify a vendor selling produce.",
+        "translation_quote": "«η πωλήτρια των προϊόντων»"
+      },
+      {
+        "location": "Paragraph beginning “With a very busy husband”—mat",
+        "severity": "minor",
+        "source_quote": "“sitting on a mat with the girls”",
+        "suggested_fix": "Replace «σε ένα ψάθινο χαλάκι» with «σε ένα χαλάκι»; the source does not specify that the mat is woven from straw.",
+        "translation_quote": "«σε ένα ψάθινο χαλάκι»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

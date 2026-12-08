@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 11102
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 798,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 638,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7511,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6408,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8309
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, primo paragrafo",
-      "severity": "major",
-      "source_quote": "“face prosecution by the emperor”",
-      "suggested_fix": "Sostituire «pena la persecuzione da parte dell’imperatore» con «pena un procedimento giudiziario da parte dell’imperatore» o «pena essere perseguitati dall’imperatore», secondo il senso di prosecution nel contesto.",
-      "translation_quote": "“pena la persecuzione da parte dell’imperatore”"
-    },
-    {
-      "location": "HTML, paragrafo sul dibattito e il battesimo dei neonati",
-      "severity": "major",
-      "source_quote": "“Zwingli ... brought things to a head by demanding that they bring their babies who had been born during this time and have them baptized or stand before the council for a public debate.”",
-      "suggested_fix": "Rendere esplicito che Zwingli chiese loro di far battezzare i bambini nati in quel periodo oppure di presentarsi davanti al consiglio per il dibattito, per esempio: «Zwingli portò la situazione al punto di rottura chiedendo loro di far battezzare i bambini nati in quel periodo, oppure di presentarsi davanti al consiglio per un dibattito pubblico».",
-      "translation_quote": "“chiedendo loro di presentare i bambini nati in quel periodo e farli battezzare, oppure di comparire davanti al consiglio per un dibattito pubblico”"
+      "location": "HTML, paragraph beginning “Quella sera...”",
+      "severity": "minor",
+      "source_quote": "One man, George Blaurock, finalized the group’s rejection of infant baptism by requesting to be baptized as a believer.",
+      "suggested_fix": "Un uomo, George Blaurock, diede compimento al rifiuto del battesimo infantile da parte del gruppo chiedendo di essere battezzato come credente.",
+      "translation_quote": "Un uomo, George Blaurock, sancì il rifiuto del gruppo del battesimo infantile chiedendo di essere battezzato come credente."
     }
   ],
+  "finished_at": "2026-12-08T08:42:16+00:00",
   "id": "0173bdbc3afb9ef85ddd1ae2390fc8d0",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ita",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.089425,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
   "translation_model_actual": "gpt-6-luna"

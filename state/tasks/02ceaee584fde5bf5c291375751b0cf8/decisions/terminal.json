@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“pray over that text”",
+      "suggested_fix": "Consider «προσευχήσου πάνω σε εκείνο το κείμενο» or «προσευχήσου γι’ αυτό το κείμενο», depending on the intended sense, to avoid suggesting only praying for the text.",
+      "translation_quote": "«προσευχήσου για εκείνο το κείμενο»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

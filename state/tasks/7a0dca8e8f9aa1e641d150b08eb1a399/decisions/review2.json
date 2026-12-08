@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "गोलियत की LL तालिका, पहली पंक्ति",
+      "severity": "major",
+      "source_quote": "Born into a giant family",
+      "suggested_fix": "<tr><td>1. विशालकायों के परिवार में जन्मा</td></tr>",
+      "translation_quote": "दानवों के परिवार में जन्मा"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

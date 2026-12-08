@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Anna’s statement after the sinking\",\"severity\":\"minor\",\"source_quote\":\"“He will make me understand and accept His will.”\",\"suggested_fix\":\"”Han ska få mig att förstå och acceptera sin vilja.”\",\"translation_quote\":\"”Han ska hjälpa mig att förstå och acceptera hans vilja.”\"},{\"location\":\"Third hymn stanza\",\"severity\":\"minor\",\"source_quote\":\"“My sin, not in part but the whole,”\",\"suggested_fix\":\"”Min synd, inte till en del utan helt och hållet,”\",\"translation_quote\":\"”Min synd, inte bara delvis, utan allihop,”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 625,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b4a5f44feef8f88dfe59c1bd297a252b5c696c5ecd415434c70160f025b1d45",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7039,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5936,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7951
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 5 alt text\",\"severity\":\"minor\",\"source_quote\":\"The words Of works with an arrow\",\"suggested_fix\":\"Die woorde “Uit werke” met ’n pyl\",\"translation_quote\":\"Die woorde Nie uit werke nie met ’n pyl\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 287,
+    "content_evidence_truncated": false,
+    "content_sha256": "a31d66a8b1f272d6cae5c6eef27fc6e16681e4a1ecd6e335fa399b18b88c8f3d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1274,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1173,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22548
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

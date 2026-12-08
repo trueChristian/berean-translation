@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af292ae4-ae2f-488b-8b23-e87c4a93bce5",
+    "response_id": "chatcmpl-EscmLtRRYjf29lkSyMxobZEFxr56i",
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2909,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1806,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3494
+    }
+  },
+  "received_at": "2026-12-08T08:42:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "minor",
+        "source_quote": "every reunion",
+        "suggested_fix": "kila mkutano wa kuungana tena",
+        "translation_quote": "kila mkutano wa watu waliounganishwa na jambo fulani"
+      },
+      {
+        "location": "HTML paragraph 8",
+        "severity": "minor",
+        "source_quote": "splashing through the waters",
+        "suggested_fix": "ukipita kwenye maji huku ukirusha maji huku na huku",
+        "translation_quote": "kupita kwenye maji kwa kupiga mikupuo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

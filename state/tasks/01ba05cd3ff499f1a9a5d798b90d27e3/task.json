@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 5546
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 947,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 606,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3743,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3740,
+          "cached_tokens": 0
+        },
+        "total_tokens": 4690
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, third section, second paragraph",
+      "location": "First letter, paragraph 2",
       "severity": "major",
-      "source_quote": "“Thaaaaaaank you for the words of Truth. I received the magazine Remnant and have studied. Baptism of the Holy Ghost and New Testament reality by you is wonderful to read and to preach here.”",
-      "suggested_fix": "«Ευχαριστώ πάρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό The Remnant και το μελέτησα. Το [τίτλος όπως αναφέρεται στην πηγή] που γράψατε, «Baptism of the Holy Ghost and New Testament reality», είναι υπέροχο για να το διαβάζει και να το κηρύττει κανείς εδώ.»",
-      "translation_quote": "«Ευχαριστώ πάαααρα πολύ για τα λόγια της Αλήθειας. Έλαβα το περιοδικό Remnant και το μελέτησα. Το άρθρο σας «Το βάπτισμα του Αγίου Πνεύματος και η πραγματικότητα της Καινής Διαθήκης» είναι υπέροχο για ανάγνωση και για κήρυγμα εδώ.»"
+      "source_quote": "We have had some of the articles translated into the language of the Basotho people.",
+      "suggested_fix": "Έχουμε φροντίσει να μεταφραστούν μερικά από τα άρθρα στη γλώσσα των Μπάσοτο.",
+      "translation_quote": "Έχουμε μεταφράσει μερικά από τα άρθρα στη γλώσσα των Μπάσοτο."
+    },
+    {
+      "location": "Second letter, paragraph 2",
+      "severity": "minor",
+      "source_quote": "they are a great encouragement to me in my ‘plain walk’.",
+      "suggested_fix": "και αποτελούν μεγάλη ενθάρρυνση για μένα στην απλή, σεμνή χριστιανική μου πορεία.",
+      "translation_quote": "και με ενθαρρύνουν πολύ στον «απλό τρόπο ζωής» μου."
+    },
+    {
+      "location": "Second letter, paragraph 2",
+      "severity": "minor",
+      "source_quote": "With no likeminded brotherhood of brothers and sisters nearby for regular Sunday worship",
+      "suggested_fix": "Χωρίς κοντά μου μια αδελφότητα ομοϊδεατών, αδελφών εν Χριστώ, για τακτική λατρεία τις Κυριακές",
+      "translation_quote": "Χωρίς κοντινή αδελφότητα αδελφών και αδελφών εν Χριστώ για τακτική λατρεία τις Κυριακές"
     }
   ],
+  "finished_at": "2026-12-08T08:42:16+00:00",
   "id": "01ba05cd3ff499f1a9a5d798b90d27e3",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "ell",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.086755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3ce2d1fa2c4b0a4ea6b1cf56ea8c8060cb6c2b2f98cf781e98c368a7513601b1",
   "translation_model_actual": "gpt-6-luna"

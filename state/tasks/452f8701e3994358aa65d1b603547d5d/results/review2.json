@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83d0f610-8aed-4660-8b62-c1719232224e",
+    "response_id": "chatcmpl-EscmJPIryZ0ICZmCgRVw3I6PA4KeV",
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10005
+    }
+  },
+  "received_at": "2026-12-08T08:42:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Marriages section, paragraph 1",
+        "severity": "minor",
+        "source_quote": "It is sort of the litmus test of our Anabaptist heritage.",
+        "suggested_fix": "Dit is as ’t ware die lakmoestoets van ons Anabaptistiese erfenis.",
+        "translation_quote": "Dit is soort van die lakmoestoets van ons Anabaptistiese erfenis."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 군목과 교도소 군목의 차이를 설명하는 문단",
+      "severity": "minor",
+      "source_quote": "being a chaplain in a whorehouse and not teach against fornication and adultery",
+      "suggested_fix": "매춘업소에서 음행과 간음에 반대하는 가르침을 하지 않는 목회자가 되는 것",
+      "translation_quote": "매춘업소에서 음행과 간음에 반대하는 가르침을 하지 않는 군목이 되는 것"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

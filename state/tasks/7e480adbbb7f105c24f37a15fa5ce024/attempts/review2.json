@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"Gilead means “to be rough”\",\"suggested_fix\":\"Gileadi maana yake ni “kuwa na ukwaruzo”\",\"translation_quote\":\"Gileadi maana yake ni “kuwa na miamba”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 287,
+    "content_evidence_truncated": false,
+    "content_sha256": "7315515ba9ec7f3c910cc6c5e3ba3ffdab9ebcc425135c166bf0d9040d4c1927",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9554,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8451,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10420
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

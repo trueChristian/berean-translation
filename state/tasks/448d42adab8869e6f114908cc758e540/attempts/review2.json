@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted paragraph about learning to fly\",\"severity\":\"minor\",\"source_quote\":\"Eventually I received my flying lessons.\",\"suggested_fix\":\"Ich nahm schließlich Flugstunden.\",\"translation_quote\":\"Schließlich erhielt ich meinen Flugunterricht.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 318,
+    "content_evidence_truncated": false,
+    "content_sha256": "0c763bf8a7c75f6b19ce6ad6272cbbb58ba29eb0f735431e9c5cbe529d28ea56",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 839,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16204
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

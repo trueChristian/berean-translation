@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "George Blaurock made it to 38 before giving his life for the Savior.",
+      "suggested_fix": "George Blaurock was 38 toen hij zijn leven voor de Heiland gaf.",
+      "translation_quote": "George Blaurock werd 38 voordat hij zijn leven voor de Heiland gaf."
+    },
+    {
+      "location": "Paragraph 16",
+      "severity": "minor",
+      "source_quote": "But one taste of Heavenly Manna was all I needed.",
+      "suggested_fix": "Maar één voorproefje van het hemelse manna was alles wat ik nodig had.",
+      "translation_quote": "Maar één smaak van hemels manna was alles wat ik nodig had."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

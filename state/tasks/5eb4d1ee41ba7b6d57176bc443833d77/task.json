@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 18486
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 903,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 746,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12548,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11445,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13451
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Parágrafo sobre o juízo contra a Babilónia; citação de Isaías 47:2",
+      "location": "Paragraph beginning “É nessa atmosfera celestial...”",
       "severity": "major",
-      "source_quote": "“uncover thy locks”",
-      "suggested_fix": "Substituir «tira o véu» por «descobre os teus cabelos» (ou uma formulação equivalente que preserve a referência aos cabelos).",
-      "translation_quote": "«tira o véu»"
-    },
-    {
-      "location": "Parágrafo sobre o juízo contra a Babilónia; citação de Isaías 47:3",
-      "severity": "major",
-      "source_quote": "“I will not meet thee as a man.”",
-      "suggested_fix": "Substituir «não te pouparei como a um homem» por uma formulação como «não te tratarei como um homem».",
-      "translation_quote": "«não te pouparei como a um homem»"
-    },
-    {
-      "location": "Parágrafo que cita 1 Timóteo 2:9-10",
-      "severity": "major",
-      "source_quote": "“with shamefacedness and sobriety”",
-      "suggested_fix": "Substituir «com pudor e modéstia» por «com pudor e sobriedade», preservando a distinção entre os dois termos.",
-      "translation_quote": "«com pudor e modéstia»"
+      "source_quote": "“When He receives us in this place, the Bible tells us that He will house us, feed us, and yes, even clothe us there as well.”",
+      "suggested_fix": "Replace “nos acolherá” with “nos dará morada” to preserve the meaning that he will provide us with a dwelling.",
+      "translation_quote": "“Quando ele nos receber nesse lugar, a Bíblia nos diz que nos acolherá, nos alimentará e, sim, também nos vestirá ali.”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:34+00:00",
   "id": "5eb4d1ee41ba7b6d57176bc443833d77",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "por",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.129011,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "103a3d625e6d37e9da7ef2ab49bf92984d7dd27b097a4801fe104ea7a3253c62",
   "translation_model_actual": "gpt-6-luna"

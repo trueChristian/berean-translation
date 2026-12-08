@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cc2eaebb-1b3c-4f2c-bef0-f24d24aaf5e7",
+    "response_id": "chatcmpl-EsckfIjIK5j0J28dBfw8OxeNsT7H0",
+    "usage": {
+      "completion_tokens": 337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6372
+    }
+  },
+  "received_at": "2026-12-08T08:42:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraphe sur les commérages",
+        "severity": "major",
+        "source_quote": "“Nor does it honor God by true, Christlike forgiveness which seeks Him first and does not reveal sins of others to more than the necessary persons.”",
+        "suggested_fix": "Remplacer par : « Cela n’honore pas non plus Dieu si nous ne pratiquons pas un pardon véritable, semblable à celui du Christ, qui cherche d’abord Dieu et ne révèle les péchés des autres qu’aux personnes auxquelles il est nécessaire de les révéler. »",
+        "translation_quote": "« Cela n’honore pas non plus Dieu par un pardon véritable, semblable à celui du Christ, qui cherche d’abord Dieu et ne révèle les péchés des autres qu’aux personnes qui doivent en être informées. »"
+      },
+      {
+        "location": "Article, paragraphe sur les philosophies contemporaines",
+        "severity": "major",
+        "source_quote": "“Let us be careful that we don’t blame our personal problems on father, mother, sibling, or friends of yesterday’s past who may have failed us.”",
+        "suggested_fix": "Remplacer « qui ont pu nous décevoir » par « qui ont pu nous faire défaut » ou « qui ont pu nous abandonner » afin de conserver l’idée de défaillance envers nous.",
+        "translation_quote": "« Prenons garde de ne pas attribuer nos problèmes personnels à notre père, notre mère, nos frères et sœurs ou aux amis d’autrefois qui ont pu nous décevoir. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

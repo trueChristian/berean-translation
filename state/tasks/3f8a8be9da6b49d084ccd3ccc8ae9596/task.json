@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:13+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 4132
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 839,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 670,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3107,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2004,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3946
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, párrafo 2",
-      "severity": "major",
-      "source_quote": "“that came up with little cruises of water from nothing”",
-      "suggested_fix": "«y que hizo aparecer pequeñas vasijas de agua de la nada»",
-      "translation_quote": "«y que hizo brotar pequeños arroyos de agua de la nada»"
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“that baked little miracle cakes out of thin air”",
+      "suggested_fix": "«que coció pequeños pasteles milagrosos de la nada»",
+      "translation_quote": "«que hizo aparecer pequeños pasteles milagrosos de la nada»"
     },
     {
-      "location": "HTML, blockquote, párrafo 1",
-      "severity": "major",
-      "source_quote": "“I have so much for you to do.”",
-      "suggested_fix": "«Tengo mucho que encomendarte»",
-      "translation_quote": "«Tengo mucho que hacer contigo»"
+      "location": "HTML, blockquote, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“the gates of hell shall not prevail against it!”",
+      "suggested_fix": "«¡las puertas del infierno no prevalecerán contra ella!»",
+      "translation_quote": "«las puertas del Hades no prevalecerán contra ella»"
     }
   ],
+  "finished_at": "2026-12-08T08:42:27+00:00",
   "id": "3f8a8be9da6b49d084ccd3ccc8ae9596",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "spa",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086709,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e525bc68278c1455127f699d9e5ba84f69506c53a728fe4ae11b3b1b932eb3ca",
   "translation_model_actual": "gpt-6-luna"

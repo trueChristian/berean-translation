@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Quoted paragraph about learning to fly",
+      "severity": "minor",
+      "source_quote": "Eventually I received my flying lessons.",
+      "suggested_fix": "Ich nahm schließlich Flugstunden.",
+      "translation_quote": "Schließlich erhielt ich meinen Flugunterricht."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

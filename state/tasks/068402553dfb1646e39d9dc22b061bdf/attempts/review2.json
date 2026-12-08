@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"سبق کے حوالے، عنوان “THE ELUSIVE NATURE OF JOY”; repeated under “غور و گفتگو کے سوالات”\",\"severity\":\"minor\",\"source_quote\":\"THE ELUSIVE NATURE OF JOY\",\"suggested_fix\":\"دونوں مقامات پر عنوان کو “خوشی کا حصول کیوں دشوار ہے” کریں۔\",\"translation_quote\":\"خوشی کی غیر یقینی نوعیت\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 463,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ba05b5bd7e6d47d48e227d27f5f682bd730e5a9be22e1a57287d91fb8475c69",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1138,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1013,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11112,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10009,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12250
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

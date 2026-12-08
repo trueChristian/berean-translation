@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94fb6adf-33d8-41d8-88a7-a23e337dd08d",
+    "response_id": "chatcmpl-EscmiHQc3HgitCXg78iBVITLJBRz8",
+    "usage": {
+      "completion_tokens": 1187,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1015,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14210
+    }
+  },
+  "received_at": "2026-12-08T08:42:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang ajaran gereja yang berbaur dengan dunia",
+        "severity": "minor",
+        "source_quote": "the church has lost ground to the enemy",
+        "suggested_fix": "gereja telah kehilangan banyak kemajuan kepada musuh",
+        "translation_quote": "gereja telah kehilangan banyak kemajuan kepada musuh"
+      },
+      {
+        "location": "4. Kesederhanaan, kutipan kamus Vine",
+        "severity": "minor",
+        "source_quote": "which would hinder the temptation to these from arising",
+        "suggested_fix": "yang akan mencegah timbulnya godaan-godaan tersebut",
+        "translation_quote": "yang akan mencegah timbulnya godaan untuk menyerah kepadanya"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

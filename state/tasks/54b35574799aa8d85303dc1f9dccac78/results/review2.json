@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7dee7846-dfad-4fab-911e-03f0b7051d96",
+    "response_id": "chatcmpl-Esckg9D0VQYFFtK7zIgwCBhHqFxL9",
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4373
+    }
+  },
+  "received_at": "2026-12-08T08:42:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second letter, paragraph beginning “I’m so thankful…”",
+        "severity": "minor",
+        "source_quote": "“The Remnant and Charity Gospel Tape Ministries are one of them.”",
+        "suggested_fix": "Replace the final clause with „השארית” ו־Charity Gospel Tape Ministries נמנים עם החומרים והמסרים האלה.",
+        "translation_quote": "„השארית” ו־Charity Gospel Tape Ministries הם שניים מהם."
+      },
+      {
+        "location": "Third letter, first paragraph",
+        "severity": "minor",
+        "source_quote": "“May the Lord continue to prosper the work he has committed into your hands.”",
+        "suggested_fix": "Replace „יצליח את העבודה” with „יברך את העבודה שהפקיד בידיכם”.",
+        "translation_quote": "מי ייתן והאדון ימשיך להצליח את העבודה שהפקיד בידיכם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

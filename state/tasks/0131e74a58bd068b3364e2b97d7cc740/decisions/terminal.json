@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Diese Botschaft vom Reich fehlt …”",
+      "severity": "minor",
+      "source_quote": "“today’s modern American corner church”",
+      "suggested_fix": "Ersetze „amerikanischen Eckkirche“ durch eine idiomatischere Formulierung, etwa „durchschnittlichen amerikanischen Ortsgemeinde“.",
+      "translation_quote": "„in der heutigen modernen amerikanischen Eckkirche“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

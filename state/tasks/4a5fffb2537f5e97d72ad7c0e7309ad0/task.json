@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 22426
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 800,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 762,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14532,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13429,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15332
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Throughout: 1 Corinthians 10:23 quotation; questions and headings on expediency; discussion beginning “The Apostle Paul is saying…”; and the concluding question list and paragraph",
-      "severity": "major",
-      "source_quote": "“All things are lawful for me, but all things are not expedient” and “Webster’s dictionary describes expedient this way: governed by self-interest, something done to achieve a quick solution.”",
-      "suggested_fix": "Use a consistent Urdu rendering that conveys “expedient” in the article’s stated sense of self-interested or convenient for a quick solution, rather than simply “beneficial.” For example, render the quotation’s “not expedient” as “مصلحت کے تحت یا فوری سہولت کے لیے مناسب نہیں” and adjust the related headings, questions, and explanatory sentences accordingly.",
-      "translation_quote": "“سب چیزیں میرے لیے جائز تو ہیں، لیکن سب چیزیں فائدہ مند نہیں” and “ویبسٹر کی لغت میں اس کی تعریف یوں ہے: ذاتی مفاد کے تابع؛ کوئی کام جو فوری حل حاصل کرنے کے لیے کیا جائے۔”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:29+00:00",
   "id": "4a5fffb2537f5e97d72ad7c0e7309ad0",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "urd",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.12856,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "583b2ed257d63cce34aac637d5c284531487791d2b91b20071fc5fb4863de661",
   "translation_model_actual": "gpt-6-luna"

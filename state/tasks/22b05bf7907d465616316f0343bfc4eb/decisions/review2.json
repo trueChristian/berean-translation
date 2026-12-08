@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "نصوص الدرس، مزمور 42:3-6",
+      "severity": "major",
+      "source_quote": "“My tears have been my meat day and night, while they continually say unto me, Where is thy God?”",
+      "suggested_fix": "استبدل عبارة «إذ قيل لي كل يوم: أين إلهك؟» بعبارة «إذ يقولون لي كل يوم: أين إلهك؟» للحفاظ على معنى تكرار قولهم له ذلك.",
+      "translation_quote": "«صارت دموعي لي خبزًا نهارًا وليلًا، إذ قيل لي كل يوم: أين إلهك؟»"
+    },
+    {
+      "location": "نصوص الدرس، يوحنا 16:33",
+      "severity": "major",
+      "source_quote": "“but be of good cheer; I have overcome the world.”",
+      "suggested_fix": "استبدل «ولكن ثقوا» بعبارة مثل «ولكن تشجّعوا» أو «كونوا ذوي قلوب طيبة»؛ فالنص يأمرهم بالابتهاج/التشجع، لا بمجرد الثقة.",
+      "translation_quote": "«في العالم سيكون لكم ضيق، ولكن ثقوا: أنا قد غلبت العالم.»"
+    },
+    {
+      "location": "تطبيق الدرس، فقرة رفض لذات الخطية",
+      "severity": "major",
+      "source_quote": "“There are pleasures in instant gratification. The glutton enjoys the flavors that please his taste buds. The fornicator has his fun.”",
+      "suggested_fix": "صحّح العبارة إلى ما يفيد أن الإشباع الفوري يمنح ملذات، مثل: «في الإشباع الفوري ملذات؛ فالنهم يستمتع بالنكهات التي ترضي براعم تذوقه، والزاني يستمتع بملذاته».",
+      "translation_quote": "«فالإشباع الفوري ينطوي على ملذات. يستمتع النهم بالنكهات التي ترضي براعم تذوقه. والزاني يلهو بملذاته.»"
+    },
+    {
+      "location": "تطبيق الدرس، فقرة قراءة روايات قديسي العهد القديم",
+      "severity": "major",
+      "source_quote": "“chose to trust Jehovah despite great odds.”",
+      "suggested_fix": "استبدل «أن تثق بالرب يهوه على الرغم من الصعاب الجمة» بما يفيد أنهم وثقوا به رغم أن فرصهم كانت ضئيلة أو الظروف كانت ضدهم، مثل: «أن يثقوا بيهوه رغم الاحتمالات المعاكسة الكبيرة».",
+      "translation_quote": "«اختارت ... أن تثق بالرب يهوه على الرغم من الصعاب الجمة.»"
+    },
+    {
+      "location": "تطبيق الدرس، فقرة فوائد النظرة المفعمة بالفرح",
+      "severity": "major",
+      "source_quote": "“When we have a hope and joy, that are harnessed into a positive and cheerful outlook on life”",
+      "suggested_fix": "استبدل «يُسخّران لتكوين» بما يفيد توجيه الرجاء والفرح أو تسخيرهما لإظهار نظرة إيجابية ومبتهجة، مثل: «عندما نوجّه رجاءنا وفرحنا إلى نظرة إيجابية ومبتهجة للحياة».",
+      "translation_quote": "«عندما يكون لدينا رجاء وفرح يُسخّران لتكوين نظرة إيجابية ومبتهجة إلى الحياة»"
+    },
+    {
+      "location": "البيانات الوصفية، العنوان الفرعي",
+      "severity": "minor",
+      "source_quote": "“Hope, Joy, & Cheer”",
+      "suggested_fix": "ترجمة «Cheer» هنا أقرب إلى «التشجّع» أو «الابتهاج»؛ يمكن أن يكون العنوان الفرعي: «الرجاء والفرح والتشجّع».",
+      "translation_quote": "«الرجاء والفرح والبهجة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

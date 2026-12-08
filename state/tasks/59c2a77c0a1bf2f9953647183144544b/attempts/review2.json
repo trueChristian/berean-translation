@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 1\",\"severity\":\"minor\",\"source_quote\":\"on the underside of the cathedral dome\",\"suggested_fix\":\"החליפו ל„בצדה התחתון של כיפת הקתדרלה” כדי להתאים את כינוי השייכות למין הדקדוקי של „כיפה”.\",\"translation_quote\":\"על צדו התחתון של כיפת הקתדרלה\"},{\"location\":\"פסקה 3\",\"severity\":\"minor\",\"source_quote\":\"made Himself of no reputation\",\"suggested_fix\":\"שקלו „ויתר על מעמדו” במקום „הפך את עצמו לחסר מוניטין”, כדי לבטא את הרעיון של ויתור על מעמד ולא של היעדר מוניטין.\",\"translation_quote\":\"הפך את עצמו לחסר מוניטין\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 810,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec9cd8c26de1230b72acc404e2fb35c6abe3f652762435e9343fb1d6b8a6a97e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3299
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

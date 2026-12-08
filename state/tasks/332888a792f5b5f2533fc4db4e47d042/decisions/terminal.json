@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 2",
+      "severity": "major",
+      "source_quote": "Felix Manz was killed for Christ at the young age of 29.",
+      "suggested_fix": "Felix Manz fue asesinado por causa de su fe en Cristo a la temprana edad de 29 años.",
+      "translation_quote": "Felix Manz fue asesinado por Cristo a la temprana edad de 29 años."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

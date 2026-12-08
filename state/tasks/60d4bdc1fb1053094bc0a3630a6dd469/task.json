@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,67 +67,31 @@
         },
         "total_tokens": 13000
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8418,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7315,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8962
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "article body, opening anecdote, paragraph beginning “You would think”",
-      "severity": "major",
-      "source_quote": "“You would think,” my patient said acidly.",
-      "suggested_fix": "“Era o que se poderia pensar”, disse a minha paciente, com azedume.",
-      "translation_quote": "“Era o que se pensaria”, disse a minha paciente, com azedume."
-    },
-    {
-      "location": "article body, “The Biblical Imperative,” paragraph on Paul’s contentment",
-      "severity": "major",
-      "source_quote": "“Not that I speak in respect of want: for I have learned, in whatsoever state I am, therewith to be content.”",
-      "suggested_fix": "“Não digo isto por estar necessitado, pois aprendi a contentar-me em qualquer estado em que me encontre.”",
-      "translation_quote": "“Não digo isto por causa de necessidade, porque já aprendi a contentar-me com o que tenho.”"
-    },
-    {
-      "location": "article body, “The Biblical Imperative,” paragraph on Paul’s contentment",
-      "severity": "major",
-      "source_quote": "“I can do all things through Christ which strengtheneth me”",
-      "suggested_fix": "“Posso todas as coisas por meio de Cristo, que me fortalece”",
-      "translation_quote": "“Posso todas as coisas naquele que me fortalece”"
-    },
-    {
-      "location": "article body, “Health Benefits of Gratitude,” paragraph beginning “More importantly”",
-      "severity": "major",
-      "source_quote": "“grateful people feel better about the best parts of their days as they focus on remembering the times they felt uplifted during the day.”",
-      "suggested_fix": "“as pessoas gratas sentem-se melhor em relação às melhores partes dos seus dias, pois se concentram em recordar os momentos em que se sentiram animadas durante o dia.”",
-      "translation_quote": "“as pessoas gratas sentem-se melhor em relação às melhores partes dos seus dias, pois concentram-se em recordar os momentos em que se sentiram animadas ao longo do dia.”"
-    },
-    {
-      "location": "article body, “Psychological Benefits of Gratitude,” paragraph on marital relationships",
-      "severity": "major",
-      "source_quote": "“if you are simply trying to keep the number of times you criticize your spouse to the same number of times a day that you tell them you appreciate them, you are undershooting your appreciation level by about eighty percent.”",
-      "suggested_fix": "“se tentar apenas igualar o número de vezes que critica o seu cônjuge ao número de vezes por dia que lhe diz que o aprecia, estará a ficar cerca de oitenta por cento aquém do nível de apreço que deveria demonstrar.”",
-      "translation_quote": "“se estiver simplesmente a tentar limitar o número de vezes que critica o seu cônjuge ao mesmo número de vezes por dia que lhe diz que o aprecia, estará a ficar cerca de oitenta por cento aquém do nível de apreço que deveria demonstrar.”"
-    },
-    {
-      "location": "article body, “How to cultivate gratitude,” paragraph on the servant forgiven a debt",
-      "severity": "major",
-      "source_quote": "“he went out and immediately threw his fellow servant in prison for a much smaller debt.”",
-      "suggested_fix": "“saiu e imediatamente lançou o seu conservo na prisão por uma dívida muito menor.”",
-      "translation_quote": "“saiu e imediatamente mandou prender o seu conservo por uma dívida muito menor.”"
-    },
-    {
-      "location": "article body, “Enemies of Gratitude,” paragraph on the Ten Commandments",
-      "severity": "major",
-      "source_quote": "“we are instructed not to covet the lives and things of others.”",
-      "suggested_fix": "“recebemos a instrução de não cobiçar a vida nem os bens dos outros.”",
-      "translation_quote": "“recebemos a instrução de não cobiçar a vida nem os bens dos outros.”"
-    },
-    {
-      "location": "article body, “Enemies of Gratitude,” paragraph on materialism",
-      "severity": "major",
-      "source_quote": "“an espresso machine with more knobs and buttons than the original Apollo rockets had in them.”",
-      "suggested_fix": "“uma máquina de café expresso com mais botões e comandos do que os foguetes Apollo originais.”",
-      "translation_quote": "“uma máquina de café expresso com mais botões e controlos do que os foguetões Apollo originais.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:34+00:00",
   "id": "60d4bdc1fb1053094bc0a3630a6dd469",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "por",
@@ -217,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -237,7 +200,7 @@
     "total_reserved_usd": 0.090263,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bb013caf5ba48c2ab18bb3d6917edb496ac2f569468d4ac9f5feecee0ab9b968",
   "translation_model_actual": "gpt-6-luna"

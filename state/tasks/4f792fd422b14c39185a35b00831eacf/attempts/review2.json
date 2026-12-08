@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, তালিকার ১ নম্বর অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"We live in a fast-food society. We want answers right now!\",\"suggested_fix\":\"আমরা তাৎক্ষণিকতার সংস্কৃতিতে বাস করি। আমরা এখনই উত্তর চাই!\",\"translation_quote\":\"আমরা দ্রুত খাবারের সমাজে বাস করি। আমরা এখনই উত্তর চাই!\"},{\"location\":\"HTML, দাদুর চিঠির দৃষ্টান্ত\",\"severity\":\"minor\",\"source_quote\":\"I would cherish that letter.\",\"suggested_fix\":\"আমি সেই চিঠি অমূল্য মনে করতাম।\",\"translation_quote\":\"আমি সেই চিঠি সযত্নে রাখতাম।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 928,
+    "content_evidence_truncated": false,
+    "content_sha256": "987a9c8a2b7ef7692d6f59167bc2fb32fb88ee6f73fa67fd6c01f3341ff4e0c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 373,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3804,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2701,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4354
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

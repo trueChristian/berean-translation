@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о различиях мужской и женской одежды; предложение о «breeches»\",\"severity\":\"major\",\"source_quote\":\"These pants were called “breeches” in the KJV.\",\"suggested_fix\":\"В Синодальном переводе Библии они называются «портами»; в переводе короля Якова (KJV) — “breeches”.\",\"translation_quote\":\"В Синодальном переводе Библии они называются «порты».\"},{\"location\":\"Абзац о мужской одежде; цитата из Исхода 28:42\",\"severity\":\"major\",\"source_quote\":\"from the loins even unto the thighs they shall reach.\",\"suggested_fix\":\"Заменить «от чресл до голеней» на «от чресл до бедер».\",\"translation_quote\":\"от чресл до голеней должны быть они\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 989,
+    "content_evidence_truncated": false,
+    "content_sha256": "99217102b35c5872919c9f258e243108d2d9e24d059c5655ccbeb6c4533e46da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 830,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14068
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

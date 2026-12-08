@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12957
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 575,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 438,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8963,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7860,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9538
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning « Quel rapport cela a-t-il avec… », quotation of 1 Corinthians 11:10",
-      "severity": "major",
-      "source_quote": "For this cause ought the woman to have power [exousia] on her head because of the angels.",
-      "suggested_fix": "Replace « une marque d’autorité » with « l’autorité [exousia] sur la tête », preserving the source’s statement that the woman is to have authority on her head rather than introducing a sign or mark.",
-      "translation_quote": "C’est pourquoi la femme doit avoir sur la tête une marque d’autorité [exousia], à cause des anges."
+      "location": "Article, paragraph beginning « Il est des plus précaires… »",
+      "severity": "minor",
+      "source_quote": "“It is a most tenuous position to be in a place of leadership and to be left to our own devices.”",
+      "suggested_fix": "« Il est très précaire d’occuper un poste de direction tout en étant livré à soi-même. »",
+      "translation_quote": "« Il est des plus précaires de se trouver à un poste de direction et d’être laissé à ses propres ressources. »"
     }
   ],
+  "finished_at": "2026-12-08T08:42:24+00:00",
   "id": "3147cd39609e529de6dd227e3cb537ba",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "fra",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090224,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2d43baa162eaf3fe0b59c44ca1a3bcb64076330324ff709e67b0e16a1d66ce62",
   "translation_model_actual": "gpt-6-luna"

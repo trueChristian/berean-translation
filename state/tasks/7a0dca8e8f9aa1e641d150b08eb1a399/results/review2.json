@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ede10f86-06c3-4df9-b7d8-799084a7576f",
+    "response_id": "chatcmpl-EscomXdUmBXXXfQe902cdReltOCuV",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12619,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11516,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13230
+    }
+  },
+  "received_at": "2026-12-08T08:42:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "गोलियत की LL तालिका, पहली पंक्ति",
+        "severity": "major",
+        "source_quote": "Born into a giant family",
+        "suggested_fix": "<tr><td>1. विशालकायों के परिवार में जन्मा</td></tr>",
+        "translation_quote": "दानवों के परिवार में जन्मा"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

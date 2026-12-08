@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0837d0b-2721-4147-9468-486a4159840f",
+    "response_id": "chatcmpl-EsckfPH5ss0r8eW58QZqG3nq5tydT",
+    "usage": {
+      "completion_tokens": 815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9062
+    }
+  },
+  "received_at": "2026-12-08T08:42:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang perpecahan United Methodist Church pada 2025",
+        "severity": "major",
+        "source_quote": "“to allow it to accept same sex marriages into membership”",
+        "suggested_fix": "Ganti bagian itu menjadi “agar dapat menerima orang-orang yang menjalani pernikahan sesama jenis sebagai anggota.”",
+        "translation_quote": "“agar dapat menerima pernikahan sesama jenis sebagai keanggotaan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

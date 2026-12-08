@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, item 1, example paragraph",
+      "severity": "minor",
+      "source_quote": "“We can triumph in a beauty pageant”",
+      "suggested_fix": "”ہم حسنِ مقابلے میں کامیابی حاصل کر سکتے ہیں“",
+      "translation_quote": "”ہم حسنِ مقابلۂ حسن میں کامیابی حاصل کر سکتے ہیں“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

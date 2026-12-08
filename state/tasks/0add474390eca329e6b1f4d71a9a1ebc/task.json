@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 6228
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 684,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 545,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4437,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3334,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5121
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article paragraph beginning “She took Caleb to the bedroom…”",
-      "severity": "major",
-      "source_quote": "“She took Caleb to the bedroom and gave him a spanking.”",
-      "suggested_fix": "“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তার নিতম্বে কয়েকটি চড় দিলেন।”",
-      "translation_quote": "“তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে কয়েকটা চড় মারলেন।”"
-    },
-    {
-      "location": "First article paragraph",
+      "location": "Article body, paragraph beginning “তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে…”",
       "severity": "minor",
-      "source_quote": "“Caleb is tall, with blond hair, blue eyes, and freckles.”",
-      "suggested_fix": "“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ফ্রেকলসের মতো ছোট ছোট বাদামি ছোপ আছে।”",
-      "translation_quote": "“ক্যালেব লম্বা, তার চুল সোনালি, চোখ নীল, আর মুখে ছোপ ছোপ তিল।”"
+      "source_quote": "She took Caleb to the bedroom and gave him a spanking.",
+      "suggested_fix": "তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তার পাছায় চড় মেরে শাস্তি দিলেন।",
+      "translation_quote": "তিনি ক্যালেবকে শোবার ঘরে নিয়ে গিয়ে তাকে চড় দিয়ে শাস্তি দিলেন।"
     }
   ],
+  "finished_at": "2026-12-08T08:42:18+00:00",
   "id": "0add474390eca329e6b1f4d71a9a1ebc",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "ben",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.087118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "750cd136435e7f47140831183d132f119aa09f2607b366e72357cf45610f9bb0",
   "translation_model_actual": "gpt-6-luna"

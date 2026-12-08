@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39bdc476-a7b2-4982-ae93-5d47cec695c8",
+    "response_id": "chatcmpl-EsclRTwCWuK3COUrNR1boGFvPF5mb",
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13752
+    }
+  },
+  "received_at": "2026-12-08T08:42:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "h3「4. Complications」",
+        "severity": "minor",
+        "source_quote": "Complications",
+        "suggested_fix": "4. 潜在问题",
+        "translation_quote": "4. 并发问题"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

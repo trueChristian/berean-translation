@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang mengutip Matius 21:32",
+      "severity": "major",
+      "source_quote": "“...ye, when ye had seen it, repented not afterward, that ye might believe him.”",
+      "suggested_fix": "“...dan kamu, meskipun telah melihatnya, tidak bertobat sesudah itu supaya kamu dapat percaya kepadanya.”",
+      "translation_quote": "“Dan kamu, meskipun melihat hal itu, tidak menyesal kemudian dan tidak juga percaya kepadanya.”"
+    },
+    {
+      "location": "Paragraf yang mengutip 1 Tesalonika 5:22-23",
+      "severity": "major",
+      "source_quote": "“Abstain from all appearance of evil.”",
+      "suggested_fix": "Ganti bagian ini menjadi “Jauhkanlah dirimu dari segala sesuatu yang tampak jahat.”",
+      "translation_quote": "“Jauhkanlah dirimu dari segala jenis kejahatan.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

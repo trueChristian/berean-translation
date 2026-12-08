@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section “Salvos,” Luke 1:77 quotation\",\"severity\":\"major\",\"source_quote\":\"To give knowledge of salvation unto his people by the remission of their sins.\",\"suggested_fix\":\"En la cita, sustituir «por el perdón de sus pecados» por «por la remisión de sus pecados», para conservar el término que el párrafo siguiente analiza.\",\"translation_quote\":\"Para dar conocimiento de salvación a su pueblo, por el perdón de sus pecados.\"},{\"location\":\"HTML, section “Salvos,” 1 Pedro 3:21 quotation\",\"severity\":\"major\",\"source_quote\":\"the answer of a good conscience toward God\",\"suggested_fix\":\"Sustituir «como la aspiración de una buena conciencia hacia Dios» por una traducción que exprese «la respuesta de una buena conciencia hacia Dios».\",\"translation_quote\":\"como la aspiración de una buena conciencia hacia Dios\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 916,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5b3103017008c5aa4982cbd4f04fc70e4a1b0a4acd0acedbc535c4649235895",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 973,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 20178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 19075,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 21151
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

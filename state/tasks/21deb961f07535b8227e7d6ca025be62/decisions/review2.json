@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "I have secret trials and sorrow which the world may never know",
+      "suggested_fix": "Nina dhiki na huzuni za siri ambazo huenda ulimwengu usizijue kamwe",
+      "translation_quote": "Nina majaribu na huzuni za siri ambazo huenda ulimwengu usizijue kamwe"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "this trial which rends my heart be taken away",
+      "suggested_fix": "dhiki hii inayonipasua moyo iondolewe",
+      "translation_quote": "jaribu hili linalonipasua moyo liondolewe"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

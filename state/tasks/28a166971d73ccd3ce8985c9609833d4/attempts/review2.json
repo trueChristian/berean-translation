@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Table « PD : promesses de Dieu », citation 2 Co 1:20\",\"severity\":\"major\",\"source_quote\":\"“For all the promises of God in Him (Christ) are yea, and in Him Amen, unto the glory of God by us.”\",\"suggested_fix\":\"« Car toutes les promesses de Dieu en lui [le Christ] sont oui, et en lui amen, à la gloire de Dieu par nous. »\",\"translation_quote\":\"« Car toutes les promesses de Dieu trouvent leur oui en lui [le Christ] ; c’est donc aussi par lui que nous disons amen à Dieu, pour sa gloire. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 582,
+    "content_evidence_truncated": false,
+    "content_sha256": "951f533e7ceb2c37994c2a38618d67ac12401df1929d830819c9305d907fd40f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11860,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10757,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12700
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

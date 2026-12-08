@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem lyric, first stanza, second line",
+      "severity": "minor",
+      "source_quote": "“to make the wounded whole”",
+      "suggested_fix": "“para sanar por completo al herido.”",
+      "translation_quote": "“sanar al herido.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

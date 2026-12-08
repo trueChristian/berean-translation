@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 3850
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 585,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 450,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2909,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1806,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3494
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 6",
-      "severity": "major",
-      "source_quote": "“so we can commune with Him.”",
-      "suggested_fix": "Replace “ili tuweze kushirikiana naye” with “ili tuweze kuwa na ushirika naye” to convey fellowship with God.",
-      "translation_quote": "“ili tuweze kushirikiana naye”"
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "every reunion",
+      "suggested_fix": "kila mkutano wa kuungana tena",
+      "translation_quote": "kila mkutano wa watu waliounganishwa na jambo fulani"
+    },
+    {
+      "location": "HTML paragraph 8",
+      "severity": "minor",
+      "source_quote": "splashing through the waters",
+      "suggested_fix": "ukipita kwenye maji huku ukirusha maji huku na huku",
+      "translation_quote": "kupita kwenye maji kwa kupiga mikupuo"
     }
   ],
+  "finished_at": "2026-12-08T08:42:22+00:00",
   "id": "26da070f5fac44a3183feb75d52097a3",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.086465,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1707baf54d5b78317d81982e43820350be72c1a18d48d9d0dd2692d371ab50ae",
   "translation_model_actual": "gpt-6-luna"

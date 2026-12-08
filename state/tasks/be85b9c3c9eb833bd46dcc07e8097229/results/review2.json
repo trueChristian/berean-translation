@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf4933f5-283c-4825-b243-f843bf6edaa7",
+    "response_id": "chatcmpl-EsckvMIIiVe2OyNAKd3wLlfPifnN8",
+    "usage": {
+      "completion_tokens": 911,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1827,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3841
+    }
+  },
+  "received_at": "2026-12-08T08:42:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lead paragraph",
+        "severity": "minor",
+        "source_quote": "The following paragraphs are adapted from that description.",
+        "suggested_fix": "Следующие абзацы основаны на этом описании.",
+        "translation_quote": "Следующие абзацы взяты из этого описания."
+      },
+      {
+        "location": "Paragraph 4",
+        "severity": "minor",
+        "source_quote": "It is honoring to her to hear you praise her for her qualities to others",
+        "suggested_fix": "Для неё это знак уважения, когда она слышит, как вы хвалите её качества перед другими",
+        "translation_quote": "Ей почётно слышать, как вы хвалите её качества перед другими."
+      },
+      {
+        "location": "Lead paragraph",
+        "severity": "minor",
+        "source_quote": "was written with a deep burden to see that the hymn is not replaced",
+        "suggested_fix": "была написана с глубокой заботой о том, чтобы гимн не заменяли",
+        "translation_quote": "была написана с глубоким стремлением не допустить, чтобы ... гимн заменяли"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"आठवाँ अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"he was ordained to the ministry three years later.\",\"suggested_fix\":\"तीन वर्ष बाद उन्हें सेवकाई के लिए अभिषिक्त किया गया।\",\"translation_quote\":\"तीन वर्ष बाद उन्हें सेवकाई के लिए नियुक्त किया गया।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "2fd1ee88304c03257b63d892439415e919b61a7353a707139bfd7620fb9132c2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4124,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3021,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4677
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

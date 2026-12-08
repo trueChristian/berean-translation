@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 17901
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 772,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12116,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11013,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12888
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "פסקת „כלים בידי אלוהים” והפסקה המסכמת",
-      "severity": "major",
-      "source_quote": "“He’s simply looking for willing instruments”; “let’s aspire to be ‘willing instruments of a great God!’”; “who dared to be willing instruments of the King of kings!”",
-      "suggested_fix": "בכל שלושת המקומות החליפו את „כלים נכונים” בניסוח שמשמעותו „כלים המוכנים להיענות” או „כלים נכונים ברוחם” — למשל: „כלים נענים” — כדי לשמר את רעיון הנכונות, ולא להציג את הכלים כמתאימים או נכונים בלבד.",
-      "translation_quote": "„הוא פשוט מחפש כלים נכונים”; „נשאף להיות ‘כלים נכונים של אל גדול’”; „שהעזו להיות כלים נכונים בידיו של מלך המלכים”"
+      "location": "Promises table, item 19 heading",
+      "severity": "minor",
+      "source_quote": "God’s Provision",
+      "suggested_fix": "אספקתו של אלוהים",
+      "translation_quote": "דאגתו החומרית של אלוהים"
     }
   ],
+  "finished_at": "2026-12-08T08:42:27+00:00",
   "id": "3e88bfecdb2ab487756f8d9c731dd2db",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "heb",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.09118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "350856db21009862fda4a64769d668c4a645ccdd33fa6478aa26050e3f899982",
   "translation_model_actual": "gpt-6-luna"

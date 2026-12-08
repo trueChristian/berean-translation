@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fddf7294-4479-4c71-b518-85aca86b95c2",
+    "response_id": "chatcmpl-Esckf5M9Uh9376WEHjgIk8TH50RI6",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4836,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3733,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5570
+    }
+  },
+  "received_at": "2026-12-08T08:42:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf beginnend ‘En ten slotte het belangrijkste punt’",
+        "severity": "minor",
+        "source_quote": "“not as an all-exclusive nor all-inclusive statement of condemnation or approbation of everyone”",
+        "suggested_fix": "Vervang de slotformulering door bijvoorbeeld: “en niet als een uitspraak die iedereen die deze termen mogelijk gebruikt om zichzelf te beschrijven zonder uitzondering veroordeelt of goedkeurt.”",
+        "translation_quote": "“en niet als een allesomvattende of juist uitsluitend veroordelende of lovende uitspraak over iedereen die deze termen mogelijk gebruikt om zichzelf te beschrijven.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

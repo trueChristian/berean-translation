@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "914d1549-701a-49fe-8f4c-82ac24986786",
+    "response_id": "chatcmpl-EsckgnGId3jKPCPD9dwX67xx931se",
+    "usage": {
+      "completion_tokens": 820,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9918
+    }
+  },
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Armi nucleari, paragrafo che paragona i falsi profeti a una bomba nucleare",
+        "severity": "major",
+        "source_quote": "They are not Moslems, Buddhists, or Hindus. They come to us from within.",
+        "suggested_fix": "They are not Moslems, Buddhists, or Hindus. They come to us from within.",
+        "translation_quote": "Non sono musulmani, buddisti o indù. Vengono da dentro di noi."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

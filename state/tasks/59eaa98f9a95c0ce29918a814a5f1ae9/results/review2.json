@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a90a1350-62a5-43f1-810c-22e5fe0e85fc",
+    "response_id": "chatcmpl-EscmITwkQ7UVMlSwYwo1kAO7THCqP",
+    "usage": {
+      "completion_tokens": 1142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 951,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10159
+    }
+  },
+  "received_at": "2026-12-08T08:42:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पाँचवाँ अनुच्छेद, रोमियों 13:2 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation”",
+        "suggested_fix": "“इसलिये जो कोई अधिकार का विरोध करता है, वह परमेश्वर की स्थापित व्यवस्था का विरोध करता है; और जो विरोध करते हैं वे अपने ऊपर दण्डाज्ञा लाते हैं” (रोमियों 13:2)।",
+        "translation_quote": "“इसलिये जो कोई अधिकार का विरोध करता है, वह परमेश्वर की आज्ञा का विरोध करता है; और जो विरोध करते हैं वे दण्ड पाएँगे”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

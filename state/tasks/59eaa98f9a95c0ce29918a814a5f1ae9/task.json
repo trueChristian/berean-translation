@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 13755
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Genesis 48:14–15 quotation",
-      "severity": "major",
-      "source_quote": "“... the God which fed me all my life long unto this day”",
-      "suggested_fix": "Replace “जो परमेश्वर मेरे जन्म से लेकर आज तक मेरा चरवाहा बना है” with “वह परमेश्वर जिसने आज तक जीवन भर मेरा पालन-पोषण किया है” to preserve the source’s “fed me all my life long” wording.",
-      "translation_quote": "“... और जो परमेश्वर मेरे जन्म से लेकर आज तक मेरा चरवाहा बना है”"
     },
     {
-      "location": "Genesis 48:20–22 quotation",
-      "severity": "major",
-      "source_quote": "“In thee shall Israel bless, saying, God make thee as Ephraim and as Manasseh”",
-      "suggested_fix": "Revise the opening to “तेरे द्वारा इस्राएल आशीर्वाद देगा, और कहेगा, ‘परमेश्वर तुझे एप्रैम और मनश्शे के समान करे’” so it says Israel blesses through the two grandsons, rather than people blessing within Israel.",
-      "translation_quote": "“इस्राएल में लोग आशीर्वाद देते हुए कहेंगे, परमेश्वर तुझे एप्रैम और मनश्शे के समान करे”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1142,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 951,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9017,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7914,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10159
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "पाँचवाँ अनुच्छेद, रोमियों 13:2 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation”",
+      "suggested_fix": "“इसलिये जो कोई अधिकार का विरोध करता है, वह परमेश्वर की स्थापित व्यवस्था का विरोध करता है; और जो विरोध करते हैं वे अपने ऊपर दण्डाज्ञा लाते हैं” (रोमियों 13:2)।",
+      "translation_quote": "“इसलिये जो कोई अधिकार का विरोध करता है, वह परमेश्वर की आज्ञा का विरोध करता है; और जो विरोध करते हैं वे दण्ड पाएँगे”"
+    }
+  ],
+  "finished_at": "2026-12-08T08:42:33+00:00",
   "id": "59eaa98f9a95c0ce29918a814a5f1ae9",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "hin",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090035,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-luna"

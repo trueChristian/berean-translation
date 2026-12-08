@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 6400
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1021,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 831,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4670,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3567,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5691
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “A lot more could be said”",
-      "severity": "major",
-      "source_quote": "“we see Evangelicalism (kingdomless gospel) as the biggest hindrance to God’s remnant in these days of ours.”",
-      "suggested_fix": "Replace “àqueles que restam a Deus” with “ao remanescente de Deus” to preserve the meaning of “God’s remnant.”",
-      "translation_quote": "“vemos o evangelicalismo (um evangelho sem o Reino) como o maior obstáculo àqueles que restam a Deus nestes nossos dias.”"
+      "location": "Parágrafo final, “It’s that serious!”",
+      "severity": "minor",
+      "source_quote": "“It’s that serious!”",
+      "suggested_fix": "“É sério assim!”",
+      "translation_quote": "“É algo tão sério quanto isso!”"
     },
     {
-      "location": "Quoted letter, first paragraph",
+      "location": "Parágrafo sobre o crescimento do Reino",
       "severity": "minor",
-      "source_quote": "“God grant that I write this with the same burden and spirit.”",
-      "suggested_fix": "Consider replacing “pesar” with “encargo” to convey the sense of a spiritual burden rather than sorrow.",
-      "translation_quote": "“Que Deus conceda que eu escreva isto com o mesmo pesar e espírito.”"
+      "source_quote": "“The kingdom of God began with Pentecost, will grow exponentially greater with the second coming of Christ”",
+      "suggested_fix": "“O Reino de Deus começou no Pentecostes, crescerá exponencialmente e se tornará muito maior com a segunda vinda de Cristo”",
+      "translation_quote": "“O Reino de Deus começou no Pentecostes, crescerá exponencialmente com a segunda vinda de Cristo”"
     }
   ],
+  "finished_at": "2026-12-08T08:42:17+00:00",
   "id": "0625e9445a3b645e892755dc0f6e88ac",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "por",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.08777,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7261d85e3b488e500a4b4538fc0476735d45c9f85e4ff444118ec830d4381eeb",
   "translation_model_actual": "gpt-6-luna"

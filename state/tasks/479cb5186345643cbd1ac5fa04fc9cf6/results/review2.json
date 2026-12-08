@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ac8dd98-add9-45f7-9d49-9aad81188383",
+    "response_id": "chatcmpl-EscmuTtF98W0pheff4A8YCwILWXc6",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9293
+    }
+  },
+  "received_at": "2026-12-08T08:42:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final section, paragraph beginning « Bien que ces deux garçons… »",
+        "severity": "minor",
+        "source_quote": "“become despised shepherds instead”",
+        "suggested_fix": "Remplacer « deviennent plutôt de méprisés bergers » par « deviennent plutôt des bergers méprisés ».",
+        "translation_quote": "« deviennent plutôt de méprisés bergers »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

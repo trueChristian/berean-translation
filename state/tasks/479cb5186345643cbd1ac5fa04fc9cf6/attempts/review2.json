@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final section, paragraph beginning « Bien que ces deux garçons… »\",\"severity\":\"minor\",\"source_quote\":\"“become despised shepherds instead”\",\"suggested_fix\":\"Remplacer « deviennent plutôt de méprisés bergers » par « deviennent plutôt des bergers méprisés ».\",\"translation_quote\":\"« deviennent plutôt de méprisés bergers »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 423,
+    "content_evidence_truncated": false,
+    "content_sha256": "003cb9eb2339fd5e01025d9d5e0d5113f168387d8a84cea1ba7b68e206fbbb74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9293
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

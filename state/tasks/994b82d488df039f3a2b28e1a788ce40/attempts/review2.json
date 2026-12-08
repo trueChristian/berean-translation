@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Humility of Jesus, Philippians 2:5–11 quotation\",\"severity\":\"major\",\"source_quote\":\"“thought it not robbery to be equal with God”\",\"suggested_fix\":\"Replace with a rendering conveying that he did not regard equality with God as something to seize or cling to, for example: ״לא ראה בשוויון עם אלוהים דבר שיש להיאחז בו״.\",\"translation_quote\":\"״לא חשב לשלול לעצמו את השוויון עם אלוהים״\"},{\"location\":\"Lord Jesus—“the Benevolent Despot,” Psalm 16:11 quotation\",\"severity\":\"major\",\"source_quote\":\"“In thy presence is fulness of joy”\",\"suggested_fix\":\"Translate the meaning as joy found in God’s presence, for example: ״בִּנְוכחותך שובע שמחות״.\",\"translation_quote\":\"״מלא שמחה את פניך״\"},{\"location\":\"Lord Jesus—“the Benevolent Despot,” paragraph after Psalm 16:11\",\"severity\":\"major\",\"source_quote\":\"“to live is Christ”\",\"suggested_fix\":\"Use wording that means that living is Christ, for example: ״לחיות — פירושו המשיח״.\",\"translation_quote\":\"״החיים הם המשיח״\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1203,
+    "content_evidence_truncated": false,
+    "content_sha256": "7f01c89d5469ea92b5e2b60417ae1d537b94fef3606c10094989a6a52c147185",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12010,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10907,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12986
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

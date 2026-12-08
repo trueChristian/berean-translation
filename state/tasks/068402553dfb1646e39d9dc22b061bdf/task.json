@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 16680
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1138,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1013,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11112,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10009,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12250
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Lesson Texts, Psalm 42:3–6 quotation",
-      "severity": "major",
-      "source_quote": "“When I remember these things, I pour out my soul in me”",
-      "suggested_fix": "Replace the corresponding phrase with “جب میں یہ باتیں یاد کرتا ہوں تو اپنے اندر اپنی جان انڈیل دیتا ہوں” or an equivalent Urdu rendering that preserves pouring out one’s soul.",
-      "translation_quote": "“جب میں یہ باتیں یاد کرتا ہوں تو میرا دل میرے اندر پگھل جاتا ہے”"
+      "location": "سبق کے حوالے، عنوان “THE ELUSIVE NATURE OF JOY”; repeated under “غور و گفتگو کے سوالات”",
+      "severity": "minor",
+      "source_quote": "THE ELUSIVE NATURE OF JOY",
+      "suggested_fix": "دونوں مقامات پر عنوان کو “خوشی کا حصول کیوں دشوار ہے” کریں۔",
+      "translation_quote": "خوشی کی غیر یقینی نوعیت"
     }
   ],
+  "finished_at": "2026-12-08T08:42:17+00:00",
   "id": "068402553dfb1646e39d9dc22b061bdf",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "urd",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.09087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9655f712e8d450b71f109331cda329bf45f04d8ac21eb07411275b467991fa47",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 18096
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 976,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 675,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12010,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10907,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12986
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[40]: source /article[1]/p[6]/em[1] ('start', 'em', ()); translation /article[1]/p[6] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Humility of Jesus, Philippians 2:5–11 quotation",
+      "severity": "major",
+      "source_quote": "“thought it not robbery to be equal with God”",
+      "suggested_fix": "Replace with a rendering conveying that he did not regard equality with God as something to seize or cling to, for example: ״לא ראה בשוויון עם אלוהים דבר שיש להיאחז בו״.",
+      "translation_quote": "״לא חשב לשלול לעצמו את השוויון עם אלוהים״"
+    },
+    {
+      "location": "Lord Jesus—“the Benevolent Despot,” Psalm 16:11 quotation",
+      "severity": "major",
+      "source_quote": "“In thy presence is fulness of joy”",
+      "suggested_fix": "Translate the meaning as joy found in God’s presence, for example: ״בִּנְוכחותך שובע שמחות״.",
+      "translation_quote": "״מלא שמחה את פניך״"
+    },
+    {
+      "location": "Lord Jesus—“the Benevolent Despot,” paragraph after Psalm 16:11",
+      "severity": "major",
+      "source_quote": "“to live is Christ”",
+      "suggested_fix": "Use wording that means that living is Christ, for example: ״לחיות — פירושו המשיח״.",
+      "translation_quote": "״החיים הם המשיח״"
     }
   ],
+  "finished_at": "2026-12-08T08:42:38+00:00",
   "id": "994b82d488df039f3a2b28e1a788ce40",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "heb",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e8b530373f8abefd4cef660e23cb0c6a225ad41200a27a6606c8425e069b71f5.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.091834,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8f866c2ea8cfd79b5cb510d43ce201f06e473914308a88859653bf9b64f60149",
   "translation_model_actual": "gpt-6-luna"

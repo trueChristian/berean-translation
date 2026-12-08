@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd50940c-1917-9e03-82aa-dbe2980a2ff7",
+    "response_id": "chatcmpl-EsckuE5OecgRZzw8YGrLC69BiQafM",
+    "usage": {
+      "completion_tokens": 940,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6491
+    }
+  },
+  "received_at": "2026-12-08T08:42:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs 1–2, 5–6, and 8",
+        "severity": "minor",
+        "source_quote": "“Prayer is my communion with God” / “communion with heaven”",
+        "suggested_fix": "Replace the repeated שותפות wording with התייחדות or קשר, as appropriate, to convey spiritual communion rather than partnership.",
+        "translation_quote": "“התפילה היא השותפות שלי עם אלוהים” / “השותפות עם השמיים”"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“if a minister, for each of my people according to their peculiar case”",
+        "suggested_fix": "Use רועה קהילה or משרת בקהילה instead of כומר, which may imply a priestly role not specified by the source.",
+        "translation_quote": "“ואם אני כומר, למען כל אחד מבני קהילתי”"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "“Mine is that ‘calm and heavenly frame’”",
+        "suggested_fix": "Use a word for state or disposition, such as מצב רוח רגוע ושמימי, rather than אווירה.",
+        "translation_quote": "“זוהי אותה ‘שלווה ואווירה שמימית’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

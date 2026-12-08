@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Liste der Gründe, Punkt 1",
+      "severity": "minor",
+      "source_quote": "It is lazy.",
+      "suggested_fix": "Das ist eine bequeme Abkürzung.",
+      "translation_quote": "Es ist faul."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

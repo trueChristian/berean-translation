@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"h3「4. Complications」\",\"severity\":\"minor\",\"source_quote\":\"Complications\",\"suggested_fix\":\"4. 潜在问题\",\"translation_quote\":\"4. 并发问题\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 226,
+    "content_evidence_truncated": false,
+    "content_sha256": "e531ff84f497dfd1f288645e5c9fa6412a18928e563d71d6587c95f2720edcd7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13752
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

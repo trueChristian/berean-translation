@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 12818
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1152,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 943,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8607,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7504,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9759
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 4, final sentence",
-      "severity": "major",
-      "source_quote": "This is not impossible, but rather a visionary choice that David made despite his very present feelings.",
-      "suggested_fix": "Hili linawezekana, bali ni chaguo lenye maono ambalo Daudi alifanya licha ya hisia zake za wakati huo.",
-      "translation_quote": "Hili haliwezekani tu, bali ni chaguo lenye maono ambalo Daudi alifanya licha ya hisia zake za wakati huo."
+      "location": "Paragraph beginning “Kwa imani Yakobo alipokuwa anakufa…”",
+      "severity": "minor",
+      "source_quote": "Here is the accompaniment to Jacob’s induction into the Hall of Faith.",
+      "suggested_fix": "Huu ndio ushahidi unaoandamana na kuingizwa kwa Yakobo katika Ukumbi wa Imani.",
+      "translation_quote": "Huu ndio msindikizaji wa Yakobo kuingizwa katika Ukumbi wa Imani."
     },
     {
-      "location": "Paragraph 6, Psalm 16:11 quotation",
-      "severity": "major",
-      "source_quote": "Thou wilt shew me the path of life",
-      "suggested_fix": "Utaniujulisha njia ya uzima",
-      "translation_quote": "Utaniuliza njia ya uzima"
+      "location": "Paragraph beginning “Hivi karibuni wazazi wangu…”",
+      "severity": "minor",
+      "source_quote": "They will leave a convincing legacy of contentment to their offspring",
+      "suggested_fix": "Watawaachia watoto wao urithi unaothibitisha kwamba kuridhika kunawezekana",
+      "translation_quote": "Watawaachia watoto wao urithi wenye kushawishi wa kuridhika"
     }
   ],
+  "finished_at": "2026-12-08T08:42:31+00:00",
   "id": "552216d87d3d01c579fb2971407a25af",
   "issue_id": "b9a63fc6-fb18-49d3-98f7-31116682ded4",
   "language": "swa",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.090029,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "216d78f2ccb1e131e8efaa1fe823f3f3bc9d12b88cebc2715d1b69caeeb35d0c",
   "translation_model_actual": "gpt-6-luna"

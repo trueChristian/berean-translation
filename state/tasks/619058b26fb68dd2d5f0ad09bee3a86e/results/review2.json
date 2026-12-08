@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ea85acb4-e529-49d3-af03-752c2787f396",
+    "response_id": "chatcmpl-Escl5QMn9ESVXNrDwD04xKemoI0mg",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7199
+    }
+  },
+  "received_at": "2026-12-08T08:42:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“It gives great strength to our shoulders to carry things the way God would have us to build on them throughout our lives.”",
+        "suggested_fix": "Replace “migongo yetu” with “mabega yetu” to retain the article’s shoulder metaphor: “Hiyo huipa mabega yetu nguvu kubwa ya kubeba mambo jinsi Mungu anavyotaka tujenge juu yake katika maisha yetu yote.”",
+        "translation_quote": "“Hiyo huipa migongo yetu nguvu kubwa ya kubeba mambo jinsi Mungu anavyotaka tujenge juu yake katika maisha yetu yote.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

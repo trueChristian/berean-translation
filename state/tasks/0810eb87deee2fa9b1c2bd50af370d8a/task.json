@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 14495
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1231,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 911,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9846,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8743,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11077
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Conclusion, Galatians 5:22–23 quotation",
+      "location": "Quoted Scripture: Ecclesiastes 12:1–7, Deuteronomy 6:7, and Galatians 5:22–23",
       "severity": "major",
-      "source_quote": "“...longsuffering, gentleness, goodness, faith, meekness, temperance...”",
-      "suggested_fix": "Replace the virtue list with: ״פרי הרוח הוא אהבה, שמחה, שלום, אורך רוח, עדינות, טוב לב, אמונה, ענווה וריסון עצמי; אין חוק נגד דברים כאלה״",
-      "translation_quote": "״פרי הרוח הוא אהבה, שמחה, שלום, אורך רוח, נדיבות, טוב לב, נאמנות, ענווה וריסון עצמי; אין חוק נגד דברים כאלה״"
+      "source_quote": "Ecclesiastes: “Remember now thy Creator in the days of thy youth…”; Deuteronomy: “And thou shalt teach them diligently unto thy children…”; Galatians: “But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith, meekness, temperance…”",
+      "suggested_fix": "Translate each printed quotation into contemporary Hebrew, preserving its meaning as printed in the English source; do not substitute the wording of an existing Hebrew Bible version. Keep the same Scripture identities and verse numbers.",
+      "translation_quote": "The quotations use existing biblical Hebrew wording, for example Ecclesiastes: “זכור את בוראך בימי בחורותיך…”; Deuteronomy: “ושננתם לבניך…”; Galatians: “פרי הרוח הוא אהבה, שמחה, שלום…”"
+    },
+    {
+      "location": "Section “היעזרו באחרים,” first paragraph",
+      "severity": "minor",
+      "source_quote": "“It is easy to become frustrated.”",
+      "suggested_fix": "״קל לחוש תסכול.״",
+      "translation_quote": "״קל להתעייף ולתסכל את עצמך.״"
     }
   ],
+  "finished_at": "2026-12-08T08:42:18+00:00",
   "id": "0810eb87deee2fa9b1c2bd50af370d8a",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "heb",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.0907,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7e7b348e9386f6077f978add31035d06ae1a4b2d2fd977ccd4abc8bad69bd443",
   "translation_model_actual": "gpt-6-luna"

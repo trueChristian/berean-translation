@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"首段引文（耶利米书 8:20-22）\",\"severity\":\"major\",\"source_quote\":\"“I am black; astonishment hath taken hold on me.”\",\"suggested_fix\":\"将“我哀痛惊惶，抓住了我”改为“我面色发黑；惊骇抓住了我”，保留原文的“发黑”意象及惊骇临到的意思。\",\"translation_quote\":\"“我哀痛惊惶，抓住了我”\"},{\"location\":\"诗篇 32:3-4 引文\",\"severity\":\"major\",\"source_quote\":\"“my moisture is turned into the drought of summer”\",\"suggested_fix\":\"将“我的精液耗尽，如同夏天的干旱”改为“我的精力枯竭，如同夏天干旱”，避免把泛指身体水分或精力的“moisture”误译为“精液”。\",\"translation_quote\":\"“我的精液耗尽，如同夏天的干旱”\"},{\"location\":\"第二段，约瑟与以实玛利人的叙述\",\"severity\":\"minor\",\"source_quote\":\"“the envied Joseph”\",\"suggested_fix\":\"将“令人羡慕的约瑟”改为“被人嫉妒的约瑟”，以保留原文中约瑟是遭嫉妒对象的意思。\",\"translation_quote\":\"“令人羡慕的约瑟”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1146,
+    "content_evidence_truncated": false,
+    "content_sha256": "8be4e31dedec3f973362a8e331d04f57d8a7c7935256fd3636e71372218f5114",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1193,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10277
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

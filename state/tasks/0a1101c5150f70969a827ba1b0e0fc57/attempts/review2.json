@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Liste der Gründe, Punkt 1\",\"severity\":\"minor\",\"source_quote\":\"It is lazy.\",\"suggested_fix\":\"Das ist eine bequeme Abkürzung.\",\"translation_quote\":\"Es ist faul.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 246,
+    "content_evidence_truncated": false,
+    "content_sha256": "db713021f20077a3f3e1e2ae059a230cc2fbe9818fae57fad587ba122bee8efe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4106
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

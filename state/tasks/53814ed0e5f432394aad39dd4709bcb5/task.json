@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:15+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 8813
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 660,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 622,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6169,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5066,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6829
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Vilken försmak av himlen…”",
-      "severity": "major",
-      "source_quote": "“God wants us to know that He also lives with the person who has a lowly spirit.”",
-      "suggested_fix": "Ändra ”hos den som har en lågmäld ande” till ”hos den som har en ödmjuk ande” för att bevara betydelsen av ”lowly spirit”.",
-      "translation_quote": "“Gud vill att vi ska veta att han också bor hos den som har en lågmäld ande.”"
-    },
-    {
-      "location": "HTML, paragraph beginning “Jesus berättade en historia…”; Luke 18:13 quotation",
-      "severity": "major",
-      "source_quote": "“…God be merciful to me a sinner –Luk 18:13.”",
-      "suggested_fix": "Ändra citatet till exempelvis ”…Gud, förbarma dig över mig, som är en syndare –Luk 18:13.”",
-      "translation_quote": "“…Gud, förbarma dig över mig, syndare –Luk 18:13.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:31+00:00",
   "id": "53814ed0e5f432394aad39dd4709bcb5",
   "issue_id": "bb87ee48-40aa-574c-b7a8-9898b928b451",
   "language": "swe",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08847,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a8c7045d50c405dd5d6706e5548a4e44584bf9b1880428e5abca53dc5d6df9f7",
   "translation_model_actual": "gpt-6-luna"

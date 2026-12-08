@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00d1bfa7-9e75-4d7a-b28a-c9ae6d950ba2",
+    "response_id": "chatcmpl-EsckfE74zgy0y59y3JKlinhmQjq4p",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12888
+    }
+  },
+  "received_at": "2026-12-08T08:42:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Promises table, item 19 heading",
+        "severity": "minor",
+        "source_quote": "God’s Provision",
+        "suggested_fix": "אספקתו של אלוהים",
+        "translation_quote": "דאגתו החומרית של אלוהים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

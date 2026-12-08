@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML poem, first stanza, final line\",\"severity\":\"minor\",\"source_quote\":\"“Her tear-filled eyes.”\",\"suggested_fix\":\"“उसकी आँसुओं से भरी आँखें।”\",\"translation_quote\":\"“उसकी आँसुओं से भरी आँखों से।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 374,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1d0e3183243db42c8daf763a3ed332957908e09fb9c8a3b95e5b9b0cdfa46a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2396,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1293,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3311
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

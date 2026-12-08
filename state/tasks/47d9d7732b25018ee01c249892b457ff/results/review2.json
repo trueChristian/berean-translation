@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47f20fc8-8f8a-45e2-910a-d3d2938e9ef2",
+    "response_id": "chatcmpl-EscnBPl0b97ojGRMaLwc5ubjHoJkD",
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 539,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1907,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 804,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2572
+    }
+  },
+  "received_at": "2026-12-08T08:42:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning «Å, gi meg mot»",
+        "severity": "minor",
+        "source_quote": "To lift up your name and the things you have taught;",
+        "suggested_fix": "Change «det du har lært oss» to «det du har lært» to avoid adding an explicit «us» not present in the source.",
+        "translation_quote": "løfte fram ditt navn og det du har lært oss;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c7872aa-46d1-482f-9848-7e63ad4c7999",
+    "response_id": "chatcmpl-Escli9j4TTRgnyIKiLQmHZZsEnOaw",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 774,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7032
+    }
+  },
+  "received_at": "2026-12-08T08:42:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Menneskers overfladiske, selvsentrerte livsfilosofier»",
+        "severity": "major",
+        "source_quote": "Let us be careful that we don’t blame our personal problems on father, mother, sibling, or friends of yesterday’s past who may have failed us.",
+        "suggested_fix": "La oss passe på at vi ikke gir far, mor, søsken eller venner fra fortiden, som kanskje har sviktet oss, skylden for våre personlige problemer.",
+        "translation_quote": "La oss passe på at vi ikke skylder på personlige problemer hos far, mor, søsken eller venner fra fortiden som kanskje har sviktet oss."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second letter, paragraph beginning “I’m so thankful…”",
+      "severity": "minor",
+      "source_quote": "“The Remnant and Charity Gospel Tape Ministries are one of them.”",
+      "suggested_fix": "Replace the final clause with „השארית” ו־Charity Gospel Tape Ministries נמנים עם החומרים והמסרים האלה.",
+      "translation_quote": "„השארית” ו־Charity Gospel Tape Ministries הם שניים מהם."
+    },
+    {
+      "location": "Third letter, first paragraph",
+      "severity": "minor",
+      "source_quote": "“May the Lord continue to prosper the work he has committed into your hands.”",
+      "suggested_fix": "Replace „יצליח את העבודה” with „יברך את העבודה שהפקיד בידיכם”.",
+      "translation_quote": "מי ייתן והאדון ימשיך להצליח את העבודה שהפקיד בידיכם."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

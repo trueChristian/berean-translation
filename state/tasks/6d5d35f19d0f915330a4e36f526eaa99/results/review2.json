@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5efef634-a754-41c4-8170-40aa790fdeea",
+    "response_id": "chatcmpl-EsclFBIVOlrazSxCLOlGXs43xSimy",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9681
+    }
+  },
+  "received_at": "2026-12-08T08:42:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem lyric, first stanza, second line",
+        "severity": "minor",
+        "source_quote": "“to make the wounded whole”",
+        "suggested_fix": "“para sanar por completo al herido.”",
+        "translation_quote": "“sanar al herido.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

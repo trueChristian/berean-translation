@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:16+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3351
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 705,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 565,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2488,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1385,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3193
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "본문 3문단",
-      "severity": "major",
-      "source_quote": "“So that He in us might be all that He allowed the Father to be in Him—everything; without Whom He could do nothing.”",
-      "suggested_fix": "‘이는 그분 안에 계신 그분이 우리 안에서도 아버지께서 그분 안에서 그러하시도록 허락하신 모든 것이 되시게 하려는 것이었다. 그분은 아버지 없이는 아무것도 하실 수 없었다.’처럼, 그분이 우리 안에서 모든 것이 되시며 아버지께서 그분 안에서 모든 것이 되셨다는 뜻과 ‘아버지 없이는’이라는 관계를 살려 주세요.",
-      "translation_quote": "“이는 그분 안에 있는 우리가, 아버지께서 그분 안에 계시도록 허락하신 그대로, 모든 것이 될 수 있게 하려는 것이었다. 그분 없이는 아무것도 할 수 없다.”"
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "reduces you to all that God intended you to be apart from Him—nothing.",
+      "suggested_fix": "하나님을 떠나서는 아무것도 아닌 존재, 곧 하나님께서 의도하신 모습으로 우리를 낮출 때",
+      "translation_quote": "하나님을 떠나서는 우리가 아무것도 아니라는, 하나님께서 의도하신 모습 그대로의 존재로 우리를 낮출 때"
     }
   ],
+  "finished_at": "2026-12-08T08:42:31+00:00",
   "id": "550e6901d17d5c18d5e9dc573d0380e3",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "kor",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.0863,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5a7cb5588298b06a3afe82b6a8836ecbf06e1d2638683b15378de3191e8a0118",
   "translation_model_actual": "gpt-6-luna"

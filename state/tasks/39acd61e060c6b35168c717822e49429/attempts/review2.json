@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T08:42:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“a shoulder to lean on - he can safely trust in and love her.”\",\"suggested_fix\":\"“somos a rainha da vida de nosso marido — um ombro amigo; ele pode confiar nela com segurança e amá-la.”\",\"translation_quote\":\"“um ombro amigo em quem ele pode confiar com segurança e que pode amar.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 431,
+    "content_evidence_truncated": false,
+    "content_sha256": "d2d19f906c37bc83cf2a481b2e59b1fa6bdb2c7bf02db3c31126af27386d4469",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6688
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

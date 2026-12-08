@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b8424bae-2508-4e0f-bc43-d9189d8d377a",
+    "response_id": "chatcmpl-EscmrR99Ot9uugfLMEKyyc7xPuJc8",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2396,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1293,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3311
+    }
+  },
+  "received_at": "2026-12-08T08:42:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML poem, first stanza, final line",
+        "severity": "minor",
+        "source_quote": "“Her tear-filled eyes.”",
+        "suggested_fix": "“उसकी आँसुओं से भरी आँखें।”",
+        "translation_quote": "“उसकी आँसुओं से भरी आँखों से।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

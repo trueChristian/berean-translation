@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3fb14090-cc63-463e-a5ab-a8af6a866e09",
+    "response_id": "chatcmpl-EscoMnw5F58EqTLfB7BeWwc7RHb04",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7699,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9772
+    }
+  },
+  "received_at": "2026-12-08T08:42:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“love your enemies and do good to them that despitefully use you”",
+        "suggested_fix": "Replace “kuwatendea mema wale wanaowatendea kwa chuki” with “kuwatendea mema wale wanaowatesa” to convey “despitefully use you.”",
+        "translation_quote": "“kuwapenda adui zenu na kuwatendea mema wale wanaowatendea kwa chuki”"
+      },
+      {
+        "location": "Second figure caption",
+        "severity": "minor",
+        "source_quote": "“He was a large-framed man, well refined and highly educated”",
+        "suggested_fix": "Add “mstaarabu” or an equivalent for “well refined,” for example: “Alikuwa na umbo kubwa, mstaarabu na mwenye elimu ya juu...”",
+        "translation_quote": "“Alikuwa na umbo kubwa, msomi na mwenye elimu ya juu, tofauti kabisa na Martin.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,60 +67,40 @@
         },
         "total_tokens": 13715
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 800,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8756,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7653,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9556
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, Absatz 8: Hebräer 4:13",
+      "location": "Paragraph beginning “Moralische Sünde ist so beschämend …”",
       "severity": "major",
-      "source_quote": "“Neither is there any creature that is not manifest in his sight: but all things are naked and opened unto the eyes of him with whom (we will give account to).”",
-      "suggested_fix": "Den Schluss wiedergeben als „vor dessen Augen wir Rechenschaft ablegen müssen“ (oder sinngemäß gleichwertig), sodass klar bleibt, dass wir Gott Rechenschaft schulden.",
-      "translation_quote": "„Und kein Geschöpf ist vor ihm verborgen, sondern alles ist bloß und aufgedeckt vor den Augen dessen, dem wir Rechenschaft geben müssen.“"
-    },
-    {
-      "location": "HTML, Absatz 9: Jakobus 1:15–16",
-      "severity": "major",
-      "source_quote": "“Verse 16 says, ‘Do not (be deceived) my beloved brethren.’”",
-      "suggested_fix": "„Vers 16 sagt: ‚Lasst euch nicht täuschen, meine geliebten Brüder.‘“",
-      "translation_quote": "„Vers 16 sagt: ‚Täuscht euch nicht, meine geliebten Brüder.‘“"
-    },
-    {
-      "location": "HTML, Absatz 15: Satz über „emotional Tylenol“",
-      "severity": "major",
-      "source_quote": "“Have life's disappointments caused an emptiness that makes taking an 'emotional Tylenol' make you feel better for a short while?”",
-      "suggested_fix": "Die metaphorische „emotionale Schmerztablette“ als Handlung erhalten, etwa: „Haben Enttäuschungen im Leben eine Leere verursacht, sodass du mit einer ‚emotionalen Schmerztablette‘ für kurze Zeit versuchst, dich besser zu fühlen?“",
-      "translation_quote": "„Haben Enttäuschungen im Leben eine Leere verursacht, durch die eine ‚emotionale Schmerztablette‘ dir für kurze Zeit Erleichterung verschafft?“"
-    },
-    {
-      "location": "HTML, Absatz 19: Römer 2:16",
-      "severity": "major",
-      "source_quote": "“Those hidden things can be sent before to judgment, and a guilt-free life can be a reality today.”",
-      "suggested_fix": "Die Aussage als Möglichkeit formulieren, das Verborgene schon jetzt vor das Gericht zu bringen, etwa: „Diese verborgenen Dinge können schon jetzt vor Gott gebracht werden, und ein Leben ohne Schuldgefühl kann heute Wirklichkeit sein.“",
-      "translation_quote": "„Diese verborgenen Dinge können schon jetzt vor das Gericht gebracht werden, und ein Leben ohne Schuldgefühl kann heute Wirklichkeit sein.“"
-    },
-    {
-      "location": "HTML, Absatz 21: „Teach your eyes to bounce“",
-      "severity": "minor",
-      "source_quote": "“You can't help what you look at the first time”",
-      "suggested_fix": "„Du kannst nicht verhindern, was dir beim ersten Mal ins Auge fällt“ deutlicher von der bewussten Blickkontrolle unterscheiden.",
-      "translation_quote": "„Du kannst nicht beeinflussen, was du beim ersten Mal siehst“"
-    },
-    {
-      "location": "HTML, Absatz 22: Gottes Ebenbild",
-      "severity": "major",
-      "source_quote": "“God made us in the image of Himself, which needs to be kept pure”",
-      "suggested_fix": "Die Reinheit auf uns Menschen beziehen, etwa: „dass Gott uns nach seinem Bild geschaffen hat und wir rein bleiben müssen“.",
-      "translation_quote": "„dass Gott uns nach seinem eigenen Bild geschaffen hat und dass dieses Bild rein bewahrt werden muss“"
-    },
-    {
-      "location": "HTML, Absatz 27: „Keep your emotions“",
-      "severity": "major",
-      "source_quote": "“Keep your spouse first in life, the one you share with and are tied to emotionally.”",
-      "suggested_fix": "Den Bezug auf die emotionale Bindung beziehungsweise Gefühle bewahren, etwa: „Bewahre deine emotionale Verbundenheit deinem Ehepartner; halte ihn in deinem Leben an erster Stelle.“",
-      "translation_quote": "„Stelle deinen Ehepartner im Leben an die erste Stelle – den Menschen, mit dem du dich austauschst und an den du emotional gebunden bist.“"
+      "source_quote": "God loves you too much to let you keep hiding what needs to be brought out and forgiven.",
+      "suggested_fix": "Gott liebt dich zu sehr, als dass er zuließe, dass du weiterhin verbirgst, was ans Licht gebracht und vergeben werden muss.",
+      "translation_quote": "Gott liebt dich zu sehr, als dass er dich weiterhin verbergen ließe, was ans Licht gebracht und vergeben werden muss."
     }
   ],
+  "finished_at": "2026-12-08T08:42:30+00:00",
   "id": "4cbbcf909381045ba742ad96caa6e9b8",
   "issue_id": "b907e28f-f764-5c23-95cd-7103ee3a0784",
   "language": "deu",
@@ -210,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +209,7 @@
     "total_reserved_usd": 0.090128,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "05180aad8b6f332174c4db1a9228046444c6580c1849b90249b36d79fe00c330",
   "translation_model_actual": "gpt-6-luna"

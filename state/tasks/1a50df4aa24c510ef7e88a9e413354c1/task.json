@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca079c043ea479b9d99254902dd699e",
   "campaign": "auto-3425fb7747132af8d25731b567d5a3994b1970eb08d26c010c460dbbd5ec651f",
   "created_at": "2026-12-04T10:00:14+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 26660
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 963,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 925,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17059,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15956,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18022
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "متی 11:12 کا اقتباس",
-      "severity": "major",
-      "source_quote": "“the kingdom of heaven suffereth violence, and the violent take it by force.”",
-      "suggested_fix": "اس اقتباس میں بادشاہی کے ”زور آوروں کے ہاتھ میں“ ہونے کے بجائے اس کے تشدد کا نشانہ بننے کا مفہوم رکھیں، مثلاً: ”یوحنا بپتسمہ دینے والے کے دنوں سے اب تک آسمان کی بادشاہی تشدد کا نشانہ بنتی رہی ہے، اور زور آور اسے چھین لیتے ہیں۔“",
-      "translation_quote": "”یوحنا بپتسمہ دینے والے کے دنوں سے اب تک آسمان کی بادشاہی زور آوروں کے ہاتھ میں ہے، اور زور آور اسے چھین لیتے ہیں۔“"
-    },
-    {
-      "location": "1 تھسلنیکیوں 5:22-23 کا اقتباس",
-      "severity": "major",
-      "source_quote": "“Abstain from all appearance of evil.”",
-      "suggested_fix": "”بدی کی ہر صورت سے پرہیز کرو۔“",
-      "translation_quote": "”ہر طرح کی بدی سے پرہیز کرو۔“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-08T08:42:20+00:00",
   "id": "1a50df4aa24c510ef7e88a9e413354c1",
   "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
   "language": "urd",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.131117,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
   "translation_model_actual": "gpt-6-luna"

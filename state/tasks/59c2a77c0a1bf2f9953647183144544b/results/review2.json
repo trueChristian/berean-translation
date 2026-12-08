@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "193bebc2-d1af-4a97-a6f3-696c891ddec3",
+    "response_id": "chatcmpl-Escm6Ecen73wRh7lLyF21EA1Sy15S",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3299
+    }
+  },
+  "received_at": "2026-12-08T08:42:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 1",
+        "severity": "minor",
+        "source_quote": "on the underside of the cathedral dome",
+        "suggested_fix": "החליפו ל„בצדה התחתון של כיפת הקתדרלה” כדי להתאים את כינוי השייכות למין הדקדוקי של „כיפה”.",
+        "translation_quote": "על צדו התחתון של כיפת הקתדרלה"
+      },
+      {
+        "location": "פסקה 3",
+        "severity": "minor",
+        "source_quote": "made Himself of no reputation",
+        "suggested_fix": "שקלו „ויתר על מעמדו” במקום „הפך את עצמו לחסר מוניטין”, כדי לבטא את הרעיון של ויתור על מעמד ולא של היעדר מוניטין.",
+        "translation_quote": "הפך את עצמו לחסר מוניטין"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}
