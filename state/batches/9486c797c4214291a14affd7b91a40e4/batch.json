@@ -6,6 +6,8 @@
   ],
   "id": "9486c797c4214291a14affd7b91a40e4",
   "input_file_id": "file-AaF9vtwyMdH9AnNZGJB6jV",
+  "last_collector_visit_at": "2026-12-08T21:17:08+00:00",
+  "last_polled_at": "2026-12-08T21:17:08+00:00",
   "model": "gpt-6-luna",
   "payload_sha256": "72645cf5f263f490115b719ff08ffa8c7428c150f3cf3a280de78f9f04698423",
   "remote_cancelled_at": null,
@@ -18,14 +20,14 @@
   "remote_failed_at": null,
   "remote_finalizing_at": null,
   "remote_id": "batch_6b187350fb008190ac52eb64d2455aa6",
-  "remote_in_progress_at": null,
-  "remote_observed_at": "2026-12-08T21:14:57+00:00",
+  "remote_in_progress_at": 1796764498,
+  "remote_observed_at": "2026-12-08T21:17:08+00:00",
   "remote_request_counts": {
     "completed": 0,
     "failed": 0,
-    "total": 0
+    "total": 1
   },
-  "remote_status": "validating",
+  "remote_status": "in_progress",
   "reserved_usd": 0.0057,
   "stage": "correct",
   "status": "submitted",
