@@ -57,6 +57,7 @@ class FakeGitHub:
                 {'id':501, 'status':'in_progress', 'created_at':NOW.isoformat()}]
             self.jobs[501][0]['name'] = 'discover'
         self.post_error = None
+        self.run_overrides = {}
 
     def __call__(self, method, url, token, data=None):
         self.calls.append((method, url, copy.deepcopy(data)))
@@ -85,6 +86,14 @@ class FakeGitHub:
         if path.startswith('/actions/runs/') and path.endswith('/jobs'):
             identity = int(path.split('/')[3])
             return {'jobs':copy.deepcopy(self.jobs.get(identity, [])), 'total_count':len(self.jobs.get(identity, []))}
+        if path.startswith('/actions/runs/'):
+            identity = int(path.split('/')[3])
+            if identity in self.run_overrides:
+                return copy.deepcopy(self.run_overrides[identity])
+            for runs in self.histories.values():
+                for run in runs:
+                    if run['id'] == identity:
+                        return copy.deepcopy(run)
         if path.startswith('/actions/workflows/'):
             workflow = path.split('/')[3]
             if path.endswith('/runs'):
@@ -569,6 +578,274 @@ class DiscoveryContinuationDispatchTests(SchedulerFixture):
             with self.subTest(event=event), self.assertRaises(ContractError):
                 self.run_continuation(GITHUB_EVENT_NAME=event)
             self.assertFalse(self.github.calls)
+
+
+class SupersededDiscoveryTests(SchedulerFixture):
+    """A jobless bot dispatch cannot outlive proof that its discovery was done."""
+    STALE_ID = 47900604642
+    NEWER_ID = 48011532678
+
+    def setUp(self):
+        super().setUp()
+        queue(self.state)
+        self.state.write('state/last-collection.json', {
+            'operation':'collect', 'completed_at':NOW.isoformat(),
+            'collection':{'stop_reason':'wait_budget_exhausted'}})
+        self.configure()
+
+    def discovery_run(self, identity, age, status='queued'):
+        created = (NOW - age).isoformat()
+        return {'id':identity, 'head_branch':'main', 'path':'.github/workflows/' + DISCOVERY,
+                'repository':{'full_name':REPOSITORY}, 'head_repository':{'full_name':REPOSITORY},
+                'event':'workflow_dispatch', 'status':status,
+                'conclusion':'success' if status == 'completed' else None, 'run_attempt':1,
+                'actor':{'id':41898282, 'login':'github-actions[bot]', 'type':'Bot'},
+                'triggering_actor':{'id':41898282, 'login':'github-actions[bot]', 'type':'Bot'},
+                'created_at':created, 'updated_at':created,
+                'html_url':f'https://github.com/{REPOSITORY}/actions/runs/{identity}'}
+
+    def configure(self, workflow=WORKER):
+        self.github = FakeGitHub(workflow)
+        self.stale = self.discovery_run(self.STALE_ID, timedelta(hours=18))
+        self.newer = self.discovery_run(self.NEWER_ID, timedelta(minutes=30), 'completed')
+        self.newer['event'] = 'schedule'
+        if workflow == DISCOVERY:
+            self.newer = self.discovery_run(501, timedelta(minutes=30), 'in_progress')
+            self.github.current = self.newer
+        self.github.histories[DISCOVERY] = [self.newer, self.stale]
+        self.github.jobs[self.STALE_ID] = []
+        self.writer = {'id':147290372756, 'run_id':self.newer['id'], 'name':'discover',
+                       'status':'completed', 'conclusion':'success',
+                       'completed_at':(NOW-timedelta(minutes=20)).isoformat()}
+        self.github.jobs[self.newer['id']] = [self.writer]
+        self.environment = {**ENVIRONMENT,
+            'GITHUB_WORKFLOW_REF':REPOSITORY + '/.github/workflows/' + workflow + '@refs/heads/main'}
+
+    def run_continuation(self, transport=None):
+        return continue_collection(self.config, self.environment, transport or self.github, now=NOW)
+
+    def assert_pending(self, transport=None):
+        result = self.run_continuation(transport)
+        self.assertFalse(result['dispatched'])
+        self.assertEqual(result['reason'], 'discovery_already_pending')
+        self.assertEqual(result['blocking_run']['id'], self.STALE_ID)
+        self.assertFalse(self.github.posts)
+        return result
+
+    def test_incident_jobless_dispatch_and_later_successful_discovery_resume_collection(self):
+        # Dec 7's jobless automatic discovery was still queued after Dec 8's
+        # scheduled discovery had actually completed its writer successfully.
+        before = self.snapshot()
+        original_run = copy.deepcopy(self.stale)
+        result = self.run_continuation()
+        self.assertTrue(result['dispatched'])
+        self.assertEqual(result['workflow'], WORKER)
+        self.assertEqual(result['ignored_superseded_discoveries'], [{
+            'run_id':self.STALE_ID, 'workflow':DISCOVERY,
+            'created_at':self.stale['created_at'], 'updated_at':self.stale['updated_at'],
+            'superseding_run_id':self.NEWER_ID, 'writer_job_id':self.writer['id'],
+            'writer_completed_at':self.writer['completed_at']}])
+        self.assertEqual(self.github.posts, [(
+            'https://api.github.com/repos/fixture/repo/actions/workflows/ai-worker.yml/dispatches',
+            {'ref':'main', 'inputs':{'operation':'collect'}})])
+        self.assertEqual(self.stale, original_run)
+        self.assertEqual(self.snapshot(), before)
+        self.assertEqual((self.provider.upload_calls, self.provider.create_calls), (0, 0))
+
+    def test_current_successful_discovery_writer_can_supersede_the_jobless_dispatch(self):
+        self.configure(DISCOVERY)
+        result = self.run_continuation()
+        self.assertTrue(result['dispatched'])
+        self.assertEqual(result['workflow'], WORKER)
+        self.assertEqual(result['ignored_superseded_discoveries'][0]['superseding_run_id'], 501)
+        self.assertEqual(len(self.github.posts), 1)
+
+    def test_recovery_keeps_the_existing_hourly_discovery_target_selection(self):
+        self.newer['created_at'] = (NOW-timedelta(hours=2)).isoformat()
+        self.writer['completed_at'] = (NOW-timedelta(hours=1, minutes=50)).isoformat()
+        result = self.run_continuation()
+        self.assertTrue(result['dispatched'])
+        self.assertEqual(result['workflow'], DISCOVERY)
+        self.assertEqual(result['ignored_superseded_discoveries'][0]['run_id'], self.STALE_ID)
+        self.assertEqual(self.github.posts, [(
+            'https://api.github.com/repos/fixture/repo/actions/workflows/ai-discover.yml/dispatches',
+            {'ref':'main'})])
+
+    def test_age_alone_never_supersedes_a_pending_discovery(self):
+        self.github.histories[DISCOVERY] = [self.stale]
+        self.assert_pending()
+
+    def test_both_created_and_updated_must_be_at_least_one_hour_old(self):
+        for field in ('created_at', 'updated_at'):
+            for age in (timedelta(minutes=59, seconds=59), timedelta(seconds=-1)):
+                with self.subTest(field=field, age=age):
+                    self.configure()
+                    self.stale[field] = (NOW-age).isoformat()
+                    self.assert_pending()
+        self.configure()
+        self.stale['created_at'] = self.stale['updated_at'] = (NOW-timedelta(hours=1)).isoformat()
+        self.assertTrue(self.run_continuation()['dispatched'])
+
+    def test_human_retries_other_events_untrusted_sources_and_unknown_metadata_stay_pending(self):
+        changes = [
+            {'actor':{'id':7, 'login':'human', 'type':'User'}},
+            {'triggering_actor':{'id':7, 'login':'human', 'type':'User'}},
+            {'actor':{'login':'github-actions[bot]'}}, {'triggering_actor':None},
+            {'run_attempt':2}, {'run_attempt':None}, {'run_attempt':True},
+            {'event':'schedule'}, {'event':'repository_dispatch'}, {'head_branch':'feature'},
+            {'repository':{'full_name':'another/repo'}}, {'head_repository':{'full_name':'another/repo'}},
+            {'path':'.github/workflows/' + WORKER}, {'conclusion':'cancelled'},
+            {'created_at':'unknown'}, {'updated_at':NOW.replace(tzinfo=None).isoformat()},
+        ]
+        for change in changes:
+            with self.subTest(change=change):
+                self.configure()
+                self.stale.update(change)
+                self.assert_pending()
+
+    def test_waiting_requested_pending_and_active_runs_are_never_ignored(self):
+        for status in ('waiting', 'requested', 'pending', 'in_progress', 'unknown'):
+            with self.subTest(status=status):
+                self.configure()
+                self.stale['status'] = status
+                self.assert_pending()
+
+    def test_a_collector_queue_is_never_superseded_by_discovery(self):
+        self.github.histories[WORKER].append(self.stale)
+        self.github.histories[DISCOVERY].remove(self.stale)
+        self.stale['path'] = '.github/workflows/' + WORKER
+        result = self.run_continuation()
+        self.assertEqual(result['reason'], 'collector_already_pending')
+        self.assertEqual(result['blocking_run']['id'], self.STALE_ID)
+        self.assertFalse(self.github.posts)
+
+    def test_newer_run_must_be_trusted_and_successful_not_merely_later(self):
+        changes = [
+            {'conclusion':'failure'}, {'conclusion':'cancelled'}, {'conclusion':'skipped'},
+            {'created_at':self.stale['created_at']}, {'created_at':'unknown'},
+            {'head_branch':'feature'}, {'path':'.github/workflows/' + WORKER},
+            {'repository':{'full_name':'another/repo'}}, {'head_repository':{'full_name':'another/repo'}},
+            {'event':'pull_request'},
+        ]
+        for change in changes:
+            with self.subTest(change=change):
+                self.configure()
+                self.newer.update(change)
+                self.assert_pending()
+
+    def test_overall_success_without_a_proven_successful_writer_cannot_supersede(self):
+        changes = [
+            {'conclusion':'failure'}, {'conclusion':'skipped'}, {'conclusion':'cancelled'},
+            {'status':'in_progress'}, {'name':'continue'}, {'id':None}, {'run_id':self.STALE_ID},
+            {'completed_at':'unknown'}, {'completed_at':(NOW-timedelta(hours=20)).isoformat()},
+        ]
+        for change in changes:
+            with self.subTest(change=change):
+                self.configure()
+                self.writer.update(change)
+                self.assert_pending()
+        for jobs in ([], [self.writer, self.writer]):
+            with self.subTest(jobs=jobs):
+                self.configure()
+                self.github.jobs[self.NEWER_ID] = jobs
+                self.assert_pending()
+
+    def test_empty_jobs_requires_an_explicit_consistent_zero_total_count(self):
+        for jobs in ({'jobs':[]}, {'jobs':[], 'total_count':1}, {'jobs':[], 'total_count':False},
+                     {'jobs':None, 'total_count':0}, {'jobs':[{'name':'discover'}], 'total_count':0}):
+            with self.subTest(jobs=jobs):
+                self.configure()
+
+                def transport(method, url, token, data=None):
+                    response = self.github(method, url, token, data)
+                    return jobs if f'/runs/{self.STALE_ID}/jobs?' in url else response
+
+                self.assert_pending(transport)
+
+    def test_even_a_completed_or_skipped_old_job_prevents_the_jobless_exception(self):
+        for status, conclusion in (('queued', None), ('in_progress', None),
+                                   ('completed', 'success'), ('completed', 'skipped')):
+            with self.subTest(status=status, conclusion=conclusion):
+                self.configure()
+                self.github.jobs[self.STALE_ID] = [
+                    {'name':'discover', 'status':status, 'conclusion':conclusion}]
+                self.assert_pending()
+
+    def test_final_run_recheck_detects_starts_retries_cancellation_and_changed_metadata(self):
+        for change in ({'status':'in_progress'}, {'status':'completed', 'conclusion':'cancelled'},
+                       {'run_attempt':2}, {'triggering_actor':{'login':'human'}},
+                       {'updated_at':NOW.isoformat()}, {'head_branch':'feature'}, {'id':123}):
+            with self.subTest(change=change):
+                self.configure()
+                self.github.run_overrides[self.STALE_ID] = {**self.stale, **change}
+                result = self.run_continuation()
+                self.assertFalse(result['dispatched'])
+                self.assertEqual(result['reason'], 'discovery_already_pending')
+                self.assertFalse(self.github.posts)
+
+    def test_final_jobs_recheck_detects_a_start_even_when_run_status_is_still_queued(self):
+        reads = 0
+
+        def transport(method, url, token, data=None):
+            nonlocal reads
+            response = self.github(method, url, token, data)
+            if f'/runs/{self.STALE_ID}/jobs?' in url:
+                reads += 1
+                if reads == 2:
+                    return {'total_count':1, 'jobs':[{'name':'discover', 'status':'queued'}]}
+            return response
+
+        self.assert_pending(transport)
+        self.assertEqual(reads, 2)
+
+    def test_final_superseding_run_and_writer_evidence_must_still_match(self):
+        for change in ({'conclusion':'cancelled'}, {'head_branch':'feature'}, {'id':123}):
+            with self.subTest(change=change):
+                self.configure()
+                self.github.run_overrides[self.NEWER_ID] = {**self.newer, **change}
+                self.assert_pending()
+        for change in ({'id':123}, {'conclusion':'failure'}, {'status':'in_progress'},
+                       {'completed_at':(NOW-timedelta(minutes=19)).isoformat()}):
+            with self.subTest(change=change):
+                self.configure()
+                reads = 0
+
+                def transport(method, url, token, data=None):
+                    nonlocal reads
+                    response = self.github(method, url, token, data)
+                    if f'/runs/{self.NEWER_ID}/jobs?' in url:
+                        reads += 1
+                        if reads == 2:
+                            response['jobs'][0].update(change)
+                    return response
+
+                self.assert_pending(transport)
+                self.assertEqual(reads, 2)
+
+    def test_recovery_preserves_disable_controls_and_current_run_cancellation(self):
+        self.config.runtime['automatic_collection_continuation'] = False
+        self.assertEqual(self.run_continuation()['reason'], 'continuation_disabled')
+        self.assertFalse(self.github.calls)
+        self.config.runtime['automatic_collection_continuation'] = True
+        self.github.states[WORKER] = 'disabled_manually'
+        self.assertEqual(self.run_continuation()['reason'], 'collector_disabled')
+        self.assertFalse(self.github.posts)
+        self.configure(DISCOVERY)
+        self.github.states[DISCOVERY] = 'disabled_manually'
+        self.assertEqual(self.run_continuation()['reason'], 'discovery_disabled')
+        self.assertFalse(self.github.posts)
+        for workflow in (WORKER, DISCOVERY):
+            with self.subTest(workflow=workflow):
+                self.configure(workflow)
+                self.github.cancel_before_dispatch = True
+                self.assertFalse(self.run_continuation()['dispatched'])
+                self.assertFalse(self.github.posts)
+
+    def test_ambiguous_recovery_dispatch_is_visible_and_never_retried(self):
+        self.github.post_error = HTTPError('https://api.github.com', 500, 'lost response', {}, None)
+        with self.assertRaisesRegex(ContractError, 'rejected by GitHub'):
+            self.run_continuation()
+        self.assertEqual(len(self.github.posts), 1)
 
 
 class AutomaticWindowChainTests(SchedulerFixture):

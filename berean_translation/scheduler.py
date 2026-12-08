@@ -19,6 +19,8 @@ WORKER = 'ai-worker.yml'
 DISCOVERY = 'ai-discover.yml'
 WRITERS = (WORKER, DISCOVERY)
 WRITER_JOBS = {WORKER: 'worker', DISCOVERY: 'discover'}
+STALE_DISPATCH_AGE = timedelta(hours=1)
+ACTIONS_BOT = {'id': 41898282, 'login': 'github-actions[bot]', 'type': 'Bot'}
 
 
 def _submittable(config, campaign):
@@ -135,6 +137,62 @@ def _stamp(value):
         raise ContractError('GitHub returned an invalid workflow timestamp') from exc
 
 
+def _trusted_discovery(run, repository):
+    return (type(run.get('id')) is int and run['id'] > 0
+            and run.get('head_branch') == 'main'
+            and run.get('path') == f'.github/workflows/{DISCOVERY}'
+            and all(isinstance(run.get(key), dict)
+                    and run[key].get('full_name') == repository
+                    for key in ('repository', 'head_repository')))
+
+
+def _stale_bot_discovery(run, repository, at):
+    """Only an untouched, jobless automatic discovery may be superseded."""
+    if (not _trusted_discovery(run, repository) or run.get('status') != 'queued'
+            or run.get('conclusion') is not None or run.get('event') != 'workflow_dispatch'
+            or type(run.get('run_attempt')) is not int or run['run_attempt'] != 1
+            or any(not isinstance(run.get(role), dict)
+                   or any(run[role].get(key) != value for key, value in ACTIONS_BOT.items())
+                   for role in ('actor', 'triggering_actor'))):
+        return False
+    try:
+        return at - max(_stamp(run.get('created_at')), _stamp(run.get('updated_at'))) >= STALE_DISPATCH_AGE
+    except ContractError:
+        return False  # Unknown timestamps retain the ordinary pending-run guard.
+
+
+def _newer_discovery(run, stale, repository):
+    if (not _trusted_discovery(run, repository) or run['id'] == stale['id']
+            or run.get('event') not in ('schedule', 'workflow_dispatch')
+            or run.get('status') not in ('completed', 'in_progress')
+            or run.get('conclusion') != ('success' if run['status'] == 'completed' else None)):
+        return False
+    try:
+        return _stamp(run.get('created_at')) > _stamp(stale.get('created_at'))
+    except ContractError:
+        return False
+
+
+def _successful_discovery_writer(run, jobs):
+    """Overall green or skipped workflows do not prove that discovery ran."""
+    writers = [job for job in jobs.get('jobs', []) if job.get('name') == WRITER_JOBS[DISCOVERY]]
+    if (len(writers) != 1 or writers[0].get('status') != 'completed'
+            or writers[0].get('conclusion') != 'success'
+            or type(writers[0].get('id')) is not int or writers[0]['id'] <= 0
+            or writers[0].get('run_id') != run['id']):
+        return None
+    try:
+        if _stamp(writers[0].get('completed_at')) < _stamp(run.get('created_at')):
+            return None
+    except ContractError:
+        return None
+    return writers[0]
+
+
+def _jobless(jobs):
+    return type(jobs.get('total_count')) is int and jobs['total_count'] == 0 and jobs.get('jobs') == []
+
+
 def continue_collection(config, environment, transport=github_request, *, now=None):
     """Continue after a validated collector or discovery releases its writer lock.
 
@@ -194,6 +252,31 @@ def continue_collection(config, environment, transport=github_request, *, now=No
     if request('GET', '')['default_branch'] != 'main' or not current_run_ready():
         return {**result, 'reason': 'collector_not_successful_or_cancelled'}
     histories = {}
+    superseded = []
+
+    def pending(workflow, run):
+        return {**result, 'reason': ('discovery_already_pending' if workflow == DISCOVERY
+                                    else 'collector_already_pending'),
+                'blocking_run': {key: run.get(key) for key in
+                                 ('id', 'status', 'created_at', 'updated_at', 'html_url')}}
+
+    def superseding_discovery(run, runs):
+        if not _stale_bot_discovery(run, repository, current_time):
+            return None
+        if not _jobless(request('GET', f'/actions/runs/{run["id"]}/jobs?per_page=100')):
+            return None
+        for newer in runs:
+            if not _newer_discovery(newer, run, repository):
+                continue
+            jobs = request('GET', f'/actions/runs/{newer["id"]}/jobs?per_page=100')
+            writer = _successful_discovery_writer(newer, jobs)
+            if writer is not None:
+                return {'run_id': run['id'], 'workflow': DISCOVERY,
+                        'created_at': run['created_at'], 'updated_at': run['updated_at'],
+                        'superseding_run_id': newer['id'], 'writer_job_id': writer['id'],
+                        'writer_completed_at': writer['completed_at']}
+        return None
+
     for workflow in WRITERS:
         definition = request('GET', f'/actions/workflows/{workflow}')
         if definition['state'] != 'active':
@@ -207,16 +290,18 @@ def continue_collection(config, environment, transport=github_request, *, now=No
         for run in runs:
             if str(run['id']) == run_id or run['status'] == 'completed':
                 continue
-            pending_reason = ('discovery_already_pending' if workflow == DISCOVERY
-                              else 'collector_already_pending')
             if run['status'] in ('queued', 'pending', 'requested', 'waiting'):
-                return {**result, 'reason': pending_reason}
+                proof = superseding_discovery(run, runs) if workflow == DISCOVERY else None
+                if proof is not None:
+                    superseded.append(proof)
+                    continue
+                return pending(workflow, run)
             # Another run may only be finishing its handoff. It no longer owns
             # the writer lock, so inspect its writer job rather than run totals.
             jobs = request('GET', f'/actions/runs/{run["id"]}/jobs?per_page=100')['jobs']
             writers = [j for j in jobs if j['name'] == WRITER_JOBS[workflow]]
             if not writers or any(j['status'] != 'completed' for j in writers):
-                return {**result, 'reason': pending_reason}
+                return pending(workflow, run)
     target = WORKER
     if (current_workflow == WORKER and config.runtime.get('automatic_discovery')
             and DISCOVERY in histories):
@@ -229,8 +314,28 @@ def continue_collection(config, environment, transport=github_request, *, now=No
             'pending_automatic_admission', 'eligible_automatic_work')
             and engine.state.read('state/discovery-status.json', {}).get('status') == 'held'):
         return {**result, 'reason': 'source_discovery_requires_attention'}
+    # A stale dispatch may start, be retried by a person, or change while its
+    # superseding writer is inspected. Recheck the exact evidence before POST.
+    # The normal shared writer lock still serializes any later start race.
+    for proof in superseded:
+        stale = request('GET', f'/actions/runs/{proof["run_id"]}')
+        if (stale.get('id') != proof['run_id']
+                or not _stale_bot_discovery(stale, repository, current_time)
+                or any(stale.get(key) != proof[key] for key in ('created_at', 'updated_at'))
+                or not _jobless(request('GET', f'/actions/runs/{proof["run_id"]}/jobs?per_page=100'))):
+            return pending(DISCOVERY, stale)
+        newer = request('GET', f'/actions/runs/{proof["superseding_run_id"]}')
+        if (newer.get('id') != proof['superseding_run_id']
+                or not _newer_discovery(newer, stale, repository)):
+            return pending(DISCOVERY, stale)
+        writer = _successful_discovery_writer(newer,
+            request('GET', f'/actions/runs/{proof["superseding_run_id"]}/jobs?per_page=100'))
+        if (writer is None or writer['id'] != proof['writer_job_id']
+                or writer['completed_at'] != proof['writer_completed_at']):
+            return pending(DISCOVERY, stale)
     if not current_run_ready():
         return {**result, 'reason': 'collector_cancelled_before_dispatch'}
     payload = {'ref': 'main', 'inputs': {'operation': 'collect'}} if target == WORKER else {'ref': 'main'}
     request('POST', f'/actions/workflows/{target}/dispatches', payload)
-    return {'dispatched': True, 'workflow': target, 'ref': 'main', 'reason': reason}
+    return {'dispatched': True, 'workflow': target, 'ref': 'main', 'reason': reason,
+            **({'ignored_superseded_discoveries': superseded} if superseded else {})}
