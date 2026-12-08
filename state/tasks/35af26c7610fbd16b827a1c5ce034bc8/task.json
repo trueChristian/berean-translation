@@ -1,0 +1,135 @@
+{
+  "article_id": "423a2c6e-a716-4b25-a80c-3bfd399858d5",
+  "automatic_previous_task": "c091123597d1125abb23ddf1d5e39426",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-302c752b1be51c44fc13a9c18a7ae6705a3ae0bf8184cd62f13631b931070a6b",
+  "created_at": "2026-12-08T14:22:18+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "الاندفاع إلى الملكوت، لوقا 16:16",
+      "severity": "major",
+      "source_quote": "“The law and the prophets were until John: since that time the kingdom of God is preached, and every man presseth into it.”",
+      "suggested_fix": "استبدل «وكل واحد يغتصب نفسه إليه» بعبارة تفيد اقتحام الملكوت أو الاندفاع إليه، مثل: «ومن ذلك الوقت يُبشَّر بملكوت الله، وكل واحد يقتحم فيه»؛ فالنص لا يقول إن كل شخص «يغتصب نفسه».",
+      "translation_quote": "«الناموس والأنبياء إلى يوحنا. ومن ذلك الوقت يُبشَّر بملكوت الله، وكل واحد يغتصب نفسه إليه»."
+    },
+    {
+      "location": "الاندفاع إلى الملكوت، متى 21:32",
+      "severity": "major",
+      "source_quote": "“and ye, when ye had seen it, repented not afterward, that ye might believe him.”",
+      "suggested_fix": "استبدل «لم تندموا أخيرًا» بعبارة تفيد عدم التوبة، مثل: «لم تتوبوا بعد ذلك لتؤمنوا به»؛ فالمصدر يتحدث عن التوبة لا مجرد الندم.",
+      "translation_quote": "«وأنتم إذ رأيتم لم تندموا أخيرًا لتؤمنوا به»."
+    }
+  ],
+  "id": "35af26c7610fbd16b827a1c5ce034bc8",
+  "issue_id": "b549b07a-0dd3-55bb-9bc8-d417154f192a",
+  "language": "ara",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/11d7f935dfe538603aa15af390d41559a229c4a73a1f0edf27ff4be03b0ec732.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.278314,
+      "review2": 0.757913
+    },
+    "total_reserved_usd": 1.036227,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "0d634cca522387c6130e90c2c4464c48241f5522bc6f27c6940b1cd2d8a11573",
+  "translation_model_actual": "gpt-6-luna"
+}
