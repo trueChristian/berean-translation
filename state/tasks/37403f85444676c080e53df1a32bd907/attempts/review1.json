@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-08T18:32:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“after a time I was confirmed”\",\"suggested_fix\":\"Replace «επικυρώθηκε το βάπτισμά μου» with «έπειτα από κάποιο διάστημα επικυρώθηκα» or, more idiomatically, «έπειτα από κάποιο διάστημα έλαβα το χρίσμα»; the source refers to confirmation, not confirmation of baptism.\",\"translation_quote\":\"«έπειτα από κάποιο διάστημα επικυρώθηκε το βάπτισμά μου»\"},{\"location\":\"HTML, opening paragraph\",\"severity\":\"major\",\"source_quote\":\"“The Sabbath was the dullest day of the whole week”\",\"suggested_fix\":\"Replace «Το Σάββατο» with «Η Κυριακή» to preserve the day meant in context: the day before Monday.\",\"translation_quote\":\"«Το Σάββατο ήταν η πιο ανιαρή μέρα ολόκληρης της εβδομάδας»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1040,
+    "content_evidence_truncated": false,
+    "content_sha256": "a66bc327dfd573fd15d4e17f13d61b9d1ccc3ad0ca5fb243559bbe61a5bb7be2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1096,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 854,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11645,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10542,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12741
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

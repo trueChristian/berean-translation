@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "major",
+      "source_quote": "“after a time I was confirmed”",
+      "suggested_fix": "Replace «επικυρώθηκε το βάπτισμά μου» with «έπειτα από κάποιο διάστημα επικυρώθηκα» or, more idiomatically, «έπειτα από κάποιο διάστημα έλαβα το χρίσμα»; the source refers to confirmation, not confirmation of baptism.",
+      "translation_quote": "«έπειτα από κάποιο διάστημα επικυρώθηκε το βάπτισμά μου»"
+    },
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "major",
+      "source_quote": "“The Sabbath was the dullest day of the whole week”",
+      "suggested_fix": "Replace «Το Σάββατο» with «Η Κυριακή» to preserve the day meant in context: the day before Monday.",
+      "translation_quote": "«Το Σάββατο ήταν η πιο ανιαρή μέρα ολόκληρης της εβδομάδας»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
