@@ -1,0 +1,163 @@
+{
+  "article_id": "6e5f1b2d-ac02-4271-bde1-5a8e375801a8",
+  "automatic_previous_task": "63d708838eaecbe48ac938efd0bd568d",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-ccd28bb34a99948410ddc4f41a98120c85fc1e7f1a5216e4cd0368d8fba08693",
+  "created_at": "2026-12-08T08:45:50+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "正文，第1段",
+      "severity": "major",
+      "source_quote": "Everyone was now ordered to worship Jesus as their God or face prosecution by the emperor.",
+      "suggested_fix": "如今，人人都被命令要敬拜耶稣为他们的神，否则就要面对皇帝的惩罚。",
+      "translation_quote": "如今，人人都被命令要敬拜耶稣为他们的神，否则就要面对皇帝的起诉。"
+    },
+    {
+      "location": "正文，第2段",
+      "severity": "major",
+      "source_quote": "anyone who disagreed with her was forced to recant of their deceptive and erroneous opinions",
+      "suggested_fix": "任何不同意她的人，都被迫撤回其欺骗性、错误的观点",
+      "translation_quote": "任何不同意她的人，都被迫放弃其欺骗性、错误的观点"
+    },
+    {
+      "location": "正文，第5段",
+      "severity": "major",
+      "source_quote": "Zwingli began preaching through the New Testament chapter by chapter, book by book.",
+      "suggested_fix": "慈运理开始逐章、逐卷宣讲新约。",
+      "translation_quote": "慈运理开始按章、按卷讲解新约。"
+    },
+    {
+      "location": "正文，第7段",
+      "severity": "major",
+      "source_quote": "the unregenerate soul who is compelled to be a part of the church against his will is as damned as the heathen",
+      "suggested_fix": "一个未重生的人若被迫违背自己的意愿成为教会的一员，其结局与异教徒一样是沉沦的。",
+      "translation_quote": "一个未重生的人若被迫违背自己的意愿成为教会的一员，其结局与异教徒一样是受咒诅的。"
+    },
+    {
+      "location": "正文，第15段",
+      "severity": "major",
+      "source_quote": "The trial was so unjust that even the court chronicler was horrified at the proceedings.",
+      "suggested_fix": "这场审判极其不公，连法庭编年记录者都对审理过程感到震惊。",
+      "translation_quote": "这场审判极其不公，连法庭书记都对审理过程感到震惊。"
+    },
+    {
+      "location": "正文，第15段",
+      "severity": "major",
+      "source_quote": "on the march to the execution site he should have a piece of his tongue cut out and five times have pieces of his flesh torn out with glowing hot tongs.",
+      "suggested_fix": "押往刑场途中，他们要割掉他的一块舌头，还要用烧红的火钳五次撕下他身上的肉块。",
+      "translation_quote": "押往刑场途中，他们要割掉他的一块舌头，还要用烧红的火钳五次撕下他身上的肉块。"
+    }
+  ],
+  "id": "000334be80484ba250abdef6283a92d4",
+  "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
+  "language": "cmn",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/ba42e22e6c3940512fc59f394ff028d3f2c5f046cf614d8e229388a3566ee018.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.209098,
+      "review2": 0.369968
+    },
+    "total_reserved_usd": 0.579066,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "bb77b4e255b89e88c6f8eeb8d57d8acc01afaa73c9c0061f39422af4c65de7f5",
+  "translation_model_actual": "gpt-6-luna"
+}
