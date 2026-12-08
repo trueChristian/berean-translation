@@ -5,10 +5,31 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4606c5e4b89a42cbbc236fd8755da776",
   "campaign": "auto-43558cebb610c436820970ad788b99241a9c5b4c1e3ecf1ebf71ea921ba414e3",
   "created_at": "2026-12-07T08:26:17+00:00",
-  "events": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "translate",
+      "usage": {
+        "completion_tokens": 18444,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11510,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11507,
+          "cached_tokens": 0
+        },
+        "total_tokens": 29954
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
   "findings": [],
   "id": "a885dc4eb37aba3183cbef5a3cf9fcf2",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
@@ -102,7 +123,7 @@
   "review_attempts": 0,
   "review_model": "gpt-6.1-sol",
   "source_snapshot": "state/sources/904c048edebdec29b9034e7b596cb1da7f5ff554fbdc821ebcb7f31eee708b7e.json",
-  "stage": "translate",
+  "stage": "review1",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -116,8 +137,8 @@
     "total_reserved_usd": 2.98217,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a3b0a00deb134fb89d39ee5e44a6022c9c017d6650aa8d079ae1240a2237c1a6",
-  "translation_model_actual": null
+  "translation_model_actual": "gpt-6.1-sol"
 }
