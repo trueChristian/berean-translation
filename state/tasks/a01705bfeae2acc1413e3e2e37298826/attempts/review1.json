@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"major\",\"source_quote\":\"“early Anabaptist martyr, Michael Sattler”\",\"suggested_fix\":\"الإيمان والأعمال كما رآهما الشهيد المبكر من أتباع حركة تجديد المعمودية، مايكل ساتلر، عام 1527\",\"translation_quote\":\"“الشهيد المينونايت المبكر مايكل ساتلر”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "67bb10ccd3355d77534eb51b069a525f00dd9c1a8c1cafa69beff3f4e161f5f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4212
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

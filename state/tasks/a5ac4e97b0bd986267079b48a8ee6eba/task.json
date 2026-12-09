@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8514
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 340,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8868,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7765,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9208
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "तीसरे अनुच्छेद, बिशप/प्राचीन के उल्लेख में",
+      "severity": "major",
+      "source_quote": "“Of the bishop, that is, elder or pastor”",
+      "suggested_fix": "“अध्यक्ष” को “बिशप” या “ओवरसियर” से बदलें, उदाहरणार्थ: “बिशप अर्थात् प्राचीन या पादरी के विषय में लिखा है…”",
+      "translation_quote": "“अध्यक्ष अर्थात् प्राचीन या पादरी के विषय में लिखा है”"
+    },
+    {
+      "location": "शीर्षक “अपने बच्चों को शिक्षा दें” के बाद पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“We have space to mention but four of the principal duties devolving on parents.”",
+      "suggested_fix": "“माता-पिता पर आने वाले प्रमुख कर्तव्यों में से केवल चार का उल्लेख करने की ही हमारे पास जगह है।”",
+      "translation_quote": "“माता-पिता के चार प्रमुख कर्तव्यों में से केवल चार का उल्लेख करने का ही हमारे पास अवसर है।”"
+    },
+    {
+      "location": "अनुशासन वाले खंड का पहला अनुच्छेद, इब्राहीम के उद्धरण के बाद",
+      "severity": "major",
+      "source_quote": "“No family can be properly brought up without household laws”",
+      "suggested_fix": "“घर के नियमों के बिना किसी परिवार का उचित ढंग से पालन-पोषण नहीं हो सकता”",
+      "translation_quote": "“घर के नियमों के बिना किसी परिवार का उचित पालन-पोषण नहीं हो सकता”"
+    }
+  ],
   "id": "a5ac4e97b0bd986267079b48a8ee6eba",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "hin",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/53502f2e08988598b6a5a30299020f2d88c7a4246cf92baded5c766207c9f105.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

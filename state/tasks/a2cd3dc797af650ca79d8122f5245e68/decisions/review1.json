@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah quotation, paragraph beginning “Over 700 years prior…”",
+      "severity": "major",
+      "source_quote": "“For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire.”",
+      "suggested_fix": "Translate the printed wording faithfully, for example: « Car toute bataille du guerrier se fait dans le tumulte, et les vêtements roulés dans le sang ; mais cela sera livré aux flammes, au feu dévorant. » Keep the existing reference Ésaïe 9:5-7.",
+      "translation_quote": "« Car toute chaussure qu’on porte dans la mêlée, et tout vêtement roulé dans le sang, seront livrés aux flammes, pour être dévorés par le feu. »"
+    },
+    {
+      "location": "James 4:4-6 quotation, final paragraph",
+      "severity": "major",
+      "source_quote": "“The spirit that dwelleth in us lusteth to envy?”",
+      "suggested_fix": "Replace this sentence with a translation that preserves the printed meaning, such as « L’esprit qui habite en nous désire avec envie ? »",
+      "translation_quote": "« C’est avec jalousie que Dieu chérit l’esprit qu’il a fait habiter en nous. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

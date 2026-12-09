@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «I 1. Mosebok 2:20»",
+      "severity": "minor",
+      "source_quote": "“Eve needs to go to sleep in the same way as Adam does.”",
+      "suggested_fix": "«Eva trenger å gå inn i denne forberedelsessøvnen på samme måte som Adam.»",
+      "translation_quote": "«Eva trenger å gå til sengs på samme måte som Adam.»"
+    },
+    {
+      "location": "HTML, «Unge kvinner», punkt 3",
+      "severity": "minor",
+      "source_quote": "“Are you willing to take on his identity, goals, and visions?”",
+      "suggested_fix": "«Er dere villige til å gjøre hans identitet, mål og visjoner til deres egne?»",
+      "translation_quote": "«Er dere villige til å ta på dere hans identitet, mål og visjoner?»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

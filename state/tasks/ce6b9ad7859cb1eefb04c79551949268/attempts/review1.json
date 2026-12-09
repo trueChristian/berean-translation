@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"major\",\"source_quote\":\"(Fresh from the Welch Revival of 1904)\",\"suggested_fix\":\"(Весть непосредственно из Уэльского пробуждения 1904 года)\",\"translation_quote\":\"(Весть из самого центра Уэльского пробуждения 1904 года)\"},{\"location\":\"HTML, paragraph beginning «Такова моя работа…»\",\"severity\":\"major\",\"source_quote\":\"I know that the work which has been done through me is not due to any human ability that I possess.\",\"suggested_fix\":\"Я знаю, что работа, совершённая через меня, не является следствием каких-либо человеческих способностей, которыми я обладаю.\",\"translation_quote\":\"Я знаю, что совершённая через меня работа не обязана никаким человеческим способностям, которыми я обладаю.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fc9dccd85fd2588ef289bef77379525bbbaf3ba2e74d7b462eb8498b32a4e7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4265
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

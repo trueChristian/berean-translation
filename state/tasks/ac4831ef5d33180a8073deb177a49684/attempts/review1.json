@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bait pertama, baris kedua\",\"severity\":\"major\",\"source_quote\":\"Home-keeping hearts are happiest;\",\"suggested_fix\":\"Hati yang betah di rumah adalah yang paling bahagia;\",\"translation_quote\":\"Hati yang berumah tangga paling bahagia;\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 310,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c2647d4ffe0a8c690202ba5b478eb687c55598cc66e5e3cb9dfd824b5191243",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 369,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2427
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

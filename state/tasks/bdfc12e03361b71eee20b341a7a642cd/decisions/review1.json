@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Pray, I beseech you”",
+      "severity": "major",
+      "source_quote": "A man may get to heaven without these, but he cannot get there without conversion. Verily if you die without having been born again…",
+      "suggested_fix": "یہ دولت، صحت، عزت یا علم کے بغیر بھی انسان آسمان میں جا سکتا ہے، لیکن توبہ اور ایمان سے آنے والی تبدیلی کے بغیر وہاں نہیں جا سکتا۔ سچ تو یہ ہے کہ اگر تم نئے سرے سے پیدا ہوئے بغیر مر گئے…",
+      "translation_quote": "انسان ان کے بغیر آسمان میں جا سکتا ہے، لیکن نئی پیدائش کے بغیر وہاں نہیں جا سکتا۔ سچ تو یہ ہے کہ اگر تم نئے سرے سے پیدا ہوئے بغیر مر گئے…"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

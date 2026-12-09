@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a025cf49-b00f-44e7-b777-b23b557a99d4",
+    "response_id": "chatcmpl-EtJUFWL4Vllmd8DohUtcYTTUgkoh1",
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5848
+    }
+  },
+  "received_at": "2026-12-09T21:51:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “De apostel geeft de remedie”, sentence listing Christ’s roles",
+        "severity": "major",
+        "source_quote": "He is the Author and Finisher of our faith.",
+        "suggested_fix": "Hij is de Grondlegger en Voleinder van ons geloof.",
+        "translation_quote": "Hij is de Voleinder en Voleinder van ons geloof."
+      },
+      {
+        "location": "Paragraph beginning “De apostel geeft de remedie”, sentence describing Christ as the Reward",
+        "severity": "minor",
+        "source_quote": "The Reward to Whom we look for all things that were done through Him and unto Him.",
+        "suggested_fix": "De Beloning op wie wij zien voor alles wat door Hem en tot Hem is gedaan.",
+        "translation_quote": "De Beloning van wie wij alles verwachten wat door Hem en voor Hem is gedaan."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

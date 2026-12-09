@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第4段，引用以弗所书4:11-12",
+      "severity": "major",
+      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
+      "suggested_fix": "将引文后半句改为忠实表达原文，例如：“……为要从事事奉的工作”。",
+      "translation_quote": "“祂所赐的，有使徒，有先知，有传福音的，有牧师和教师……为要成全圣徒，各尽其职”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Third paragraph, description of the books’ intended audience",
+      "severity": "major",
+      "source_quote": "“the house church and radical Christian movement”",
+      "suggested_fix": "“গৃহ-গির্জা ও আমূল খ্রিস্টীয় আন্দোলনকে”",
+      "translation_quote": "“গৃহ-গির্জা ও উগ্র খ্রিস্টীয় আন্দোলনকে”"
+    },
+    {
+      "location": "Fourth paragraph, description of Charity Christian Fellowship",
+      "severity": "major",
+      "source_quote": "“maintain a strong biblical orthodoxy”",
+      "suggested_fix": "“দৃঢ় বাইবেলীয় মতবাদ বজায় রাখার”",
+      "translation_quote": "“দৃঢ় বাইবেলীয় গোঁড়ামি বজায় রাখার”"
+    },
+    {
+      "location": "Fifth paragraph, list of material the magazine reprints",
+      "severity": "major",
+      "source_quote": "“early Christian trials and martyrs”",
+      "suggested_fix": "“প্রাথমিক যুগের খ্রিস্টানদের নির্যাতন ও শহিদদের কাহিনি”",
+      "translation_quote": "“প্রাথমিক যুগের খ্রিস্টানদের বিচার ও শহিদদের বিবরণ”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 9792
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1096,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 783,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10145,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9042,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11241
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “God is a wonderful God”",
+      "severity": "major",
+      "source_quote": "“Lucifer the archangel was a beautiful music maker, singer perhaps.”",
+      "suggested_fix": "״המלאך הראשי לוציפר היה יוצר מוזיקה יפה, אולי גם זמר.״",
+      "translation_quote": "״המלאך הראשי לוציפר היה מוזיקאי יפהפה, אולי גם זמר.״"
+    },
+    {
+      "location": "Heading “What Does The Bible Say About The Use Of Song?”",
+      "severity": "minor",
+      "source_quote": "“What Does The Bible Say”",
+      "suggested_fix": "מה אומר התנ״ך על שירה?",
+      "translation_quote": "מה אומרת<br>התנ״ך על שירה?"
+    },
+    {
+      "location": "Second item in the opening list",
+      "severity": "minor",
+      "source_quote": "“as he worked he heard a lovely harmony coming from the window over his head”",
+      "suggested_fix": "״בזמן שעבד שמע הרמוניה נעימה שבקעה מהחלון שמעל ראשו.״",
+      "translation_quote": "״תוך כדי עבודתו, שמע הרמוניה נעימה שבקעה מהחלון שמעל ראשו. בתוך הבית, ליד החלון, שרו שתי ילדות צעירות בזמן שהדיחו כלים של ארוחת הבוקר.״"
+    }
+  ],
   "id": "d65dd522aa482da4fb5310db67d80e93",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2ad049b6c81cd8aea8799a019e45535ca61a15153bb209bac9b93748bd0f0761.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.090855,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "cca3ef2199c89897618ac8ec50c5662eb64ef109ae4fd83c893764c56dc695a3",
   "translation_model_actual": "gpt-6-luna"

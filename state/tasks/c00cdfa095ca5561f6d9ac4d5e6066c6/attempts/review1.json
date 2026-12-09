@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, quotation from James 4:4-6\",\"severity\":\"minor\",\"source_quote\":\"“The spirit that dwelleth in us lusteth to envy?”\",\"suggested_fix\":\"“Die gees wat in ons woon, begeer met afguns”\",\"translation_quote\":\"“Die gees wat Hy in ons laat woon, begeer met afguns”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 361,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe67da40a0ecad6138ee3cdb8985f7399c2f40ab672067f4a273fe0f31916476",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 945,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13381
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

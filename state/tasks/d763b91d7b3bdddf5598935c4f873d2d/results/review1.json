@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe763361-fa85-4b6c-995c-5e90852699f3",
+    "response_id": "chatcmpl-EtJXYZtIyT05db55egrJHtQb8Cr3k",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7279
+    }
+  },
+  "received_at": "2026-12-09T21:51:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第8段，35岁生日",
+        "severity": "minor",
+        "source_quote": "On his 35<sup>th</sup> birthday",
+        "suggested_fix": "在他35岁生日那天",
+        "translation_quote": "在他35<sup>岁</sup>生日那天"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

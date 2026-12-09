@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza 5, final line",
+      "severity": "minor",
+      "source_quote": "It’s barrenness yields only tares.",
+      "suggested_fix": "اس کی ویرانی میں صرف خودرو جڑی بوٹیاں اگتی ہیں۔",
+      "translation_quote": "اس کی ویرانی میں صرف خودرو گھاس اگتی ہے۔"
+    },
+    {
+      "location": "Poem stanza 9, final line",
+      "severity": "minor",
+      "source_quote": "An offering free is needed yet.",
+      "suggested_fix": "اب بھی ایک رضاکارانہ نذر درکار ہے۔",
+      "translation_quote": "اب بھی ایک بے دریغ نذر درکار ہے۔"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

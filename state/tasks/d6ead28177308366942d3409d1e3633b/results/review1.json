@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "df31c71a-b2ef-47be-925d-ae642bfb4365",
+    "response_id": "chatcmpl-EtJTST1L5NANTbnivPbx6D4mgqOHL",
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7871
+    }
+  },
+  "received_at": "2026-12-09T21:51:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הספר, הפסקה על ישועת בני הקהילה",
+        "severity": "major",
+        "source_quote": "“Your bread is not more important than their eternal salvation, is it?”",
+        "suggested_fix": "„הלחם שלך אינו חשוב יותר מישועתם הנצחית, נכון?”",
+        "translation_quote": "„הלחם שלך חשוב יותר מישועתם הנצחית, נכון?”"
+      },
+      {
+        "location": "הפסקה הפותחת „מן הציטוטים שהובאו לעיל”",
+        "severity": "major",
+        "source_quote": "“He saw his pastoring as a vital means of grace for his flock.”",
+        "suggested_fix": "„הוא ראה ברעייתו את עדרו אמצעי חיוני של חסד עבורו.”",
+        "translation_quote": "„הוא ראה ברעייתו אמצעי חיוני של חסד לעדרו.”"
+      },
+      {
+        "location": "הפסקה הפותחת „בקסטר מציין בעיה”",
+        "severity": "minor",
+        "source_quote": "“Sadly lacking even in his age, Baxter mentions the problems caused by a lack of discipline.”",
+        "suggested_fix": "„בקסטר מציין את הבעיות הנגרמות מהיעדר משמעת — בעיה שהייתה מצערת ונפוצה כבר בימיו.”",
+        "translation_quote": "„בקסטר מציין בעיה שהייתה מצערת וחסרה גם בימיו: הבעיות הנגרמות מהיעדר משמעת.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

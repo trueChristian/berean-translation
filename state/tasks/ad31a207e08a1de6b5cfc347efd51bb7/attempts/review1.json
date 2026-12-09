@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第三段，舍费尔文章的介绍\",\"severity\":\"major\",\"source_quote\":\"“the balance between patience and separation in a local fellowship”\",\"suggested_fix\":\"将“地方团契中耐心与分别为圣之间如何保持平衡”改为“地方团契中耐心与分别（与世俗分别）之间如何保持平衡”。\",\"translation_quote\":\"“地方团契中耐心与分别为圣之间如何保持平衡”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 492,
+    "content_evidence_truncated": false,
+    "content_sha256": "109e6f8ca6b4734e3f6e52fe1f76471663296585cdf56489d4ba022f0682a032",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4147
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

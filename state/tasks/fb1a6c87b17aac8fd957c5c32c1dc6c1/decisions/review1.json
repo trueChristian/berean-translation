@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, Ephesians 4:11–12 quotation",
+      "severity": "major",
+      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
+      "suggested_fix": "Remove the added phrase so the quotation reads: „Er hat einige als Apostel eingesetzt, andere als Propheten, andere als Evangelisten, andere als Hirten und Lehrer ... für das Werk des Dienstes“ (Epheser 4,11–12).",
+      "translation_quote": "„Er hat einige als Apostel eingesetzt, andere als Propheten, andere als Evangelisten, andere als Hirten und Lehrer ... zur Ausrüstung der Heiligen für das Werk des Dienstes“"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“He would have been more popular when they went back, because of the searching nature of His teaching.”",
+      "suggested_fix": "Preserve the source’s sequence without making the people’s departure a comparison: „Er wäre beliebter gewesen, als sie wieder fortgingen, weil seine Lehre so tiefgründig war.“",
+      "translation_quote": "„wäre er beliebter gewesen, als die Menschen wegen der herausfordernden Art seiner Lehre wieder fortgingen.“"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“Come out, keep out, keep clean out!”",
+      "suggested_fix": "Render the repeated call to separation, not personal cleanliness: „Kommt heraus, bleibt draußen, haltet euch ganz fern!“",
+      "translation_quote": "„Kommt heraus, bleibt draußen, haltet euch ganz rein!“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

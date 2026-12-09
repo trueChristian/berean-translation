@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Основной текст, абзац 3",
+      "severity": "major",
+      "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+      "suggested_fix": "«книги, стремящиеся вовлечь в свои сети движение домашних церквей и радикальное христианское движение»",
+      "translation_quote": "«книги стремятся вовлечь в свои ряды домашние церкви и радикальное христианское движение»"
+    },
+    {
+      "location": "Основной текст, абзац 4",
+      "severity": "major",
+      "source_quote": "“Charity Ministries of Lancaster County, Pennsylvania”",
+      "suggested_fix": "«служения „Чарити“ округа Ланкастер, штат Пенсильвания»",
+      "translation_quote": "«служения „Чарити“ в округе Ланкастер, штат Пенсильвания»"
+    },
+    {
+      "location": "Основной текст, абзац 5",
+      "severity": "major",
+      "source_quote": "“challenging Puritan writers and Methodist circuit riders”",
+      "suggested_fix": "«авторов-пуритан, побуждающих к размышлению, и методистских проповедников-разъездных»",
+      "translation_quote": "«вдохновляющие авторов-пуритан и методистских проповедников-разъездных»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

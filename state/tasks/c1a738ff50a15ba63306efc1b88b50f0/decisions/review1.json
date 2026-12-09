@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "This past election will go down in history",
+      "suggested_fix": "Η πρόσφατη εκλογή θα μείνει στην ιστορία",
+      "translation_quote": "Οι πρόσφατες εκλογές θα μείνουν στην ιστορία"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

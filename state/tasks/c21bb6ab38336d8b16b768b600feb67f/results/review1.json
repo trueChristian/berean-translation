@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d981240d-6848-4599-834f-1f54bad4cc99",
+    "response_id": "chatcmpl-EtJUikwqYYxva93HzPRWnU3vs0E42",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6901
+    }
+  },
+  "received_at": "2026-12-09T21:51:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letra, estrofa 1",
+        "severity": "minor",
+        "source_quote": "“My rising soul surveys”",
+        "suggested_fix": "«mi alma contempla»",
+        "translation_quote": "«oh Dios mío, mi alma al elevarse»"
+      },
+      {
+        "location": "Letra, estrofa 13",
+        "severity": "minor",
+        "source_quote": "“For, oh, eternity’s too short”",
+        "suggested_fix": "«pues, oh, la eternidad es demasiado breve»",
+        "translation_quote": "«pues, ¡ay!, la eternidad es demasiado breve»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

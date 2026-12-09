@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "If anything, it should be better.",
+      "suggested_fix": "Na verdade, deveria ser melhor.",
+      "translation_quote": "Se alguma coisa, deveria ser melhor."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

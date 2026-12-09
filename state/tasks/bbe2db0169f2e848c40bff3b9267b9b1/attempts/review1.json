@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Proverbs 19:18 quotation\",\"severity\":\"minor\",\"source_quote\":\"“Chasten thy son while there is hope, and let not thy soul spare for his crying”\",\"suggested_fix\":\"«Tukt din sønn mens det ennå er håp, og la ikke gråten hans få deg til å holde igjen.»\",\"translation_quote\":\"«Tukt din sønn mens det ennå er håp, og spar ikke din sjel for hans gråt»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 440,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c359a533332eff14f167ad1decffbd093c08b11960786cf377a58555e71b2c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

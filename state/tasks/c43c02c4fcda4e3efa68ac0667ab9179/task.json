@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 2338
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 598,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 480,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2578,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1475,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3176
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "major",
+      "source_quote": "“fooling in the realm of the emotions”",
+      "suggested_fix": "Vervang “geflous op die gebied van die emosies” met “emosionele geknoei” om die kritiek op prediking wat bloot met emosies speel, weer te gee.",
+      "translation_quote": "“geflous op die gebied van die emosies”"
+    }
+  ],
   "id": "c43c02c4fcda4e3efa68ac0667ab9179",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c09dd590079031ad7a1ccd8dc01af1fd578eb79da786fa7d6579f495e2dd811c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "adca015425e7f55d12c5580a016f2c525bd16e46dc9deffa24a75bf7442977cb",
   "translation_model_actual": "gpt-6-luna"

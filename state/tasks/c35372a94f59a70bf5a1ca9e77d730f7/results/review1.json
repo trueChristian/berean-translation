@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4a84cb8-5a7f-4172-9c25-767428cf64d4",
+    "response_id": "chatcmpl-EtJUtfzvDanhodedFxC1uDGXZnPF8",
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10675
+    }
+  },
+  "received_at": "2026-12-09T21:51:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Een ander aspect van dit delen...”",
+        "severity": "minor",
+        "source_quote": "“I apologetically declined to serve them”",
+        "suggested_fix": "“Ik weigerde hun, met verontschuldigingen, hulp te bieden”",
+        "translation_quote": "“Ik weigerde hun met verontschuldigingen onderdak te bieden”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

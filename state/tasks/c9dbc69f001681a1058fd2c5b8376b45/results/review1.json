@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5240ac59-45ef-4b8c-9f26-9a412adc3d02",
+    "response_id": "chatcmpl-EtJU57LB61DWxqs91oDxul5fftFtH",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4415
+    }
+  },
+  "received_at": "2026-12-09T21:51:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 9, sentence beginning “The need of the hour”",
+        "severity": "major",
+        "source_quote": "“The need of the hour for today’s ministry is believing scholarship joined with earnest spirituality”",
+        "suggested_fix": "“Mahitaji ya huduma ya leo ni usomi unaoongozwa na imani, ukiunganishwa na hali ya kiroho yenye bidii”",
+        "translation_quote": "“Mahitaji ya huduma ya leo ni elimu yenye imani, ikiunganishwa na hali ya kiroho yenye bidii”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

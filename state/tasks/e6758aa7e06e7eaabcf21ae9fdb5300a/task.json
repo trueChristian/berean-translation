@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2687
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 709,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 603,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2959,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1856,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3668
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "두 번째 문단",
+      "severity": "minor",
+      "source_quote": "“sword, pistol or knife”",
+      "suggested_fix": "“검이나 권총이나 칼”처럼 옮겨 무기 세 가지를 자연스럽게 구별해 주세요.",
+      "translation_quote": "“칼이나 권총이나 칼날”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:39+00:00",
   "id": "e6758aa7e06e7eaabcf21ae9fdb5300a",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e4179edef116142fbb8c6f6392c8879fdbaef6029f80b40eb4ac3701e995e81e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086579,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0e0df64a9e78355270620ac622fc1397cd2363c157cd6648f778d1a9283ed098",
   "translation_model_actual": "gpt-6-luna"

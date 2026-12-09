@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second paragraph, Mr. Rob’s quotation\",\"severity\":\"major\",\"source_quote\":\"“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned.”\",\"suggested_fix\":\"«και ότι, αν συνέχιζαν έτσι ως το τέλος, τους έλεγα με τα ξεκάθαρα λόγια του Κυρίου μας ότι θα πήγαιναν στην απώλεια.»\",\"translation_quote\":\"«και ότι, αν συνέχιζαν έτσι ως το τέλος, θα καταδικάζονταν, όπως τους έλεγε ξεκάθαρα ο Κύριός μας.»\"},{\"location\":\"Second paragraph, description of Mr. Rob\",\"severity\":\"minor\",\"source_quote\":\"“a minister used in the 1742 revival”\",\"suggested_fix\":\"«ενός ποιμένα που χρησιμοποιήθηκε στην αναζωπύρωση του 1742»\",\"translation_quote\":\"«ενός ιερέα που χρησιμοποιήθηκε στην αναζωπύρωση του 1742»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1081,
+    "content_evidence_truncated": false,
+    "content_sha256": "2bb2e4e92a7f9699250cb5bdbed2779436d71a6d5fc4d55feea21eeccf195ae7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3231,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2128,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4222
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

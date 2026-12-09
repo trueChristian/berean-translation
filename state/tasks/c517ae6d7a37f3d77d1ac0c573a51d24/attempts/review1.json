@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 2\",\"severity\":\"minor\",\"source_quote\":\"by open acts of sin\",\"suggested_fix\":\"par des actes de péché manifestes\",\"translation_quote\":\"par des actes de péché délibérés\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 262,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa68947c40c12235ffc4c9371d19f5d920e17baddb64f6040f8a132064c1379f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3352
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

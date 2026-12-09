@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“as drug abusers and fornicators”",
+      "suggested_fix": "“منشیات کے عادی اور زناکار تھے”",
+      "translation_quote": "“منشیات کے عادی اور بدکار تھے”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“we started sending out copies all over”",
+      "suggested_fix": "“ہم نے اس کی کاپیاں ہر جگہ بھیجنا شروع کر دیں”",
+      "translation_quote": "“ہم نے اس کے نسخے ہر جگہ بھیجنے شروع کیے”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

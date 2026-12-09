@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Jeg har ofte sett med forundring»",
+      "severity": "minor",
+      "source_quote": "Take your children with you to rescue missions or hospitals and nursing homes and minister in song.",
+      "suggested_fix": "Ta med barna dine til misjoner eller herberger for hjemløse, sykehus og sykehjem, og tjen gjennom sang.",
+      "translation_quote": "Ta med barna dine til hjelpearbeid for hjemløse, sykehus og sykehjem, og tjen gjennom sang."
+    },
+    {
+      "location": "Paragraph beginning «Jeg har hatt det privilegium»",
+      "severity": "minor",
+      "source_quote": "I loved to sit in church and hear her singing her part.",
+      "suggested_fix": "Jeg elsket å sitte i kirken og høre henne synge sin stemme.",
+      "translation_quote": "Jeg elsket å sitte i kirken og høre henne synge stemmen sin."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

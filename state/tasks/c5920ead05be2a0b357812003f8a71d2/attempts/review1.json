@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, quoted testimony\",\"severity\":\"minor\",\"source_quote\":\"“He fought with death; he died hard; but he died a Christian.”\",\"suggested_fix\":\"«Han kjempet mot døden; døden var hard, men han døde som kristen.»\",\"translation_quote\":\"«Han kjempet mot døden; han døde hardt, men han døde som kristen.»\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“facing the stake or river or gun”\",\"suggested_fix\":\"«sto overfor pålen, elven eller geværet»\",\"translation_quote\":\"«sto overfor bålet, elven eller geværet»\"},{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“Only the Lord Himself can hold us steady”\",\"suggested_fix\":\"«Bare Herren selv kan holde oss standhaftige»\",\"translation_quote\":\"«Bare Herren selv kan holde oss støe»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 867,
+    "content_evidence_truncated": false,
+    "content_sha256": "194f2666972851aaa0bd2251c2e41661116e87f082bce22c6fbcca56056fddd2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3986
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

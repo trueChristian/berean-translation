@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2328d281-09df-4086-be7c-d436f4d744ee",
+    "response_id": "chatcmpl-EtJTbPZvyNHNqrVscq7YoMg1cg3qZ",
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3380,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2277,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4250
+    }
+  },
+  "received_at": "2026-12-09T21:51:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph under « Pharisiens »",
+        "severity": "major",
+        "source_quote": "“which cannot be without works of repentance—yea not without love”",
+        "suggested_fix": "Remplacer « — oui, sans amour » par « — et même pas sans amour » afin de préserver l’idée que cette foi ne peut pas exister sans amour.",
+        "translation_quote": "« qui ne peut exister sans œuvres de repentance — oui, sans amour »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

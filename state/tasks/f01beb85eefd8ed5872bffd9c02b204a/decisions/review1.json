@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9, quotation beginning “Embora conhecessem a Deus”",
+      "severity": "major",
+      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+      "suggested_fix": "“Embora conhecessem a Deus, não o quiseram ter em seus pensamentos.”",
+      "translation_quote": "“Embora conhecessem a Deus, não o glorificaram como Deus.”"
+    },
+    {
+      "location": "Paragraph 6, quotation about growing in grace and knowledge",
+      "severity": "minor",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "“crescer na graça e no conhecimento de nosso Senhor Jesus Cristo”",
+      "translation_quote": "“crescer na graça e no conhecimento de nosso Senhor e Salvador Jesus Cristo”"
+    },
+    {
+      "location": "Paragraph 12, final paragraph",
+      "severity": "minor",
+      "source_quote": "“the God of the facts”",
+      "suggested_fix": "“o Deus dos fatos”",
+      "translation_quote": "“o Deus por trás dos fatos”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ ৪\",\"severity\":\"minor\",\"source_quote\":\"“good subjects of the Queen”\",\"suggested_fix\":\"“রানির ভালো প্রজা”\",\"translation_quote\":\"“রাজার ভালো প্রজা”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 319,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc1051551e2e04c7571f7093c4838a72f8f92491f84824acc370b112159fe28d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8985,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7882,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9859
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

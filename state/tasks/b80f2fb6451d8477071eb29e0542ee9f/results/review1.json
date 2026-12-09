@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80835306-0dcd-4e51-9e3a-e8a7977e08fc",
+    "response_id": "chatcmpl-EtJTRhVCs5W8WscN07pyOEZnTTszH",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5180,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7219
+    }
+  },
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Inno, strofa 9, primo verso",
+        "severity": "major",
+        "source_quote": "Ten thousand thousand precious gifts",
+        "suggested_fix": "Dieci milioni di doni preziosi",
+        "translation_quote": "Diecimila volte diecimila doni preziosi"
+      },
+      {
+        "location": "Secondo paragrafo",
+        "severity": "minor",
+        "source_quote": "the mercies of God toward him throughout his life",
+        "suggested_fix": "le misericordie che Dio gli ha mostrato nel corso della vita",
+        "translation_quote": "le misericordie che Dio gli ha usato nel corso della vita"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

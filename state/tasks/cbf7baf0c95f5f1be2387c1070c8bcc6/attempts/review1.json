@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"major\",\"source_quote\":\"“This conference was sponsored by the wife and children of the late John Overholt”\",\"suggested_fix\":\"Replace «arrangert av» with «sponset av» to preserve that they sponsored the conference.\",\"translation_quote\":\"«Konferansen ble arrangert av kona og barna til avdøde John Overholt»\"},{\"location\":\"“Hvem er vi?” paragraph\",\"severity\":\"major\",\"source_quote\":\"“the magazine does not desire to lift up any specific denomination, church or man”\",\"suggested_fix\":\"Replace «retning» with «kirkesamfunn», for example: «ønsker det ikke å løfte fram noe bestemt kirkesamfunn, noen kirke eller noen person».\",\"translation_quote\":\"«ønsker det ikke å løfte fram noen bestemt retning, kirke eller person»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 856,
+    "content_evidence_truncated": false,
+    "content_sha256": "d9b0b85a32861a3ed8e88f6fedff2f69fbfaec5351912597932e7f8e7df585be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 533,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3481,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2378,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4238
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

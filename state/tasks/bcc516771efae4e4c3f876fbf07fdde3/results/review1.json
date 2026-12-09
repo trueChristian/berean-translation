@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73eea4ef-71db-4c00-bc74-8197aeca8c68",
+    "response_id": "chatcmpl-EtJUKdg9kq806qAqaKebIUWCZjDL6",
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2540
+    }
+  },
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second stanza, fourth line",
+        "severity": "minor",
+        "source_quote": "By the winds of the wilderness of doubt;",
+        "suggested_fix": "Pelos ventos do deserto da dúvida;",
+        "translation_quote": "Pelos ventos da desolação da dúvida;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

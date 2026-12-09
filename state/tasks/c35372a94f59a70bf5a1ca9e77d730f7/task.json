@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 9342
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 979,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 865,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9696,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8593,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10675
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Een ander aspect van dit delen...”",
+      "severity": "minor",
+      "source_quote": "“I apologetically declined to serve them”",
+      "suggested_fix": "“Ik weigerde hun, met verontschuldigingen, hulp te bieden”",
+      "translation_quote": "“Ik weigerde hun met verontschuldigingen onderdak te bieden”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:27+00:00",
   "id": "c35372a94f59a70bf5a1ca9e77d730f7",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ee8c645c82a258104d91ef426d06afb4be8837d44fffff774e23ed1f9e8f3742.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.091,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7197d5660f51e785062e98bd34ae43d588521127c8617f6aee9e741fda3fdb84",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 3, quotation about Addison’s birth\",\"severity\":\"minor\",\"source_quote\":\"“appeared weak and unlikely to live”\",\"suggested_fix\":\"”verkade svag och hade små chanser att överleva”\",\"translation_quote\":\"”verkade svag och osannolikt att överleva”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 354,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6339c51933eb5b7798f6152d2de42ef5ce38bd6e3f1918355b2d05a8d59aabe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7216
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

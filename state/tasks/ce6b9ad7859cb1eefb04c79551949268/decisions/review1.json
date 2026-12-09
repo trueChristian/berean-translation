@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "subtitle",
+      "severity": "major",
+      "source_quote": "(Fresh from the Welch Revival of 1904)",
+      "suggested_fix": "(Весть непосредственно из Уэльского пробуждения 1904 года)",
+      "translation_quote": "(Весть из самого центра Уэльского пробуждения 1904 года)"
+    },
+    {
+      "location": "HTML, paragraph beginning «Такова моя работа…»",
+      "severity": "major",
+      "source_quote": "I know that the work which has been done through me is not due to any human ability that I possess.",
+      "suggested_fix": "Я знаю, что работа, совершённая через меня, не является следствием каких-либо человеческих способностей, которыми я обладаю.",
+      "translation_quote": "Я знаю, что совершённая через меня работа не обязана никаким человеческим способностям, которыми я обладаю."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4 (Ephesians 4:11–12 quotation)",
+      "severity": "major",
+      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
+      "suggested_fix": "Vervang de uitgebreide formulering door een vertaling van alleen de geciteerde woorden, bijvoorbeeld: ‘En Hij heeft sommigen gegeven als apostelen, anderen als profeten, anderen als evangelisten, anderen als herders en leraars ... voor het werk van de bediening’.",
+      "translation_quote": "‘En Hij heeft sommigen gegeven als apostelen, anderen als profeten, anderen als evangelisten, anderen als herders en leraars ... om de heiligen toe te rusten tot het werk van dienstbetoon’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

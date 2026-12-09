@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet som begynner «Kristne, ‘tiden er kort’»",
+      "severity": "major",
+      "source_quote": "“and they that use this world, as not abusing it”",
+      "suggested_fix": "«og de som bruker denne verden, som om de ikke misbrukte den»",
+      "translation_quote": "«og de som bruker verden, som om de ikke gjorde det»"
+    },
+    {
+      "location": "Siste punkt i listen om den vantro hustruen",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "«Med mildhet skal du vise til rette dem som står imot, om de kanskje kan komme til seg selv igjen og ut av djevelens snare, de som er fanget av ham etter hans vilje»",
+      "translation_quote": "«Med mildhet skal du vise til rette dem som står imot, om Gud kanskje vil gi dem omvendelse, så de lærer sannheten å kjenne og kan komme til seg selv igjen ut av djevelens snare, de som er fanget av ham så de må gjøre hans vilje»"
+    },
+    {
+      "location": "Første avsnitt om familiens åndelige tilstand, Fil 4:8-sitatet",
+      "severity": "minor",
+      "source_quote": "“Whatsoever things are honest, whatsoever things are just, pure, lovely, and of good report”",
+      "suggested_fix": "«alt som er verdig, alt som er rett, rent, verd å elske og har godt ord på seg»",
+      "translation_quote": "«alt som er sant, alt som er verdig, alt som er rett, alt som er rent, alt som er verd å elske, alt som fortjener ros»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

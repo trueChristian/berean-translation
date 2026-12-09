@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "571e7b15-afac-4aa6-9ece-fa9fcd4623e2",
+    "response_id": "chatcmpl-EtJWdq8jeahG9NMIabUQp6ExNpiLE",
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 529,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5224
+    }
+  },
+  "received_at": "2026-12-09T21:51:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final Scripture quotation, Hebreërs 12:28",
+        "severity": "major",
+        "source_quote": "“let us have grace, whereby we may serve God acceptably”",
+        "suggested_fix": "Replace “laat ons dankbaar wees, sodat ons God op ’n welgevallige wyse kan dien” with “laat ons genade hê, waardeur ons God op ’n welgevallige wyse kan dien”.",
+        "translation_quote": "“laat ons dankbaar wees, sodat ons God op ’n welgevallige wyse kan dien”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

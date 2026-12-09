@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b73278f1-99d8-4745-8ca6-2e03005bc3fb",
+    "response_id": "chatcmpl-EtJVNNbFOSNhyXubJmhsub09H9xZ3",
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 823,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9536
+    }
+  },
+  "received_at": "2026-12-09T21:51:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «تأثرت الكنيسة كلها»",
+        "severity": "minor",
+        "source_quote": "“we are ever rejoicing to see even one come to the saving knowledge of Jesus Christ.”",
+        "suggested_fix": "«لذلك نفرح دائمًا برؤية ولو شخص واحد يأتي إلى معرفة يسوع المسيح المُخلِّصة.»",
+        "translation_quote": "«لذلك نفرح دائمًا برؤية شخص واحد حتى يأتي إلى معرفة يسوع المسيح المُخلِّصة.»"
+      },
+      {
+        "location": "Paragraph beginning «تأثرت الكنيسة كلها»",
+        "severity": "minor",
+        "source_quote": "“we are only five brothers in the brotherhood and completely outnumbered in the fight.”",
+        "suggested_fix": "«رغم أننا لا نزيد على خمسة إخوة في جماعة الإخوة، ونحن أقل عددًا بكثير في هذا الجهاد.»",
+        "translation_quote": "«رغم أننا لا نزيد على خمسة إخوة في جماعة الإخوة، ونحن أقلية عددية كبيرة في هذا الجهاد.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

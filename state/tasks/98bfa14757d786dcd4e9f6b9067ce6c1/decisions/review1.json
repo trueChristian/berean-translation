@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "歌词第六节",
+      "severity": "major",
+      "source_quote": "“And through the pleasing snares of vice, / More to be feared than they.”",
+      "suggested_fix": "也带我穿过罪恶诱人的陷阱，\n    这些陷阱比那些危险更值得惧怕。",
+      "translation_quote": "“也带我穿过罪恶诱人的陷阱，/ 那些陷阱更当令人警惕。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"Armed men leading a prisoner\",\"suggested_fix\":\"Beväpnade män som leder en fånge\",\"translation_quote\":\"Beväpnade män för en fånge\"},{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"This is an example to all those who from obstinate blindness should commit such deeds.\",\"suggested_fix\":\"Detta är ett exempel för alla som i sin förhärdade blindhet skulle begå sådana gärningar.\",\"translation_quote\":\"Detta är en varning till alla som i sin förhärdade blindhet skulle begå sådana gärningar.\"},{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"come to a bad end\",\"suggested_fix\":\"slutar illa\",\"translation_quote\":\"går en ond bråd död till mötes\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 825,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea87cee7a88bb465b653120111e7068927604e64ad4408e6e3c6b88997ab88f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2729,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1626,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3433
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

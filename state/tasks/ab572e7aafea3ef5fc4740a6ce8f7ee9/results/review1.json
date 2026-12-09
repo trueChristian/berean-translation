@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73b88f00-54c2-45ce-9441-722bdc8e9883",
+    "response_id": "chatcmpl-EtJVjqxcQJhCmuG5soUY97oToEGpe",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6459
+    }
+  },
+  "received_at": "2026-12-09T21:51:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “He that doeth good”",
+        "severity": "minor",
+        "source_quote": "How many of us, if we were forced to confess, would have to say that our works were wrought without Christ, than dare to claim such words as these?",
+        "suggested_fix": "আমাদের কতজনকে স্বীকার করতে বাধ্য করা হলে বলতে হতো যে, আমাদের কাজগুলো খ্রিষ্ট ছাড়াই সম্পন্ন হয়েছে—এমন কথা নিজেদের কাজের বিষয়ে দাবি করার সাহস করার বদলে? → আমাদের কতজনকে জোর করে স্বীকার করালে বলতে হতো যে আমাদের কাজগুলো খ্রিষ্ট ছাড়াই সম্পন্ন হয়েছে, এমন কথা দাবি করার সাহস করার বদলে যে আমাদের কাজগুলো খ্রিষ্টে সম্পন্ন হয়েছে?",
+        "translation_quote": "আমাদের কতজনকে স্বীকার করতে বাধ্য করা হলে বলতে হতো যে, আমাদের কাজগুলো খ্রিষ্ট ছাড়াই সম্পন্ন হয়েছে—এমন কথা নিজেদের কাজের বিষয়ে দাবি করার সাহস করার বদলে?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

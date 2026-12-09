@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first numbered list, item 4\",\"severity\":\"minor\",\"source_quote\":\"nor to be helpers to each other’s souls\",\"suggested_fix\":\"«и помогать друг другу в духовной жизни»\",\"translation_quote\":\"и помогать друг другу спасать душу\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 370,
+    "content_evidence_truncated": false,
+    "content_sha256": "364fb37715ceb58a47cfea88e89d5ada9cdd0eec6e9e51e91ec910559d45a6d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4809,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3706,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5412
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

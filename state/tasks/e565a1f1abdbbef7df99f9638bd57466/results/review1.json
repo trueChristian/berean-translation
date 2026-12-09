@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "929eb9ca-48e4-42b3-b51e-a53f8ef81561",
+    "response_id": "chatcmpl-EtJUXugFouTJmxeJuFl5as85g2Dyq",
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6941,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5838,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7770
+    }
+  },
+  "received_at": "2026-12-09T21:51:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second paragraph, final quoted clause",
+        "severity": "major",
+        "source_quote": "“as they stoned Stephen, calling upon God.”",
+        "suggested_fix": "«وهم يرجمون استفانوس، داعين الله»",
+        "translation_quote": "«وهم يرجمون استفانوس، وهو يدعو ويقول: أيها الرب يسوع اقبل روحي»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

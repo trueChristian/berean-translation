@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 9, quotation from Acts\",\"severity\":\"major\",\"source_quote\":\"“they were all with one accord in one place.”\",\"suggested_fix\":\"Replace the quotation with «todos estavam reunidos em pleno acordo num só lugar» to preserve both their unity and their being together in one place.\",\"translation_quote\":\"«todos estavam reunidos no mesmo lugar»\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“his own vendettas”\",\"suggested_fix\":\"Replace «ressentimentos» with «vinganças» to convey the stronger sense of vendettas.\",\"translation_quote\":\"«seus próprios ressentimentos»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 696,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a66817cce60a4fd481f43c3b993ecb428335285ed95b762290fed2b69081e41",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 717,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 542,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3063,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1960,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3780
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

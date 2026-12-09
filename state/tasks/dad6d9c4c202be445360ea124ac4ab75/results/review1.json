@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "817752a7-b26d-4954-9768-c40b7a306698",
+    "response_id": "chatcmpl-EtJVNWYlH1RX2uxYLY9GD7srXRl0C",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3895
+    }
+  },
+  "received_at": "2026-12-09T21:51:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Dost thou feel burdened with sin?”",
+        "severity": "minor",
+        "source_quote": "“Art thou soul-sick, weary, dismayed?”",
+        "suggested_fix": "“Ben je geestelijk ziek, moe, ontzet?”",
+        "translation_quote": "‘Ben je ziek van ziel, moe, ontzet?’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

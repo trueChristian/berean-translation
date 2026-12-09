@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "812ff82f-f148-4f15-b0e7-48a88374659d",
+    "response_id": "chatcmpl-EtJTRJyWyREUIwSPcH3zmvtD037b9",
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3434,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2331,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4279
+    }
+  },
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, daftar pertama, butir kedua",
+        "severity": "minor",
+        "source_quote": "“all their works are lime plums”",
+        "suggested_fix": "“semua perbuatan mereka hanyalah buah prem yang diberi kapur”",
+        "translation_quote": "“semua perbuatan mereka hanyalah buah prem asam”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

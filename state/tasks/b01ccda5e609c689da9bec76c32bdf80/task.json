@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 2800
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 916,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 589,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3154,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2051,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4070
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Imagine those ancient creeds”",
+      "severity": "major",
+      "source_quote": "Imagine those ancient creeds. “This I believe” sounds rather arrogant, cocky, even critical.",
+      "suggested_fix": "Replace ״הווידויים העתיקים״ with ״נוסחי האמונה העתיקים״ (or ״האמונות העתיקות״) to convey creeds rather than confessions.",
+      "translation_quote": "דמיינו את הווידויים העתיקים. ״זה אני מאמין״ נשמע יהיר למדי, שחצן, ואפילו ביקורתי."
+    },
+    {
+      "location": "HTML, paragraph beginning “In fact, most of the time”",
+      "severity": "major",
+      "source_quote": "He sent the Comforter when “they were all with one accord in one place.”",
+      "suggested_fix": "Translate the quotation as ״כולם היו מאוחדים בדעה אחת במקום אחד״, preserving both their unity of purpose and their being in one place.",
+      "translation_quote": "הוא שלח את המנחם כאשר ״כולם היו יחד במקום אחד״."
+    },
+    {
+      "location": "HTML, paragraph beginning “Imagine those ancient creeds”",
+      "severity": "minor",
+      "source_quote": "“This I believe”",
+      "suggested_fix": "For idiomatic Hebrew, change ״זה אני מאמין״ to ״בזה אני מאמין״.",
+      "translation_quote": "״זה אני מאמין״"
+    }
+  ],
   "id": "b01ccda5e609c689da9bec76c32bdf80",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2408532fb5b585508695664a7e51e8de13545c61a9d0e5dc322898e09bd3de2c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086715,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "304c78ce691d34baba8ff30566a4e0e2afbe42a0758d0b264e8b5787d6c0a938",
   "translation_model_actual": "gpt-6-luna"

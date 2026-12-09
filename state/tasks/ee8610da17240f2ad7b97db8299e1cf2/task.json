@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 1598
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 402,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1952,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 849,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2678
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Стихотворение, строфы 1 и 3, первая строка",
+      "severity": "minor",
+      "source_quote": "“Stay, stay at home, my heart” / “Then stay at home, my heart”",
+      "suggested_fix": "Сохранить повтор повелительного слова, например: «Останься, останься дома, сердце, отдохни» и «Так останься, останься дома, сердце, отдохни».",
+      "translation_quote": "«Останься дома, сердце, отдохни» / «Так останься дома, сердце, отдохни»"
+    },
+    {
+      "location": "Стихотворение, строфа 2, первая строка",
+      "severity": "minor",
+      "source_quote": "“Weary and homesick and distressed”",
+      "suggested_fix": "Яснее передать тоску именно по дому, например: «Усталые, тоскующие по дому и измученные».",
+      "translation_quote": "«Усталые, тоскующие и измученные»"
+    },
+    {
+      "location": "Стихотворение, строфа 3, вторая строка",
+      "severity": "minor",
+      "source_quote": "“The bird is safest in its nest”",
+      "suggested_fix": "Передать превосходную степень: «В гнезде птица в наибольшей безопасности».",
+      "translation_quote": "«В гнезде птица в большей безопасности»"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:41+00:00",
   "id": "ee8610da17240f2ad7b97db8299e1cf2",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "rus",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e41b8c5811d74a7bead023e1031c2ddb02585023f11e06ea2b997b01877cab59.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.085949,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c237b9c59a738187d4c274a25fa274fa6fc6927664cc7b9971efa6524cdd6fba",
   "translation_model_actual": "gpt-6-luna"

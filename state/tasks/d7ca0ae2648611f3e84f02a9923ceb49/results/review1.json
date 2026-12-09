@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6df01e2f-2819-496d-a1fe-92f8c4b59f4b",
+    "response_id": "chatcmpl-EtJVzYvQwl3KyfqYyJJiJza87K7Gr",
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3739
+    }
+  },
+  "received_at": "2026-12-09T21:51:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "the mediocre tests that you face every day",
+        "suggested_fix": "Так готовьтесь — превращайте обыденные испытания, с которыми сталкиваетесь каждый день, в победы.",
+        "translation_quote": "посредственные испытания, с которыми сталкиваетесь каждый день"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

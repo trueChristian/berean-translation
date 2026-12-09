@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "deb977b2-9f87-4869-93e7-eebebe698925",
+    "response_id": "chatcmpl-EtJUFmvkDbT0UxiZ1qMKRnHrbNSet",
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 883,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5130,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4027,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6153
+    }
+  },
+  "received_at": "2026-12-09T21:51:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Lo stesso principio vale per le opere della grazia”",
+        "severity": "minor",
+        "source_quote": "“if they prayed at all or thought at all, they hoped that they should somehow do right”",
+        "suggested_fix": "“se mai pregavano o riflettevano, speravano di riuscire in qualche modo a fare il bene”",
+        "translation_quote": "“quando pregavano o riflettevano, speravano di riuscire in qualche modo a fare il bene”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

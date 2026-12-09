@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a92273b8-7cc8-4733-a06c-0ac0f69f7ff6",
+    "response_id": "chatcmpl-EtJTRckmtamhfO2vneFT6adC1VPRp",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7002,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5899,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7935
+    }
+  },
+  "received_at": "2026-12-09T21:51:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Vision quotation, final sentence",
+        "severity": "major",
+        "source_quote": "“It showed me that none could enter into life but those who were in downright earnest, and unless they left that wicked world behind them”",
+        "suggested_fix": "Replace «και αν δεν αφήσει εκείνον τον ασεβή κόσμο» with «και μόνο αν άφηνε εκείνον τον ασεβή κόσμο πίσω του», ώστε να αποδίδεται ότι έπρεπε να αφήσουν πίσω τον ασεβή κόσμο.",
+        "translation_quote": "«Αυτό μου έδειξε πως κανείς δεν μπορεί να εισέλθει στη ζωή παρά μόνο αν είναι απολύτως αποφασισμένος, και αν δεν αφήσει πίσω του εκείνον τον ασεβή κόσμο»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

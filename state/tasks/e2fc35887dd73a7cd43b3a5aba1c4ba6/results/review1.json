@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c25fd3df-c403-92de-941f-4ceebe3fc239",
+    "response_id": "chatcmpl-EtJTTaDhB1jSMoURhddLDwiNBOIuZ",
+    "usage": {
+      "completion_tokens": 218,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3470
+    }
+  },
+  "received_at": "2026-12-09T21:51:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "제6연 4행",
+        "severity": "major",
+        "source_quote": "Potential fruits which now are spurned.",
+        "suggested_fix": "이제 외면받는 잠재력에서 열매가 맺히리라.",
+        "translation_quote": "이제 외면받는 잠재된 열매들이 맺히리라."
+      },
+      {
+        "location": "제8연 4행",
+        "severity": "major",
+        "source_quote": "Of service true for which He yearns.",
+        "suggested_fix": "그분께서 바라시는 참된 섬김을.",
+        "translation_quote": "그분께서 바라시는 참된 섬김을."
+      },
+      {
+        "location": "제13연 4행",
+        "severity": "major",
+        "source_quote": "That altar’s still a welcome end.",
+        "suggested_fix": "저 제단의 끝 또한 기꺼이 맞이하리라.",
+        "translation_quote": "저 제단도 기꺼이 맞이할 마지막 자리라네."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Första stycket\",\"severity\":\"major\",\"source_quote\":\"the Holy Spirit can use ordinary Christian men today to preach and teach—just as He did back in the first century.\",\"suggested_fix\":\"... kan den helige Ande använda vanliga kristna män i dag till att predika och undervisa – precis som han gjorde under det första århundradet.\",\"translation_quote\":\"... kan den helige Ande använda vanliga kristna män i dag till att predika och undervisa – precis som han gjorde under det första århundradet.\"},{\"location\":\"Stycket som börjar ”Bercot uppmuntrar läsaren”\",\"severity\":\"major\",\"source_quote\":\"implore Him to enable us to master each of the basic components of preaching.\",\"suggested_fix\":\"... vädja till honom om att göra det möjligt för dem att behärska predikans alla grundläggande delar.\",\"translation_quote\":\"... vädja till honom om att göra det möjligt för oss att behärska predikans alla grundläggande delar.\"},{\"location\":\"Rubriken före stycket om vissa kristnas inställning till utbildning\",\"severity\":\"minor\",\"source_quote\":\"Is It “Unspiritual” to Train?\",\"suggested_fix\":\"Är det ”oandligt” att utbilda sig?\",\"translation_quote\":\"Är det ”oandligt” att öva?\"},{\"location\":\"Stycket som börjar ”Bercot tar upp”\",\"severity\":\"minor\",\"source_quote\":\"some Christians have the notion that it is somehow “unspiritual” to train as preachers and teachers.\",\"suggested_fix\":\"... att det på något sätt är ”oandligt” att utbilda sig till predikant och lärare.\",\"translation_quote\":\"... att det på något sätt är ”oandligt” att utbilda sig till predikant och lärare.\"},{\"location\":\"Stycket som börjar ”En stor del av Plain Speaking”\",\"severity\":\"minor\",\"source_quote\":\"sets forth the nuts and bolts of preaching and teaching.\",\"suggested_fix\":\"En stor del av Plain Speaking går igenom de praktiska grunderna i predikan och undervisning.\",\"translation_quote\":\"En stor del av Plain Speaking går igenom predikans och undervisningens grunder.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2093,
+    "content_evidence_truncated": false,
+    "content_sha256": "ab9bc227852b78f27d81b8121481e1b9012d71603959ef9feaecb28f1cffaf2d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 496,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4633
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 2, תיאור הגעת המשפחות והשירות\",\"severity\":\"major\",\"source_quote\":\"“...greeting the families as they came to the service. Now the service was in full swing...”\",\"suggested_fix\":\"החליפו בשני המקומות את ״לתפילה״ ו״התפילה הייתה בעיצומה״ ב״לאספה״ ו״האספה הייתה בעיצומה״, או בניסוח אחר שמבהיר שמדובר באספה/שירות בכנסייה ולא בתפילה עצמה.\",\"translation_quote\":\"״...מקבלת את פני המשפחות בעליצות כשבאו לתפילה. עכשיו התפילה הייתה בעיצומה...״\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 736,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b65a0b03a1dd09a09ebb73b3bf610fd123ec7d2b62c7a19da568947a20054ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 969,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14702
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

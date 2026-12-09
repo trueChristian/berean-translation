@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0591db7-1599-41c2-abef-ba0f4368387d",
+    "response_id": "chatcmpl-EtJVm80Qhr64GUWsDAUBCXQlhiByE",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11374
+    }
+  },
+  "received_at": "2026-12-09T21:51:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 1",
+        "severity": "minor",
+        "source_quote": "Persecution and ridicule helped to keep the Church free of converts who would come merely to seek worldly advantage.",
+        "suggested_fix": "La persecución y las burlas ayudaban a mantener a la Iglesia libre de conversos que solo buscaban ventajas mundanas.",
+        "translation_quote": "La persecución y el ridículo ayudaban a mantener a la Iglesia libre de conversos que solo buscaban ventajas mundanas."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "aeabb9f120813a19bae0cd220378697fc38fe80c61c1511c1335da9eb6033e62",
   "base_metadata_sha256": "76ba27fbc15dc9c26bb36940957daf8d4321969641030efa30436eb3d4bc1387",
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 12961
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 814,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 673,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13315,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12212,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14129
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, heading “Ontwikkel ’n Christusgelyke karakter,” final paragraph",
+      "severity": "minor",
+      "source_quote": "“Do I have a loud spirit or a quiet spirit? A harsh spirit or a gentle spirit?”",
+      "suggested_fix": "“Is my gees luidrugtig of stil? Is my gees hard of sagmoedig?”",
+      "translation_quote": "“Is ek hard of sag van gees? ’n Harde gees of ’n sagte gees?”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:20+00:00",
   "id": "af3fd3e145216d00ec4b2a4d40b27863",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.128485,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

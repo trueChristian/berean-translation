@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem stanza 5, final line",
+      "severity": "minor",
+      "source_quote": "It’s barrenness yields only tares.",
+      "suggested_fix": "La sua sterilità produce solo erbe infestanti.",
+      "translation_quote": "La sua sterilità produce solo zizzania."
+    },
+    {
+      "location": "Poem stanza 14, final two lines",
+      "severity": "minor",
+      "source_quote": "How can I love perpetual ease, / Till altars burn and fruits increase?",
+      "suggested_fix": "Come potrei amare un’eterna quiete / prima che gli altari ardano e i frutti crescano?",
+      "translation_quote": "Come potrei amare un’eterna quiete, / finché gli altari ardono e i frutti crescono?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

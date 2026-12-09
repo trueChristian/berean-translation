@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section «Святость — это соответствие Божьим законам и заповедям», paragraph beginning «Когда все Божьи законы…»",
+      "severity": "major",
+      "source_quote": "“in Psalm 119”",
+      "suggested_fix": "Заменить «в Псалме 118» на «в Псалме 119», сохранив номер ссылки из оригинала.",
+      "translation_quote": "«в Псалме 118»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

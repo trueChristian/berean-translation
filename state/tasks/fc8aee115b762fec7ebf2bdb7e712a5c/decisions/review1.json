@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, refrain in all four stanzas (eight occurrences)",
+      "severity": "major",
+      "source_quote": "Have Thine own way, Lord! Have Thine own way!",
+      "suggested_fix": "Replace each occurrence with: «لتكن مشيئتك يا رب! لتكن مشيئتك!»",
+      "translation_quote": "ليكنْ لكَ ما تشاءُ يا ربّ! ليكنْ لكَ ما تشاءُ!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

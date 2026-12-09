@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b1f0ba8-bdcd-48c8-8918-f11764763eb5",
+    "response_id": "chatcmpl-EtJUGzetO12GxDg651aV1cn5uFrU8",
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4070
+    }
+  },
+  "received_at": "2026-12-09T21:51:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Imagine those ancient creeds”",
+        "severity": "major",
+        "source_quote": "Imagine those ancient creeds. “This I believe” sounds rather arrogant, cocky, even critical.",
+        "suggested_fix": "Replace ״הווידויים העתיקים״ with ״נוסחי האמונה העתיקים״ (or ״האמונות העתיקות״) to convey creeds rather than confessions.",
+        "translation_quote": "דמיינו את הווידויים העתיקים. ״זה אני מאמין״ נשמע יהיר למדי, שחצן, ואפילו ביקורתי."
+      },
+      {
+        "location": "HTML, paragraph beginning “In fact, most of the time”",
+        "severity": "major",
+        "source_quote": "He sent the Comforter when “they were all with one accord in one place.”",
+        "suggested_fix": "Translate the quotation as ״כולם היו מאוחדים בדעה אחת במקום אחד״, preserving both their unity of purpose and their being in one place.",
+        "translation_quote": "הוא שלח את המנחם כאשר ״כולם היו יחד במקום אחד״."
+      },
+      {
+        "location": "HTML, paragraph beginning “Imagine those ancient creeds”",
+        "severity": "minor",
+        "source_quote": "“This I believe”",
+        "suggested_fix": "For idiomatic Hebrew, change ״זה אני מאמין״ to ״בזה אני מאמין״.",
+        "translation_quote": "״זה אני מאמין״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

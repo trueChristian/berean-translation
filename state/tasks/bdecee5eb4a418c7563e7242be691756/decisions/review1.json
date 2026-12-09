@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Third stanza, line 2",
+      "severity": "minor",
+      "source_quote": "The bird is safest in its nest;",
+      "suggested_fix": "L'uccello è al sicuro più che altrove nel suo nido;",
+      "translation_quote": "L'uccello è più al sicuro nel suo nido;"
+    },
+    {
+      "location": "Third stanza, line 4",
+      "severity": "minor",
+      "source_quote": "A hawk is hovering in the sky;",
+      "suggested_fix": "Un falco aleggia nel cielo;",
+      "translation_quote": "Un falco plana nel cielo;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Alinea 1 en 2",
+      "severity": "minor",
+      "source_quote": "“a private from the ranks”; “the former private”",
+      "suggested_fix": "Maak de rang expliciet: bijvoorbeeld “een gewoon soldaat uit de gelederen” en “de voormalige gewone soldaat”.",
+      "translation_quote": "“een soldaat uit de gelederen”; “de voormalige soldaat”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

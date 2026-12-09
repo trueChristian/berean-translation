@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"El sacrificio del tiempo, cita de John Mott\",\"severity\":\"minor\",\"source_quote\":\"It takes time for God to draw near and for us to know that He is there.\",\"suggested_fix\":\"«Se necesita tiempo para que Dios se acerque y para que sepamos que está allí».\",\"translation_quote\":\"Dios necesita tiempo para acercarse, y nosotros necesitamos tiempo para saber que está allí.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "87906f6806d2b69c1b5fff3c20fadf1a7c3742db5139691732c836eb14644c77",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6839,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5736,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7469
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

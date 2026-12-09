@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "아이를 훈육한 일화의 인용문",
+      "severity": "minor",
+      "source_quote": "“Mama must smack your hand. It grabbed a toy.....“",
+      "suggested_fix": "“엄마가 네 손을 때려야겠다. 네가 장난감을 빼앗았잖아….”",
+      "translation_quote": "“엄마가 네 손을 때려야겠다. 손이 장난감을 빼앗았잖아…”"
+    },
+    {
+      "location": "평소 식기 사용에 관한 문단",
+      "severity": "minor",
+      "source_quote": "I have plenty of Corelle plates from when we were married thirty years ago",
+      "suggested_fix": "결혼한 지 30년이 된 지금도 그때부터 써 온 코렐 접시가 넉넉합니다",
+      "translation_quote": "결혼한 지 30년 전부터 쓰던 코렐 접시가 넉넉하고"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a743e20b-f47c-4ec9-8f30-ab75b3087323",
+    "response_id": "chatcmpl-EtJTSmyN3NagI6uwLkR1pZRohGCCz",
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8928,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7825,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9847
+    }
+  },
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “Pray, I beseech you”",
+        "severity": "major",
+        "source_quote": "A man may get to heaven without these, but he cannot get there without conversion. Verily if you die without having been born again…",
+        "suggested_fix": "یہ دولت، صحت، عزت یا علم کے بغیر بھی انسان آسمان میں جا سکتا ہے، لیکن توبہ اور ایمان سے آنے والی تبدیلی کے بغیر وہاں نہیں جا سکتا۔ سچ تو یہ ہے کہ اگر تم نئے سرے سے پیدا ہوئے بغیر مر گئے…",
+        "translation_quote": "انسان ان کے بغیر آسمان میں جا سکتا ہے، لیکن نئی پیدائش کے بغیر وہاں نہیں جا سکتا۔ سچ تو یہ ہے کہ اگر تم نئے سرے سے پیدا ہوئے بغیر مر گئے…"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

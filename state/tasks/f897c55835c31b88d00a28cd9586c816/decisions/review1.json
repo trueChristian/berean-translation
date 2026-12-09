@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 2, תיאור הגעת המשפחות והשירות",
+      "severity": "major",
+      "source_quote": "“...greeting the families as they came to the service. Now the service was in full swing...”",
+      "suggested_fix": "החליפו בשני המקומות את ״לתפילה״ ו״התפילה הייתה בעיצומה״ ב״לאספה״ ו״האספה הייתה בעיצומה״, או בניסוח אחר שמבהיר שמדובר באספה/שירות בכנסייה ולא בתפילה עצמה.",
+      "translation_quote": "״...מקבלת את פני המשפחות בעליצות כשבאו לתפילה. עכשיו התפילה הייתה בעיצומה...״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bad74631-01d5-4938-a50c-be834f9b98f5",
+    "response_id": "chatcmpl-EtJWD8B3PFCRNKrFwdachKASTXdyJ",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3976
+    }
+  },
+  "received_at": "2026-12-09T21:51:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "...Ready for either or both!",
+        "suggested_fix": "…Готов и к одному, и к другому!",
+        "translation_quote": "…Готов и к тому, и к другому!"
+      },
+      {
+        "location": "poem, stanza 5, line 4",
+        "severity": "minor",
+        "source_quote": "It’s barrenness yields only tares.",
+        "suggested_fix": "На этой бесплодной земле растет один лишь плевел.",
+        "translation_quote": "На этой бесплодной земле растут одни сорняки."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

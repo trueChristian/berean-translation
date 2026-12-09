@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph before the poem (Psalm reference)",
+      "severity": "major",
+      "source_quote": "Ps 48:14",
+      "suggested_fix": "Заменить «Пс 47:15» на «Пс 48:14», сохранив исходные номера главы и стиха.",
+      "translation_quote": "Пс 47:15"
+    },
+    {
+      "location": "HTML, poem, first stanza; fifth stanza; sixth stanza; paragraph after the poem",
+      "severity": "major",
+      "source_quote": "“God meant it unto good”; “God meant it unto good”; “God means it unto good”; “God means it unto good.”",
+      "suggested_fix": "В этих четырёх местах передать именно мысль о Божьем замысле во благо: например, «Бог предназначил это ко благу» / «Бог предназначает это ко благу», согласовав формулировку с контекстом.",
+      "translation_quote": "«Бог обратил всё ко благу»; «Бог обратил всё ко благу»; «Бог обращает всё ко благу»; «Бог обращает всё ко благу»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paroles de l’hymne, strophe 9, vers 1",
+      "severity": "major",
+      "source_quote": "“Ten thousand thousand precious gifts”",
+      "suggested_fix": "« Cent millions de dons précieux »",
+      "translation_quote": "« Dix millions de dons précieux »"
+    },
+    {
+      "location": "Paroles de l’hymne, strophe 9, vers 3–4",
+      "severity": "major",
+      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "« Et le dernier est un cœur joyeux / qui goûte ces dons avec joie. »",
+      "translation_quote": "« et le dernier n’est pas un cœur joyeux / qui goûte ces dons avec joie. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

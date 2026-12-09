@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पाँचवाँ अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"As soon as the execution was over\",\"suggested_fix\":\"दंड-क्रिया समाप्त होते ही\",\"translation_quote\":\"फाँसी की कार्रवाई समाप्त होते ही\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 392,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca8003bf11d0742b1355aaa669207e7411c8e59347528b1cc53a15ca501bad81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3332
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

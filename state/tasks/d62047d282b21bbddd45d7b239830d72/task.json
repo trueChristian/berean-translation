@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2119
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 772,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 475,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2312,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1209,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3084
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2, quotation of the risen Saviour",
+      "severity": "major",
+      "source_quote": "“All power is given unto Me. Go ye therefore”",
+      "suggested_fix": "Replace “Nimepewa mamlaka yote” with “Nimepewa nguvu zote” to preserve the source’s wording about power.",
+      "translation_quote": "‘Nimepewa mamlaka yote. Basi, nendeni.”"
+    },
+    {
+      "location": "Paragraph 2, repeated descriptions of supernatural qualities",
+      "severity": "major",
+      "source_quote": "“We are supernatural people, born again by a supernatural birth, kept by a supernatural power, sustained on supernatural food, taught by a supernatural Teacher from a supernatural Book. We are led by a supernatural Captain”",
+      "suggested_fix": "Use a consistent Kiswahili equivalent for “supernatural,” such as “ya kimiujiza” where grammatically appropriate, rather than “ya kiungu,” which changes the sense to divine.",
+      "translation_quote": "“Sisi ni watu wa kiungu, tuliozaliwa mara ya pili kwa kuzaliwa kwa kiungu, tunaolindwa kwa nguvu za kiungu, tunategemezwa na chakula cha kiungu, na kufundishwa na Mwalimu wa kiungu kutoka katika Kitabu cha kiungu. Tunaongozwa na Kiongozi wa kiungu”"
+    }
+  ],
   "id": "d62047d282b21bbddd45d7b239830d72",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7f8060c5ccbea279fc27b020d504a4a12859b449234640e18e0631b97dcd06e9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.0862,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2d2397445dc020d729388784bdbdef401b46eac540820cdc67b3b60af6cd84d3",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5308eac7-be19-4d45-b5f2-7ad3fc992a9e",
+    "response_id": "chatcmpl-EtJUkxIVTOHIdhfPdUKCwcIeCGjT1",
+    "usage": {
+      "completion_tokens": 1090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 847,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4204
+    }
+  },
+  "received_at": "2026-12-09T21:51:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “In My bosom thou wilt find”",
+        "severity": "major",
+        "source_quote": "I am thy Shelter in the time of storm.",
+        "suggested_fix": "אני מחסה לך בעת סערה.",
+        "translation_quote": "אני מחסך בעת סערה."
+      },
+      {
+        "location": "Poem, stanza beginning “Art thou crushed beneath a grief”",
+        "severity": "minor",
+        "source_quote": "Art thou crushed beneath a grief,",
+        "suggested_fix": "האם אתה כורע תחת צער כבד,",
+        "translation_quote": "האם אתה כרוך תחת צער כבד,"
+      },
+      {
+        "location": "Poem, stanza beginning “Hast thou been wounded, hurt, dismayed”",
+        "severity": "minor",
+        "source_quote": "Hast thou been wounded, hurt, dismayed,",
+        "suggested_fix": "האם נפצעת, נפגעת ואיבדת את רוחך,",
+        "translation_quote": "האם נפצעת, נפגעת ונמלאת תדהמה,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

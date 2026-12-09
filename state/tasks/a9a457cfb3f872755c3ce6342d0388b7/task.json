@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "15d03cb9cca8c277261bc0f2de8ce8ebc996a79663fafb2ecddd40afaf10e673",
   "base_metadata_sha256": "2f2020b53a61248c254f90a48a3eadd7bcbf0989833b4b7fac62028eac6cfaf0",
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 12050
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 596,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12382,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11279,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12978
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First paragraph under “O sono de preparação”",
+      "severity": "minor",
+      "source_quote": "“God did surgery on him”",
+      "suggested_fix": "“Deus fez uma cirurgia nele”",
+      "translation_quote": "“Deus o operou”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:17+00:00",
   "id": "a9a457cfb3f872755c3ce6342d0388b7",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.128507,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

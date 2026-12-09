@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2784976d-3dd8-428f-b24f-ae8dbe5c010d",
+    "response_id": "chatcmpl-EtJTiUkUA7Ih2sMJ6FrzWib4TWptL",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4927
+    }
+  },
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“This conference was sponsored by the wife and children of the late John Overholt”",
+        "suggested_fix": "Use a verb meaning “was sponsored by,” such as «Το συνέδριο υποστηρίχθηκε από…», rather than one meaning “was organized by.”",
+        "translation_quote": "«Το συνέδριο διοργανώθηκε από τη σύζυγο και τα παιδιά του εκλιπόντος John Overholt»"
+      },
+      {
+        "location": "Fifth paragraph",
+        "severity": "minor",
+        "source_quote": "“We frequently reprint articles from revival preachers and histories”",
+        "suggested_fix": "Clarify that the magazine reprints articles by revival preachers and historical accounts; for example, «άρθρα από κήρυκες αναζωπύρωσης και ιστορικά κείμενα».",
+        "translation_quote": "«Συχνά αναδημοσιεύουμε άρθρα από κήρυκες και χρονικά αναζωπύρωσης»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

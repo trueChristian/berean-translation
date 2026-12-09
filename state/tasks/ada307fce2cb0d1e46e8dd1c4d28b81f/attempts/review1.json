@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea 1 en 2\",\"severity\":\"minor\",\"source_quote\":\"“a private from the ranks”; “the former private”\",\"suggested_fix\":\"Maak de rang expliciet: bijvoorbeeld “een gewoon soldaat uit de gelederen” en “de voormalige gewone soldaat”.\",\"translation_quote\":\"“een soldaat uit de gelederen”; “de voormalige soldaat”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "12c237e254bcb1937f74001f4ca0c0cc35ee0f9f78928a596ff2af1e6cc97891",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2872
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Inno, strofa 9, primo verso",
+      "severity": "major",
+      "source_quote": "Ten thousand thousand precious gifts",
+      "suggested_fix": "Dieci milioni di doni preziosi",
+      "translation_quote": "Diecimila volte diecimila doni preziosi"
+    },
+    {
+      "location": "Secondo paragrafo",
+      "severity": "minor",
+      "source_quote": "the mercies of God toward him throughout his life",
+      "suggested_fix": "le misericordie che Dio gli ha mostrato nel corso della vita",
+      "translation_quote": "le misericordie che Dio gli ha usato nel corso della vita"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

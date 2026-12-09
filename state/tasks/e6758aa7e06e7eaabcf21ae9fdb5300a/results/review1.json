@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5d51f82-fb47-4a82-ae02-e664eabe40ce",
+    "response_id": "chatcmpl-EtJTtcIGNT8e574nvKNm2icN24kBT",
+    "usage": {
+      "completion_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3668
+    }
+  },
+  "received_at": "2026-12-09T21:51:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "두 번째 문단",
+        "severity": "minor",
+        "source_quote": "“sword, pistol or knife”",
+        "suggested_fix": "“검이나 권총이나 칼”처럼 옮겨 무기 세 가지를 자연스럽게 구별해 주세요.",
+        "translation_quote": "“칼이나 권총이나 칼날”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

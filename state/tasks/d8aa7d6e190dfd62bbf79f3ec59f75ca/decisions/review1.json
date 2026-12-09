@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "Armed men leading a prisoner",
+      "suggested_fix": "Beväpnade män som leder en fånge",
+      "translation_quote": "Beväpnade män för en fånge"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "This is an example to all those who from obstinate blindness should commit such deeds.",
+      "suggested_fix": "Detta är ett exempel för alla som i sin förhärdade blindhet skulle begå sådana gärningar.",
+      "translation_quote": "Detta är en varning till alla som i sin förhärdade blindhet skulle begå sådana gärningar."
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "come to a bad end",
+      "suggested_fix": "slutar illa",
+      "translation_quote": "går en ond bråd död till mötes"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

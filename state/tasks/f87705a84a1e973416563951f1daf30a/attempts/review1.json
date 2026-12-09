@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo che inizia «Questo amore per gli uomini non deve…»\",\"severity\":\"major\",\"source_quote\":\"“Our walk should be such that even the blasphemer must know inwardly that we have dealt fairly with him.”\",\"suggested_fix\":\"Sostituire «La nostra condotta dovrebbe essere tale che persino il bestemmiatore sappia nel profondo che ci siamo comportati correttamente con lui» con «La nostra condotta dovrebbe essere tale che persino chi bestemmia sappia nel profondo che ci siamo comportati correttamente con lui»; in alternativa «il blasfemo» se inteso come persona che bestemmia.\",\"translation_quote\":\"«La nostra condotta dovrebbe essere tale che persino il bestemmiatore sappia nel profondo che ci siamo comportati correttamente con lui»\"},{\"location\":\"HTML, paragrafo che inizia «Un’ultima cosa.»\",\"severity\":\"major\",\"source_quote\":\"“All this is as a tinkling cymbal and sounding brass if our end motive is not right.”\",\"suggested_fix\":\"Correggere «Tutto questo è come un cembalo tintinnante e uno squillante se il movente ultimo non è giusto» in «Tutto questo è come un cembalo tintinnante e un bronzo risonante se il movente ultimo non è giusto».\",\"translation_quote\":\"«Tutto questo è come un cembalo tintinnante e uno squillante se il movente ultimo non è giusto»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1386,
+    "content_evidence_truncated": false,
+    "content_sha256": "29da5b42701c09571d2c1fbfcb2f94b1951228de149b29d1aa5a71028ff0f0a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10670,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9567,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11016
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

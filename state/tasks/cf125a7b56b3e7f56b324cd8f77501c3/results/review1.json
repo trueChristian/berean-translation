@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f5cfa19b-b23e-4d1c-9cdf-f84bd3be9b3d",
+    "response_id": "chatcmpl-EtJVXaGq3yQzazvdWkAZdshIAA6a3",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7967
+    }
+  },
+  "received_at": "2026-12-09T21:51:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "재세례파 탄압을 다루는 문단",
+        "severity": "major",
+        "source_quote": "But as the streets of Europe ran with the blood of the Anabaptists, as they were now called, this despised and mistreated church continued to grow.",
+        "suggested_fix": "그러나 이제 재세례파라 불리게 된 이들이 유럽의 거리에서 피 흘리며 죽어 가는 가운데서도, 멸시와 학대를 당한 이 교회는 계속 성장했습니다.",
+        "translation_quote": "그러나 이제 재세례파라 불리게 된 이들이 유럽의 거리들을 피로 물들이는 가운데서도, 멸시와 학대를 당한 이 교회는 계속 성장했습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

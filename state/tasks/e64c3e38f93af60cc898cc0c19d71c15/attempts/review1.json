@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о Десяти заповедях\",\"severity\":\"major\",\"source_quote\":\"The last commandment, “Thou shalt not covet,” deals entirely with inward dispositions\",\"suggested_fix\":\"«Последняя заповедь „Не пожелай жены ближнего твоего…“» не требуется; сохраните краткую форму цитаты, но замените «пожелал чужого» далее на «был алчен»/«предавался алчности», поскольку источник говорит о завистливой алчности, а не только о желании чужой собственности.\",\"translation_quote\":\"«Не пожелай»… «Если да, значит, я пожелал чужого»\"},{\"location\":\"Абзац о видимой церкви и Константине\",\"severity\":\"major\",\"source_quote\":\"It allowed itself to be mixed in increasing measure with wrong doctrines and wrong practices.\",\"suggested_fix\":\"«Она позволяла все больше смешиваться с ложными учениями и неправильной практикой».\",\"translation_quote\":\"«Церковь позволила все больше смешивать себя с ложными учениями и порочными практиками»\"},{\"location\":\"Абзац о церковной дисциплине\",\"severity\":\"major\",\"source_quote\":\"or failing in that, to step outside the camp to start anew\",\"suggested_fix\":\"«или, если этого не удается, выйти за стан, чтобы начать заново»\",\"translation_quote\":\"«а если этого не происходит — выходить за стан, чтобы начать заново»\"},{\"location\":\"Раздел «Не просто доброжелательность или доброта», абзац о плодах праведности\",\"severity\":\"major\",\"source_quote\":\"Philippians 1:11 reads, “Being filled with the fruits of righteousness, which are by Jesus Christ, unto the glory and praise of God.”\",\"suggested_fix\":\"«Послание к Филиппийцам 1:11 гласит: „будучи исполнены плодов праведности, которые через Иисуса Христа, к славе и похвале Бога“».\",\"translation_quote\":\"«Будучи исполнены плодов праведности, которые Иисусом Христом, в славу и похвалу Божию»\"},{\"location\":\"Раздел «Не просто доброжелательность или доброта», следующий абзац о Ефесской церкви\",\"severity\":\"major\",\"source_quote\":\"It was a church of patience—patience apparently in the midst of persecution for Christ’s sake.\",\"suggested_fix\":\"«Это была церковь терпения — по-видимому, проявлявшая терпение среди гонений за Христа».\",\"translation_quote\":\"«Она была терпелива — по-видимому, терпела гонения за Христа»\"},{\"location\":\"Раздел «Не просто доброжелательность или доброта», абзац о Ефесской церкви\",\"severity\":\"major\",\"source_quote\":\"He would take away their candlestick. That is, He would remove their testimony.\",\"suggested_fix\":\"«Он уберет их светильник. То есть лишит их свидетельства».\",\"translation_quote\":\"«Он сдвинет светильник их. То есть Он отнимет у них свидетельство»\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 3839,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4dd1211bfdfc20e19ec7dec54865012979a952055f9f0b994b9390952fe6aa2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11299
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

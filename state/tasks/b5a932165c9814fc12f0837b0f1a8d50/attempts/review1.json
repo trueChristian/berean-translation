@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"...Ready for either or both!\",\"suggested_fix\":\"...¡Listo para una u otra, o para ambas!\",\"translation_quote\":\"...¡Listo para una cosa o para ambas!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 271,
+    "content_evidence_truncated": false,
+    "content_sha256": "a846e062e942bf8347285ad8119e61eea0f773a80facae05dc0a94a7d0cb6901",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3617
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3211
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 920,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 770,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3495,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2392,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4415
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 9, sentence beginning “The need of the hour”",
+      "severity": "major",
+      "source_quote": "“The need of the hour for today’s ministry is believing scholarship joined with earnest spirituality”",
+      "suggested_fix": "“Mahitaji ya huduma ya leo ni usomi unaoongozwa na imani, ukiunganishwa na hali ya kiroho yenye bidii”",
+      "translation_quote": "“Mahitaji ya huduma ya leo ni elimu yenye imani, ikiunganishwa na hali ya kiroho yenye bidii”"
+    }
+  ],
   "id": "c9dbc69f001681a1058fd2c5b8376b45",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swa",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/162ef4143c152b1ccbedbf5437c0bb1b7836283038e91330f0b022f4425a49fb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08692,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

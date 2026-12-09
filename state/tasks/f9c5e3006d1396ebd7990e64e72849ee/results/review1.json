@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "38d15c14-62bb-40c2-ab28-18cc5e19c857",
+    "response_id": "chatcmpl-EtJTUwKbpuXQnnr85VZhdS2tSAo9h",
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2480
+    }
+  },
+  "received_at": "2026-12-09T21:51:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第1至第4节首行（四处重复）",
+        "severity": "major",
+        "source_quote": "“Have Thine own way, Lord! Have Thine own way!”",
+        "suggested_fix": "将四处的“主啊，愿你随心所愿！愿你随心所愿！”改为“主啊，愿你照你的旨意行！愿你照你的旨意行！”",
+        "translation_quote": "“主啊，愿你随心所愿！愿你随心所愿！”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

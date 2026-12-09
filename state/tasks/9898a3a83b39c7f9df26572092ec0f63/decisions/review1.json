@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “In My bosom thou wilt find”",
+      "severity": "major",
+      "source_quote": "I am thy Shelter in the time of storm.",
+      "suggested_fix": "אני מחסה לך בעת סערה.",
+      "translation_quote": "אני מחסך בעת סערה."
+    },
+    {
+      "location": "Poem, stanza beginning “Art thou crushed beneath a grief”",
+      "severity": "minor",
+      "source_quote": "Art thou crushed beneath a grief,",
+      "suggested_fix": "האם אתה כורע תחת צער כבד,",
+      "translation_quote": "האם אתה כרוך תחת צער כבד,"
+    },
+    {
+      "location": "Poem, stanza beginning “Hast thou been wounded, hurt, dismayed”",
+      "severity": "minor",
+      "source_quote": "Hast thou been wounded, hurt, dismayed,",
+      "suggested_fix": "האם נפצעת, נפגעת ואיבדת את רוחך,",
+      "translation_quote": "האם נפצעת, נפגעת ונמלאת תדהמה,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

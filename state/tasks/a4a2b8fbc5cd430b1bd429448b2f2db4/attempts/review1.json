@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stycke 4\",\"severity\":\"major\",\"source_quote\":\"He realized they taught and practiced some things differently than what his church fathers had taught him.\",\"suggested_fix\":\"Han insåg att de lärde ut och praktiserade en del saker annorlunda än vad kyrkofäderna hade lärt honom.\",\"translation_quote\":\"Han insåg att de lärde ut och praktiserade en del saker annorlunda än vad hans kyrkofäder hade lärt honom.\"},{\"location\":\"HTML, stycke 18\",\"severity\":\"major\",\"source_quote\":\"He portrayed them as proud, pernicious troublemakers, sons of Satan.\",\"suggested_fix\":\"Han framställde dem som stolta, fördärvliga bråkmakare, Satans söner.\",\"translation_quote\":\"Han framställde dem som stolta, fördärvliga bråkmakare, Satans söner.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 825,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d8d479673496b0fd4dda1ffbd78defd2cb237504a8520dd7617d902443bc43a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7203
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

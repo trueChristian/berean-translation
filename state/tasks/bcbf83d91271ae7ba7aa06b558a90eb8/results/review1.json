@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a599a81c-6a29-4fc4-b6d8-b43afaa06c5a",
+    "response_id": "chatcmpl-EtJU4FIPa087ptyvjHhfLeKwWJ4aA",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7908
+    }
+  },
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "THE SACRIFICE OF TIME, Horatius Bonar quotation",
+        "severity": "minor",
+        "source_quote": "“Fling ease and self away”",
+        "suggested_fix": "Överväg en formulering som bättre återger att man ska avstå från bekvämlighet och sitt eget jag, till exempel: ”Lägg bekvämlighet och självet åt sidan.”",
+        "translation_quote": "”Kasta bort lättja och själviskhet”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

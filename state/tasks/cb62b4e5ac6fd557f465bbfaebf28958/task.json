@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 9658
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 866,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 700,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9968,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8865,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10834
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Instruct Your Children, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“parents, and not Sabbath School teachers, are Divinely required to educate their little ones.”",
+      "suggested_fix": "«οι γονείς, και όχι οι δάσκαλοι του Κυριακού σχολείου, έχουν θεϊκή εντολή να εκπαιδεύουν τα μικρά τους.»",
+      "translation_quote": "«οι γονείς, και όχι οι δάσκαλοι του κατηχητικού σχολείου, έχουν θεϊκή εντολή να εκπαιδεύουν τα μικρά τους.»"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:29+00:00",
   "id": "cb62b4e5ac6fd557f465bbfaebf28958",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ell",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/53502f2e08988598b6a5a30299020f2d88c7a4246cf92baded5c766207c9f105.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.090135,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

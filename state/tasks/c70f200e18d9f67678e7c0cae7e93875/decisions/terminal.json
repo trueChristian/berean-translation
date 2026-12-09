@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First stanza, fourth line",
+      "severity": "minor",
+      "source_quote": "Are full of trouble and full of care;",
+      "suggested_fix": "zijn vol problemen en vol zorgen;",
+      "translation_quote": "is vol zorgen en vol verdriet;"
+    },
+    {
+      "location": "Second stanza, first line",
+      "severity": "minor",
+      "source_quote": "Weary and homesick and distressed,",
+      "suggested_fix": "Moe, heimweevol en van streek,",
+      "translation_quote": "Moe, heimweevol en bedroefd,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

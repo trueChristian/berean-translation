@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"live in quietness and peace\",\"suggested_fix\":\"شوہر اور بیوی کا سکون اور امن کے ساتھ رہنا\",\"translation_quote\":\"خاموشی اور امن کے ساتھ رہنا\"},{\"location\":\"Second numbered list, item 1\",\"severity\":\"minor\",\"source_quote\":\"holy composedness of mind\",\"suggested_fix\":\"محبت اور ذہنی سکون کی ان مشقوں\",\"translation_quote\":\"محبت اور ذہنی پاکیزگی کی ان مشقوں\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 583,
+    "content_evidence_truncated": false,
+    "content_sha256": "7da76db88a8653d3f73f91a5e385a5ad01db53aa0193ba2e9db8508fbd99def3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5064,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3961,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5900
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

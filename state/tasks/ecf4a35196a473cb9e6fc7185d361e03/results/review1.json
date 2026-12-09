@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf5cb4be-3756-4cec-b0cc-1e2ca18297b6",
+    "response_id": "chatcmpl-EtJUAzeCWD3md0zgpup1cu8Qq4OjB",
+    "usage": {
+      "completion_tokens": 953,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6226,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5123,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7179
+    }
+  },
+  "received_at": "2026-12-09T21:51:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paroles de l’hymne, strophe 9, vers 1",
+        "severity": "major",
+        "source_quote": "“Ten thousand thousand precious gifts”",
+        "suggested_fix": "« Cent millions de dons précieux »",
+        "translation_quote": "« Dix millions de dons précieux »"
+      },
+      {
+        "location": "Paroles de l’hymne, strophe 9, vers 3–4",
+        "severity": "major",
+        "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+        "suggested_fix": "« Et le dernier est un cœur joyeux / qui goûte ces dons avec joie. »",
+        "translation_quote": "« et le dernier n’est pas un cœur joyeux / qui goûte ces dons avec joie. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“This conference was sponsored by the wife and children of the late John Overholt”\",\"suggested_fix\":\"Use a verb meaning “was sponsored by,” such as «Το συνέδριο υποστηρίχθηκε από…», rather than one meaning “was organized by.”\",\"translation_quote\":\"«Το συνέδριο διοργανώθηκε από τη σύζυγο και τα παιδιά του εκλιπόντος John Overholt»\"},{\"location\":\"Fifth paragraph\",\"severity\":\"minor\",\"source_quote\":\"“We frequently reprint articles from revival preachers and histories”\",\"suggested_fix\":\"Clarify that the magazine reprints articles by revival preachers and historical accounts; for example, «άρθρα από κήρυκες αναζωπύρωσης και ιστορικά κείμενα».\",\"translation_quote\":\"«Συχνά αναδημοσιεύουμε άρθρα από κήρυκες και χρονικά αναζωπύρωσης»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1076,
+    "content_evidence_truncated": false,
+    "content_sha256": "e2a6d5e0daddace6d5d27410586353909e724883e9d98d1a8c7777351ec4c34f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4927
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

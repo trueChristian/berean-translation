@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “De apostel geeft de remedie”, sentence listing Christ’s roles",
+      "severity": "major",
+      "source_quote": "He is the Author and Finisher of our faith.",
+      "suggested_fix": "Hij is de Grondlegger en Voleinder van ons geloof.",
+      "translation_quote": "Hij is de Voleinder en Voleinder van ons geloof."
+    },
+    {
+      "location": "Paragraph beginning “De apostel geeft de remedie”, sentence describing Christ as the Reward",
+      "severity": "minor",
+      "source_quote": "The Reward to Whom we look for all things that were done through Him and unto Him.",
+      "suggested_fix": "De Beloning op wie wij zien voor alles wat door Hem en tot Hem is gedaan.",
+      "translation_quote": "De Beloning van wie wij alles verwachten wat door Hem en voor Hem is gedaan."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

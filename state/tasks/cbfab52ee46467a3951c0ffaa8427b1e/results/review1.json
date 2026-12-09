@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1402fdd-62a5-41e5-87a6-417338c2cc0f",
+    "response_id": "chatcmpl-EtJWDFWpGC5tYEnOG0A3FM0Zm3hMR",
+    "usage": {
+      "completion_tokens": 464,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2601
+    }
+  },
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 1문단",
+        "severity": "minor",
+        "source_quote": "after being discharged for bad conduct",
+        "suggested_fix": "불량한 행실로 해고된 뒤",
+        "translation_quote": "부정행위로 해고된 뒤"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

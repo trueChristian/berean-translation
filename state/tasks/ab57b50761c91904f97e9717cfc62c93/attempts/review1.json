@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third paragraph\",\"severity\":\"minor\",\"source_quote\":\"“We are led by a supernatural Captain”\",\"suggested_fix\":\"«Vi ledes av en overnaturlig kaptein»\",\"translation_quote\":\"«Vi ledes av en overnaturlig fører»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 299,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd31e23aa9fe2979d746872fb7f0487fcf49df810e60ab8c3ec13b771920d97a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 456,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 364,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2748
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7a09d4f-2134-46d2-9b1f-8c2fb985c23b",
+    "response_id": "chatcmpl-EtJTT69KSEJyHHfHlaIjpcEXevy7O",
+    "usage": {
+      "completion_tokens": 672,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1925,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 822,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2597
+    }
+  },
+  "received_at": "2026-12-09T21:51:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first poem, line 1",
+        "severity": "minor",
+        "source_quote": "I am the clay.",
+        "suggested_fix": "Byt ”jag är leret” mot ”jag är leran”.",
+        "translation_quote": "jag är leret."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

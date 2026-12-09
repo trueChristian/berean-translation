@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3011
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 218,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3252,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2149,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3470
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "제6연 4행",
+      "severity": "major",
+      "source_quote": "Potential fruits which now are spurned.",
+      "suggested_fix": "이제 외면받는 잠재력에서 열매가 맺히리라.",
+      "translation_quote": "이제 외면받는 잠재된 열매들이 맺히리라."
+    },
+    {
+      "location": "제8연 4행",
+      "severity": "major",
+      "source_quote": "Of service true for which He yearns.",
+      "suggested_fix": "그분께서 바라시는 참된 섬김을.",
+      "translation_quote": "그분께서 바라시는 참된 섬김을."
+    },
+    {
+      "location": "제13연 4행",
+      "severity": "major",
+      "source_quote": "That altar’s still a welcome end.",
+      "suggested_fix": "저 제단의 끝 또한 기꺼이 맞이하리라.",
+      "translation_quote": "저 제단도 기꺼이 맞이할 마지막 자리라네."
+    }
+  ],
   "id": "e2fc35887dd73a7cd43b3a5aba1c4ba6",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "kor",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/02ea399276c4482d3333069d4c90dd8d10f3f8709c2fd29860553678ac1e0ed4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086525,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "bb20efbea22327cfead013e0a4926ca9959d89abcb83dcb4c37aed0709f00041",
   "translation_model_actual": "gpt-6-luna"

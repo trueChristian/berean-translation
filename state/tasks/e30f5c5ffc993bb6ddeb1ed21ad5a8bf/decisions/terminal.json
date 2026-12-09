@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Siste avsnitt, sitatet fra Salme 133:1",
+      "severity": "minor",
+      "source_quote": "“how good and how pleasant it is for brethren to dwell together in unity!”",
+      "suggested_fix": "«Se, hvor godt og behagelig det er når brødre bor sammen i enhet!»",
+      "translation_quote": "«Se, hvor godt og vakkert det er når brødre bor sammen i enhet!»"
+    },
+    {
+      "location": "Avsnitt 4",
+      "severity": "minor",
+      "source_quote": "“with his own vendettas and loves and prides”",
+      "suggested_fix": "«med sine egne hevntanker, kjærligheter og stoltheter»",
+      "translation_quote": "«sine egne fiender, kjærligheter og stoltheter»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

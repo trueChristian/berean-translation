@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "“the professed camp of the Lord”",
+      "suggested_fix": "“el campamento de quienes profesan seguir al Señor”",
+      "translation_quote": "“el campamento declarado del Señor”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“not the sugar candy”",
+      "suggested_fix": "“no el caramelo”",
+      "translation_quote": "“no el dulce de azúcar”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

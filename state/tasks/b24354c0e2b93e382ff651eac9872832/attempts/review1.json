@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Tabel keuangan, baris “Tape Ministry Donations”\",\"severity\":\"minor\",\"source_quote\":\"Tape Ministry Donations\",\"suggested_fix\":\"Donasi Pelayanan Kaset\",\"translation_quote\":\"Donasi Pelayanan Rekaman\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 279,
+    "content_evidence_truncated": false,
+    "content_sha256": "25fad0a6624df019ee91b132817286640f758aed91c61fa55360802512fed081",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 524,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 444,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3575,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2472,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4099
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

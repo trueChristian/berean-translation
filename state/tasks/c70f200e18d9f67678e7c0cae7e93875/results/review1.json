@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27d1d62f-e3ea-4b22-8c17-efdc07fe6426",
+    "response_id": "chatcmpl-EtJTkRVEYka4URpeblU5OCA9LYl5m",
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2505
+    }
+  },
+  "received_at": "2026-12-09T21:51:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, fourth line",
+        "severity": "minor",
+        "source_quote": "Are full of trouble and full of care;",
+        "suggested_fix": "zijn vol problemen en vol zorgen;",
+        "translation_quote": "is vol zorgen en vol verdriet;"
+      },
+      {
+        "location": "Second stanza, first line",
+        "severity": "minor",
+        "source_quote": "Weary and homesick and distressed,",
+        "suggested_fix": "Moe, heimweevol en van streek,",
+        "translation_quote": "Moe, heimweevol en bedroefd,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

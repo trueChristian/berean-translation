@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0dbe7f4c-8722-49ae-89ec-d1cc09455ba6",
+    "response_id": "chatcmpl-EtJVZ1OZ4cRkiNLdIyLnVBkygEfXa",
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5447
+    }
+  },
+  "received_at": "2026-12-09T21:51:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 9, quotation beginning “Embora conhecessem a Deus”",
+        "severity": "major",
+        "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+        "suggested_fix": "“Embora conhecessem a Deus, não o quiseram ter em seus pensamentos.”",
+        "translation_quote": "“Embora conhecessem a Deus, não o glorificaram como Deus.”"
+      },
+      {
+        "location": "Paragraph 6, quotation about growing in grace and knowledge",
+        "severity": "minor",
+        "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+        "suggested_fix": "“crescer na graça e no conhecimento de nosso Senhor Jesus Cristo”",
+        "translation_quote": "“crescer na graça e no conhecimento de nosso Senhor e Salvador Jesus Cristo”"
+      },
+      {
+        "location": "Paragraph 12, final paragraph",
+        "severity": "minor",
+        "source_quote": "“the God of the facts”",
+        "suggested_fix": "“o Deus dos fatos”",
+        "translation_quote": "“o Deus por trás dos fatos”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

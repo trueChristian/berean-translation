@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Herren sände också broder Flyod tillbaka”",
+      "severity": "major",
+      "source_quote": "We are trusting God to visit him some time in the near future.",
+      "suggested_fix": "Vi litar på att Gud ska besöka honom någon gång inom en nära framtid.",
+      "translation_quote": "Vi litar på att Gud ska låta oss besöka honom någon gång inom en nära framtid."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

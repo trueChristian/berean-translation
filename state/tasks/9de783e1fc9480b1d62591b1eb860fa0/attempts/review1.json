@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"El libro, cita sobre la responsabilidad del cabeza de familia\",\"severity\":\"minor\",\"source_quote\":\"“Moreover, the master of a family needs to preach to his own family”\",\"suggested_fix\":\"«Además, el cabeza de familia necesita predicar a su propia familia, como lo hace un maestro de escuela con sus alumnos»\",\"translation_quote\":\"«Además, el cabeza de familia necesita enseñar a su propia familia, como lo hace un maestro de escuela con sus alumnos»\"},{\"location\":\"El desafío, última oración\",\"severity\":\"minor\",\"source_quote\":\"“our good pastor and shepherd, Jesus Christ”\",\"suggested_fix\":\"«nuestro buen pastor, Jesucristo»\",\"translation_quote\":\"«nuestro buen pastor y pastor de ovejas, Jesucristo»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 799,
+    "content_evidence_truncated": false,
+    "content_sha256": "605c07399eea5672efb25d265289fe50e3d749edc19980840b1492f8238bb6f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6606,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5503,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7492
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

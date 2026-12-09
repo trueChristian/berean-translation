@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98b987ed-790e-4c84-829e-f2363101cffd",
+    "response_id": "chatcmpl-EtJXEtNVAsRHakSQFI2Twpiw7bnus",
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2049,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3831
+    }
+  },
+  "received_at": "2026-12-09T21:51:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Siste avsnitt, sitatet fra Salme 133:1",
+        "severity": "minor",
+        "source_quote": "“how good and how pleasant it is for brethren to dwell together in unity!”",
+        "suggested_fix": "«Se, hvor godt og behagelig det er når brødre bor sammen i enhet!»",
+        "translation_quote": "«Se, hvor godt og vakkert det er når brødre bor sammen i enhet!»"
+      },
+      {
+        "location": "Avsnitt 4",
+        "severity": "minor",
+        "source_quote": "“with his own vendettas and loves and prides”",
+        "suggested_fix": "«med sine egne hevntanker, kjærligheter og stoltheter»",
+        "translation_quote": "«sine egne fiender, kjærligheter og stoltheter»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

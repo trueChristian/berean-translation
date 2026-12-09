@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "“yet all the while scarcely thinking but that He will protect him without any prayer at all”",
+      "suggested_fix": "Replace the clause with wording conveying that he scarcely considers anything other than that God will protect him without any prayer, for example: «مگر اس کے باوجود اسے بمشکل ہی یہ خیال آتا ہے کہ شاید خدا بغیر کسی دعا کے اُس کی حفاظت نہ کرے»",
+      "translation_quote": "“مگر ساتھ ہی اسے شاذ ہی یہ خیال آتا ہے کہ خدا کسی دعا کے بغیر بھی اُس کی حفاظت کرے گا؟”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

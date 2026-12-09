@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第8段，35岁生日",
+      "severity": "minor",
+      "source_quote": "On his 35<sup>th</sup> birthday",
+      "suggested_fix": "在他35岁生日那天",
+      "translation_quote": "在他35<sup>岁</sup>生日那天"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

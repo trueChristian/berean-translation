@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0396d35a-aac8-44eb-bf04-0c1806685501",
+    "response_id": "chatcmpl-EtJTUXQzfx6ncY0OIR15JPLjgEGHY",
+    "usage": {
+      "completion_tokens": 301,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3562,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2459,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3863
+    }
+  },
+  "received_at": "2026-12-09T21:51:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Основной текст, абзац 3",
+        "severity": "major",
+        "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+        "suggested_fix": "«книги, стремящиеся вовлечь в свои сети движение домашних церквей и радикальное христианское движение»",
+        "translation_quote": "«книги стремятся вовлечь в свои ряды домашние церкви и радикальное христианское движение»"
+      },
+      {
+        "location": "Основной текст, абзац 4",
+        "severity": "major",
+        "source_quote": "“Charity Ministries of Lancaster County, Pennsylvania”",
+        "suggested_fix": "«служения „Чарити“ округа Ланкастер, штат Пенсильвания»",
+        "translation_quote": "«служения „Чарити“ в округе Ланкастер, штат Пенсильвания»"
+      },
+      {
+        "location": "Основной текст, абзац 5",
+        "severity": "major",
+        "source_quote": "“challenging Puritan writers and Methodist circuit riders”",
+        "suggested_fix": "«авторов-пуритан, побуждающих к размышлению, и методистских проповедников-разъездных»",
+        "translation_quote": "«вдохновляющие авторов-пуритан и методистских проповедников-разъездных»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

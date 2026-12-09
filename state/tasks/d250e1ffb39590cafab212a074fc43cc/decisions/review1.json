@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Los relatos de las Escrituras…»",
+      "severity": "minor",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "«crecer en la gracia y el conocimiento del Señor Jesucristo»",
+      "translation_quote": "«crecer en la gracia y el conocimiento de nuestro Señor y Salvador Jesucristo»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

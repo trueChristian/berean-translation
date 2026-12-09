@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2615
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 715,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2969,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1866,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3684
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 2, Mr. Robe quotation",
+      "severity": "major",
+      "source_quote": "“they were by nature the children of the Devil, while they were in the state of unbelief”",
+      "suggested_fix": "Replace “بے ایمانی کی حالت” with “بے اعتقادی کی حالت” (or another clear Urdu rendering of lack of faith), preserving the meaning of unbelief rather than dishonesty.",
+      "translation_quote": "“جب تک وہ بے ایمانی کی حالت میں ہیں، فطرتاً شیطان کے بچے ہیں”"
+    },
+    {
+      "location": "Title",
+      "severity": "major",
+      "source_quote": "“Dry-Eyed Teaching”",
+      "suggested_fix": "Translate the title to convey teaching or preaching without tears or visible emotion, for example: “بے آنسو تعلیم”۔",
+      "translation_quote": "“بے اثر تعلیم”"
+    }
+  ],
   "id": "defbcea646c419ed8a0ae35c4ee620e5",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4aed371e0501ee8917be2fd94e8145c3f944cf5bb1c5eef3b69a7ef4b57b2e17.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086545,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e788601bd8fc9c96f8ae17387f7dcea5e61b28de7e942ea2f9e9fefc228ff946",
   "translation_model_actual": "gpt-6-luna"

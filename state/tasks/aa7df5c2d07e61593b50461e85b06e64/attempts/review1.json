@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הנחיה 2, תיאור הנפש הפגיעה\",\"severity\":\"minor\",\"source_quote\":\"A peevish, froward mind is like a sore and ulcerated member\",\"suggested_fix\":\"אדם רגזן ועיקש דומה לאיבר פצוע ומוכה כיבים\",\"translation_quote\":\"אדם רגזן ועיקש דומה לאיבר פצוע ומכויב\"},{\"location\":\"הנחיה 3, פתיחת הסעיף\",\"severity\":\"minor\",\"source_quote\":\"talking it out hotly doth blow the fire, and increase the flame\",\"suggested_fix\":\"ויכוח סוער מלבה את האש ומגביר את הלהבה\",\"translation_quote\":\"דיבור נלהב מלבה את האש ומגביר את הלהבה\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 740,
+    "content_evidence_truncated": false,
+    "content_sha256": "ebe66e73eee27f82a89ae3269b21eaf5ee158797ecf7d4b7326b7138edba8231",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5790
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

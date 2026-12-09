@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f9e8bec8-ff8a-490e-8054-99502d02cff7",
+    "response_id": "chatcmpl-EtJUoEBswSzaqtpwBx8yq8z3RXuGv",
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1866,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3684
+    }
+  },
+  "received_at": "2026-12-09T21:51:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, Mr. Robe quotation",
+        "severity": "major",
+        "source_quote": "“they were by nature the children of the Devil, while they were in the state of unbelief”",
+        "suggested_fix": "Replace “بے ایمانی کی حالت” with “بے اعتقادی کی حالت” (or another clear Urdu rendering of lack of faith), preserving the meaning of unbelief rather than dishonesty.",
+        "translation_quote": "“جب تک وہ بے ایمانی کی حالت میں ہیں، فطرتاً شیطان کے بچے ہیں”"
+      },
+      {
+        "location": "Title",
+        "severity": "major",
+        "source_quote": "“Dry-Eyed Teaching”",
+        "suggested_fix": "Translate the title to convey teaching or preaching without tears or visible emotion, for example: “بے آنسو تعلیم”۔",
+        "translation_quote": "“بے اثر تعلیم”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

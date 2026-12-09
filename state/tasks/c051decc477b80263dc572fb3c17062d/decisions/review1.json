@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第二段，罗布引文中关于不信者结局的句子",
+      "severity": "major",
+      "source_quote": "“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned.”",
+      "suggested_fix": "“如果他们一直如此直到末了，按照我们主明白的话，他们就要下地狱。”",
+      "translation_quote": "“如果他们一直如此直到末了，按照我们主明白的话，他们就会被定罪。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

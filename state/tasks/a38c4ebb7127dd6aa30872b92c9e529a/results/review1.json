@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e385c4e-37a7-407e-a4b3-a527343eb181",
+    "response_id": "chatcmpl-EtJWgMZtAOzehjbI0qU2X2BK3FY2h",
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7216
+    }
+  },
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 3, quotation about Addison’s birth",
+        "severity": "minor",
+        "source_quote": "“appeared weak and unlikely to live”",
+        "suggested_fix": "”verkade svag och hade små chanser att överleva”",
+        "translation_quote": "”verkade svag och osannolikt att överleva”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

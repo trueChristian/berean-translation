@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第1至第4节首行（四处重复）",
+      "severity": "major",
+      "source_quote": "“Have Thine own way, Lord! Have Thine own way!”",
+      "suggested_fix": "将四处的“主啊，愿你随心所愿！愿你随心所愿！”改为“主啊，愿你照你的旨意行！愿你照你的旨意行！”",
+      "translation_quote": "“主啊，愿你随心所愿！愿你随心所愿！”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

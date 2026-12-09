@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Последний абзац, цитата",
+      "severity": "major",
+      "source_quote": "“Behold, how good and how pleasant it is for brethren to dwell together in unity!”",
+      "suggested_fix": "«Вот, как хорошо и приятно братьям жить в единстве!»",
+      "translation_quote": "«Как хорошо и приятно жить братьям вместе!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

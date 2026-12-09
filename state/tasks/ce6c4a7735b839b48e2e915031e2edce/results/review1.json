@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7ca3792-997b-4b35-9ea8-3d99edb8cef2",
+    "response_id": "chatcmpl-EtJVQyAQGoD7mq1IJxFCsLTkBnwYe",
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 586,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3681,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2578,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4375
+    }
+  },
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "8번째 문단",
+        "severity": "minor",
+        "source_quote": "“by a wise and discriminating use of innocent recreation”",
+        "suggested_fix": "“지혜롭고 분별력 있게 무해한 여가 활동을 활용하여”",
+        "translation_quote": "“무고하고 분별 있게 여가 활동을 활용하여”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

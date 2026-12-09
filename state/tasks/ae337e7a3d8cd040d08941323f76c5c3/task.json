@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 7943
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 563,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8297,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7194,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8860
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة الثالثة، الاستشهاد بأفسس 6:5-6",
+      "severity": "major",
+      "source_quote": "“one that ruleth well his own house, having his children in subjection with all gravity. For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
+      "suggested_fix": "«مدبّرًا بيته حسنًا، له أولاد في الخضوع بكل وقار. لأنه إن كان أحد لا يعرف أن يدبّر بيته، فكيف يعتني بكنيسة الله؟» (تيموثاوس الأولى 3: 5، 6).",
+      "translation_quote": "«مدبّرًا بيته حسنًا، له أولاد في الخضوع بكل وقار. لأنه إن كان أحد لا يعرف أن يدبّر بيته، فكيف يعتني بكنيسة الله؟» (تيموثاوس الأولى 3: 5، 6)."
+    },
+    {
+      "location": "فقرة «أدّبوا أطفالكم»، الآية الأخيرة",
+      "severity": "major",
+      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying” (Prov. 19:18).",
+      "suggested_fix": "«أدّب ابنك ما دام هناك رجاء، ولا تشفق عليه بسبب بكائه» (أمثال 19: 18).",
+      "translation_quote": "«أدب ابنك إذ يوجد رجاء، ولا ترفع نفسك إلى إماتته» (أمثال 19: 18)."
+    },
+    {
+      "location": "فقرة «أدّبوا أطفالكم»، المثل الختامي",
+      "severity": "major",
+      "source_quote": "“Spare the rod, and you spoil the child; use it not on him, and you lay up one for your own back.”",
+      "suggested_fix": "«أمسك العصا عن الطفل فتفسده؛ ولا تستخدمها عليه، فتدخر واحدة لظهرك أنت.»",
+      "translation_quote": "«من يبخل بالعصا يفسد الطفل؛ ولا تستخدمها عليه، فتدخر واحدة لظهرك أنت.»"
+    },
+    {
+      "location": "فقرة «انتبهوا جيدًا إلى التأثيرات...»، وصف الأمور التي لا ينبغي إدخالها إلى البيت",
+      "severity": "major",
+      "source_quote": "“not by introducing carnal and worldly things”",
+      "suggested_fix": "«لا بإدخال الأمور الجسدية والشهوانية والدنيوية»",
+      "translation_quote": "«لا بإدخال الأمور الجسدية والدنيوية»"
+    }
+  ],
   "id": "ae337e7a3d8cd040d08941323f76c5c3",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ara",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/53502f2e08988598b6a5a30299020f2d88c7a4246cf92baded5c766207c9f105.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.090134,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

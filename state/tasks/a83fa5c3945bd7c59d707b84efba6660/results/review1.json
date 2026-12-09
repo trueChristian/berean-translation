@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4707a767-c2c1-4d6a-813b-43ff3dec283b",
+    "response_id": "chatcmpl-EtJTg5pjfAyy3df6NE9bWOhKBtTbH",
+    "usage": {
+      "completion_tokens": 118,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9085
+    }
+  },
+  "received_at": "2026-12-09T21:51:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम से तीसरा अनुच्छेद, भाई फ्लॉयड के बारे में",
+        "severity": "major",
+        "source_quote": "We are trusting God to visit him some time in the near future.",
+        "suggested_fix": "हम भरोसा करते हैं कि निकट भविष्य में परमेश्वर किसी समय उससे मिलने जाएगा।",
+        "translation_quote": "हम परमेश्वर पर भरोसा कर रहे हैं कि वह निकट भविष्य में किसी समय उनसे मिलने जाएगा।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

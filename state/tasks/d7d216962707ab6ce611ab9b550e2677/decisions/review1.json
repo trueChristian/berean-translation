@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Dio è un Dio meraviglioso”",
+      "severity": "major",
+      "source_quote": "“Lucifer the archangel was a beautiful music maker, singer perhaps.”",
+      "suggested_fix": "«l’arcangelo Lucifero era un creatore di musica meravigliosa, forse un cantante»",
+      "translation_quote": "«l’arcangelo Lucifero era un musicista, forse un cantante, di grande bellezza»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

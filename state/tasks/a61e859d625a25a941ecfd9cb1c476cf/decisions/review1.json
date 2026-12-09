@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “תפילה מתמדת”, paragraph 1",
+      "severity": "major",
+      "source_quote": "The Church of God was making persistent petitions to God on behalf of the Apostle Peter who was in jail.",
+      "suggested_fix": "כנסיית אלוהים הפצירה באלוהים בהתמדה למען השליח פטרוס שהיה בכלא.",
+      "translation_quote": "כנסיית אלוהים הפצירה בו בהתמדה למען השליח פטרוס שהיה בכלא."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

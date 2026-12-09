@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 10539
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1464,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1154,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10893,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9790,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12357
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph; “Purity” section, first and second paragraphs; “Love” section, first paragraph; “Guarding Against Hardness of Heart” section, paragraph beginning “But the Bible…”",
+      "severity": "major",
+      "source_quote": "“true, Bible-believing Christianity”; “the Bible is clear”; “what the Bible teaches”; “the Bible between our love to all men … and our love to our brothers in Christ”; “the Bible takes this matter of love a step further.”",
+      "suggested_fix": "In these instances, translate “Bible” as כתבי הקודש rather than תנ״ך, which specifically denotes the Old Testament. For example: “הנצרות האמיתית, המאמינה בכתבי הקודש”; “כתבי הקודש מצווים בבירור”; “מה שכתבי הקודש מלמדים”; and “כתבי הקודש מרחיבים צעד נוסף בעניין האהבה.”",
+      "translation_quote": "“הנצרות האמיתית, המאמינה בתנ״ך”; “התנ״ך מצווה בבירור”; “מה שהתנ״ך מלמד”; “משום שהתנ״ך מבחין בבירור”; “התנ״ך מרחיב צעד נוסף בעניין האהבה.”"
+    }
+  ],
   "id": "d4e47a4e516977e0b4c31af124e13882",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "heb",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0db8ce1a56954825353801f857e91ca914d96f6da99ed9305e0d2abe8e500824.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.091453,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6f3594246b035643bf9b0d7230b6844641a9c9b9f355ae5c5698a396a29780e0",
   "translation_model_actual": "gpt-6-luna"

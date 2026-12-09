@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 1문단\",\"severity\":\"minor\",\"source_quote\":\"after being discharged for bad conduct\",\"suggested_fix\":\"불량한 행실로 해고된 뒤\",\"translation_quote\":\"부정행위로 해고된 뒤\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 273,
+    "content_evidence_truncated": false,
+    "content_sha256": "1589b886d25d32ac518c1a2b874d520339e16973da1cb7e7dff43ab062addb18",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 464,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2601
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

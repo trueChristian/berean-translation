@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ee8b6c2-487d-4821-9db3-22c9e6113121",
+    "response_id": "chatcmpl-EtJTRBj3G20mk7X1dnqQD7AhDDU5V",
+    "usage": {
+      "completion_tokens": 216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7203
+    }
+  },
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stycke 4",
+        "severity": "major",
+        "source_quote": "He realized they taught and practiced some things differently than what his church fathers had taught him.",
+        "suggested_fix": "Han insåg att de lärde ut och praktiserade en del saker annorlunda än vad kyrkofäderna hade lärt honom.",
+        "translation_quote": "Han insåg att de lärde ut och praktiserade en del saker annorlunda än vad hans kyrkofäder hade lärt honom."
+      },
+      {
+        "location": "HTML, stycke 18",
+        "severity": "major",
+        "source_quote": "He portrayed them as proud, pernicious troublemakers, sons of Satan.",
+        "suggested_fix": "Han framställde dem som stolta, fördärvliga bråkmakare, Satans söner.",
+        "translation_quote": "Han framställde dem som stolta, fördärvliga bråkmakare, Satans söner."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

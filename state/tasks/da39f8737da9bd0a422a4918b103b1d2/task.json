@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3098
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 907,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 691,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3392,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2289,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4299
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “[Dessa skriftlärda]”",
+      "severity": "major",
+      "source_quote": "“[These scribes] take Him as their satisfaction”",
+      "suggested_fix": "[Dessa skriftlärda] tar honom som sin försoning",
+      "translation_quote": "“[Dessa skriftlärda] tar honom som sin tillfredsställelse”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Ja, också Fadern”",
+      "severity": "major",
+      "source_quote": "“They make of Christ, after His humanity, what the pope has made out of the saints”",
+      "suggested_fix": "De gör av Kristus enligt hans mänskliga natur vad påven har gjort av helgonen",
+      "translation_quote": "“De gör av Kristus, till hans mänskliga natur, vad påven har gjort av helgonen”"
+    }
+  ],
   "id": "da39f8737da9bd0a422a4918b103b1d2",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d0ba36947d42d004c1778154dbf32620be841110b9f9e3a81c9ed7ca4adbb9de.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086765,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2bcbf2b19332da78dee75d596ee52f345dc6c351d93715ac21d7ec942d4c9ef8",
   "translation_model_actual": "gpt-6-luna"

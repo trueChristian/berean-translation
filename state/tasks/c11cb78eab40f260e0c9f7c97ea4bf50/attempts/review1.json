@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Monsters of Cruelty\",\"suggested_fix\":\"Grymhetens monster\",\"translation_quote\":\"Grymhetens monster\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 219,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d6c26631f72e73e873cd35cef242156022d2b849a5369a6bd196739196e78cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 552,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3415
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f84f543f-8457-4be4-b246-8ec727b50c93",
+    "response_id": "chatcmpl-EtJTbPA1gpZvvfGrcyvr4UcQUfYpl",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4430
+    }
+  },
+  "received_at": "2026-12-09T21:51:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Main paragraph, sentence about finding examples of faith",
+        "severity": "major",
+        "source_quote": "“those examples of radical faith and pure worship around us”",
+        "suggested_fix": "Replace “imani yenye msimamo mkali” with “imani ya kujitoa kwa dhati” to convey wholehearted, radical faith without implying extremism.",
+        "translation_quote": "“mifano ya imani yenye msimamo mkali na ibada safi miongoni mwetu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

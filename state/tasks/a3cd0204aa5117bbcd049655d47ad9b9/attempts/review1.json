@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Frøken Perfekt, paragraph beginning «Denne flotte damen»\",\"severity\":\"major\",\"source_quote\":\"“To often we train our children for our convenience and for our testimony.”\",\"suggested_fix\":\"«Altfor ofte oppdrar vi barna for vår egen bekvemmelighets skyld og for vårt kristne vitnesbyrd.»\",\"translation_quote\":\"«Altfor ofte oppdrar vi barna for vår egen bekvemmelighets skyld og for å bevare vårt gode omdømme.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 505,
+    "content_evidence_truncated": false,
+    "content_sha256": "40c689659618cb85dda1b698cbea5c14bb34296e961badb5352128ab1c1aa1cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13365,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12262,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14272
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

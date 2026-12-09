@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“so gross in its impudence”\",\"suggested_fix\":\"Replace “so grof in sy brutaliteit” with “so grof in sy vermetelheid” to convey the source’s brazen insolence.\",\"translation_quote\":\"“so grof in sy brutaliteit”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 356,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ca1b2286b8c041be461e82236b1187e43e86fb0afe1579066327ae0346023f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3467,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2364,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4341
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

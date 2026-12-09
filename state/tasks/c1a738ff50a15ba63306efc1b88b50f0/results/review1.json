@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c671c5c-250c-404f-b294-03e20819d6f8",
+    "response_id": "chatcmpl-EtJUYBR98d8inau5djPlPa9AQ3eif",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5852
+    }
+  },
+  "received_at": "2026-12-09T21:51:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening paragraph",
+        "severity": "minor",
+        "source_quote": "This past election will go down in history",
+        "suggested_fix": "Η πρόσφατη εκλογή θα μείνει στην ιστορία",
+        "translation_quote": "Οι πρόσφατες εκλογές θα μείνουν στην ιστορία"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

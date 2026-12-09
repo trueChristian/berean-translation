@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5970
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 869,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 756,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6324,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5221,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7193
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Missionary section, paragraph beginning “I am reminded of an instance”",
+      "severity": "major",
+      "source_quote": "a group of unevangelized primitive people",
+      "suggested_fix": "غیر مبشر، نسبتاً غیر ترقی یافتہ مقامی لوگوں کے ایک گروہ",
+      "translation_quote": "ایک ایسے غیر مبشر ابتدائی دور کے لوگوں کے گروہ"
+    }
+  ],
   "id": "ecc3a3048a63a65dd6020c9b82dca467",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "urd",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 95,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/efb346751c204f563394c9ecec925ec3f2adb3d33f1228c648d2bc251cc2fa2b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08821,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "8284333926370de64cb36eeb7cc7d55f38026242019002da5f5d31a818981b4e",
   "translation_model_actual": "gpt-6-luna"

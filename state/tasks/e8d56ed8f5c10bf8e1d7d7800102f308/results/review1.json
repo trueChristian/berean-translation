@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f102d1c-f136-4be3-b18e-9088f365c7c0",
+    "response_id": "chatcmpl-EtJTc7VIZcaBXBzM8V0ZBWoUaf0Hx",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11695
+    }
+  },
+  "received_at": "2026-12-09T21:51:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Korintiërs 11:29–31 quotation",
+        "severity": "major",
+        "source_quote": "“not discerning the Lord’s body”",
+        "suggested_fix": "Change to: “omdat hy nie die liggaam van die Here onderskei nie.”",
+        "translation_quote": "“omdat hy nie die liggaam onderskei nie.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

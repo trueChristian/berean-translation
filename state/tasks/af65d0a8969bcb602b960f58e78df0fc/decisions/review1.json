@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第7段，耶利米引语",
+      "severity": "major",
+      "source_quote": "“Is not my word... like a hammer that breaketh the rock in pieces?”",
+      "suggested_fix": "改为：“我的话……岂不像能打碎磐石的大锤吗？”以保留原文省略号，不添加原文未包含的引语内容。",
+      "translation_quote": "“我的话岂不像火，又像能打碎磐石的大锤吗？”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

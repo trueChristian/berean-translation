@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 5",
+      "severity": "minor",
+      "source_quote": "I cite you to appear within three days before the judgment seat of God.",
+      "suggested_fix": "„Ich fordere dich auf, binnen drei Tagen vor dem Richterstuhl Gottes zu erscheinen.“",
+      "translation_quote": "Ich fordere dich vor, binnen drei Tagen vor dem Richterstuhl Gottes zu erscheinen."
+    },
+    {
+      "location": "HTML, Absatz 6",
+      "severity": "minor",
+      "source_quote": "those who from obstinate blindness should commit such deeds",
+      "suggested_fix": "„alle, die aus hartnäckiger Blindheit solche Taten begehen“",
+      "translation_quote": "alle, die aus hartnäckiger Blindheit solche Taten begehen sollten"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

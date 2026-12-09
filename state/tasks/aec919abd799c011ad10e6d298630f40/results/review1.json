@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00c92295-35c3-4d2a-a3e7-958b7d4e362e",
+    "response_id": "chatcmpl-EtJU6Ux7efsOVzE1ucKKlhamHGg8I",
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8467,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7364,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9187
+    }
+  },
+  "received_at": "2026-12-09T21:51:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Herren sände också broder Flyod tillbaka”",
+        "severity": "major",
+        "source_quote": "We are trusting God to visit him some time in the near future.",
+        "suggested_fix": "Vi litar på att Gud ska besöka honom någon gång inom en nära framtid.",
+        "translation_quote": "Vi litar på att Gud ska låta oss besöka honom någon gång inom en nära framtid."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

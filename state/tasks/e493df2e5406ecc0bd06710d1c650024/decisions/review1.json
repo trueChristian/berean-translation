@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Na hivyo watu kama Yehu…”",
+      "severity": "minor",
+      "source_quote": "“all the ambition in the world cannot keep an oil-less engine running.”",
+      "suggested_fix": "“tamaa yote ya makuu duniani haiwezi kuifanya injini isiyo na mafuta iendelee kufanya kazi.”",
+      "translation_quote": "“hamu kubwa kuliko zote haiwezi kuifanya injini isiyo na mafuta iendelee kufanya kazi.”"
+    },
+    {
+      "location": "Paragraph beginning “Bidii inaweza kutufikisha mbali…”",
+      "severity": "minor",
+      "source_quote": "“And they may well be the blood and guts, mind you, of a notoriously famous queen!”",
+      "suggested_fix": "“Na huenda zikawa damu na matumbo—kumbuka—ya malkia mashuhuri mwenye sifa mbaya!”",
+      "translation_quote": "“Na huenda zikawa damu na matumbo, fahamu, vya malkia mashuhuri mwenye sifa mbaya!”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

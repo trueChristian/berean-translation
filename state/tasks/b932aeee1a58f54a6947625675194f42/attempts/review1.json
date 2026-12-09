@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“...see again and love your fellow man.”\",\"suggested_fix\":\"Replace “ולאהוב את בני האדם סביבך” with “ולאהוב את בני האדם” to avoid adding a location not stated in the source.\",\"translation_quote\":\"“...כדי שתוכל שוב לראות ולאהוב את בני האדם סביבך.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "4de1801aefc4d92cf0e66ecf26f5523a6ba5aa8451386cad4013557dfd1dd31d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 404,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2599
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

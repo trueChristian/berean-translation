@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a53a78e3-eb84-48a9-bd78-f46f0dd1f705",
+    "response_id": "chatcmpl-EtJTkTDZ3tJWLkTbqsQYYfoDI2ROE",
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2484
+    }
+  },
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem paragraphs 1–4; repeated refrain in the first line of each paragraph",
+        "severity": "major",
+        "source_quote": "“Have Thine own way, Lord! Have Thine own way!”",
+        "suggested_fix": "Replace each refrain with a Russian rendering that conveys the Lord having His own way/will, for example: “Да будет воля Твоя, Господь! Да будет воля Твоя!”",
+        "translation_quote": "“Веди меня, Господь, Своим путём! Веди меня!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76d74dc2-a674-45da-8d0f-cd9453dbc89d",
+    "response_id": "chatcmpl-EtJTbtxaG8NIXivcWVobJz3DdoJDJ",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9486,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11242
+    }
+  },
+  "received_at": "2026-12-09T21:51:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 2",
+        "severity": "minor",
+        "source_quote": "Those things that are needed to overcome these faults would also be the same for us as individual Christians and for our organizations.",
+        "suggested_fix": "Les moyens nécessaires pour surmonter ces défauts sont les mêmes, que nous soyons des chrétiens pris individuellement ou des organisations.",
+        "translation_quote": "Ce qu’il faut pour surmonter ces défauts est également la même chose pour nous, en tant que chrétiens individuels, et pour nos organisations."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

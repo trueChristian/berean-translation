@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "제6연 4행",
+      "severity": "major",
+      "source_quote": "Potential fruits which now are spurned.",
+      "suggested_fix": "이제 외면받는 잠재력에서 열매가 맺히리라.",
+      "translation_quote": "이제 외면받는 잠재된 열매들이 맺히리라."
+    },
+    {
+      "location": "제8연 4행",
+      "severity": "major",
+      "source_quote": "Of service true for which He yearns.",
+      "suggested_fix": "그분께서 바라시는 참된 섬김을.",
+      "translation_quote": "그분께서 바라시는 참된 섬김을."
+    },
+    {
+      "location": "제13연 4행",
+      "severity": "major",
+      "source_quote": "That altar’s still a welcome end.",
+      "suggested_fix": "저 제단의 끝 또한 기꺼이 맞이하리라.",
+      "translation_quote": "저 제단도 기꺼이 맞이할 마지막 자리라네."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

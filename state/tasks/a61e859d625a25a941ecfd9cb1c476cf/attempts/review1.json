@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section “תפילה מתמדת”, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"The Church of God was making persistent petitions to God on behalf of the Apostle Peter who was in jail.\",\"suggested_fix\":\"כנסיית אלוהים הפצירה באלוהים בהתמדה למען השליח פטרוס שהיה בכלא.\",\"translation_quote\":\"כנסיית אלוהים הפצירה בו בהתמדה למען השליח פטרוס שהיה בכלא.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 540,
+    "content_evidence_truncated": false,
+    "content_sha256": "06b270b9c63bb5df924c410a21be59add1ef56ce7b7e9f3eadc7345732b2201e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7896
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

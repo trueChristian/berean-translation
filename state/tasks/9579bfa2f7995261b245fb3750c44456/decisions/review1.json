@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe sur le débat devant le conseil municipal",
+      "severity": "minor",
+      "source_quote": "“in this debate, and in the next several to follow”",
+      "suggested_fix": "Remplacer « ainsi que des plusieurs suivants » par « ainsi que lors des suivants » ou « ainsi que lors des débats suivants ».",
+      "translation_quote": "« Lors de ce débat, ainsi que des plusieurs suivants »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cc45f2a-77c1-4d7a-9fa8-50d46ae83c2b",
+    "response_id": "chatcmpl-EtJTgT9G4hT4Pus7INAsNjdEPKFbL",
+    "usage": {
+      "completion_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 369,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2427
+    }
+  },
+  "received_at": "2026-12-09T21:51:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bait pertama, baris kedua",
+        "severity": "major",
+        "source_quote": "Home-keeping hearts are happiest;",
+        "suggested_fix": "Hati yang betah di rumah adalah yang paling bahagia;",
+        "translation_quote": "Hati yang berumah tangga paling bahagia;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47d3b58c-87a7-4855-8bda-35d1126e5c18",
+    "response_id": "chatcmpl-EtJUOWYu0fo86S5pVxYzpgPewJqw2",
+    "usage": {
+      "completion_tokens": 1000,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14154
+    }
+  },
+  "received_at": "2026-12-09T21:51:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Итоги, цитата Луки 3:21–23",
+        "severity": "major",
+        "source_quote": "“And Jesus himself began to be about thirty years of age”",
+        "suggested_fix": "Заменить окончание цитаты на: «И Сам Иисус был лет тридцати…»",
+        "translation_quote": "«Иисус, начиная Свое служение, был лет тридцати…»"
+      },
+      {
+        "location": "Раздел «Посвятите свою жизнь служению Богу», цитата 1 Кор. 7:2–28, 32–34",
+        "severity": "major",
+        "source_quote": "“Nevertheless such shall have trouble in the flesh: but I spare you.”",
+        "suggested_fix": "Заменить «а мне вас жаль» на «но я щажу вас» или «но я избавляю вас от этого».",
+        "translation_quote": "«Но таковые будут иметь скорби по плоти; а мне вас жаль.»"
+      },
+      {
+        "location": "Раздел «Учитесь слышать голос Бога»",
+        "severity": "minor",
+        "source_quote": "“Learn to discern God’s will and leading.”",
+        "suggested_fix": "Исправить опечатку: «Учитесь различать Божью волю и Его водительство».",
+        "translation_quote": "«Учитесь различать Божью волю и Его водительтво.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

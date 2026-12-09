@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80f30bba-5a00-43a2-94ea-3724debde34d",
+    "response_id": "chatcmpl-EtJVKUIjRREU2OHS53vMm9IDxUSom",
+    "usage": {
+      "completion_tokens": 842,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 679,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3184
+    }
+  },
+  "received_at": "2026-12-09T21:51:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری پیراگراف",
+        "severity": "minor",
+        "source_quote": "has the whole Church ever put aside every other work, and waited upon God for ten days",
+        "suggested_fix": "لیکن پنتیکوست سے پہلے کے دنوں کے بعد سے، کیا پوری کلیسیا نے کبھی ہر دوسرے کام کو ایک طرف رکھ کر دس دن تک خدا کے حضور انتظار کیا ہے",
+        "translation_quote": "لیکن پنتیکوست سے پہلے کے دنوں کے بعد سے، کیا پوری کلیسیا نے کبھی ہر دوسرے کام کو ایک طرف رکھ کر دس دن تک خدا کا انتظار کیا ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

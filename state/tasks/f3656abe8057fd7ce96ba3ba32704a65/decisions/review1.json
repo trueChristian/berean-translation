@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Many evangelists work hard”",
+      "severity": "major",
+      "source_quote": "“Every branch that beareth fruit, he cleanseth it, that it may bring forth more fruit.”",
+      "suggested_fix": "«Ogni tralcio che porta frutto, egli lo purifica, affinché porti ancora più frutto»",
+      "translation_quote": "«Ogni tralcio che porta frutto, egli lo pota, affinché ne porti ancora di più»"
+    },
+    {
+      "location": "HTML, paragraph beginning “In a revival”",
+      "severity": "major",
+      "source_quote": "(Matt.15-18,19)",
+      "suggested_fix": "(Matteo 15:18-19)",
+      "translation_quote": "(Matteo 15-18,19)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

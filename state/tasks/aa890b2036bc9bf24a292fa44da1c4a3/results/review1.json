@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4fa34d8f-186d-41c4-935c-bdb6840355f4",
+    "response_id": "chatcmpl-EtJV4KVQvATY7mHtuvbNFKuOKeTI1",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2095,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 992,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2714
+    }
+  },
+  "received_at": "2026-12-09T21:51:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primo e terzo paragrafo",
+        "severity": "major",
+        "source_quote": "“many conditions for power in service” / “Are you powerless in His service”",
+        "suggested_fix": "Nel primo paragrafo, sostituire «per essere efficaci nel servizio» con «per avere potenza nel servizio»; nel terzo, sostituire «inefficace al Suo servizio» con «senza potenza al Suo servizio».",
+        "translation_quote": "«molte condizioni per essere efficaci nel servizio» / «Sei forse inefficace al Suo servizio»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

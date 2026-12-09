@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ea02372-8326-44c9-a4a4-5ea8d74d271f",
+    "response_id": "chatcmpl-EtJTjHJxlYKg4F56OV68eBIXm9OKu",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14214
+    }
+  },
+  "received_at": "2026-12-09T21:51:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sulla signora Sfinita, episodio del bambino che scende dal divano",
+        "severity": "major",
+        "source_quote": "She administered a quick crack on the leg",
+        "suggested_fix": "Gli diede una rapida sculacciata sulla gamba",
+        "translation_quote": "Gli diede un rapido colpetto sulla gamba"
+      },
+      {
+        "location": "Sezione «La signora Tensione», primo paragrafo",
+        "severity": "major",
+        "source_quote": "a husband that is not toeing the line",
+        "suggested_fix": "un marito che non si comporta come dovrebbe",
+        "translation_quote": "un marito che non righetta"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

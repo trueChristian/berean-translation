@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ded37757-b7c6-4208-8117-facdc65ade32",
+    "response_id": "chatcmpl-EtJUGwUjFH1xc12k54gymB50F72uc",
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6360
+    }
+  },
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphs 3 and 5 (all three uses of “heathen”)",
+        "severity": "major",
+        "source_quote": "“This is more the way of a heathen”; “a good heathen might have done”; “as those of the very heathen.”",
+        "suggested_fix": "इन तीनों स्थानों पर “विधर्मी” के बजाय संदर्भानुसार “अन्यजाति” या “गैर-मसीही” प्रयोग करें, जैसे “किसी अच्छे गैर-मसीही ने किया होता।”",
+        "translation_quote": "“यह उस व्यक्ति की अपेक्षा विधर्मी का ढंग अधिक है”; “जैसे कोई अच्छा विधर्मी कर सकता था”; “स्वयं विधर्मियों के कामों में”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

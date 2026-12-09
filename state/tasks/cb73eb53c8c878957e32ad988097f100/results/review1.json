@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "443fffd0-a114-4ef8-897c-1aae490e165e",
+    "response_id": "chatcmpl-EtJUfCvmPgHexjfXrrKenExruzO0J",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7943
+    }
+  },
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf “DOA YANG EFEKTIF”, kutipan tentang doa Elia",
+        "severity": "minor",
+        "source_quote": "“The effectual fervent prayer of a righteous man availeth much.”",
+        "suggested_fix": "“Doa orang benar yang dipanjatkan dengan sungguh-sungguh sangat besar kuasanya.”",
+        "translation_quote": "“Doa orang benar, bila dengan yakin didoakan, sangat besar kuasanya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ukijibu ndiyo...” — Genesis 6:5-6 quotation\",\"severity\":\"major\",\"source_quote\":\"“And GOD saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.., and it grieved him at his heart.”\",\"suggested_fix\":\"Remove the added clause “BWANA akaghairi kwa kuwa amemfanya mwanadamu duniani,” so the quotation conveys only the prose printed in the source.\",\"translation_quote\":\"“BWANA akaona ya kuwa maovu ya mwanadamu ni makubwa duniani, na kwamba kila kusudi analowaza moyoni mwake ni baya tu sikuzote... BWANA akaghairi kwa kuwa amemfanya mwanadamu duniani, akahuzunika moyo.”\"},{\"location\":\"Paragraph beginning “Mungu anataka tuwe watu safi...” — Romans reference\",\"severity\":\"major\",\"source_quote\":\"“There is none righteous, no, not one!” (Romans 33:10)\",\"suggested_fix\":\"Change “(Warumi 3:10)” to “(Warumi 33:10)” to preserve the reference number printed in the source.\",\"translation_quote\":\"“Hakuna mwenye haki, hakuna hata mmoja!” (Warumi 3:10)\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1162,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3e5cb45f9132f8c8c1caef87b0911ddc6ea1ec96a3f9e1d43f7504a78d2efc9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9976
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

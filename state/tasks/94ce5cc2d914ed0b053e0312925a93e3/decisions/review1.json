@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“We are teaching no sectarian doctrine”",
+      "suggested_fix": "Replace ״תורה כיתתית״ with ״תורה פלגנית״ or ״תורה עדתית״.",
+      "translation_quote": "״איננו מלמדים שום תורה כיתתית״"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“I am only one agent in what is growing to be a multitude.”",
+      "suggested_fix": "Replace ״אני רק אחד מן הכלים בתוך קהל שהולך וגדל״ with ״אני רק אחד מן הפועלים בשורה ההולכת ומתרבה״.",
+      "translation_quote": "״אני רק אחד מן הכלים בתוך קהל שהולך וגדל״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

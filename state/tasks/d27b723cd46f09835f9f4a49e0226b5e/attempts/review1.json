@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Колоссянам 1:12–13, цитата\",\"severity\":\"major\",\"source_quote\":\"which hath made us meet to be partakers of the inheritance of the saints in light\",\"suggested_fix\":\"заменить «призвавшего нас к участию в наследии святых во свете» на «сделавшего нас способными участвовать в наследии святых во свете»\",\"translation_quote\":\"призвавшего нас к участию в наследии святых во свете\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 628,
+    "content_evidence_truncated": false,
+    "content_sha256": "1717b057c70fa14a43a6a3681ac39bb871dd155d9a449de1c5ff9ae85ff1b12d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5295
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

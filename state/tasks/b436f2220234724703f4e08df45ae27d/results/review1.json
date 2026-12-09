@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b79d411d-5504-4231-86b7-6aa6dc806d83",
+    "response_id": "chatcmpl-EtJTbOnV0EroY2IO50qZyZ8T5CSVv",
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 422,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2411
+    }
+  },
+  "received_at": "2026-12-09T21:51:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fourth poem stanza",
+        "severity": "minor",
+        "source_quote": "Fill with Thy Spirit",
+        "suggested_fix": "مجھے اپنی روح سے بھر دے",
+        "translation_quote": "مجھے اپنے روح سے بھر دے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

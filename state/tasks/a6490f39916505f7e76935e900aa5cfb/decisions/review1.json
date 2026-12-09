@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문 5문단",
+      "severity": "minor",
+      "source_quote": "We are commanded to love God with all of our mind.",
+      "suggested_fix": "우리는 온 정신을 다해 하나님을 사랑하라는 명령을 받았습니다.",
+      "translation_quote": "우리는 온 마음을 다해 하나님을 사랑하라는 명령을 받았습니다."
+    },
+    {
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "how to bind Satan, how to claim this and that",
+      "suggested_fix": "사탄을 결박하는 법과 이것저것을 자기 것으로 주장하는 법",
+      "translation_quote": "사탄을 결박하는 법과 이것저것을 요구하는 법"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

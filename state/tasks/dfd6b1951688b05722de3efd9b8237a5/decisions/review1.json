@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Första delen, uppräkningens punkt 2",
+      "severity": "major",
+      "source_quote": "A pastor should be apt to teach, to reprove, and to exhort",
+      "suggested_fix": "En herde bör vara skicklig på att undervisa, tillrättavisa och förmana",
+      "translation_quote": "En herde bör vara skicklig på att undervisa, tillrättavisa och förmana"
+    },
+    {
+      "location": "Andra delen, stycket som börjar ”Det är din plikt”",
+      "severity": "major",
+      "source_quote": "neither does it allow you to strive to grasp the world in your heart, or bank account",
+      "suggested_fix": "det tillåter dig inte heller att försöka lägga världen under dig i ditt hjärta eller på ditt bankkonto",
+      "translation_quote": "det tillåter dig inte heller att med hjärtat eller bankkontot försöka lägga världen under dig"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

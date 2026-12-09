@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Missionary section, paragraph beginning “I am reminded of an instance”\",\"severity\":\"major\",\"source_quote\":\"a group of unevangelized primitive people\",\"suggested_fix\":\"غیر مبشر، نسبتاً غیر ترقی یافتہ مقامی لوگوں کے ایک گروہ\",\"translation_quote\":\"ایک ایسے غیر مبشر ابتدائی دور کے لوگوں کے گروہ\"}],\"findings_complete\":true,\"passed\":false,\"score\":95}",
+    "content_bytes": 458,
+    "content_evidence_truncated": false,
+    "content_sha256": "8aeec0d84a48f85310ad3fe6f020bc835e39114eb6a2198f968e37d073e8f502",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 756,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6324,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5221,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7193
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13474a30-c296-48b7-ba98-f981343dde2c",
+    "response_id": "chatcmpl-EtJUvYTmgaoqRb53udD8W6A6i9G9l",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3176
+    }
+  },
+  "received_at": "2026-12-09T21:51:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "major",
+        "source_quote": "“fooling in the realm of the emotions”",
+        "suggested_fix": "Vervang “geflous op die gebied van die emosies” met “emosionele geknoei” om die kritiek op prediking wat bloot met emosies speel, weer te gee.",
+        "translation_quote": "“geflous op die gebied van die emosies”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

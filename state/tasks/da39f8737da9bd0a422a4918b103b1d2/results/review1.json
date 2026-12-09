@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e711fba1-4c49-45cf-8b63-61a37878929b",
+    "response_id": "chatcmpl-EtJTwPRReKq0TucjYezzsbDuETlik",
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3392,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2289,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4299
+    }
+  },
+  "received_at": "2026-12-09T21:51:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “[Dessa skriftlärda]”",
+        "severity": "major",
+        "source_quote": "“[These scribes] take Him as their satisfaction”",
+        "suggested_fix": "[Dessa skriftlärda] tar honom som sin försoning",
+        "translation_quote": "“[Dessa skriftlärda] tar honom som sin tillfredsställelse”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Ja, också Fadern”",
+        "severity": "major",
+        "source_quote": "“They make of Christ, after His humanity, what the pope has made out of the saints”",
+        "suggested_fix": "De gör av Kristus enligt hans mänskliga natur vad påven har gjort av helgonen",
+        "translation_quote": "“De gör av Kristus, till hans mänskliga natur, vad påven har gjort av helgonen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

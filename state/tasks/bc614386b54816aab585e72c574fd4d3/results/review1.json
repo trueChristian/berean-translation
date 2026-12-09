@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc390989-6f99-4704-808c-b10d3bd402df",
+    "response_id": "chatcmpl-EtJUEvtbjgDbIt6m4OUBpzyiDwl0f",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4160
+    }
+  },
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Mafarisayo section, second list item",
+        "severity": "minor",
+        "source_quote": "“are lime plums”",
+        "suggested_fix": "“ni matunda ya limau”",
+        "translation_quote": "“ni matunda ya chokaa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

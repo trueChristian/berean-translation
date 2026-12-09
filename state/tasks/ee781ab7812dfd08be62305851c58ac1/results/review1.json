@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26f39b19-29f9-4284-82d3-50ee016c9b59",
+    "response_id": "chatcmpl-EtJTUT2X2l5HUG0kbi3HY9C4am39y",
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4065
+    }
+  },
+  "received_at": "2026-12-09T21:51:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning «Όχι, εννοώ να ανακαλύψουμε ξανά…»",
+        "severity": "major",
+        "source_quote": "It takes agape love.",
+        "suggested_fix": "Απαιτεί ανιδιοτελή αγάπη.",
+        "translation_quote": "Απαιτεί αγάπη αγάπης."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

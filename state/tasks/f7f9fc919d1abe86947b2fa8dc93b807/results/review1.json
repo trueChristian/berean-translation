@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6762be73-c8d9-4480-b2c2-f7abae973987",
+    "response_id": "chatcmpl-EtJV0RujmwEg2p3NFzF2UidgMmLMf",
+    "usage": {
+      "completion_tokens": 203,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4010,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5316
+    }
+  },
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe commençant « Considérons encore… »",
+        "severity": "major",
+        "source_quote": "“Their spiritual rulers.”",
+        "suggested_fix": "Remplacer « Leurs pasteurs » par « Leurs autorités spirituelles » ou « Leurs guides spirituels », pour préserver le sens général de « spiritual rulers ».",
+        "translation_quote": "« Leurs pasteurs. »"
+      },
+      {
+        "location": "HTML, dernier paragraphe",
+        "severity": "major",
+        "source_quote": "“The Master and Friend, Whom you are to serve and please.”",
+        "suggested_fix": "Remplacer « servir et satisfaire » par « servir et plaire », par exemple : « Le Maître et l’Ami que vous devez servir et à qui vous devez plaire. »",
+        "translation_quote": "« Le Maître et l’Ami que vous devez servir et satisfaire. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

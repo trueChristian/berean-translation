@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Love section, paragraph beginning «لنتأمل الآن الجانب الآخر من المثلث» (three occurrences)\",\"severity\":\"major\",\"source_quote\":\"“Christ’s command is that we should love all men as our neighbors” and “our love to all men, as neighbors”\",\"suggested_fix\":\"Replace «كأقرباء لنا» / «بوصفهم أقرباء لنا» in these references to neighbors with «كجيراننا» / «بوصفهم جيراننا», preserving the distinction between love for all people as neighbors and love for brothers in Christ.\",\"translation_quote\":\"«أن نحب جميع الناس كأقرباء لنا»; «جميع الناس كأقرباء لنا»; «جميع الناس بوصفهم أقرباء لنا»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 826,
+    "content_evidence_truncated": false,
+    "content_sha256": "2209c9d0a9213e87c097aba43f20604a3149155930bc5354a2ad2b89ac5019ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 957,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11458
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

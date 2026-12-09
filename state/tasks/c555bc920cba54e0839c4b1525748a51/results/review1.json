@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b519d89-3d9a-4683-8e17-a23cd0d5f8cb",
+    "response_id": "chatcmpl-EtJTuYHpCwYDWH221yRCzSDKZNENN",
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 401,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7013
+    }
+  },
+  "received_at": "2026-12-09T21:51:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section «Святость — это соответствие Божьим законам и заповедям», paragraph beginning «Когда все Божьи законы…»",
+        "severity": "major",
+        "source_quote": "“in Psalm 119”",
+        "suggested_fix": "Заменить «в Псалме 118» на «в Псалме 119», сохранив номер ссылки из оригинала.",
+        "translation_quote": "«в Псалме 118»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

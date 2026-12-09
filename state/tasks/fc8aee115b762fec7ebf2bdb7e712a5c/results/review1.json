@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "05c94b0c-014e-4756-9430-d981f2699d33",
+    "response_id": "chatcmpl-EtJTUvZlgBdmCXodfZq2geNiWtxEQ",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2586
+    }
+  },
+  "received_at": "2026-12-09T21:51:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, refrain in all four stanzas (eight occurrences)",
+        "severity": "major",
+        "source_quote": "Have Thine own way, Lord! Have Thine own way!",
+        "suggested_fix": "Replace each occurrence with: «لتكن مشيئتك يا رب! لتكن مشيئتك!»",
+        "translation_quote": "ليكنْ لكَ ما تشاءُ يا ربّ! ليكنْ لكَ ما تشاءُ!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

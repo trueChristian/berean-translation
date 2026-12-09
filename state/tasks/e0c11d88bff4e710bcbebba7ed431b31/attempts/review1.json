@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Όμως μην απελπίζεσαι»\",\"severity\":\"major\",\"source_quote\":\"That anyone means “You” my friend.\",\"suggested_fix\":\"Αυτό σημαίνει ότι αφορά κι εσένα, φίλε μου.\",\"translation_quote\":\"Αυτή η λέξη «κανείς» περιλαμβάνει και «εσένα», φίλε μου.\"},{\"location\":\"HTML, paragraph quoting Psalm 95:10\",\"severity\":\"minor\",\"source_quote\":\"I was grieved with this generation\",\"suggested_fix\":\"Λυπήθηκα αυτή τη γενιά\",\"translation_quote\":\"Αηδίασα αυτή τη γενιά\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 689,
+    "content_evidence_truncated": false,
+    "content_sha256": "3aa2b8bb596a0eba2561c4b205194f262970fb35f3f40800e32e447ae7c2bd84",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1182,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1009,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11818
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

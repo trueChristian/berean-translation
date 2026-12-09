@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f285b0d-36b4-4531-b550-17f1b038b31f",
+    "response_id": "chatcmpl-EtJV51KaCWI6g2Y8kpBGNdvLmCn0Z",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4144
+    }
+  },
+  "received_at": "2026-12-09T21:51:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem stanza 5, final line",
+        "severity": "minor",
+        "source_quote": "It’s barrenness yields only tares.",
+        "suggested_fix": "اس کی ویرانی میں صرف خودرو جڑی بوٹیاں اگتی ہیں۔",
+        "translation_quote": "اس کی ویرانی میں صرف خودرو گھاس اگتی ہے۔"
+      },
+      {
+        "location": "Poem stanza 9, final line",
+        "severity": "minor",
+        "source_quote": "An offering free is needed yet.",
+        "suggested_fix": "اب بھی ایک رضاکارانہ نذر درکار ہے۔",
+        "translation_quote": "اب بھی ایک بے دریغ نذر درکار ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

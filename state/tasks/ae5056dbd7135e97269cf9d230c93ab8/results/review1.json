@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f688eeca-ee8a-49f2-a635-d50bed6cfdd3",
+    "response_id": "chatcmpl-EtJUPpncFgRowU3JzQdiFr6s7rKQz",
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3261,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4949
+    }
+  },
+  "received_at": "2026-12-09T21:51:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Sitting in the Gates of Sodom",
+        "suggested_fix": "Sittende ved Sodomas porter",
+        "translation_quote": "Ved Sodomas porter"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

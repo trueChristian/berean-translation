@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “[Dessa skriftlärda]”",
+      "severity": "major",
+      "source_quote": "“[These scribes] take Him as their satisfaction”",
+      "suggested_fix": "[Dessa skriftlärda] tar honom som sin försoning",
+      "translation_quote": "“[Dessa skriftlärda] tar honom som sin tillfredsställelse”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Ja, också Fadern”",
+      "severity": "major",
+      "source_quote": "“They make of Christ, after His humanity, what the pope has made out of the saints”",
+      "suggested_fix": "De gör av Kristus enligt hans mänskliga natur vad påven har gjort av helgonen",
+      "translation_quote": "“De gör av Kristus, till hans mänskliga natur, vad påven har gjort av helgonen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

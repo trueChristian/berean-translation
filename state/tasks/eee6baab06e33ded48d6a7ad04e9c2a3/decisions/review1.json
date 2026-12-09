@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "major",
+      "source_quote": "what pains or expenses would I spare to procure them relief?",
+      "suggested_fix": "Na kama wangekuwa na ugonjwa wowote uliotishia uhai wao wa thamani, ni taabu au gharama gani ambazo nisingeziepuka ili kuwapatia nafuu?",
+      "translation_quote": "ni taabu au gharama gani ambazo ningeepuka ili kuwapatia nafuu?"
+    },
+    {
+      "location": "Title and HTML, paragraph 2 (bold phrase)",
+      "severity": "minor",
+      "source_quote": "Monsters of Cruelty; we are <strong>monsters of cruelty!</strong>",
+      "suggested_fix": "Title: “Wanyama wa Ukatili.” Paragraph: “sisi ni <strong>wanyama wakatili!</strong>”",
+      "translation_quote": "Title: “Manyama wa Ukatili”; paragraph: “sisi ni <strong>manyama wa ukatili!</strong>”"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "let potsherds of the earth strive for such earthly vanities",
+      "suggested_fix": "(vipande vya vyungu vya udongo wa dunia vijitahidi kupata ubatili huo wa kidunia)",
+      "translation_quote": "(viunzi vya udongo wa dunia na vishindanie ubatili huo wa kidunia)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

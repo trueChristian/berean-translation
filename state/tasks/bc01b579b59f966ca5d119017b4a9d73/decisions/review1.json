@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “इस प्रकार की प्रार्थना पर कितना कुछ निर्भर है” (Samuel Brengle quotation)",
+      "severity": "major",
+      "source_quote": "“all great revivals have been preceded and carried out by persevering, prevailing knee-work in the closet.”",
+      "suggested_fix": "“सभी बड़े पुनरुत्थानों से पहले और उनके दौरान एकांत में घुटनों के बल की गई दृढ़, विजयी प्रार्थना होती रही है।”",
+      "translation_quote": "“सभी बड़े पुनरुत्थानों से पहले एकांत में घुटनों के बल की गई दृढ़, विजयी प्रार्थना रही है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Основной текст, абзац 3\",\"severity\":\"major\",\"source_quote\":\"“books aimed at gathering up the house church and radical Christian movement into its folds”\",\"suggested_fix\":\"«книги, стремящиеся вовлечь в свои сети движение домашних церквей и радикальное христианское движение»\",\"translation_quote\":\"«книги стремятся вовлечь в свои ряды домашние церкви и радикальное христианское движение»\"},{\"location\":\"Основной текст, абзац 4\",\"severity\":\"major\",\"source_quote\":\"“Charity Ministries of Lancaster County, Pennsylvania”\",\"suggested_fix\":\"«служения „Чарити“ округа Ланкастер, штат Пенсильвания»\",\"translation_quote\":\"«служения „Чарити“ в округе Ланкастер, штат Пенсильвания»\"},{\"location\":\"Основной текст, абзац 5\",\"severity\":\"major\",\"source_quote\":\"“challenging Puritan writers and Methodist circuit riders”\",\"suggested_fix\":\"«авторов-пуритан, побуждающих к размышлению, и методистских проповедников-разъездных»\",\"translation_quote\":\"«вдохновляющие авторов-пуритан и методистских проповедников-разъездных»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1558,
+    "content_evidence_truncated": false,
+    "content_sha256": "9259b8f5d02d729c521266e3f720eb8c8921f42a7b9d7e3d2527b9e00af4060d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 301,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3562,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2459,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3863
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

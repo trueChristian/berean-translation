@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "7ed646af19a78a5c76d94807bea7735ed40f64e33317e3e0e3cdb4a0a1389677",
   "base_metadata_sha256": "d81711cbff6dfc857520ad7f2868658099f9e929740d2cb795bcfc3776b0f612",
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 13676
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1115,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 685,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14001,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12898,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15116
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "title; article-note, opening sentence",
+      "severity": "major",
+      "source_quote": "“A Christ-Centered Courtship Series”; “A Christ-centered Courtship is a series of messages on godly courtship”",
+      "suggested_fix": "Use a phrase conveying courtship or the process of seeking a marriage partner, rather than engagement—for example, “مسیحی اصولوں کے مطابق شریکِ حیات کے انتخاب کا سلسلہ” in the title and “مسیحی اصولوں کے مطابق شریکِ حیات کے انتخاب کے بارے میں پیغامات کا ایک سلسلہ” in the note.",
+      "translation_quote": "“مسیح مرکز منگنی کا سلسلہ”; “مسیح مرکز منگنی، خدا ترس منگنی کے بارے میں پیغامات کا ایک سلسلہ ہے”"
+    },
+    {
+      "location": "paragraph beginning “پیدائش 2:20 میں آدم کو احساس ہوا”",
+      "severity": "minor",
+      "source_quote": "“if Eve tries to get his attention”",
+      "suggested_fix": "Change the masculine verb to feminine: “اگر حوا آدم کی توجہ حاصل کرنے کی کوشش کرے”",
+      "translation_quote": "“اگر وہ آدم کی توجہ حاصل کرنے کی کوشش کرے گا”"
+    },
+    {
+      "location": "Young men, first list item",
+      "severity": "minor",
+      "source_quote": "“washing them with the Word”",
+      "suggested_fix": "Translate the washing image more directly, such as “کلام کے وسیلے انہیں دھونے” (or an idiomatic equivalent that preserves the image).",
+      "translation_quote": "“کلام کے وسیلے انہیں پاک کرنے”"
+    },
+    {
+      "location": "What kind of partner do I need?, list item 1",
+      "severity": "minor",
+      "source_quote": "“One with a vision.”",
+      "suggested_fix": "Use wording that conveys a purposeful vision or outlook, such as “جس کے پاس ایک واضح نصب العین ہو۔”",
+      "translation_quote": "“جس کے پاس ایک تصور ہو۔”"
+    }
+  ],
   "id": "fb190210c319bbac31e950826e61d14b",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "urd",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.12849,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cee6e0bc-3e10-4a3d-84aa-dfe94da4c94d",
+    "response_id": "chatcmpl-EtJU1hO1sDfZbkdevB8LxFZAzDOko",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10607,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9504,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11419
+    }
+  },
+  "received_at": "2026-12-09T21:51:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, 1 Corinthians 11:29–31 quotation",
+        "severity": "major",
+        "source_quote": "“not discerning the Lord’s body”",
+        "suggested_fix": "«uten å skjelne Herrens kropp»",
+        "translation_quote": "«uten å akte på kroppen»"
+      },
+      {
+        "location": "HTML, 4 Mos 16:1–11 quotation, final sentence",
+        "severity": "minor",
+        "source_quote": "“that ye murmur against him?”",
+        "suggested_fix": "«siden dere murmurere mot ham?»",
+        "translation_quote": "«siden dere murmur mot ham?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

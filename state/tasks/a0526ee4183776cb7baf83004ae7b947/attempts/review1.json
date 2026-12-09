@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"इब्रानियों 12:11 का उद्धरण\",\"severity\":\"minor\",\"source_quote\":\"“...nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby.”\",\"suggested_fix\":\"“...तौभी बाद में यह उन लोगों के लिए धार्मिकता का शान्तिदायक फल उत्पन्न करती है जो इसके द्वारा अनुशासित और प्रशिक्षित होते हैं।”\",\"translation_quote\":\"“...तौभी जो उसे सहते-सहते पक्के हो गए हैं, उन्हें बाद में वह शान्तिदायक धर्म का फल देती है।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 903,
+    "content_evidence_truncated": false,
+    "content_sha256": "402e5b8faf430f13dc9308186229b637c4afc7b528da0e49c3c0a3a5edf6ce09",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7690
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

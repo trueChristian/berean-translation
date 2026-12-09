@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Second paragraph, final quoted clause",
+      "severity": "major",
+      "source_quote": "“as they stoned Stephen, calling upon God.”",
+      "suggested_fix": "«وهم يرجمون استفانوس، داعين الله»",
+      "translation_quote": "«وهم يرجمون استفانوس، وهو يدعو ويقول: أيها الرب يسوع اقبل روحي»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

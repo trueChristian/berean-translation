@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“fooling in the realm of the emotions”\",\"suggested_fix\":\"Replace «παιχνίδι στο πεδίο των συναισθημάτων» with «εξαπάτηση στο πεδίο των συναισθημάτων» to retain the source’s criticism of fooling in the emotional realm.\",\"translation_quote\":\"«παιχνίδι στο πεδίο των συναισθημάτων»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "89f007506ce345b4243bbe05b7aef28c33692abfeee9ce2657b8dbbfe338bf58",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3408
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

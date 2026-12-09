@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, chapeau introductif\",\"severity\":\"major\",\"source_quote\":\"“Each mother is a composite of many of us.”\",\"suggested_fix\":\"« Chaque mère est un personnage composite, constitué de plusieurs d’entre nous. »\",\"translation_quote\":\"« Chaque mère est un mélange de plusieurs d’entre nous. »\"},{\"location\":\"HTML, paragraphe sur Maman Je-m’en-foutiste\",\"severity\":\"major\",\"source_quote\":\"“The little one squealed”\",\"suggested_fix\":\"Remplacer « Le petit gazouilla » par « Le petit poussa un cri » ou « Le petit cria ».\",\"translation_quote\":\"« Le petit gazouilla »\"},{\"location\":\"HTML, Madame Perfection\",\"severity\":\"major\",\"source_quote\":\"“She should not fear his mother.”\",\"suggested_fix\":\"« Il ne devrait pas avoir peur de sa mère. »\",\"translation_quote\":\"« Il ne devrait pas avoir peur de sa mère. »\"},{\"location\":\"HTML, Mlle Éreintée, paragraphe sur l’obéissance\",\"severity\":\"major\",\"source_quote\":\"“A child who has been taught to obey his daddy and mother implicitly, will obey his God the same way.”\",\"suggested_fix\":\"« Un enfant à qui l’on a appris à obéir sans réserve à son père et à sa mère obéira de la même manière à son Dieu. »\",\"translation_quote\":\"« Un enfant à qui l’on a appris à obéir implicitement à son père et à sa mère obéira de la même manière à son Dieu. »\"},{\"location\":\"HTML, Mlle Éreintée, même paragraphe\",\"severity\":\"major\",\"source_quote\":\"“the boy who has been told to give up something to his daddy and yields it up promptly and sweetly”\",\"suggested_fix\":\"« le garçon à qui l’on a demandé de céder quelque chose à son père et qui le cède promptement et de bon gré »\",\"translation_quote\":\"« le garçon à qui l’on a demandé de céder quelque chose à son père et qui le lui donne promptement et de bon gré »\"},{\"location\":\"HTML, Maman Je-m’en-foutiste, description\",\"severity\":\"major\",\"source_quote\":\"“It availeth her nothing”\",\"suggested_fix\":\"« cela ne lui sert à rien »\",\"translation_quote\":\"« cela ne lui sert à rien »\"},{\"location\":\"HTML, Maman Je-m’en-foutiste, description\",\"severity\":\"major\",\"source_quote\":\"“They are ours to teach and to train and to mold, to use for a bit and then to give back to God.”\",\"suggested_fix\":\"« Ils nous sont confiés pour que nous les instruisions, les formions et les façonnions, que nous les gardions un temps, puis les rendions à Dieu. »\",\"translation_quote\":\"« Ils nous appartiennent pour que nous les instruisions, les éduquions et les façonnions, les gardions un peu, puis les rendions à Dieu. »\"},{\"location\":\"HTML, Maman Je-m’en-foutiste, description\",\"severity\":\"major\",\"source_quote\":\"“a great cost”\",\"suggested_fix\":\"« un grand prix » ou « de grands sacrifices »\",\"translation_quote\":\"« un coût élevé »\"},{\"location\":\"HTML, Maman Joyeuse, paragraphe sur ses enfants\",\"severity\":\"major\",\"source_quote\":\"“She is growing in respecting her husband and loving him at all times.”\",\"suggested_fix\":\"« Elle apprend à respecter davantage son mari et à l’aimer en tout temps. »\",\"translation_quote\":\"« Maman Joyeuse apprend à respecter davantage son mari et à l’aimer en tout temps. »\"},{\"location\":\"HTML, Maman Joyeuse, paragraphe final\",\"severity\":\"major\",\"source_quote\":\"“Fix your eyes on the Master and stay focused on Him.”\",\"suggested_fix\":\"« Fixez les yeux sur le Maître et restez concentrée sur lui. »\",\"translation_quote\":\"« Fixez les yeux sur le Maître et gardez-les sur lui. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 3606,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5322b201c7079a8df1e9a0f71a12464c6866343dbf5139da2ecfe92a3158816",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14107
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

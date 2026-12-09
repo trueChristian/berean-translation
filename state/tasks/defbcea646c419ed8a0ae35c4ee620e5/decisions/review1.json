@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, Mr. Robe quotation",
+      "severity": "major",
+      "source_quote": "“they were by nature the children of the Devil, while they were in the state of unbelief”",
+      "suggested_fix": "Replace “بے ایمانی کی حالت” with “بے اعتقادی کی حالت” (or another clear Urdu rendering of lack of faith), preserving the meaning of unbelief rather than dishonesty.",
+      "translation_quote": "“جب تک وہ بے ایمانی کی حالت میں ہیں، فطرتاً شیطان کے بچے ہیں”"
+    },
+    {
+      "location": "Title",
+      "severity": "major",
+      "source_quote": "“Dry-Eyed Teaching”",
+      "suggested_fix": "Translate the title to convey teaching or preaching without tears or visible emotion, for example: “بے آنسو تعلیم”۔",
+      "translation_quote": "“بے اثر تعلیم”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

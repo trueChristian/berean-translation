@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "مسز تناؤ، آخری پیراگراف",
+      "severity": "minor",
+      "source_quote": "Since God has planned for us to be heirs together of the grace of God",
+      "suggested_fix": "چونکہ خدا نے منصوبہ کیا ہے کہ ہم خدا کے فضل کے مشترکہ وارث ہوں",
+      "translation_quote": "چونکہ خدا نے منصوبہ کیا ہے کہ ہم خدا کے فضل کے ساتھ وارث ہوں"
+    },
+    {
+      "location": "ماں بے پروائی، پیراگراف",
+      "severity": "minor",
+      "source_quote": "Mothers, God has given us these children.",
+      "suggested_fix": "ماؤ، خدا نے ہمیں یہ بچے دیے ہیں۔",
+      "translation_quote": "ماؤ، خدا نے ہمیں یہ بچے دیے ہیں۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

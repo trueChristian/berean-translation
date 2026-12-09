@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"두 번째 문단, 로브의 인용문\",\"severity\":\"minor\",\"source_quote\":\"“my hearers must either be prevailed with or be damned”\",\"suggested_fix\":\"“제 청중이 설득되든지 아니면 멸망할 수밖에 없음을 아는 사람”\",\"translation_quote\":\"“제 청중이 설득되어 돌아서든지 아니면 멸망할 수밖에 없음을 아는 사람”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 447,
+    "content_evidence_truncated": false,
+    "content_sha256": "252cb8ce845660f395a244bff7f5b3602d201b76e72e5755ef46e950aa2bd6da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1827,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3798
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

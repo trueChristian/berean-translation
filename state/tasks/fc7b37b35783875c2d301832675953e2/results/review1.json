@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac2fe7d1-63c3-4434-acea-f0a479d9a2d7",
+    "response_id": "chatcmpl-EtJTUEs4PI0TceRyv7peugTj0MgVS",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10054
+    }
+  },
+  "received_at": "2026-12-09T21:51:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“We started out totally ignorant and for that reason many unpleasant things were used of God to show us on the way that we are in today.”",
+        "suggested_fix": "“আমরা সম্পূর্ণ অজ্ঞ অবস্থায় যাত্রা শুরু করেছিলাম, আর সেই কারণেই ঈশ্বর অনেক অপ্রীতিকর বিষয় ব্যবহার করে আমাদের আজকের অবস্থায় আসার পথে শিক্ষা দিয়েছেন।”",
+        "translation_quote": "“ঈশ্বর অনেক অপ্রীতিকর বিষয় ব্যবহার করে আমাদের দেখিয়েছেন, কীভাবে আমরা আজকের অবস্থায় এসেছি।”"
+      },
+      {
+        "location": "নবম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“My coworker’s wife was completely out of place”",
+        "suggested_fix": "“আমার সহকর্মীর স্ত্রী সম্পূর্ণ অনুপযুক্ত আচরণ করছিলেন”",
+        "translation_quote": "“আমার সহকর্মীর স্ত্রী তাঁর অবস্থানের সঙ্গে একেবারেই মানানসই ছিলেন না”"
+      },
+      {
+        "location": "দশম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“My father Jaco van der Merwe, who had also by now found Christ Jesus”",
+        "suggested_fix": "“আমার বাবা ইয়াকো ভ্যান ডার মার্ভে, যিনি তত দিনে যিশু খ্রিষ্টকে পেয়েছিলেন”",
+        "translation_quote": "“আমার বাবা ইয়াকো ভ্যান ডার মার্ভে, যিনি তত দিনে যিশু খ্রিষ্টকে খুঁজে পেয়েছিলেন”"
+      },
+      {
+        "location": "দশম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“My father and I fasted seven days seeking God’s face. I came back, and knew we were going to lose all again for the third time around.”",
+        "suggested_fix": "“আমার বাবা ও আমি ঈশ্বরের সান্নিধ্য অন্বেষণ করে সাত দিন উপবাস করলাম। আমি ফিরে এলাম এবং জানতাম, তৃতীয়বারের মতো আবার সবকিছু হারাতে যাচ্ছি।”",
+        "translation_quote": "“আমার বাবা ও আমি ঈশ্বরের সান্নিধ্য অন্বেষণ করে সাত দিন উপবাস করলাম। ফিরে এসে আমি জানতাম, তৃতীয়বারের মতো আবার সবকিছু হারাতে যাচ্ছি।”"
+      },
+      {
+        "location": "চতুর্দশ অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“We are trusting God to visit him some time in the near future.”",
+        "suggested_fix": "“অদূর ভবিষ্যতে ঈশ্বর তাঁর কাছে আসবেন—এই আশায় আমরা নির্ভর করছি।”",
+        "translation_quote": "“অদূর ভবিষ্যতে ঈশ্বর তাঁকে দেখতে আসবেন—এই আশায় আমরা নির্ভর করছি।”"
+      },
+      {
+        "location": "শেষের আগের অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“We lack the numbers, experience and finances to really attempt frontier missions.”",
+        "suggested_fix": "“নতুন, অনাবিষ্কৃত মিশনক্ষেত্রে কাজ সত্যিই হাতে নিতে আমাদের লোকবল, অভিজ্ঞতা ও অর্থের অভাব রয়েছে।”",
+        "translation_quote": "“সীমান্তবর্তী অঞ্চলে মিশনের কাজ সত্যিই হাতে নিতে আমাদের লোকবল, অভিজ্ঞতা ও অর্থের অভাব রয়েছে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

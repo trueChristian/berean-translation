@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d976e6c-48b2-4e1b-a7df-dbf40c2400ac",
+    "response_id": "chatcmpl-EtJW4xVGy1nnX1UsuMsH79P6RqCOV",
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 378,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2479
+    }
+  },
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third stanza, line 2",
+        "severity": "minor",
+        "source_quote": "The bird is safest in its nest;",
+        "suggested_fix": "L'uccello è al sicuro più che altrove nel suo nido;",
+        "translation_quote": "L'uccello è più al sicuro nel suo nido;"
+      },
+      {
+        "location": "Third stanza, line 4",
+        "severity": "minor",
+        "source_quote": "A hawk is hovering in the sky;",
+        "suggested_fix": "Un falco aleggia nel cielo;",
+        "translation_quote": "Un falco plana nel cielo;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

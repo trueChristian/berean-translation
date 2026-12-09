@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e0c77589-0a55-4651-83ec-2c6ae3ca8162",
+    "response_id": "chatcmpl-EtJWDWGxNUqcZotWUgi6DoxhqbKuO",
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4112
+    }
+  },
+  "received_at": "2026-12-09T21:51:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "“the professed camp of the Lord”",
+        "suggested_fix": "“el campamento de quienes profesan seguir al Señor”",
+        "translation_quote": "“el campamento declarado del Señor”"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "“not the sugar candy”",
+        "suggested_fix": "“no el caramelo”",
+        "translation_quote": "“no el dulce de azúcar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

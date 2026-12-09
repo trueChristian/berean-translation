@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4681
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 876,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 674,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4972,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3869,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5848
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “De apostel geeft de remedie”, sentence listing Christ’s roles",
+      "severity": "major",
+      "source_quote": "He is the Author and Finisher of our faith.",
+      "suggested_fix": "Hij is de Grondlegger en Voleinder van ons geloof.",
+      "translation_quote": "Hij is de Voleinder en Voleinder van ons geloof."
+    },
+    {
+      "location": "Paragraph beginning “De apostel geeft de remedie”, sentence describing Christ as the Reward",
+      "severity": "minor",
+      "source_quote": "The Reward to Whom we look for all things that were done through Him and unto Him.",
+      "suggested_fix": "De Beloning op wie wij zien voor alles wat door Hem en tot Hem is gedaan.",
+      "translation_quote": "De Beloning van wie wij alles verwachten wat door Hem en voor Hem is gedaan."
+    }
+  ],
   "id": "dd7762642d05b3402ed578d26f6e2fec",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "nld",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8fb1640da528f05fb26e2b9dee8a3c4b48e850d93b3d577dee6a3cac08acb672.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

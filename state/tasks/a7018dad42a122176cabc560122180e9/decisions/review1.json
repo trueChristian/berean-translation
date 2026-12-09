@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "“the homosexuals are rioting in the streets”",
+      "suggested_fix": "Replace «están protestando en las calles» with «están causando disturbios en las calles» to preserve the source’s description of rioting.",
+      "translation_quote": "«los homosexuales están protestando en las calles»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph before the poem (Psalm reference)\",\"severity\":\"major\",\"source_quote\":\"Ps 48:14\",\"suggested_fix\":\"Заменить «Пс 47:15» на «Пс 48:14», сохранив исходные номера главы и стиха.\",\"translation_quote\":\"Пс 47:15\"},{\"location\":\"HTML, poem, first stanza; fifth stanza; sixth stanza; paragraph after the poem\",\"severity\":\"major\",\"source_quote\":\"“God meant it unto good”; “God meant it unto good”; “God means it unto good”; “God means it unto good.”\",\"suggested_fix\":\"В этих четырёх местах передать именно мысль о Божьем замысле во благо: например, «Бог предназначил это ко благу» / «Бог предназначает это ко благу», согласовав формулировку с контекстом.\",\"translation_quote\":\"«Бог обратил всё ко благу»; «Бог обратил всё ко благу»; «Бог обращает всё ко благу»; «Бог обращает всё ко благу»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1192,
+    "content_evidence_truncated": false,
+    "content_sha256": "c41aa1041a613aadad6d38c58149ef600afca492d7f5a40308bc1815568a9526",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 878,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7510
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

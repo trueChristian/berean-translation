@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f69b46ee-0b51-4cae-920c-f08b5ff60729",
+    "response_id": "chatcmpl-EtJU2osdcyTqOF5QL0Yqo1jk7H2Gw",
+    "usage": {
+      "completion_tokens": 502,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1058,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2663
+    }
+  },
+  "received_at": "2026-12-09T21:51:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "“I Make You Captain of My Guard!”",
+        "suggested_fix": "«¡Te nombro capitán de mi guardia!»",
+        "translation_quote": "«¡Los nombro capitán de mi guardia!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

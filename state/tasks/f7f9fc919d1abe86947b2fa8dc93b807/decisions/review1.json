@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe commençant « Considérons encore… »",
+      "severity": "major",
+      "source_quote": "“Their spiritual rulers.”",
+      "suggested_fix": "Remplacer « Leurs pasteurs » par « Leurs autorités spirituelles » ou « Leurs guides spirituels », pour préserver le sens général de « spiritual rulers ».",
+      "translation_quote": "« Leurs pasteurs. »"
+    },
+    {
+      "location": "HTML, dernier paragraphe",
+      "severity": "major",
+      "source_quote": "“The Master and Friend, Whom you are to serve and please.”",
+      "suggested_fix": "Remplacer « servir et satisfaire » par « servir et plaire », par exemple : « Le Maître et l’Ami que vous devez servir et à qui vous devez plaire. »",
+      "translation_quote": "« Le Maître et l’Ami que vous devez servir et satisfaire. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Итоги, цитата Луки 3:21–23",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age”",
+      "suggested_fix": "Заменить окончание цитаты на: «И Сам Иисус был лет тридцати…»",
+      "translation_quote": "«Иисус, начиная Свое служение, был лет тридцати…»"
+    },
+    {
+      "location": "Раздел «Посвятите свою жизнь служению Богу», цитата 1 Кор. 7:2–28, 32–34",
+      "severity": "major",
+      "source_quote": "“Nevertheless such shall have trouble in the flesh: but I spare you.”",
+      "suggested_fix": "Заменить «а мне вас жаль» на «но я щажу вас» или «но я избавляю вас от этого».",
+      "translation_quote": "«Но таковые будут иметь скорби по плоти; а мне вас жаль.»"
+    },
+    {
+      "location": "Раздел «Учитесь слышать голос Бога»",
+      "severity": "minor",
+      "source_quote": "“Learn to discern God’s will and leading.”",
+      "suggested_fix": "Исправить опечатку: «Учитесь различать Божью волю и Его водительство».",
+      "translation_quote": "«Учитесь различать Божью волю и Его водительтво.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f2a3259-1292-46f8-abc8-6dfddc99c12b",
+    "response_id": "chatcmpl-EtJVqcIzy7OueMJXhkaH7aHlYBG5J",
+    "usage": {
+      "completion_tokens": 1150,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 988,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10268
+    }
+  },
+  "received_at": "2026-12-09T21:51:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“as drug abusers and fornicators”",
+        "suggested_fix": "“منشیات کے عادی اور زناکار تھے”",
+        "translation_quote": "“منشیات کے عادی اور بدکار تھے”"
+      },
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "“we started sending out copies all over”",
+        "suggested_fix": "“ہم نے اس کی کاپیاں ہر جگہ بھیجنا شروع کر دیں”",
+        "translation_quote": "“ہم نے اس کے نسخے ہر جگہ بھیجنے شروع کیے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

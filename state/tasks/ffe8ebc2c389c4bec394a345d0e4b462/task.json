@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,80 @@
         },
         "total_tokens": 6098
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 554,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6452,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5349,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7006
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Aya ya 3",
+      "severity": "major",
+      "source_quote": "“he was laid out for dead as soon as he was born.”",
+      "suggested_fix": "“alidhaniwa kuwa amekufa mara tu alipozaliwa.”",
+      "translation_quote": "“aliandaliwa kwa mazishi mara tu alipozaliwa.”"
+    },
+    {
+      "location": "Wimbo, ubeti wa 2",
+      "severity": "major",
+      "source_quote": "“And hung upon the breast.”",
+      "suggested_fix": "“Na kunyonya kifuani.”",
+      "translation_quote": "“Na kunyonya ziwani.”"
+    },
+    {
+      "location": "Wimbo, ubeti wa 6",
+      "severity": "major",
+      "source_quote": "“And through the pleasing snares of vice, / More to be feared than they.”",
+      "suggested_fix": "“Na kupitia mitego ya kupendeza ya uovu, / Ambayo inapaswa kuogopwa kuliko hatari, taabu na vifo hivyo.”",
+      "translation_quote": "“Na kupitia mitego ya kupendeza ya uovu, / Ambayo inapaswa kuogopwa zaidi kuliko hiyo.”"
+    },
+    {
+      "location": "Wimbo, ubeti wa 7",
+      "severity": "major",
+      "source_quote": "“The gratitude declare, / That glows within my ravished heart?”",
+      "suggested_fix": "“Kutangaza shukrani / Inayowaka ndani ya moyo wangu uliojaa furaha?”",
+      "translation_quote": "“Kwa uchangamfu ulio sawa, / Shukrani inayowaka ndani ya moyo wangu uliofurahishwa?”"
+    },
+    {
+      "location": "Wimbo, ubeti wa 9",
+      "severity": "major",
+      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "“Wala zawadi ya mwisho si moyo wenye furaha / Unaofurahia zawadi hizo.”",
+      "translation_quote": "“Na zawadi ya mwisho si moyo wenye furaha, / Unaopokea zawadi hizo kwa shangwe.”"
+    },
+    {
+      "location": "Wimbo, ubeti wa 10",
+      "severity": "major",
+      "source_quote": "“With health renewed my face”",
+      "suggested_fix": "“Uliirejesha afya yangu”",
+      "translation_quote": "“Ulinirejeshea afya na uso wangu ukapata nguvu”"
+    },
+    {
+      "location": "Aya ya mwisho kuhusu muziki",
+      "severity": "major",
+      "source_quote": "“F.A.Gore Ouseley”",
+      "suggested_fix": "“F. A. Gore Ouseley”",
+      "translation_quote": "“F.A.Gore Ouseley”"
+    }
+  ],
   "id": "ffe8ebc2c389c4bec394a345d0e4b462",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swa",
@@ -120,11 +189,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +209,7 @@
     "total_reserved_usd": 0.088395,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

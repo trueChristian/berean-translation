@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f8f175c-15f6-4a66-9c4f-1211777b457c",
+    "response_id": "chatcmpl-EtJTVGBoZYe7Ytf8j3e9Fa13RHpLy",
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8860
+    }
+  },
+  "received_at": "2026-12-09T21:51:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثالثة، الاستشهاد بأفسس 6:5-6",
+        "severity": "major",
+        "source_quote": "“one that ruleth well his own house, having his children in subjection with all gravity. For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
+        "suggested_fix": "«مدبّرًا بيته حسنًا، له أولاد في الخضوع بكل وقار. لأنه إن كان أحد لا يعرف أن يدبّر بيته، فكيف يعتني بكنيسة الله؟» (تيموثاوس الأولى 3: 5، 6).",
+        "translation_quote": "«مدبّرًا بيته حسنًا، له أولاد في الخضوع بكل وقار. لأنه إن كان أحد لا يعرف أن يدبّر بيته، فكيف يعتني بكنيسة الله؟» (تيموثاوس الأولى 3: 5، 6)."
+      },
+      {
+        "location": "فقرة «أدّبوا أطفالكم»، الآية الأخيرة",
+        "severity": "major",
+        "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying” (Prov. 19:18).",
+        "suggested_fix": "«أدّب ابنك ما دام هناك رجاء، ولا تشفق عليه بسبب بكائه» (أمثال 19: 18).",
+        "translation_quote": "«أدب ابنك إذ يوجد رجاء، ولا ترفع نفسك إلى إماتته» (أمثال 19: 18)."
+      },
+      {
+        "location": "فقرة «أدّبوا أطفالكم»، المثل الختامي",
+        "severity": "major",
+        "source_quote": "“Spare the rod, and you spoil the child; use it not on him, and you lay up one for your own back.”",
+        "suggested_fix": "«أمسك العصا عن الطفل فتفسده؛ ولا تستخدمها عليه، فتدخر واحدة لظهرك أنت.»",
+        "translation_quote": "«من يبخل بالعصا يفسد الطفل؛ ولا تستخدمها عليه، فتدخر واحدة لظهرك أنت.»"
+      },
+      {
+        "location": "فقرة «انتبهوا جيدًا إلى التأثيرات...»، وصف الأمور التي لا ينبغي إدخالها إلى البيت",
+        "severity": "major",
+        "source_quote": "“not by introducing carnal and worldly things”",
+        "suggested_fix": "«لا بإدخال الأمور الجسدية والشهوانية والدنيوية»",
+        "translation_quote": "«لا بإدخال الأمور الجسدية والدنيوية»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

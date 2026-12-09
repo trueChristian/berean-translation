@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 9, quotation from Acts",
+      "severity": "major",
+      "source_quote": "“they were all with one accord in one place.”",
+      "suggested_fix": "Replace the quotation with «todos estavam reunidos em pleno acordo num só lugar» to preserve both their unity and their being together in one place.",
+      "translation_quote": "«todos estavam reunidos no mesmo lugar»"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“his own vendettas”",
+      "suggested_fix": "Replace «ressentimentos» with «vinganças» to convey the stronger sense of vendettas.",
+      "translation_quote": "«seus próprios ressentimentos»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

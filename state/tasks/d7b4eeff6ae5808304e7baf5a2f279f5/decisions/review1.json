@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "major",
+      "source_quote": "“orange and grapefruit trees”",
+      "suggested_fix": "Replace “miti ya machungwa na zabibu” with “miti ya machungwa na balungi” to name grapefruit rather than grapes.",
+      "translation_quote": "“miti ya machungwa na zabibu”"
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "major",
+      "source_quote": "“early Christian trials and martyrs”",
+      "suggested_fix": "Replace “majaribu na mashahidi wa Kikristo wa mwanzo” with “mateso na wafia-imani wa Kikristo wa mwanzo” to convey the reference to martyrs.",
+      "translation_quote": "“majaribu na mashahidi wa Kikristo wa mwanzo”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

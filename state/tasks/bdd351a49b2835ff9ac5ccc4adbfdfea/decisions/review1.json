@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6, sentence about loving God with the mind",
+      "severity": "major",
+      "source_quote": "“We are commanded to love God with all of our mind.”",
+      "suggested_fix": "Replace the expanded wording with: אנו מצווים לאהוב את אלוהים בכל שכלנו.",
+      "translation_quote": "“אנו מצווים לאהוב את אלוהים בכל לבבנו ובכל נפשנו ובכל מאודנו ובכל שכלנו.”"
+    },
+    {
+      "location": "Paragraph 8, quotation attributed to Paul",
+      "severity": "major",
+      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+      "suggested_fix": "Translate the source quotation faithfully, for example: \"אף שידעו את אלוהים, לא רצו להחזיק את אלוהים במחשבותיהם.\"",
+      "translation_quote": "“אַף עַל פִּי שֶׁיָּדְעוּ אֶת אֱלֹהִים, לֹא כִּבְּדוּהוּ כֵּאלֹהִים וְלֹא הוֹדוּ לוֹ.”"
+    },
+    {
+      "location": "Paragraph 5, quotation from Psalm 103:7",
+      "severity": "major",
+      "source_quote": "“He made known his ways to Moses, and his acts to the sons of Israel”",
+      "suggested_fix": "Use a Hebrew rendering that preserves the source meaning: \"הוֹדִיעַ אֶת דְּרָכָיו לְמֹשֶׁה, וְאֶת מַעֲשָׂיו לִבְנֵי יִשְׂרָאֵל\".",
+      "translation_quote": "\"הוֹדִיעַ דְּרָכָיו לְמֹשֶׁה, לִבְנֵי יִשְׂרָאֵל עֲלִילוֹתָיו\""
+    },
+    {
+      "location": "Paragraph 7, quotation from 2 Peter 1:3",
+      "severity": "major",
+      "source_quote": "“everything that pertains to life and godliness comes through the true knowledge of him who has called us”",
+      "suggested_fix": "Translate the stated relationship and the word “true,” for example: \"כָּל אֲשֶׁר נוֹגֵעַ לַחַיִּים וְלַחֲסִידוּת בָּא דֶּרֶךְ הַיְדִיעָה הָאֲמִתִּית שֶׁל הַקּוֹרֵא לָנוּ\".",
+      "translation_quote": "\"כָּל אֲשֶׁר לַחַיִּים וְלַחֲסִידוּת נִתַּן לָנוּ בְּכֹחַ דַּעַת אֶת הַקּוֹרֵא לָנוּ\""
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

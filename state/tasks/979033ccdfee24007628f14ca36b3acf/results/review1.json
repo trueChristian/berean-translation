@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e83e4545-4fd3-4cf2-a480-f3eb392b56b9",
+    "response_id": "chatcmpl-EtJTQL07VxRUf1R5hYquEv6eacy2Q",
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2078,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 975,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2589
+    }
+  },
+  "received_at": "2026-12-09T21:51:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, premier paragraphe",
+        "severity": "minor",
+        "source_quote": "“many conditions for power in service”",
+        "suggested_fix": "Remplacer « le service puissant, lui, est soumis à de nombreuses conditions » par « la puissance dans le service, elle, est soumise à de nombreuses conditions » pour rendre plus clairement l’idée de puissance spirituelle dans le service.",
+        "translation_quote": "« mais le service puissant, lui, est soumis à de nombreuses conditions »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

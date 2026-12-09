@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "24ce87e3-9056-473b-80c1-2504c317ec07",
+    "response_id": "chatcmpl-EtJVW3Pt9Ifhbt9tHMX4amGwJmIDg",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7030,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5927,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7628
+    }
+  },
+  "received_at": "2026-12-09T21:51:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "THE PRAYER MEETING IS DEAD!",
+        "suggested_fix": "DE GEBEDSBijeenkomst IS DOOD!",
+        "translation_quote": "DE GEBEDSBijeenkomst IS DOOD!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Frøken Perfekt, paragraph beginning «Denne flotte damen»",
+      "severity": "major",
+      "source_quote": "“To often we train our children for our convenience and for our testimony.”",
+      "suggested_fix": "«Altfor ofte oppdrar vi barna for vår egen bekvemmelighets skyld og for vårt kristne vitnesbyrd.»",
+      "translation_quote": "«Altfor ofte oppdrar vi barna for vår egen bekvemmelighets skyld og for å bevare vårt gode omdømme.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6bef6c50-09c6-4532-81da-5a11ffe16ee7",
+    "response_id": "chatcmpl-EtJWfD5DJRRsSWo198Pn5P7LKJUH4",
+    "usage": {
+      "completion_tokens": 546,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 431,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7479
+    }
+  },
+  "received_at": "2026-12-09T21:51:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe sur le débat devant le conseil municipal",
+        "severity": "minor",
+        "source_quote": "“in this debate, and in the next several to follow”",
+        "suggested_fix": "Remplacer « ainsi que des plusieurs suivants » par « ainsi que lors des suivants » ou « ainsi que lors des débats suivants ».",
+        "translation_quote": "« Lors de ce débat, ainsi que des plusieurs suivants »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

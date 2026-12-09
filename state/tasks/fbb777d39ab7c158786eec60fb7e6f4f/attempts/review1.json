@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"He was to be tied to a ladder, and so thrown alive into the fire, and burnt.\",\"suggested_fix\":\"היה אמור להיקשר לסולם, וכך להיות מושלך חי אל האש ולהישרף.\",\"translation_quote\":\"קשרו אותו לסולם, וכך השליכו אותו חי אל האש ושרפו אותו.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "beb1e861e6b610a523dd18614f264af9836c3f59fbc001638d97d8227fb4e9bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2730,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1627,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3589
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

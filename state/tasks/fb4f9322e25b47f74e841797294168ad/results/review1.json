@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b0cb2b8f-9945-43f6-b145-5e7948f0d0fd",
+    "response_id": "chatcmpl-EtJTUo1ERWGEUwL9yOlINSxeGmydJ",
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2692,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1589,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3251
+    }
+  },
+  "received_at": "2026-12-09T21:51:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 5",
+        "severity": "minor",
+        "source_quote": "I cite you to appear within three days before the judgment seat of God.",
+        "suggested_fix": "„Ich fordere dich auf, binnen drei Tagen vor dem Richterstuhl Gottes zu erscheinen.“",
+        "translation_quote": "Ich fordere dich vor, binnen drei Tagen vor dem Richterstuhl Gottes zu erscheinen."
+      },
+      {
+        "location": "HTML, Absatz 6",
+        "severity": "minor",
+        "source_quote": "those who from obstinate blindness should commit such deeds",
+        "suggested_fix": "„alle, die aus hartnäckiger Blindheit solche Taten begehen“",
+        "translation_quote": "alle, die aus hartnäckiger Blindheit solche Taten begehen sollten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

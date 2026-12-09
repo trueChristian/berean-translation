@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "두 번째 문단, 로브의 인용문",
+      "severity": "minor",
+      "source_quote": "“my hearers must either be prevailed with or be damned”",
+      "suggested_fix": "“제 청중이 설득되든지 아니면 멸망할 수밖에 없음을 아는 사람”",
+      "translation_quote": "“제 청중이 설득되어 돌아서든지 아니면 멸망할 수밖에 없음을 아는 사람”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

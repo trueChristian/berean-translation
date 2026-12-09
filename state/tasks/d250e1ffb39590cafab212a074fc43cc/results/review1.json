@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8549dffc-dc20-41f8-bf68-86ae7530bdb0",
+    "response_id": "chatcmpl-EtJXEwHvjDSuWOOYgmEQlHWYqBp8P",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5316
+    }
+  },
+  "received_at": "2026-12-09T21:51:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Los relatos de las Escrituras…»",
+        "severity": "minor",
+        "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+        "suggested_fix": "«crecer en la gracia y el conocimiento del Señor Jesucristo»",
+        "translation_quote": "«crecer en la gracia y el conocimiento de nuestro Señor y Salvador Jesucristo»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

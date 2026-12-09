@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de31a2e1-551a-46f9-9204-d730f02dbe9a",
+    "response_id": "chatcmpl-EtJWg0dRkD3PxWC4oa1uMDjN2cJ7P",
+    "usage": {
+      "completion_tokens": 439,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 364,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1877,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3419
+    }
+  },
+  "received_at": "2026-12-09T21:51:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 9",
+        "severity": "minor",
+        "source_quote": "Press closer to our God",
+        "suggested_fix": "Kom dichter bij onze God",
+        "translation_quote": "Zoek onze God steeds dichterbij"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

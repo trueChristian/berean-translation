@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1910e934-7348-4f82-a78c-e7fc6ee8bd2a",
+    "response_id": "chatcmpl-EtJXsCcbkP11NvFF38zdNfF7glJUR",
+    "usage": {
+      "completion_tokens": 552,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3415
+    }
+  },
+  "received_at": "2026-12-09T21:51:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Monsters of Cruelty",
+        "suggested_fix": "Grymhetens monster",
+        "translation_quote": "Grymhetens monster"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

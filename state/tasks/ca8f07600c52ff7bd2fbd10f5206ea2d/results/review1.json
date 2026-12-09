@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9fe19e6e-b576-4a3f-9b48-3a8d81de20ba",
+    "response_id": "chatcmpl-EtJUSODktKV4tZbEWEj5feBH5HzwS",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6509
+    }
+  },
+  "received_at": "2026-12-09T21:51:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Zendeling-sectie, alinea 2",
+        "severity": "minor",
+        "source_quote": "And this lack of breadth reveals itself.",
+        "suggested_fix": "En dit gebrek aan veelzijdigheid komt aan het licht.",
+        "translation_quote": "En dit gebrek aan breedte komt aan het licht."
+      },
+      {
+        "location": "‘Zeal is Good, But…’-sectie, alinea 2",
+        "severity": "minor",
+        "source_quote": "of a notoriously famous queen!",
+        "suggested_fix": "van een beruchte koningin!",
+        "translation_quote": "van een berucht beroemde koningin!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

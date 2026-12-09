@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4572faf9-08ca-4a43-b733-2bf9a0b03f8d",
+    "response_id": "chatcmpl-EtJTwW68iQfPesZO1912U8Jc6E2Bb",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7297,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6194,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7896
+    }
+  },
+  "received_at": "2026-12-09T21:51:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section “תפילה מתמדת”, paragraph 1",
+        "severity": "major",
+        "source_quote": "The Church of God was making persistent petitions to God on behalf of the Apostle Peter who was in jail.",
+        "suggested_fix": "כנסיית אלוהים הפצירה באלוהים בהתמדה למען השליח פטרוס שהיה בכלא.",
+        "translation_quote": "כנסיית אלוהים הפצירה בו בהתמדה למען השליח פטרוס שהיה בכלא."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

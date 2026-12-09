@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"재세례파 탄압을 다루는 문단\",\"severity\":\"major\",\"source_quote\":\"But as the streets of Europe ran with the blood of the Anabaptists, as they were now called, this despised and mistreated church continued to grow.\",\"suggested_fix\":\"그러나 이제 재세례파라 불리게 된 이들이 유럽의 거리에서 피 흘리며 죽어 가는 가운데서도, 멸시와 학대를 당한 이 교회는 계속 성장했습니다.\",\"translation_quote\":\"그러나 이제 재세례파라 불리게 된 이들이 유럽의 거리들을 피로 물들이는 가운데서도, 멸시와 학대를 당한 이 교회는 계속 성장했습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 722,
+    "content_evidence_truncated": false,
+    "content_sha256": "7dda90e58c0e3c676aa8ea92ba637bd2341c4d3e4db81a002ff48772e276ebd1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7967
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

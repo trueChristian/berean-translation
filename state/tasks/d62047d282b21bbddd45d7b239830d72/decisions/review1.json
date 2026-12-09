@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, quotation of the risen Saviour",
+      "severity": "major",
+      "source_quote": "“All power is given unto Me. Go ye therefore”",
+      "suggested_fix": "Replace “Nimepewa mamlaka yote” with “Nimepewa nguvu zote” to preserve the source’s wording about power.",
+      "translation_quote": "‘Nimepewa mamlaka yote. Basi, nendeni.”"
+    },
+    {
+      "location": "Paragraph 2, repeated descriptions of supernatural qualities",
+      "severity": "major",
+      "source_quote": "“We are supernatural people, born again by a supernatural birth, kept by a supernatural power, sustained on supernatural food, taught by a supernatural Teacher from a supernatural Book. We are led by a supernatural Captain”",
+      "suggested_fix": "Use a consistent Kiswahili equivalent for “supernatural,” such as “ya kimiujiza” where grammatically appropriate, rather than “ya kiungu,” which changes the sense to divine.",
+      "translation_quote": "“Sisi ni watu wa kiungu, tuliozaliwa mara ya pili kwa kuzaliwa kwa kiungu, tunaolindwa kwa nguvu za kiungu, tunategemezwa na chakula cha kiungu, na kufundishwa na Mwalimu wa kiungu kutoka katika Kitabu cha kiungu. Tunaongozwa na Kiongozi wa kiungu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

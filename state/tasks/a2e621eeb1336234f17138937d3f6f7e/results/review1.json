@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "386b5d3a-40b7-403f-aa97-26b408f919fa",
+    "response_id": "chatcmpl-EtJTjgbpBkP6K88skOjYWEjQAHPMN",
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2685,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1582,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3201
+    }
+  },
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষের পরিচিতিমূলক অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“books which are referenced by thousands today”",
+        "suggested_fix": "“বহু বই লেখার জন্য, যেগুলোর উল্লেখ আজ হাজারো মানুষ করে।”",
+        "translation_quote": "“বহু বই লেখার জন্য, যেগুলো আজ হাজারো মানুষ উদ্ধৃত করে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

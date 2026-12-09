@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2934
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 488,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 379,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3288,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2185,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3776
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "पैराग्राफ 7",
+      "severity": "minor",
+      "source_quote": "Does it take more than we are willing to give?",
+      "suggested_fix": "क्या इसके लिए हमसे हमारी इच्छा से अधिक देने की माँग होती है?",
+      "translation_quote": "क्या इसमें हमसे उतना देने की अपेक्षा है, जितना हम देने को तैयार हैं उससे अधिक?"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:32+00:00",
   "id": "d32109a1a28aa09944fb7ccac5c3e68c",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2408532fb5b585508695664a7e51e8de13545c61a9d0e5dc322898e09bd3de2c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08671,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "304c78ce691d34baba8ff30566a4e0e2afbe42a0758d0b264e8b5787d6c0a938",
   "translation_model_actual": "gpt-6-luna"

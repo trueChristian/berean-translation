@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, quoted testimony\",\"severity\":\"minor\",\"source_quote\":\"“He fought with death; he died hard; but he died a Christian.”\",\"suggested_fix\":\"”Han kämpade mot döden; han dog inte lätt; men han dog som kristen.”\",\"translation_quote\":\"”Han kämpade mot döden; han dog hårt; men han dog som kristen.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "ed2983fe474a2b038160da7de7a12fd63f2450c6f512283522b7f7d07544298f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3856
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

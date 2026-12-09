@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4fdce35-dc51-43ac-a16f-d90161d9672d",
+    "response_id": "chatcmpl-EtJTUiMIdr38jrabd07lP74s9uHz7",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5784
+    }
+  },
+  "received_at": "2026-12-09T21:51:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraaf 2, verwijzing naar Matteüs",
+        "severity": "major",
+        "source_quote": "(Matt.15-18,19)",
+        "suggested_fix": "(Matteüs 15:18-19)",
+        "translation_quote": "(Matteüs 15-18,19)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

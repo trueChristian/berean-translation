@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88c93828-e43b-45ff-bc6d-a17489ecf2bb",
+    "response_id": "chatcmpl-EtJTTk7U4WHGGIlsO2dHSTu2docc8",
+    "usage": {
+      "completion_tokens": 641,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11254
+    }
+  },
+  "received_at": "2026-12-09T21:51:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph on alcohol-related cancers",
+        "severity": "minor",
+        "source_quote": "Liver, voice box, and esophagus cancers are all related to alcohol consumption.",
+        "suggested_fix": "Cancer i levern, struphuvudet och matstrupen är alla förknippade med alkoholkonsumtion.",
+        "translation_quote": "Cancer i levern, struphuvudet och matstrupen är alla förknippad med alkoholkonsumtion."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

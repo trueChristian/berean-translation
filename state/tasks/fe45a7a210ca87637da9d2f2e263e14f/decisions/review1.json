@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "major",
+      "source_quote": "A steam locomotive and tender",
+      "suggested_fix": "Μια ατμομηχανή και το βοηθητικό βαγόνι της",
+      "translation_quote": "Μια ατμομηχανή και ο προσφορέας της"
+    },
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "Dr. Pentecost",
+      "suggested_fix": "ο δρ. Πεντηκόστ",
+      "translation_quote": "ο δρ. Πεντηκόστής"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

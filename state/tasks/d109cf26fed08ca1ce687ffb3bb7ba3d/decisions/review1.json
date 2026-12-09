@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1, opening sentence",
+      "severity": "minor",
+      "source_quote": "PASTOR, IF YOU ARE SHARING",
+      "suggested_fix": "PENDETA, JIKA ANDA BERBAGI",
+      "translation_quote": "PENGKHOTBAH, JIKA ANDA HANYA BERBAGI"
+    },
+    {
+      "location": "HTML, paragraph 2, Robe quotation (both occurrences)",
+      "severity": "major",
+      "source_quote": "“they would be damned” … “must either be prevailed with or be damned”",
+      "suggested_fix": "Ganti kedua terjemahan “dihukum” dengan ungkapan yang menyatakan kebinasaan atau kutukan kekal, misalnya “binasa” atau “dikutuk untuk binasa,” agar makna damnation tetap jelas.",
+      "translation_quote": "“mereka akan dihukum” … “harus diyakinkan atau dihukum”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

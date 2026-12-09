@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Zendeling-sectie, alinea 2",
+      "severity": "minor",
+      "source_quote": "And this lack of breadth reveals itself.",
+      "suggested_fix": "En dit gebrek aan veelzijdigheid komt aan het licht.",
+      "translation_quote": "En dit gebrek aan breedte komt aan het licht."
+    },
+    {
+      "location": "‘Zeal is Good, But…’-sectie, alinea 2",
+      "severity": "minor",
+      "source_quote": "of a notoriously famous queen!",
+      "suggested_fix": "van een beruchte koningin!",
+      "translation_quote": "van een berucht beroemde koningin!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

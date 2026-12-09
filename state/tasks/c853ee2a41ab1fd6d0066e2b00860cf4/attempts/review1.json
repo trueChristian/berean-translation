@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sul fratello Flyod nella Repubblica Democratica del Congo\",\"severity\":\"major\",\"source_quote\":\"We are trusting God to visit him some time in the near future.\",\"suggested_fix\":\"Confidiamo che Dio vada a visitarlo nel prossimo futuro.\",\"translation_quote\":\"Confidiamo in Dio, sperando di andare a trovarlo nel prossimo futuro.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 414,
+    "content_evidence_truncated": false,
+    "content_sha256": "41bf3344562cc71b76c385918c0e1b36aa2d7bc98407e249df06caf4c653da69",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9441
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

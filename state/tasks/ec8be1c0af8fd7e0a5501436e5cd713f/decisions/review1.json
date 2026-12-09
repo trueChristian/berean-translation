@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third paragraph",
+      "severity": "minor",
+      "source_quote": "It can be the privilege of every child of God to believe and then know that you have got it.",
+      "suggested_fix": "Каждому Божьему ребёнку доступна привилегия верить, а затем знать, что он обрёл вечную жизнь.",
+      "translation_quote": "Каждый Божий ребёнок может удостоиться этой привилегии — верить, а затем знать, что обрёл её."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

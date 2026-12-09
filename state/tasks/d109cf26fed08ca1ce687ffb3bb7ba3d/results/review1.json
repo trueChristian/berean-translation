@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bff3fae6-a99e-4c9c-8cec-bbfdd33ba26b",
+    "response_id": "chatcmpl-EtJTTbqncRsIL3jjuadrJOmkvZcB4",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1755,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3698
+    }
+  },
+  "received_at": "2026-12-09T21:51:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1, opening sentence",
+        "severity": "minor",
+        "source_quote": "PASTOR, IF YOU ARE SHARING",
+        "suggested_fix": "PENDETA, JIKA ANDA BERBAGI",
+        "translation_quote": "PENGKHOTBAH, JIKA ANDA HANYA BERBAGI"
+      },
+      {
+        "location": "HTML, paragraph 2, Robe quotation (both occurrences)",
+        "severity": "major",
+        "source_quote": "“they would be damned” … “must either be prevailed with or be damned”",
+        "suggested_fix": "Ganti kedua terjemahan “dihukum” dengan ungkapan yang menyatakan kebinasaan atau kutukan kekal, misalnya “binasa” atau “dikutuk untuk binasa,” agar makna damnation tetap jelas.",
+        "translation_quote": "“mereka akan dihukum” … “harus diyakinkan atau dihukum”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

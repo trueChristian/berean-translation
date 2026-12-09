@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d7d7e4c-4ed6-4fde-a88d-ac456f23ed42",
+    "response_id": "chatcmpl-EtJU6BfSybysoIKHoAGVYAtyli67u",
+    "usage": {
+      "completion_tokens": 524,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2280,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1177,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2804
+    }
+  },
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 2",
+        "severity": "minor",
+        "source_quote": "We are supernatural people",
+        "suggested_fix": "Мы — люди, живущие сверхъестественной жизнью",
+        "translation_quote": "Мы — люди сверхъестественного"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

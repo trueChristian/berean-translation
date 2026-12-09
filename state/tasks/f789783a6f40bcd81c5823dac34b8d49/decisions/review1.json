@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Discipline Your Children, paragraph beginning “The teaching of Scripture…”",
+      "severity": "major",
+      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying” (Prov. 19:18).",
+      "suggested_fix": "Replace the quotation with: “Castiga a teu filho enquanto há esperança, e não o poupes por causa do seu choro” (Pv 19:18).",
+      "translation_quote": "“Castiga a teu filho enquanto há esperança, mas não te excedas a ponto de matá-lo” (Pv 19:18)."
+    },
+    {
+      "location": "Discipline Your Children, paragraph beginning “Third, instruction and example…”",
+      "severity": "major",
+      "source_quote": "“For I know him, that he will command his children and his household after him…” (Gen. 18:19).",
+      "suggested_fix": "Change “Porque o escolhi” to “Pois o conheço” so the quotation preserves the source’s assertion that God knows Abraham.",
+      "translation_quote": "“Porque o escolhi, para que ordene a seus filhos e à sua casa depois dele…” (Gn 18:19)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

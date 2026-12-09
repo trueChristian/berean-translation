@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a765e6c-0def-4618-895c-237830011deb",
+    "response_id": "chatcmpl-EtJXdATBUn4HUOjM6fdySAgR6JIwS",
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3776
+    }
+  },
+  "received_at": "2026-12-09T21:51:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 7",
+        "severity": "minor",
+        "source_quote": "Does it take more than we are willing to give?",
+        "suggested_fix": "क्या इसके लिए हमसे हमारी इच्छा से अधिक देने की माँग होती है?",
+        "translation_quote": "क्या इसमें हमसे उतना देने की अपेक्षा है, जितना हम देने को तैयार हैं उससे अधिक?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

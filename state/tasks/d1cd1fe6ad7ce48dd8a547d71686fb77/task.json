@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 3362
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 461,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 341,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3602,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2499,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4063
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, letter paragraph: sentence about hives",
+      "severity": "minor",
+      "source_quote": "“break out in hives on several places”",
+      "suggested_fix": "Replace “mi vengono persino gli orticaria” with “mi viene persino l’orticaria” (or “mi compaiono persino orticarie”).",
+      "translation_quote": "“mi vengono persino gli orticaria in vari punti”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:32+00:00",
   "id": "d1cd1fe6ad7ce48dd8a547d71686fb77",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ita",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/35c1205f34f4f02f6380f47fbae560dabfe400b07a9e5c2a5f8d51baff062941.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08679,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "2fdbb8f51ef5b241daf54ec2cf8ea5f73a974a7641036b021c8c4dfb42583e15",
   "translation_model_actual": "gpt-6-luna"

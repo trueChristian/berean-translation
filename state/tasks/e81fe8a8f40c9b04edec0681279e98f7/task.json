@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4769
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 663,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 362,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5090,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3987,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5753
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, list quotation 9",
+      "severity": "major",
+      "source_quote": "“Thou hast wrought all our deeds in us.”",
+      "suggested_fix": "”Du har utfört alla våra gärningar i oss.”",
+      "translation_quote": "”Du har utfört alla våra gärningar åt oss.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “He that doeth good”",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+      "suggested_fix": "”Den som gör gott kommer till ljuset, för att det ska bli uppenbart att hans gärningar är gjorda i Gud.”",
+      "translation_quote": "”Den som gör sanningen kommer till ljuset, för att det ska bli uppenbart att hans gärningar är gjorda i Gud.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Let Him be the Beginning”",
+      "severity": "minor",
+      "source_quote": "“The Reward to Whom we look for all things that were done through Him and unto Him.”",
+      "suggested_fix": "”Belöningen, från vilken vi väntar oss allt som gjordes genom honom och för honom.”",
+      "translation_quote": "”Belöningen, hos vilken vi söker allt som gjordes genom honom och till honom.”"
+    }
+  ],
   "id": "e81fe8a8f40c9b04edec0681279e98f7",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swe",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8fb1640da528f05fb26e2b9dee8a3c4b48e850d93b3d577dee6a3cac08acb672.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087928,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

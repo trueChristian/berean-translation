@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第8段，35岁生日\",\"severity\":\"minor\",\"source_quote\":\"On his 35<sup>th</sup> birthday\",\"suggested_fix\":\"在他35岁生日那天\",\"translation_quote\":\"在他35<sup>岁</sup>生日那天\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 268,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e2dc70e46fa5820be1560216a081eec8b58506b4e885bb3b86b0932d3789b89",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7279
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

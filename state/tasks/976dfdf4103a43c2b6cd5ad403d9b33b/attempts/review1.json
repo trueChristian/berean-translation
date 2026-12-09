@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third paragraph, description of the books’ intended audience\",\"severity\":\"major\",\"source_quote\":\"“the house church and radical Christian movement”\",\"suggested_fix\":\"“গৃহ-গির্জা ও আমূল খ্রিস্টীয় আন্দোলনকে”\",\"translation_quote\":\"“গৃহ-গির্জা ও উগ্র খ্রিস্টীয় আন্দোলনকে”\"},{\"location\":\"Fourth paragraph, description of Charity Christian Fellowship\",\"severity\":\"major\",\"source_quote\":\"“maintain a strong biblical orthodoxy”\",\"suggested_fix\":\"“দৃঢ় বাইবেলীয় মতবাদ বজায় রাখার”\",\"translation_quote\":\"“দৃঢ় বাইবেলীয় গোঁড়ামি বজায় রাখার”\"},{\"location\":\"Fifth paragraph, list of material the magazine reprints\",\"severity\":\"major\",\"source_quote\":\"“early Christian trials and martyrs”\",\"suggested_fix\":\"“প্রাথমিক যুগের খ্রিস্টানদের নির্যাতন ও শহিদদের কাহিনি”\",\"translation_quote\":\"“প্রাথমিক যুগের খ্রিস্টানদের বিচার ও শহিদদের বিবরণ”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1374,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac54241a87cfa4997a58b07c74fec2a915f162b8c3fc97f086de58e918040d47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3763,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2660,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4492
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

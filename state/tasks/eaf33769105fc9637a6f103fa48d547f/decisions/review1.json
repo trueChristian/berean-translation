@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3; Romans quotation",
+      "severity": "major",
+      "source_quote": "“Thou therefore which teachest another, teachest thou not thyself?” (Rom. 2:20).",
+      "suggested_fix": "Cambiar la referencia a «(Ro. 2:20)»; conservar la cita traducida.",
+      "translation_quote": "«Tú, pues, que enseñas a otro, ¿no te enseñas a ti mismo?» (Ro. 2:21)."
+    },
+    {
+      "location": "HTML, paragraph 3; 1 Timothy quotation",
+      "severity": "major",
+      "source_quote": "“one that ruleth well his own house, having his children in subjection with all gravity. For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
+      "suggested_fix": "Cambiar la referencia a «(1 Ti. 3:5, 6)»; conservar la cita traducida.",
+      "translation_quote": "«uno que gobierne bien su casa, que tenga a sus hijos en sujeción con toda dignidad. Porque el que no sabe gobernar su propia casa, ¿cómo cuidará de la iglesia de Dios?» (1 Ti. 3:4, 5)."
+    },
+    {
+      "location": "HTML, paragraph 11; Proverbs 19:18 quotation",
+      "severity": "major",
+      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying” (Prov. 19:18).",
+      "suggested_fix": "Traducir la última parte con el sentido de no dejar de corregir al hijo por sus llantos, por ejemplo: «Corrige a tu hijo mientras hay esperanza, y no dejes de hacerlo por sus llantos» (Pr. 19:18).",
+      "translation_quote": "«Castiga a tu hijo en tanto que hay esperanza, mas no se apresure tu alma para destruirlo» (Pr. 19:18)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69cf3b30-1369-4a0a-a210-60db2cbd812b",
+    "response_id": "chatcmpl-EtJWCICW5I2CwM8nJHXvJsNlT0dqI",
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3351,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2248,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4377
+    }
+  },
+  "received_at": "2026-12-09T21:51:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4 (Ephesians 4:11–12 quotation)",
+        "severity": "major",
+        "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
+        "suggested_fix": "Vervang de uitgebreide formulering door een vertaling van alleen de geciteerde woorden, bijvoorbeeld: ‘En Hij heeft sommigen gegeven als apostelen, anderen als profeten, anderen als evangelisten, anderen als herders en leraars ... voor het werk van de bediening’.",
+        "translation_quote": "‘En Hij heeft sommigen gegeven als apostelen, anderen als profeten, anderen als evangelisten, anderen als herders en leraars ... om de heiligen toe te rusten tot het werk van dienstbetoon’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

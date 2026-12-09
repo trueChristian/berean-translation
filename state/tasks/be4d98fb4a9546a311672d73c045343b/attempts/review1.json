@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second paragraph, opening sentence\",\"severity\":\"major\",\"source_quote\":\"“a minister used in the 1742 revival in Kilsyth, Scotland”\",\"suggested_fix\":\"“un ministro di cui Dio si servì durante il risveglio del 1742 a Kilsyth, in Scozia”\",\"translation_quote\":\"“un ministro al servizio del quale Dio si servì durante il risveglio del 1742 a Kilsyth, in Scozia”\"},{\"location\":\"Second paragraph, Robe quotation\",\"severity\":\"major\",\"source_quote\":\"“I resolved that I would cry aloud, and not spare”\",\"suggested_fix\":\"“Decisi che avrei gridato ad alta voce e non mi sarei trattenuto”\",\"translation_quote\":\"“Decisi che avrei gridato ad alta voce e non avrei risparmiato nessuno”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 774,
+    "content_evidence_truncated": false,
+    "content_sha256": "37fd731bbf1e8f070652e0a62fd576155ce5f2fe2c69bc99fdf25f3ed84ba24e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2879,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1776,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3605
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

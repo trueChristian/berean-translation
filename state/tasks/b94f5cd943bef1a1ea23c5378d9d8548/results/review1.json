@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c6da338-9f04-4880-8625-c23ed5dcfea3",
+    "response_id": "chatcmpl-EtJTaPrh0HukMfU4MX3zom6VLAYbI",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7017
+    }
+  },
+  "received_at": "2026-12-09T21:51:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ: “এ থেকে আমরা কী শিখতে পারি?”",
+        "severity": "major",
+        "source_quote": "“Jehu took no heed to walk in the law of the LORD God of Israel with all his heart.”",
+        "suggested_fix": "“যিহূ ইস্রায়েলের ঈশ্বর সদাপ্রভুর ব্যবস্থায় সমস্ত হৃদয় দিয়ে চলতে মনোযোগ দেননি।”",
+        "translation_quote": "“যিহূদার রাজা যিহূ ইস্রায়েলের ঈশ্বর সদাপ্রভুর ব্যবস্থায় সমস্ত হৃদয় দিয়ে চলতে মনোযোগ দেননি।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

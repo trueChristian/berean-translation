@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem stanza 5, final line\",\"severity\":\"minor\",\"source_quote\":\"It’s barrenness yields only tares.\",\"suggested_fix\":\"La sua sterilità produce solo erbe infestanti.\",\"translation_quote\":\"La sua sterilità produce solo zizzania.\"},{\"location\":\"Poem stanza 14, final two lines\",\"severity\":\"minor\",\"source_quote\":\"How can I love perpetual ease, / Till altars burn and fruits increase?\",\"suggested_fix\":\"Come potrei amare un’eterna quiete / prima che gli altari ardano e i frutti crescano?\",\"translation_quote\":\"Come potrei amare un’eterna quiete, / finché gli altari ardono e i frutti crescono?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 676,
+    "content_evidence_truncated": false,
+    "content_sha256": "aefcb7e2db823661ec6a47a47d1d446b6d5840540e9aa91263619b3029ba1e27",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1215,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4321
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4; quotation of Ef 4:11–12\",\"severity\":\"major\",\"source_quote\":\"“for the work of the ministry”\",\"suggested_fix\":\"Erstatt «for å utruste de hellige til tjenestens arbeid» med «for tjenestens arbeid»\",\"translation_quote\":\"«for å utruste de hellige til tjenestens arbeid»\"},{\"location\":\"HTML, paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"“clear the church of all the rot and rubbish the devil has imposed on her”\",\"suggested_fix\":\"Endre «rens kirken for alt råttenskapen og skrotet djevelen har påført henne» til «rens kirken for all råttenskapen og alt skrotet djevelen har påført henne»\",\"translation_quote\":\"«rens kirken for alt råttenskapen og skrotet djevelen har påført henne»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 811,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca82c504db8179b0401b854f47213dad169bf682af8ad83329cf3f574d88f5f3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 940,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4323
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

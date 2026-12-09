@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70378fa7-4bf1-460c-8b1b-d2dbbaa11b4c",
+    "response_id": "chatcmpl-EtJToOwd8UL7Wm4Sin0gg59I87Bh1",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7140
+    }
+  },
+  "received_at": "2026-12-09T21:51:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Na hivyo watu kama Yehu…”",
+        "severity": "minor",
+        "source_quote": "“all the ambition in the world cannot keep an oil-less engine running.”",
+        "suggested_fix": "“tamaa yote ya makuu duniani haiwezi kuifanya injini isiyo na mafuta iendelee kufanya kazi.”",
+        "translation_quote": "“hamu kubwa kuliko zote haiwezi kuifanya injini isiyo na mafuta iendelee kufanya kazi.”"
+      },
+      {
+        "location": "Paragraph beginning “Bidii inaweza kutufikisha mbali…”",
+        "severity": "minor",
+        "source_quote": "“And they may well be the blood and guts, mind you, of a notoriously famous queen!”",
+        "suggested_fix": "“Na huenda zikawa damu na matumbo—kumbuka—ya malkia mashuhuri mwenye sifa mbaya!”",
+        "translation_quote": "“Na huenda zikawa damu na matumbo, fahamu, vya malkia mashuhuri mwenye sifa mbaya!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

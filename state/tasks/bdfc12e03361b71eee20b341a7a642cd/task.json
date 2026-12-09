@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8574
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 919,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 722,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8928,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7825,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9847
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Pray, I beseech you”",
+      "severity": "major",
+      "source_quote": "A man may get to heaven without these, but he cannot get there without conversion. Verily if you die without having been born again…",
+      "suggested_fix": "یہ دولت، صحت، عزت یا علم کے بغیر بھی انسان آسمان میں جا سکتا ہے، لیکن توبہ اور ایمان سے آنے والی تبدیلی کے بغیر وہاں نہیں جا سکتا۔ سچ تو یہ ہے کہ اگر تم نئے سرے سے پیدا ہوئے بغیر مر گئے…",
+      "translation_quote": "انسان ان کے بغیر آسمان میں جا سکتا ہے، لیکن نئی پیدائش کے بغیر وہاں نہیں جا سکتا۔ سچ تو یہ ہے کہ اگر تم نئے سرے سے پیدا ہوئے بغیر مر گئے…"
+    }
+  ],
   "id": "bdfc12e03361b71eee20b341a7a642cd",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "urd",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/faf49506a7da7581fdaf65de27cca26233304fe4f652eb4f0bf5f70747dc42d7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089765,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6034e88578b801bcf99fab28c0e7f99e855a7ebd084ebc0ba2f64af0ddeebfbd",
   "translation_model_actual": "gpt-6-luna"

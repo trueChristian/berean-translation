@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph under “O sono de preparação”\",\"severity\":\"minor\",\"source_quote\":\"“God did surgery on him”\",\"suggested_fix\":\"“Deus fez uma cirurgia nele”\",\"translation_quote\":\"“Deus o operou”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 288,
+    "content_evidence_truncated": false,
+    "content_sha256": "f17535cee21af794e55621ee8bed7dc31ddd902ac35316965dea88f9c3f287fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

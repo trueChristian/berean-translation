@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Inno, strofa 9, primo verso\",\"severity\":\"major\",\"source_quote\":\"Ten thousand thousand precious gifts\",\"suggested_fix\":\"Dieci milioni di doni preziosi\",\"translation_quote\":\"Diecimila volte diecimila doni preziosi\"},{\"location\":\"Secondo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"the mercies of God toward him throughout his life\",\"suggested_fix\":\"le misericordie che Dio gli ha mostrato nel corso della vita\",\"translation_quote\":\"le misericordie che Dio gli ha usato nel corso della vita\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 570,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b17d48a7faeb531e1335a6a08f9bbb9d8b77b163f1503e93028e0f30c6f39d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6283,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5180,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7219
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

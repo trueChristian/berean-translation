@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“...see again and love your fellow man.”",
+      "suggested_fix": "Replace “ולאהוב את בני האדם סביבך” with “ולאהוב את בני האדם” to avoid adding a location not stated in the source.",
+      "translation_quote": "“...כדי שתוכל שוב לראות ולאהוב את בני האדם סביבך.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

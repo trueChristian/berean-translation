@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “״...נקבע לבני אדם למות פעם אחת...” (2 Corinthians 5:10)",
+      "severity": "major",
+      "source_quote": "“For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.”",
+      "suggested_fix": "הוסיפו לאחר הציטוט הקיים את החלק החסר: ״כי האלוהים יביא במשפט כל מעשה, על כל נעלם, אם טוב ואם רע״.",
+      "translation_quote": "״כי כולנו צריכים להיראות לפני כס המשפט של המשיח, כדי שכל אחד יקבל כגמולו על מה שעשה בעודו בגוף, אם טוב ואם רע״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

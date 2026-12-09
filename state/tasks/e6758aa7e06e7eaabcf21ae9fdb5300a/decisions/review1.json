@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "두 번째 문단",
+      "severity": "minor",
+      "source_quote": "“sword, pistol or knife”",
+      "suggested_fix": "“검이나 권총이나 칼”처럼 옮겨 무기 세 가지를 자연스럽게 구별해 주세요.",
+      "translation_quote": "“칼이나 권총이나 칼날”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

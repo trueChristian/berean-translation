@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphs 3 and 5 (all three uses of “heathen”)\",\"severity\":\"major\",\"source_quote\":\"“This is more the way of a heathen”; “a good heathen might have done”; “as those of the very heathen.”\",\"suggested_fix\":\"इन तीनों स्थानों पर “विधर्मी” के बजाय संदर्भानुसार “अन्यजाति” या “गैर-मसीही” प्रयोग करें, जैसे “किसी अच्छे गैर-मसीही ने किया होता।”\",\"translation_quote\":\"“यह उस व्यक्ति की अपेक्षा विधर्मी का ढंग अधिक है”; “जैसे कोई अच्छा विधर्मी कर सकता था”; “स्वयं विधर्मियों के कामों में”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 992,
+    "content_evidence_truncated": false,
+    "content_sha256": "cbfdd7c83b8f5cb594d0cdf736fa3cdec0fbeb195501db10ac3525ae3ccb4894",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

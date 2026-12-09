@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abertura, parágrafo sobre as mães no berçário\",\"severity\":\"major\",\"source_quote\":\"“Some seemed busy and troubled and some were obviously weary.”\",\"suggested_fix\":\"“Algumas pareciam ocupadas e preocupadas, e outras estavam obviamente cansadas.”\",\"translation_quote\":\"“Algumas pareciam ocupadas e preocupadas, e outras estavam obviamente cansadas.”\"},{\"location\":\"Abertura, parágrafo sobre as mães no berçário\",\"severity\":\"major\",\"source_quote\":\"“As a good help meet, she carried her husband’s people on her heart”\",\"suggested_fix\":\"“Como boa ajudadora, ela levava no coração as pessoas de seu marido”\",\"translation_quote\":\"“Como boa companheira, ela levava no coração as pessoas de seu marido”\"},{\"location\":\"Seção “Mom Ho-Hum”, parágrafo entre parênteses\",\"severity\":\"major\",\"source_quote\":\"“She may be sitting at Jesus feet and taking lots of time to meet God but if she is not putting it into shoe leather, it availeth her nothing”\",\"suggested_fix\":\"“Ela pode estar sentada aos pés de Jesus e dedicar muito tempo a encontrar-se com Deus, mas, se não puser isso em prática, de nada lhe valerá.”\",\"translation_quote\":\"“Ela pode estar sentada aos pés de Jesus e dedicar muito tempo a buscar a Deus, mas, se não puser isso em prática, de nada lhe valerá.”\"},{\"location\":\"Seção “Mom Ho-Hum”, parágrafo entre parênteses\",\"severity\":\"major\",\"source_quote\":\"“They will pay you with love, respect and cheerful obedience.”\",\"suggested_fix\":\"“Eles lhe retribuirão com amor, respeito e obediência alegre.”\",\"translation_quote\":\"“Eles lhe retribuirão com amor, respeito e obediência alegre.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1751,
+    "content_evidence_truncated": false,
+    "content_sha256": "44f31f3cdc35770076bd56b4031b42db522b7f84bdb38a1db1d9de308819bcf7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 412,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12675,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11572,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13087
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

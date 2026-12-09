@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Mafarisayo section, second list item\",\"severity\":\"minor\",\"source_quote\":\"“are lime plums”\",\"suggested_fix\":\"“ni matunda ya limau”\",\"translation_quote\":\"“ni matunda ya chokaa”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 272,
+    "content_evidence_truncated": false,
+    "content_sha256": "00c04a88e0db5d94edc18063ba6c1c9cb212491ad21d0f26f74daffab2ddb577",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4160
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

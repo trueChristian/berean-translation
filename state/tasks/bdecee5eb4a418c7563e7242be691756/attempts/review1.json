@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third stanza, line 2\",\"severity\":\"minor\",\"source_quote\":\"The bird is safest in its nest;\",\"suggested_fix\":\"L'uccello è al sicuro più che altrove nel suo nido;\",\"translation_quote\":\"L'uccello è più al sicuro nel suo nido;\"},{\"location\":\"Third stanza, line 4\",\"severity\":\"minor\",\"source_quote\":\"A hawk is hovering in the sky;\",\"suggested_fix\":\"Un falco aleggia nel cielo;\",\"translation_quote\":\"Un falco plana nel cielo;\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 501,
+    "content_evidence_truncated": false,
+    "content_sha256": "012a61d741af4a38e0c93fafb4f23c93ac273028139b7e5b5acd72c7132238ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 378,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2479
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

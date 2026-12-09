@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d180f8be-b320-4916-908d-a8aedc80424d",
+    "response_id": "chatcmpl-EtJTRarwjXWVduWOoNb8B27RU5IOU",
+    "usage": {
+      "completion_tokens": 592,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 366,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5123
+    }
+  },
+  "received_at": "2026-12-09T21:51:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 12",
+        "severity": "major",
+        "source_quote": "“Let the sodomites have Sodom to themselves, or fight it out with the Mormons if they wish”",
+        "suggested_fix": "“Waacheni mashoga wabaki na Sodoma yao wenyewe, au wapambane na Wamormoni wakitaka”",
+        "translation_quote": "“Waacheni watu wa Sodoma wabaki na Sodoma yao wenyewe, au wapambane na Wamormoni wakitaka”"
+      },
+      {
+        "location": "Paragraph 10",
+        "severity": "major",
+        "source_quote": "“escaping with nothing but the clothes on his back and only part of his family”",
+        "suggested_fix": "“akiwa ameondoka akiwa na mavazi aliyokuwa amevaa tu na sehemu tu ya familia yake”",
+        "translation_quote": "“akiwa ameokoka na chochote isipokuwa mavazi aliyokuwa amevaa na akiwa na sehemu tu ya familia yake”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

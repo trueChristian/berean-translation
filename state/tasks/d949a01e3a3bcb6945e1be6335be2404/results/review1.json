@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e295bca-91df-48ff-9357-e0de1c3faaf3",
+    "response_id": "chatcmpl-EtJV02NOE8BVv0ODN5LobjyXALmnd",
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7418,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9435
+    }
+  },
+  "received_at": "2026-12-09T21:51:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning « Le Seigneur nous conduisait bien plus profondément »",
+        "severity": "minor",
+        "source_quote": "He started opening our understanding to the death of self more than ever before.",
+        "suggested_fix": "Il a commencé à nous éclairer plus que jamais sur la mort du moi.",
+        "translation_quote": "Il a commencé à nous ouvrir davantage que jamais à la mort du moi."
+      },
+      {
+        "location": "Article, paragraph beginning « Le Seigneur a également renvoyé le frère Flyod »",
+        "severity": "minor",
+        "source_quote": "Brother Flyod with many tears is also waiting on God to send help",
+        "suggested_fix": "Le frère Flyod, en versant beaucoup de larmes, attend lui aussi que Dieu lui envoie de l’aide",
+        "translation_quote": "Le frère Flyod, dans bien des larmes, attend lui aussi que Dieu lui envoie de l’aide"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

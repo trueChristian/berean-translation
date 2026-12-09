@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“yet all the while scarcely thinking but that He will protect him without any prayer at all”\",\"suggested_fix\":\"Replace the clause with wording conveying that he scarcely considers anything other than that God will protect him without any prayer, for example: «مگر اس کے باوجود اسے بمشکل ہی یہ خیال آتا ہے کہ شاید خدا بغیر کسی دعا کے اُس کی حفاظت نہ کرے»\",\"translation_quote\":\"“مگر ساتھ ہی اسے شاذ ہی یہ خیال آتا ہے کہ خدا کسی دعا کے بغیر بھی اُس کی حفاظت کرے گا؟”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 742,
+    "content_evidence_truncated": false,
+    "content_sha256": "b516869c11f5667aea9772f4e18102f92cbacea038996a5d427bc82eab67509f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 549,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5427,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4324,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5976
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

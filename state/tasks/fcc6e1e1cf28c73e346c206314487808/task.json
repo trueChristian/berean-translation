@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3332
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 301,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3562,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2459,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3863
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Основной текст, абзац 3",
+      "severity": "major",
+      "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+      "suggested_fix": "«книги, стремящиеся вовлечь в свои сети движение домашних церквей и радикальное христианское движение»",
+      "translation_quote": "«книги стремятся вовлечь в свои ряды домашние церкви и радикальное христианское движение»"
+    },
+    {
+      "location": "Основной текст, абзац 4",
+      "severity": "major",
+      "source_quote": "“Charity Ministries of Lancaster County, Pennsylvania”",
+      "suggested_fix": "«служения „Чарити“ округа Ланкастер, штат Пенсильвания»",
+      "translation_quote": "«служения „Чарити“ в округе Ланкастер, штат Пенсильвания»"
+    },
+    {
+      "location": "Основной текст, абзац 5",
+      "severity": "major",
+      "source_quote": "“challenging Puritan writers and Methodist circuit riders”",
+      "suggested_fix": "«авторов-пуритан, побуждающих к размышлению, и методистских проповедников-разъездных»",
+      "translation_quote": "«вдохновляющие авторов-пуритан и методистских проповедников-разъездных»"
+    }
+  ],
   "id": "fcc6e1e1cf28c73e346c206314487808",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6fea18f38ff4603fa81d05c859abe111b062d68712f6376cbc67566a6d8b294d.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086999,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a1ab4e3c72d7caf55b92f52f5506205494ba34148d6989decd8edc40ddcb1849",
   "translation_model_actual": "gpt-6-luna"

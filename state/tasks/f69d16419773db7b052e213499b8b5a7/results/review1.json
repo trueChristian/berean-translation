@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b2b574b-802d-4d64-81e9-02af65e57946",
+    "response_id": "chatcmpl-EtJU48GRxPMSynT3hFi1k1Q60U1Cs",
+    "usage": {
+      "completion_tokens": 696,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6727,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5624,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7423
+    }
+  },
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "in the nearby village of Bern",
+        "suggested_fix": "en la cercana localidad de Berna",
+        "translation_quote": "en la cercana ciudad de Berna"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

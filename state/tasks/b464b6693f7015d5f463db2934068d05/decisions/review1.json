@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “In fact, most of the time…”",
+      "severity": "major",
+      "source_quote": "He sent the Comforter when “they were all with one accord in one place.”",
+      "suggested_fix": "Han sände Hjälparen när ”de alla var endräktigt samlade på en plats”.",
+      "translation_quote": "Han sände Hjälparen när ”de alla var församlade på samma plats”."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

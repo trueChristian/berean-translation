@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ezekiel quotation in the paragraph beginning “This hunger to pray…”",
+      "severity": "major",
+      "source_quote": "“that should make up the hedge, and stand in the gap before me for the land”",
+      "suggested_fix": "”اور میں نے اُن میں سے ایسے آدمی کو ڈھونڈا جو دیوار کی مرمت کرے اور ملک کی خاطر میرے حضور رخنے میں کھڑا ہو",
+      "translation_quote": "”اور میں نے اُن میں سے ایسے آدمی کو ڈھونڈا جو احاطہ بنائے اور ملک کی خاطر میرے حضور رخنے میں کھڑا ہو"
+    },
+    {
+      "location": "Paragraph beginning “Oh to realize and understand…”",
+      "severity": "major",
+      "source_quote": "“All of such characterize the spirit of prayer found upon the apostolic believers in the book of Acts.”",
+      "suggested_fix": "یہ سب اعمال کی کتاب میں رسولی دور کے ایمانداروں کی دعائیہ روح کی خصوصیات ہیں۔",
+      "translation_quote": "یہ سب اعمال کی کتاب میں رسولوں پر ایمان رکھنے والوں کی دعائیہ روح کی خصوصیات ہیں۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

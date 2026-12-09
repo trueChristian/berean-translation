@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, section « Jéhu — l’évangéliste »\",\"severity\":\"minor\",\"source_quote\":\"“wearing sandwich boards”\",\"suggested_fix\":\"Remplacer « portant des pancartes en sandwich » par « portant des panneaux publicitaires autour du cou »\",\"translation_quote\":\"« portant des pancartes en sandwich »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 385,
+    "content_evidence_truncated": false,
+    "content_sha256": "fcbb7e55374bb3d2960577240414d464a0922418354b1ebb87106d12c40ceafb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6661
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

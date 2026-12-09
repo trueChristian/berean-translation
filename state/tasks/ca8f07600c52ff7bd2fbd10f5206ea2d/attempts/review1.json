@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Zendeling-sectie, alinea 2\",\"severity\":\"minor\",\"source_quote\":\"And this lack of breadth reveals itself.\",\"suggested_fix\":\"En dit gebrek aan veelzijdigheid komt aan het licht.\",\"translation_quote\":\"En dit gebrek aan breedte komt aan het licht.\"},{\"location\":\"‘Zeal is Good, But…’-sectie, alinea 2\",\"severity\":\"minor\",\"source_quote\":\"of a notoriously famous queen!\",\"suggested_fix\":\"van een beruchte koningin!\",\"translation_quote\":\"van een berucht beroemde koningin!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd7a220c41b0cdf916dcee14f76b6adf34d6130546cded2f503a09f4027fa7d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6509
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

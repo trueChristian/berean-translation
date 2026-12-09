@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Har du lagt märke till…”\",\"severity\":\"major\",\"source_quote\":\"“But let all those that put their trust in thee rejoice: let them ever shout for joy, because thou defendest them: let them also that love thy name be joyful in thee” (Psalm 5:11).\",\"suggested_fix\":\"Ändra hänvisningen till ”(Psaltaren 5:11)”.\",\"translation_quote\":\"”Men alla som flyr till dig ska glädjas, de ska alltid jubla, ty du beskyddar dem. De som älskar ditt namn ska glädjas i dig” (Psaltaren 5:12).\"},{\"location\":\"Paragraph beginning “Sång borde vara ett naturligt överflöd…”\",\"severity\":\"major\",\"source_quote\":\"“And he hath put a new song in my mouth, even praise unto our God: many shall see it, and fear, and shall trust in the LORD” (Psalm 40:3)\",\"suggested_fix\":\"Ändra hänvisningen till ”(Psaltaren 40:3)”.\",\"translation_quote\":\"”Han lade en ny sång i min mun, en lovsång till vår Gud. Många ska se det och bäva och förtrösta på HERREN” (Psaltaren 40:4)\"},{\"location\":\"List item beginning “Om du inte har någon sådan möjlighet…”\",\"severity\":\"major\",\"source_quote\":\"“you can send to Christian Light Education for their music course”\",\"suggested_fix\":\"Ändra början till ”kan du beställa deras musikkurs från Christian Light Education och lära dig sångens grunder.”\",\"translation_quote\":\"“kan du beställa deras musikkurs från Christian Light Education och lära dig sångens grunder.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1543,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ece9b7906c950f8ed528431cfbf0362c67818421c53d4ac46c7fe6b8a75f1e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11088
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

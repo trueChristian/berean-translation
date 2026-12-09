@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article HTML, paragraph quoting Colossians 3:16",
+      "severity": "major",
+      "source_quote": "“singing with grace in your hearts to the Lord”",
+      "suggested_fix": "Remplacer « chantant à Dieu dans vos cœurs sous l’inspiration de la grâce » par « chantant au Seigneur avec grâce dans vos cœurs » afin de préserver le sens de la citation.",
+      "translation_quote": "« chantant à Dieu dans vos cœurs sous l’inspiration de la grâce »"
+    },
+    {
+      "location": "Article HTML, citation d’Ésaïe 61:3",
+      "severity": "major",
+      "source_quote": "“to give unto them beauty for ashes”",
+      "suggested_fix": "Remplacer « une couronne au lieu de la cendre » par « la beauté au lieu de la cendre » pour restituer le sens imprimé.",
+      "translation_quote": "« pour leur donner une couronne au lieu de la cendre »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

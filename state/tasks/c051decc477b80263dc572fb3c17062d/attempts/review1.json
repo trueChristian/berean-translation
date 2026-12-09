@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第二段，罗布引文中关于不信者结局的句子\",\"severity\":\"major\",\"source_quote\":\"“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned.”\",\"suggested_fix\":\"“如果他们一直如此直到末了，按照我们主明白的话，他们就要下地狱。”\",\"translation_quote\":\"“如果他们一直如此直到末了，按照我们主明白的话，他们就会被定罪。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 517,
+    "content_evidence_truncated": false,
+    "content_sha256": "99ec8dc72b39d537203034b6ab395147228349d3d2c59694d25d5846f675ecc4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2809,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1706,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3576
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

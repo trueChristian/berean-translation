@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58061edf-c6f1-4a98-a31c-32f0039aa2a7",
+    "response_id": "chatcmpl-EtJW2iOnqSQG7xzKRIpxder2CYZtA",
+    "usage": {
+      "completion_tokens": 813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8397,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7294,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9210
+    }
+  },
+  "received_at": "2026-12-09T21:51:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sista stycket",
+        "severity": "major",
+        "source_quote": "“Forsake not thy mercies.”",
+        "suggested_fix": "”Vänd dig inte bort från Guds nåd.”",
+        "translation_quote": "”Överge inte din barmhärtighet.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

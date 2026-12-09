@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "title; article-note, opening sentence",
+      "severity": "major",
+      "source_quote": "“A Christ-Centered Courtship Series”; “A Christ-centered Courtship is a series of messages on godly courtship”",
+      "suggested_fix": "Use a phrase conveying courtship or the process of seeking a marriage partner, rather than engagement—for example, “مسیحی اصولوں کے مطابق شریکِ حیات کے انتخاب کا سلسلہ” in the title and “مسیحی اصولوں کے مطابق شریکِ حیات کے انتخاب کے بارے میں پیغامات کا ایک سلسلہ” in the note.",
+      "translation_quote": "“مسیح مرکز منگنی کا سلسلہ”; “مسیح مرکز منگنی، خدا ترس منگنی کے بارے میں پیغامات کا ایک سلسلہ ہے”"
+    },
+    {
+      "location": "paragraph beginning “پیدائش 2:20 میں آدم کو احساس ہوا”",
+      "severity": "minor",
+      "source_quote": "“if Eve tries to get his attention”",
+      "suggested_fix": "Change the masculine verb to feminine: “اگر حوا آدم کی توجہ حاصل کرنے کی کوشش کرے”",
+      "translation_quote": "“اگر وہ آدم کی توجہ حاصل کرنے کی کوشش کرے گا”"
+    },
+    {
+      "location": "Young men, first list item",
+      "severity": "minor",
+      "source_quote": "“washing them with the Word”",
+      "suggested_fix": "Translate the washing image more directly, such as “کلام کے وسیلے انہیں دھونے” (or an idiomatic equivalent that preserves the image).",
+      "translation_quote": "“کلام کے وسیلے انہیں پاک کرنے”"
+    },
+    {
+      "location": "What kind of partner do I need?, list item 1",
+      "severity": "minor",
+      "source_quote": "“One with a vision.”",
+      "suggested_fix": "Use wording that conveys a purposeful vision or outlook, such as “جس کے پاس ایک واضح نصب العین ہو۔”",
+      "translation_quote": "“جس کے پاس ایک تصور ہو۔”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

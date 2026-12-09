@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "הספר, הפסקה על ישועת בני הקהילה",
+      "severity": "major",
+      "source_quote": "“Your bread is not more important than their eternal salvation, is it?”",
+      "suggested_fix": "„הלחם שלך אינו חשוב יותר מישועתם הנצחית, נכון?”",
+      "translation_quote": "„הלחם שלך חשוב יותר מישועתם הנצחית, נכון?”"
+    },
+    {
+      "location": "הפסקה הפותחת „מן הציטוטים שהובאו לעיל”",
+      "severity": "major",
+      "source_quote": "“He saw his pastoring as a vital means of grace for his flock.”",
+      "suggested_fix": "„הוא ראה ברעייתו את עדרו אמצעי חיוני של חסד עבורו.”",
+      "translation_quote": "„הוא ראה ברעייתו אמצעי חיוני של חסד לעדרו.”"
+    },
+    {
+      "location": "הפסקה הפותחת „בקסטר מציין בעיה”",
+      "severity": "minor",
+      "source_quote": "“Sadly lacking even in his age, Baxter mentions the problems caused by a lack of discipline.”",
+      "suggested_fix": "„בקסטר מציין את הבעיות הנגרמות מהיעדר משמעת — בעיה שהייתה מצערת ונפוצה כבר בימיו.”",
+      "translation_quote": "„בקסטר מציין בעיה שהייתה מצערת וחסרה גם בימיו: הבעיות הנגרמות מהיעדר משמעת.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "743686e1-a44e-4c3f-8f72-599e83169943",
+    "response_id": "chatcmpl-EtJUezXgIuYVwIo4RafeHb1pc8bTP",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13851
+    }
+  },
+  "received_at": "2026-12-09T21:51:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, In sintesi, citazione di Luca 3:21–23",
+        "severity": "major",
+        "source_quote": "«And Jesus himself began to be about thirty years of age . . . »",
+        "suggested_fix": "«Gesù stesso aveva circa trent’anni . . . »",
+        "translation_quote": "«Gesù, quando cominciò il suo ministero, aveva circa trent’anni . . . »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

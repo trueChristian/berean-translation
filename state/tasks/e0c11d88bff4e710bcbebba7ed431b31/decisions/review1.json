@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Όμως μην απελπίζεσαι»",
+      "severity": "major",
+      "source_quote": "That anyone means “You” my friend.",
+      "suggested_fix": "Αυτό σημαίνει ότι αφορά κι εσένα, φίλε μου.",
+      "translation_quote": "Αυτή η λέξη «κανείς» περιλαμβάνει και «εσένα», φίλε μου."
+    },
+    {
+      "location": "HTML, paragraph quoting Psalm 95:10",
+      "severity": "minor",
+      "source_quote": "I was grieved with this generation",
+      "suggested_fix": "Λυπήθηκα αυτή τη γενιά",
+      "translation_quote": "Αηδίασα αυτή τη γενιά"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

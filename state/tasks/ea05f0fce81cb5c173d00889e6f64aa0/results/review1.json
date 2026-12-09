@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "188f980c-a964-46c2-80cd-7d467fa8d39f",
+    "response_id": "chatcmpl-EtJUP7QKq0w5NxAUshFY4BLMLStLy",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4293
+    }
+  },
+  "received_at": "2026-12-09T21:51:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 4, quotation from Eph. 4:11–12",
+        "severity": "major",
+        "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
+        "suggested_fix": "Replace the added wording with a translation of the printed source: “Han gav några till apostlar, andra till profeter, andra till evangelister, andra till herdar och lärare … för tjänstearbetet.”",
+        "translation_quote": "”Han gav några till apostlar, andra till profeter, andra till evangelister, andra till herdar och lärare … för att utrusta de heliga till att utföra sin tjänst”"
+      },
+      {
+        "location": "Article, paragraph 7, quoted message",
+        "severity": "major",
+        "source_quote": "“Come out, keep out, keep clean out!”",
+        "suggested_fix": "Translate the final imperative as remaining entirely separate, for example: “Gå ut, håll er utanför, håll er helt borta!”",
+        "translation_quote": "”Gå ut, håll er utanför, håll er helt rena!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

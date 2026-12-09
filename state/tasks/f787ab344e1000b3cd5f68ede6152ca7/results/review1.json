@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f6c7fc9-f2c8-4e67-93d0-2c0025526e41",
+    "response_id": "chatcmpl-EtJUME3cFqj7iTkNMkr5Du4HAYA9z",
+    "usage": {
+      "completion_tokens": 1281,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7526,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6423,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8807
+    }
+  },
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ezekiel quotation in the paragraph beginning “This hunger to pray…”",
+        "severity": "major",
+        "source_quote": "“that should make up the hedge, and stand in the gap before me for the land”",
+        "suggested_fix": "”اور میں نے اُن میں سے ایسے آدمی کو ڈھونڈا جو دیوار کی مرمت کرے اور ملک کی خاطر میرے حضور رخنے میں کھڑا ہو",
+        "translation_quote": "”اور میں نے اُن میں سے ایسے آدمی کو ڈھونڈا جو احاطہ بنائے اور ملک کی خاطر میرے حضور رخنے میں کھڑا ہو"
+      },
+      {
+        "location": "Paragraph beginning “Oh to realize and understand…”",
+        "severity": "major",
+        "source_quote": "“All of such characterize the spirit of prayer found upon the apostolic believers in the book of Acts.”",
+        "suggested_fix": "یہ سب اعمال کی کتاب میں رسولی دور کے ایمانداروں کی دعائیہ روح کی خصوصیات ہیں۔",
+        "translation_quote": "یہ سب اعمال کی کتاب میں رسولوں پر ایمان رکھنے والوں کی دعائیہ روح کی خصوصیات ہیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

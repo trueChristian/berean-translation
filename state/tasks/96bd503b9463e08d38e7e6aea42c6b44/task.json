@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1853
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 350,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 202,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2113,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1010,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2463
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "अंतिम अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“You will only be worth anything when you have the courage to tear away the coating of silver covering your eyes...”",
+      "suggested_fix": "“तुम्हारा कोई मूल्य तभी होगा, जब अपनी आँखों पर पड़ी चाँदी की परत को हटाने का साहस करोगे...”",
+      "translation_quote": "“तुम तभी किसी काम के होगे, जब अपनी आँखों पर पड़ी चाँदी की परत को हटाने का साहस करोगे...”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:10+00:00",
   "id": "96bd503b9463e08d38e7e6aea42c6b44",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0425bb813bdd6e87a2892d9c03cb3d368fc1c171c7037db66deea0c0b0672f23.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08604,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "20df18fdaa1a6ef58526d731e71c5662d3ba2b1bc10181c73778c3d41f31120d",
   "translation_model_actual": "gpt-6-luna"

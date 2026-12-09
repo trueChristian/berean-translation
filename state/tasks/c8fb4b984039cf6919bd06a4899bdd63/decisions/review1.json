@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Third paragraph, Romans citation",
+      "severity": "major",
+      "source_quote": "“Thou therefore which teachest another, teachest thou not thyself?” (Rom. 2:20).",
+      "suggested_fix": "Заменить ссылку «(Рим. 2:21)» на «(Рим. 2:20)».",
+      "translation_quote": "«Итак, уча другого, не учишь ли себя самого?» (Рим. 2:21)."
+    },
+    {
+      "location": "Third paragraph, 1 Timothy citation",
+      "severity": "major",
+      "source_quote": "“one that ruleth well his own house, having his children in subjection with all gravity. For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
+      "suggested_fix": "Заменить ссылку «(1 Тим. 3:4, 5)» на «(1 Тим. 3:5, 6)».",
+      "translation_quote": "«хорошо управляющим домом своим, детей содержащим в послушании со всякою честностью. Ибо, кто не умеет управлять собственным домом, тот будет ли пещись о Церкви Божией?» (1 Тим. 3:4, 5)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

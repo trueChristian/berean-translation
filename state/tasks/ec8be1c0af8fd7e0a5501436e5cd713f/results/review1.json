@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c1bb96a-817d-4d6c-bf4e-be44f9ce64cc",
+    "response_id": "chatcmpl-EtJTufK7xNEUIviB0dLfL6pnlfVIg",
+    "usage": {
+      "completion_tokens": 367,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 234,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2559
+    }
+  },
+  "received_at": "2026-12-09T21:51:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph",
+        "severity": "minor",
+        "source_quote": "It can be the privilege of every child of God to believe and then know that you have got it.",
+        "suggested_fix": "Каждому Божьему ребёнку доступна привилегия верить, а затем знать, что он обрёл вечную жизнь.",
+        "translation_quote": "Каждый Божий ребёнок может удостоиться этой привилегии — верить, а затем знать, что обрёл её."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

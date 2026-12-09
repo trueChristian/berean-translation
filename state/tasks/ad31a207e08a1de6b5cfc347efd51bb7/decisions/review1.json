@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第三段，舍费尔文章的介绍",
+      "severity": "major",
+      "source_quote": "“the balance between patience and separation in a local fellowship”",
+      "suggested_fix": "将“地方团契中耐心与分别为圣之间如何保持平衡”改为“地方团契中耐心与分别（与世俗分别）之间如何保持平衡”。",
+      "translation_quote": "“地方团契中耐心与分别为圣之间如何保持平衡”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, Jeremiah quotation",
+      "severity": "major",
+      "source_quote": "“Is not my word... like a hammer that breaketh the rock in pieces?”",
+      "suggested_fix": "Replace the quotation with: ״הֲלוֹא דְבָרִי... כְּפַטִּישׁ יְפֹצֵץ סָלַע?״",
+      "translation_quote": "״הֲלוֹא כֹה דְבָרִי כָּאֵשׁ... וּכְפַטִּישׁ יְפֹצֵץ סָלַע?״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

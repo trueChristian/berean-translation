@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Colossiens 1:12-13, citation en bloc\",\"severity\":\"major\",\"source_quote\":\"“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light”\",\"suggested_fix\":\"Remplacer « qui vous a rendus capables » par « qui nous a rendus capables » pour conserver le référent « us » du texte source.\",\"translation_quote\":\"« Rend[e]z grâces au Père, qui vous a rendus capables d’avoir part à l’héritage des saints dans la lumière »\"},{\"location\":\"Hébreux 12:28, citation en bloc\",\"severity\":\"major\",\"source_quote\":\"“let us have grace, whereby we may serve God acceptably with reverence and godly fear”\",\"suggested_fix\":\"Remplacer « soyons reconnaissants, et rendons à Dieu un culte qui lui soit agréable » par une formulation qui conserve l’idée de recevoir la grâce nécessaire pour servir Dieu de manière agréable, avec révérence et crainte pieuse.\",\"translation_quote\":\"« soyons reconnaissants, et rendons à Dieu un culte qui lui soit agréable, avec piété et avec crainte »\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1135,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c6991675427b2a96de308d348996df10754b9e17d9810872aa63704f4da8cd8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5112
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

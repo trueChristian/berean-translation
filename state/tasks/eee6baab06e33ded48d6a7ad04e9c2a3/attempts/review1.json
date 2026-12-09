@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"what pains or expenses would I spare to procure them relief?\",\"suggested_fix\":\"Na kama wangekuwa na ugonjwa wowote uliotishia uhai wao wa thamani, ni taabu au gharama gani ambazo nisingeziepuka ili kuwapatia nafuu?\",\"translation_quote\":\"ni taabu au gharama gani ambazo ningeepuka ili kuwapatia nafuu?\"},{\"location\":\"Title and HTML, paragraph 2 (bold phrase)\",\"severity\":\"minor\",\"source_quote\":\"Monsters of Cruelty; we are <strong>monsters of cruelty!</strong>\",\"suggested_fix\":\"Title: “Wanyama wa Ukatili.” Paragraph: “sisi ni <strong>wanyama wakatili!</strong>”\",\"translation_quote\":\"Title: “Manyama wa Ukatili”; paragraph: “sisi ni <strong>manyama wa ukatili!</strong>”\"},{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"let potsherds of the earth strive for such earthly vanities\",\"suggested_fix\":\"(vipande vya vyungu vya udongo wa dunia vijitahidi kupata ubatili huo wa kidunia)\",\"translation_quote\":\"(viunzi vya udongo wa dunia na vishindanie ubatili huo wa kidunia)\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1140,
+    "content_evidence_truncated": false,
+    "content_sha256": "00932e7f8559b428b767c274055e1c65db161c4ab2d34659e1975c5f1fc24afa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3934
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem stanza 5, final line\",\"severity\":\"minor\",\"source_quote\":\"It’s barrenness yields only tares.\",\"suggested_fix\":\"اس کی ویرانی میں صرف خودرو جڑی بوٹیاں اگتی ہیں۔\",\"translation_quote\":\"اس کی ویرانی میں صرف خودرو گھاس اگتی ہے۔\"},{\"location\":\"Poem stanza 9, final line\",\"severity\":\"minor\",\"source_quote\":\"An offering free is needed yet.\",\"suggested_fix\":\"اب بھی ایک رضاکارانہ نذر درکار ہے۔\",\"translation_quote\":\"اب بھی ایک بے دریغ نذر درکار ہے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 647,
+    "content_evidence_truncated": false,
+    "content_sha256": "d8941aa41b9b1e38b76353186e78e2f7b9114759ef80371c0dc76547b4daffb8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4144
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

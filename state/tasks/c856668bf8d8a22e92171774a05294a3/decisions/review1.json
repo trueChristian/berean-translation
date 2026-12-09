@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“Come out, keep out, keep clean out!”",
+      "suggested_fix": "«Βγείτε έξω, μείνετε έξω, μείνετε εντελώς έξω!»",
+      "translation_quote": "«Βγείτε έξω, μείνετε έξω, μείνετε εντελώς καθαροί!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

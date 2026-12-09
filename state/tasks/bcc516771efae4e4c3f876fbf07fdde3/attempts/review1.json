@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second stanza, fourth line\",\"severity\":\"minor\",\"source_quote\":\"By the winds of the wilderness of doubt;\",\"suggested_fix\":\"Pelos ventos do deserto da dúvida;\",\"translation_quote\":\"Pelos ventos da desolação da dúvida;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 305,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c70eb0c31a4b718e6c9976162a3372761e712d00486872caeae3dcbfd679d52",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2540
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

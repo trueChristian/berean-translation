@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3054
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 884,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 612,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3409,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2306,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4293
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph 4, quotation from Eph. 4:11–12",
+      "severity": "major",
+      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
+      "suggested_fix": "Replace the added wording with a translation of the printed source: “Han gav några till apostlar, andra till profeter, andra till evangelister, andra till herdar och lärare … för tjänstearbetet.”",
+      "translation_quote": "”Han gav några till apostlar, andra till profeter, andra till evangelister, andra till herdar och lärare … för att utrusta de heliga till att utföra sin tjänst”"
+    },
+    {
+      "location": "Article, paragraph 7, quoted message",
+      "severity": "major",
+      "source_quote": "“Come out, keep out, keep clean out!”",
+      "suggested_fix": "Translate the final imperative as remaining entirely separate, for example: “Gå ut, håll er utanför, håll er helt borta!”",
+      "translation_quote": "”Gå ut, håll er utanför, håll er helt rena!”"
+    }
+  ],
   "id": "ea05f0fce81cb5c173d00889e6f64aa0",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/162ef4143c152b1ccbedbf5437c0bb1b7836283038e91330f0b022f4425a49fb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086924,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

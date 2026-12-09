@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Translation, Hermas quotation and following explanation; attributed author name\",\"severity\":\"major\",\"source_quote\":\"“Here Hermas is seen as a man…”; “Here it should be noted that Hermas allowed for separation…”; summary: “(Hermes, …)”\",\"suggested_fix\":\"Use «Ерм» consistently for Hermas throughout, including the quotation’s introduction, the explanatory paragraph, and both summary lists.\",\"translation_quote\":\"«В этой книге Гермес предстаёт…»; «Здесь следует отметить, что Герма допускал…»; «(Герма, …)»\"},{\"location\":\"Translation, Justin quote and pull quote\",\"severity\":\"major\",\"source_quote\":\"“So that all who, by law, are twice married, are in the eye of our Master sinners...”\",\"suggested_fix\":\"Translate “our Master” as «наш Учитель» or «наш Господь» consistently; do not render it as «наш Господин».\",\"translation_quote\":\"«в глазах нашего Господина — грешники»\"},{\"location\":\"Translation, Clement quotation, final sentence\",\"severity\":\"major\",\"source_quote\":\"“for did he not take her, she would return to her husband.”\",\"suggested_fix\":\"Correct the condition to «ведь если бы он не взял её, она вернулась бы к мужу»; retain the counterfactual negation.\",\"translation_quote\":\"«ведь если бы он не взял её, она вернулась бы к мужу»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1586,
+    "content_evidence_truncated": false,
+    "content_sha256": "05f66cfa87e4018082549f57d222e27150c18b7ff66c635bb50df203e5012f04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 340,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10836,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9733,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11176
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

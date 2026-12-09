@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “यदि आप इनमें से किसी भी प्रश्न…”; Genesis 6:5–6 quotation",
+      "severity": "major",
+      "source_quote": "“...and it grieved him at his heart.”",
+      "suggested_fix": "“...और वह अपने मन में अति खेदित हुआ।” (उत्पत्ति 6:5-6)",
+      "translation_quote": "“...और यहोवा मनुष्य को पृथ्वी पर बनाने से पछताया, और वह मन में अति खेदित हुआ।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

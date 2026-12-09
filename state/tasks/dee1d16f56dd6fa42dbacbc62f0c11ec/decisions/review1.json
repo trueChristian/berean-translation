@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «تأثرت الكنيسة كلها»",
+      "severity": "minor",
+      "source_quote": "“we are ever rejoicing to see even one come to the saving knowledge of Jesus Christ.”",
+      "suggested_fix": "«لذلك نفرح دائمًا برؤية ولو شخص واحد يأتي إلى معرفة يسوع المسيح المُخلِّصة.»",
+      "translation_quote": "«لذلك نفرح دائمًا برؤية شخص واحد حتى يأتي إلى معرفة يسوع المسيح المُخلِّصة.»"
+    },
+    {
+      "location": "Paragraph beginning «تأثرت الكنيسة كلها»",
+      "severity": "minor",
+      "source_quote": "“we are only five brothers in the brotherhood and completely outnumbered in the fight.”",
+      "suggested_fix": "«رغم أننا لا نزيد على خمسة إخوة في جماعة الإخوة، ونحن أقل عددًا بكثير في هذا الجهاد.»",
+      "translation_quote": "«رغم أننا لا نزيد على خمسة إخوة في جماعة الإخوة، ونحن أقلية عددية كبيرة في هذا الجهاد.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

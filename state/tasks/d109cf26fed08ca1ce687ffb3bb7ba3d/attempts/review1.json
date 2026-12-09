@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 1, opening sentence\",\"severity\":\"minor\",\"source_quote\":\"PASTOR, IF YOU ARE SHARING\",\"suggested_fix\":\"PENDETA, JIKA ANDA BERBAGI\",\"translation_quote\":\"PENGKHOTBAH, JIKA ANDA HANYA BERBAGI\"},{\"location\":\"HTML, paragraph 2, Robe quotation (both occurrences)\",\"severity\":\"major\",\"source_quote\":\"“they would be damned” … “must either be prevailed with or be damned”\",\"suggested_fix\":\"Ganti kedua terjemahan “dihukum” dengan ungkapan yang menyatakan kebinasaan atau kutukan kekal, misalnya “binasa” atau “dikutuk untuk binasa,” agar makna damnation tetap jelas.\",\"translation_quote\":\"“mereka akan dihukum” … “harus diyakinkan atau dihukum”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 762,
+    "content_evidence_truncated": false,
+    "content_sha256": "415870ce679fcf78f5daad40788d04d8feee776528170e900bb3a18f893f2027",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1755,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3698
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «I 1. Mosebok 2:20»\",\"severity\":\"minor\",\"source_quote\":\"“Eve needs to go to sleep in the same way as Adam does.”\",\"suggested_fix\":\"«Eva trenger å gå inn i denne forberedelsessøvnen på samme måte som Adam.»\",\"translation_quote\":\"«Eva trenger å gå til sengs på samme måte som Adam.»\"},{\"location\":\"HTML, «Unge kvinner», punkt 3\",\"severity\":\"minor\",\"source_quote\":\"“Are you willing to take on his identity, goals, and visions?”\",\"suggested_fix\":\"«Er dere villige til å gjøre hans identitet, mål og visjoner til deres egne?»\",\"translation_quote\":\"«Er dere villige til å ta på dere hans identitet, mål og visjoner?»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 751,
+    "content_evidence_truncated": false,
+    "content_sha256": "b092a79fe06689e63f4f0194a52621f721ea933293c9bbfcac8049ce0967edd1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13991
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

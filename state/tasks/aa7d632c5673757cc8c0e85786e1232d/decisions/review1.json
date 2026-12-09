@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Dernier paragraphe",
+      "severity": "major",
+      "source_quote": "“Ralph and his wife traveled extensively in tract distribution”",
+      "suggested_fix": "Remplacer « pour distribuer des traités » par « pour distribuer des brochures religieuses » (ou « des tracts religieux »).",
+      "translation_quote": "« Ralph et son épouse parcoururent de nombreux endroits pour distribuer des traités »"
+    },
+    {
+      "location": "Troisième paragraphe",
+      "severity": "minor",
+      "source_quote": "“the words had smashed into his consciousness”",
+      "suggested_fix": "Remplacer « avaient fracassé sa conscience » par « avaient fait irruption dans son esprit » pour rendre ici l’idée de prise de conscience plutôt que celle de conscience morale.",
+      "translation_quote": "« ces mots avaient fracassé sa conscience »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

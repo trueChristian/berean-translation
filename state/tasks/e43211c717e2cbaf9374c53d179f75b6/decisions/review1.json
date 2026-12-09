@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first poem, line 1",
+      "severity": "minor",
+      "source_quote": "I am the clay.",
+      "suggested_fix": "Byt ”jag är leret” mot ”jag är leran”.",
+      "translation_quote": "jag är leret."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

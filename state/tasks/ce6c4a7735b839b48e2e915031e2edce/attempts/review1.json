@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"8번째 문단\",\"severity\":\"minor\",\"source_quote\":\"“by a wise and discriminating use of innocent recreation”\",\"suggested_fix\":\"“지혜롭고 분별력 있게 무해한 여가 활동을 활용하여”\",\"translation_quote\":\"“무고하고 분별 있게 여가 활동을 활용하여”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "405a24d7a1ca2b6393675c6bdaddd6d4d239268d5b4bf428cdb499ca149b20b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 586,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3681,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2578,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4375
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

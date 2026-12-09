@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, fourth poem stanza\",\"severity\":\"minor\",\"source_quote\":\"Fill with Thy Spirit\",\"suggested_fix\":\"مجھے اپنی روح سے بھر دے\",\"translation_quote\":\"مجھے اپنے روح سے بھر دے\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 285,
+    "content_evidence_truncated": false,
+    "content_sha256": "9467e581c353f3b6a51bf960ea76a4381946fd3c54a8463d7d8e5e75b9acd318",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 422,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2411
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

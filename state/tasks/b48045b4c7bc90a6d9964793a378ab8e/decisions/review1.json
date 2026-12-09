@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «تحمل الكلمة العبرية هنا»",
+      "severity": "major",
+      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+      "suggested_fix": "استبدل الاقتباس بترجمة أمينة لمعنى النص المطبوع، مثل: «مع أنهم عرفوا الله، لم يريدوا أن يكون الله في أفكارهم»؛ ولا تستبدله بعبارة مختلفة عن تمجيد الله وشكره.",
+      "translation_quote": "«مع أنهم عرفوا الله، لم يمجدوه كإله ولم يشكروه»"
+    },
+    {
+      "location": "Paragraph beginning «ليس في الأرض صدق»",
+      "severity": "major",
+      "source_quote": "“everything that pertains to life and godliness comes through the true knowledge of him who has called us” (2 Peter 1:3).",
+      "suggested_fix": "عدّل الاقتباس ليحفظ معنى «كل ما يتصل بالحياة والتقوى» و«المعرفة الحقيقية» كما في المصدر، مثل: «كل ما يتصل بالحياة والتقوى يأتي من خلال المعرفة الحقيقية بذاك الذي دعانا» (بطرس الثانية 1:3).",
+      "translation_quote": "«كل ما هو للحياة والتقوى» يأتي «بمعرفة ذاك الذي دعانا» (بطرس الثانية 1:3)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

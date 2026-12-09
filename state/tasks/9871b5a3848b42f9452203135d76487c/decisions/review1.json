@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo sulla signora Sfinita, episodio del bambino che scende dal divano",
+      "severity": "major",
+      "source_quote": "She administered a quick crack on the leg",
+      "suggested_fix": "Gli diede una rapida sculacciata sulla gamba",
+      "translation_quote": "Gli diede un rapido colpetto sulla gamba"
+    },
+    {
+      "location": "Sezione «La signora Tensione», primo paragrafo",
+      "severity": "major",
+      "source_quote": "a husband that is not toeing the line",
+      "suggested_fix": "un marito che non si comporta come dovrebbe",
+      "translation_quote": "un marito che non righetta"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

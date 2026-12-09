@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ade882b-5718-4fb5-a51d-ec1b84c08fe1",
+    "response_id": "chatcmpl-EtJTaUDiq9acMEe7VibMNqZZTkVD9",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3183
+    }
+  },
+  "received_at": "2026-12-09T21:51:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "major",
+        "source_quote": "A steam locomotive and tender",
+        "suggested_fix": "Μια ατμομηχανή και το βοηθητικό βαγόνι της",
+        "translation_quote": "Μια ατμομηχανή και ο προσφορέας της"
+      },
+      {
+        "location": "Paragraph 1",
+        "severity": "minor",
+        "source_quote": "Dr. Pentecost",
+        "suggested_fix": "ο δρ. Πεντηκόστ",
+        "translation_quote": "ο δρ. Πεντηκόστής"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

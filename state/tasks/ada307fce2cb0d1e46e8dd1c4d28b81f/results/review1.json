@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a49cb1d-b8c3-4911-8f2b-c79831e8ea80",
+    "response_id": "chatcmpl-EtJVg9cVmTdWPuj9RQAoiwSZ4KE88",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2190,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1087,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2872
+    }
+  },
+  "received_at": "2026-12-09T21:51:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 1 en 2",
+        "severity": "minor",
+        "source_quote": "“a private from the ranks”; “the former private”",
+        "suggested_fix": "Maak de rang expliciet: bijvoorbeeld “een gewoon soldaat uit de gelederen” en “de voormalige gewone soldaat”.",
+        "translation_quote": "“een soldaat uit de gelederen”; “de voormalige soldaat”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

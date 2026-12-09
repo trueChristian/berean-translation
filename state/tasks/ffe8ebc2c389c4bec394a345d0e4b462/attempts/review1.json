@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aya ya 3\",\"severity\":\"major\",\"source_quote\":\"“he was laid out for dead as soon as he was born.”\",\"suggested_fix\":\"“alidhaniwa kuwa amekufa mara tu alipozaliwa.”\",\"translation_quote\":\"“aliandaliwa kwa mazishi mara tu alipozaliwa.”\"},{\"location\":\"Wimbo, ubeti wa 2\",\"severity\":\"major\",\"source_quote\":\"“And hung upon the breast.”\",\"suggested_fix\":\"“Na kunyonya kifuani.”\",\"translation_quote\":\"“Na kunyonya ziwani.”\"},{\"location\":\"Wimbo, ubeti wa 6\",\"severity\":\"major\",\"source_quote\":\"“And through the pleasing snares of vice, / More to be feared than they.”\",\"suggested_fix\":\"“Na kupitia mitego ya kupendeza ya uovu, / Ambayo inapaswa kuogopwa kuliko hatari, taabu na vifo hivyo.”\",\"translation_quote\":\"“Na kupitia mitego ya kupendeza ya uovu, / Ambayo inapaswa kuogopwa zaidi kuliko hiyo.”\"},{\"location\":\"Wimbo, ubeti wa 7\",\"severity\":\"major\",\"source_quote\":\"“The gratitude declare, / That glows within my ravished heart?”\",\"suggested_fix\":\"“Kutangaza shukrani / Inayowaka ndani ya moyo wangu uliojaa furaha?”\",\"translation_quote\":\"“Kwa uchangamfu ulio sawa, / Shukrani inayowaka ndani ya moyo wangu uliofurahishwa?”\"},{\"location\":\"Wimbo, ubeti wa 9\",\"severity\":\"major\",\"source_quote\":\"“Nor is the last a cheerful heart / That tastes those gifts with joy.”\",\"suggested_fix\":\"“Wala zawadi ya mwisho si moyo wenye furaha / Unaofurahia zawadi hizo.”\",\"translation_quote\":\"“Na zawadi ya mwisho si moyo wenye furaha, / Unaopokea zawadi hizo kwa shangwe.”\"},{\"location\":\"Wimbo, ubeti wa 10\",\"severity\":\"major\",\"source_quote\":\"“With health renewed my face”\",\"suggested_fix\":\"“Uliirejesha afya yangu”\",\"translation_quote\":\"“Ulinirejeshea afya na uso wangu ukapata nguvu”\"},{\"location\":\"Aya ya mwisho kuhusu muziki\",\"severity\":\"major\",\"source_quote\":\"“F.A.Gore Ouseley”\",\"suggested_fix\":\"“F. A. Gore Ouseley”\",\"translation_quote\":\"“F.A.Gore Ouseley”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2003,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba8cc920a08069703f9c66ae07110330e484032a83dc6a20c43eeabd402b649b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6452,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5349,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7006
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

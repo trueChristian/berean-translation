@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7380b99-cf32-4fdd-af25-bcf157a474c8",
+    "response_id": "chatcmpl-EtJY5nqGifyC7V5lBa9xlQGbNY6qL",
+    "usage": {
+      "completion_tokens": 123,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3513
+    }
+  },
+  "received_at": "2026-12-09T21:51:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, alinea 3",
+        "severity": "major",
+        "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+        "suggested_fix": "“boeken die erop gericht zijn de huiskerkbeweging en de radicale christelijke beweging in hun gelederen op te nemen”",
+        "translation_quote": "“boeken die erop gericht zijn de huiskerkbeweging en de radicale christelijke beweging in hun greep te krijgen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

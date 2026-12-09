@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf terakhir sebelum kutipan Alkitab (kalimat “Let the sodomites…”).",
+      "severity": "major",
+      "source_quote": "Let the sodomites have Sodom to themselves",
+      "suggested_fix": "Biarlah kaum homoseksual memiliki Sodom untuk diri mereka sendiri",
+      "translation_quote": "Biarlah kaum Sodom memiliki Sodom untuk diri mereka sendiri"
+    },
+    {
+      "location": "Kutipan Ibrani 12:28.",
+      "severity": "major",
+      "source_quote": "let us have grace, whereby we may serve God acceptably with reverence and godly fear",
+      "suggested_fix": "marilah kita menerima kasih karunia, yang dengannya kita dapat beribadah kepada Allah dengan cara yang berkenan kepada-Nya, dengan hormat dan takut akan Allah",
+      "translation_quote": "marilah kita mengucap syukur dan beribadah kepada Allah menurut cara yang berkenan kepada-Nya, dengan hormat dan takut"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95c0bb75-ffc4-4878-9926-4cdbfd9ebc6e",
+    "response_id": "chatcmpl-EtJTSRFOkkuwYtx6uolxVoakgVQma",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10834
+    }
+  },
+  "received_at": "2026-12-09T21:51:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Instruct Your Children, paragraph 1",
+        "severity": "minor",
+        "source_quote": "“parents, and not Sabbath School teachers, are Divinely required to educate their little ones.”",
+        "suggested_fix": "«οι γονείς, και όχι οι δάσκαλοι του Κυριακού σχολείου, έχουν θεϊκή εντολή να εκπαιδεύουν τα μικρά τους.»",
+        "translation_quote": "«οι γονείς, και όχι οι δάσκαλοι του κατηχητικού σχολείου, έχουν θεϊκή εντολή να εκπαιδεύουν τα μικρά τους.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

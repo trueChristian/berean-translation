@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1724
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 511,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 382,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2078,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 975,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2589
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, premier paragraphe",
+      "severity": "minor",
+      "source_quote": "“many conditions for power in service”",
+      "suggested_fix": "Remplacer « le service puissant, lui, est soumis à de nombreuses conditions » par « la puissance dans le service, elle, est soumise à de nombreuses conditions » pour rendre plus clairement l’idée de puissance spirituelle dans le service.",
+      "translation_quote": "« mais le service puissant, lui, est soumis à de nombreuses conditions »"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:11+00:00",
   "id": "979033ccdfee24007628f14ca36b3acf",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "fra",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4342b69d149630c1b7ca17d942fa89a56fcaa92cc1583c459905d46bfa837efc.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b25cf2ddd0d13b2dbfb3180bce44df32c36ca048be099f9273166799eddae15d",
   "translation_model_actual": "gpt-6-luna"

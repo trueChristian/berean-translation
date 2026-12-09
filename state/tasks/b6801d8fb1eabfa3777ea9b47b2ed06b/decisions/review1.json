@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4; quotation of Ef 4:11–12",
+      "severity": "major",
+      "source_quote": "“for the work of the ministry”",
+      "suggested_fix": "Erstatt «for å utruste de hellige til tjenestens arbeid» med «for tjenestens arbeid»",
+      "translation_quote": "«for å utruste de hellige til tjenestens arbeid»"
+    },
+    {
+      "location": "HTML, paragraph 8",
+      "severity": "minor",
+      "source_quote": "“clear the church of all the rot and rubbish the devil has imposed on her”",
+      "suggested_fix": "Endre «rens kirken for alt råttenskapen og skrotet djevelen har påført henne» til «rens kirken for all råttenskapen og alt skrotet djevelen har påført henne»",
+      "translation_quote": "«rens kirken for alt råttenskapen og skrotet djevelen har påført henne»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

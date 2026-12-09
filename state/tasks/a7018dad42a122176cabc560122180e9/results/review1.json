@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31f583d2-e210-4ffb-940d-113a2bbc2baf",
+    "response_id": "chatcmpl-EtJZC6GqZjRrOWR4qSQSorQdfAwoL",
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4959
+    }
+  },
+  "received_at": "2026-12-09T21:51:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "“the homosexuals are rioting in the streets”",
+        "suggested_fix": "Replace «están protestando en las calles» with «están causando disturbios en las calles» to preserve the source’s description of rioting.",
+        "translation_quote": "«los homosexuales están protestando en las calles»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

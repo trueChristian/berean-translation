@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5619ffea-02d1-46a5-bbe5-d3de9536f529",
+    "response_id": "chatcmpl-EtJTRbIVcWiM5IpWxvxuY3LXxgjBw",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6606,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5503,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7492
+    }
+  },
+  "received_at": "2026-12-09T21:51:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "El libro, cita sobre la responsabilidad del cabeza de familia",
+        "severity": "minor",
+        "source_quote": "“Moreover, the master of a family needs to preach to his own family”",
+        "suggested_fix": "«Además, el cabeza de familia necesita predicar a su propia familia, como lo hace un maestro de escuela con sus alumnos»",
+        "translation_quote": "«Además, el cabeza de familia necesita enseñar a su propia familia, como lo hace un maestro de escuela con sus alumnos»"
+      },
+      {
+        "location": "El desafío, última oración",
+        "severity": "minor",
+        "source_quote": "“our good pastor and shepherd, Jesus Christ”",
+        "suggested_fix": "«nuestro buen pastor, Jesucristo»",
+        "translation_quote": "«nuestro buen pastor y pastor de ovejas, Jesucristo»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

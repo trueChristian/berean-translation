@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list quotation 9",
+      "severity": "major",
+      "source_quote": "“Thou hast wrought all our deeds in us.”",
+      "suggested_fix": "”Du har utfört alla våra gärningar i oss.”",
+      "translation_quote": "”Du har utfört alla våra gärningar åt oss.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “He that doeth good”",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+      "suggested_fix": "”Den som gör gott kommer till ljuset, för att det ska bli uppenbart att hans gärningar är gjorda i Gud.”",
+      "translation_quote": "”Den som gör sanningen kommer till ljuset, för att det ska bli uppenbart att hans gärningar är gjorda i Gud.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Let Him be the Beginning”",
+      "severity": "minor",
+      "source_quote": "“The Reward to Whom we look for all things that were done through Him and unto Him.”",
+      "suggested_fix": "”Belöningen, från vilken vi väntar oss allt som gjordes genom honom och för honom.”",
+      "translation_quote": "”Belöningen, hos vilken vi söker allt som gjordes genom honom och till honom.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

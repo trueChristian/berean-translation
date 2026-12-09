@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "두 번째 이미지 alt 텍스트",
+      "severity": "minor",
+      "source_quote": "Evan Roberts seated with an open book",
+      "suggested_fix": "펼쳐진 책을 앞에 두고 앉아 있는 에번 로버츠",
+      "translation_quote": "펼쳐진 책을 들고 앉아 있는 에번 로버츠"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

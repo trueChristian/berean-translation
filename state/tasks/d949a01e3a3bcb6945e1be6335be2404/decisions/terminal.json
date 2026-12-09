@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Le Seigneur nous conduisait bien plus profondément »",
+      "severity": "minor",
+      "source_quote": "He started opening our understanding to the death of self more than ever before.",
+      "suggested_fix": "Il a commencé à nous éclairer plus que jamais sur la mort du moi.",
+      "translation_quote": "Il a commencé à nous ouvrir davantage que jamais à la mort du moi."
+    },
+    {
+      "location": "Article, paragraph beginning « Le Seigneur a également renvoyé le frère Flyod »",
+      "severity": "minor",
+      "source_quote": "Brother Flyod with many tears is also waiting on God to send help",
+      "suggested_fix": "Le frère Flyod, en versant beaucoup de larmes, attend lui aussi que Dieu lui envoie de l’aide",
+      "translation_quote": "Le frère Flyod, dans bien des larmes, attend lui aussi que Dieu lui envoie de l’aide"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

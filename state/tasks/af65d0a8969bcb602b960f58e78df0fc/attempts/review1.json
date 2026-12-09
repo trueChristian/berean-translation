@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第7段，耶利米引语\",\"severity\":\"major\",\"source_quote\":\"“Is not my word... like a hammer that breaketh the rock in pieces?”\",\"suggested_fix\":\"改为：“我的话……岂不像能打碎磐石的大锤吗？”以保留原文省略号，不添加原文未包含的引语内容。\",\"translation_quote\":\"“我的话岂不像火，又像能打碎磐石的大锤吗？”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 460,
+    "content_evidence_truncated": false,
+    "content_sha256": "eab91f4f589b1d5069b3b5c146f09ff1f1f5438ddc44b2595ad356efe3439677",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 411,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 272,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2937,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1834,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3348
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

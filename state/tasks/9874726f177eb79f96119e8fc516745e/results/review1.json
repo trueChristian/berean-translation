@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26daa079-8d8b-4717-92f4-793e3aedce3d",
+    "response_id": "chatcmpl-EtJU8die0m83nOfLdhdUM06X6J6Yw",
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7394
+    }
+  },
+  "received_at": "2026-12-09T21:51:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Siku moja, nilipokuwa njiani kwenda kanisani...”",
+        "severity": "minor",
+        "source_quote": "“What an awesome God!”",
+        "suggested_fix": "“Mungu wa ajabu jinsi gani!”",
+        "translation_quote": "“Mungu wa kutisha jinsi gani!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

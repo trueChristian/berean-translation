@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c782567-53be-4dae-9d3c-88daeee58b6e",
+    "response_id": "chatcmpl-EtJTds2kgM4oyDLYEEI8Pv0cdstO7",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6059,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4956,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6865
+    }
+  },
+  "received_at": "2026-12-09T21:51:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, quotation describing Addison’s religion",
+        "severity": "minor",
+        "source_quote": "“His religion has nothing in it enthusiastic or superstitious”",
+        "suggested_fix": "“Sua religião nada tinha de fanático ou supersticioso”",
+        "translation_quote": "“Sua religião nada tinha de entusiasta ou supersticiosa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf kedua, seluruh kemunculan istilah tersebut",
+      "severity": "minor",
+      "source_quote": "“We are supernatural people, born again by a supernatural birth, kept by a supernatural power, sustained on supernatural food, taught by a supernatural Teacher from a supernatural Book. We are led by a supernatural Captain”",
+      "suggested_fix": "Ganti setiap “supernatural” dengan “supranatural” agar sesuai dengan ejaan baku bahasa Indonesia.",
+      "translation_quote": "“Kita adalah orang-orang supernatural, dilahirkan kembali melalui kelahiran supernatural, dipelihara oleh kuasa supernatural, ditopang dengan makanan supernatural, dan diajar oleh Guru supernatural dari Kitab supernatural. Kita dipimpin oleh Kapten supernatural”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

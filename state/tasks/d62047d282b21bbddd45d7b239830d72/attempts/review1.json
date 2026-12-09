@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, quotation of the risen Saviour\",\"severity\":\"major\",\"source_quote\":\"“All power is given unto Me. Go ye therefore”\",\"suggested_fix\":\"Replace “Nimepewa mamlaka yote” with “Nimepewa nguvu zote” to preserve the source’s wording about power.\",\"translation_quote\":\"‘Nimepewa mamlaka yote. Basi, nendeni.”\"},{\"location\":\"Paragraph 2, repeated descriptions of supernatural qualities\",\"severity\":\"major\",\"source_quote\":\"“We are supernatural people, born again by a supernatural birth, kept by a supernatural power, sustained on supernatural food, taught by a supernatural Teacher from a supernatural Book. We are led by a supernatural Captain”\",\"suggested_fix\":\"Use a consistent Kiswahili equivalent for “supernatural,” such as “ya kimiujiza” where grammatically appropriate, rather than “ya kiungu,” which changes the sense to divine.\",\"translation_quote\":\"“Sisi ni watu wa kiungu, tuliozaliwa mara ya pili kwa kuzaliwa kwa kiungu, tunaolindwa kwa nguvu za kiungu, tunategemezwa na chakula cha kiungu, na kufundishwa na Mwalimu wa kiungu kutoka katika Kitabu cha kiungu. Tunaongozwa na Kiongozi wa kiungu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1228,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb92077336fd3cda748411d25e26afb8bd29efc68cc90298fd90c7e136b7d69d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3084
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

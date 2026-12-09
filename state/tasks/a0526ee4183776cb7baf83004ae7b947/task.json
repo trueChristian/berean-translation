@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6463
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 873,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 712,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6817,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5714,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7690
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "इब्रानियों 12:11 का उद्धरण",
+      "severity": "minor",
+      "source_quote": "“...nevertheless afterward it yieldeth the peaceable fruit of righteousness unto them which are exercised thereby.”",
+      "suggested_fix": "“...तौभी बाद में यह उन लोगों के लिए धार्मिकता का शान्तिदायक फल उत्पन्न करती है जो इसके द्वारा अनुशासित और प्रशिक्षित होते हैं।”",
+      "translation_quote": "“...तौभी जो उसे सहते-सहते पक्के हो गए हैं, उन्हें बाद में वह शान्तिदायक धर्म का फल देती है।”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:14+00:00",
   "id": "a0526ee4183776cb7baf83004ae7b947",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "hin",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/66eb259e9cb3914b98c2a37240a319db300b914a15da1d1f3b9e57dc9465df93.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088645,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cc3497bb47c8b9c48a09acc78910185aed78c481f1504545e9171f2b3325fcda",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b12cdfaa-b468-48e9-8bb4-876f4e62ba43",
+    "response_id": "chatcmpl-EtJTRg322ShrnAEK4OfIlgxfI7zY0",
+    "usage": {
+      "completion_tokens": 456,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 364,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2748
+    }
+  },
+  "received_at": "2026-12-09T21:51:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph",
+        "severity": "minor",
+        "source_quote": "“We are led by a supernatural Captain”",
+        "suggested_fix": "«Vi ledes av en overnaturlig kaptein»",
+        "translation_quote": "«Vi ledes av en overnaturlig fører»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

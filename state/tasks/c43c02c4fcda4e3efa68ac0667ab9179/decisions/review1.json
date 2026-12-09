@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "major",
+      "source_quote": "“fooling in the realm of the emotions”",
+      "suggested_fix": "Vervang “geflous op die gebied van die emosies” met “emosionele geknoei” om die kritiek op prediking wat bloot met emosies speel, weer te gee.",
+      "translation_quote": "“geflous op die gebied van die emosies”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

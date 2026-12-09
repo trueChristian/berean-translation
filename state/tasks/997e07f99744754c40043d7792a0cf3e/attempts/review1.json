@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 2 alt text; paragraphs 2, 4, and 8 (all repetitions of the sign’s slogan)\",\"severity\":\"major\",\"source_quote\":\"“Repent or Perish!”\",\"suggested_fix\":\"Translate the slogan consistently as «Μετανόησε ή θα χαθείς!» in the alt text and every occurrence in the article.\",\"translation_quote\":\"«Μετανόησε ή χάσου!»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 435,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3376ad39edf0389bcd121ca3add697fc2ad983407bf211d10cffc967faa0265",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 510,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3776
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

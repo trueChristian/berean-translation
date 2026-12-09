@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “In fact, most of the time…”\",\"severity\":\"major\",\"source_quote\":\"He sent the Comforter when “they were all with one accord in one place.”\",\"suggested_fix\":\"Han sände Hjälparen när ”de alla var endräktigt samlade på en plats”.\" ,\"translation_quote\":\"Han sände Hjälparen när ”de alla var församlade på samma plats”.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 448,
+    "content_evidence_truncated": false,
+    "content_sha256": "e4fce992ed71fecbb94b7072b70aedbddc546795bc40ce878527b3c99efb15d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3889
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

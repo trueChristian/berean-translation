@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Image 2 alt text; paragraphs 2, 4, and 8 (all repetitions of the sign’s slogan)",
+      "severity": "major",
+      "source_quote": "“Repent or Perish!”",
+      "suggested_fix": "Translate the slogan consistently as «Μετανόησε ή θα χαθείς!» in the alt text and every occurrence in the article.",
+      "translation_quote": "«Μετανόησε ή χάσου!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b8f5b7e4-b833-438a-ba88-e22cad7aac9c",
+    "response_id": "chatcmpl-EtJVOMSsBW5Rj27WtJiwmDXSdUEJl",
+    "usage": {
+      "completion_tokens": 490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 411,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2849,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4442
+    }
+  },
+  "received_at": "2026-12-09T21:51:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "If anything, it should be better.",
+        "suggested_fix": "Na verdade, deveria ser melhor.",
+        "translation_quote": "Se alguma coisa, deveria ser melhor."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

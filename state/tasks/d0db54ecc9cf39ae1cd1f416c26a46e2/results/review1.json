@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "308b05cc-eab0-4e56-a1f4-301f337ec8f7",
+    "response_id": "chatcmpl-EtJYnXpZI2pN1ESyYF7m74iOP3GsQ",
+    "usage": {
+      "completion_tokens": 1104,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 917,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15558
+    }
+  },
+  "received_at": "2026-12-09T21:51:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "مسز تناؤ، آخری پیراگراف",
+        "severity": "minor",
+        "source_quote": "Since God has planned for us to be heirs together of the grace of God",
+        "suggested_fix": "چونکہ خدا نے منصوبہ کیا ہے کہ ہم خدا کے فضل کے مشترکہ وارث ہوں",
+        "translation_quote": "چونکہ خدا نے منصوبہ کیا ہے کہ ہم خدا کے فضل کے ساتھ وارث ہوں"
+      },
+      {
+        "location": "ماں بے پروائی، پیراگراف",
+        "severity": "minor",
+        "source_quote": "Mothers, God has given us these children.",
+        "suggested_fix": "ماؤ، خدا نے ہمیں یہ بچے دیے ہیں۔",
+        "translation_quote": "ماؤ، خدا نے ہمیں یہ بچے دیے ہیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

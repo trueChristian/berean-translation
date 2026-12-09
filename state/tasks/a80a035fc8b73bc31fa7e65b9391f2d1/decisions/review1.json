@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening bold paragraph",
+      "severity": "major",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "Replace “’n hartsbegeerte” with “’n gedeelde geestelike las” (or another natural Afrikaans rendering of “burden”), preserving the idea of a burden shared in both directions.",
+      "translation_quote": "“’n vrye vloei van opbouing, inspirasie en ’n hartsbegeerte tussen ons en julle, en julle en ons”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

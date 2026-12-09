@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Translation, Hermas quotation and following explanation; attributed author name",
+      "severity": "major",
+      "source_quote": "“Here Hermas is seen as a man…”; “Here it should be noted that Hermas allowed for separation…”; summary: “(Hermes, …)”",
+      "suggested_fix": "Use «Ерм» consistently for Hermas throughout, including the quotation’s introduction, the explanatory paragraph, and both summary lists.",
+      "translation_quote": "«В этой книге Гермес предстаёт…»; «Здесь следует отметить, что Герма допускал…»; «(Герма, …)»"
+    },
+    {
+      "location": "Translation, Justin quote and pull quote",
+      "severity": "major",
+      "source_quote": "“So that all who, by law, are twice married, are in the eye of our Master sinners...”",
+      "suggested_fix": "Translate “our Master” as «наш Учитель» or «наш Господь» consistently; do not render it as «наш Господин».",
+      "translation_quote": "«в глазах нашего Господина — грешники»"
+    },
+    {
+      "location": "Translation, Clement quotation, final sentence",
+      "severity": "major",
+      "source_quote": "“for did he not take her, she would return to her husband.”",
+      "suggested_fix": "Correct the condition to «ведь если бы он не взял её, она вернулась бы к мужу»; retain the counterfactual negation.",
+      "translation_quote": "«ведь если бы он не взял её, она вернулась бы к мужу»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

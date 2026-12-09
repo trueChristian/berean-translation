@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ ৭\",\"severity\":\"minor\",\"source_quote\":\"And neither does God.\",\"suggested_fix\":\"ঈশ্বরও এমন সম্পর্ককে মূল্য দেন না।\",\"translation_quote\":\"ঈশ্বরও তা করেন না।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "52ac54401f7061a488a99361427d716ebc1ce7021d3c9e8964e476b547b07de7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5352,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4249,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6089
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

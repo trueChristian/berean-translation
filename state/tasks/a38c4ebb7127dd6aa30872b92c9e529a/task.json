@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "6e3a7774f01c4b397c2daf5f369741108906138c334af55fcc00f68c0986c9f9",
   "base_metadata_sha256": "650039a6fa6a0a672a581c2850cf1cfc57f300f5680758d34bf76b23eefc7e30",
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5893
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 969,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 863,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6247,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5144,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7216
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraph 3, quotation about Addison’s birth",
+      "severity": "minor",
+      "source_quote": "“appeared weak and unlikely to live”",
+      "suggested_fix": "”verkade svag och hade små chanser att överleva”",
+      "translation_quote": "”verkade svag och osannolikt att överleva”"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:15+00:00",
   "id": "a38c4ebb7127dd6aa30872b92c9e529a",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088399,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

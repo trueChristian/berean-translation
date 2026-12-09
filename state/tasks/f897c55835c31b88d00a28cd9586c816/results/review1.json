@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d057b6e6-8dad-48b1-93e5-468815d8238c",
+    "response_id": "chatcmpl-EtJVGjaF9wjFFxW8QO8vxbEFmEXya",
+    "usage": {
+      "completion_tokens": 1162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 969,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14702
+    }
+  },
+  "received_at": "2026-12-09T21:51:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 2, תיאור הגעת המשפחות והשירות",
+        "severity": "major",
+        "source_quote": "“...greeting the families as they came to the service. Now the service was in full swing...”",
+        "suggested_fix": "החליפו בשני המקומות את ״לתפילה״ ו״התפילה הייתה בעיצומה״ ב״לאספה״ ו״האספה הייתה בעיצומה״, או בניסוח אחר שמבהיר שמדובר באספה/שירות בכנסייה ולא בתפילה עצמה.",
+        "translation_quote": "״...מקבלת את פני המשפחות בעליצות כשבאו לתפילה. עכשיו התפילה הייתה בעיצומה...״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

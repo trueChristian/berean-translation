@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf terakhir sebelum kutipan Alkitab (kalimat “Let the sodomites…”).\",\"severity\":\"major\",\"source_quote\":\"Let the sodomites have Sodom to themselves\",\"suggested_fix\":\"Biarlah kaum homoseksual memiliki Sodom untuk diri mereka sendiri\",\"translation_quote\":\"Biarlah kaum Sodom memiliki Sodom untuk diri mereka sendiri\"},{\"location\":\"Kutipan Ibrani 12:28.\",\"severity\":\"major\",\"source_quote\":\"let us have grace, whereby we may serve God acceptably with reverence and godly fear\",\"suggested_fix\":\"marilah kita menerima kasih karunia, yang dengannya kita dapat beribadah kepada Allah dengan cara yang berkenan kepada-Nya, dengan hormat dan takut akan Allah\",\"translation_quote\":\"marilah kita mengucap syukur dan beribadah kepada Allah menurut cara yang berkenan kepada-Nya, dengan hormat dan takut\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 881,
+    "content_evidence_truncated": false,
+    "content_sha256": "aff35f8ba57a2dc475ef690c2d3d8705d797f3a360c26ddb901535e8b6530bec",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4405,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3302,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5104
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

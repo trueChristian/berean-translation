@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf kedua, seluruh kemunculan istilah tersebut\",\"severity\":\"minor\",\"source_quote\":\"“We are supernatural people, born again by a supernatural birth, kept by a supernatural power, sustained on supernatural food, taught by a supernatural Teacher from a supernatural Book. We are led by a supernatural Captain”\",\"suggested_fix\":\"Ganti setiap “supernatural” dengan “supranatural” agar sesuai dengan ejaan baku bahasa Indonesia.\",\"translation_quote\":\"“Kita adalah orang-orang supernatural, dilahirkan kembali melalui kelahiran supernatural, dipelihara oleh kuasa supernatural, ditopang dengan makanan supernatural, dan diajar oleh Guru supernatural dari Kitab supernatural. Kita dipimpin oleh Kapten supernatural”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 808,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa7404c7a778a679aaf57a6970c385859a20d16969569d6d5e36541de1684816",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 595,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2869
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

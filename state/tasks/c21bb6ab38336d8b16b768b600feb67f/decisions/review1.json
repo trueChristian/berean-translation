@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Letra, estrofa 1",
+      "severity": "minor",
+      "source_quote": "“My rising soul surveys”",
+      "suggested_fix": "«mi alma contempla»",
+      "translation_quote": "«oh Dios mío, mi alma al elevarse»"
+    },
+    {
+      "location": "Letra, estrofa 13",
+      "severity": "minor",
+      "source_quote": "“For, oh, eternity’s too short”",
+      "suggested_fix": "«pues, oh, la eternidad es demasiado breve»",
+      "translation_quote": "«pues, ¡ay!, la eternidad es demasiado breve»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

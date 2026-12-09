@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"아이를 훈육한 일화의 인용문\",\"severity\":\"minor\",\"source_quote\":\"“Mama must smack your hand. It grabbed a toy.....“\",\"suggested_fix\":\"“엄마가 네 손을 때려야겠다. 네가 장난감을 빼앗았잖아….”\",\"translation_quote\":\"“엄마가 네 손을 때려야겠다. 손이 장난감을 빼앗았잖아…”\"},{\"location\":\"평소 식기 사용에 관한 문단\",\"severity\":\"minor\",\"source_quote\":\"I have plenty of Corelle plates from when we were married thirty years ago\",\"suggested_fix\":\"결혼한 지 30년이 된 지금도 그때부터 써 온 코렐 접시가 넉넉합니다\",\"translation_quote\":\"결혼한 지 30년 전부터 쓰던 코렐 접시가 넉넉하고\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 779,
+    "content_evidence_truncated": false,
+    "content_sha256": "4b299fdcb6c921ba7fe8d97df3007d05a0679599f8cb2b118d790953bbece3ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 881,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11700
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

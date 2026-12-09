@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "live in quietness and peace",
+      "suggested_fix": "شوہر اور بیوی کا سکون اور امن کے ساتھ رہنا",
+      "translation_quote": "خاموشی اور امن کے ساتھ رہنا"
+    },
+    {
+      "location": "Second numbered list, item 1",
+      "severity": "minor",
+      "source_quote": "holy composedness of mind",
+      "suggested_fix": "محبت اور ذہنی سکون کی ان مشقوں",
+      "translation_quote": "محبت اور ذہنی پاکیزگی کی ان مشقوں"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

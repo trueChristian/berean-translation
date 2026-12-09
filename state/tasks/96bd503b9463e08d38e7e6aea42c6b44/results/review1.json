@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44021666-4edc-4093-bbec-7bcb823bb3e7",
+    "response_id": "chatcmpl-EtJX7spGpIzTJt5ZeD35zAFLvyJWm",
+    "usage": {
+      "completion_tokens": 350,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 202,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1010,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2463
+    }
+  },
+  "received_at": "2026-12-09T21:51:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“You will only be worth anything when you have the courage to tear away the coating of silver covering your eyes...”",
+        "suggested_fix": "“तुम्हारा कोई मूल्य तभी होगा, जब अपनी आँखों पर पड़ी चाँदी की परत को हटाने का साहस करोगे...”",
+        "translation_quote": "“तुम तभी किसी काम के होगे, जब अपनी आँखों पर पड़ी चाँदी की परत को हटाने का साहस करोगे...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

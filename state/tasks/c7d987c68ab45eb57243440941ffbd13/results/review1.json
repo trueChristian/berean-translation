@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b0dc022-c1f8-4ef2-b430-7f9ac3fc07ef",
+    "response_id": "chatcmpl-EtJU0yySmFlcCD9Uw6mg87DCftQwv",
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3018,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1915,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4044
+    }
+  },
+  "received_at": "2026-12-09T21:51:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, Jeremiah quotation",
+        "severity": "major",
+        "source_quote": "“Is not my word... like a hammer that breaketh the rock in pieces?”",
+        "suggested_fix": "Replace the quotation with: ״הֲלוֹא דְבָרִי... כְּפַטִּישׁ יְפֹצֵץ סָלַע?״",
+        "translation_quote": "״הֲלוֹא כֹה דְבָרִי כָּאֵשׁ... וּכְפַטִּישׁ יְפֹצֵץ סָלַע?״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

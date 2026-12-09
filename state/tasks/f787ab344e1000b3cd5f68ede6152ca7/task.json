@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7172
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1281,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1024,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7526,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6423,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8807
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Ezekiel quotation in the paragraph beginning “This hunger to pray…”",
+      "severity": "major",
+      "source_quote": "“that should make up the hedge, and stand in the gap before me for the land”",
+      "suggested_fix": "”اور میں نے اُن میں سے ایسے آدمی کو ڈھونڈا جو دیوار کی مرمت کرے اور ملک کی خاطر میرے حضور رخنے میں کھڑا ہو",
+      "translation_quote": "”اور میں نے اُن میں سے ایسے آدمی کو ڈھونڈا جو احاطہ بنائے اور ملک کی خاطر میرے حضور رخنے میں کھڑا ہو"
+    },
+    {
+      "location": "Paragraph beginning “Oh to realize and understand…”",
+      "severity": "major",
+      "source_quote": "“All of such characterize the spirit of prayer found upon the apostolic believers in the book of Acts.”",
+      "suggested_fix": "یہ سب اعمال کی کتاب میں رسولی دور کے ایمانداروں کی دعائیہ روح کی خصوصیات ہیں۔",
+      "translation_quote": "یہ سب اعمال کی کتاب میں رسولوں پر ایمان رکھنے والوں کی دعائیہ روح کی خصوصیات ہیں۔"
+    }
+  ],
   "id": "f787ab344e1000b3cd5f68ede6152ca7",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/87ae4df4fbf2ff7ee4529416d7ed7ddfc11edcbe56d028bd5f03be2a644ca606.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
   "translation_model_actual": "gpt-6-luna"

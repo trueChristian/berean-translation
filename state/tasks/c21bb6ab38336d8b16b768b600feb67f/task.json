@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "db115cf4b884c09bad38352e810771d17b1c045f3c222259ce98006a1574bf74",
   "base_metadata_sha256": "acbbfc262475c9c114515c81ab5922a879e620e3c5fb07836be34ed2d8107db7",
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5663
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 884,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 731,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6017,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4914,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6901
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Letra, estrofa 1",
+      "severity": "minor",
+      "source_quote": "“My rising soul surveys”",
+      "suggested_fix": "«mi alma contempla»",
+      "translation_quote": "«oh Dios mío, mi alma al elevarse»"
+    },
+    {
+      "location": "Letra, estrofa 13",
+      "severity": "minor",
+      "source_quote": "“For, oh, eternity’s too short”",
+      "suggested_fix": "«pues, oh, la eternidad es demasiado breve»",
+      "translation_quote": "«pues, ¡ay!, la eternidad es demasiado breve»"
+    }
+  ],
+  "finished_at": "2026-12-09T21:51:26+00:00",
   "id": "c21bb6ab38336d8b16b768b600feb67f",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "spa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08841,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

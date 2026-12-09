@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, letter paragraph: sentence about hives",
+      "severity": "minor",
+      "source_quote": "“break out in hives on several places”",
+      "suggested_fix": "Replace “mi vengono persino gli orticaria” with “mi viene persino l’orticaria” (or “mi compaiono persino orticarie”).",
+      "translation_quote": "“mi vengono persino gli orticaria in vari punti”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

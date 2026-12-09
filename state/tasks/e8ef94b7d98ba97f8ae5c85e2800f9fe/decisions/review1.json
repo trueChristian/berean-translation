@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "Aya 2",
+      "severity": "major",
+      "source_quote": "“making herself the slave of her children instead of training them to be useful. She performs many a task which her daughters should do in order to allow them freedom for the frivolities of a giddy set.”",
+      "suggested_fix": "Replace the inaccurate phrase with: “akijifanya mtumwa wa watoto wake badala ya kuwafundisha kuwa wenye manufaa. Hufanya kazi nyingi ambazo binti zake wanapaswa kufanya, ili kuwaachia wao uhuru wa kujihusisha na anasa za kundi lenye maisha ya kipuuzi.”",
+      "translation_quote": "“akijifanya mtumwa wa watoto wake badala ya kuwafundisha kuwa watu wenye manufaa. Hufanya kazi nyingi ambazo binti zake wanapaswa kufanya, ili kuwapa uhuru wa kujihusisha na mambo ya kipuuzi ya kundi lenye maisha ya anasa.”"
+    },
+    {
+      "location": "Aya 4",
+      "severity": "major",
+      "source_quote": "“God will require an account of the children from your hands”",
+      "suggested_fix": "Replace “Hakika Mungu atawataka watoto wawajibike mikononi mwenu” with “Hakika Mungu atawataka ninyi mtoe hesabu kuhusu watoto.”",
+      "translation_quote": "“Hakika Mungu atawataka watoto wawajibike mikononi mwenu”"
+    },
+    {
+      "location": "Kichwa “Be a Good Example” na aya inayofuata",
+      "severity": "major",
+      "source_quote": "“Children are particularly quick to detect inconsistencies and to despise hypocrisy.”",
+      "suggested_fix": "Replace “Watoto hugundua kwa haraka sana kutolingana kwa maneno na matendo na kudharau unafiki” with “Watoto hugundua upesi sana kutolingana na unafiki, na kuvidharau.”",
+      "translation_quote": "“Watoto hugundua kwa haraka sana kutolingana kwa maneno na matendo na kudharau unafiki.”"
+    },
+    {
+      "location": "Aya chini ya “Be a Good Example”",
+      "severity": "major",
+      "source_quote": "“while the parallel exhortation in Colossians 3:21 is preceded by the exhortation to ‘let the Word of Christ dwell in you richly’ (v. 16)”",
+      "suggested_fix": "Replace “kuliruhusu Neno la Kristo likae kwa wingi ndani yenu” with “kuliacha Neno la Kristo likae kwa wingi ndani yenu.”",
+      "translation_quote": "“kuliruhusu Neno la Kristo likae kwa wingi ndani yenu”"
+    },
+    {
+      "location": "Aya ya kwanza chini ya “Discipline Your Children”",
+      "severity": "major",
+      "source_quote": "“The least offense of a child against the rulers of the home ought not to pass without due correction”",
+      "suggested_fix": "Replace “Kosa dogo kabisa ambalo mtoto amefanya dhidi ya watawala wa nyumbani” with “Kosa dogo kabisa la mtoto dhidi ya wazazi, watawala wa nyumbani,”",
+      "translation_quote": "“Kosa dogo kabisa ambalo mtoto amefanya dhidi ya watawala wa nyumbani”"
+    },
+    {
+      "location": "Aya kuhusu adhabu, nukuu ya Mithali 13:24",
+      "severity": "major",
+      "source_quote": "“He that spareth the rod hateth his son: but he that loveth him chasteneth him betimes (speedily)”",
+      "suggested_fix": "Replace “Yeye asiyetumia fimbo humchukia mwanawe” with “Yeye anayemnyima mwanawe fimbo humchukia.”",
+      "translation_quote": "“Yeye asiyetumia fimbo humchukia mwanawe”"
+    },
+    {
+      "location": "Aya kuhusu mazingira na malezi, sentensi ya mwisho",
+      "severity": "major",
+      "source_quote": "“So train your children that your girls will be useful and helpful members of their generation and your boys industrious and self-supporting.”",
+      "suggested_fix": "Replace “wavulana wenu wawe wenye bidii na wanaojitegemea” with “wavulana wenu wawe wenye bidii na wanaoweza kujitegemeza.”",
+      "translation_quote": "“wavulana wenu wawe wenye bidii na wanaojitegemea”"
+    },
+    {
+      "location": "Aya ya mwisho",
+      "severity": "major",
+      "source_quote": "“Of holy Job it is recorded concerning his sons and daughters that he ‘rose up early in the morning and offered burnt offerings according to the number of them all’”",
+      "suggested_fix": "Replace “Kuhusu Ayubu mtakatifu, imeandikwa kwamba aliwafanyia wanawe na binti zake ‘asubuhi na mapema akatoa sadaka za kuteketezwa kulingana na hesabu yao wote’” with “Kuhusu Ayubu mtakatifu, imeandikwa kwamba kwa ajili ya wanawe na binti zake ‘aliamka asubuhi na mapema, akatoa sadaka za kuteketezwa kulingana na hesabu yao wote.’”",
+      "translation_quote": "“Kuhusu Ayubu mtakatifu, imeandikwa kwamba aliwafanyia wanawe na binti zake ‘asubuhi na mapema akatoa sadaka za kuteketezwa kulingana na hesabu yao wote’”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

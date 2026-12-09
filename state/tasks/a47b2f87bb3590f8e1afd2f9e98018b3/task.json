@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8697
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 925,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 617,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9051,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7948,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9976
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ukijibu ndiyo...” — Genesis 6:5-6 quotation",
+      "severity": "major",
+      "source_quote": "“And GOD saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.., and it grieved him at his heart.”",
+      "suggested_fix": "Remove the added clause “BWANA akaghairi kwa kuwa amemfanya mwanadamu duniani,” so the quotation conveys only the prose printed in the source.",
+      "translation_quote": "“BWANA akaona ya kuwa maovu ya mwanadamu ni makubwa duniani, na kwamba kila kusudi analowaza moyoni mwake ni baya tu sikuzote... BWANA akaghairi kwa kuwa amemfanya mwanadamu duniani, akahuzunika moyo.”"
+    },
+    {
+      "location": "Paragraph beginning “Mungu anataka tuwe watu safi...” — Romans reference",
+      "severity": "major",
+      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+      "suggested_fix": "Change “(Warumi 3:10)” to “(Warumi 33:10)” to preserve the reference number printed in the source.",
+      "translation_quote": "“Hakuna mwenye haki, hakuna hata mmoja!” (Warumi 3:10)"
+    }
+  ],
   "id": "a47b2f87bb3590f8e1afd2f9e98018b3",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/650a91bca195ef6128a27747c6c656bfe6f85e695918bcee2584f0cce9370707.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

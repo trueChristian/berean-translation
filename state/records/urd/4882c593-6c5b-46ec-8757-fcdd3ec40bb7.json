@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "e1e7ac5ae5abcc604c574fea4e3d5602"
+    },
+    {
+      "at": "2026-12-09T21:51:37+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "e1e7ac5ae5abcc604c574fea4e3d5602"
     }
   ],
   "language": "urd",
   "latest_task": "e1e7ac5ae5abcc604c574fea4e3d5602",
-  "published": null
+  "published": {
+    "html_path": "content/urd/articles/4882c593-6c5b-46ec-8757-fcdd3ec40bb7.html",
+    "html_sha256": "db5bf1b994088dc149f3b9aed9ac8212f1cc783f763cf7900a2b9844956848d9",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
+    "metadata_path": "content/urd/articles/4882c593-6c5b-46ec-8757-fcdd3ec40bb7.json",
+    "metadata_sha256": "a4969a025b1ec9fc173a84ab5b734d03ef8162c317b860c700c1673a983f0e57",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ur\" dir=\"rtl\" role=\"note\">\n  <p>اس مضمون کا ترجمہ OpenAI (ماڈل: gpt-6-luna) کی مصنوعی ذہانت سے کیا گیا ہے اور ابھی کسی انسان نے اس کا جائزہ نہیں لیا۔ اصل انگریزی متن ہی مستند نسخہ ہے۔ مفہوم کے بارے میں شک ہو تو براہِ کرم اصل انگریزی متن سے رجوع کریں۔ <a href=\"/en/articles/4882c593-6c5b-46ec-8757-fcdd3ec40bb7/\" data-source-article-id=\"4882c593-6c5b-46ec-8757-fcdd3ec40bb7\" hreflang=\"en\">اصل انگریزی متن</a></p>\n</aside>",
+    "published_at": "2026-12-09T21:51:37+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/7522cbefc10e268998945cae76e96966c1dec3864301526ba60fd03bbba38e3a.json",
+    "task": "e1e7ac5ae5abcc604c574fea4e3d5602",
+    "translation_key": "aeff096a4bc987e0eb78d4be83591ebae58eb2abb045d6b32341136652148c52"
+  }
 }

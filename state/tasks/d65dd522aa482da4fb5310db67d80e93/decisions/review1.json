@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “God is a wonderful God”",
+      "severity": "major",
+      "source_quote": "“Lucifer the archangel was a beautiful music maker, singer perhaps.”",
+      "suggested_fix": "״המלאך הראשי לוציפר היה יוצר מוזיקה יפה, אולי גם זמר.״",
+      "translation_quote": "״המלאך הראשי לוציפר היה מוזיקאי יפהפה, אולי גם זמר.״"
+    },
+    {
+      "location": "Heading “What Does The Bible Say About The Use Of Song?”",
+      "severity": "minor",
+      "source_quote": "“What Does The Bible Say”",
+      "suggested_fix": "מה אומר התנ״ך על שירה?",
+      "translation_quote": "מה אומרת<br>התנ״ך על שירה?"
+    },
+    {
+      "location": "Second item in the opening list",
+      "severity": "minor",
+      "source_quote": "“as he worked he heard a lovely harmony coming from the window over his head”",
+      "suggested_fix": "״בזמן שעבד שמע הרמוניה נעימה שבקעה מהחלון שמעל ראשו.״",
+      "translation_quote": "״תוך כדי עבודתו, שמע הרמוניה נעימה שבקעה מהחלון שמעל ראשו. בתוך הבית, ליד החלון, שרו שתי ילדות צעירות בזמן שהדיחו כלים של ארוחת הבוקר.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

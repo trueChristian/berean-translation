@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "“I am only one agent in what is growing to be a multitude.”",
+      "suggested_fix": "اس تحریک میں بڑھتے ہوئے بہت سے کارکنوں میں سے میں محض ایک ہوں۔",
+      "translation_quote": "جو کام بڑھتے بڑھتے ایک بڑی جماعت کی صورت اختیار کر رہا ہے، میں اس کا محض ایک کارندہ ہوں۔"
+    },
+    {
+      "location": "HTML paragraph 10",
+      "severity": "minor",
+      "source_quote": "“peace, good-will toward men,”",
+      "suggested_fix": "«امن اور انسانوں کے لیے خیر خواہی»",
+      "translation_quote": "«زمین پر امن اور انسانوں کے لیے خیر خواہی»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

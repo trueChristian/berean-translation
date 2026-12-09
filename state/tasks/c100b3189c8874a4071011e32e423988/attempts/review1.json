@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"मुख्य अनुच्छेद; आसपास के उदाहरणों की चर्चा\",\"severity\":\"minor\",\"source_quote\":\"“those examples of radical faith and pure worship around us”\",\"suggested_fix\":\"“हमारे आसपास अडिग विश्वास और शुद्ध आराधना के उदाहरण”\",\"translation_quote\":\"“हमारे आसपास कट्टर विश्वास और शुद्ध आराधना के उदाहरण”\"},{\"location\":\"मुख्य अनुच्छेद; पुराने लेखों पर अंतिम वाक्य\",\"severity\":\"minor\",\"source_quote\":\"“For those of you who love the old articles, don’t worry, I’m not finished with them yet…”\",\"suggested_fix\":\"“आपमें से जिन्हें पुराने लेख पसंद हैं, वे चिंता न करें; अभी मेरा उनसे काम खत्म नहीं हुआ है…”\",\"translation_quote\":\"“आपमें से जिन्हें पुराने लेख पसंद हैं, वे चिंता न करें; मैंने अभी उन्हें छोड़ना शुरू नहीं किया है…”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1421,
+    "content_evidence_truncated": false,
+    "content_sha256": "610d29785f016a9aaf2a9e963919bc0980d20ed585eaf014c3e6d8b10b96a61f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 572,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 356,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4263
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

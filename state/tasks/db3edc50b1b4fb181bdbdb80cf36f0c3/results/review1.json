@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b017fa9-4420-4eae-9127-c9bc0d3f74ca",
+    "response_id": "chatcmpl-EtJVQ7e7qo2M92jbsUr8I6wu5LYH6",
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3788
+    }
+  },
+  "received_at": "2026-12-09T21:51:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Последний абзац, цитата",
+        "severity": "major",
+        "source_quote": "“Behold, how good and how pleasant it is for brethren to dwell together in unity!”",
+        "suggested_fix": "«Вот, как хорошо и приятно братьям жить в единстве!»",
+        "translation_quote": "«Как хорошо и приятно жить братьям вместе!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

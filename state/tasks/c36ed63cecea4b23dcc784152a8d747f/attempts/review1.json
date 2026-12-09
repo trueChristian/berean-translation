@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, Mr. Robe quotation; also the closing question in paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“they would be damned”; “my hearers must either be prevailed with or be damned”\",\"suggested_fix\":\"Replace “wangehukumiwa” with “wangehukumiwa adhabuni” and “wahukumiwe” with “wahukumiwe adhabuni” to preserve the meaning of eternal condemnation in both places.\",\"translation_quote\":\"“wangehukumiwa”; “washawishike au wahukumiwe”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 550,
+    "content_evidence_truncated": false,
+    "content_sha256": "36c3b005953aeaa59a84ad418b291b77cff9dab7a49e0b21cc6a7beb5a92ee07",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1782,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3729
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

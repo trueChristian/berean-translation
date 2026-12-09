@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Orodha ya kwanza, aya ya pili\",\"severity\":\"major\",\"source_quote\":\"Jas. 1: 2627\",\"suggested_fix\":\"Badilisha rejea iwe “Yak. 1:26–27”.\",\"translation_quote\":\"Yak. 1: 2627\"},{\"location\":\"Orodha ya pili, aya ya pili\",\"severity\":\"major\",\"source_quote\":\"Matt. 111 :29\",\"suggested_fix\":\"Badilisha rejea iwe “Mt. 11:29”.\",\"translation_quote\":\"Mt. 111 :29\"},{\"location\":\"Orodha ya tatu, aya ya tatu\",\"severity\":\"major\",\"source_quote\":\"11 Cor. 3:3\",\"suggested_fix\":\"Badilisha rejea iwe “2 Kor. 3:3”.\",\"translation_quote\":\"11 Kor. 3:3\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 617,
+    "content_evidence_truncated": false,
+    "content_sha256": "a190ff87c4a2d740204de12d672597b83388e4574bf5bf6120d062f9634e868e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7268
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הספר, הפסקה על ישועת בני הקהילה\",\"severity\":\"major\",\"source_quote\":\"“Your bread is not more important than their eternal salvation, is it?”\",\"suggested_fix\":\"„הלחם שלך אינו חשוב יותר מישועתם הנצחית, נכון?”\",\"translation_quote\":\"„הלחם שלך חשוב יותר מישועתם הנצחית, נכון?”\"},{\"location\":\"הפסקה הפותחת „מן הציטוטים שהובאו לעיל”\",\"severity\":\"major\",\"source_quote\":\"“He saw his pastoring as a vital means of grace for his flock.”\",\"suggested_fix\":\"„הוא ראה ברעייתו את עדרו אמצעי חיוני של חסד עבורו.”\",\"translation_quote\":\"„הוא ראה ברעייתו אמצעי חיוני של חסד לעדרו.”\"},{\"location\":\"הפסקה הפותחת „בקסטר מציין בעיה”\",\"severity\":\"minor\",\"source_quote\":\"“Sadly lacking even in his age, Baxter mentions the problems caused by a lack of discipline.”\",\"suggested_fix\":\"„בקסטר מציין את הבעיות הנגרמות מהיעדר משמעת — בעיה שהייתה מצערת ונפוצה כבר בימיו.”\",\"translation_quote\":\"„בקסטר מציין בעיה שהייתה מצערת וחסרה גם בימיו: הבעיות הנגרמות מהיעדר משמעת.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1411,
+    "content_evidence_truncated": false,
+    "content_sha256": "10c629e09dc6e6ad46f0537d7a359c7d59d07894abcb5d6649850a41f0dbc65f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7871
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

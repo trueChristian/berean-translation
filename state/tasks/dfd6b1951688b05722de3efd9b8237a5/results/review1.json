@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9818970d-01e4-4aaa-ae0c-e9ab75aca4f1",
+    "response_id": "chatcmpl-EtJUpVMUJV1JR45xFPPsOvnqzryTS",
+    "usage": {
+      "completion_tokens": 214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10948
+    }
+  },
+  "received_at": "2026-12-09T21:51:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första delen, uppräkningens punkt 2",
+        "severity": "major",
+        "source_quote": "A pastor should be apt to teach, to reprove, and to exhort",
+        "suggested_fix": "En herde bör vara skicklig på att undervisa, tillrättavisa och förmana",
+        "translation_quote": "En herde bör vara skicklig på att undervisa, tillrättavisa och förmana"
+      },
+      {
+        "location": "Andra delen, stycket som börjar ”Det är din plikt”",
+        "severity": "major",
+        "source_quote": "neither does it allow you to strive to grasp the world in your heart, or bank account",
+        "suggested_fix": "det tillåter dig inte heller att försöka lägga världen under dig i ditt hjärta eller på ditt bankkonto",
+        "translation_quote": "det tillåter dig inte heller att med hjärtat eller bankkontot försöka lägga världen under dig"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

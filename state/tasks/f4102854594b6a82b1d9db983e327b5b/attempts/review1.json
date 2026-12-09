@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“I am only one agent in what is growing to be a multitude.”\",\"suggested_fix\":\"اس تحریک میں بڑھتے ہوئے بہت سے کارکنوں میں سے میں محض ایک ہوں۔\",\"translation_quote\":\"جو کام بڑھتے بڑھتے ایک بڑی جماعت کی صورت اختیار کر رہا ہے، میں اس کا محض ایک کارندہ ہوں۔\"},{\"location\":\"HTML paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“peace, good-will toward men,”\",\"suggested_fix\":\"«امن اور انسانوں کے لیے خیر خواہی»\",\"translation_quote\":\"«زمین پر امن اور انسانوں کے لیے خیر خواہی»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 790,
+    "content_evidence_truncated": false,
+    "content_sha256": "31bb90d62d6556d6422623a18cdffe7723d725f0ea5a48d3e7066b2c93882962",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 870,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3634,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2531,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4684
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

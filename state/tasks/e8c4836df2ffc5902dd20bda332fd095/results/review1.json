@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20a148b3-e7d8-41e5-a1f6-a48f6d7a468c",
+    "response_id": "chatcmpl-EtJTj0t6j5ONcyhlS0yBHH1dlJaWM",
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2903
+    }
+  },
+  "received_at": "2026-12-09T21:51:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثانية",
+        "severity": "major",
+        "source_quote": "We are supernatural people, born again by a supernatural birth",
+        "suggested_fix": "نحن أناس خارقون للطبيعة، وُلدنا ثانيةً بميلاد خارق للطبيعة",
+        "translation_quote": "نحن أناس نلنا حياة خارقة للطبيعة، ووُلدنا ثانيةً بميلاد خارق للطبيعة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

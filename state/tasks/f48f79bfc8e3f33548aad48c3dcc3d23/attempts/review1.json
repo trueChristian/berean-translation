@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“what pains or expenses would I spare to procure them relief?”\",\"suggested_fix\":\"Replace with “על איזה מאמץ או הוצאה לא הייתי חוסך כדי להקל עליהם?” to preserve the rhetorical meaning that the speaker would spare no effort or expense.\",\"translation_quote\":\"“על איזה מאמץ או הוצאה הייתי חוסך כדי להקל עליהם?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 525,
+    "content_evidence_truncated": false,
+    "content_sha256": "05dcad034e12673aab2fcb9a33103d009fe9c02ba1d76fa6493b1032d3812c8c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 435,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2880,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1777,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3439
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“We are teaching no sectarian doctrine”\",\"suggested_fix\":\"Replace ״תורה כיתתית״ with ״תורה פלגנית״ or ״תורה עדתית״.\",\"translation_quote\":\"״איננו מלמדים שום תורה כיתתית״\"},{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“I am only one agent in what is growing to be a multitude.”\",\"suggested_fix\":\"Replace ״אני רק אחד מן הכלים בתוך קהל שהולך וגדל״ with ״אני רק אחד מן הפועלים בשורה ההולכת ומתרבה״.\",\"translation_quote\":\"״אני רק אחד מן הכלים בתוך קהל שהולך וגדל״\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 773,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac46693fa05c12899d50539009fa65d8b9fa29946e768d51a6aed226bb2b9f88",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4292
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

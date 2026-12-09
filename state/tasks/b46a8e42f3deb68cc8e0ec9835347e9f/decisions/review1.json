@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, 1 Corinthians 11:29–31 quotation",
+      "severity": "major",
+      "source_quote": "“not discerning the Lord’s body”",
+      "suggested_fix": "«uten å skjelne Herrens kropp»",
+      "translation_quote": "«uten å akte på kroppen»"
+    },
+    {
+      "location": "HTML, 4 Mos 16:1–11 quotation, final sentence",
+      "severity": "minor",
+      "source_quote": "“that ye murmur against him?”",
+      "suggested_fix": "«siden dere murmurere mot ham?»",
+      "translation_quote": "«siden dere murmur mot ham?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

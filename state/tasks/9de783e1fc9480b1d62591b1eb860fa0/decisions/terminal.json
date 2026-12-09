@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "El libro, cita sobre la responsabilidad del cabeza de familia",
+      "severity": "minor",
+      "source_quote": "“Moreover, the master of a family needs to preach to his own family”",
+      "suggested_fix": "«Además, el cabeza de familia necesita predicar a su propia familia, como lo hace un maestro de escuela con sus alumnos»",
+      "translation_quote": "«Además, el cabeza de familia necesita enseñar a su propia familia, como lo hace un maestro de escuela con sus alumnos»"
+    },
+    {
+      "location": "El desafío, última oración",
+      "severity": "minor",
+      "source_quote": "“our good pastor and shepherd, Jesus Christ”",
+      "suggested_fix": "«nuestro buen pastor, Jesucristo»",
+      "translation_quote": "«nuestro buen pastor y pastor de ovejas, Jesucristo»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

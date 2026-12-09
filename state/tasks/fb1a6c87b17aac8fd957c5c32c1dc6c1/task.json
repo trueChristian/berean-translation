@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3061
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 860,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 491,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3415,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2312,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4275
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 4, Ephesians 4:11–12 quotation",
+      "severity": "major",
+      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
+      "suggested_fix": "Remove the added phrase so the quotation reads: „Er hat einige als Apostel eingesetzt, andere als Propheten, andere als Evangelisten, andere als Hirten und Lehrer ... für das Werk des Dienstes“ (Epheser 4,11–12).",
+      "translation_quote": "„Er hat einige als Apostel eingesetzt, andere als Propheten, andere als Evangelisten, andere als Hirten und Lehrer ... zur Ausrüstung der Heiligen für das Werk des Dienstes“"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“He would have been more popular when they went back, because of the searching nature of His teaching.”",
+      "suggested_fix": "Preserve the source’s sequence without making the people’s departure a comparison: „Er wäre beliebter gewesen, als sie wieder fortgingen, weil seine Lehre so tiefgründig war.“",
+      "translation_quote": "„wäre er beliebter gewesen, als die Menschen wegen der herausfordernden Art seiner Lehre wieder fortgingen.“"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“Come out, keep out, keep clean out!”",
+      "suggested_fix": "Render the repeated call to separation, not personal cleanliness: „Kommt heraus, bleibt draußen, haltet euch ganz fern!“",
+      "translation_quote": "„Kommt heraus, bleibt draußen, haltet euch ganz rein!“"
+    }
+  ],
   "id": "fb1a6c87b17aac8fd957c5c32c1dc6c1",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "deu",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/162ef4143c152b1ccbedbf5437c0bb1b7836283038e91330f0b022f4425a49fb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086924,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

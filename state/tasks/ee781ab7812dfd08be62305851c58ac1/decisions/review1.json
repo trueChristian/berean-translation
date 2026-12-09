@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning «Όχι, εννοώ να ανακαλύψουμε ξανά…»",
+      "severity": "major",
+      "source_quote": "It takes agape love.",
+      "suggested_fix": "Απαιτεί ανιδιοτελή αγάπη.",
+      "translation_quote": "Απαιτεί αγάπη αγάπης."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

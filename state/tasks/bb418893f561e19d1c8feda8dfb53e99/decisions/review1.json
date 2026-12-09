@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Har du lagt märke till…”",
+      "severity": "major",
+      "source_quote": "“But let all those that put their trust in thee rejoice: let them ever shout for joy, because thou defendest them: let them also that love thy name be joyful in thee” (Psalm 5:11).",
+      "suggested_fix": "Ändra hänvisningen till ”(Psaltaren 5:11)”.",
+      "translation_quote": "”Men alla som flyr till dig ska glädjas, de ska alltid jubla, ty du beskyddar dem. De som älskar ditt namn ska glädjas i dig” (Psaltaren 5:12)."
+    },
+    {
+      "location": "Paragraph beginning “Sång borde vara ett naturligt överflöd…”",
+      "severity": "major",
+      "source_quote": "“And he hath put a new song in my mouth, even praise unto our God: many shall see it, and fear, and shall trust in the LORD” (Psalm 40:3)",
+      "suggested_fix": "Ändra hänvisningen till ”(Psaltaren 40:3)”.",
+      "translation_quote": "”Han lade en ny sång i min mun, en lovsång till vår Gud. Många ska se det och bäva och förtrösta på HERREN” (Psaltaren 40:4)"
+    },
+    {
+      "location": "List item beginning “Om du inte har någon sådan möjlighet…”",
+      "severity": "major",
+      "source_quote": "“you can send to Christian Light Education for their music course”",
+      "suggested_fix": "Ändra början till ”kan du beställa deras musikkurs från Christian Light Education och lära dig sångens grunder.”",
+      "translation_quote": "“kan du beställa deras musikkurs från Christian Light Education och lära dig sångens grunder.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

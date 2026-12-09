@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c049d209ee3c4e638c0d9df0a16deb9e",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 12321
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 412,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12675,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11572,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13087
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Abertura, parágrafo sobre as mães no berçário",
+      "severity": "major",
+      "source_quote": "“Some seemed busy and troubled and some were obviously weary.”",
+      "suggested_fix": "“Algumas pareciam ocupadas e preocupadas, e outras estavam obviamente cansadas.”",
+      "translation_quote": "“Algumas pareciam ocupadas e preocupadas, e outras estavam obviamente cansadas.”"
+    },
+    {
+      "location": "Abertura, parágrafo sobre as mães no berçário",
+      "severity": "major",
+      "source_quote": "“As a good help meet, she carried her husband’s people on her heart”",
+      "suggested_fix": "“Como boa ajudadora, ela levava no coração as pessoas de seu marido”",
+      "translation_quote": "“Como boa companheira, ela levava no coração as pessoas de seu marido”"
+    },
+    {
+      "location": "Seção “Mom Ho-Hum”, parágrafo entre parênteses",
+      "severity": "major",
+      "source_quote": "“She may be sitting at Jesus feet and taking lots of time to meet God but if she is not putting it into shoe leather, it availeth her nothing”",
+      "suggested_fix": "“Ela pode estar sentada aos pés de Jesus e dedicar muito tempo a encontrar-se com Deus, mas, se não puser isso em prática, de nada lhe valerá.”",
+      "translation_quote": "“Ela pode estar sentada aos pés de Jesus e dedicar muito tempo a buscar a Deus, mas, se não puser isso em prática, de nada lhe valerá.”"
+    },
+    {
+      "location": "Seção “Mom Ho-Hum”, parágrafo entre parênteses",
+      "severity": "major",
+      "source_quote": "“They will pay you with love, respect and cheerful obedience.”",
+      "suggested_fix": "“Eles lhe retribuirão com amor, respeito e obediência alegre.”",
+      "translation_quote": "“Eles lhe retribuirão com amor, respeito e obediência alegre.”"
+    }
+  ],
   "id": "9e37bf67a79e19ecc48f3b25b7980291",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "por",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f6599b510c646adc3e3ff8b23613df0ab5b0bbe00cab9755e9f64f42cf4bce15.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.129549,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

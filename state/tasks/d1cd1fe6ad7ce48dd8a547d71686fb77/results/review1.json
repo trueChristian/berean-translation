@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4659ce7d-8040-4f93-9933-98bdf2c9849f",
+    "response_id": "chatcmpl-EtJTlFDoPQS8FTp3tBMubyTmhNsQP",
+    "usage": {
+      "completion_tokens": 461,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 341,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3602,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2499,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4063
+    }
+  },
+  "received_at": "2026-12-09T21:51:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, letter paragraph: sentence about hives",
+        "severity": "minor",
+        "source_quote": "“break out in hives on several places”",
+        "suggested_fix": "Replace “mi vengono persino gli orticaria” with “mi viene persino l’orticaria” (or “mi compaiono persino orticarie”).",
+        "translation_quote": "“mi vengono persino gli orticaria in vari punti”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

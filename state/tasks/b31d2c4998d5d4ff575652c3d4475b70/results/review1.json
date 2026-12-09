@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d7788e9-175a-44e9-a04c-873419fe5096",
+    "response_id": "chatcmpl-EtJUo3EIOLn3V3rMaalJXzTBaTacF",
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3838
+    }
+  },
+  "received_at": "2026-12-09T21:51:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Thine All in All",
+        "suggested_fix": "Dein Ein und Alles",
+        "translation_quote": "Dir alles in allem"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

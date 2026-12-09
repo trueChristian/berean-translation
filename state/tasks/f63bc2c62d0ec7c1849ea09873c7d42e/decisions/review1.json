@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem paragraphs 1–4; repeated refrain in the first line of each paragraph",
+      "severity": "major",
+      "source_quote": "“Have Thine own way, Lord! Have Thine own way!”",
+      "suggested_fix": "Replace each refrain with a Russian rendering that conveys the Lord having His own way/will, for example: “Да будет воля Твоя, Господь! Да будет воля Твоя!”",
+      "translation_quote": "“Веди меня, Господь, Своим путём! Веди меня!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

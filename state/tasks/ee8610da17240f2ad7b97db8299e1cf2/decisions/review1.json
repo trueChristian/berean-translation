@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Стихотворение, строфы 1 и 3, первая строка",
+      "severity": "minor",
+      "source_quote": "“Stay, stay at home, my heart” / “Then stay at home, my heart”",
+      "suggested_fix": "Сохранить повтор повелительного слова, например: «Останься, останься дома, сердце, отдохни» и «Так останься, останься дома, сердце, отдохни».",
+      "translation_quote": "«Останься дома, сердце, отдохни» / «Так останься дома, сердце, отдохни»"
+    },
+    {
+      "location": "Стихотворение, строфа 2, первая строка",
+      "severity": "minor",
+      "source_quote": "“Weary and homesick and distressed”",
+      "suggested_fix": "Яснее передать тоску именно по дому, например: «Усталые, тоскующие по дому и измученные».",
+      "translation_quote": "«Усталые, тоскующие и измученные»"
+    },
+    {
+      "location": "Стихотворение, строфа 3, вторая строка",
+      "severity": "minor",
+      "source_quote": "“The bird is safest in its nest”",
+      "suggested_fix": "Передать превосходную степень: «В гнезде птица в наибольшей безопасности».",
+      "translation_quote": "«В гнезде птица в большей безопасности»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

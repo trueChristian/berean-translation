@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “यदि आप इनमें से किसी भी प्रश्न…”; Genesis 6:5–6 quotation\",\"severity\":\"major\",\"source_quote\":\"“...and it grieved him at his heart.”\",\"suggested_fix\":\"“...और वह अपने मन में अति खेदित हुआ।” (उत्पत्ति 6:5-6)\",\"translation_quote\":\"“...और यहोवा मनुष्य को पृथ्वी पर बनाने से पछताया, और वह मन में अति खेदित हुआ।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 660,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c6bdf817c42f5c1238d00fde691938912bb79eafe74edaf126b43d4cbce5e41",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9460,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8357,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

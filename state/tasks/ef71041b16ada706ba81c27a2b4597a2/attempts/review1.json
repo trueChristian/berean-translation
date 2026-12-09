@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T21:51:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 2, line 1\",\"severity\":\"minor\",\"source_quote\":\"Dost thou struggle to rise above thy trials?\",\"suggested_fix\":\"Strever du med å heve deg over prøvelsene?\",\"translation_quote\":\"Strever du med å komme deg gjennom prøvelsene?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 311,
+    "content_evidence_truncated": false,
+    "content_sha256": "fbe6a907732f4a88547afa0fd052e60d31a9ca049750d77408f23fa89cbdff75",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3819
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

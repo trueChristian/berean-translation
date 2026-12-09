@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "49f6bd1e-1009-49ae-8f9b-c5f0d549c26b",
+    "response_id": "chatcmpl-EtJWnyr6irKSQWbvFmbIxt5p0EDJ5",
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7816,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6713,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8741
+    }
+  },
+  "received_at": "2026-12-09T21:51:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “इस प्रकार की प्रार्थना पर कितना कुछ निर्भर है” (Samuel Brengle quotation)",
+        "severity": "major",
+        "source_quote": "“all great revivals have been preceded and carried out by persevering, prevailing knee-work in the closet.”",
+        "suggested_fix": "“सभी बड़े पुनरुत्थानों से पहले और उनके दौरान एकांत में घुटनों के बल की गई दृढ़, विजयी प्रार्थना होती रही है।”",
+        "translation_quote": "“सभी बड़े पुनरुत्थानों से पहले एकांत में घुटनों के बल की गई दृढ़, विजयी प्रार्थना रही है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

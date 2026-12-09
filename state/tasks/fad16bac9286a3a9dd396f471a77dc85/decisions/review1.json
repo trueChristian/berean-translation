@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf 2, verwijzing naar Matteüs",
+      "severity": "major",
+      "source_quote": "(Matt.15-18,19)",
+      "suggested_fix": "(Matteüs 15:18-19)",
+      "translation_quote": "(Matteüs 15-18,19)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
