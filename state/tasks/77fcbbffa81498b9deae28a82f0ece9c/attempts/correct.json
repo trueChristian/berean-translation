@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:47:56+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"dfc80edf-efff-4f43-a0b6-f0328948b30b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/dfc80edf-efff-4f43-a0b6-f0328948b30b-1.png\\\" alt=\\\"Mchoro wa mwanamke asiyevaa viatu, aliyevaa koti lililochakaa na kofia\\\" loading=\\\"lazy\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Wakati mwingine nimemwona …<br>\\n    Labda kwenye maduka makubwa<br>\\n    Akisukuma mojawapo ya mikokoteni ile<br>\\n    Ambayo daima huelekea upande usiofaa,<br>\\n    Ikienda kwa kupinda,<br>\\n    Imeinama —<br>\\n    Kama maisha yake mwenyewe.<br>\\n    Uso wake umepauka,<br>\\n    Mweupe na mwenye uso uliokonda,<br>\\n    Ana njaa, lakini si ya chakula,<br>\\n    Amebeba mzigo mkubwa mno kuumudu.<br>\\n    Kisha namtazama<br>\\n    Na kujiuliza kwa nini mimi si yeye.</p>\\n\\n    <p>Nimemwona pia barabarani,<br>\\n    Katika hali nyingi tofauti —<br>\\n    Si daima huwa yuleyule<br>\\n    Lakini daima,<br>\\n    Daima amepotea.<br>\\n    Kama mtoto mdogo katika umati<br>\\n    Wa maelfu ya watu<br>\\n    Waliopotea vilevile,<br>\\n    Au walio na shughuli nyingi mno kuonyesha njia<br>\\n    Ili aweze<br>\\n    Kupata njia.<br>\\n    Namjua kwa sababu daima namwangalia.<br>\\n    Lakini yeye ni nani?<br>\\n    Yeye ni msichana<br>\\n    Ambaye angeweza kuwa mimi.</p>\\n\\n    <p>Wakati mwingine huonekana kwamba popote ninapotazama<br>\\n    Ninamwona,<br>\\n    Akiwa na taabu na majeraha; katika taabu ya dhambi,<br>\\n    Maskini sana moyoni,<br>\\n    Akizama katika huzuni ya akili —<br>\\n    Labda kwa sababu ya yale aliyoyafanya<br>\\n    Au labda<br>\\n    Yale ambayo wengine wamemtendea.</p>\\n\\n    <p>Wakati mwingine …<br>\\n    Ninapomtazama<br>\\n    Hugeuza macho yangu kwa kiburi<br>\\n    Ili nisilazimike kuona<br>\\n    Maumivu yake<br>\\n    Na uchafu wake;</p>\\n\\n    <p>Mpaka Mungu<br>\\n    Kwa upanga Wake wenye makali kuwili<br>\\n    Anaufungua moyo wangu<br>\\n    Nami nasimama uchi,<br>\\n    Nikitetemeka.<br>\\n    Nikikumbuka kwamba<br>\\n    Isingekuwa neema ya Mungu,<br>\\n    Ningekuwa katika hali hiyo.</p>\\n  </div>\\n\\n  <p class=\\\"byline\\\"><em>~L.H.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Msichana Ambaye Angeweza Kuwa Mimi\"}",
+    "content_bytes": 2181,
+    "content_evidence_truncated": false,
+    "content_sha256": "2946ebacf0ad5454774dda426b5f774e189e0e69b341d52a9272c7bdc9dda6c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2413,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3296
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

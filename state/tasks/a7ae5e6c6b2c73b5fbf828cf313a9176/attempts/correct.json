@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:48:02+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">প্রভু, আমাকে তোমার শান্তির বাহন করো<br>\\n<em>যেখানে ঘৃণা...সেখানে আমাকে ভালোবাসা দেখাতে দাও<br>\\nযেখানে আঘাত...সেখানে ক্ষমা<br>\\nযেখানে সংশয়...সেখানে বিশ্বাস<br>\\nযেখানে হতাশা...সেখানে আশা<br>\\nযেখানে অন্ধকার...সেখানে আলো<br>\\nযেখানে দুঃখ...সেখানে আনন্দ</em></p>\\n  <p class=\\\"poem\\\">হে প্রভু, আমাকে এমন বর দাও, যেন আমি এতটা না চাই<br>\\n<em>সান্ত্বনা পেতে...যতটা চাই সান্ত্বনা দিতে<br>\\nবোঝা যেতে...যতটা বুঝতে চাই<br>\\nভালোবাসা পেতে...যতটা চাই ভালোবাসতে<br>\\nকারণ দান করার মধ্যেই...আমরা গ্রহণ করি<br>\\nক্ষমা করার মধ্যেই...আমরা ক্ষমা পাই<br>\\nআর মৃত্যুর মধ্যেই...আমরা অনন্ত জীবনের জন্য জন্মগ্রহণ করি</em></p>\\n  <p><em>ফ্রান্সিস অব আসিসি</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"সেন্ট ফ্রান্সিসের প্রার্থনা\"}",
+    "content_bytes": 1696,
+    "content_evidence_truncated": false,
+    "content_sha256": "69323415599bbe1e465bde7e43ae79ead1158cd5ba07c66683f917997fa0ebb9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 186,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1520,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2051
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

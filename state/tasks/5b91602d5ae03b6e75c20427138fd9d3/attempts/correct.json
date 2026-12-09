@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:47:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"db843985-881d-46b7-9730-62a66089c97b\\\">\\n  <p class=\\\"poem\\\">يا رب، مهما كان الثمن، وبأي كلفة<br>ولا تدعني أسمّي ذلك تضحيةً أبدًا<br>ثمة نعمة واحدة، وشيء واحد لا بد أن أملكه<br>أحتاج إلى التواضع، وليس لديّ منه شيء، أعترف بذلك.</p>\\n  <p class=\\\"poem\\\">أخشى أن هذا الكبرياء البائس قد استولى عليّ<br>ويحول بين ربي وبين الاقتراب مني<br>إنه يجعلني أخدم نفسي، ومع ذلك<br>أشيح بوجهي حين يصرخ الآخرون: «النجدة!»</p>\\n  <p class=\\\"poem\\\">هذه الرذيلة الشريرة تنخر الروح من داخلها<br>ولا يمكننا أن نعدّها أقل من خطيئة بلا تقوى<br>كثيرًا ما تُغفل في حياة كثيرين من المسيحيين<br>وهي مصدر كل خصام وأصله.</p>\\n  <p class=\\\"poem\\\">اقتلع الأعشاب الضارة المدمّرة التي زرعها الكبرياء<br>أريد أن تكون لي طبيعة تشبه طبيعتك<br>أفلا تمنحني، يا رب،<br>صلاتي هذه: قلب خادم متواضع؟</p>\\n  <p class=\\\"poem\\\">قلب لا يفكر فيّ ولا فيما يخصني<br>ولا يطلب مديحًا أو كرامة، فهما لك<br>اجعلني إناءً وديعًا في يدك<br>أنتظر أمرك دائمًا.</p>\\n  <p class=\\\"poem\\\">حين يلتقي بي الآخرون، فليَروا<br>الحمل الوديع والمتواضع فيّ.<br>يبذل حياته من جديد<br>ليخلّص الشعب من خطيئته</p>\\n  <p class=\\\"poem\\\">بقدر ما يستولي الكبرياء عليّ الآن<br>اجعلني أمتلك التواضع كاملًا<br>يا رب، مهما كان الثمن، وبأي كلفة<br>ولا تدعني أسمّي ذلك تضحيةً أبدًا.</p>\\n  <p><em>—تامي وولمان ستولتزفوس<br>21 نوفمبر 2000</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"التواضع\"}",
+    "content_bytes": 2143,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b09512afbaaee396c7b4293a63206db8de08228f6aed4963c53f42b6b4ecff7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 353,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1959,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2885
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

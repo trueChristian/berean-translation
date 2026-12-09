@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:47:55+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"268417aa-9fc3-49d2-973e-d92dac80d8a3\\\">\\n  <p><strong><em>Υπήρξε ένας άνθρωπος σταλμένος από τον Θεό<br>που το όνομά του ήταν Ιωάννης.</em></strong></p>\\n  <p class=\\\"poem\\\"><em>Ήταν ένα φως που έκαιγε και έλαμπε.<br>....γεμάτος με το Άγιο Πνεύμα, από την κοιλιά της μητέρας του.<br>....κανείς από όσους γεννήθηκαν από γυναίκα δεν ήταν μεγαλύτερος.<br>....η φωνή εκείνου που κράζει στην έρημο.<br>....στις ερημιές, μέχρι την ημέρα που φανερώθηκε.<br>....ο προφήτης του Υψίστου.</em></p>\\n  <p class=\\\"poem\\\"><em>Προπορεύτηκε μπροστά στον Κύριο,<br>για να στρέψει τις καρδιές των πατέρων.</em></p>\\n  <p class=\\\"poem\\\"><em>Είπε: Ιδού ο Αμνός του Θεού.<br>....Ετοιμάστε ίσιο δρόμο στην έρημο,<br>μια λεωφόρο για τον Θεό μας.<br>....Μετανοείτε.</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1258,
+    "content_evidence_truncated": false,
+    "content_sha256": "6eea8362a0c87beebb391fc9b9f835d4a52a14d46417c8d5c459a3ba7c896c58",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 274,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1514,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2142
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

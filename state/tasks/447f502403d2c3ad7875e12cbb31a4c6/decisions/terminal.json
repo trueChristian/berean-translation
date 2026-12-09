@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第二节开头及斜体诗句前三行",
+      "severity": "major",
+      "source_quote": "O Master, grant that I may not so much seek / To be consoled...as to console / To be understood...as to understand / To be loved...as to love",
+      "suggested_fix": "将开头和这三行改为表达“与其求得……，不如去……”的对照，例如：“哦，主啊，求你赐我恩典，使我与其求得安慰，不如去安慰他人；与其求得理解，不如去理解他人；与其求得爱，不如去爱他人。”",
+      "translation_quote": "哦，主啊，求你赐我恩典，使我不求 / 得到安慰……而去安慰他人 / 得到理解……而去理解他人 / 得到爱……而去爱他人"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[18]: source /article[1]/p[2]/em[1]/br[5] ('start', 'br', ()); translation /article[1]/p[2]/em[1] ('end', 'em')",
+  "stage": "terminal"
+}

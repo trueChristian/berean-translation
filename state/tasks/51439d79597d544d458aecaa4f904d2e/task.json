@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "a40a136a714d4df6926fd408a4566173",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -48,9 +47,30 @@
         },
         "total_tokens": 2538
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 328,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1543,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1540,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1871
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[18]: source /article[1]/p[2]/em[1]/br[5] ('start', 'br', ()); translation /article[1]/p[2]/em[1] ('end', 'em')",
+  "failure_kind": "invalid_result",
   "findings": [
     {
       "location": "Poem, second stanza, opening line",
@@ -60,6 +80,7 @@
       "translation_quote": "يا سيدي، امنحني ألا أسعى كثيرًا"
     }
   ],
+  "finished_at": "2026-12-09T20:47:52+00:00",
   "id": "51439d79597d544d458aecaa4f904d2e",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ara",
@@ -168,7 +189,7 @@
     "total_reserved_usd": 0.085843,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4c1657a82cef2dff4e427e285c9ff4783acb85296ff46714cd17c1f02b03616d",
   "translation_model_actual": "gpt-6-luna"

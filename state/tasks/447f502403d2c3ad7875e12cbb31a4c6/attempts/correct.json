@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:47:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"96a4b941-e99e-4705-89c4-3d1c505f9c27\\\">\\n  <p class=\\\"poem\\\">主啊，使我成为你和平的器皿<br>\\n<em>哪里有仇恨……让我在那里播撒仁爱<br>\\n哪里有伤害……让我在那里宽恕<br>\\n哪里有疑惑……让我在那里坚信<br>\\n哪里有绝望……让我在那里怀抱希望<br>\\n哪里有黑暗……让我在那里带来光明<br>\\n哪里有忧伤……让我在那里带来喜乐</em></p>\\n  <p class=\\\"poem\\\">哦，主啊，求你赐我恩典，使我与其求得安慰，不如去安慰他人<br>\\n<em>与其求得理解……不如去理解他人<br>\\n与其求得爱……不如去爱他人<br>\\n因为施予……我们便有所领受<br>\\n因为宽恕……我们便蒙宽恕<br>\\n因为死亡……我们便得以进入永生</em></p>\\n  <p><em>亚西西的方济各</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"圣方济各祷文\"}",
+    "content_bytes": 931,
+    "content_evidence_truncated": false,
+    "content_sha256": "691c87088016b45b50f0d62aff4d9533eb5e9c6af2e01ec28f91e488b1f70754",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 88,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1634,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2040
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

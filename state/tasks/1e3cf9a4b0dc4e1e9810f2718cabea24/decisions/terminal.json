@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Diktens sista strofs avslutning",
+      "severity": "major",
+      "source_quote": "There but for the grace of God / Am I.",
+      "suggested_fix": "Utan Guds nåd kunde jag ha varit i hennes ställe.",
+      "translation_quote": "Utan Guds nåd / Är jag henne."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[58]: source /article[1]/div[1]/p[5]/br[7] ('start', 'br', ()); translation /article[1]/div[1]/p[5] ('end', 'p')",
+  "stage": "terminal"
+}

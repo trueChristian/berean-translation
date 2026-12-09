@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:47:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e02adb88-4d36-4b8b-bd39-406cc23e16f3\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e02adb88-4d36-4b8b-bd39-406cc23e16f3-1.jpg\\\" alt=\\\"Sonnenstrahlen, die über dunklen Hügeln durch eine Wolkendecke brechen\\\">\\n  </figure>\\n  <p class=\\\"lyrics\\\">Heiliger Geist, vertreib unsere Traurigkeit;<br>\\n  durchdring die Wolken der Nacht der Natur;<br>\\n  komm, große Quelle der Freude und Heiterkeit,<br>\\n  hauche dein Leben ein und verbreite dein Licht.<br>\\n  Aus der Höhe, die kein Maß kennt,<br>\\n  steig herab wie ein gnädiger Schauer,<br>\\n  bring den kostbarsten Schatz herab,<br>\\n  den Menschen sich wünschen oder Gott senden kann.</p>\\n  <p class=\\\"lyrics\\\">Urheber der neuen Schöpfung,<br>\\n  komm mit Segen und mit Macht.<br>\\n  Mach unsere Herzen zu deiner Wohnstatt;<br>\\n  lass deine Gnaden auf unsere Seelen herabregnen.<br>\\n  Höre, o höre unser Flehen,<br>\\n  gesegneter Geist, Gott des Friedens!<br>\\n  ruh auf dieser Gemeinde<br>\\n  mit der Fülle deiner Gnade.</p>\\n  <p><em>Johann Cruger</em><br>\\n  <em>Praxis Pietatis Melica, 1648</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1163,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea167e5c7ffa46bbcaecf623f489476232fca3ea290dc26e6b6f0eba6efa56b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1645,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2429
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

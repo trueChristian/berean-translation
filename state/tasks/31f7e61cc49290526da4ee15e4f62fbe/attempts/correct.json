@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:47:48+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c267120e-7b49-4a5a-8267-9aeda224aa3a\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c267120e-7b49-4a5a-8267-9aeda224aa3a-1.jpg\\\" alt=\\\"Zwei junge Löwen stehen im Gras\\\">\\n  </figure>\\n  <blockquote>\\n    <p>„Sie hatten darüber gestritten, wer von ihnen der Größte sei.“ Markus 9,34</p>\\n  </blockquote>\\n  <p>Es ist eine erschreckende Tatsache, dass Stolz zu den häufigsten Sünden gehört, die der menschlichen Natur anhaften. Wir sind alle geborene Pharisäer.</p>\\n  <p>Wir alle halten von Natur aus weit mehr von uns, als wir sollten. Wir alle bilden uns von Natur aus ein, etwas Besseres zu verdienen, als wir haben.</p>\\n  <p>Stolz ist eine alte Sünde. Sie begann im Garten Eden, als Adam und Eva meinten, nicht alles zu haben, was ihnen nach ihren Verdiensten zustand.</p>\\n  <p>Stolz ist eine heimtückische Sünde. Er herrscht in so manchem Herzen, ohne erkannt zu werden, und kann sogar das Gewand der Demut tragen.</p>\\n  <p>Stolz ist eine Sünde, die die Seele zutiefst zugrunde richtet. Er verhindert Umkehr, hält Menschen von Christus fern, hemmt die brüderliche Liebe und erstickt geistliche Sehnsüchte schon im Keim.</p>\\n  <p>Lasst uns dagegen wachen und auf der Hut sein.</p>\\n  <p>Von allen Gewändern ist keines so anmutig, keines lässt sich so gut tragen und keines ist so selten wie wahre Demut.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Stolz\"}",
+    "content_bytes": 1435,
+    "content_evidence_truncated": false,
+    "content_sha256": "07a4fd20d9fa94ca5dded324f4d12856374e3ea8cf434982babc504270267d8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1781,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
