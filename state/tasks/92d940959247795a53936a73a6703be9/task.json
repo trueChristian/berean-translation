@@ -1,0 +1,149 @@
+{
+  "article_id": "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747",
+  "automatic_previous_task": "5aebd353538911ccc1c8bd7bbae10eec",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-bdc01abfee7a321bbca5a54e447feb4d4d4efabff4aa9bda4c0011dd297b4d26",
+  "created_at": "2026-12-09T16:56:45+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Párrafo sobre el yugo y los tiempos difíciles",
+      "severity": "major",
+      "source_quote": "“a double yoke that will allow Him to walk beside us, thus, helping us learn to pull through the tough times, just like He did.”",
+      "suggested_fix": "Reemplazar «un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a superar los tiempos difíciles, tal como lo hizo él» por «un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a tirar de él en los tiempos difíciles, tal como él lo hizo»; mantener explícita la imagen de tirar del yugo.",
+      "translation_quote": "«un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a superar los tiempos difíciles, tal como lo hizo él»"
+    },
+    {
+      "location": "Párrafo sobre el reposo y la paz",
+      "severity": "major",
+      "source_quote": "“While we all desire to be prudent in this world, there is a point that we must lay it aside as our God did.”",
+      "suggested_fix": "Cambiar «debemos dejarlo de lado, como lo hizo nuestro Dios» por «debemos dejar de lado nuestra prudencia, tal como Dios dejó de lado sus obras»; el antecedente es la prudencia, y la comparación alude al reposo de Dios mencionado en Hebreos 4:10.",
+      "translation_quote": "«Aunque todos deseamos ser prudentes en este mundo, llega un momento en que debemos dejarlo de lado, como lo hizo nuestro Dios»"
+    },
+    {
+      "location": "Párrafo sobre el trabajo y el descanso",
+      "severity": "major",
+      "source_quote": "“the best offerings of the day. The fragrance of the lilac bush, the beauty of the magnificent sunset, and the song of the rose-breasted grosbeak must all be observed.”",
+      "suggested_fix": "Sustituir «Hay que contemplar el aroma del lilo» por «Hay que percibir el aroma del arbusto de lilas»; el original nombra el arbusto y su fragancia, no una sola flor ni solo su contemplación.",
+      "translation_quote": "«Debemos relajarnos y tomarnos el tiempo para respirar profundamente las mejores ofrendas del día. Hay que contemplar el aroma del lilo, la belleza de la magnífica puesta de sol y el canto del picogrueso pechirrosado»"
+    },
+    {
+      "location": "Párrafo sobre el yugo fácil y la presión",
+      "severity": "major",
+      "source_quote": "“The promised easy yoke is not to be redeemed by the minimal amount of pressure we experience, but in our learned response to manage that pressure.”",
+      "suggested_fix": "Cambiar «no se obtiene mediante la mínima presión que experimentamos» por «no consiste en experimentar la menor presión posible»; aquí «redeemed» expresa que el yugo no se consigue por tener una carga mínima, sino por aprender a responder a la presión.",
+      "translation_quote": "«El yugo fácil prometido no se obtiene mediante la mínima presión que experimentamos, sino mediante la respuesta que aprendemos a dar para manejar esa presión»"
+    }
+  ],
+  "id": "92d940959247795a53936a73a6703be9",
+  "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+  "language": "spa",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/1f18496bc6a1d9ae8fd7509c2e30952e8dd2868601b3b12c9a3995bbf5e34fd7.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.22097,
+      "review2": 0.373803
+    },
+    "total_reserved_usd": 0.594773,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "d85ea06137c4a4881e4b6b0d0a29e73a663ab6747963be86b3bc092fc7912c2c",
+  "translation_model_actual": "gpt-6-luna"
+}

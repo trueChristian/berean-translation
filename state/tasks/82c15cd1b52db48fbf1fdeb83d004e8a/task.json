@@ -1,0 +1,142 @@
+{
+  "article_id": "6cd0b78a-6530-4327-a0eb-941231185cf0",
+  "automatic_previous_task": "ec50ee7bfbe6bf712a3dce2df23a5f40",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-bdc01abfee7a321bbca5a54e447feb4d4d4efabff4aa9bda4c0011dd297b4d26",
+  "created_at": "2026-12-09T16:56:49+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ১১: বেত্রদণ্ড প্রসঙ্গে",
+      "severity": "major",
+      "source_quote": "“the use of the rod is a wonderful act of love to our children”",
+      "suggested_fix": "“বেত্রদণ্ডের ব্যবহার আমাদের সন্তানদের প্রতি ভালোবাসার এক চমৎকার কাজ”",
+      "translation_quote": "“বেত্রদণ্ডের প্রয়োগ আমাদের সন্তানদের প্রতি ভালোবাসার এক চমৎকার কাজ”"
+    },
+    {
+      "location": "অনুচ্ছেদ ১২: ‘godly spanking’ বর্ণনা",
+      "severity": "major",
+      "source_quote": "“how to give a ‘godly spanking.’ He calls it a ‘sacred exercise.’”",
+      "suggested_fix": "“‘ঈশ্বরভীরুভাবে চড় মারা’ কীভাবে দিতে হয়… তিনি একে ‘পবিত্র অনুশীলন’ বলেন।”",
+      "translation_quote": "“‘ঈশ্বরভীরু চড় মারা’ কীভাবে দিতে হয়… তিনি একে ‘পবিত্র অনুশীলন’ বলেন।”"
+    },
+    {
+      "location": "অনুচ্ছেদ ১২: শাস্তিদানের সংজ্ঞা",
+      "severity": "major",
+      "source_quote": "“Chastisement is not judgment meted out for wrongdoing. It is correction for wrongdoing with future conduct in mind.”",
+      "suggested_fix": "“শাস্তিদান হলো না অন্যায়ের জন্য দেওয়া বিচার; এটি ভবিষ্যৎ আচরণের কথা মাথায় রেখে অন্যায়ের সংশোধন।”",
+      "translation_quote": "“শাস্তিদান হলো না অন্যায়ের জন্য দেওয়া বিচার; এটি ভবিষ্যৎ আচরণের কথা মাথায় রেখে অন্যায়ের সংশোধন।”"
+    }
+  ],
+  "id": "82c15cd1b52db48fbf1fdeb83d004e8a",
+  "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
+  "language": "ben",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/b1fdb0917c60e5fef2cb4a8e7d253b62271f562b83455f0736307ac68bbfddca.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.242452,
+      "review2": 0.372645
+    },
+    "total_reserved_usd": 0.615097,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "57e088c2a83fc1fcdbf82c64a05d9bbe7da2afb70a98d04ffa78d87752e88672",
+  "translation_model_actual": "gpt-6-luna"
+}

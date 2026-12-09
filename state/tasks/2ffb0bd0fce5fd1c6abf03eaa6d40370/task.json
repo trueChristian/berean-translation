@@ -1,0 +1,184 @@
+{
+  "article_id": "d1b8263b-6a77-442d-befe-8894c367cf4b",
+  "automatic_previous_task": "cd85ec22c3e14156d092bc791df658e4",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-bdc01abfee7a321bbca5a54e447feb4d4d4efabff4aa9bda4c0011dd297b4d26",
+  "created_at": "2026-12-09T16:56:49+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "The Promise, paragraph 2",
+      "severity": "major",
+      "source_quote": "“Following his lead, his entire family responded with him.”",
+      "suggested_fix": "”اُس کی پیروی کرتے ہوئے اُس کے پورے خاندان نے بھی اُس کے ساتھ خدا کی بلاہٹ کا جواب دیا۔“",
+      "translation_quote": "”اُس کی پیروی کرتے ہوئے اُس کے پورے خاندان نے بھی اُس کے ساتھ جواب دیا۔“"
+    },
+    {
+      "location": "Beyond Justification, paragraph 1",
+      "severity": "major",
+      "source_quote": "“Paul told the church at Colasse”",
+      "suggested_fix": "”پولس نے کلسی کی کلیسیا سے کہا“",
+      "translation_quote": "”پولس نے کولسی کی کلیسیا سے کہا“"
+    },
+    {
+      "location": "Beyond Justification, paragraph 4",
+      "severity": "major",
+      "source_quote": "“we become earnest to make our election sure”",
+      "suggested_fix": "”ہم اپنے انتخاب کو یقینی بنانے کے لیے سرگرم ہو جاتے ہیں“",
+      "translation_quote": "”ہم اپنی بلاہٹ کو ثابت کرنے کے لیے سرگرم ہو جاتے ہیں“"
+    },
+    {
+      "location": "Beyond Justification, paragraph 5",
+      "severity": "major",
+      "source_quote": "“some put a little, some put a little more, and some put way too much confidence in the flesh.”",
+      "suggested_fix": "”کچھ جسمانی فطرت پر تھوڑا بھروسا کرتے ہیں، کچھ کچھ زیادہ، اور کچھ بہت ہی زیادہ۔“",
+      "translation_quote": "”کچھ جسمانی فطرت پر تھوڑا، کچھ اس سے کچھ زیادہ، اور کچھ بہت ہی زیادہ بھروسا کرتے ہیں۔“"
+    },
+    {
+      "location": "Abraham’s Ishmael, paragraph 1",
+      "severity": "major",
+      "source_quote": "“Abraham was tempted to lose heart.”",
+      "suggested_fix": "”ابراہیم کا حوصلہ پست ہونے کی آزمائش میں پڑا۔“",
+      "translation_quote": "”ابراہیم کا دل ٹوٹنے لگا۔“"
+    },
+    {
+      "location": "Abraham’s Ishmael, paragraph 3",
+      "severity": "major",
+      "source_quote": "“After Hagar conceived she immediately felt superior to Sarah and started to despise her.”",
+      "suggested_fix": "”ہاجرہ کے حاملہ ہونے کے بعد اُس نے فوراً اپنے آپ کو سارہ سے برتر سمجھا اور اُسے حقیر جاننے لگی۔“",
+      "translation_quote": "”ہاجرہ کے حاملہ ہوتے ہی وہ سارہ سے اپنے آپ کو برتر سمجھنے لگی اور اُس سے نفرت کرنے لگی۔“"
+    },
+    {
+      "location": "Abraham’s Ishmael, paragraph 3",
+      "severity": "major",
+      "source_quote": "“Ishmael grew in jealousy and persisted to persecute Isaac incessantly.”",
+      "suggested_fix": "”اسماعیل حسد کرتا رہا اور اسحاق کو مسلسل ستاتا رہا۔“",
+      "translation_quote": "”اسماعیل حسد میں بڑھا اور مسلسل اسحاق کو ستاتا رہا۔“"
+    },
+    {
+      "location": "What Is Your Ishmael?, paragraph 1",
+      "severity": "major",
+      "source_quote": "“such prophets as Wesley, Whitefield, Edwards, Spurgeon, Tozer, and Redpath”",
+      "suggested_fix": "”ویسلے، وائٹفیلڈ، ایڈورڈز، سپرجن، ٹوزر اور ریڈپاتھ جیسے واعظوں“",
+      "translation_quote": "”ویسلے، وائٹفیلڈ، ایڈورڈز، سپرجن، ٹوزر اور ریڈپاتھ جیسے نبیوں“"
+    },
+    {
+      "location": "Cast Out The Bondwoman And Her Son, paragraph 1",
+      "severity": "major",
+      "source_quote": "“Cast out the bondwoman of doubt, the bondslave of guilty fears, the Ishmael of manipulation and self-assertiveness.”",
+      "suggested_fix": "”شک کی لونڈی، مجرمانہ خوف کے غلام، اور چال بازی و خود پر اصرار کے اسماعیل کو نکال باہر کرو۔“",
+      "translation_quote": "”شک کی لونڈی، مجرمانہ خوف کی غلام لونڈی، چال بازی اور خود پر اصرار کے اسماعیل کو نکال باہر کرو۔“"
+    }
+  ],
+  "id": "2ffb0bd0fce5fd1c6abf03eaa6d40370",
+  "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
+  "language": "urd",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/2f75fcd66b3380b23e4f870b04513f957c3658e1fd2c5cdbbaefaa965144c1a0.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.248543,
+      "review2": 0.379559
+    },
+    "total_reserved_usd": 0.628102,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "cef13a9c8cede16464ad7ba6031659bbe03e8584f0e7937dd5ff90ed9a1d0d28",
+  "translation_model_actual": "gpt-6-luna"
+}
