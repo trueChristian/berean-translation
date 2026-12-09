@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:59:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Partition de « Salut à l’Oint du Seigneur » en huit couplets\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"PSAUME 72\",\"title\":\"Salut à l’Oint du Seigneur\"}",
+    "content_bytes": 347,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4762f9aedb7ec9c90e380525acd22ad563bfeb66078a9163b4084841d07efd8",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 139,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 393,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1567
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

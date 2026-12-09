@@ -33,6 +33,12 @@
       "event": "automatic_requested",
       "previous_task": "6e95b57347b4fa93743bc11f12c29939",
       "task": "8285ead5d910931ac658104d6a2496d3"
+    },
+    {
+      "at": "2026-12-09T00:59:11+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "8285ead5d910931ac658104d6a2496d3"
     }
   ],
   "language": "kor",

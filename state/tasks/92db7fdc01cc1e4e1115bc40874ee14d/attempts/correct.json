@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:59:11+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"النوتة الموسيقية لترنيمة «حيّوا ممسوح الرب» ذات المقاطع الثمانية\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"المزمور 72\",\"title\":\"حيّوا ممسوح الرب\"}",
+    "content_bytes": 411,
+    "content_evidence_truncated": false,
+    "content_sha256": "af7f9523f365aac4e24dd966a595f2197e0f56e72c49a7dd113d2ebc0efa5eaa",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 147,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 404,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1586
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

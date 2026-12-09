@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "b4c948d6-0fc4-4921-989f-d3d84166d029",
+    "response_id": "chatcmpl-Et0HsPsDhFm0VfWvKWHVoQbq1QWkX",
+    "usage": {
+      "completion_tokens": 145,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 397,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1577
+    }
+  },
+  "received_at": "2026-12-09T00:59:11+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Bladmuziek voor Heil aan de Gezalfde van de Heer met acht coupletten\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "PSALM 72",
+    "title": "Heil aan de Gezalfde van de Heer"
+  }
+}

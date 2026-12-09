@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "1aaeb379-32b6-4711-8beb-2499c4bdefab",
+    "response_id": "chatcmpl-Et0HxITbHFHX3H7XHOcVC91l25Wgd",
+    "usage": {
+      "completion_tokens": 140,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 394,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1569
+    }
+  },
+  "received_at": "2026-12-09T00:59:11+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Partitur musik untuk Salam bagi Yang Diurapi Tuhan dengan delapan bait\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "MAZMUR 72",
+    "title": "Salam bagi Yang Diurapi Tuhan"
+  }
+}

@@ -33,6 +33,12 @@
       "event": "automatic_requested",
       "previous_task": "e92314f6fa3fd81eaa021bb93f8aefe6",
       "task": "cc3176174e44b74091e91123c9a1f81b"
+    },
+    {
+      "at": "2026-12-09T00:59:11+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "cc3176174e44b74091e91123c9a1f81b"
     }
   ],
   "language": "ind",
