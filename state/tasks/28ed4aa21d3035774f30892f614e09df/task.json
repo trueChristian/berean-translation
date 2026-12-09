@@ -1,0 +1,177 @@
+{
+  "article_id": "df617a56-01b8-4099-bbcd-137a08cbfb95",
+  "automatic_previous_task": "d1ba1ce704a25e580f5830e8fa347a69",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
+  "created_at": "2026-12-09T00:41:31+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Absatz beginnend „Das bringt uns wieder zu David zurück“",
+      "severity": "major",
+      "source_quote": "“Stephen was pure man, but a New Testament regenerated man, with the power of the Holy Spirit dwelling within.”",
+      "suggested_fix": "„Stephanus war ganz Mensch, aber ein durch die Wiedergeburt des Neuen Testaments erneuerter Mensch, in dem die Kraft des Heiligen Geistes wohnte.“",
+      "translation_quote": "„Stephanus war ganz Mensch, aber ein durch die Wiedergeburt des Neuen Testaments erneuerter Mensch, in dem die Kraft des Heiligen Geistes wohnte.“"
+    },
+    {
+      "location": "Absatz beginnend „Saul wacht auf“",
+      "severity": "major",
+      "source_quote": "“holding up the telltale piece of garment as proof of his love to the unlovable”",
+      "suggested_fix": "„David ruft ihm bald zu und hält das verräterische Gewandstück als Beweis seiner Liebe zu dem Unliebenswerten hoch.“",
+      "translation_quote": "„David ruft ihm bald zu und hält das verräterische Gewandstück als Beweis seiner Liebe zu dem Unliebenswerten hoch.“"
+    },
+    {
+      "location": "Absatz beginnend „Viele gute Bücher“",
+      "severity": "major",
+      "source_quote": "“Let them see you swallow the lump in your throat when you hear of another Catholic priest caught in fornication—they know that dad hurts inside.”",
+      "suggested_fix": "„Lasst sie sehen, wie ihr den Kloß im Hals hinunterschluckt, wenn ihr hört, dass ein weiterer katholischer Priester bei Unzucht ertappt wurde – sie wissen, dass Papa innerlich leidet.“",
+      "translation_quote": "„Lasst sie sehen, wie euch der Kloß im Hals sitzt, wenn ihr von einem weiteren katholischen Priester hört, der bei Unzucht ertappt wurde – sie wissen, dass Papa innerlich leidet.“"
+    },
+    {
+      "location": "Absatz beginnend „Der Mensch, der im Fleisch wandelt“",
+      "severity": "major",
+      "source_quote": "“the faults of the great apostasy in which we are surrounded”",
+      "suggested_fix": "„die Fehler des großen Abfalls, von dem wir umgeben sind“",
+      "translation_quote": "„die Fehler des großen Abfalls, von dem wir umgeben sind“"
+    },
+    {
+      "location": "Absatz beginnend „Man hat gesagt, dass ein Kind“",
+      "severity": "major",
+      "source_quote": "“And as said one prophet, if we sow to the wind, we shall reap the whirlwind. Thankfully the same is true in the positive, sow to the Spirit and you—and your children—shall reap of the same!”",
+      "suggested_fix": "„Und wie ein Prophet sagte: Wenn wir auf den Wind säen, werden wir den Sturm ernten. Zum Glück gilt dasselbe im Guten: Säe auf den Geist, und du – und deine Kinder – werdet ebenso ernten!“",
+      "translation_quote": "„Und wie ein Prophet sagte: Wenn wir auf den Wind säen, werden wir den Sturm ernten. Zum Glück gilt dasselbe im Guten: Säe auf den Geist, und du – und deine Kinder – wirst ebenso ernten!“"
+    },
+    {
+      "location": "Absatz beginnend „Wir ließen David zurück“",
+      "severity": "major",
+      "source_quote": "“Suppose now that David had tried to kill Saul in the cave. And suppose he somehow messed up, only wounding him, escaping finally out the entrance.”",
+      "suggested_fix": "„Nehmen wir nun an, David hätte in der Höhle versucht, Saul zu töten. Und nehmen wir an, er hätte es irgendwie vermasselt, Saul nur verwundet und wäre schließlich durch den Eingang geflohen.“",
+      "translation_quote": "„Nehmen wir nun an, dass er es irgendwie vermasselt und ihn nur verwundet hätte, bevor er schließlich zum Höhleneingang hinausgeflohen wäre.“"
+    },
+    {
+      "location": "Absatz beginnend „Mit dem Kommen des Heiligen Geistes“",
+      "severity": "minor",
+      "source_quote": "“compassion overpasses them all”",
+      "suggested_fix": "„Mitgefühl übertrifft sie alle.“",
+      "translation_quote": "„das Mitgefühl übertrifft sie alle.“"
+    },
+    {
+      "location": "Absatz beginnend „Zum Frühstück solltet ihr“",
+      "severity": "minor",
+      "source_quote": "“‘Boiled Baptist.’ At dinnertime … ‘Mashed Methodist’ and ‘Sliced Seventh–Day Adventist.’ Supper … ‘Chopped Church of Christ.’”",
+      "suggested_fix": "Die humorvoll-verfremdeten Speisenbezeichnungen näher am Wortlaut halten, etwa: „gekochte Baptisten“, „zerstampfte Methodisten“, „in Scheiben geschnittene Siebenten-Tags-Adventisten“ und „gehackte Mitglieder der Kirche Christi“ – wobei „Abendessen“ für „supper“ verwendet wird.",
+      "translation_quote": "„gekochten Baptisten“; „zerstampfte Methodisten“; „in Scheiben geschnittene Siebenten-Tags-Adventisten“; „gehackte Mitglieder der Kirche Christi“; „Zum Abendessen“"
+    }
+  ],
+  "id": "28ed4aa21d3035774f30892f614e09df",
+  "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
+  "language": "deu",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/733c3c5e9fd6961c5eaee10d013d0bcec9b84317bc5dc0cae369d48a6a00d058.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.23155,
+      "review2": 0.376922
+    },
+    "total_reserved_usd": 0.608472,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
+  "translation_model_actual": "gpt-6-luna"
+}

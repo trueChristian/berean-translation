@@ -1,0 +1,205 @@
+{
+  "article_id": "7e2345a3-49ad-487a-80eb-0d10969c75a3",
+  "automatic_previous_task": "aeafa5ffd4f81fa0f025872b34326554",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
+  "created_at": "2026-12-09T00:41:34+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "ההקדמה המערכתית, פסקה 2",
+      "severity": "major",
+      "source_quote": "the worldliness he was seeing in the Church",
+      "suggested_fix": "החליפו את ״בשל העולם הזה שראה ג׳דסון בכנסייה״ ב״בשל הרוח הארצית שראה ג׳דסון בכנסייה״.",
+      "translation_quote": "בשל העולם הזה שראה ג׳דסון בכנסייה"
+    },
+    {
+      "location": "ההקדמה המערכתית, פסקה 3",
+      "severity": "major",
+      "source_quote": "reader be warned",
+      "suggested_fix": "החליפו את ״קוראים יקרים, ראו הוזהרתם״ ב״קוראים, ראו הוזהרתם״.",
+      "translation_quote": "קוראים יקרים, ראו הוזהרתם"
+    },
+    {
+      "location": "״בשדה המיסיון״, הפסקה המתחילה ״במשך כמה לילות״",
+      "severity": "major",
+      "source_quote": "Can I refrain from enforcing the prohibition of the apostle? Not without betraying the trust which I have received.",
+      "suggested_fix": "החליפו את ״האם אוכל להימנע מלאכוף את איסורו של השליח? לא, בלי לבגוד בשליחות שהופקדה בידי״ ב״האם אוכל להימנע מלאכוף את איסורו של השליח? לא, בלי לבגוד באמון שניתן בי״.",
+      "translation_quote": "האם אוכל להימנע מלאכוף את איסורו של השליח? לא, בלי לבגוד בשליחות שהופקדה בידי."
+    },
+    {
+      "location": "הפסקה המתחילה ״כשהגעתי למולמיין״",
+      "severity": "major",
+      "source_quote": "To her I related my adventures—to her commiseration, I commended my grief.",
+      "suggested_fix": "החליפו את ״סיפרתי לה על הרפתקאותיי — ופרקתי את צערי באוזניה, מתוך ציפייה להזדהותה״ ב״סיפרתי לה על קורותיי והפקדתי את צערי בידיה, כדי שתשתתף בכאבי״.",
+      "translation_quote": "סיפרתי לה על הרפתקאותיי — ופרקתי את צערי באוזניה, מתוך ציפייה להזדהותה."
+    },
+    {
+      "location": "הפסקה המתחילה ״הו, אימהות נוצריות״",
+      "severity": "major",
+      "source_quote": "she gave decisive proof that she loved Christ more than father or mother",
+      "suggested_fix": "החליפו את ״שהיא אוהבת את המשיח יותר מאביה או מאמה״ ב״שהיא אוהבת את המשיח יותר מאביה או מאמה שלה״, או ״יותר מאהבתה לאביה ולאמה״.",
+      "translation_quote": "היא הוכיחה באופן חד־משמעי שהיא אוהבת את המשיח יותר מאביה או מאמה."
+    },
+    {
+      "location": "הפסקה המתחילה ״וכשהן יגיעו״",
+      "severity": "major",
+      "source_quote": "Then they will cast a bitter, reproachful, triumphant glance at their old teachers",
+      "suggested_fix": "החליפו את ״מבט מר ונוזף, אך גם מלא ניצחון״ ב״מבט מר, מלא תוכחה וניצחון״.",
+      "translation_quote": "מבט מר ונוזף, אך גם מלא ניצחון"
+    },
+    {
+      "location": "הפסקה המתחילה ״וכך אתן״",
+      "severity": "major",
+      "source_quote": "while sitting quietly by your firesides",
+      "suggested_fix": "החליפו את ״יושבות בשלווה ליד האח״ ב״יושבות בשלווה ליד אחיכן״ או ״ליד האח הבוערת בביתכן״.",
+      "translation_quote": "יושבות בשלווה ליד האח"
+    },
+    {
+      "location": "״3. גאווה״",
+      "severity": "major",
+      "source_quote": "wishing, above all things, that you would yield your hearts entirely to him",
+      "suggested_fix": "החליפו את ״המבקש מעל לכול שתמסורנה לו את לבכן בשלמותו״ ב״החפץ מעל לכול שתמסורנה לו את לבכן בשלמות״.",
+      "translation_quote": "המבקש מעל לכול שתמסורנה לו את לבכן בשלמותו"
+    },
+    {
+      "location": "״החלטה״, הפסקה הראשונה",
+      "severity": "major",
+      "source_quote": "enlighten the dark minded",
+      "suggested_fix": "החליפו את ״יאירו את דעתם של החשוכים״ ב״יאירו את דעתם של חסרי ההשכלה״.",
+      "translation_quote": "יאירו את דעתם של החשוכים"
+    },
+    {
+      "location": "״החלטה״, הפסקה הראשונה",
+      "severity": "major",
+      "source_quote": "How many children have been bred up in the blackest ignorance, hardened in all manner of iniquity!",
+      "suggested_fix": "החליפו את ״כמה ילדים גדלו בבורות השחורה ביותר והתקשו בכל מיני עוולות״ ב״כמה ילדים גודלו בבורות חשוכה ביותר והתקשחו בכל מיני רשעות״.",
+      "translation_quote": "כמה ילדים גדלו בבורות השחורה ביותר והתקשו בכל מיני עוולות!"
+    },
+    {
+      "location": "״שני עקרונות״",
+      "severity": "major",
+      "source_quote": "the law of general benevolence",
+      "suggested_fix": "החליפו את ״חוק החסד הכללי״ ב״עקרון טוב הלב הכללי״ או ״עקרון נדיבות הלב הכללית״.",
+      "translation_quote": "חוק החסד הכללי"
+    },
+    {
+      "location": "״יום הדין״",
+      "severity": "major",
+      "source_quote": "to receive the things done in the body",
+      "suggested_fix": "החליפו את ״ולקבל את גמול המעשים שנעשו בגוף״ ב״ולקבל את אשר עשינו בגוף״.",
+      "translation_quote": "ולקבל את גמול המעשים שנעשו בגוף"
+    }
+  ],
+  "id": "f041c6df4e3ded522310028178a83fd7",
+  "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
+  "language": "heb",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.250665,
+      "review2": 0.746885
+    },
+    "total_reserved_usd": 0.99755,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
+  "translation_model_actual": "gpt-6-luna"
+}

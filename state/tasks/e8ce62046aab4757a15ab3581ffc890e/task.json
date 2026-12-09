@@ -1,0 +1,156 @@
+{
+  "article_id": "7e2345a3-49ad-487a-80eb-0d10969c75a3",
+  "automatic_previous_task": "af25cb6d142bd65ecae11d69f528a7fd",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
+  "created_at": "2026-12-09T00:41:33+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "মূল চিঠি, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“allied by national consanguinity”",
+      "suggested_fix": "জাতীয় আত্মীয়তার বন্ধনে আবদ্ধ",
+      "translation_quote": "“জাতীয় আত্মীয়তায় ... আপনাদের সঙ্গে সম্পর্কিত আমি”"
+    },
+    {
+      "location": "মূল চিঠি, ‘মিশনক্ষেত্রে’ অংশ, কারেনদের অলংকারের বিবরণ",
+      "severity": "major",
+      "source_quote": "“long instruments of some metal, perforating the lower part of the ear, by an immense aperture, and reaching nearly to the shoulders”",
+      "suggested_fix": "কানের নিচের অংশে বিশাল ছিদ্র করে পরানো ধাতুর লম্বা অলংকার, যা প্রায় কাঁধ পর্যন্ত পৌঁছত",
+      "translation_quote": "“বিশাল ছিদ্র করে কানের নিচের অংশে পরানো ধাতুর লম্বা অলংকার—যা প্রায় কাঁধ পর্যন্ত পৌঁছত”"
+    },
+    {
+      "location": "মূল চিঠি, ‘সিদ্ধান্ত’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“enlighten the dark minded”",
+      "suggested_fix": "অন্ধকারাচ্ছন্ন মনকে আলোকিত করা",
+      "translation_quote": "“অন্ধকারে থাকা মনকে আলোকিত করা”"
+    },
+    {
+      "location": "মূল চিঠি, ‘মিথ্যা বিনয়’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“the disapprobation, the envy, the hatred, of one’s dearest friends”",
+      "suggested_fix": "নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া",
+      "translation_quote": "“নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া”"
+    },
+    {
+      "location": "মূল চিঠি, ‘শেষ দিন’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“what course will you wish you had taken?”",
+      "suggested_fix": "তখন আপনারা কোন পথ বেছে নেওয়া উচিত ছিল বলে কামনা করবেন?",
+      "translation_quote": "“তখন আপনারা কোন পথ বেছে নিয়েছিলেন বলে কামনা করবেন?”"
+    }
+  ],
+  "id": "e8ce62046aab4757a15ab3581ffc890e",
+  "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
+  "language": "ben",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.277537,
+      "review2": 0.746853
+    },
+    "total_reserved_usd": 1.02439,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
+  "translation_model_actual": "gpt-6-luna"
+}

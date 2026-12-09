@@ -1,0 +1,156 @@
+{
+  "article_id": "2f6f678f-cac1-4164-a6ea-7f8616f2bf38",
+  "automatic_previous_task": "bae766b93c343600222095a4d2076c8d",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
+  "created_at": "2026-12-09T00:41:31+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Πρώτη παράγραφος",
+      "severity": "major",
+      "source_quote": "“the sins his conscience thinks”",
+      "suggested_fix": "Αντικαταστήστε το σχετικό σημείο με «και από τις αμαρτίες που βαραίνουν τη συνείδησή του» ή άλλη απόδοση που μεταφέρει ότι η συνείδηση θεωρεί αυτές τις αμαρτίες.",
+      "translation_quote": "«από τις αμαρτίες που λογαριάζει η συνείδησή του»"
+    },
+    {
+      "location": "Ενότητα «Εξιλέωση», παράγραφος που αρχίζει «Η απελευθέρωση γίνεται καλύτερα κατανοητή»",
+      "severity": "major",
+      "source_quote": "“through merits and partitions of Jesus”",
+      "suggested_fix": "Αποδώστε το «partitions» ως μεσιτείες/παρακλήσεις μόνο αν αυτό τεκμηριώνεται από το συμφραζόμενο· εδώ η απόδοση «παρακλήσεων» προσθέτει νόημα που δεν υπάρχει με σαφήνεια. Προτιμήστε ουδέτερη απόδοση όπως «μέσω των αξιών και των μεσιτειών του Ιησού» μόνο εφόσον αυτή είναι η intended sense, αλλιώς διατηρήστε την αμφισημία του πρωτοτύπου.",
+      "translation_quote": "«μέσω των αξιών και των παρακλήσεων του Ιησού»"
+    },
+    {
+      "location": "Ενότητα «Νίκη», παράγραφος με αναφορά στην Εβρ",
+      "severity": "major",
+      "source_quote": "“Paul said in Heb 14 that Jesus through His death was given the power to take away the sin of man that the devil possessed.”",
+      "suggested_fix": "Διατηρήστε την αναφορά όπως είναι τυπωμένη, αλλά αποδώστε το νόημα ως «ο Ιησούς, μέσω του θανάτου Του, απέκτησε τη δύναμη να αφαιρέσει την αμαρτία του ανθρώπου, την οποία κατείχε ο διάβολος», ώστε να μην υπονοείται ότι η δύναμη δόθηκε στον Ιησού από τρίτον.",
+      "translation_quote": "«μέσω του θανάτου Του δόθηκε στον Ιησού η δύναμη να αφαιρέσει την αμαρτία του ανθρώπου»"
+    },
+    {
+      "location": "Ενότητα «Λυτρωμένοι», παράγραφος που αρχίζει «Μέσω της αμαρτίας»",
+      "severity": "major",
+      "source_quote": "“our Saviour (our resistance)”",
+      "suggested_fix": "Αποδώστε το «our resistance» με τρόπο που να δηλώνει αντίσταση/αντίπαλο ή διατηρήστε την αμφισημία του πρωτοτύπου· το «της αντίστασής μας» σημαίνει ότι ο Ιησούς είναι η αντίσταση που ανήκει σε εμάς.",
+      "translation_quote": "«του Σωτήρα μας (της αντίστασής μας)»"
+    },
+    {
+      "location": "Ενότητα «Νίκη», παράγραφος με παράθεση της Γεν. 3:15",
+      "severity": "minor",
+      "source_quote": "“thou shall bruise his heal”",
+      "suggested_fix": "«θα σου συντρίψει τη φτέρνα» αποδίδει ορθά το πιθανό intended “heel”, αλλά σημειώστε ότι το αγγλικό κείμενο έχει τυπογραφικό λάθος (“heal”). Δεν απαιτείται αλλαγή νοήματος.",
+      "translation_quote": "«κι εσύ θα του συντρίψεις τη φτέρνα»"
+    }
+  ],
+  "id": "21261f5c747e9a8d8af5d27cdb1eebca",
+  "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
+  "language": "ell",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/d69785503a228b3aca03089cc2acb0f9969a14e60f54768c7729e4f64ddaf97c.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.258018,
+      "review2": 0.380365
+    },
+    "total_reserved_usd": 0.638383,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "0eb4cd65b0b374c15bab241ba97908d368a42309da6c97a25e385b4bc7d9295d",
+  "translation_model_actual": "gpt-6-luna"
+}

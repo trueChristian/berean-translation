@@ -1,0 +1,149 @@
+{
+  "article_id": "0ee58c4e-995f-41e9-8811-45bc7e9412a6",
+  "automatic_previous_task": "ef27c3e8b1be6e9c344d575ceb89a8cc",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
+  "created_at": "2026-12-09T00:41:32+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Galatia 5:22–26, kutipan",
+      "severity": "major",
+      "source_quote": "“Against such there is no law. And they that are Christ’s ... Let us not be desirous of vain glory, provoking one another, envying one another.”",
+      "suggested_fix": "Pertahankan makna yang tercetak: misalnya, “tidak ada hukum yang menentang hal-hal demikian. Mereka yang adalah milik Kristus telah menyalibkan daging dengan segala hawa nafsu dan keinginannya. Jika kita hidup oleh Roh, baiklah kita juga berjalan menurut Roh. Janganlah kita mencari kemuliaan yang sia-sia, saling memancing amarah, dan saling mendengki.”",
+      "translation_quote": "“tidak ada hukum yang menentang hal-hal demikian. Mereka yang adalah milik Kristus telah menyalibkan daging dengan segala hawa nafsu dan keinginannya. Jika kita hidup oleh Roh, baiklah kita juga berjalan menurut Roh. Janganlah kita gila hormat, saling menyakiti, dan saling mendengki.”"
+    },
+    {
+      "location": "Galatia 5:22–26, kutipan",
+      "severity": "major",
+      "source_quote": "“the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness, faith, meekness, temperance”",
+      "suggested_fix": "Bedakan kedua sifat yang dalam terjemahan kini sama-sama disebut “kelemahlembutan”; misalnya, gunakan “kemurahan” untuk “gentleness” dan “kelemahlembutan” untuk “meekness”, serta pertahankan “penguasaan diri” untuk “temperance”.",
+      "translation_quote": "“buah Roh ialah kasih, sukacita, damai sejahtera, kesabaran, kelemahlembutan, kebaikan, kesetiaan, kelemahlembutan, penguasaan diri”"
+    },
+    {
+      "location": "Yesaya 30:18, kutipan",
+      "severity": "major",
+      "source_quote": "“Therefore will the Lord wait that he may be gracious unto thee, and therefore will he be exalted.”",
+      "suggested_fix": "Ubah bagian akhir agar menyatakan bahwa Tuhan akan ditinggikan, bukan bahwa Ia bangkit untuk mengasihani: “Sebab itu TUHAN menanti-nantikan saatnya untuk menunjukkan kasih karunia kepadamu, dan karena itu Ia akan ditinggikan.”",
+      "translation_quote": "“Sebab itu TUHAN menanti-nantikan saatnya untuk menunjukkan kasih karunia kepadamu, dan karena itu Ia akan bangkit untuk mengasihani kamu.”"
+    },
+    {
+      "location": "Paragraf setelah kutipan Yesaya 30:19",
+      "severity": "minor",
+      "source_quote": "“I am humbled.”",
+      "suggested_fix": "Gunakan ungkapan yang menyatakan kerendahan hati, misalnya “Saya merasa rendah hati.”",
+      "translation_quote": "“Saya merasa direndahkan.”"
+    }
+  ],
+  "id": "2f01d27d71d821badd1d6e1c548ce91d",
+  "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
+  "language": "ind",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/ce96afe0c5a85981ef2aae5a0cc586382ce4cab54e5dfac5239ecd4d8d2e86f4.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.201463,
+      "review2": 0.36427
+    },
+    "total_reserved_usd": 0.565733,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "c94ff089afd6e587dff0fb6eac570867cd102d2e75dd88f41d74ce7bf40af4df",
+  "translation_model_actual": "gpt-6-luna"
+}

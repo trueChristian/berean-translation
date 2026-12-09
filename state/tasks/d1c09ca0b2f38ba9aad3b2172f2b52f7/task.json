@@ -1,0 +1,135 @@
+{
+  "article_id": "47d57f17-be5e-4fb0-913c-530c7fc05aa1",
+  "automatic_previous_task": "b2530b6c6f7fd37f42cb581666313494",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
+  "created_at": "2026-12-09T00:41:30+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «إن المظهر المفتول العضلات...»؛ اقتباس 2بطرس 2:10",
+      "severity": "major",
+      "source_quote": "“But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, self-willed, they are not afraid to speak evil of dignities.”",
+      "suggested_fix": "«ولكن خصوصًا الذين يسيرون وراء الجسد في شهوة النجاسة ويستهينون بالسلطان. إنهم جسورون، معجبون بأنفسهم، لا يخافون أن يتكلموا بالسوء على ذوي المناصب»؛ مع الإبقاء على مرجع الآية 2بط 2:10.",
+      "translation_quote": "«ولكن خصوصًا الذين يذهبون وراء الجسد في شهوة النجاسة، ويستهينون بالسيادة. جسورون، معجبون بأنفسهم، لا يخافون أن يفتروا على ذوي المجد»."
+    },
+    {
+      "location": "الفقرة الأخيرة؛ اقتباس 1بطرس 3:3",
+      "severity": "major",
+      "source_quote": "“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel; but let it be the hidden man of the heart, in that which is not corruptible, even the ornament of a meek and quiet spirit, which is in the sight of God of great price.”",
+      "suggested_fix": "ترجمة الاقتباس بما يحفظ معنى أن زينة المرأة لا تكون في المظهر الخارجي من ضفر الشعر ولبس الذهب وارتداء الثياب، بل في إنسان القلب الخفي غير الفاسد، أي زينة الروح الوديع الهادئ، الغالية جدًا في نظر الله؛ مثلًا: «ولا تكن زينتكن الزينة الخارجية من ضفر الشعر والتحلي بالذهب ولبس الثياب، بل إنسان القلب الخفي، في زينة الروح الوديع الهادئ غير الفاسد، الذي هو قدام الله كثير الثمن».",
+      "translation_quote": "«ولا تكن زينتكن الزينة الخارجية من ضفر الشعر والتحلي بالذهب ولبس الثياب، بل إنسان القلب الخفي، في العديمة الفساد، زينة الروح الوديع الهادئ، الذي هو قدام الله كثير الثمن»."
+    }
+  ],
+  "id": "d1c09ca0b2f38ba9aad3b2172f2b52f7",
+  "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
+  "language": "ara",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/a599c1d474a0c9e34b44ea2f6c73894812d77af5e0eb12402a494c29eff53956.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.202247,
+      "review2": 0.363642
+    },
+    "total_reserved_usd": 0.565889,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "feaf3e099cd5a953ca55906d194982b53d29cae994d6528df8661fbffa8f549c",
+  "translation_model_actual": "gpt-6-luna"
+}
