@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:01:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"834dcbc2-39c5-4942-acc6-234ebca43d1c\\\">\\n<p class=\\\"poem\\\">O Spirito Santo di Dio, vieni nel mio cuore e colmami;<br>\\nApro le finestre della mia anima per lasciarti entrare.<br>\\nTi consacro tutta la mia vita;<br>\\nVieni e prendi possesso di me, riempimi di luce e di verità.<br>\\nTi offro l’unica cosa che davvero possiedo:<br>\\nLa capacità di essere colmato da te.<br>\\nIn me stesso sono un vaso vuoto.<br>\\nColmami affinché io possa vivere la vita dello Spirito,<br>\\nLa vita della Verità e della Bontà,<br>\\nLa vita della Bellezza e dell’Amore,<br>\\nLa vita della Sapienza e della Forza.<br>\\nE guidami oggi in ogni cosa:<br>\\nGuidami verso le persone che dovrei incontrare o aiutare,<br>\\nVerso le circostanze in cui posso servirti al meglio,<br>\\nCon le mie azioni o con le mie sofferenze.<br>\\nMa soprattutto fa’ che Cristo si formi in me,<br>\\nAffinché io spodesti l’io dal mio cuore e faccia di Lui il Re,<br>\\nCosì che Lui sia in me e io in Lui,<br>\\nOggi e per sempre.</p>\\n<p class=\\\"poem\\\">Amen</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Una preghiera per il tempo di raccoglimento\"}",
+    "content_bytes": 1164,
+    "content_evidence_truncated": false,
+    "content_sha256": "f1944c582c4d4361472d7947175af02e890835f993ae9102aac7531fd231d388",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 586,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 204,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1676,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2265
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

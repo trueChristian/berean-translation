@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:01:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"834dcbc2-39c5-4942-acc6-234ebca43d1c\\\">\\n<p class=\\\"poem\\\">Ee Roho Mtakatifu wa Mungu, njoo moyoni mwangu na unijaze;<br>\\nNafungua madirisha ya roho yangu ili nikukaribishe.<br>\\nNinakukabidhi maisha yangu yote;<br>\\nNjoo unitawale, unijaze nuru na kweli.<br>\\nNakupa kitu kimoja nilicho nacho kwa kweli:<br>\\nUwezo wangu wa kujazwa nawe.<br>\\nMimi mwenyewe ni chombo kitupu.<br>\\nNijaze ili niishi maisha ya Roho,<br>\\nMaisha ya Kweli na Wema,<br>\\nMaisha ya Uzuri na Upendo,<br>\\nMaisha ya Hekima na Nguvu.<br>\\nNa uniongoze leo katika mambo yote:<br>\\nUniongoze kwa watu ninaopaswa kukutana nao au kuwasaidia,<br>\\nKwa hali ambazo ninaweza kukutumikia vyema zaidi,<br>\\nIwe kwa matendo yangu au kwa mateso yangu.<br>\\nLakini zaidi ya yote, fanya Kristo aumbike ndani yangu,<br>\\nIli niushushe ubinafsi kutoka kwenye kiti cha enzi cha moyo wangu na kumfanya Yeye kuwa Mfalme,<br>\\nIli awe ndani yangu nami ndani yake,<br>\\nLeo na milele.</p>\\n<p class=\\\"poem\\\">Amina</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Sala ya Wakati wa Utulivu\"}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ba89cc90b1db4ecb35ef02fbfab3976e50e2233ff496288183c58ddae88941c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 168,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1650,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1647,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2204
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

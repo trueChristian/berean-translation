@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:02:00+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"834dcbc2-39c5-4942-acc6-234ebca43d1c\\\">\\n<p class=\\\"poem\\\">Ô Esprit Saint de Dieu, viens dans mon cœur et remplis-moi ;<br>\\nJ’ouvre les fenêtres de mon âme pour te laisser entrer.<br>\\nJe m’abandonne entièrement à toi ;<br>\\nViens prendre possession de moi, remplis-moi de lumière et de vérité.<br>\\nJe t’offre la seule chose que je possède vraiment :<br>\\nMa capacité à être rempli par toi.<br>\\nPar moi-même, je suis un vase vide.<br>\\nRemplis-moi afin que je puisse vivre la vie de l’Esprit,<br>\\nLa vie de la Vérité et de la Bonté,<br>\\nLa vie de la Beauté et de l’Amour,<br>\\nLa vie de la Sagesse et de la Force.<br>\\nEt guide-moi aujourd’hui en toutes choses :<br>\\nGuide-moi vers les personnes que je dois rencontrer ou aider,<br>\\nVers les circonstances dans lesquelles je peux le mieux te servir,<br>\\nQue ce soit par mes actions ou par mes souffrances.<br>\\nMais surtout, fais que le Christ se forme en moi,<br>\\nAfin que je détrône le moi dans mon cœur et que je fasse du Christ mon roi,<br>\\nPour qu’il soit en moi et que je sois en lui,<br>\\nAujourd’hui et pour toujours.</p>\\n<p class=\\\"poem\\\">Amen</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Une prière pour un moment de recueillement\"}",
+    "content_bytes": 1291,
+    "content_evidence_truncated": false,
+    "content_sha256": "47ef5bbf4c2d6d7a08a7e61047553e3a354d0e365215582d2162e62bbbc234ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 450,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 67,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1631,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1628,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2081
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

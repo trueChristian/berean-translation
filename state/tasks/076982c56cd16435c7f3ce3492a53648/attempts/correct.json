@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:01:49+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Dieu n’a pas promis des cieux toujours bleus,<br>\\nNi des chemins jonchés de fleurs tout au long de nos vies ;<br>\\nDieu n’a pas promis le soleil sans la pluie,<br>\\nLa joie sans le chagrin, la paix sans la douleur.</p>\\n<p class=\\\"poem\\\">Dieu n’a pas promis que nous ne connaîtrions pas<br>\\nL’effort, la tentation, les ennuis et le malheur ;<br>\\nIl ne nous a pas dit que nous ne porterions pas<br>\\nBien des fardeaux, bien des soucis.</p>\\n<p class=\\\"poem\\\">Dieu n’a pas promis des routes planes et larges,<br>\\nUn voyage rapide et facile, sans guide ;<br>\\nJamais de montagne rocheuse et escarpée,<br>\\nJamais de rivière trouble et profonde.</p>\\n<p class=\\\"poem\\\"><em>Refrain<br>\\nMais Dieu a promis la force pour chaque jour,<br>\\nLe repos après le labeur, la lumière sur le chemin,<br>\\nLa grâce dans les épreuves, l’aide venue d’en haut,<br>\\nUne compassion fidèle, un amour éternel.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Une route bordée d’arbres en automne, longeant l’herbe et l’eau.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ce que Dieu a promis\"}",
+    "content_bytes": 1269,
+    "content_evidence_truncated": false,
+    "content_sha256": "ffe94c1b75dafefd16ea788b250d4fb4c3b13ba31d28742cd700a56e6a276a9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 193,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1725,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2336
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

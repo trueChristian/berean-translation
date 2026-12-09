@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:01:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a61b77e0-a9b3-49f7-ae47-8a5253457c01\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/a61b77e0-a9b3-49f7-ae47-8a5253457c01-1.jpg\\\" alt=\\\"Mchoro wa mtu akitembea katikati ya majengo ya kijiji yaliyoezekwa kwa nyasi.\\\">\\n  </figure>\\n  <p class=\\\"drop-cap\\\">Miaka mingi iliyopita, Robert Moffat alipokuwa Afrika, alisafiri mbali hadi sehemu za ndani za bara. Siku moja alifika kwenye mti ambao ubao ulikuwa umetundikwa, ukisema kwamba shule ya Kikristo ilikuwa katika kijiji kilichokuwa mbali kidogo.</p>\\n  <p>Alishangaa, kwa maana aliamini kwamba yeye ndiye mzungu wa kwanza kufika sehemu hiyo. Alipokuwa akielekea kijijini, alikutana na msichana mdogo wa kabila la wenyeji, mwenye umri wa miaka kumi na miwili hivi, ambaye alimwambia: “Niliona ubao uliotundikwa kwenye mti ukisema kwamba kuna shule ya Kikristo kijijini; ungekuwa mwema kuniongoza kwa mwalimu?”</p>\\n  <p>Yule msichana mdogo aliinamisha kichwa kwa haya na hakujibu.</p>\\n  <p>“Je, unamjua mwalimu?” akauliza. Safari hii alijibu kwa kuitikia kwa kichwa.</p>\\n  <p>“Basi, mwalimu ni nani?” aliendelea kuuliza. Sasa aliinua macho kumtazama usoni, lakini bado kwa haya, akajibu, “Mimi ndiye mwalimu.”</p>\\n  <p>Bwana Moffat aligundua kwamba yule msichana mdogo alikuwa amewahi kupelekwa kwa kabila lililo mbali, ambako alimsikia mmishonari akiwaambia watu kuhusu upendo wa Yesu; na sasa alikuwa amekuwa mmishonari wa kwanza kwa watu wake mwenyewe.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Mmishonari wa Miaka Kumi na Miwili\"}",
+    "content_bytes": 1557,
+    "content_evidence_truncated": false,
+    "content_sha256": "dc9a361e8199ea5d7617218aad4450cb92a37dffa7d604f27cc4ba96180da7a6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 104,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1863,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2492
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

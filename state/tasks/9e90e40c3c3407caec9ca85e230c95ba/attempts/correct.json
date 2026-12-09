@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:02:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"540be2d2-b67d-4b83-a1ba-6eabbdd06c8f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/540be2d2-b67d-4b83-a1ba-6eabbdd06c8f-1.jpg\\\" alt=\\\"一条秋日林间小径，两旁是鲜艳的红色和橙色树木\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">父啊，在我生命青春的晨曦，<br>\\n  我如今将一切都归于你；<br>\\n  你配得我最好的，甚至尽我所能，<br>\\n  因你已为我付上代价。</p>\\n  <p class=\\\"poem\\\">生命仿佛年轻，前景诱人，<br>\\n  但我不知道那时刻何时来到，<br>\\n  生命将永远止息，<br>\\n  我将在你的大能中见你！</p>\\n  <p class=\\\"poem\\\">我本可以虚度人生，挥霍<br>\\n  这些白白赐给我的福分；<br>\\n  但我必为此付出惨痛代价；<br>\\n  属于你，该是何等美好！</p>\\n  <p class=\\\"poem\\\">主啊，我在祭坛上献上<br>\\n  整个自己、抱负与骄傲。<br>\\n  求你鉴察我、试炼我，救主啊，洁净我，<br>\\n  因我无法躲避你。</p>\\n  <p class=\\\"poem\\\">求你使用我，充满我，占有我，<br>\\n  以你神圣的灵充满我。<br>\\n  撇下世间一切欢乐来事奉你，<br>\\n  一想到称你是我的，我就欢喜！</p>\\n  <p class=\\\"poem\\\">才干、思想、心愿与事奉，<br>\\n  爱的奉献，还有我的光阴：<br>\\n  主啊，它们都属于你；我甘愿献上，<br>\\n  趁着人生正值青春年华。</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"趁着青春年华\"}",
+    "content_bytes": 1491,
+    "content_evidence_truncated": false,
+    "content_sha256": "49c38ce60aaf6980bb3c571244caea5dd63c3299d2cd8ed0f1a8a596d827109b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 159,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1974,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2705
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

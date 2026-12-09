@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:02:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"540be2d2-b67d-4b83-a1ba-6eabbdd06c8f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/540be2d2-b67d-4b83-a1ba-6eabbdd06c8f-1.jpg\\\" alt=\\\"Осенняя лесная тропинка в обрамлении ярко-красных и оранжевых деревьев\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Отец, на заре моей юной жизни,<br>\\n  Теперь я всем обязан Тебе;<br>\\n  Ты достоин всего лучшего, самого дорогого,<br>\\n  Ведь Ты заплатил за меня эту цену.</p>\\n  <p class=\\\"poem\\\">Жизнь кажется юной и манящей,<br>\\n  Но я не знаю, когда<br>\\n  Эта жизнь навеки прекратится<br>\\n  И я увижу Тебя во всей Твоей силе!</p>\\n  <p class=\\\"poem\\\">Я мог бы растратить свою жизнь<br>\\n  И расточить все эти дарованные мне благословения;<br>\\n  Но дорого пришлось бы за это заплатить;<br>\\n  Как же лучше быть Твоим!</p>\\n  <p class=\\\"poem\\\">На алтарь, Господь, я кладу<br>\\n  Себя всего, свои амбиции и гордость.<br>\\n  Испытай меня, исследуй, Спаситель, очисти,<br>\\n  Ведь мне не скрыться от Тебя.</p>\\n  <p class=\\\"poem\\\">Используй меня, наполни и овладей мной,<br>\\n  Своим божественным Духом.<br>\\n  Оставив все земные радости, чтобы служить Тебе,<br>\\n  Как я рад называть Тебя своим!</p>\\n  <p class=\\\"poem\\\">Таланты, мысли, желания и служение,<br>\\n  Любовь и преданность, и моё время:<br>\\n  Господь, они Твои; я охотно отдаю их<br>\\n  Тебе — в расцвете жизни.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Пока жизнь в расцвете юности\"}",
+    "content_bytes": 2157,
+    "content_evidence_truncated": false,
+    "content_sha256": "0d2751acb17ddf41e49d3ecae68f8943e5e97cc9a9eddea994b1860709ba02ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 178,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1986,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2718
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T19:02:06+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"71e30451-7860-462c-9956-310b0ff431bc\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/71e30451-7860-462c-9956-310b0ff431bc-1.jpg\\\" alt=\\\"פתח כנסייה ממוסגר באבן ובעלי שלכת.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">בבית האדון חדרים רבים,<br>\\n  גדולים ורמים, או נמוכים וקטנים;<br>\\n  ויש הפונים עורף לדרכים הרחבות של העולם<br>\\n  ומוצאים את הדלת אל אולם הכניסה,<br>\\n  ומסתפקים בצילו ובקרירותו,<br>\\n  שמחים לדעת שבאו לביתו של ידיד,<br>\\n  ונחים שם בשלווה ובדממה,<br>\\n  וחושבים שהגיעו אל סוף מסעם.</p>\\n  <p class=\\\"poem\\\">ויש המסתפקים בחדר המבוא,<br>\\n  הנפתח מאולם הכניסה,<br>\\n  ברוחות הנושבות מן הגנים הריחניים,<br>\\n  ובצליל המנגינה של מי המזרקה הניתכים;<br>\\n  הם סועדים על פירות שהרוח מעניקה,<br>\\n  ומהרהרים בשמחות העתידות לבוא,<br>\\n  ונחים שם בשלווה ובדממה,<br>\\n  ושמחים שהאדון הביא אותם הביתה.</p>\\n  <p class=\\\"poem\\\">אך אלה שנענו להזמנתו<br>\\n  לעלות מעלה ולהיכנס<br>\\n  אל החדר העליון שבמשכן האדון,<br>\\n  יזכו להגיע אל אוצרות גנוזים.<br>\\n  איזו עין ראתה אותם? איזה שכל הגה בהם?<br>\\n  איזה לב חלם על הדברים הנסתרים,<br>\\n  על השמחות שהוכנו לאהובי האדון,<br>\\n  המתגלות רק למי שמבקש אותן?</p>\\n  <p class=\\\"poem\\\">עטויים בכבודו הם יוצאים מלפניו,<br>\\n  חגורים בעוזו הם הולכים בעולם,<br>\\n  אלה המוצאים את הדלת אל החדר הפנימי,<br>\\n  אל מקום סתרו של האל העליון.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"החדר הפנימי\"}",
+    "content_bytes": 2069,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4ad03bb1b6fac1bcccb3b972c45b4353b7ba437b9a4e3e4ae624b164ffab26d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 269,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2111,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2108,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2970
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
