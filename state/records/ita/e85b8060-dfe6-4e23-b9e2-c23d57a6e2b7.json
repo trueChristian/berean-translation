@@ -26,9 +26,16 @@
       "event": "not_ready",
       "reason": "Translation has no text",
       "task": "fd43977f1644f5d669bfef7e573b0248"
+    },
+    {
+      "at": "2026-12-09T00:25:05+00:00",
+      "campaign": "auto-42d2946c5302cd97ed79368f524b2152d387dc77806000e66cd393f0e6a69c6e",
+      "event": "automatic_requested",
+      "previous_task": "fd43977f1644f5d669bfef7e573b0248",
+      "task": "80dc44dc0bbed33e2d7ca815cf84b5aa"
     }
   ],
   "language": "ita",
-  "latest_task": "fd43977f1644f5d669bfef7e573b0248",
+  "latest_task": "80dc44dc0bbed33e2d7ca815cf84b5aa",
   "published": null
 }

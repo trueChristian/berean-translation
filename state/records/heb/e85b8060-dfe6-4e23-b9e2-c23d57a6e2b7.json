@@ -26,9 +26,16 @@
       "event": "not_ready",
       "reason": "Translation has no text",
       "task": "383f8edb8deabb7b356415c4c3e2cb98"
+    },
+    {
+      "at": "2026-12-09T00:25:05+00:00",
+      "campaign": "auto-42d2946c5302cd97ed79368f524b2152d387dc77806000e66cd393f0e6a69c6e",
+      "event": "automatic_requested",
+      "previous_task": "383f8edb8deabb7b356415c4c3e2cb98",
+      "task": "27c0dec3a6dfc786d3da84adb2f717dc"
     }
   ],
   "language": "heb",
-  "latest_task": "383f8edb8deabb7b356415c4c3e2cb98",
+  "latest_task": "27c0dec3a6dfc786d3da84adb2f717dc",
   "published": null
 }
