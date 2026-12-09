@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"630d2537-83ca-4d87-91fe-bd028457f99b\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/630d2537-83ca-4d87-91fe-bd028457f99b-1.png\\\" alt=\\\"Um homem ajoelhado, em silhueta, a orar\\\">\\n  </figure>\\n\\n  <div class=\\\"poem\\\">\\n    <p>Sozinho em casa, um pecador encontrou a graça.<br>\\n    Sem saber exatamente o que poderia enfrentar.<br>\\n    O que encontrara, não podia negar,<br>\\n    Tinha de contar a alguém; ao menos, ia tentar.</p>\\n\\n    <p>O mundo parecia tão escuro, agora que encontrara Deus,<br>\\n    As pessoas passavam sem sequer um aceno.<br>\\n    “Tenho boas notícias”, continuava a dizer,<br>\\n    E recebia um “não” ou “hoje não” como resposta.<br>\\n    “Estas pessoas não se importam, não entendo!<br>\\n    Pensei que ficariam felizes e depois me apertariam a mão.”<br>\\n    “Ele mudou a minha vida! Estava perdido, mas agora fui encontrado!”<br>\\n    Mas as pessoas passavam sem emitir um som.<br>\\n    Então sentiu uma lágrima escorrer-lhe pela face,<br>\\n    “Se ao menos soubessem, também buscariam.<br>\\n    Estão demasiado ocupadas com a vida, demasiado presas ao pecado.<br>\\n    Nem sequer percebem que há uma vitória a conquistar!”</p>\\n\\n    <p>“É céu ou inferno; não estás pronto para morrer!”<br>\\n    “Arrepende-te dos teus pecados; o fim está próximo!”<br>\\n    Enquanto passavam, nada tinham a dizer,<br>\\n    “Oh, por favor, desperta; vais para o inferno!”<br>\\n    Continuou a pregar, esperando encontrar uma alma,<br>\\n    Mas eles apenas riam, dizendo que ele perdera o juízo.<br>\\n    Não desistiu, pois a sua alegria era grande demais.<br>\\n    Continuou a pregar e continuou a esperar.<br>\\n    Dia após dia, saía à rua.<br>\\n    Dia após dia, enfrentava perseguição.</p>\\n\\n    <p>Então, um dia, a sua voz não se fez ouvir.<br>\\n    As pessoas que Satanás tinha seduzido passavam.<br>\\n    Todos sabiam, embora nada fosse dito:<br>\\n    O homem com o fardo, o pregador, estava morto.</p>\\n  </div>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"O Pregador\"}",
+    "content_bytes": 2105,
+    "content_evidence_truncated": false,
+    "content_sha256": "1bc2480a801824a965ab8fd54aab606676a49fb904a5e3cd9c5046133c5f9769",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 298,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2177,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3122
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

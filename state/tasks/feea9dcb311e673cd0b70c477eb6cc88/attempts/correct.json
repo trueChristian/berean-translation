@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:59+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">Allah tak menjanjikan langit selalu biru,<br>\\nJalan bertabur bunga sepanjang hidup kita;<br>\\nAllah tak menjanjikan matahari tanpa hujan,<br>\\nSukacita tanpa dukacita, damai tanpa derita.</p>\\n<p class=\\\"poem\\\">Allah tak menjanjikan kita takkan mengenal<br>\\nKerja keras dan pencobaan, kesusahan dan nestapa;<br>\\nDia tak mengatakan kita takkan menanggung<br>\\nBanyak beban, banyak kecemasan.</p>\\n<p class=\\\"poem\\\">Allah tak menjanjikan jalan mulus dan lebar,<br>\\nPerjalanan cepat dan mudah, tanpa perlu penuntun;<br>\\nAllah tak menjanjikan bahwa kita takkan menjumpai gunung berbatu dan terjal,<br>\\nAtau sungai yang keruh dan dalam.</p>\\n<p class=\\\"poem\\\"><em>Refrein<br>\\nNamun Allah menjanjikan kekuatan untuk hari ini,<br>\\nIstirahat setelah bekerja, terang di sepanjang jalan,<br>\\nAnugerah dalam pencobaan, pertolongan dari atas,<br>\\nSimpati yang tak pernah gagal, kasih yang takkan mati.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Jalan yang diapit pepohonan musim gugur, di samping rerumputan dan air.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Apa yang Telah Dijanjikan Allah\"}",
+    "content_bytes": 1264,
+    "content_evidence_truncated": false,
+    "content_sha256": "736837e098351c905e3460608ec1243583b3636e2fd14e71c0ded312098fa25f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 552,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 138,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1721,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2276
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

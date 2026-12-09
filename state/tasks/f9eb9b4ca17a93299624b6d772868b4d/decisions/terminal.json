@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "现实中的例子，第二段",
+      "severity": "major",
+      "source_quote": "“the 100 Eco bill you are offering them”",
+      "suggested_fix": "把“你给他们的100张埃科纸币”改为“你给他们的那张面额为100埃科的纸币”。",
+      "translation_quote": "“你给他们的100张埃科纸币”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[26]: source /article[1]/p[4]/em[1] ('start', 'em', ()); translation /article[1]/p[4] ('end', 'p')",
+  "stage": "terminal"
+}

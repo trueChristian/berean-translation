@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"540be2d2-b67d-4b83-a1ba-6eabbdd06c8f\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/540be2d2-b67d-4b83-a1ba-6eabbdd06c8f-1.jpg\\\" alt=\\\"’n Herfsbospaadjie, omraam deur helder rooi en oranje bome\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Vader, in my lewe se jong môre,<br>\\n  Nou is ek alles aan U verskuldig;<br>\\n  U verdien my beste, ja, my uiterste beste,<br>\\n  Want U het die prys vir my betaal.</p>\\n  <p class=\\\"poem\\\">Die lewe lyk jonk en aanloklik,<br>\\n  Maar ek weet nie wanneer die uur sal slaan<br>\\n  Dat hierdie lewe vir altyd sal eindig,<br>\\n  En ek U in U krag sal sien nie!</p>\\n  <p class=\\\"poem\\\">Ek kan my lewe verkwis en vermors,<br>\\n  Al hierdie seëninge wat vryelik myne is;<br>\\n  Maar ek sou duur daarvoor boet;<br>\\n  Hoeveel beter is dit om aan U te behoort!</p>\\n  <p class=\\\"poem\\\">Op die altaar lê ek neer, Here,<br>\\n  My hele self, my ambisies, my trots.<br>\\n  Deursoek my, toets my, Verlosser, reinig my,<br>\\n  Want ek kan my nie vir U verberg nie.</p>\\n  <p class=\\\"poem\\\">Gebruik my, vul my en neem besit van my,<br>\\n  Met U goddelike Gees.<br>\\n  Om al die vreugdes van die aarde prys te gee om U te dien,<br>\\n  Hoe verheug is ek om U myne te noem!</p>\\n  <p class=\\\"poem\\\">Talente, gedagtes, begeertes en diens,<br>\\n  Toewyding uit liefde en my tyd:<br>\\n  Here, hulle behoort aan U; ek gee hulle gewillig oor<br>\\n  Aan U, terwyl ek nog in die fleur van my lewe is.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Terwyl die lewe in die fleur van die jeug is\"}",
+    "content_bytes": 1554,
+    "content_evidence_truncated": false,
+    "content_sha256": "42645161d88a93a5f95b07716a86ded5d7b698e23ae5eb2e871f237c36e8ae45",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1005,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 441,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1956,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2964
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
