@@ -1,0 +1,163 @@
+{
+  "article_id": "5298b523-0783-4288-afc2-d35522c8891b",
+  "automatic_previous_task": "02e033114eae802f4801624a3f0a1341",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
+  "created_at": "2026-12-09T21:27:19+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "H2 „Dazu geschaffen, den Haushalt zu führen“; erster Absatz",
+      "severity": "major",
+      "source_quote": "“a heart that has been changed by the hand of God through salvation from sin by Jesus’ blood”",
+      "suggested_fix": "Ändere die Stelle so, dass ausdrücklich die Erlösung von der Sünde durch Jesu Blut als der Weg genannt wird, auf dem Gottes Hand das Herz verändert: „ein Herz, das durch Gottes Hand verändert worden ist, indem es durch Jesu Blut von der Sünde erlöst wurde.“",
+      "translation_quote": "“ein Herz, das durch Gottes Hand verändert worden ist, indem Jesus uns durch sein Blut von der Sünde erlöst hat”"
+    },
+    {
+      "location": "Absatz über die Töchter",
+      "severity": "major",
+      "source_quote": "“Show them that He lives by letting Him change you from glory to glory, yielding your life to being conformed more and more into His image.”",
+      "suggested_fix": "Formuliere es so, dass Gott die Mutter verwandelt und sie ihr Leben der immer stärkeren Gleichgestaltung mit seinem Bild hingibt, etwa: „Zeig ihnen, dass er lebt, indem du zulässt, dass er dich von Herrlichkeit zu Herrlichkeit verwandelt, und dein Leben immer mehr seiner Gestalt gleichformen lässt.“",
+      "translation_quote": "“Zeig ihnen, dass er lebt, indem du zulässt, dass er dich von Herrlichkeit zu Herrlichkeit verwandelt, und dein Leben immer mehr danach ausrichtest, seinem Bild gleichgestaltet zu werden.”"
+    },
+    {
+      "location": "Absatz über die Töchter, Schlusssatz",
+      "severity": "major",
+      "source_quote": "“Teach them how to take their hopes and dreams to their Father in heaven who will perfect that which concerns each of His children.”",
+      "suggested_fix": "Ersetze „anvertrauen“ durch eine Wiedergabe von „ihre Hoffnungen und Träume zu ihrem Vater im Himmel bringen“, zum Beispiel: „Bring ihnen bei, ihre Hoffnungen und Träume zu ihrem Vater im Himmel zu bringen, der vollenden wird, was jedes seiner Kinder betrifft.“",
+      "translation_quote": "“Bring ihnen bei, ihre Hoffnungen und Träume ihrem Vater im Himmel anzuvertrauen, der vollenden wird, was jedes seiner Kinder betrifft.”"
+    },
+    {
+      "location": "H2 „Und vor allem ...“, Absatz über die tägliche Gemeinschaft",
+      "severity": "major",
+      "source_quote": "“Learn to be ‘instant in season and out of season,’ praying and singing and teaching as you go through the days.”",
+      "suggested_fix": "Gib die Aufforderung wieder, zu gelegener und ungelegener Zeit bereit zu sein, statt die Bereitschaft nur allgemein auszudrücken: „Lerne, zu gelegener und ungelegener Zeit bereit zu sein, während du im Alltag betest, singst und lehrst.“",
+      "translation_quote": "“Lerne, ‘gelegen oder ungelegen’ bereit zu sein, zu beten, zu singen und zu lehren, während du durch den Alltag gehst.”"
+    },
+    {
+      "location": "Titel",
+      "severity": "minor",
+      "source_quote": "“Dear Mother (and Future Mother)”",
+      "suggested_fix": "Erwäge als nähere Wiedergabe der Anrede: „Liebe Mutter (und werdende Mutter)“.",
+      "translation_quote": "“Liebe Mutter (und künftige Mutter)”"
+    },
+    {
+      "location": "Absatz über die Söhne",
+      "severity": "minor",
+      "source_quote": "“Teach them to be respectful of women and to honor their authority.”",
+      "suggested_fix": "„Bring ihnen bei, Frauen zu achten und ihre Autorität zu ehren.“",
+      "translation_quote": "“Bring ihnen bei, Frauen zu achten und ihre Autorität anzuerkennen.”"
+    }
+  ],
+  "id": "592661a6a5e5b81fd1053f847df2d1ae",
+  "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
+  "language": "deu",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/442153906acf68e7099acc56f3615568d05b2f7548d894a0b706ecd6544043e1.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.207859,
+      "review2": 0.366744
+    },
+    "total_reserved_usd": 0.574603,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "e365998d90b58284d87f493fc8aef563761d33e3482efc7144879aa05a65c2d5",
+  "translation_model_actual": "gpt-6-luna"
+}
