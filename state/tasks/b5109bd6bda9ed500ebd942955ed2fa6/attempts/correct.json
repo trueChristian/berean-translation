@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:53:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"494ad7cd-d4b9-41d4-b393-52c277f86298\\\">\\n  <p class=\\\"poem\\\"><strong>Wenn Christus mein Leben ist, schätze ich jeden Tag,<br>\\nSeinen Geboten zu folgen, sie zu beachten und zu befolgen,<br>\\nSeine Zustimmung zu suchen in allem, was ich bin,<br>\\nSeinen Vorsatz zu verwirklichen, seinen Plan zu erfüllen.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Die Dinge dieses Lebens erscheinen alltäglich und klein,<br>\\nWenn er mein Halt ist, der alles hingab,<br>\\nDie Hoffnungen und Ziele, die meine Zeit verzehrten,<br>\\nVerblassen zu nichts, wenn sein Wille der meine ist.</strong></p>\\n  <p class=\\\"poem\\\"><strong>Wenn Christus mein Leben ist, würde mich das Gebet schwer beschäftigen,<br>\\nDass alle, auf die ich Einfluss habe, ihm „dort oben“ begegnen.<br>\\nMein Leben wird Sinn haben – ganz in ihm aufgehen,<br>\\nDer mich liebte und rettete und mich von der Sünde befreite.</strong></p>\\n  <p><strong>Jennifer René Daniel</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Wenn Christus mein Leben ist\"}",
+    "content_bytes": 1065,
+    "content_evidence_truncated": false,
+    "content_sha256": "0667af3ef7b8502c9d199c8260003ce8500b5ad44af6c73ee5c410046cfc84d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 277,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1640,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1637,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2234
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

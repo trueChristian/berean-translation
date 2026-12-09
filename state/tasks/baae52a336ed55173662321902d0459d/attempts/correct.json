@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T17:53:42+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"05f07674-20dd-446e-aa36-5c7e43cef66d\\\">\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-1.jpg\\\" alt=\\\"مجموعة من الورود\\\"></figure>\\n  <p class=\\\"poem\\\">جاءت كأعذب وردةٍ<br>\\n    في إطارٍ مخمليٍّ دوّار؛<br>\\n    لم تقع عيناي إلا عليها—<br>\\n    لا، ليس تمامًا، فقد رأيت المسيح فتوقفت—<br>\\n    لكنها أغرتني، ونادتني<br>\\n    وأنا جالسٌ هناك مأخوذًا بسحرها.</p>\\n  <p class=\\\"poem\\\">كدت لا أعرف ما الذي أقبل<br>\\n    حين كان هناك، لكنني عرفت جيدًا<br>\\n    من أين أتى؛<br>\\n    غنّى في سيمفونيةٍ متصاعدة،<br>\\n    واستولى على كل مشاعري، ودوّى<br>\\n    بتصاعدٍ عذبٍ مفعمٍ بالشوق.</p>\\n  <figure><img src=\\\"/images/articles/05f07674-20dd-446e-aa36-5c7e43cef66d-2.jpg\\\" alt=\\\"وردة منفردة تتوسطها بتلات داكنة\\\"></figure>\\n  <p class=\\\"poem\\\">وقد أحاط بي الآن، مددت يدي وأخذته<br>\\n    وأمسكته—وكان منظره،<br>\\n    وملمسه، ورائحته عذبةً لديّ.<br>\\n    لكن العطر زال تحت أنفي!<br>\\n    ما في يدي ليس وردة!<br>\\n    ليس فيه إلا شوكة طويلة قاسية.</p>\\n  <p class=\\\"poem\\\">شوكة سيجفّ دمها،<br>\\n    وأثرٌ ستكفّ دموعه عن البكاء…<br>\\n    لكن الندبة، وذكرى<br>\\n    تلك الوردة المخملية التي قبضت عليها بقوة،<br>\\n    ستظل تطاردني: فقاوم<br>\\n    الورود المخملية التي تناديك.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"مُغرى\"}",
+    "content_bytes": 1846,
+    "content_evidence_truncated": false,
+    "content_sha256": "3a8a185bd3f1f1c399f25d79da6f2f4721adc7b83ecf2eaf1dd70861de47c423",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1997,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2962
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
