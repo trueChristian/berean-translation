@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:22:20+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ca098c32-fa2a-4cde-b2de-4c1f8332a529\\\">\\n  <p>För om ni inte åter blir som små barn och föds på nytt, såsom Skriften säger, ska ni inte ta emot den verkligt existerande Fadern, och inte heller någonsin träda in i himmelriket.</p>\\n\\n  <p>Hur får då en främling tillträde? Jo, som jag ser det, när han blir inskriven och upptagen som medborgare och får någon att förhålla sig till som en far. När detta sker:</p>\\n\\n  <ul>\\n    <li>kommer han att ägna sig åt Faderns angelägenheter</li>\\n    <li>kommer han att anses värdig att bli hans arvinge</li>\\n    <li>ska han dela Faderns rike med hans egen älskade Son</li>\\n  </ul>\\n\\n  <p>Detta är den förstfödda kyrkan, som består av många goda barn; dessa är ”de förstfödda som är inskrivna i himlen och firar högtid tillsammans med så många myriader änglar”. Också vi är förstfödda söner, som fostras av Gud och är den Förstföddes sanna vänner.</p>\\n\\n  <p>Vi är de första bland alla andra människor som har nått kunskap om Gud; de första som har ryckts bort från våra synder och de första som har skilts från djävulen. ~Origen</p>\\n</article>\\n\",\"section\":\"Röster från den tidiga kyrkan\",\"subtitle\":null,\"title\":\"Kom, kom, o mina unga människor!\"}",
+    "content_bytes": 1293,
+    "content_evidence_truncated": false,
+    "content_sha256": "6247cc0ade83b0326b07f755f72ed2b846ef7e5c51ddf56d5fa09f110a8ee600",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 228,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1763,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1760,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2402
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

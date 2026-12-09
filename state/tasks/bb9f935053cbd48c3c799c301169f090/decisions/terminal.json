@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo sotto “I benefici spirituali del digiuno”",
+      "severity": "major",
+      "source_quote": "Times of feasting are of greater enjoyment if we also have times of fasting.",
+      "suggested_fix": "I momenti di festa sono più piacevoli se abbiamo anche periodi di digiuno.",
+      "translation_quote": "I momenti di festa sono più piacevoli se sono preceduti anche da periodi di digiuno."
+    },
+    {
+      "location": "Paragrafo sulla chiesa americana del XXI secolo",
+      "severity": "minor",
+      "source_quote": "the American church in the 21<sup>st</sup> century",
+      "suggested_fix": "la chiesa americana del XXI secolo",
+      "translation_quote": "la chiesa americana del XXI<sup>st</sup> secolo"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[104]: source /article[1]/p[32]/sup[1] ('start', 'sup', ()); translation /article[1]/p[32] ('end', 'p')",
+  "stage": "terminal"
+}

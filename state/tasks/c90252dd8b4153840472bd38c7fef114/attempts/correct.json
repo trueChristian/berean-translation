@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:22:21+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"Noter og tekst til Levende vann\\\">\\n  </figure>\\n\\n  <p>Skal ikke opphavsrettsbeskyttes.</p>\\n\\n  <h2>Om sangen på siden overfor ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"Hoover-familien samlet utendørs\\\">\\n  </figure>\\n  <p>Timothy og Joan Hoover bor i nærheten av Myerstown i Pennsylvania, der de dyrker og selger økologiske råvarer. De og deres ti barn går i Harmony Christian Fellowship i nærheten.</p>\\n  <p>Denne sangen ble til en søndag morgen da Timothy gikk for å gjøre arbeidet sitt i låven, mens han ba, mediterte og søkte veiledning for livet sitt. Da han kom tilbake til huset og sang denne sangen, spurte kona ham: «Hvem lærte deg den sangen?» «Det var Herren», svarte han.</p>\\n  <p>Timothys bror John David og søsteren Edna hjalp til med notene og harmoniseringen.</p>\\n</article>\\n\",\"section\":\"Guds folk fortsetter å synge\",\"subtitle\":null,\"title\":\"Levende vann\"}",
+    "content_bytes": 1134,
+    "content_evidence_truncated": false,
+    "content_sha256": "e4d8f73a855e83f7b50f80208ee5b223c96fd9b2993f4315af463d0b4f7fdf5d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1650,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2120
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
