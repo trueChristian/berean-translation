@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:17:29+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ecfb477d-6699-41f3-a6d9-bc1442a3bcf9\\\">\\n<p class=\\\"drop-cap\\\">Se cuenta de Napoleón que, mientras pasaba revista a su ejército un día, su caballo se asustó por algo y el Emperador perdió las riendas. El caballo quedó sin control y se alejó a toda velocidad, poniendo la vida del Emperador en gran peligro. Por más que lo intentó, no pudo agarrar las riendas. De pronto, un soldado raso de las filas lo vio y salió corriendo hacia el caballo, logrando sujetarlo por la cabeza, con riesgo de su propia vida. El Emperador quedó muy complacido. Tocándose el sombrero, le dijo: «Lo nombro capitán de mi guardia».</p>\\n<p>El soldado ni siquiera volvió a su puesto, sino que caminó directamente hasta el frente de la formación. Se adelantó hasta donde ningún soldado de infantería común va y se dirigió al lugar donde estaba el jefe de la guardia personal. El capitán de la guardia personal le ordenó que volviera a las filas, pero él dijo: «¡No! ¡No voy a ir!». «¿Por qué no?». «Porque soy capitán de la guardia». «¿<em>Tú</em>, capitán de la guardia?». «Sí», respondió el soldado. «¿Quién lo dijo?». Entonces el antiguo soldado raso señaló al Emperador y dijo: «Él lo dijo». Eso bastó.</p>\\n<p>No se podía decir nada más. Tomó al Emperador por su palabra. Amigos míos, si Dios dice algo, aceptémoslo por su palabra. «El que cree en el Señor Jesucristo no perecerá, sino que tendrá vida eterna». ¿No lo creen? ¿No creen que tienen vida eterna? Todo hijo de Dios puede tener el privilegio de creer y luego saber que la tiene.</p>\\n<figure>\\n<img src=\\\"/images/articles/ecfb477d-6699-41f3-a6d9-bc1442a3bcf9-1.jpeg\\\" alt=\\\"Soldados montados y tropas pasando junto a una casa\\\">\\n</figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"«¡Te nombro capitán de mi guardia!»\"}",
+    "content_bytes": 1881,
+    "content_evidence_truncated": false,
+    "content_sha256": "27611febc9cf5e6719e4ec7cbfa95ecb75a957aa47cfd258e34478c53a3b37ce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 678,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 141,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1913,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2594
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

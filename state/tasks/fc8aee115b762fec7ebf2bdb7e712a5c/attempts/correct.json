@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:17:45+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"fee24365-2464-4f49-977e-ef36ac95c530\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/fee24365-2464-4f49-977e-ef36ac95c530-1.jpg\\\" alt=\\\"يدُ فخّاريٍّ تُشكِّل إناءً من الطين على دولاب الفخار\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">لتكن مشيئتك يا رب! لتكن مشيئتك! أنتَ الفخّاريّ، وأنا الطين.<br>\\n  شكِّلني واصنعني بحسب مشيئتك، وأنا أنتظر، مستسلماً وساكناً.</p>\\n  <p class=\\\"poem\\\">لتكن مشيئتك يا رب! لتكن مشيئتك! فتِّشني وامتحنّي، يا سيّدي، اليوم!<br>\\n  اغسلني الآن يا ربّ، فأصيرَ أبيضَ من الثلج، بينما أنحني بتواضع في حضرتك.</p>\\n  <p class=\\\"poem\\\">لتكن مشيئتك يا رب! لتكن مشيئتك! أنا جريحٌ ومنهك، فأعنّي، أرجوك!<br>\\n  كلُّ القدرة، كلُّ القدرة، لكَ بالتأكيد! المسني واشفني، أيها المخلّص الإلهي.</p>\\n  <p class=\\\"poem\\\">لتكن مشيئتك يا رب! لتكن مشيئتك! تسلّطْ تسلّطاً مطلقاً على كياني!<br>\\n  املأني بروحك حتى يرى الجميع المسيح وحده، دائماً، حيّاً فيَّ.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1418,
+    "content_evidence_truncated": false,
+    "content_sha256": "927e388814b1cfe5f0f7a47fb8eb5c2bfbdf76a528dd4080dccc8c01a8485d28",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 128,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1739,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2300
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

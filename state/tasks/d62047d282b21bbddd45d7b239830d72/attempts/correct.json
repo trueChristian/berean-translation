@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:17:38+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"849984a7-93a7-4433-82f9-98d66ac25bf3\\\">\\n<blockquote><p><em>“Mungu amesema mara moja; mara mbili nimesikia jambo hili:<br>nguvu ni za Mungu” (Zab. 62:11).</em></p></blockquote>\\n<figure>\\n  <img src=\\\"/images/articles/849984a7-93a7-4433-82f9-98d66ac25bf3-1.jpg\\\" alt=\\\"Maporomoko ya maji kati ya vilima vya miamba\\\">\\n</figure>\\n<p class=\\\"drop-cap\\\"><strong>Mungu Mwenyewe ndiye chanzo kikuu cha nguvu. Nguvu ni milki Yake. “Nguvu ni za Mungu,” naye huzidhihirisha kulingana na mapenzi Yake ya enzi kuu. Hata hivyo, hazidhihirishwi kwa namna isiyotabirika au ya kiholela, bali kulingana na kusudi na ahadi Zake alizotangaza. Ni kweli kwamba wapinzani na vizuizi vyetu ni wengi na wenye nguvu, lakini Mungu wetu, Mungu aliye hai, ni Mwenyezi.</strong></p>\\n<p><strong>Zaidi ya hayo, nguvu za Mungu zinapatikana. Sisi ni watu wa kupita kawaida, tuliozaliwa upya kwa kuzaliwa kwa namna ya kupita kawaida, tunaolindwa kwa nguvu zipitazo kawaida, tunategemezwa kwa chakula cha kupita kawaida, na kufundishwa na Mwalimu wa kupita kawaida kutoka katika Kitabu cha kupita kawaida. Tunaongozwa na Nahodha wa kupita kawaida katika njia za haki hadi kwenye ushindi uliohakikishwa. Mwokozi aliyefufuka, kabla hajapaa juu, alisema: “Nimepewa mamlaka yote. Basi, nendeni.”</strong></p>\\n<p><strong>Tena, aliwaambia wanafunzi Wake: “Mtapokea nguvu, Roho Mtakatifu atakapowashukia.” Siku nyingi hazikupita baada ya jambo hili, Roho Mtakatifu aliwashukia, akijibu maombi yao ya pamoja na ya kudumu, nao wote wakajazwa. Msifuni Mungu, bado yuko pamoja nasi. Nguvu tulizopewa si zawadi kutoka kwa Roho Mtakatifu. Yeye Mwenyewe ndiye nguvu. Leo anapatikana kwa hakika na ana nguvu nyingi kama alivyokuwa siku ya Pentekoste. Lakini tangu siku zilizotangulia Pentekoste, je, Kanisa lote limewahi kuweka kando kila kazi nyingine na kumngoja Mungu kwa siku kumi, ili nguvu hizo zidhihirishwe? Tumezingatia mno mbinu, na vifaa, na rasilimali, na kidogo mno chanzo cha nguvu.</strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Chanzo cha Nguvu\"}",
+    "content_bytes": 2089,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e6582f537b4e5ed375b88d768609100e8922084fb81042bade8f15149c364fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 321,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2274,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

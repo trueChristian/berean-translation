@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:17:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a95a8fdd-8aa8-44b6-a9f9-fd83772d1706\\\">\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-1.jpeg\\\" alt=\\\"\\\">\\n</figure>\\n<figure>\\n<img src=\\\"/images/articles/a95a8fdd-8aa8-44b6-a9f9-fd83772d1706-2.jpeg\\\" alt=\\\"Sepasang suami istri dengan bayi membaca buku yang terbuka\\\">\\n</figure>\\n<p class=\\\"poem\\\"><strong>Tinggallah, tinggallah di rumah, hatiku, dan beristirahatlah;<br>Hati yang betah di rumah adalah yang paling bahagia;<br>Sebab mereka yang mengembara entah ke mana<br>Penuh kesusahan dan penuh kecemasan;<br>Tinggal di rumah adalah yang terbaik.</strong></p>\\n<p class=\\\"poem\\\"><strong>Lelah, rindu rumah, dan tertekan,<br>Mereka mengembara ke timur, mengembara ke barat,<br>Dan kebingungan, terkalahkan, serta terombang-ambing<br>Oleh angin belantara keraguan;<br>Tinggal di rumah adalah yang terbaik.</strong></p>\\n<p class=\\\"poem\\\"><strong>Maka tinggallah di rumah, hatiku, dan beristirahatlah;<br>Burung paling aman di dalam sarangnya;<br>Di atas semua yang mengepakkan sayap dan terbang<br>Seekor elang mengintai di langit;<br>Tinggal di rumah adalah yang terbaik.</strong></p>\\n<p><em>-Henry Wadsworth Longfellow</em></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Nyanyian Rumah\"}",
+    "content_bytes": 1271,
+    "content_evidence_truncated": false,
+    "content_sha256": "055c1f89c8ffe9e56c53bfb2fa2acda73115e7a5c85905c9d18b69928735c287",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1723,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2277
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
