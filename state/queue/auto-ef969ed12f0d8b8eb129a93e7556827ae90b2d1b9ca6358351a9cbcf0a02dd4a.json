@@ -1,0 +1,52 @@
+{
+  "autonomous": true,
+  "id": "auto-ef969ed12f0d8b8eb129a93e7556827ae90b2d1b9ca6358351a9cbcf0a02dd4a",
+  "operation": "automatic",
+  "requested_by": "owner-authorized-autonomous-archive",
+  "selections": [
+    {
+      "article_id": "dfc80edf-efff-4f43-a0b6-f0328948b30b",
+      "candidate_sha256": "fe9d874d3b950edf2ecc18d7dd629d32c6283cde155a0e224e311f1b0a024dac",
+      "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
+      "language": "swe",
+      "previous_task_id": "1e3cf9a4b0dc4e1e9810f2718cabea24",
+      "previous_task_sha256": "9298a10fb83e12dabea0c58b3d430502f907bad3fbf176ba00b33b0617a26653",
+      "recovery": true,
+      "stage": "correct",
+      "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed"
+    },
+    {
+      "article_id": "96a4b941-e99e-4705-89c4-3d1c505f9c27",
+      "candidate_sha256": "691c87088016b45b50f0d62aff4d9533eb5e9c6af2e01ec28f91e488b1f70754",
+      "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
+      "language": "cmn",
+      "previous_task_id": "447f502403d2c3ad7875e12cbb31a4c6",
+      "previous_task_sha256": "1f85e9198bf1d2f59c5ef41568017e3c9f1718fd914ac2346d2fce428555a96d",
+      "recovery": true,
+      "stage": "correct",
+      "translation_key": "4c1657a82cef2dff4e427e285c9ff4783acb85296ff46714cd17c1f02b03616d"
+    },
+    {
+      "article_id": "96a4b941-e99e-4705-89c4-3d1c505f9c27",
+      "candidate_sha256": "4b8ff0b6467b51aabf70f2f26353afbeee88136d1aeb2f3e879a36dfcf757f82",
+      "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
+      "language": "ara",
+      "previous_task_id": "51439d79597d544d458aecaa4f904d2e",
+      "previous_task_sha256": "8e7e79275b60722881591c1bcfdcff9e21b227265b34cb5cd7fdbc8981c7bb76",
+      "recovery": true,
+      "stage": "correct",
+      "translation_key": "4c1657a82cef2dff4e427e285c9ff4783acb85296ff46714cd17c1f02b03616d"
+    },
+    {
+      "article_id": "2d79c71a-d46e-4391-b7c4-d4e85179e665",
+      "candidate_sha256": "22776aecf1e981c5851b8f545fd893d95fea500efaac46239cd65e07f2efcc7d",
+      "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
+      "language": "spa",
+      "previous_task_id": "1fd60601d66a232ef23fb9b29ae8f095",
+      "previous_task_sha256": "2b8b4ad365276ba4ed23655dde52cdbf947095196e2a0855a78044bf71d0f755",
+      "recovery": true,
+      "stage": "correct",
+      "translation_key": "507762e99d0b310aac6949426ba1dfca3c37cc2282af4a2332e3fc12129be22d"
+    }
+  ]
+}
