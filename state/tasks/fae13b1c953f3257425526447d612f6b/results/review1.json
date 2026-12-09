@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92bf556c-2cdd-4658-8a31-c66a758a7285",
+    "response_id": "chatcmpl-EtDs3leRsBUxlab2dQCppDrkJFiGd",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4403
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo NOTA",
+        "severity": "major",
+        "source_quote": "“as he stood at the stake”",
+        "suggested_fix": "Cambiar “mientras él estaba atado al poste” por “mientras él estaba en el poste” para no afirmar que estaba atado.",
+        "translation_quote": "“mientras él estaba atado al poste”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

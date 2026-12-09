@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأخيرة، اقتباس زكريا 9:9",
+      "severity": "major",
+      "source_quote": "“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”",
+      "suggested_fix": "استبدل الاقتباس بـ: «هوذا ملكك يأتي إليك، هو عادل ومخلّص، وديع وراكب على حمار، وعلى جحش ابن أتان»؛ واحذف عبارة الابتهاج المضافة التي لا ترد في المصدر.",
+      "translation_quote": "«ابتهجي جدًا يا ابنة صهيون، اهتفي يا ابنة أورشليم. هوذا ملكك يأتي إليك، هو عادل ومنصور، وديع وراكب على حمار وعلى جحش ابن أتان»"
+    },
+    {
+      "location": "فقرة «في عصر الكنيسة...»",
+      "severity": "minor",
+      "source_quote": "“penance”",
+      "suggested_fix": "استخدم «سرّ التوبة» للدلالة على ممارسة التوبة الكنسية المقصودة هنا، بدلًا من «التوبة» بمعناها العام.",
+      "translation_quote": "«التوبة»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

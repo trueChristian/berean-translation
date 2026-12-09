@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 3",
+      "severity": "major",
+      "source_quote": "He is a proper requirement for true spiritual ministration of the Word.",
+      "suggested_fix": "Replace „Dies ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort.“ with „Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort.“",
+      "translation_quote": "Dies ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort."
+    },
+    {
+      "location": "Absatz 9",
+      "severity": "major",
+      "source_quote": "Having done our duty we must still trust the Holy Spirit to bring conviction unto repentance with visible evidence, to the glory of God.",
+      "suggested_fix": "Replace „... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ...“ with „... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ...“",
+      "translation_quote": "... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ..."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84a08cca-2f30-427c-a541-a4aeb0ea03e2",
+    "response_id": "chatcmpl-EtDror4OJXHlr1mktXVOIPnaj9Sxa",
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3424
+    }
+  },
+  "received_at": "2026-12-09T18:16:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, second paragraph",
+        "severity": "minor",
+        "source_quote": "So saying this, he took him outside of the house",
+        "suggested_fix": "לאחר שאמר זאת, הוציא אותו אל מחוץ לבית",
+        "translation_quote": "וכך, אמר זאת, הוציא אותו אל מחוץ לבית"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

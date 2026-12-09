@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “আমরা যখন ভাইদের সঙ্গে ঝগড়া…”",
+      "severity": "major",
+      "source_quote": "“we have lost the war against self.”",
+      "suggested_fix": "“আমরা নিজেদের বিরুদ্ধে যুদ্ধে হেরে গেছি।”",
+      "translation_quote": "“আমরা আত্মবিরোধী যুদ্ধে হেরে গেছি।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

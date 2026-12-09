@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jakobsbrevet 5:16a, citerad vers\",\"severity\":\"major\",\"source_quote\":\"“Confess your faults one to another, and pray one for another, that ye may be healed.”\",\"suggested_fix\":\"”Bekänn era synder för varandra och be för varandra, så att ni blir botade.”\",\"translation_quote\":\"”Bekänn därför era synder för varandra och be för varandra, så att ni blir botade.”\"},{\"location\":\"Punkt 1, förklaringen efter citatet\",\"severity\":\"major\",\"source_quote\":\"“Confess... Your... Faults...”\",\"suggested_fix\":\"”Bekänn … era … synder …”\",\"translation_quote\":\"”Bekänn … era … fel …”\"},{\"location\":\"Punkt 2, hänvisningen till Lukas\",\"severity\":\"major\",\"source_quote\":\"“See Luke 7:37.”\",\"suggested_fix\":\"”-Se Lukas 7:47.”\",\"translation_quote\":\"”-Se Lukas 7:37.”\"},{\"location\":\"Avslutningen, uppmaningen att sticka ut huvudet\",\"severity\":\"major\",\"source_quote\":\"“Stick your head out from under your shell.”\",\"suggested_fix\":\"”Stick ut huvudet ur skalet.”\",\"translation_quote\":\"”Stick fram huvudet under skalet.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1144,
+    "content_evidence_truncated": false,
+    "content_sha256": "e29fc5061112cdcaffb8ec231fef1f9383aeaa14f7a591965c62fd7d43b73fb6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 301,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6370,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7774
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “John Kline and the Brethren simply used…”",
+      "severity": "minor",
+      "source_quote": "“used unassuming clothes that caused no special attraction to their flesh”",
+      "suggested_fix": "“John Kline en de Brethren droegen eenvoudigweg onopvallende kleren die geen bijzondere aandacht op hun uiterlijk vestigden.”",
+      "translation_quote": "“onopvallende kleren die hun vlees niet speciaal aantrokken”"
+    },
+    {
+      "location": "Article, paragraph beginning “Deze predikstijl…”",
+      "severity": "minor",
+      "source_quote": "“This style of preaching lent itself more to weaving real life stories and applications into the sermon.”",
+      "suggested_fix": "“Deze manier van preken leende zich goed voor het verweven van verhalen uit het echte leven en praktische toepassingen in de preek.”",
+      "translation_quote": "“Deze predikstijl leende zich beter voor het verweven van verhalen uit het echte leven en praktische toepassingen in de preek.”"
+    },
+    {
+      "location": "Article, paragraph beginning “Jezus biedt een andere weg.”",
+      "severity": "minor",
+      "source_quote": "“Through the ages men have called it plain dress, or simple clothing.”",
+      "suggested_fix": "“Door de eeuwen heen hebben mensen dit eenvoudige of sobere kleding genoemd.”",
+      "translation_quote": "“Door de eeuwen heen hebben mensen dit eenvoudige kleding of sobere kleding genoemd.”"
+    },
+    {
+      "location": "Article, paragraph beginning “Er waren meer dan honderd jaar verstreken…”",
+      "severity": "minor",
+      "source_quote": "“the everyday pressing needs of frontier life”",
+      "suggested_fix": "“de dagelijkse, dringende behoeften van het leven in de grensgebieden”",
+      "translation_quote": "“de dagelijkse, dringende behoeften van het leven aan de frontier”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

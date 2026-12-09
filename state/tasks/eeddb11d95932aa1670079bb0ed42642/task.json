@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 15877
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1150,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 806,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16175,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15072,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17325
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Na ‘We zijn traag geweest’, alinea over volharding",
+      "severity": "minor",
+      "source_quote": "“Even when we have been instant in season, we have not been so out of season”",
+      "suggested_fix": "“Zelfs wanneer we bereid waren te prediken wanneer het gelegen kwam, waren we dat niet wanneer het ongelegen kwam”",
+      "translation_quote": "“Zelfs wanneer we op tijd waren, waren we niet buiten de tijd”"
+    },
+    {
+      "location": "Schriftverwijzingen in de artikeltekst en ondertitel",
+      "severity": "minor",
+      "source_quote": "“Ro. 7:14”, “Ga. 6:2”, “Re. 2:3”, “Is. 21:8”, “1 Jn. 2:20”, “Re. 2:5”",
+      "suggested_fix": "Gebruik de gangbare Nederlandse boektitels of afkortingen, bijvoorbeeld “Rom. 7:14”, “Gal. 6:2”, “Openb. 2:3”, “Jes. 21:8”, “1 Joh. 2:20” en “Openb. 2:5”, met behoud van alle hoofdstuk- en versnummers.",
+      "translation_quote": "“Ro. 7:14”, “Ga. 6:2”, “Re. 2:3”, “Is. 21:8”, “1 Jn. 2:20”, “Re. 2:5”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:35+00:00",
   "id": "eeddb11d95932aa1670079bb0ed42642",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e503e9c83bd9ebf0b4095ea95aab80340b17ade835640f6f45781265ae0f745f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.132125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line beginning with S",
+      "severity": "minor",
+      "source_quote": "Singing",
+      "suggested_fix": "<strong>S</strong> cantar",
+      "translation_quote": "<strong>S</strong>om"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

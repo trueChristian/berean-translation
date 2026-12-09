@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphe 8\",\"severity\":\"major\",\"source_quote\":\"“jealousy, envy, strife, bigotry, or sectarian spirit”\",\"suggested_fix\":\"Remplacer la liste par : « la jalousie, l’envie, les querelles, l’intolérance ou l’esprit sectaire » afin de distinguer « bigotry » de « sectarian spirit ».\",\"translation_quote\":\"« la jalousie, l’envie, les querelles, le sectarisme ou l’esprit de division »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 489,
+    "content_evidence_truncated": false,
+    "content_sha256": "db7cc1bcbdec63c5bf2dd3d62eaf192c6764ec6ef3f0238d82afabb90992687b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4869,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3766,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5718
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, final sentence",
+      "severity": "minor",
+      "source_quote": "The half had not been told!",
+      "suggested_fix": "Det var ändå bara en bråkdel av det!",
+      "translation_quote": "Hälften har aldrig blivit berättad!"
+    },
+    {
+      "location": "Paragraph 11, sentence beginning “Jag hoppade ur sängen”",
+      "severity": "minor",
+      "source_quote": "As my Bible dropped open on the toilet seat",
+      "suggested_fix": "När min Bibel föll upp på toalettsitsen",
+      "translation_quote": "När min Bibel föll upp på toalettlocket"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

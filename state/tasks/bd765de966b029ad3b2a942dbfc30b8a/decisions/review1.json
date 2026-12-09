@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First section, paragraph beginning “As touching the spiritual state…”; Philippians 4:8 quotation",
+      "severity": "minor",
+      "source_quote": "“Whatsoever things are honest, whatsoever things are just, pure, lovely, and of good report”",
+      "suggested_fix": "«Όσα είναι σεμνά, όσα δίκαια, αγνά, αξιαγάπητα και έχουν καλή φήμη»",
+      "translation_quote": "«Όσα είναι αληθινά, όσα σεμνά, όσα δίκαια, όσα αγνά, όσα αξιαγάπητα και όσα έχουν καλή φήμη»"
+    },
+    {
+      "location": "Unbelieving wife section, final bullet; 2 Timothy 2:25–26 quotation",
+      "severity": "minor",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil”",
+      "suggested_fix": "«Να διδάσκεις με πραότητα όσους αντιτίθενται, μήπως ανανήψουν από την παγίδα του διαβόλου»",
+      "translation_quote": "«Να διδάσκεις με πραότητα όσους αντιτίθενται, μήπως ο Θεός τούς δώσει μετάνοια ώστε να ανανήψουν από την παγίδα του διαβόλου»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

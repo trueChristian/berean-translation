@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Referencias bíblicas: primer párrafo; segundo párrafo; citas de Romanos, Apocalipsis y Efesios",
+      "severity": "minor",
+      "source_quote": "“I Sam. 3:1”; “II Cor. 3:3”; “Rom. 4:17b”; “Rev. 3:18c”; “Rev. 3:20”; “Eph. 3:20”",
+      "suggested_fix": "Usar las formas convencionales en español para los nombres de los libros, conservando exactamente capítulos, versículos y letras: «1 Sam. 3:1», «2 Cor. 3:3», «Rom. 4:17b», «Apoc. 3:18c», «Apoc. 3:20» y «Ef. 3:20».",
+      "translation_quote": "«I Sam. 3:1»; «II Cor. 3:3»; «Rom. 4:17b»; «Rev. 3:18c»; «Rev. 3:20»; «Eph. 3:20»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

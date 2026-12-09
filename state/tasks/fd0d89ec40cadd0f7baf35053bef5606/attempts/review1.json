@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening epigraph, Scripture reference\",\"severity\":\"major\",\"source_quote\":\"“Little children, keep yourselves<br />from idols. Amen.” (John 5:21)\",\"suggested_fix\":\"Ubah referensinya menjadi “(1 Yohanes 5:21)” agar sesuai dengan kutipan dan rujukan eksplisit pada ayat terakhir surat 1 Yohanes di bagian penutup.\",\"translation_quote\":\"“Anak-anak kecil, jagalah dirimu<br />dari berhala-berhala. Amin.” (Yohanes 5:21)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "ecd4aca7023cf1b6d1b66becb9ff14e684eeae75bf6ef43bd199d73ab5e1569d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9225
+      },
+      "total_tokens": 9890
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, list under Philippians 4:7-8, fifth sub-item",
+      "severity": "major",
+      "source_quote": "<strong>Lovely</strong>—Research has proven that godly love cannot be portrayed over TV.",
+      "suggested_fix": "Remplacer <strong>Vertueux</strong> par <strong>Beau</strong> (ou <strong>Aimable</strong>) pour rendre « Lovely ».",
+      "translation_quote": "<strong>Vertueux</strong> — Des recherches ont prouvé que l’amour pieux ne peut pas être représenté à la télévision."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

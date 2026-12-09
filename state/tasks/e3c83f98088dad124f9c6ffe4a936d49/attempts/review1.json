@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8, Romans 8:22–23 quotation\",\"severity\":\"major\",\"source_quote\":\"“...we ourselves groan within ourselves, waiting for the adoption, to wit, the redemption of our body.”\",\"suggested_fix\":\"Ändra till exempelvis: ”...också vi själva suckar inom oss och väntar på barnaskapet, nämligen vår kropps återlösning.”\",\"translation_quote\":\"”...vi som har fått Anden som förstlingsgåva suckar inom oss och väntar på att bli Guds barn, på att vår kropp ska bli återlöst.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "b945e6243aef1ac48e777e4cbb3f2024b7d4104db9d8c568c3984eb388f9e425",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4727,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3624,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5553
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

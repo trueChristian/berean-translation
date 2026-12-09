@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Perhaps we think revealing weakness…”\",\"severity\":\"major\",\"source_quote\":\"“After all, isn’t our weakness a lack of availing ourselves of God’s grace?”\",\"suggested_fix\":\"הרי חולשתנו אינה מעידה על כך שאיננו נשענות על חסדו של אלוהים?\",\"translation_quote\":\"״הרי חולשתנו אינה מעידה על כך שאיננו נזקקות לחסדו של אלוהים?״\"},{\"location\":\"Paragraph beginning “Our enemy offers cover…”\",\"severity\":\"major\",\"source_quote\":\"“He provides a faultless, impenetrable helmet”\",\"suggested_fix\":\"״הוא מספק קסדה ללא רבב ובלתי חדירה״\",\"translation_quote\":\"״הוא מספק קסדה ללא רבב וחדירת־מכשולים״\"},{\"location\":\"Paragraph beginning “So, we unload our grievances to ‘Alice’…”\",\"severity\":\"major\",\"source_quote\":\"“Alice does not know my besetting sins, nor what a wretch I was in the situation I’m reporting to her.”\",\"suggested_fix\":\"״אליס אינה מכירה את החטאים שאני נוטה להם, וגם לא יודעת איזה אדם אומלל וחוטא הייתי במצב שעליו אני מדווחת לה.״\",\"translation_quote\":\"״אליס אינה מכירה את החטאים שאני נוטה להם, וגם לא יודעת כמה אומללה הייתי במצב שעליו אני מדווחת לה.״\"},{\"location\":\"Paragraph beginning “Is our veneer a blessing or a hindrance?”\",\"severity\":\"minor\",\"source_quote\":\"“friends from a non-plain background”\",\"suggested_fix\":\"״חברות מרקע שאינו שייך לקהילה ה׳פשוטה׳״\",\"translation_quote\":\"״חברות מרקע שאינו ׳פשוט׳״\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1828,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a9dcd7137ef4949d520a728a0da76d7e90d1226af428b56bd3219570ab601ad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8731
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

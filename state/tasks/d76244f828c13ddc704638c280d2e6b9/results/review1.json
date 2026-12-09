@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d191f7bc-ada4-49ce-a110-7a4c590ef0dc",
+    "response_id": "chatcmpl-EtENXevNSY4p9dL9D7Xrz2h8SIrKv",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 850,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15149,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14046,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16099
+    }
+  },
+  "received_at": "2026-12-09T18:16:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third examination, Tharacus’s response to the Proconsul",
+        "severity": "minor",
+        "source_quote": "“Woe shall come upon them.”",
+        "suggested_fix": "«Συμφορά θα τους βρει.»",
+        "translation_quote": "«Αλίμονο θα τους βρει.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

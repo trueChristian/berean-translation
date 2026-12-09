@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Заключительное стихотворение, строки E, M, A, R",
+      "severity": "minor",
+      "source_quote": "“Encouraging / Memories / Arrangements / Resting”",
+      "suggested_fix": "Заменить эти строки русскими соответствиями по смыслу: «Ободрение», «Воспоминания», «Подготовка» (или другой точный вариант для “Arrangements”), «Отдых». При необходимости скорректировать акростих, чтобы не подменять значения исходных слов.",
+      "translation_quote": "«Единство / Мысли / Атмосфера / Радость покоя»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

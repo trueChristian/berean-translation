@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph quoting 1 Samuel 15:23",
+      "severity": "major",
+      "source_quote": "“Because thou hast (I have) rejected the word of the Lord, he hath also rejected thee.”",
+      "suggested_fix": "“Omdat ek die woord van die Here verwerp het, het Hy my ook verwerp.”",
+      "translation_quote": "“Omdat jy die woord van die Here verwerp het, het Hy jou ook verwerp.”"
+    },
+    {
+      "location": "Closing SEMINAR poem, E and M lines",
+      "severity": "minor",
+      "source_quote": "“Encouraging / Memories”",
+      "suggested_fix": "Replace the English or nonstandard words with Afrikaans equivalents, for example “Aanmoediging” and “Herinneringe,” while retaining the poem’s structure.",
+      "translation_quote": "“Encourageer / Memories”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

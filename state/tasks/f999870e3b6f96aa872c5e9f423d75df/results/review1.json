@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6fb7c043-7aa8-42ee-89f4-2839e4ed851b",
+    "response_id": "chatcmpl-EtDrtOvF1hiy4Y3lYs69F9wFviw3T",
+    "usage": {
+      "completion_tokens": 345,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 248,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2240
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, third stanza, first line",
+        "severity": "minor",
+        "source_quote": "God hath not promised smooth roads and wide,",
+        "suggested_fix": "Dios no ha prometido caminos lisos y anchos,",
+        "translation_quote": "Dios no ha prometido caminos llanos y anchos,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

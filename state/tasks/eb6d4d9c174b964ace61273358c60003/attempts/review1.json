@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"दूसरा अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"In no case is this truth of a conditional promise more important to notice than in regard to the baptism of the Holy Ghost.\",\"suggested_fix\":\"शर्त के साथ दी गई प्रतिज्ञा के इस सत्य पर ध्यान देना पवित्र आत्मा के बपतिस्मे के संदर्भ में जितना महत्वपूर्ण है, उतना किसी और संदर्भ में नहीं।\",\"translation_quote\":\"शर्त के साथ दी गई प्रतिज्ञा का यह सत्य पवित्र आत्मा के बपतिस्मे के संबंध में ध्यान देने से अधिक किसी और बात में महत्वपूर्ण नहीं है।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1033,
+    "content_evidence_truncated": false,
+    "content_sha256": "228c89f7c7e1be60bbba2b76f98a07d5bec900675ae424bbbdfcb5c42af853e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5913
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

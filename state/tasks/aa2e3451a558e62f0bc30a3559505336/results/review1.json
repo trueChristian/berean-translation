@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08ab110c-b078-4e32-a658-cc428a9ae39b",
+    "response_id": "chatcmpl-EtDsXQKdFPgTBNGlA0aFO5AD36SAV",
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 435,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4313
+    }
+  },
+  "received_at": "2026-12-09T18:16:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe sur Job 1:5",
+        "severity": "minor",
+        "source_quote": "“according to the number of them all.”",
+        "suggested_fix": "« selon le nombre total de ses enfants »",
+        "translation_quote": "« selon leur nombre à tous »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

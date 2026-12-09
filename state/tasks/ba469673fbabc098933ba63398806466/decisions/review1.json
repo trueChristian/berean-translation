@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “We do not know how long the mother…”; quotation of Galatians 5:22",
+      "severity": "major",
+      "source_quote": "“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness”",
+      "suggested_fix": "«Ο καρπός του Πνεύματος είναι αγάπη, χαρά, ειρήνη, μακροθυμία, πραότητα»",
+      "translation_quote": "«Ο δε καρπός του Πνεύματος είναι αγάπη, χαρά, ειρήνη, μακροθυμία, χρηστότης»"
+    },
+    {
+      "location": "Heading “1. Lonely Wrestlings”",
+      "severity": "minor",
+      "source_quote": "Lonely Wrestlings",
+      "suggested_fix": "<h3>1. Μοναχικοί αγώνες</h3>",
+      "translation_quote": "<h3>1. Μοναχικές πάλης</h3>"
+    },
+    {
+      "location": "Paragraph beginning “It is remarkable how different…”",
+      "severity": "minor",
+      "source_quote": "It is remarkable how different is the mental stimulus…",
+      "suggested_fix": "Είναι αξιοσημείωτο πόσο διαφορετικό νοητικό ερέθισμα χρειάζεται…",
+      "translation_quote": "Είναι αξιοσημείωσο πόσο διαφορετικό νοητικό ερέθισμα χρειάζεται…"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

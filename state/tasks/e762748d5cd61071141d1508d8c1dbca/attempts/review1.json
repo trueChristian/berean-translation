@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Légende de l’image 2, citation de Genèse 18:19a\",\"severity\":\"major\",\"source_quote\":\"“For I know him, that he will command his children and his household after him”\",\"suggested_fix\":\"« Car je le connais : il commandera à ses enfants et à sa maison après lui, et ils garderont la voie de l’Éternel.... » Gen 18:19a\",\"translation_quote\":\"« Car je l’ai choisi, afin qu’il commande à ses enfants et à sa maison après lui, et qu’ils gardent la voie de l’Éternel.... » Gen 18:19a\"},{\"location\":\"Dernière liste à puces, citation de 2 Timothée 2:25-26\",\"severity\":\"major\",\"source_quote\":\"“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”\",\"suggested_fix\":\"« instruisant avec douceur ceux qui s’opposent, dans l’espoir qu’ils pourront se dégager du piège du diable, qui les tient captifs à sa volonté » (2 Tim 2:25, 26).\",\"translation_quote\":\"« instruisant avec douceur ceux qui s’opposent, dans l’espoir que Dieu leur donnera de se repentir pour connaître la vérité, et de revenir à leur bon sens en se dégageant du piège du diable, qui les tient captifs à sa volonté » (2 Tim 2:25, 26).\"},{\"location\":\"Liste sur l’épouse croyante, citation de Proverbes 31:30\",\"severity\":\"minor\",\"source_quote\":\"“Favor is deceitful, and beauty is vain”\",\"suggested_fix\":\"« Le charme est trompeur, et la beauté est vaine ; mais la femme qui craint le Seigneur sera louée » (Prov 31:30).\",\"translation_quote\":\"« La grâce est trompeuse, et la beauté est vaine ; mais la femme qui craint le Seigneur sera louée » (Prov 31:30).\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1781,
+    "content_evidence_truncated": false,
+    "content_sha256": "e561e20415217f61813140d7dd0dee671221d807292f97961461340b3052162e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11534
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

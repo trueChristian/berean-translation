@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “A memória fixa todas as impressões”\",\"severity\":\"minor\",\"source_quote\":\"“summoned by an inevitable remembrancer”\",\"suggested_fix\":\"“convocado por um lembrete inevitável”\",\"translation_quote\":\"“convocado por um memorialista inevitável”\"},{\"location\":\"Paragraph beginning “Isso não deveria acontecer”\",\"severity\":\"minor\",\"source_quote\":\"“The truly religious man will be as sweet in irritating gnat stings as in crushing calamities”\",\"suggested_fix\":\"“O homem verdadeiramente religioso será tão gentil diante das irritantes picadas de mosquitos quanto diante de calamidades esmagadoras”\",\"translation_quote\":\"“O homem verdadeiramente religioso será tão sereno diante das irritantes picadas de mosquitos quanto diante de calamidades esmagadoras”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 883,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f9c15e856d384c65b0859b03e3a627aaf44aa28f1656639a70bf323bbea2059",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11305,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10202,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12162
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

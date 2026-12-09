@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d6bfe4d-5f12-4e8a-ad04-899cde1c55f2",
+    "response_id": "chatcmpl-EtDrufNdajfONyjZuEElaldJtFixU",
+    "usage": {
+      "completion_tokens": 747,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4179
+    }
+  },
+  "received_at": "2026-12-09T18:16:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, paragraph beginning «Så vi kan prise Faderen»",
+        "severity": "minor",
+        "source_quote": "heal the instability;",
+        "suggested_fix": "helbred ustadigheten;",
+        "translation_quote": "leg lægedom for ustadigheten;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

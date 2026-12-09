@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1550b1a2-0f9a-47d6-b360-a52947a8a6b5",
+    "response_id": "chatcmpl-EtENI4lO4XVhrGFOnB4eKpPd1gfZN",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8473
+    }
+  },
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “La oss grunne på noen av de indre kreftene”",
+        "severity": "major",
+        "source_quote": "God began to “call those things which be not as though they were” (Rom. 4:17b).",
+        "suggested_fix": "Gud begynte å «kalle fram det som ikke er, som om det var» (Rom. 4:17b).",
+        "translation_quote": "Gud begynte å «kalle på det som ikke er, som om det var» (Rom. 4:17b)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

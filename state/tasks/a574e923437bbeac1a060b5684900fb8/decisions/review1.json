@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“his master’s fatal illness”",
+      "suggested_fix": "Replace “מחלתו הקשה” with “מחלתו הסופנית” to preserve that the illness is fatal.",
+      "translation_quote": "„...וסיפרו לו על מחלתו הקשה של אדונו.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

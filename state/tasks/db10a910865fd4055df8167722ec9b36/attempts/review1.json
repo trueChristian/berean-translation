@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第一部分，关于腓立比书 4:8 的引文\",\"severity\":\"minor\",\"source_quote\":\"‘Whatsoever things are honest, whatsoever things are just, pure, lovely, and of good report’\",\"suggested_fix\":\"“凡是可敬的、公义的、清洁的、可爱的、有美名的事”\",\"translation_quote\":\"“凡是真实的、可敬的、公义的、清洁的、可爱的、有美名的事”\"},{\"location\":\"妻子为信徒时的第一条\",\"severity\":\"minor\",\"source_quote\":\"‘For her price is far above rubies’\",\"suggested_fix\":\"“她的价值远胜过红宝石”\",\"translation_quote\":\"“她的价值远胜过珍珠”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 697,
+    "content_evidence_truncated": false,
+    "content_sha256": "6291de7ebc037c7fbd98f7df16f8daa019214a48e89311ca9b03de71b3d6f7ec",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10420,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9317,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11376
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

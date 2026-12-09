@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3155
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 933,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 720,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3509,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2406,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4442
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Texas letter, final sentence",
+      "severity": "major",
+      "source_quote": "“purity of heart and singleness of mind is life to a decaying world”",
+      "suggested_fix": "Vervang “eenheid van geest” door “een onverdeelde geest” om de betekenis van singleness of mind te behouden.",
+      "translation_quote": "“zuiverheid van hart en eenheid van geest betekenen leven voor een wereld die aan het wegkwijnen is”"
+    },
+    {
+      "location": "Japan letter, final paragraph",
+      "severity": "minor",
+      "source_quote": "“the 2 books I have written in paperback”",
+      "suggested_fix": "Vervang “die ik in paperback heb geschreven” door “die ik als paperback heb uitgegeven” of “die in paperbackformaat zijn verschenen”.",
+      "translation_quote": "“de twee boeken te sturen die ik in paperback heb geschreven”"
+    }
+  ],
   "id": "df3c2b756a741bb06c20277ccef1ea14",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "nld",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/88d1513992952fbec0016597a26f2a093397b076848bcfd41b946eef898a7b2a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086954,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1d4247c27365d9188e4e9ef69a69db78677179ff6482597cb4cad18b4ca6a875",
   "translation_model_actual": "gpt-6-luna"

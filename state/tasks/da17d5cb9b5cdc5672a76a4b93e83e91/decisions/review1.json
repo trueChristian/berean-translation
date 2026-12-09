@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “La oss grunne på noen av de indre kreftene”",
+      "severity": "major",
+      "source_quote": "God began to “call those things which be not as though they were” (Rom. 4:17b).",
+      "suggested_fix": "Gud begynte å «kalle fram det som ikke er, som om det var» (Rom. 4:17b).",
+      "translation_quote": "Gud begynte å «kalle på det som ikke er, som om det var» (Rom. 4:17b)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

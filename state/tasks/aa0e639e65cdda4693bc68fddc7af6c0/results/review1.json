@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fae2ecff-73ff-4a96-980d-4222fa69495d",
+    "response_id": "chatcmpl-EtDsL0ekpAEzh5nuloects9R0zVUh",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2262,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1159,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3004
+    }
+  },
+  "received_at": "2026-12-09T18:16:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first poem stanza, line 2",
+        "severity": "minor",
+        "source_quote": "Now I owe my all to Thee;",
+        "suggested_fix": "اب میں تیرا ہر طرح سے مقروض ہوں؛",
+        "translation_quote": "اب میں اپنا سب کچھ تیرا مقروض ہوں؛"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

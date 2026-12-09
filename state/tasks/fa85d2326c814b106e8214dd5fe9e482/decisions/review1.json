@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Rom. 7:14",
+      "severity": "major",
+      "source_quote": "“I am carnal, sold under sin.” Ro. 7:14",
+      "suggested_fix": "Ändra citatet till ”Jag är köttslig, såld under synden.”",
+      "translation_quote": "”Jag är köttslig, såld till synden.” Rom. 7:14"
+    },
+    {
+      "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Romarbrevet 15:2",
+      "severity": "major",
+      "source_quote": "“Let every one of us please his neighbor for his good to edification.”",
+      "suggested_fix": "Ändra citatet till ”Var och en av oss ska leva sin nästa till behag, för hans bästa och uppbyggelse.”",
+      "translation_quote": "”Var och en av oss ska leva sin nästa till behag, till hans bästa och uppbyggelse.”"
+    },
+    {
+      "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Gal. 6:2",
+      "severity": "major",
+      "source_quote": "“We have not borne ‘one another’s burdens, and so fulfill the law of Christ.’ Ga. 6:2”",
+      "suggested_fix": "Behåll bibelcitatet men placera hänvisningen efter det: ”Vi har inte burit ’varandras bördor och så uppfyllt Kristi lag’. Gal. 6:2”",
+      "translation_quote": "”Vi har inte burit ’varandras bördor och så uppfyllt Kristi lag’.” Gal. 6:2"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

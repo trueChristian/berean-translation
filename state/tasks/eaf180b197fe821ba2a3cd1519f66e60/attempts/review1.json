@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Andronicus’s answer about the life-giving word\",\"severity\":\"major\",\"source_quote\":\"“The quickening word, by which we are quickened, teaches us that our Lord is in heaven, who works in our hearts the living hope of our blessed resurrection from the dead.”\",\"suggested_fix\":\"”Det livgivande ordet, genom vilket vi får liv, lär oss att vår Herre är i himlen och verkar det levande hoppet om vår saliga uppståndelse från de döda i våra hjärtan.”\",\"translation_quote\":\"”Det livgivande ordet, genom vilket vi får liv, lär oss att vår Herre är i himlen och i våra hjärtan verkar det levande hoppet om vår saliga uppståndelse från de döda.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 747,
+    "content_evidence_truncated": false,
+    "content_sha256": "4fcf363e64eeab847776a0b89c5c3454828cd357e56f00bb823443d7728726a4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14169
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

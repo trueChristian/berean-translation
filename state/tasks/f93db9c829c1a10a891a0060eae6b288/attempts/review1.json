@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea onder “Beste broeders”, zin over de vrouwen in de gevangenis\",\"severity\":\"minor\",\"source_quote\":\"“the ladies in our county jail”\",\"suggested_fix\":\"Vervang “de vrouwen in de gevangenis van onze county” door “de vrouwen in de gevangenis van onze county (district)” of een andere natuurlijke aanduiding voor de plaatselijke countygevangenis.\",\"translation_quote\":\"“de vrouwen in de gevangenis van onze county”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 513,
+    "content_evidence_truncated": false,
+    "content_sha256": "daf11d3b4aed5e5b401d03c4176b4824dc742f3f7a52058475c1b4df5274fbbd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4781
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

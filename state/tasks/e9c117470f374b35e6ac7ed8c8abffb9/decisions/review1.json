@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Premier paragraphe",
+      "severity": "major",
+      "source_quote": "“lest I come and smite the earth with a curse.” (Mal 4:6)",
+      "suggested_fix": "« de peur que je ne vienne frapper la terre de malédiction. » (Mal 4:6)",
+      "translation_quote": "« de peur que je ne vienne frapper la terre d’interdit. » (Mal 4:6)"
+    },
+    {
+      "location": "Paragraphe sur le contenu du livre",
+      "severity": "major",
+      "source_quote": "“techniques, antidotes and strategies”",
+      "suggested_fix": "« techniques, remèdes et stratégies »",
+      "translation_quote": "« techniques, anecdotes et stratégies »"
+    },
+    {
+      "location": "Paragraphe sur les responsabilités des hommes chrétiens",
+      "severity": "major",
+      "source_quote": "“Our wives should have the ‘glow-ry’ shine on their faces.”",
+      "suggested_fix": "« Nos épouses devraient avoir sur le visage un éclat glorieux. »",
+      "translation_quote": "« Le visage de nos épouses devrait rayonner de gloire. »"
+    },
+    {
+      "location": "Liste des bénéfices, troisième élément",
+      "severity": "minor",
+      "source_quote": "“a strong willed child”",
+      "suggested_fix": "« un enfant au caractère bien affirmé »",
+      "translation_quote": "« un enfant à la forte volonté »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

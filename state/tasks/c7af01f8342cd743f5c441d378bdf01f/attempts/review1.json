@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang Perpuluhan Mc\",\"severity\":\"minor\",\"source_quote\":\"“whatever stray dollars happen to be left in the wallet”\",\"suggested_fix\":\"“berapa pun uang dolar yang kebetulan tersisa di dompet”\",\"translation_quote\":\"“berapa pun uang receh yang kebetulan tersisa di dompet”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 369,
+    "content_evidence_truncated": false,
+    "content_sha256": "23b8e81c980ad83c14f13d7f035955347f0f960bcf426068efab105961d218c2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3603
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

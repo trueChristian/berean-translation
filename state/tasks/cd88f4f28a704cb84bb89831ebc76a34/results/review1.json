@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b7ff83ea-01ab-45cf-ab9b-543eebdf9998",
+    "response_id": "chatcmpl-EtDrgejelnrcmfWKgWmYWeL7hSuLn",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12653
+    }
+  },
+  "received_at": "2026-12-09T18:16:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Hebrews 10:22–24 quotation",
+        "severity": "major",
+        "source_quote": "“hold fast the profession of your faith without wavering—for He is faithful that promised!”",
+        "suggested_fix": "Sostituire «serbi ferma la professione della nostra speranza, senza vacillare» con «serbi ferma la professione della nostra fede, senza vacillare».",
+        "translation_quote": "«serbi ferma la professione della nostra speranza, senza vacillare, perché fedele è colui che ha fatto le promesse!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fea596d4-7ed5-48e9-9566-7f32835d841b",
+    "response_id": "chatcmpl-EtDsAaFv5QI9vEgEFk2IiPD5iK0oO",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9277
+    }
+  },
+  "received_at": "2026-12-09T18:16:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dernier paragraphe, phrase « Il faut renoncer… »",
+        "severity": "minor",
+        "source_quote": "The sovereignty of a thing must be handed over before an exchange can occur",
+        "suggested_fix": "« La souveraineté sur une chose doit être remise avant qu’un échange puisse avoir lieu »",
+        "translation_quote": "Il faut renoncer à la propriété d’une chose avant qu’un échange puisse avoir lieu"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

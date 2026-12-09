@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה אחרונה\",\"severity\":\"major\",\"source_quote\":\"“Salvation is too precious, the Saviour too loving, eternity too long, and the opportunities to be saved too numerous to justify anyone going on in an unsaved condition.”\",\"suggested_fix\":\"החליפו את „הישועה יקרה מכדי לוותר עליה” ב„הישועה יקרה מדי”; כך נשמרת הטענה שהישועה יקרה מכדי להצדיק המשך חיים ללא ישועה.\",\"translation_quote\":\"„הישועה יקרה מכדי לוותר עליה, המושיע אוהב מדי, הנצח ארוך מדי, וההזדמנויות להיוושע רבות מדי, מכדי להצדיק המשך חיים ללא ישועה.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 804,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac09f8335c71c0d8ec3dd83c344514a3aab2ec03ddc80b3aec054251deca1bd3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4886
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third paragraph\",\"severity\":\"minor\",\"source_quote\":\"“None at all.” answered the king.\",\"suggested_fix\":\"“Nenhum”, respondeu o rei.\",\"translation_quote\":\"“Nenhum.”, respondeu o rei.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 278,
+    "content_evidence_truncated": false,
+    "content_sha256": "914186af87dc6eeb54a6ade0821e0b35f761185ee79f0a3df6c340a47d3117e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 323,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 242,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1896,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 793,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2219
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

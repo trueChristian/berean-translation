@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, citation de Proverbes 1:32\",\"severity\":\"major\",\"source_quote\":\"“the prosperity of fools shall destroy them”\",\"suggested_fix\":\"« la prospérité des insensés les perdra »\",\"translation_quote\":\"« l’insouciance des insensés les perdra »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "74f00f28905c68a611bef4695426c8a097cb17a31af7b7961c01bac5a60f260c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2130,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1027,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2704
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

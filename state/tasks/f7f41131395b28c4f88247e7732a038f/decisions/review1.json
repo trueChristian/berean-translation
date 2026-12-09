@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Γινόταν μαρτυρία…»",
+      "severity": "major",
+      "source_quote": "Sinners were testified to and invited to come to Christ and the church.",
+      "suggested_fix": "Οι αμαρτωλοί άκουγαν μαρτυρίες και καλούνταν να έρθουν στον Χριστό και στην εκκλησία.",
+      "translation_quote": "Γινόταν μαρτυρία για τους αμαρτωλούς και τους καλούσαν να έρθουν στον Χριστό και στην εκκλησία."
+    },
+    {
+      "location": "HTML, paragraph beginning «Ο αδελφός Τζορτζ…»",
+      "severity": "minor",
+      "source_quote": "He made applications and named things",
+      "suggested_fix": "Έκανε εφαρμογές και κατονομάζε πράγματα",
+      "translation_quote": "Έκανε εφαρμογές και κατονομάζε πράγματα"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

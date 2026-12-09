@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c6c0eac-79ed-4d7c-a237-d7b9f5d32500",
+    "response_id": "chatcmpl-EtDrdtGECZJ4v1hAvITBFip4q3ooz",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10075,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8972,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10855
+    }
+  },
+  "received_at": "2026-12-09T18:16:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “2 تواریخ 16:9”",
+        "severity": "major",
+        "source_quote": "“please do not sell it; fix it once for all with a huge wrench or sledgehammer, in the name of Jesus.”",
+        "suggested_fix": "“براہِ کرم اسے بیچیں نہیں؛ یسوع کے نام میں ایک بڑے پانے یا بھاری ہتھوڑے سے اسے ہمیشہ کے لیے توڑ دیں۔”",
+        "translation_quote": "“براہِ کرم اسے بیچیں نہیں؛ یسوع کے نام میں ایک بڑے پانے یا بھاری ہتھوڑے سے اسے ہمیشہ کے لیے ٹھیک کر دیں۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

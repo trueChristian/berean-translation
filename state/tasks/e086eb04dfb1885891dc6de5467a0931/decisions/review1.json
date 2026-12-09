@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe d’ouverture de la scène avec Edna",
+      "severity": "major",
+      "source_quote": "“Washing and cooking for a dozen relief workers was strenuous work for Edna.”",
+      "suggested_fix": "Remplacer « bénévoles » par « travailleurs humanitaires » ou une formulation équivalente qui ne précise pas qu’ils étaient bénévoles.",
+      "translation_quote": "« Laver et cuisiner pour une douzaine de bénévoles était un travail épuisant pour Edna. »"
+    },
+    {
+      "location": "Citation de 1 Pierre 3:8, intertitre 2",
+      "severity": "major",
+      "source_quote": "“be pitiful, be courteous”",
+      "suggested_fix": "Remplacer « humbles » par « courtoises » afin de rendre « be courteous »; par exemple : « …miséricordieuses, courtoises. »",
+      "translation_quote": "« …miséricordieuses, humbles. »"
+    },
+    {
+      "location": "Paragraphe commençant par « “Soyez miséricordieuses.” »",
+      "severity": "minor",
+      "source_quote": "“My Spanish Bible says merciful.”",
+      "suggested_fix": "Remplacer « compatissantes » par « miséricordieuses », conformément au terme anglais « merciful » et à la phrase précédente.",
+      "translation_quote": "« Dans ma Bible espagnole, il est écrit “compatissantes”. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

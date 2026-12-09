@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 12263
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1439,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1103,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12580,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11477,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14019
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First section, paragraph beginning “As touching the spiritual state…”; Philippians 4:8 quotation",
+      "severity": "minor",
+      "source_quote": "“Whatsoever things are honest, whatsoever things are just, pure, lovely, and of good report”",
+      "suggested_fix": "«Όσα είναι σεμνά, όσα δίκαια, αγνά, αξιαγάπητα και έχουν καλή φήμη»",
+      "translation_quote": "«Όσα είναι αληθινά, όσα σεμνά, όσα δίκαια, όσα αγνά, όσα αξιαγάπητα και όσα έχουν καλή φήμη»"
+    },
+    {
+      "location": "Unbelieving wife section, final bullet; 2 Timothy 2:25–26 quotation",
+      "severity": "minor",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil”",
+      "suggested_fix": "«Να διδάσκεις με πραότητα όσους αντιτίθενται, μήπως ανανήψουν από την παγίδα του διαβόλου»",
+      "translation_quote": "«Να διδάσκεις με πραότητα όσους αντιτίθενται, μήπως ο Θεός τούς δώσει μετάνοια ώστε να ανανήψουν από την παγίδα του διαβόλου»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:15+00:00",
   "id": "bd765de966b029ad3b2a942dbfc30b8a",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/84253079e49e8a2673852ea117adf61df972c770a49070ef91f5aa0263a56dd3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.091064,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

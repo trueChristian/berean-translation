@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22d4899e-4ada-433f-937a-1398150f035a",
+    "response_id": "chatcmpl-EtDs2KYzslax4FlHcH1AK38yBdVAE",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6013
+    }
+  },
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "পঞ্চম অনুচ্ছেদ, বন্ধুর উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "the housemaid, who was brought to Jesus in my family",
+        "suggested_fix": "আমার পরিবারের যে গৃহকর্মীকে যিশুর কাছে আনা হয়েছিল",
+        "translation_quote": "আমার পরিবারের যে গৃহকর্মী যিশুর কাছে এসেছিল"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe sous « L’Ishmaël d’Abraham »\",\"severity\":\"major\",\"source_quote\":\"“Coming back from the battle after rescuing his brother Lot”\",\"suggested_fix\":\"« De retour de la bataille où il avait secouru son frère Lot »\",\"translation_quote\":\"« De retour de la bataille où il avait secouru son neveu Lot »\"},{\"location\":\"Dernier paragraphe, citation d’Hébreux 10:22-24\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering”\",\"suggested_fix\":\"« retenons fermement la profession de notre foi, sans fléchir »\",\"translation_quote\":\"« retenons fermement l’espérance que nous professons, sans fléchir »\"},{\"location\":\"Paragraphe sous « Chassez la servante et son fils »\",\"severity\":\"major\",\"source_quote\":\"“The Ishmael of carnality in our souls”\",\"suggested_fix\":\"« L’Ismaël de la nature charnelle dans nos âmes »\",\"translation_quote\":\"« L’Ismaël de la sensualité dans nos âmes »\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1043,
+    "content_evidence_truncated": false,
+    "content_sha256": "9df5a7543e691f15c10f05a0a47d5f52d74606a267416a1a5c1fce0f438dbce7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11797,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10694,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12534
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

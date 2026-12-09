@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo dopo la citazione lunga, «Trentatré anni fa…»",
+      "severity": "minor",
+      "source_quote": "We had “crop damage” and even “crop failure.”",
+      "suggested_fix": "Abbiamo subito «danni al raccolto» e persino «mancati raccolti».",
+      "translation_quote": "Abbiamo subito «danni al raccolto» e persino «perdite totali»."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

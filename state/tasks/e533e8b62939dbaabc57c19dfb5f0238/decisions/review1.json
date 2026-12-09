@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "Our culture demands convenience Christianity.",
+      "suggested_fix": "Nuestra cultura exige un cristianismo de conveniencia.",
+      "translation_quote": "Nuestra cultura exige un cristianismo cómodo."
+    },
+    {
+      "location": "Paragraph beginning “El programa McJuventud”",
+      "severity": "major",
+      "source_quote": "It’s designed to give the kids what they want and to teen-sit them",
+      "suggested_fix": "Está diseñado para darles a los niños lo que quieren y para supervisarlos o entretenerlos",
+      "translation_quote": "Está diseñado para darles a los niños lo que quieren y cuidarlos como si fueran adolescentes"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

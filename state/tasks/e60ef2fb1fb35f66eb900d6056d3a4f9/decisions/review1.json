@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 8",
+      "severity": "major",
+      "source_quote": "“jealousy, envy, strife, bigotry, or sectarian spirit”",
+      "suggested_fix": "Remplacer la liste par : « la jalousie, l’envie, les querelles, l’intolérance ou l’esprit sectaire » afin de distinguer « bigotry » de « sectarian spirit ».",
+      "translation_quote": "« la jalousie, l’envie, les querelles, le sectarisme ou l’esprit de division »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

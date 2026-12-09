@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Third reader letter, salutation",
+      "severity": "major",
+      "source_quote": "Dearest Charity Christian Family,",
+      "suggested_fix": "چیریٹی کرسچن فیملی کے عزیز ترین افراد،",
+      "translation_quote": "خیراتی مسیحی خاندان کے عزیز ترین افراد،"
+    },
+    {
+      "location": "First reader letter",
+      "severity": "minor",
+      "source_quote": "I am trying to live a plain and simple lifestyle.",
+      "suggested_fix": "میں سادہ اور صاف ستھرا طرزِ زندگی اپنانے کی کوشش کر رہی ہوں۔",
+      "translation_quote": "میں سادہ اور بے تکلف طرزِ زندگی اپنانے کی کوشش کر رہی ہوں۔"
+    },
+    {
+      "location": "Final reader letter",
+      "severity": "minor",
+      "source_quote": "the lost Japanese whom I am reaching with the Gospel of Christ",
+      "suggested_fix": "اُن جاپانی لوگوں کے لیے جو نجات سے محروم ہیں اور جن تک میں مسیح کی خوشخبری پہنچا رہا ہوں",
+      "translation_quote": "اُن گم شدہ جاپانی لوگوں کے لیے جن تک میں مسیح کی خوشخبری پہنچا رہا ہوں"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

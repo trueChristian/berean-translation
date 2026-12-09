@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3dc3d1a-529d-4379-98d6-d68dd175fc85",
+    "response_id": "chatcmpl-EtDs40pCjhhJ7aG1i6nIBhMb4ALHi",
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5885
+    }
+  },
+  "received_at": "2026-12-09T18:16:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, the friend’s anecdote",
+        "severity": "minor",
+        "source_quote": "the housemaid, who was brought to Jesus in my family",
+        "suggested_fix": "העוזרת, שהובאה אל ישוע במשפחתי",
+        "translation_quote": "עוזרת הבית, שהובאה אל ישוע בביתי"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

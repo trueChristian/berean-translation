@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Основной текст, абзац «На вас лежит обязанность…»",
+      "severity": "major",
+      "source_quote": "it gives you no license to distracting carefulness; neither does it allow you to strive to grasp the world in your heart, or bank account",
+      "suggested_fix": "«оно не даёт вам права предаваться чрезмерным заботам; оно также не позволяет стремиться завладеть миром ни сердцем, ни банковским счётом»",
+      "translation_quote": "оно не даёт вам права предаваться удушающим заботам; оно также не позволяет стремиться всем сердцем и всем счётом в банке завладеть миром"
+    },
+    {
+      "location": "Основной текст, абзац «Итак, говорю я…»",
+      "severity": "major",
+      "source_quote": "(Eph 5:8, 29)",
+      "suggested_fix": "Исправить ссылку на «(Еф. 5:28, 29)» только если подтверждено английским оригиналом издания; в предоставленном источнике стоит «Еф. 5:8, 29», поэтому сохранить именно «(Еф. 5:8, 29)».",
+      "translation_quote": "(Еф. 5:28, 29)"
+    },
+    {
+      "location": "Список об обязанностях перед неверующей женой, пункт 1",
+      "severity": "major",
+      "source_quote": "Labor seriously after a sense of her miserable state, that your heart may yearn towards her soul.",
+      "suggested_fix": "«Серьёзно постарайтесь осознать её бедственное состояние, чтобы ваше сердце сострадало её душе»",
+      "translation_quote": "Всерьёз задумайтесь о её несчастном состоянии, чтобы ваше сердце возжелало спасения её души."
+    },
+    {
+      "location": "Подпись под изображением, цитата Быт. 18:19а",
+      "severity": "major",
+      "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
+      "suggested_fix": "Перевести цитату согласно напечатанному тексту: «Ибо Я знаю его: он заповедает сынам своим и дому своему после себя, и они будут ходить путём Господним…»",
+      "translation_quote": "«Ибо Я избрал его для того, чтобы он заповедал сынам своим и дому своему после себя, ходить путём Господним...»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

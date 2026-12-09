@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 3",
+      "severity": "minor",
+      "source_quote": "“To stores of treasures their way shall win.”",
+      "suggested_fix": "“ska finna vägen till skatter i överflöd.”",
+      "translation_quote": "“ska vinna tillgång till skatter i överflöd.”"
+    },
+    {
+      "location": "HTML, poem stanza 3",
+      "severity": "minor",
+      "source_quote": "“the joys prepared for the Lord’s beloved, / To those who seek them alone revealed”",
+      "suggested_fix": "“den glädje som beretts åt Herrens älskade, / och som bara uppenbaras för dem som söker den” → “de glädjeämnen som beretts åt Herrens älskade / och som bara uppenbaras för dem som söker dem”",
+      "translation_quote": "“den glädje som beretts åt Herrens älskade, / och som bara uppenbaras för dem som söker den”"
+    },
+    {
+      "location": "HTML, poem stanza 3",
+      "severity": "minor",
+      "source_quote": "“the Master’s dwelling”",
+      "suggested_fix": "“Mästarens boning”",
+      "translation_quote": "“Mäst arens boning”"
+    },
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "“framed by stonework”",
+      "suggested_fix": "“En kyrkport inramad av sten och höstlöv.”",
+      "translation_quote": "“En kyrkport inramad av stenarbete och höstlöv.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

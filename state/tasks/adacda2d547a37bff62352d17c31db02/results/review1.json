@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "25b75a86-cfdd-4eb1-8e77-b7d277157bbd",
+    "response_id": "chatcmpl-EtDs3arKdhAIyApS8t08WsTmOGAeO",
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 754,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5052
+    }
+  },
+  "received_at": "2026-12-09T18:16:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“or are you blind to win souls for Christ?”",
+        "suggested_fix": "«eller er du blind for det å vinne sjeler for Kristus?»",
+        "translation_quote": "«eller er du blind for å vinne sjeler for Kristus?»"
+      },
+      {
+        "location": "Article, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“Have you found the old companionship unhealthy for the new Christian experience?”",
+        "suggested_fix": "«Har du funnet ut at den gamle omgangskretsen var usunn for ditt nye kristenliv?»",
+        "translation_quote": "«Har du funnet ut at det gamle omgangskretsen din var usunn for ditt nye kristenliv?»"
+      },
+      {
+        "location": "Article, paragraph 8",
+        "severity": "minor",
+        "source_quote": "“To be lost in the church when finds you, or the Lord returns, means to be forever lost.”",
+        "suggested_fix": "«Å være fortapt i kirken når Herren finner deg, eller når Herren kommer tilbake, betyr å være fortapt for alltid.»",
+        "translation_quote": "«Å være fortapt i kirken når [Herrens komme] finner deg, eller når Herren kommer tilbake, betyr å være fortapt for alltid.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

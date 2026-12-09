@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3e865b43-5b57-4efd-bf53-67b2d2a18738",
+    "response_id": "chatcmpl-EtDrgxzgXga0CcH4uvdtGUEr6SPgn",
+    "usage": {
+      "completion_tokens": 1025,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 864,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11028,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9925,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12053
+    }
+  },
+  "received_at": "2026-12-09T18:16:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conversioni premature, primo paragrafo",
+        "severity": "major",
+        "source_quote": "“the nature and desert of sin”",
+        "suggested_fix": "“la natura del peccato e la pena che merita”",
+        "translation_quote": "“la natura e il merito del peccato”"
+      },
+      {
+        "location": "Paragrafo sui risvegli dal 1820 al 1840",
+        "severity": "minor",
+        "source_quote": "“They affected the whole country”",
+        "suggested_fix": "“Toccarono l’intero paese”",
+        "translation_quote": "“Tocc arono l’intero paese”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

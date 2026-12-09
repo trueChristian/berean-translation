@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, secondo paragrafo\",\"severity\":\"minor\",\"source_quote\":\"“After that he applied a lighted match to the material that surrounded it”\",\"suggested_fix\":\"«Dopodiché appiccò il fuoco al materiale che lo circondava con un fiammifero acceso»\",\"translation_quote\":\"«Dopodiché avvicinò un fiammifero acceso al materiale che lo circondava»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6de8c779b3f184f8b734a05b690b3aefa99883e4475d1d400b1ba067f798229",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3229
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

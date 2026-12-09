@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "953e97c0-d477-4347-9c39-7f2c91371f1f",
+    "response_id": "chatcmpl-EtEIkOqmsnaVmeCwSsLvSucsep5cR",
+    "usage": {
+      "completion_tokens": 398,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16787,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 16784
+      },
+      "total_tokens": 17185
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Rom. 7:14",
+        "severity": "major",
+        "source_quote": "“I am carnal, sold under sin.” Ro. 7:14",
+        "suggested_fix": "Ändra citatet till ”Jag är köttslig, såld under synden.”",
+        "translation_quote": "”Jag är köttslig, såld till synden.” Rom. 7:14"
+      },
+      {
+        "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Romarbrevet 15:2",
+        "severity": "major",
+        "source_quote": "“Let every one of us please his neighbor for his good to edification.”",
+        "suggested_fix": "Ändra citatet till ”Var och en av oss ska leva sin nästa till behag, för hans bästa och uppbyggelse.”",
+        "translation_quote": "”Var och en av oss ska leva sin nästa till behag, till hans bästa och uppbyggelse.”"
+      },
+      {
+        "location": "HTML, avsnittet ”Världslighet fördärvar samvetet”, stycket om Gal. 6:2",
+        "severity": "major",
+        "source_quote": "“We have not borne ‘one another’s burdens, and so fulfill the law of Christ.’ Ga. 6:2”",
+        "suggested_fix": "Behåll bibelcitatet men placera hänvisningen efter det: ”Vi har inte burit ’varandras bördor och så uppfyllt Kristi lag’. Gal. 6:2”",
+        "translation_quote": "”Vi har inte burit ’varandras bördor och så uppfyllt Kristi lag’.” Gal. 6:2"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

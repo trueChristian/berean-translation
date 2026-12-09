@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"लेख, अनुच्छेद 3\",\"severity\":\"major\",\"source_quote\":\"she shared her fears with him. She wrote what she believed that marriage was to be, and how few people she knew that really lived that way.\",\"suggested_fix\":\"उसने अपने डर उसके साथ बाँटे। उसने लिखा कि उसके विचार से विवाह कैसा होना चाहिए और ऐसे जीवन को सचमुच जीने वाले लोगों को वह बहुत कम जानती थी।\",\"translation_quote\":\"उसने लिखा कि उसके विचार से विवाह कैसा होना चाहिए और ऐसे जीवन को सचमुच जीने वाले लोग उसे कितने कम जानते थे।\"},{\"location\":\"उद्धृत पत्र, दूसरा अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"If it gets dry, we may need to water the garden.\",\"suggested_fix\":\"अगर मौसम सूखा हो जाए, तो हमें बगीचे में पानी देना पड़ सकता है।\",\"translation_quote\":\"अगर मौसम सूखा हुआ, तो हमें बगीचे में पानी देना पड़ सकता है।\"},{\"location\":\"उद्धृत पत्र, विवाह और परमेश्वर की योजना वाला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"Is not marriage God’s all-wise plan?\",\"suggested_fix\":\"क्या विवाह परमेश्वर की सर्वज्ञ योजना नहीं है?\",\"translation_quote\":\"क्या विवाह परमेश्वर की सर्वज्ञ योजना नहीं है?\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2003,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d974922eb8d2af1c700757dac9f52502dae4f5eea99d1b4f12f38258705533b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 300,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7045,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5942,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7345
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

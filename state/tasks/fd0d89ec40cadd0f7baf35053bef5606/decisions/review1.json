@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening epigraph, Scripture reference",
+      "severity": "major",
+      "source_quote": "“Little children, keep yourselves<br />from idols. Amen.” (John 5:21)",
+      "suggested_fix": "Ubah referensinya menjadi “(1 Yohanes 5:21)” agar sesuai dengan kutipan dan rujukan eksplisit pada ayat terakhir surat 1 Yohanes di bagian penutup.",
+      "translation_quote": "“Anak-anak kecil, jagalah dirimu<br />dari berhala-berhala. Amin.” (Yohanes 5:21)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

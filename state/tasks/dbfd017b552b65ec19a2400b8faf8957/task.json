@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1906
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 578,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 485,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2260,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1157,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2838
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "마지막 연, 마지막 행",
+      "severity": "minor",
+      "source_quote": "Up to You, and in life’s prime.",
+      "suggested_fix": "한창때인 이 삶에서 주님께 드립니다.",
+      "translation_quote": "한창때인 이 삶을 주님께 드립니다."
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:28+00:00",
   "id": "dbfd017b552b65ec19a2400b8faf8957",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/fc30d45b730a11c233552478df6ff1586a85593943e81d95a203247ec534bba1.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a3b1ef8b8d600ad7a77b37939c7bde6c6d9e746223e2d5de52e773343f730314",
   "translation_model_actual": "gpt-6-luna"

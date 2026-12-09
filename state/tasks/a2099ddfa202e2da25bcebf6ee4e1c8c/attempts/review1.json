@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “It’s Not Your Turn,” quotation from Galatians 3:2\",\"severity\":\"major\",\"source_quote\":\"“…did ye receive the Spirit by the works of the law, or by the hearing of faith?”\",\"suggested_fix\":\"«أبأعمال الناموس أخذتم الروح أم بخبر الإيمان؟»\",\"translation_quote\":\"«أبالإيمان سمعتم بالروح أم بأعمال الناموس؟»\"},{\"location\":\"Final paragraph, quotation from Hebrews 10:22-24\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering”\",\"suggested_fix\":\"«تمسكوا بإقرار إيمانكم بلا تزعزع»\",\"translation_quote\":\"«تمسكوا بإقرار الرجاء راسخًا»\"},{\"location\":\"Paragraph under “The Promise,” Abraham’s journey\",\"severity\":\"minor\",\"source_quote\":\"“not knowing whither he went”\",\"suggested_fix\":\"«وهو لا يعلم إلى أين يذهب»\",\"translation_quote\":\"«وهو لا يعلم إلى أين يأتي»\"},{\"location\":\"Final paragraph, quotation from 1 Peter 1:8\",\"severity\":\"minor\",\"source_quote\":\"“joy unspeakable and full of Glory!”\",\"suggested_fix\":\"«فرح لا يُنطق به ومجيد!»\",\"translation_quote\":\"«الفرح الذي لا يُنطق به ومجيد!»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1360,
+    "content_evidence_truncated": false,
+    "content_sha256": "aaeeee8cdde8ecba368e688e00324bebb33e0341537464d27a6012f25cc73944",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1069,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11584,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10481,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12653
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

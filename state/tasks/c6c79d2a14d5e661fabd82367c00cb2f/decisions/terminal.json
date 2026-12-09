@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Nosso verniz é uma bênção...”",
+      "severity": "minor",
+      "source_quote": "“friends from a non-plain background”",
+      "suggested_fix": "“amigos de fora de um contexto de vida simples”",
+      "translation_quote": "“amigos de fora de um contexto conservador”"
+    },
+    {
+      "location": "Paragraph beginning “É uma ordem, não uma sugestão.”",
+      "severity": "minor",
+      "source_quote": "“Confess... Your... Faults...”",
+      "suggested_fix": "“Confesse... Suas... Culpas...”",
+      "translation_quote": "“Confesse... Suas... Culpa...”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

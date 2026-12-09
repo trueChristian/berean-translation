@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “The time of a gospel ministry”",
+      "severity": "minor",
+      "source_quote": "“Often did God send his messengers, rising early and sending them.”",
+      "suggested_fix": "«وكثيرًا ما أرسل الله رسله مبكرًا، وكان يرسلهم»",
+      "translation_quote": "«وكثيرًا ما أرسل الله رسله، مبكرًا ونهوضًا»"
+    },
+    {
+      "location": "Paragraph beginning “I believe there are some here tonight”",
+      "severity": "minor",
+      "source_quote": "“these fifty-two Sabbaths which have now gone over your heads”",
+      "suggested_fix": "«في أسابيع السبت الاثنين والخمسين التي مضت عليكم»",
+      "translation_quote": "«في أيام السبت الاثنين والخمسين التي مضت عليكم»"
+    },
+    {
+      "location": "Paragraph beginning “The natural day has got its dawn”",
+      "severity": "minor",
+      "source_quote": "“(John 7:3 7)”",
+      "suggested_fix": "«(يوحنا 7:37)»",
+      "translation_quote": "«(يوحنا 7:3 7)»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

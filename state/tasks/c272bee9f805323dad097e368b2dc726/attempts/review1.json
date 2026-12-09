@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Luke 4:18 quotation\",\"severity\":\"major\",\"source_quote\":\"“he hath sent me to heal the brokenhearted, to preach deliverance to the captives”\",\"suggested_fix\":\"Inserire dopo «mi ha mandato» la traduzione omessa: «a guarire quelli che hanno il cuore spezzato»; per esempio: «mi ha mandato a guarire quelli che hanno il cuore spezzato, a proclamare la liberazione ai prigionieri…»\",\"translation_quote\":\"«mi ha unto per evangelizzare i poveri; mi ha mandato a proclamare la liberazione ai prigionieri»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "15aafe62a6ae3dbc11bcdf853a2bbae287db56754e9f8a0f4ba921feb1e67be2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 419,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5552
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

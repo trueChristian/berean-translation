@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2629b471-564d-442b-8308-a8be6a28ee6e",
+    "response_id": "chatcmpl-EtDrfYmi4zVvOffwqUGGGVWoi0Rjr",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2623,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4307
+    }
+  },
+  "received_at": "2026-12-09T18:16:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo iniciado por “Se um pai se considera intercessor...”",
+        "severity": "minor",
+        "source_quote": "so that his prayers will “availeth much.”",
+        "suggested_fix": "...para que suas orações “tenham grande eficácia”.",
+        "translation_quote": "para que suas orações “possam muito”."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

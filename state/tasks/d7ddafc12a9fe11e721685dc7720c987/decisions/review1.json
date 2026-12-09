@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, quoted Scripture",
+      "severity": "major",
+      "source_quote": "“...for he that hath suffered in the flesh hath ceased from sin.”",
+      "suggested_fix": "Change the closing phrase to “want wie na die vlees gely het, het met die sonde opgehou.”",
+      "translation_quote": "“...want wie na die vlees gely het, het met die sonde afgereken.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

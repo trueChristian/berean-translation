@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57bf8fb3-a0b5-4726-a740-b8c8c894018e",
+    "response_id": "chatcmpl-EtDsJBWjx1ll7zDWyIsWZ25El5Jdr",
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8362,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7259,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9012
+    }
+  },
+  "received_at": "2026-12-09T18:16:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 5",
+        "severity": "major",
+        "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
+        "suggested_fix": "Ganti “pertobatan yang jelas” dengan “pertobatan dan perubahan hidup yang nyata” atau ungkapan yang secara jelas menyatakan conversion, bukan sekadar repentance.",
+        "translation_quote": "“yaitu pertobatan yang jelas.”"
+      },
+      {
+        "location": "Paragraf 6",
+        "severity": "major",
+        "source_quote": "“I was working with God for His desire to seek a godly seed in me!”",
+        "suggested_fix": "Ubah “mewujudkan kerinduan-Nya akan keturunan yang saleh dalam diri saya” menjadi “mewujudkan kerinduan-Nya untuk memperoleh keturunan yang saleh melalui saya” agar tidak menyiratkan bahwa keturunan itu berada di dalam diri penulis.",
+        "translation_quote": "“saya bekerja bersama Allah untuk mewujudkan kerinduan-Nya akan keturunan yang saleh dalam diri saya!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

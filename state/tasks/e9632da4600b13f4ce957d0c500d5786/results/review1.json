@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c58ba2d-c39d-42db-ac65-510968b12f0c",
+    "response_id": "chatcmpl-EtDsNYrbKj4OpGU7z6TugS7GOVoBD",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 441,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3521,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2418,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4136
+    }
+  },
+  "received_at": "2026-12-09T18:16:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة 8",
+        "severity": "major",
+        "source_quote": "the tractor could not start",
+        "suggested_fix": "وهذا يعني أن الجرار لم يكن قادرًا على التشغيل من تلقاء نفسه.",
+        "translation_quote": "وهذا يعني أن الجرار لم يكن قادرًا على العمل من تلقاء نفسه."
+      },
+      {
+        "location": "الفقرة الأخيرة",
+        "severity": "major",
+        "source_quote": "I quickly shoved the gear shift lever into gear",
+        "suggested_fix": "دفعت ذراع تبديل السرعات بسرعة إلى أحد التروس، ومضيت في طريقي من جديد!",
+        "translation_quote": "دفعت ذراع تبديل السرعات بسرعة إلى وضع التشغيل، ومضيت في طريقي من جديد!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

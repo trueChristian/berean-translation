@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первое письмо читательницы\",\"severity\":\"minor\",\"source_quote\":\"“I wear hanging veils and cape dresses and jumpers.”\",\"suggested_fix\":\"Уточнить название предмета одежды: например, «Я ношу вуали, платья с накидкой и сарафаны», если здесь jumpers означает сарафаны.\",\"translation_quote\":\"«Я ношу длинные покрывала и платья с накидкой, а также джемперы.»\"},{\"location\":\"Заголовок\",\"severity\":\"minor\",\"source_quote\":\"“Precious Letters from Our Readers”\",\"suggested_fix\":\"Передать значение «дорогие сердцу» или «ценные», например: «Ценные письма наших читателей».\",\"translation_quote\":\"«Дорогие письма наших читателей»\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 992,
+    "content_evidence_truncated": false,
+    "content_sha256": "a8353ffac03d43108c44ce6fcaaf019e2bcd04cb7104489189ee68ca3ed3b530",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 823,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3630,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2527,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4661
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

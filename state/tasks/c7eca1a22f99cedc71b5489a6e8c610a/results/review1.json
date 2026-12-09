@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5877a43e-8bc7-4bad-9c15-179dfba11d48",
+    "response_id": "chatcmpl-EtDsSN8ZMjOulPSxMOBLrV8npseow",
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12497
+    }
+  },
+  "received_at": "2026-12-09T18:16:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "احیا کے بغیر کلیسیائی زندگی، پیراگراف 7",
+        "severity": "minor",
+        "source_quote": "with a temporizing ministry",
+        "suggested_fix": "مصلحت پسند خادمین کے ساتھ",
+        "translation_quote": "ایسی مصلحت پسند وزارتِ خدمت"
+      },
+      {
+        "location": "آخری پیراگراف",
+        "severity": "minor",
+        "source_quote": "the souls of his fellow men",
+        "suggested_fix": "اپنی جان اور اپنے ہم نوع انسانوں کی جانوں",
+        "translation_quote": "اپنی جان اور اپنے ہم وطنوں کی جانوں"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

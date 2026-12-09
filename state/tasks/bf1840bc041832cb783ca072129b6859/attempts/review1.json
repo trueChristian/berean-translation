@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הציטוט במכתב, פסקה המתחילה „הערב שתלנו גינה”\",\"severity\":\"major\",\"source_quote\":\"Neither can we do all the hoeing and watering that will be needed, ahead of time.\",\"suggested_fix\":\"ואיננו יכולים לעדר ולהשקות מראש את כל מה שיהיה נחוץ.\",\"translation_quote\":\"ואף איננו יכולים לעשב ולשקות מראש את כל מה שיהיה נחוץ.\"},{\"location\":\"הציטוט במכתב, הפסקה המתחילה „נראה לי שהיית חושבת”\",\"severity\":\"major\",\"source_quote\":\"I think you would consider me a very unusual gardener if I told you I was not expecting any weeds to come up\",\"suggested_fix\":\"נראה לי שהיית חושבת שאני גנן משונה מאוד אילו אמרתי לך שאני מצפה שלא יצמחו כלל עשבים שוטים\",\"translation_quote\":\"נראה לי שהיית חושבת שאני גנן משונה מאוד אילו אמרתי לך שאינני מצפה כלל לעשבים שוטים\"},{\"location\":\"הציטוט במכתב, פסקה המתחילה „בוודאי שאינני יכול לפתור מראש”\",\"severity\":\"major\",\"source_quote\":\"the problems that will “grow” before they get here\",\"suggested_fix\":\"הבעיות ש„יצמחו” לפני שיתרחשו\",\"translation_quote\":\"הבעיות ש„יצמחו” לפני שיגיעו\"},{\"location\":\"הציטוט במכתב, פסקה המתחילה „אשליה תהיה לחשוב”\",\"severity\":\"major\",\"source_quote\":\"or to think that there will likely not be any fruit of love.\",\"suggested_fix\":\"או לחשוב שסביר שלא יהיו כלל פירות אהבה.\",\"translation_quote\":\"או לחשוב שסביר שלא יהיו כלל פירות של אהבה.\"},{\"location\":\"הפסקה המסכמת על חיי הזוג\",\"severity\":\"major\",\"source_quote\":\"a harvest of the sweet fruits of love, joy, and peace.\",\"suggested_fix\":\"יבול של פירות האהבה המתוקים — אהבה, שמחה ושלום.\",\"translation_quote\":\"יבול של פירות האהבה המתוקים — שמחה ושלום.\"},{\"location\":\"הבית המצוטט, פסקה המתחילה „הבה נבחן צד נוסף”\",\"severity\":\"major\",\"source_quote\":\"Should we stagger at the promises of God?\",\"suggested_fix\":\"האם עלינו להסס לנוכח הבטחותיו של אלוהים?\",\"translation_quote\":\"האם עלינו להסס לנוכח הבטחותיו של אלוהים?\"},{\"location\":\"הבית המצוטט, פסקה המתחילה „הבה נבחן צד נוסף”\",\"severity\":\"minor\",\"source_quote\":\"“Never doubt in the dark what God told you in the light.”\",\"suggested_fix\":\"„לעולם אל תפקפקי בחשכה במה שאלוהים אמר לך באור.”\",\"translation_quote\":\"„לעולם אל תטילי ספק בחשכה במה שאלוהים אמר לך באור.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 3009,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f06fd860960d348063f0285e71ca6790e138334fcdfb9f4672b0de5c6185af5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

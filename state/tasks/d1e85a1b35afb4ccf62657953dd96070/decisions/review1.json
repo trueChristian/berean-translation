@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, citation de Proverbes 1:32",
+      "severity": "major",
+      "source_quote": "“the prosperity of fools shall destroy them”",
+      "suggested_fix": "« la prospérité des insensés les perdra »",
+      "translation_quote": "« l’insouciance des insensés les perdra »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

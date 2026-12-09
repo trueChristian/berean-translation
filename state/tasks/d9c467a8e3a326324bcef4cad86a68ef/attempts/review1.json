@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening epigraph, Scripture reference\",\"severity\":\"major\",\"source_quote\":\"“Little children, keep yourselves from idols. Amen.” (John 5:21)\",\"suggested_fix\":\"<p><em>Figlioli, guardatevi<br />dagli idoli. Amen.</em> (1 Giovanni 5:21)</p>\",\"translation_quote\":\"“Figlioli, guardatevi dagli idoli. Amen.” (Giovanni 5:21)\"},{\"location\":\"Final paragraph (P.S.)\",\"severity\":\"minor\",\"source_quote\":\"“with all our might, heart, soul and strength”\",\"suggested_fix\":\"«con tutte le nostre forze, con tutto il cuore, con tutta l’anima e con tutta la forza»\",\"translation_quote\":\"«con tutte le nostre forze, con tutto il cuore, con tutta l’anima e con tutta la mente»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 753,
+    "content_evidence_truncated": false,
+    "content_sha256": "921a1a4526ae149ec8ddafb573ffd981daef77f6e9d12fd504f2d7e98a1f96b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10155
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

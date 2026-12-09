@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "प्रस्तावना, पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "I recently came across a small, scarce collection of letters written by Charles Finney toward the end of his life. They are exhortations concerning his perspective of the growing superficiality of church life and revival meetings",
+      "suggested_fix": "ये पत्र कलीसियाई जीवन और पुनर्जागरण सभाओं में बढ़ती सतहीपन के बारे में उनके दृष्टिकोण को व्यक्त करने वाले आग्रह हैं।",
+      "translation_quote": "ये पत्र लगभग 1870 के आसपास कलीसियाई जीवन और पुनर्जागरण सभाओं में बढ़ती सतहीपन के बारे में उनके दृष्टिकोण से संबंधित उपदेश हैं।"
+    },
+    {
+      "location": "“समय से पहले मन-परिवर्तन” के नीचे, पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "before they have really understood the nature and desert of sin",
+      "suggested_fix": "जबकि वे पाप के स्वभाव और उसके योग्य दंड को सचमुच समझे ही नहीं थे",
+      "translation_quote": "जबकि वे पाप के स्वभाव और उसके दंड की पात्रता को सचमुच समझे ही नहीं थे"
+    },
+    {
+      "location": "“समय से पहले मन-परिवर्तन” के नीचे, पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "They have been pressed to make up their minds to enter immediately upon the service of God",
+      "suggested_fix": "उन पर दबाव डाला गया कि वे तुरंत परमेश्वर की सेवा में लगने का निश्चय कर लें",
+      "translation_quote": "उन पर दबाव डाला गया कि वे तुरंत परमेश्वर की सेवा में लगने का मन बना लें"
+    },
+    {
+      "location": "“पवित्रता पर प्रचार नहीं” के नीचे, दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“No error is so destructive, and to be so greatly denounced, as that Christians are expected to sin during this life.”",
+      "suggested_fix": "“इससे अधिक विनाशकारी और इतनी अधिक निंदा के योग्य कोई भूल नहीं कि मसीहियों से इस जीवन में पाप करने की अपेक्षा की जाती है।”",
+      "translation_quote": "“इससे अधिक विनाशकारी और अधिक निंदनीय कोई भूल नहीं कि मसीहियों से इस जीवन के दौरान पाप करने की अपेक्षा की जाती है।”"
+    },
+    {
+      "location": "“पुनर्जागरण के बिना कलीसियाई जीवन” के नीचे, दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "and without revivals succeeding declensions as often as declensions in any portion of the Church shall occur",
+      "suggested_fix": "और कलीसिया के किसी भी हिस्से में जितनी बार पतन हो, उतनी ही बार उसके बाद पुनर्जागरण हुए बिना सच्ची भक्ति अस्तित्व में नहीं रह सकती और फैल नहीं सकती",
+      "translation_quote": "और कलीसिया के किसी भी हिस्से में जितनी बार पतन हो, उतनी ही बार पतन के बाद पुनर्जागरण न हो तो ऐसा संभव नहीं है"
+    },
+    {
+      "location": "“पुनर्जागरण के बिना कलीसियाई जीवन” के नीचे, अंतिम अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Every one of us ought to set his heart upon rendering them pure, deep, universal, and as frequent as the necessities of the Church and the world demand.",
+      "suggested_fix": "हममें से हर एक को अपना मन उन्हें शुद्ध, गहन और सार्वभौमिक बनाने तथा कलीसिया और संसार की आवश्यकताओं के अनुसार जितनी बार आवश्यक हो उतनी बार घटित कराने में लगाना चाहिए।",
+      "translation_quote": "हममें से हर एक को अपना मन उन्हें शुद्ध, गहन, सार्वभौमिक और कलीसिया तथा संसार की आवश्यकताओं के अनुसार बार-बार घटित करने में लगाना चाहिए।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

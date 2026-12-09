@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 8912
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1078,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 907,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9227,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8124,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10305
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning „Später begann ich zu flirten“",
+      "severity": "minor",
+      "source_quote": "“Shaking hands for fun, or sitting beside each other was wrong.”",
+      "suggested_fix": "„Zum Spaß Hände zu schütteln oder nebeneinanderzusitzen, war falsch.“",
+      "translation_quote": "„Aus Spaß Hände zu halten oder nebeneinanderzusitzen, war falsch.“"
+    },
+    {
+      "location": "Final poem, line beginning M",
+      "severity": "minor",
+      "source_quote": "“Memories”",
+      "suggested_fix": "„Erinnerungen“ (oder ein passendes M-Wort mit derselben Bedeutung).",
+      "translation_quote": "„Momente“"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:05+00:00",
   "id": "a44d7e79a4a405bd8b308bb739c5a26b",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "deu",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3d10522ca5f309ae55b4ed41382c040862f195dabf6018e25676a75316eaaba4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.090095,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d895a2c641b0de32b34f7fd41b4ebbf94fdc0f49862561b1daf9ded78bfb9478",
   "translation_model_actual": "gpt-6-luna"

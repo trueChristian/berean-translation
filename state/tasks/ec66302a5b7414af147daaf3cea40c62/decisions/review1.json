@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первое письмо читательницы",
+      "severity": "minor",
+      "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+      "suggested_fix": "Уточнить название предмета одежды: например, «Я ношу вуали, платья с накидкой и сарафаны», если здесь jumpers означает сарафаны.",
+      "translation_quote": "«Я ношу длинные покрывала и платья с накидкой, а также джемперы.»"
+    },
+    {
+      "location": "Заголовок",
+      "severity": "minor",
+      "source_quote": "“Precious Letters from Our Readers”",
+      "suggested_fix": "Передать значение «дорогие сердцу» или «ценные», например: «Ценные письма наших читателей».",
+      "translation_quote": "«Дорогие письма наших читателей»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ffb8f864-619e-4163-b891-129f4f2dd689",
+    "response_id": "chatcmpl-EtEMoMEgQl9XiuQK8cYtcVW2P28hG",
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2179,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1076,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3008
+    }
+  },
+  "received_at": "2026-12-09T18:16:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 3, lines 1–2",
+        "severity": "major",
+        "source_quote": "I could waste my life, and squander, / All these blessings freely mine;",
+        "suggested_fix": "Ik zou mijn leven kunnen verkwisten en al deze zegeningen die mij vrijelijk geschonken zijn kunnen verspillen;",
+        "translation_quote": "Ik zou mijn leven kunnen verkwisten en verspillen / Al deze zegeningen die mij om niet geschonken zijn;"
+      },
+      {
+        "location": "Poem, stanza 3, line 4",
+        "severity": "minor",
+        "source_quote": "How much better to be Thine!",
+        "suggested_fix": "Hoeveel beter is het om U toe te behoren!",
+        "translation_quote": "Wat is het beter om U toe te behoren!"
+      },
+      {
+        "location": "Poem, stanza 6, line 1",
+        "severity": "minor",
+        "source_quote": "Talents, thoughts, desires, and service,",
+        "suggested_fix": "Talenten, gedachten, verlangens en dienstwerk,",
+        "translation_quote": "Talenten, gedachten, verlangens en dienstbaarheid,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

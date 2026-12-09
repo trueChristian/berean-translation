@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe sur Job 1:5\",\"severity\":\"minor\",\"source_quote\":\"“according to the number of them all.”\",\"suggested_fix\":\"« selon le nombre total de ses enfants »\",\"translation_quote\":\"« selon leur nombre à tous »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 296,
+    "content_evidence_truncated": false,
+    "content_sha256": "7a3d4419c436450904262f32a3dfe1a10c859f6484a3ea5e8873f22cfd2bb863",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 435,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4313
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

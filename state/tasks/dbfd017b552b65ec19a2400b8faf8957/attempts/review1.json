@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"마지막 연, 마지막 행\",\"severity\":\"minor\",\"source_quote\":\"Up to You, and in life’s prime.\",\"suggested_fix\":\"한창때인 이 삶에서 주님께 드립니다.\",\"translation_quote\":\"한창때인 이 삶을 주님께 드립니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 317,
+    "content_evidence_truncated": false,
+    "content_sha256": "73dbdce582765691060e39d2c8de2a9ab8e668682be91a0c2961c81fb1403534",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2838
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

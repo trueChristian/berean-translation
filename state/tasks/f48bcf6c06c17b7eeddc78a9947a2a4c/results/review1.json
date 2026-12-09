@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26418be6-01d9-486a-9560-f5333bd0cd4b",
+    "response_id": "chatcmpl-EtDrwEb31Xhjjo11f3puS18AOBLhS",
+    "usage": {
+      "completion_tokens": 301,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7473,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6370,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7774
+    }
+  },
+  "received_at": "2026-12-09T18:16:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jakobsbrevet 5:16a, citerad vers",
+        "severity": "major",
+        "source_quote": "“Confess your faults one to another, and pray one for another, that ye may be healed.”",
+        "suggested_fix": "”Bekänn era synder för varandra och be för varandra, så att ni blir botade.”",
+        "translation_quote": "”Bekänn därför era synder för varandra och be för varandra, så att ni blir botade.”"
+      },
+      {
+        "location": "Punkt 1, förklaringen efter citatet",
+        "severity": "major",
+        "source_quote": "“Confess... Your... Faults...”",
+        "suggested_fix": "”Bekänn … era … synder …”",
+        "translation_quote": "”Bekänn … era … fel …”"
+      },
+      {
+        "location": "Punkt 2, hänvisningen till Lukas",
+        "severity": "major",
+        "source_quote": "“See Luke 7:37.”",
+        "suggested_fix": "”-Se Lukas 7:47.”",
+        "translation_quote": "”-Se Lukas 7:37.”"
+      },
+      {
+        "location": "Avslutningen, uppmaningen att sticka ut huvudet",
+        "severity": "major",
+        "source_quote": "“Stick your head out from under your shell.”",
+        "suggested_fix": "”Stick ut huvudet ur skalet.”",
+        "translation_quote": "”Stick fram huvudet under skalet.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

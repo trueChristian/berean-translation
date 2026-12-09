@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52919a3d-744b-45e0-b974-8fda84c463f7",
+    "response_id": "chatcmpl-EtDsKdRlIAd9meFeZMR4eAu8hQcQ8",
+    "usage": {
+      "completion_tokens": 490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 391,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2985
+    }
+  },
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A kneeling man praying in silhouette",
+        "suggested_fix": "Mwanamume akisali kwa kupiga magoti, akionekana kama kivuli cha umbo lake",
+        "translation_quote": "Mwanamume amepiga magoti akisali kwa kivuli"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

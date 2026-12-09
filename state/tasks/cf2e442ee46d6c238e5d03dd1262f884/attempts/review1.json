@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1; paragraph 2 (the convert’s repeated reply); final paragraph (the quoted question)\",\"severity\":\"major\",\"source_quote\":\"“He has saved me!” ... “He has saved me!” ... “He has saved me”\",\"suggested_fix\":\"Replace each “Amenisamehe!” with “Ameniokoa!” to preserve the source’s repeated claim that Jesus saved him, rather than forgave him.\",\"translation_quote\":\"“Amenisamehe!” ... “Amenisamehe!” ... “Amenisamehe”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 536,
+    "content_evidence_truncated": false,
+    "content_sha256": "dd58299a8b6943ecced42a41a1a12a31de9b8d98446554c794d1e3e5cc5ed05b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2755,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1652,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3397
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

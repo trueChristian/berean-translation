@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6857
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 835,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 559,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7211,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6108,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8046
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Referencias bíblicas: primer párrafo; segundo párrafo; citas de Romanos, Apocalipsis y Efesios",
+      "severity": "minor",
+      "source_quote": "“I Sam. 3:1”; “II Cor. 3:3”; “Rom. 4:17b”; “Rev. 3:18c”; “Rev. 3:20”; “Eph. 3:20”",
+      "suggested_fix": "Usar las formas convencionales en español para los nombres de los libros, conservando exactamente capítulos, versículos y letras: «1 Sam. 3:1», «2 Cor. 3:3», «Rom. 4:17b», «Apoc. 3:18c», «Apoc. 3:20» y «Ef. 3:20».",
+      "translation_quote": "«I Sam. 3:1»; «II Cor. 3:3»; «Rom. 4:17b»; «Rev. 3:18c»; «Rev. 3:20»; «Eph. 3:20»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:08+00:00",
   "id": "ab4f0eb9c7a8515708adf1d8bc3753db",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "spa",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3f90709838ea0be7d8cbff20d7d5ba7d1ee0b6326466906107bf1e8ce9771366.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089405,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "246db57e67a22138b5773ddc91f9de249db6a2b4ea9d95f18340aaedd0092ed1",
   "translation_model_actual": "gpt-6-luna"

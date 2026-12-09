@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ff3ca21-6781-41ad-848b-79045b433eaf",
+    "response_id": "chatcmpl-EtDsVbhtyRe7VBOLJkzlodE9curJ1",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5435
+    }
+  },
+  "received_at": "2026-12-09T18:16:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 8, kutipan Ibrani 12:26–29",
+        "severity": "major",
+        "source_quote": "“let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
+        "suggested_fix": "Ganti bagian terkait menjadi: “marilah kita menerima kasih karunia, agar kita dapat melayani Allah dengan berkenan kepada-Nya, disertai rasa hormat dan takut yang saleh.”",
+        "translation_quote": "“marilah kita bersyukur dan beribadah kepada Allah dengan cara yang berkenan kepada-Nya, disertai rasa hormat dan takut yang saleh.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

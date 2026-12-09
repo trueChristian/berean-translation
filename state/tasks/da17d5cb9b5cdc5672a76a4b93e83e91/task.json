@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7268
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 903,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 747,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7570,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6467,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8473
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “La oss grunne på noen av de indre kreftene”",
+      "severity": "major",
+      "source_quote": "God began to “call those things which be not as though they were” (Rom. 4:17b).",
+      "suggested_fix": "Gud begynte å «kalle fram det som ikke er, som om det var» (Rom. 4:17b).",
+      "translation_quote": "Gud begynte å «kalle på det som ikke er, som om det var» (Rom. 4:17b)."
+    }
+  ],
   "id": "da17d5cb9b5cdc5672a76a4b93e83e91",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "nob",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3f90709838ea0be7d8cbff20d7d5ba7d1ee0b6326466906107bf1e8ce9771366.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.0894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "246db57e67a22138b5773ddc91f9de249db6a2b4ea9d95f18340aaedd0092ed1",
   "translation_model_actual": "gpt-6-luna"

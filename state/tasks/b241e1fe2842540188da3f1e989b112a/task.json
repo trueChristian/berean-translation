@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 5003
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 286,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5216,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4113,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5502
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, list item 14",
+      "severity": "major",
+      "source_quote": "“draw the attention into the mind-mangling machine”",
+      "suggested_fix": "Η τηλεόραση είναι μια παγίδα για τον νου, που χρησιμοποιεί το ασυνήθιστο και το συναρπαστικό ως δόλωμα για να τραβήξει την προσοχή σε μια μηχανή που συνθλίβει τον νου.",
+      "translation_quote": "«να τραβήξει την προσοχή στη μηχανή που συνθλίβει τον νου»"
+    },
+    {
+      "location": "HTML, list item 21",
+      "severity": "major",
+      "source_quote": "“The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.”",
+      "suggested_fix": "Η ΛΑΓΝΕΙΑ ΤΩΝ ΜΑΤΙΩΝ είναι ένας ισχυρός, φιλοπερίεργος και εγωκεντρικός εχθρός της δικαιοσύνης.",
+      "translation_quote": "«Η ΕΠΙΘΥΜΙΑ ΤΩΝ ΜΑΤΙΩΝ είναι ένας ισχυρός, περίεργος και εγωκεντρικός εχθρός της δικαιοσύνης.»"
+    }
+  ],
   "id": "b241e1fe2842540188da3f1e989b112a",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f33354eb3dc536a546fe81b9b207302bee55df783fe098600cf82d98f1631222.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.087358,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

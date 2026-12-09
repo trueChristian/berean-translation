@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 1\",\"severity\":\"major\",\"source_quote\":\"This is a time of great reason to war against the enemies of our soul\",\"suggested_fix\":\"Este es un tiempo de gran necesidad de luchar contra los enemigos de nuestra alma\",\"translation_quote\":\"Este es un tiempo de gran razón para luchar contra los enemigos de nuestra alma\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 400,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba5beef039812bc26ca10a36dddaa781c3cc39a6cb9433b9e472cf990cb543c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 97,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3486
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

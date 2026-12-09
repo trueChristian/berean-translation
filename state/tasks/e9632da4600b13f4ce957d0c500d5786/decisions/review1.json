@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 8",
+      "severity": "major",
+      "source_quote": "the tractor could not start",
+      "suggested_fix": "وهذا يعني أن الجرار لم يكن قادرًا على التشغيل من تلقاء نفسه.",
+      "translation_quote": "وهذا يعني أن الجرار لم يكن قادرًا على العمل من تلقاء نفسه."
+    },
+    {
+      "location": "الفقرة الأخيرة",
+      "severity": "major",
+      "source_quote": "I quickly shoved the gear shift lever into gear",
+      "suggested_fix": "دفعت ذراع تبديل السرعات بسرعة إلى أحد التروس، ومضيت في طريقي من جديد!",
+      "translation_quote": "دفعت ذراع تبديل السرعات بسرعة إلى وضع التشغيل، ومضيت في طريقي من جديد!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

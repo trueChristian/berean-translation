@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“from the Church Yard, the Sea, and the Battle-field”",
+      "suggested_fix": "استبدل «فناء الكنيسة» بـ«مقبرة الكنيسة» أو «باحة المقبرة»؛ فالمقصود موضع دفن الموتى لا ساحة الكنيسة.",
+      "translation_quote": "«من فناء الكنيسة والبحر وساحة المعركة»"
+    },
+    {
+      "location": "الاقتباس، الأمثال 1:32",
+      "severity": "major",
+      "source_quote": "“the prosperity of fools shall destroy them”",
+      "suggested_fix": "استبدل «طمأنينة الجهال» بـ«رخاء الجهال» أو «ازدهار الجهال» للحفاظ على معنى prosperity.",
+      "translation_quote": "«وطمأنينة الجهال تهلكهم»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b625bbd-eb87-49ae-b8d8-e11f6f467f67",
+    "response_id": "chatcmpl-EtEMTkvYiQHMv5xGZjQDjo3pwvvCM",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8008
+    }
+  },
+  "received_at": "2026-12-09T18:16:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "1 Peter 3:8 quotation",
+        "severity": "major",
+        "source_quote": "“having compassion one of another, love as brethren, be pitiful, be courteous.”",
+        "suggested_fix": "“彼此体恤，相爱如弟兄，存慈怜的心，待人有礼。”",
+        "translation_quote": "“彼此体恤，相爱如弟兄，存慈怜谦卑的心。”"
+      },
+      {
+        "location": "Paragraph beginning “Perhaps we think revealing weakness”",
+        "severity": "major",
+        "source_quote": "“After all, isn’t our weakness a lack of availing ourselves of God’s grace?”",
+        "suggested_fix": "“毕竟，我们的软弱不正是没有善用上帝的恩典吗？”",
+        "translation_quote": "“毕竟，我们的软弱不正是没有领受上帝恩典吗？”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

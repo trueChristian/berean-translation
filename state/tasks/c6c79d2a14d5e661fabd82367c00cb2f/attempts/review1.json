@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Nosso verniz é uma bênção...”\",\"severity\":\"minor\",\"source_quote\":\"“friends from a non-plain background”\",\"suggested_fix\":\"“amigos de fora de um contexto de vida simples”\",\"translation_quote\":\"“amigos de fora de um contexto conservador”\"},{\"location\":\"Paragraph beginning “É uma ordem, não uma sugestão.”\",\"severity\":\"minor\",\"source_quote\":\"“Confess... Your... Faults...”\",\"suggested_fix\":\"“Confesse... Suas... Culpas...”\",\"translation_quote\":\"“Confesse... Suas... Culpa...”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 613,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa8f83c00388cc7e066aa524489a809ebe79f7507baa8f8c4a9edcff583ded12",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7766
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Perhaps we think revealing weakness…”",
+      "severity": "major",
+      "source_quote": "“After all, isn’t our weakness a lack of availing ourselves of God’s grace?”",
+      "suggested_fix": "הרי חולשתנו אינה מעידה על כך שאיננו נשענות על חסדו של אלוהים?",
+      "translation_quote": "״הרי חולשתנו אינה מעידה על כך שאיננו נזקקות לחסדו של אלוהים?״"
+    },
+    {
+      "location": "Paragraph beginning “Our enemy offers cover…”",
+      "severity": "major",
+      "source_quote": "“He provides a faultless, impenetrable helmet”",
+      "suggested_fix": "״הוא מספק קסדה ללא רבב ובלתי חדירה״",
+      "translation_quote": "״הוא מספק קסדה ללא רבב וחדירת־מכשולים״"
+    },
+    {
+      "location": "Paragraph beginning “So, we unload our grievances to ‘Alice’…”",
+      "severity": "major",
+      "source_quote": "“Alice does not know my besetting sins, nor what a wretch I was in the situation I’m reporting to her.”",
+      "suggested_fix": "״אליס אינה מכירה את החטאים שאני נוטה להם, וגם לא יודעת איזה אדם אומלל וחוטא הייתי במצב שעליו אני מדווחת לה.״",
+      "translation_quote": "״אליס אינה מכירה את החטאים שאני נוטה להם, וגם לא יודעת כמה אומללה הייתי במצב שעליו אני מדווחת לה.״"
+    },
+    {
+      "location": "Paragraph beginning “Is our veneer a blessing or a hindrance?”",
+      "severity": "minor",
+      "source_quote": "“friends from a non-plain background”",
+      "suggested_fix": "״חברות מרקע שאינו שייך לקהילה ה׳פשוטה׳״",
+      "translation_quote": "״חברות מרקע שאינו ׳פשוט׳״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

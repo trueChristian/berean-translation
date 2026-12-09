@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"요한계시록 3:18 인용\",\"severity\":\"minor\",\"source_quote\":\"“anoint thine eyes with eye salve, that thou mayest see”\",\"suggested_fix\":\"“안약을 눈에 발라 보게 하라”\",\"translation_quote\":\"“안약을 사서 눈에 발라 보게 하라”\"},{\"location\":\"두 번째 이미지 alt 텍스트\",\"severity\":\"minor\",\"source_quote\":\"A family gathered around a table while a man reads.\",\"suggested_fix\":\"한 남자가 읽는 동안 가족이 식탁에 둘러앉아 있다.\",\"translation_quote\":\"한 남자가 책을 읽는 동안 가족이 식탁에 둘러앉아 있다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 662,
+    "content_evidence_truncated": false,
+    "content_sha256": "99a8ed7d71bd768f9c5ccd5b40367960552eb4beaa16b6f110b92994a64cfdec",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8878
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

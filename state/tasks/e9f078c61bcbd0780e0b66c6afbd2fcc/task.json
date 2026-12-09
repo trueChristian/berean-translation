@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 17596
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 906,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 656,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17902,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16799,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18808
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "“অজুহাত খুঁজে পেতে আগ্রহী” অংশের অনুচ্ছেদে, নির্জন ও প্রকাশ্য বিনয়ের উল্লেখ",
+      "severity": "major",
+      "source_quote": "“Little conscience made of secret humiliation and fasting ... little applying of public humiliation to our own hearts. Finding of our own pleasure, when the Lord calls for our humiliation.”",
+      "suggested_fix": "“নিজেদের একান্তে ... বিনয় প্রকাশ ও উপবাসের ব্যাপারে বিবেকের তাগিদ খুব কম থাকা ... আর প্রকাশ্যভাবে বিনয় প্রকাশের বিষয়টি নিজেদের হৃদয়ে প্রয়োগ করা খুব কম হওয়া। প্রভু যখন আমাদের বিনয়ী হতে ডাকেন, তখন নিজেদের আনন্দ খুঁজে বেড়ানো।”",
+      "translation_quote": "“নির্জনে অনুতাপ ও উপবাসের ব্যাপারে বিবেকের তাগিদ খুব কম থাকা ... আর প্রকাশ্য অনুতাপকে নিজেদের হৃদয়ে প্রয়োগ করা খুব কম হওয়া। প্রভু যখন আমাদের অনুতপ্ত হতে ডাকেন”"
+    }
+  ],
   "id": "e9f078c61bcbd0780e0b66c6afbd2fcc",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e503e9c83bd9ebf0b4095ea95aab80340b17ade835640f6f45781265ae0f745f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.132132,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

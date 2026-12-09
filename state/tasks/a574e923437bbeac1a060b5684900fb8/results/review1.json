@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9dd46a6a-67a2-4aaf-929a-9eb640a52476",
+    "response_id": "chatcmpl-EtDrdFVNFM7GpJnYJP373REalCYJ2",
+    "usage": {
+      "completion_tokens": 479,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 376,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1918,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 815,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2397
+    }
+  },
+  "received_at": "2026-12-09T18:16:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“his master’s fatal illness”",
+        "suggested_fix": "Replace “מחלתו הקשה” with “מחלתו הסופנית” to preserve that the illness is fatal.",
+        "translation_quote": "„...וסיפרו לו על מחלתו הקשה של אדונו.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

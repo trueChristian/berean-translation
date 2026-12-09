@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 3833
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 728,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 612,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4187,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3084,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4915
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ২",
+      "severity": "major",
+      "source_quote": "“as there had been some frost”",
+      "suggested_fix": "“তখন কিছুটা তুষারপাত হওয়ায়” বদলে “তখন কিছুটা তুষার জমেছিল বলে” লিখুন।",
+      "translation_quote": "“তখন কিছুটা তুষারপাত হওয়ায়”"
+    }
+  ],
   "id": "e77894c842364c2377e7d69e6e69f925",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3563c4cc68e4d1ad4c89813fb8b5836f8f00296bb49a759d50195f52f99d9a39.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ea7a614a1e9d033f6c9e309c7472813f2baad5cff70216aded282159dcdbd7ab",
   "translation_model_actual": "gpt-6-luna"

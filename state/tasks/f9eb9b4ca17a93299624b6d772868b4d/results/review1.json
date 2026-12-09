@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31bacd3e-cdf7-4705-b1ab-79d6f47b3fc1",
+    "response_id": "chatcmpl-EtDsHc4ETf0LLYqXqFiKcp49gOisf",
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9350
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "现实中的例子，第二段",
+        "severity": "major",
+        "source_quote": "“the 100 Eco bill you are offering them”",
+        "suggested_fix": "把“你给他们的100张埃科纸币”改为“你给他们的那张面额为100埃科的纸币”。",
+        "translation_quote": "“你给他们的100张埃科纸币”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

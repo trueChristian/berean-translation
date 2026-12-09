@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "1 Peter 3:8 quotation",
+      "severity": "major",
+      "source_quote": "“having compassion one of another, love as brethren, be pitiful, be courteous.”",
+      "suggested_fix": "“彼此体恤，相爱如弟兄，存慈怜的心，待人有礼。”",
+      "translation_quote": "“彼此体恤，相爱如弟兄，存慈怜谦卑的心。”"
+    },
+    {
+      "location": "Paragraph beginning “Perhaps we think revealing weakness”",
+      "severity": "major",
+      "source_quote": "“After all, isn’t our weakness a lack of availing ourselves of God’s grace?”",
+      "suggested_fix": "“毕竟，我们的软弱不正是没有善用上帝的恩典吗？”",
+      "translation_quote": "“毕竟，我们的软弱不正是没有领受上帝恩典吗？”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

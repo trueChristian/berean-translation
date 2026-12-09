@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "after a Sunday service where the Holy Ghost had powerfully anointed the messages",
+      "suggested_fix": "לאחר אספת יום ראשון שבה רוח הקודש משחה בעוצמה את המסרים ונגעה ישירות בלבנו",
+      "translation_quote": "לאחר תפילת יום ראשון שבה רוח הקודש משחה בעוצמה את המסרים, ונגעה ישירות בלבנו"
+    },
+    {
+      "location": "Paragraph containing 2 Chronicles 16:9",
+      "severity": "major",
+      "source_quote": "to shew himself strong in the behalf of them whose heart is perfect toward him.",
+      "suggested_fix": "להראות את כוחו למען אלה שלבם שלם עמו.",
+      "translation_quote": "להתחזק עם לבבם שלם אליו."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

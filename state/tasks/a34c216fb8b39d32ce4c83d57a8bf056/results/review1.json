@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e506d4c2-7063-4889-95be-17b3ed83780b",
+    "response_id": "chatcmpl-EtDre8A2OdF50xVDeMoUi8ryjSFTq",
+    "usage": {
+      "completion_tokens": 1126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16729,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15626,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17855
+    }
+  },
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Etter at vi gikk inn i tjenesten, første avsnitt om å gå inn i tjenesten",
+        "severity": "major",
+        "source_quote": "Entering the ministry without respect to a commission from Jesus Christ, by which it hath come to pass that many have run unsent.",
+        "suggested_fix": "Vi gikk inn i tjenesten uten hensyn til fullmakt fra Jesus Kristus, og derfor har mange løpt av sted uten å være sendt.",
+        "translation_quote": "Vi gikk inn i tjenesten uten tanke på et kall fra Jesus Kristus, og derfor har mange løpt av sted uten å være sendt."
+      },
+      {
+        "location": "«Vi søkte Åndens kraft», sitatet fra 1 Joh 2,20",
+        "severity": "minor",
+        "source_quote": "the “unction from the Holy One, [whereby] ye know all things.”",
+        "suggested_fix": "«salvingen fra Den hellige, [som gjør at] dere kjenner alle ting».",
+        "translation_quote": "«salvingen fra Den hellige», som gjør at «dere kjenner alle sannheter»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

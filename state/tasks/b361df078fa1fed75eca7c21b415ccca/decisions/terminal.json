@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 3; article paragraph 6",
+      "severity": "minor",
+      "source_quote": "“on February 18th, 1996” / “on August 31st, 2002”",
+      "suggested_fix": "Gunakan format tanggal Indonesia tanpa akhiran ordinal: “pada 18 Februari 1996” dan “pada 31 Agustus 2002”.",
+      "translation_quote": "“pada 18 Februari<sup>th</sup>, 1996” / “pada 31 Agustus<sup>st</sup>, 2002”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

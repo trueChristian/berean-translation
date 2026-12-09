@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4312
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 759,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 608,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4426,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 4423
+        },
+        "total_tokens": 5185
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "blockquote, first paragraph",
+      "severity": "minor",
+      "source_quote": "I will set no wicked thing before mine eyes",
+      "suggested_fix": "No pondré delante de mis ojos cosa malvada",
+      "translation_quote": "No pondré delante de mis ojos cosa injusta"
+    },
+    {
+      "location": "After the heading “Ahora, las grandes preguntas...”",
+      "severity": "minor",
+      "source_quote": "How much different is the Internet than television?",
+      "suggested_fix": "¿Cuánto difiere Internet de la televisión?",
+      "translation_quote": "¿En qué se diferencia Internet de la televisión?"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:27+00:00",
   "id": "d9f8397d4dee31984a93533903a1a5f8",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "spa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f33354eb3dc536a546fe81b9b207302bee55df783fe098600cf82d98f1631222.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.087364,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

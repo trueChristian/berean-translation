@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, third stanza, first line",
+      "severity": "major",
+      "source_quote": "“It’s heaven or hell, you’re not ready to die!”",
+      "suggested_fix": "«إما السماء وإما الجحيم، لستم مستعدين للموت!»",
+      "translation_quote": "«إما السماء وإما الجحيم، لست مستعدًا للموت!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

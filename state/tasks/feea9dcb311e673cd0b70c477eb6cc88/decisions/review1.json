@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza 3, lines 3–4",
+      "severity": "major",
+      "source_quote": "God hath not promised smooth roads and wide, / Swift, easy travel, needing no guide; / Never a mountain rocky and steep, / Never a river turbid and deep.",
+      "suggested_fix": "Tak pernah dijanjikan bahwa kita tidak akan menjumpai gunung berbatu dan terjal, / atau sungai yang keruh dan dalam.",
+      "translation_quote": "Tak pernah ada gunung berbatu dan terjal, / Tak pernah ada sungai keruh dan dalam."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Nukuu, Mithali 1:28\",\"severity\":\"major\",\"source_quote\":\"“they shall seek me early, but they shall not find me”\",\"suggested_fix\":\"“watanitafuta mapema, lakini hawatanipata”\",\"translation_quote\":\"“watanijua mapema, lakini hawatanipata”\"},{\"location\":\"Nukuu, Mithali 1:32\",\"severity\":\"major\",\"source_quote\":\"“For the turning away of the simple shall slay them”\",\"suggested_fix\":\"“Kwa maana kupotoka kwa wasio na busara kutawaangamiza”\",\"translation_quote\":\"“Kwa maana kuasi kwa wajinga kutawaangamiza”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 603,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a194f9c301f2ce61ad76cac1b956ea92128fb035db5e9a496bba36331e58cd3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2131,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1028,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2758
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

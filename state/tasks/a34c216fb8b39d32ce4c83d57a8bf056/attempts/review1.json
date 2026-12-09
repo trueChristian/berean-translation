@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Etter at vi gikk inn i tjenesten, første avsnitt om å gå inn i tjenesten\",\"severity\":\"major\",\"source_quote\":\"Entering the ministry without respect to a commission from Jesus Christ, by which it hath come to pass that many have run unsent.\",\"suggested_fix\":\"Vi gikk inn i tjenesten uten hensyn til fullmakt fra Jesus Kristus, og derfor har mange løpt av sted uten å være sendt.\",\"translation_quote\":\"Vi gikk inn i tjenesten uten tanke på et kall fra Jesus Kristus, og derfor har mange løpt av sted uten å være sendt.\"},{\"location\":\"«Vi søkte Åndens kraft», sitatet fra 1 Joh 2,20\",\"severity\":\"minor\",\"source_quote\":\"the “unction from the Holy One, [whereby] ye know all things.”\",\"suggested_fix\":\"«salvingen fra Den hellige, [som gjør at] dere kjenner alle ting».\",\"translation_quote\":\"«salvingen fra Den hellige», som gjør at «dere kjenner alle sannheter».\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 963,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8a6c1e98ee3248f770b9fc4114770d4aac9631706a830038afac198883d840d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16729,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15626,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17855
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

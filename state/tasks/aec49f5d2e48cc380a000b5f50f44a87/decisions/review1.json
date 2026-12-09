@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html > figure > img[alt]",
+      "severity": "minor",
+      "source_quote": "A mailbox bearing the magazine name and address, with flowers around its post.",
+      "suggested_fix": "Un buzón con el nombre y la dirección de la revista, con flores alrededor del poste.",
+      "translation_quote": "Un buzón con el nombre y la dirección de la revista, rodeado de flores alrededor de su poste."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

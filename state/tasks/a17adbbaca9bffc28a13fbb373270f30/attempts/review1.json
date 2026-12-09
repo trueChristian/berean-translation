@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, párrafo 8, cita de Hebreos 12:26-29\",\"severity\":\"major\",\"source_quote\":\"“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”\",\"suggested_fix\":\"«Así que, puesto que recibimos un reino inconmovible, retengamos la gracia, por la cual podamos servir a Dios de manera aceptable, con reverencia y temor piadoso»\",\"translation_quote\":\"«Así que, puesto que recibimos un reino inconmovible, tengamos gratitud, y mediante ella sirvamos a Dios agradándole con reverencia y temor piadoso»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 665,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f337f642648bc906cd729499e55c688a3169d5c10249875151e8dd6ee9a052d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4618,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4615
+      },
+      "total_tokens": 5459
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

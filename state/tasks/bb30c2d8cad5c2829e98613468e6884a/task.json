@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8962
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 791,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9316,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8213,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10107
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Die Reue wird zwar…”",
+      "severity": "major",
+      "source_quote": "“While repentance will alleviate the awful load of sin with its condemnation from our breast”",
+      "suggested_fix": "Replace „Die Reue“ with „Die Umkehr“ (or „Die Buße“), preserving the source’s meaning of repentance rather than mere regret.",
+      "translation_quote": "“Die Reue wird zwar die schreckliche Last der Sünde und ihrer Verdammnis von unserer Brust nehmen”"
+    }
+  ],
   "id": "bb30c2d8cad5c2829e98613468e6884a",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "deu",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1f18496bc6a1d9ae8fd7509c2e30952e8dd2868601b3b12c9a3995bbf5e34fd7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090384,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d85ea06137c4a4881e4b6b0d0a29e73a663ab6747963be86b3bc092fc7912c2c",
   "translation_model_actual": "gpt-6-luna"

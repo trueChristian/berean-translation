@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29d117ef-0746-4fd6-aeec-c50698acf2b8",
+    "response_id": "chatcmpl-EtDs36kyobga81EOw6NQMRaW1u4rC",
+    "usage": {
+      "completion_tokens": 393,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 298,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3488,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2385,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3881
+    }
+  },
+  "received_at": "2026-12-09T18:16:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sista stycket",
+        "severity": "major",
+        "source_quote": "I quickly shoved the gear shift lever into gear",
+        "suggested_fix": "Jag tryckte snabbt in växelspaken och lade i en växel",
+        "translation_quote": "Jag tryckte snabbt in växelspaken i ettans växel"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

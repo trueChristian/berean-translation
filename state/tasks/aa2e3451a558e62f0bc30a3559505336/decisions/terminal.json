@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe sur Job 1:5",
+      "severity": "minor",
+      "source_quote": "“according to the number of them all.”",
+      "suggested_fix": "« selon le nombre total de ses enfants »",
+      "translation_quote": "« selon leur nombre à tous »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

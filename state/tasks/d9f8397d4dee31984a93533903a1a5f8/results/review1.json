@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c865e38-90fc-49a6-a339-8a5cbddbab21",
+    "response_id": "chatcmpl-EtELWV2lreE6FWvCJbx4K9zb4H6Eb",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4426,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4423
+      },
+      "total_tokens": 5185
+    }
+  },
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, first paragraph",
+        "severity": "minor",
+        "source_quote": "I will set no wicked thing before mine eyes",
+        "suggested_fix": "No pondré delante de mis ojos cosa malvada",
+        "translation_quote": "No pondré delante de mis ojos cosa injusta"
+      },
+      {
+        "location": "After the heading “Ahora, las grandes preguntas...”",
+        "severity": "minor",
+        "source_quote": "How much different is the Internet than television?",
+        "suggested_fix": "¿Cuánto difiere Internet de la televisión?",
+        "translation_quote": "¿En qué se diferencia Internet de la televisión?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

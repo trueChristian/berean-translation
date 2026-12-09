@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c32df9e2-7ca5-4f47-8ba6-8373bc68a3e1",
+    "response_id": "chatcmpl-EtDs9YTAOWQNW3DleEI71REbccFWl",
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3476,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2373,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4258
+    }
+  },
+  "received_at": "2026-12-09T18:16:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, stanza beginning “Grant us seeing”",
+        "severity": "major",
+        "source_quote": "“make us newborn, true, God-fearing,”",
+        "suggested_fix": "״הולד אותנו מחדש, נאמנים ויראי אלוהים,״",
+        "translation_quote": "״חדש אותנו, שנחיה באמת וביראת אלוהים,״"
+      },
+      {
+        "location": "Lyrics, stanza beginning “Lord we are baptized”",
+        "severity": "major",
+        "source_quote": "“for Thy seed, with Thy subsistence,”",
+        "suggested_fix": "״למען זרעך, ובמזונך,״",
+        "translation_quote": "״למען זרעך, וקיומך,״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

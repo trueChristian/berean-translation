@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e4dbec9-a4a5-4b9d-83ba-5e5abefbcfe6",
+    "response_id": "chatcmpl-EtDsLsEPwfFMhNxWBC2bZG5G1MfOe",
+    "usage": {
+      "completion_tokens": 1086,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 935,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10222,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9119,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11308
+    }
+  },
+  "received_at": "2026-12-09T18:16:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “Second, if your wife be unbelieving or carnal”",
+        "severity": "minor",
+        "source_quote": "“overcome her evil with your goodness, her adversity with your patience and meekness”",
+        "suggested_fix": "“esfuérzate por vencer su maldad con tu bondad y su conducta adversa con tu paciencia y mansedumbre.”",
+        "translation_quote": "“esfuérzate por vencer su maldad con tu bondad, y su hostilidad con tu paciencia y mansedumbre.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

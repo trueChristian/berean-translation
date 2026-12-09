@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, opening paragraph",
+      "severity": "major",
+      "source_quote": "This is a time of great reason to war against the enemies of our soul",
+      "suggested_fix": "C’est un temps où nous avons de grandes raisons de faire la guerre aux ennemis de notre âme : un temps pour souffrir, un temps pour se sacrifier, un temps pour gémir, un temps pour mourir.",
+      "translation_quote": "C’est le moment, plus que jamais, de faire la guerre aux ennemis de notre âme"
+    },
+    {
+      "location": "Article, paragraph beginning « Here we are to consider »",
+      "severity": "minor",
+      "source_quote": "the ceremonially religious mainstream “churches.”",
+      "suggested_fix": "les « Églises » dominantes, attachées aux rites religieux",
+      "translation_quote": "les « Églises » traditionnelles, religieuses et ritualistes"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

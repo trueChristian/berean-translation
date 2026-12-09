@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ordspråkene 19:18 quotation\",\"severity\":\"major\",\"source_quote\":\"“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”\",\"suggested_fix\":\"«Tukt sønnen din (datteren din) mens det ennå er håp, og la deg ikke avholde fra det på grunn av gråten hans (hennes).»\",\"translation_quote\":\"«Tukt din sønn (datter) mens det ennå er håp, og spar ikke din sjel for hans (hennes) gråt.»\"},{\"location\":\"Salme 126:3 quotation\",\"severity\":\"major\",\"source_quote\":\"“The Lord hath done great things for us; whereof we are glad.”\",\"suggested_fix\":\"«Herren har gjort store ting for oss; derfor er vi glade.»\",\"translation_quote\":\"«Herren har gjort store ting mot oss, og vi ble glade.»\"},{\"location\":\"SEMINAR-diktet, E- og A-linjene\",\"severity\":\"minor\",\"source_quote\":\"“Encouraging” / “Arrangements”\",\"suggested_fix\":\"<strong>E</strong>Oppmuntring<br><strong>A</strong>Ordninger\",\"translation_quote\":\"<strong>E</strong>ntusiasme<br><strong>A</strong>vtaler\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "b2f6baeeba47b70c2623bc748508a40a34029ec8c4434b255e7b377e37f5cb29",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 972,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10261
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

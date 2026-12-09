@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14ac2ab3-abbf-4cc7-98cd-e476eded6e5e",
+    "response_id": "chatcmpl-EtDsRlhyuzANMmCrp1LCA88ZyZHwL",
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7767
+    }
+  },
+  "received_at": "2026-12-09T18:16:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «¿Está Cristo sentado como Rey…?»",
+        "severity": "minor",
+        "source_quote": "Does a popularity vote change His laws?",
+        "suggested_fix": "¿Una votación basada en la popularidad cambia sus leyes?",
+        "translation_quote": "¿Cambia una votación por popularidad sus leyes?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

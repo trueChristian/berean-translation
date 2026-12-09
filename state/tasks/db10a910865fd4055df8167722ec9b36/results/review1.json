@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "51b07bbb-b1d8-4418-aa46-a7b83a6853a4",
+    "response_id": "chatcmpl-EtDs64WM5OF04RFwn5Or10Q3u6mrs",
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10420,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9317,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11376
+    }
+  },
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第一部分，关于腓立比书 4:8 的引文",
+        "severity": "minor",
+        "source_quote": "‘Whatsoever things are honest, whatsoever things are just, pure, lovely, and of good report’",
+        "suggested_fix": "“凡是可敬的、公义的、清洁的、可爱的、有美名的事”",
+        "translation_quote": "“凡是真实的、可敬的、公义的、清洁的、可爱的、有美名的事”"
+      },
+      {
+        "location": "妻子为信徒时的第一条",
+        "severity": "minor",
+        "source_quote": "‘For her price is far above rubies’",
+        "suggested_fix": "“她的价值远胜过红宝石”",
+        "translation_quote": "“她的价值远胜过珍珠”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

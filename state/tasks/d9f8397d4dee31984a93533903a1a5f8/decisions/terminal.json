@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, first paragraph",
+      "severity": "minor",
+      "source_quote": "I will set no wicked thing before mine eyes",
+      "suggested_fix": "No pondré delante de mis ojos cosa malvada",
+      "translation_quote": "No pondré delante de mis ojos cosa injusta"
+    },
+    {
+      "location": "After the heading “Ahora, las grandes preguntas...”",
+      "severity": "minor",
+      "source_quote": "How much different is the Internet than television?",
+      "suggested_fix": "¿Cuánto difiere Internet de la televisión?",
+      "translation_quote": "¿En qué se diferencia Internet de la televisión?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

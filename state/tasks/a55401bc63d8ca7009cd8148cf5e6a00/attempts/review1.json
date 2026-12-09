@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুগ্রহের দিনের বর্ণনা, যোহন উদ্ধৃতির রেফারেন্স\",\"severity\":\"major\",\"source_quote\":\"“If any man thirst let him come unto me, and drink” (John 7:3 7).\",\"suggested_fix\":\"রেফারেন্সটি সংশোধন করে লিখুন: “(যোহন ৭:৩৭)”।\",\"translation_quote\":\"“যদি কেউ তৃষ্ণার্ত হয়, তবে সে আমার কাছে এসে পান করুক” (যোহন ৭:৩ ৭)।\"},{\"location\":\"“সুসমাচার প্রচারের সময়” অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"Sometimes he sends a living ministry to a place, and then a dead one.\",\"suggested_fix\":\"“কখনো তিনি কোনো স্থানে জীবন্ত প্রচারক পাঠান, তারপর মৃতপ্রায় একজনকে পাঠান।” পরিবর্তে লিখুন: “কখনো তিনি কোনো স্থানে জীবন্ত পরিচর্যা পাঠান, তারপর মৃত পরিচর্যা পাঠান।”\",\"translation_quote\":\"কখনো তিনি কোনো স্থানে জীবন্ত প্রচারক পাঠান, তারপর মৃতপ্রায় একজনকে পাঠান।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1536,
+    "content_evidence_truncated": false,
+    "content_sha256": "bfd77176ff0e285cd56b745630882e25956355e885d6b3df9f48088ec3cb5c46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 942,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11033
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

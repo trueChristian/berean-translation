@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8dff3b6f-f8d7-45a7-ab38-d2e97108fa49",
+    "response_id": "chatcmpl-EtDrzeiBAf2KFYDyyTuWaj89u4KaX",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5012
+    }
+  },
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "After the heading “Agora, as grandes perguntas ...”, first question",
+        "severity": "minor",
+        "source_quote": "How much different is the Internet than television?",
+        "suggested_fix": "Quão diferente é a Internet da televisão?",
+        "translation_quote": "Em que a Internet é diferente da televisão?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

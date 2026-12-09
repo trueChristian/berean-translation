@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Jakob 5:16a quotation and following paragraph",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another” / “Confess... Your... Faults...”",
+      "suggested_fix": "Bruk «bekjenn deres feil» i bibelverset, og «Bekjenn … feilene … deres …» i oppfølgingen, slik at teksten ikke snevrer «faults» inn til synder.",
+      "translation_quote": "«Bekjenn derfor syndene for hverandre» / «Bekjenn … syndene … deres …»"
+    },
+    {
+      "location": "1. Peter 3:8 quotation",
+      "severity": "major",
+      "source_quote": "“be pitiful, be courteous.”",
+      "suggested_fix": "Endre avslutningen til «vær barmhjertige og høflige» for å gjengi begge egenskapene i kildeteksten.",
+      "translation_quote": "«vær barmhjertige og ydmyke.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

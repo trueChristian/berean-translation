@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 9189
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 554,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9543,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8440,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10097
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf pembuka",
+      "severity": "major",
+      "source_quote": "“A man who refused to vacate, moved his wife up the ladder to their attic as the water rose to his waist.”",
+      "suggested_fix": "“Seorang pria yang menolak mengungsi menaiki tangga sambil menggendong istrinya ke loteng mereka ketika air naik hingga setinggi pinggangnya.”",
+      "translation_quote": "“Seorang pria yang menolak mengungsi menaikkan istrinya melalui tangga ke loteng mereka saat air naik hingga setinggi pinggangnya.”"
+    },
+    {
+      "location": "Paragraf tentang beban dosa",
+      "severity": "major",
+      "source_quote": "“repentance will alleviate the awful load of sin with its condemnation from our breast”",
+      "suggested_fix": "“pertobatan akan mengangkat dari dada kita beban dosa yang mengerikan beserta penghukumannya”",
+      "translation_quote": "“pertobatan akan meringankan beban dosa yang mengerikan beserta hukuman yang dikandungnya dari hati kita”"
+    },
+    {
+      "location": "Paragraf tentang bekerja dengan kekuatan sendiri",
+      "severity": "major",
+      "source_quote": "“the restraint of complaint has its limitations, and eventually the accusation toward others will escape the lips”",
+      "suggested_fix": "“menahan diri agar tidak mengeluh ada batasnya, dan pada akhirnya tuduhan terhadap orang lain akan terlontar dari bibir mereka”",
+      "translation_quote": "“menahan keluhan ada batasnya, dan pada akhirnya tuduhan terhadap orang lain akan terlontar dari bibir mereka”"
+    },
+    {
+      "location": "Paragraf ‘Stres menjadi Iman’",
+      "severity": "major",
+      "source_quote": "“These facts must not be deemed as handicaps but embraced in faith and accepted, even if we created them ourselves.”",
+      "suggested_fix": "“Fakta-fakta ini tidak boleh dianggap sebagai hambatan, melainkan harus dirangkul dengan iman dan diterima, bahkan jika kita sendiri yang menciptakannya.”",
+      "translation_quote": "“Fakta-fakta ini tidak boleh dianggap sebagai kekurangan, melainkan harus diterima dengan iman, bahkan jika kita sendirilah yang menciptakannya.”"
+    },
+    {
+      "location": "Paragraf ‘Stres menjadi Damai’",
+      "severity": "major",
+      "source_quote": "“There is a time to trim out good things and good people from our lives.”",
+      "suggested_fix": "“Ada saatnya kita perlu memangkas hal-hal baik dan orang-orang baik dari hidup kita.”",
+      "translation_quote": "“Ada saatnya kita perlu menyingkirkan hal-hal baik dan orang-orang baik dari hidup kita.”"
+    }
+  ],
   "id": "fd660e1bffe5738a152076c0b7cc3290",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "ind",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1f18496bc6a1d9ae8fd7509c2e30952e8dd2868601b3b12c9a3995bbf5e34fd7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.090385,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d85ea06137c4a4881e4b6b0d0a29e73a663ab6747963be86b3bc092fc7912c2c",
   "translation_model_actual": "gpt-6-luna"

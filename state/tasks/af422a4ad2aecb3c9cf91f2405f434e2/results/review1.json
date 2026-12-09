@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f0eb55d-f609-4fa2-954b-bdfc140422cb",
+    "response_id": "chatcmpl-EtELPLW6Dv9oUr7xREBjSxrrFRNwh",
+    "usage": {
+      "completion_tokens": 1346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1190,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10037
+      },
+      "total_tokens": 11386
+    }
+  },
+  "received_at": "2026-12-09T18:16:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Psalm 118:24 quotation",
+        "severity": "minor",
+        "source_quote": "“This is (was) the day which the Lord hath made; and that we will (would) rejoice and be glad in it.”",
+        "suggested_fix": "“यह वही दिन है जिसे यहोवा ने बनाया है; हम इसमें आनन्दित होंगे (होते) और मगन रहेंगे।”",
+        "translation_quote": "“यह वही दिन है जिसे यहोवा ने बनाया है; हम इसमें (थे) आनन्दित होंगे और मगन रहेंगे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Giacomo 5:16a quotation and following paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Confess your faults one to another” / “Confess... Your... Faults...”\",\"suggested_fix\":\"Per mantenere il senso più ampio di “faults”, sostituire «peccati» con «mancanze» in entrambi i punti: «Confessate le vostre mancanze gli uni agli altri…» e «Confessate… le vostre… mancanze…»\",\"translation_quote\":\"«Confessate i vostri peccati gli uni agli altri…» / «Confessate… i vostri… peccati…»\"},{\"location\":\"Paragrafo che inizia «Quando sono afflitta dalla mia condizione di vita»\",\"severity\":\"minor\",\"source_quote\":\"“when persevering through morning sickness”\",\"suggested_fix\":\"Correggere «perseverò» in «persevero»: «quando persevero attraverso le nausee mattutine» (più idiomatico: «quando affronto con perseveranza le nausee mattutine»).\",\"translation_quote\":\"«quando perseverò attraverso le nausee mattutine»\"},{\"location\":\"Citazione di Proverbi 27:10\",\"severity\":\"minor\",\"source_quote\":\"“better is a neighbour that is near than a brother far off”\",\"suggested_fix\":\"Rendere la frase in modo idiomatico mantenendo il contrasto: «…meglio un vicino prossimo che un fratello lontano.»\",\"translation_quote\":\"«…meglio un vicino che è vicino che un fratello lontano.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1396,
+    "content_evidence_truncated": false,
+    "content_sha256": "3907ea05ece7cb743ad9d31b477ea60415d47bf246490dd2825a1d46b83c4057",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8327
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

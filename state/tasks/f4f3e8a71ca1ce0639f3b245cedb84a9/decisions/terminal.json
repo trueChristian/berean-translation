@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, primeiro parágrafo",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you”",
+      "suggested_fix": "Substitua “encorajamento” por “preocupação” ou “encargo espiritual”, conforme o sentido de burden no contexto.",
+      "translation_quote": "“um livre fluxo de edificação, inspiração e encorajamento”"
+    },
+    {
+      "location": "HTML, carta da Inglaterra",
+      "severity": "minor",
+      "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+      "suggested_fix": "Traduza sem acrescentar que os véus cobrem os ombros; por exemplo: “Uso véus pendentes, vestidos com capa e vestidos tipo jumper.”",
+      "translation_quote": "“Uso véus que cobrem os ombros, vestidos com capa e vestidos tipo avental.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8046
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1100,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 779,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8400,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7297,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9500
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «Заложив это основание» and paragraph beginning «Мне кажется, мои дети»; also «Одним словом, эта книга изменила мою жизнь»",
+      "severity": "major",
+      "source_quote": "The article’s reviewer is attributed as Dean Taylor; the narrative uses first-person forms without indicating a female speaker.",
+      "suggested_fix": "Align the reviewer’s gender with Dean Taylor by changing the feminine first-person forms to masculine—for example, «почувствовал», «смог», «обнаружил», «дочитал», «решил», «задумался» and «благодарен»—while preserving the existing article structure.",
+      "translation_quote": "«Эта часть мне очень понравилась! Читая её, я почувствовала… Я смогла увидеть… Я обнаружила…»; «Когда я дочитала эту главу…»; «Я очень благодарна…»"
+    },
+    {
+      "location": "List item about the three influences",
+      "severity": "minor",
+      "source_quote": "“Learn about three mysterious influences that will affect your children for eternity.”",
+      "suggested_fix": "Replace «в вечности» with «на протяжении вечности» to convey that the influences will affect the children forever.",
+      "translation_quote": "«Узнать о трёх таинственных влияниях, которые будут воздействовать на ваших детей в вечности»."
+    }
+  ],
   "id": "f7a0487f34fbab5e3695830f59c0669d",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "rus",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1fdb0917c60e5fef2cb4a8e7d253b62271f562b83455f0736307ac68bbfddca.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.090103,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "57e088c2a83fc1fcdbf82c64a05d9bbe7da2afb70a98d04ffa78d87752e88672",
   "translation_model_actual": "gpt-6-luna"

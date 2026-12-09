@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c373a182-22da-4860-b444-ad91e317d6bd",
+    "response_id": "chatcmpl-EtDsGvPUT48Sgf7ZjyNiNYPJxWhk1",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8557
+    }
+  },
+  "received_at": "2026-12-09T18:16:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “The word ‘perish’”; also the following paragraph on Laodicea",
+        "severity": "major",
+        "source_quote": "“To cast off restraint.” … “the people will cast off restraint” … “As the vision grows dim, the people begin to cast off restraint.” … “They were beginning to cast off restraints”",
+        "suggested_fix": "Replace each rendering of “cast off restraint(s)” with wording meaning to abandon self-restraint or discipline, for example “kuacha kujizuia” / “kuacha nidhamu,” including in the paraphrase and the Laodicea paragraph.",
+        "translation_quote": "“kuondoa vizuizi.” … “watu wataondoa vizuizi” … “watu huanza kuondoa vizuizi.” … “Lilikuwa linaanza kuondoa vizuizi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

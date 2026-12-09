@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, third stanza, first line\",\"severity\":\"minor\",\"source_quote\":\"God hath not promised smooth roads and wide,\",\"suggested_fix\":\"Dios no ha prometido caminos lisos y anchos,\",\"translation_quote\":\"Dios no ha prometido caminos llanos y anchos,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 322,
+    "content_evidence_truncated": false,
+    "content_sha256": "343a018014011d62098e8b83b43e9fbfc0c103a7e49db0d07b18d189ee7c6f8e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 345,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 248,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2240
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

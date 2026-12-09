@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "95651657-1b63-94d0-aaec-b53e63622e98",
+    "response_id": "chatcmpl-EtDsJo2EA65aEAOFCHIXq4CPzBxWF",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4234
+    }
+  },
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 5",
+        "severity": "minor",
+        "source_quote": "“the gears made a terrible grinding sound”",
+        "suggested_fix": "“die ratte het ’n verskriklike skurende geluid gemaak”",
+        "translation_quote": "“die ratte het ’n verskriklike skuur geluid gemaak”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

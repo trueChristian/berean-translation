@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c7f2ed8-9101-415f-be8b-7beb911e868c",
+    "response_id": "chatcmpl-EtEIeZPfYwZO2EsPjGqV4DDhHSSkp",
+    "usage": {
+      "completion_tokens": 662,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9225
+      },
+      "total_tokens": 9890
+    }
+  },
+  "received_at": "2026-12-09T18:16:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening epigraph, Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves<br />from idols. Amen.” (John 5:21)",
+        "suggested_fix": "Ubah referensinya menjadi “(1 Yohanes 5:21)” agar sesuai dengan kutipan dan rujukan eksplisit pada ayat terakhir surat 1 Yohanes di bagian penutup.",
+        "translation_quote": "“Anak-anak kecil, jagalah dirimu<br />dari berhala-berhala. Amin.” (Yohanes 5:21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

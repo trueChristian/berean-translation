@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "04e1676e-a7c9-41d2-b105-33ef16ebeb4e",
+    "response_id": "chatcmpl-EtDsPg0hGEKQsg1UORPyKlwAD3WNJ",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8146
+    }
+  },
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jakob 5:16a quotation and following paragraph",
+        "severity": "major",
+        "source_quote": "“Confess your faults one to another” / “Confess... Your... Faults...”",
+        "suggested_fix": "Bruk «bekjenn deres feil» i bibelverset, og «Bekjenn … feilene … deres …» i oppfølgingen, slik at teksten ikke snevrer «faults» inn til synder.",
+        "translation_quote": "«Bekjenn derfor syndene for hverandre» / «Bekjenn … syndene … deres …»"
+      },
+      {
+        "location": "1. Peter 3:8 quotation",
+        "severity": "major",
+        "source_quote": "“be pitiful, be courteous.”",
+        "suggested_fix": "Endre avslutningen til «vær barmhjertige og høflige» for å gjengi begge egenskapene i kildeteksten.",
+        "translation_quote": "«vær barmhjertige og ydmyke.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

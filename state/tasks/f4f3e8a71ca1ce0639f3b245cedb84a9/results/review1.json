@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4b220c3-863e-4289-ac89-3dc4072846de",
+    "response_id": "chatcmpl-EtDsAVS3GVlG2CuLWTu6xe7wzSq87",
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2368,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4190
+    }
+  },
+  "received_at": "2026-12-09T18:16:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, primeiro parágrafo",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you”",
+        "suggested_fix": "Substitua “encorajamento” por “preocupação” ou “encargo espiritual”, conforme o sentido de burden no contexto.",
+        "translation_quote": "“um livre fluxo de edificação, inspiração e encorajamento”"
+      },
+      {
+        "location": "HTML, carta da Inglaterra",
+        "severity": "minor",
+        "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+        "suggested_fix": "Traduza sem acrescentar que os véus cobrem os ombros; por exemplo: “Uso véus pendentes, vestidos com capa e vestidos tipo jumper.”",
+        "translation_quote": "“Uso véus que cobrem os ombros, vestidos com capa e vestidos tipo avental.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

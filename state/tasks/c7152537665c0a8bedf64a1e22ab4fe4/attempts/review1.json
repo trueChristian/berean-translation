@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Параграф с приказом Максима пытать Андроника\",\"severity\":\"minor\",\"source_quote\":\"“Lay on and rack him well.”\",\"suggested_fix\":\"«Пытайте его на дыбе как следует».\" ,\"translation_quote\":\"«Пытайте его, как следует».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 385,
+    "content_evidence_truncated": false,
+    "content_sha256": "01bc11b45a404125dc73a4e5bfcb0cd67ff79f74952431912edacf8ef9f7e826",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14049
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

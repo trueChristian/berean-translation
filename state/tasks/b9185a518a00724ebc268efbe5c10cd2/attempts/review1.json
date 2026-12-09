@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“the imperative of preaching Christ and Him crucified”\",\"suggested_fix\":\"“مسیح اور اسی کے مصلوب ہونے کی منادی کے تقاضے”\",\"translation_quote\":\"“مسیح اور مصلوب مسیح کی منادی کے تقاضے”\"},{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“this tool so effectively used for evil mind control”\",\"suggested_fix\":\"“اس ذریعے کے خلاف بائبل کے اصولوں کا اطلاق کرنے میں کوئی جھجک نہ تھی، جسے بدی کے لیے ذہنوں کو قابو کرنے کے ایک مؤثر آلے کے طور پر استعمال کیا جاتا ہے۔”\",\"translation_quote\":\"“اس ذریعے کے خلاف بائبل کے اصولوں کا اطلاق کرنے میں کوئی جھجک نہ تھی، جسے ذہنوں کو قابو کرنے اور برائی پھیلانے کے لیے اتنے مؤثر طریقے سے استعمال کیا جاتا ہے۔”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1106,
+    "content_evidence_truncated": false,
+    "content_sha256": "b8216d1b46edcb05084ecba3eb6f93d40d00c4b88d93c09c0d95536f3e678c8e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4797,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3694,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5714
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

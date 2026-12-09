@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “We do not know how long the mother…”; quotation of Galatians 5:22\",\"severity\":\"major\",\"source_quote\":\"“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness”\",\"suggested_fix\":\"«Ο καρπός του Πνεύματος είναι αγάπη, χαρά, ειρήνη, μακροθυμία, πραότητα»\",\"translation_quote\":\"«Ο δε καρπός του Πνεύματος είναι αγάπη, χαρά, ειρήνη, μακροθυμία, χρηστότης»\"},{\"location\":\"Heading “1. Lonely Wrestlings”\",\"severity\":\"minor\",\"source_quote\":\"Lonely Wrestlings\",\"suggested_fix\":\"<h3>1. Μοναχικοί αγώνες</h3>\",\"translation_quote\":\"<h3>1. Μοναχικές πάλης</h3>\"},{\"location\":\"Paragraph beginning “It is remarkable how different…”\",\"severity\":\"minor\",\"source_quote\":\"It is remarkable how different is the mental stimulus…\",\"suggested_fix\":\"Είναι αξιοσημείωτο πόσο διαφορετικό νοητικό ερέθισμα χρειάζεται…\",\"translation_quote\":\"Είναι αξιοσημείωσο πόσο διαφορετικό νοητικό ερέθισμα χρειάζεται…\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1284,
+    "content_evidence_truncated": false,
+    "content_sha256": "c68b98f4d00e913a630b2476f6ec0c363fdfb53ffefa3ba111619902dc2fcf62",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1174,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 856,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14553,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 14550
+      },
+      "total_tokens": 15727
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

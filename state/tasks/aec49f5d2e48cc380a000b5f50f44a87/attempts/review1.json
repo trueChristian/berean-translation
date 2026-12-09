@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html > figure > img[alt]\",\"severity\":\"minor\",\"source_quote\":\"A mailbox bearing the magazine name and address, with flowers around its post.\",\"suggested_fix\":\"Un buzón con el nombre y la dirección de la revista, con flores alrededor del poste.\",\"translation_quote\":\"Un buzón con el nombre y la dirección de la revista, rodeado de flores alrededor de su poste.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 442,
+    "content_evidence_truncated": false,
+    "content_sha256": "fcaaf63c20271d2777060477f876379c5213976db1bd8bd73ee6fd6658f0e8d2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4048
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

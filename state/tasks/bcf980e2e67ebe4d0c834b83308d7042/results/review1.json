@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67702afe-bbd3-4a3c-b79c-aef39af8cdd2",
+    "response_id": "chatcmpl-EtDsEqD6a2MjYnesmfC2v2zvl5SGY",
+    "usage": {
+      "completion_tokens": 304,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 181,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1222,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2629
+    }
+  },
+  "received_at": "2026-12-09T18:16:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alt-Text des Bildes",
+        "severity": "minor",
+        "source_quote": "A pencil-style illustration of unborn twins curled together in a womb",
+        "suggested_fix": "Eine Illustration im Bleistiftstil zeigt ungeborene Zwillinge, die sich im Mutterleib aneinanderkuscheln",
+        "translation_quote": "Eine illustration im Bleistiftstil zeigt ungeborene Zwillinge, die sich im Mutterleib aneinanderkuscheln"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

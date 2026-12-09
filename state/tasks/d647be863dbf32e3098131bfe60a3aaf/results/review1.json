@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6458f95c-3a94-4c6a-945c-cc2527de39ab",
+    "response_id": "chatcmpl-EtDs85Bky83TXPRFahJvNnoimCj0H",
+    "usage": {
+      "completion_tokens": 1056,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 938,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12438
+    }
+  },
+  "received_at": "2026-12-09T18:16:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "বিশ্বাসী স্ত্রীর জন্য ঈশ্বরকে ধন্যবাদ দেওয়ার তালিকার প্রথম বুলেট",
+        "severity": "minor",
+        "source_quote": "“For her price is far above rubies”",
+        "suggested_fix": "“কারণ তাঁর মূল্য মানিক্যের চেয়েও অনেক বেশি”",
+        "translation_quote": "“কারণ তাঁর মূল্য প্রবালের চেয়েও অনেক বেশি”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

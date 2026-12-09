@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ad637c7b-3b8e-40bc-ab99-496599d2d4ef",
+    "response_id": "chatcmpl-EtDskOObZQpA8US7bSizQeOvRQXUg",
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4554
+    }
+  },
+  "received_at": "2026-12-09T18:16:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 3",
+        "severity": "minor",
+        "source_quote": "Christians will again be the wonder of the world",
+        "suggested_fix": "Die Christen werden wegen der überströmenden Liebe, die sie füreinander hegen, erneut zum Staunen der Welt werden.",
+        "translation_quote": "Die Christen werden wegen der überströmenden Liebe, die sie füreinander hegen, erneut das Staunen der Welt sein."
+      },
+      {
+        "location": "HTML, Absatz 5",
+        "severity": "minor",
+        "source_quote": "he mentioned to them that they were the constant subject of his prayers",
+        "suggested_fix": "Als der heilige Paulus an Gemeinden und Einzelpersonen schrieb, erwähnte er, dass sie stets Gegenstand seiner Gebete waren.",
+        "translation_quote": "Als der heilige Paulus an Gemeinden und Einzelpersonen schrieb, erwähnte er ihnen gegenüber, dass sie stets Gegenstand seiner Gebete waren."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

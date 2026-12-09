@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12439bc4-5661-4526-aab0-c311ef6e288d",
+    "response_id": "chatcmpl-EtDrw2YLO1XatoaaPZkLChk0VQRc4",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18808
+    }
+  },
+  "received_at": "2026-12-09T18:16:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“অজুহাত খুঁজে পেতে আগ্রহী” অংশের অনুচ্ছেদে, নির্জন ও প্রকাশ্য বিনয়ের উল্লেখ",
+        "severity": "major",
+        "source_quote": "“Little conscience made of secret humiliation and fasting ... little applying of public humiliation to our own hearts. Finding of our own pleasure, when the Lord calls for our humiliation.”",
+        "suggested_fix": "“নিজেদের একান্তে ... বিনয় প্রকাশ ও উপবাসের ব্যাপারে বিবেকের তাগিদ খুব কম থাকা ... আর প্রকাশ্যভাবে বিনয় প্রকাশের বিষয়টি নিজেদের হৃদয়ে প্রয়োগ করা খুব কম হওয়া। প্রভু যখন আমাদের বিনয়ী হতে ডাকেন, তখন নিজেদের আনন্দ খুঁজে বেড়ানো।”",
+        "translation_quote": "“নির্জনে অনুতাপ ও উপবাসের ব্যাপারে বিবেকের তাগিদ খুব কম থাকা ... আর প্রকাশ্য অনুতাপকে নিজেদের হৃদয়ে প্রয়োগ করা খুব কম হওয়া। প্রভু যখন আমাদের অনুতপ্ত হতে ডাকেন”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

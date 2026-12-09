@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, последний абзац\",\"severity\":\"minor\",\"source_quote\":\"“And what provision have you made for the place you are going?”\",\"suggested_fix\":\"«Что вы предусмотрели для места, куда отправляетесь?»\",\"translation_quote\":\"«А какие приготовления вы сделали к месту, куда отправляетесь?»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 475,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e62d15b194b8476ba5444a92904ecdb9f248be10783dd48329cd6d4133181c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 411,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 311,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2324
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

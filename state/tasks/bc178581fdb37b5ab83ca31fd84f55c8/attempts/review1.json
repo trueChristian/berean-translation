@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First stanza, line 2\",\"severity\":\"minor\",\"source_quote\":\"Large and lofty, or low and small;\",\"suggested_fix\":\"Просторных и высоких, низких и малых;\",\"translation_quote\":\"Просторных и светлых, низких и малых;\"},{\"location\":\"Third stanza, line 4\",\"severity\":\"minor\",\"source_quote\":\"To stores of treasures their way shall win.\",\"suggested_fix\":\"Найдут путь к сокровищам неисчислимым.\",\"translation_quote\":\"Обретут доступ к сокровищам неисчислимым.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 653,
+    "content_evidence_truncated": false,
+    "content_sha256": "135706d9ec26b96729a97a5b5426907921ec25aa4a35c31cfb6ef7b2907a2ddd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2904
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“the economic picture probably caused more quaking then both the earthquake and hurricane combined.”\",\"suggested_fix\":\"Replace the final phrase with wording that preserves the figurative sense of turmoil, such as: \\\"האמת היא... שהתמונה הכלכלית כנראה גרמה לטלטלה גדולה יותר מזו שגרמו רעידת האדמה וההוריקן גם יחד.\\\"\",\"translation_quote\":\"״התמונה הכלכלית כנראה גרמה ליותר רעידות אדמה מאשר רעידת האדמה וההוריקן גם יחד.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 698,
+    "content_evidence_truncated": false,
+    "content_sha256": "705ccd783707738f408dec0670b88ac1c87c8d69c1ad212660129de02a9b1891",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5660
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

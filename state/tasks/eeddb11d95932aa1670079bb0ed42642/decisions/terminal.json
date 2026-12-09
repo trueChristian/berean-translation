@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Na ‘We zijn traag geweest’, alinea over volharding",
+      "severity": "minor",
+      "source_quote": "“Even when we have been instant in season, we have not been so out of season”",
+      "suggested_fix": "“Zelfs wanneer we bereid waren te prediken wanneer het gelegen kwam, waren we dat niet wanneer het ongelegen kwam”",
+      "translation_quote": "“Zelfs wanneer we op tijd waren, waren we niet buiten de tijd”"
+    },
+    {
+      "location": "Schriftverwijzingen in de artikeltekst en ondertitel",
+      "severity": "minor",
+      "source_quote": "“Ro. 7:14”, “Ga. 6:2”, “Re. 2:3”, “Is. 21:8”, “1 Jn. 2:20”, “Re. 2:5”",
+      "suggested_fix": "Gebruik de gangbare Nederlandse boektitels of afkortingen, bijvoorbeeld “Rom. 7:14”, “Gal. 6:2”, “Openb. 2:3”, “Jes. 21:8”, “1 Joh. 2:20” en “Openb. 2:5”, met behoud van alle hoofdstuk- en versnummers.",
+      "translation_quote": "“Ro. 7:14”, “Ga. 6:2”, “Re. 2:3”, “Is. 21:8”, “1 Jn. 2:20”, “Re. 2:5”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

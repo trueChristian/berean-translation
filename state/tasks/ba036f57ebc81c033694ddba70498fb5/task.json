@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6691
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 300,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7045,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5942,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7345
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "लेख, अनुच्छेद 3",
+      "severity": "major",
+      "source_quote": "she shared her fears with him. She wrote what she believed that marriage was to be, and how few people she knew that really lived that way.",
+      "suggested_fix": "उसने अपने डर उसके साथ बाँटे। उसने लिखा कि उसके विचार से विवाह कैसा होना चाहिए और ऐसे जीवन को सचमुच जीने वाले लोगों को वह बहुत कम जानती थी।",
+      "translation_quote": "उसने लिखा कि उसके विचार से विवाह कैसा होना चाहिए और ऐसे जीवन को सचमुच जीने वाले लोग उसे कितने कम जानते थे।"
+    },
+    {
+      "location": "उद्धृत पत्र, दूसरा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "If it gets dry, we may need to water the garden.",
+      "suggested_fix": "अगर मौसम सूखा हो जाए, तो हमें बगीचे में पानी देना पड़ सकता है।",
+      "translation_quote": "अगर मौसम सूखा हुआ, तो हमें बगीचे में पानी देना पड़ सकता है।"
+    },
+    {
+      "location": "उद्धृत पत्र, विवाह और परमेश्वर की योजना वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Is not marriage God’s all-wise plan?",
+      "suggested_fix": "क्या विवाह परमेश्वर की सर्वज्ञ योजना नहीं है?",
+      "translation_quote": "क्या विवाह परमेश्वर की सर्वज्ञ योजना नहीं है?"
+    }
+  ],
   "id": "ba036f57ebc81c033694ddba70498fb5",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "hin",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5ef6081713f320dc80df2eda5a6f1e494592550ce3f767b01fbcb84c91958643.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08878,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c29157c229fdb98afd005f62de9d6bbf85f6497471b7bd7e0104adda7f0174a3",
   "translation_model_actual": "gpt-6-luna"

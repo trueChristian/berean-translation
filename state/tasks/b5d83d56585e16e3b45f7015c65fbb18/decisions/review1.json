@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Après « Nous avons été paresseux »",
+      "severity": "major",
+      "source_quote": "Even when we have been instant in season, we have not been so out of season",
+      "suggested_fix": "Même lorsque nous avons été assidus à prêcher en toute occasion, nous ne l’avons pas été hors de saison",
+      "translation_quote": "Même lorsque nous avons été assidus à prêcher à propos, nous ne l’avons pas été hors de propos"
+    },
+    {
+      "location": "« Se fier à nos propres capacités », paragraphe sur les pièges politiques",
+      "severity": "major",
+      "source_quote": "too much, too frequent, and unnecessary speaking by others of public business and transactions",
+      "suggested_fix": "et parler trop, trop souvent et sans nécessité des affaires et des événements publics",
+      "translation_quote": "parler trop, trop souvent et sans nécessité, par l’intermédiaire d’autres personnes, des affaires et des événements publics"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

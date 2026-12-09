@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe sous « L’Ishmaël d’Abraham »",
+      "severity": "major",
+      "source_quote": "“Coming back from the battle after rescuing his brother Lot”",
+      "suggested_fix": "« De retour de la bataille où il avait secouru son frère Lot »",
+      "translation_quote": "« De retour de la bataille où il avait secouru son neveu Lot »"
+    },
+    {
+      "location": "Dernier paragraphe, citation d’Hébreux 10:22-24",
+      "severity": "major",
+      "source_quote": "“hold fast the profession of your faith without wavering”",
+      "suggested_fix": "« retenons fermement la profession de notre foi, sans fléchir »",
+      "translation_quote": "« retenons fermement l’espérance que nous professons, sans fléchir »"
+    },
+    {
+      "location": "Paragraphe sous « Chassez la servante et son fils »",
+      "severity": "major",
+      "source_quote": "“The Ishmael of carnality in our souls”",
+      "suggested_fix": "« L’Ismaël de la nature charnelle dans nos âmes »",
+      "translation_quote": "« L’Ismaël de la sensualité dans nos âmes »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

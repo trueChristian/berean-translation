@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50d2cf24-de27-47ab-911d-3ea861200fb2",
+    "response_id": "chatcmpl-EtDrnFsa55XtpPD1Fsq61Z1rLhnsv",
+    "usage": {
+      "completion_tokens": 1081,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 921,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10392
+    }
+  },
+  "received_at": "2026-12-09T18:16:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, final sentence",
+        "severity": "minor",
+        "source_quote": "The half had not been told!",
+        "suggested_fix": "Det var ändå bara en bråkdel av det!",
+        "translation_quote": "Hälften har aldrig blivit berättad!"
+      },
+      {
+        "location": "Paragraph 11, sentence beginning “Jag hoppade ur sängen”",
+        "severity": "minor",
+        "source_quote": "As my Bible dropped open on the toilet seat",
+        "suggested_fix": "När min Bibel föll upp på toalettsitsen",
+        "translation_quote": "När min Bibel föll upp på toalettlocket"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

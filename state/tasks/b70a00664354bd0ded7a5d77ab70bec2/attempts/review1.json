@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “We do not know how long the mother…”\",\"severity\":\"minor\",\"source_quote\":\"“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness”\",\"suggested_fix\":\"“আত্মার ফল প্রেম, আনন্দ, শান্তি, দীর্ঘসহিষ্ণুতা, কোমলতা”\",\"translation_quote\":\"“আত্মার ফল প্রেম, আনন্দ, শান্তি, দীর্ঘসহিষ্ণুতা, মাধুর্য”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 598,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f402a095e97672a10c83123f65f83789c7963d3f7c9baad810335e6c492aa45",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13801
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42b6b4b1-c584-9701-84f1-da5e757184bf",
+    "response_id": "chatcmpl-EtDrn6PgM1Zf3CAfHQuTx69kVUlgt",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9771
+    }
+  },
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Christus gibt hier zwei Beweise“",
+        "severity": "minor",
+        "source_quote": "“It was a broken wish. It shows a feeling of the greatest love and tenderness.”",
+        "suggested_fix": "„Es war ein inniger Wunsch. Darin zeigt sich ein Gefühl größter Liebe und Zärtlichkeit.“",
+        "translation_quote": "„Es war ein gebrochener Wunsch. Er zeigt ein Gefühl größter Liebe und Zärtlichkeit.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

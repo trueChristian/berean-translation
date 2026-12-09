@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Ordspråkene 19:18 quotation",
+      "severity": "major",
+      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
+      "suggested_fix": "«Tukt sønnen din (datteren din) mens det ennå er håp, og la deg ikke avholde fra det på grunn av gråten hans (hennes).»",
+      "translation_quote": "«Tukt din sønn (datter) mens det ennå er håp, og spar ikke din sjel for hans (hennes) gråt.»"
+    },
+    {
+      "location": "Salme 126:3 quotation",
+      "severity": "major",
+      "source_quote": "“The Lord hath done great things for us; whereof we are glad.”",
+      "suggested_fix": "«Herren har gjort store ting for oss; derfor er vi glade.»",
+      "translation_quote": "«Herren har gjort store ting mot oss, og vi ble glade.»"
+    },
+    {
+      "location": "SEMINAR-diktet, E- og A-linjene",
+      "severity": "minor",
+      "source_quote": "“Encouraging” / “Arrangements”",
+      "suggested_fix": "<strong>E</strong>Oppmuntring<br><strong>A</strong>Ordninger",
+      "translation_quote": "<strong>E</strong>ntusiasme<br><strong>A</strong>vtaler"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

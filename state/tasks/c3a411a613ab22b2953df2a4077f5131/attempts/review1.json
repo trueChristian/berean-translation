@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अनुच्छेद 10\",\"severity\":\"major\",\"source_quote\":\"“the magazine is now under the publishing oversight of Ephrata Christian Fellowship”\",\"suggested_fix\":\"“अब पत्रिका का प्रकाशन एफ्राटा क्रिश्चियन फ़ेलोशिप की देखरेख में है।”\",\"translation_quote\":\"“अब पत्रिका का प्रकाशन-निरीक्षण एफ्राटा क्रिश्चियन फ़ेलोशिप के अधीन है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 658,
+    "content_evidence_truncated": false,
+    "content_sha256": "3eae46a2834516cf219a98ee45cbfa08e5f5578897fb3c2b62d4ef394819aa49",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 558,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 5081
+      },
+      "total_tokens": 5775
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

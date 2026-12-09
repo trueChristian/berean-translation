@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, third stanza, first line",
+      "severity": "minor",
+      "source_quote": "God hath not promised smooth roads and wide,",
+      "suggested_fix": "Dios no ha prometido caminos lisos y anchos,",
+      "translation_quote": "Dios no ha prometido caminos llanos y anchos,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

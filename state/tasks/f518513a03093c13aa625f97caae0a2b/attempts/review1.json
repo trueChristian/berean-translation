@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"তৃতীয় অনুচ্ছেদ; যিশাইয় ৩৩:২২ উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“the LORD is our judge, the LORD is our lawgiver, the LORD is our king”\",\"suggested_fix\":\"“কারণ সদাপ্রভুই আমাদের বিচারক, সদাপ্রভুই আমাদের আইনদাতা, সদাপ্রভুই আমাদের রাজা; তিনিই আমাদের উদ্ধার করবেন।”\",\"translation_quote\":\"“কারণ সদাপ্রভুই আমাদের বিচারক, সদাপ্রভুই আমাদের ব্যবস্থাপক, সদাপ্রভুই আমাদের রাজা; তিনিই আমাদের উদ্ধার করবেন।”\"},{\"location\":\"শেষ অনুচ্ছেদ; সখরিয় ৯:৯ উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“he is just, and having salvation”\",\"suggested_fix\":\"“তিনি ধার্মিক ও পরিত্রাণদাতা”\",\"translation_quote\":\"“তিনি ধার্মিক ও পরিত্রাণপ্রাপ্ত”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1312,
+    "content_evidence_truncated": false,
+    "content_sha256": "152c1cd479952b3d5d6102abcec421e3dfcc3e2b5589d2be94c45d9660debcfd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 977,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7824,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7821
+      },
+      "total_tokens": 8801
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

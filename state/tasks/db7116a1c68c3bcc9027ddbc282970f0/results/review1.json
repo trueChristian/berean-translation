@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c27aba80-9e4b-4116-ad8a-bb3e070c1201",
+    "response_id": "chatcmpl-EtEJ9D0vJEz65y1EeZkDf1SJEME5J",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3102
+      },
+      "total_tokens": 3888
+    }
+  },
+  "received_at": "2026-12-09T18:16:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “Programu ya Vijana ya Mc”",
+        "severity": "major",
+        "source_quote": "“It’s designed to give the kids what they want and to teen-sit them so that their parents can go out...”",
+        "suggested_fix": "Replace “kuwalea kwa muda mfupi” with “kuwatunza vijana hao kwa muda” to convey that the program babysits the teenagers while their parents are out.",
+        "translation_quote": "“Ili kuwapa watoto wanachotaka na kuwalea kwa muda mfupi, ili wazazi wao waweze kutoka...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

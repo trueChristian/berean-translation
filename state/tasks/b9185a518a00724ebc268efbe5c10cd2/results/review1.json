@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0538f95b-4e98-4507-bc6c-8c3100ea11d1",
+    "response_id": "chatcmpl-EtDryHJCz1e3vrtXT6dlOkGDbnaxi",
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4797,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3694,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5714
+    }
+  },
+  "received_at": "2026-12-09T18:16:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the imperative of preaching Christ and Him crucified”",
+        "suggested_fix": "“مسیح اور اسی کے مصلوب ہونے کی منادی کے تقاضے”",
+        "translation_quote": "“مسیح اور مصلوب مسیح کی منادی کے تقاضے”"
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "“this tool so effectively used for evil mind control”",
+        "suggested_fix": "“اس ذریعے کے خلاف بائبل کے اصولوں کا اطلاق کرنے میں کوئی جھجک نہ تھی، جسے بدی کے لیے ذہنوں کو قابو کرنے کے ایک مؤثر آلے کے طور پر استعمال کیا جاتا ہے۔”",
+        "translation_quote": "“اس ذریعے کے خلاف بائبل کے اصولوں کا اطلاق کرنے میں کوئی جھجک نہ تھی، جسے ذہنوں کو قابو کرنے اور برائی پھیلانے کے لیے اتنے مؤثر طریقے سے استعمال کیا جاتا ہے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

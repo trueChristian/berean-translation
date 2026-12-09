@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, list under Philippians 4:7-8, fifth sub-item\",\"severity\":\"major\",\"source_quote\":\"<strong>Lovely</strong>—Research has proven that godly love cannot be portrayed over TV.\",\"suggested_fix\":\"Remplacer <strong>Vertueux</strong> par <strong>Beau</strong> (ou <strong>Aimable</strong>) pour rendre « Lovely ».\",\"translation_quote\":\"<strong>Vertueux</strong> — Des recherches ont prouvé que l’amour pieux ne peut pas être représenté à la télévision.\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 547,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ee9494a5cf08c34b43d79fb1b0a50449558b8f4279adb31af253d803babb0d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5233
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

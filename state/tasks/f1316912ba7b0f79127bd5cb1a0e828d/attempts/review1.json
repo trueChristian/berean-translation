@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “Second, if your wife be unbelieving or carnal”\",\"severity\":\"minor\",\"source_quote\":\"“overcome her evil with your goodness, her adversity with your patience and meekness”\",\"suggested_fix\":\"“esfuérzate por vencer su maldad con tu bondad y su conducta adversa con tu paciencia y mansedumbre.”\",\"translation_quote\":\"“esfuérzate por vencer su maldad con tu bondad, y su hostilidad con tu paciencia y mansedumbre.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 540,
+    "content_evidence_truncated": false,
+    "content_sha256": "7c804084ed713eadc908e8526ef523d34a655dffe402fc1c67d4e93d5d26d1a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1086,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 935,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10222,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9119,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11308
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

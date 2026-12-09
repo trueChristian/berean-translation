@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b2c0824-d970-4d57-9e53-b72fd393a8c1",
+    "response_id": "chatcmpl-EtDrx83Do44Pk2Cw2SEt5kv1mPsEd",
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7057,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5954,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7788
+    }
+  },
+  "received_at": "2026-12-09T18:16:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Throughout article: paragraphs beginning “I hear this statement…,” “I have noticed…,” “People are acting…,” and “I believe there’s a reason…”",
+        "severity": "major",
+        "source_quote": "“Anabaptist missions”; “Anabaptist mission”; “Anabaptists today”",
+        "suggested_fix": "Replace «قائلية المعمودية» with «المعمّدون بتجديد المعمودية» or another established Arabic equivalent of «Anabaptist», adjusting each phrase grammatically (for example, «إرساليات المعمّدين بتجديد المعمودية» and «كثير من المعمّدين بتجديد المعمودية اليوم»).",
+        "translation_quote": "«الإرساليات قائلية المعمودية»؛ «إرسالية قائلية المعمودية»؛ «كثير من قائلية المعمودية اليوم»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

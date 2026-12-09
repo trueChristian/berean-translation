@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a17ce72e-5c4d-44cc-946f-ce4fa3b9bde5",
+    "response_id": "chatcmpl-EtESI0qOT6Hp3vu7DvXXFe35lTWDY",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4574
+    }
+  },
+  "received_at": "2026-12-09T18:16:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "“spend millions of dollars, and forfeit additional lives to rescue the stranded aviators.”",
+        "suggested_fix": "«تنفق ملايين الدولارات، وتفقد أرواحًا إضافية لإنقاذ الطيارين العالقين»",
+        "translation_quote": "«وتنفق ملايين الدولارات، وتعرّض أرواحًا أخرى للخطر لإنقاذ الطيارين العالقين»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

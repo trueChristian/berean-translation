@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08c1fd74-5ff5-4a70-a342-ff768127fe05",
+    "response_id": "chatcmpl-EtDscvcDrkIfTYScTJo9QJ1mHWV1g",
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 416,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5963
+    }
+  },
+  "received_at": "2026-12-09T18:16:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Γινόταν μαρτυρία…»",
+        "severity": "major",
+        "source_quote": "Sinners were testified to and invited to come to Christ and the church.",
+        "suggested_fix": "Οι αμαρτωλοί άκουγαν μαρτυρίες και καλούνταν να έρθουν στον Χριστό και στην εκκλησία.",
+        "translation_quote": "Γινόταν μαρτυρία για τους αμαρτωλούς και τους καλούσαν να έρθουν στον Χριστό και στην εκκλησία."
+      },
+      {
+        "location": "HTML, paragraph beginning «Ο αδελφός Τζορτζ…»",
+        "severity": "minor",
+        "source_quote": "He made applications and named things",
+        "suggested_fix": "Έκανε εφαρμογές και κατονομάζε πράγματα",
+        "translation_quote": "Έκανε εφαρμογές και κατονομάζε πράγματα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

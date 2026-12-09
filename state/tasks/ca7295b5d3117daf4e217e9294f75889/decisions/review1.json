@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final attribution/source line",
+      "severity": "minor",
+      "source_quote": "November 2004 Christ Life Ministries Feature Article at",
+      "suggested_fix": "November 2004 Christ Life Ministries-spesiale artikel by",
+      "translation_quote": "November 2004 Christ Life Ministries-kenmerkartikel by"
+    },
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "The McPastor is a touchy-feely guy",
+      "suggested_fix": "Die McPastoor is ’n ou wat graag liefde en toegeneentheid betoon",
+      "translation_quote": "Die McPastoor is ’n sentimentele ou"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

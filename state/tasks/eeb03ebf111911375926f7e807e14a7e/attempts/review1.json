@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Último parágrafo, frase sobre a chave da bênção\",\"severity\":\"minor\",\"source_quote\":\"“good as that may be”\",\"suggested_fix\":\"Substituir “por mais bom que isso seja” por “por mais válido que isso seja”.\",\"translation_quote\":\"“por mais bom que isso seja”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 353,
+    "content_evidence_truncated": false,
+    "content_sha256": "f79a5cd3c114e5257f732938374d959a2ef75190ef8e78ab94b540b9f5e37132",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 522,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 422,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8901
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

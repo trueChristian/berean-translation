@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza beginning “Grant us seeing”",
+      "severity": "major",
+      "source_quote": "“make us newborn, true, God-fearing,”",
+      "suggested_fix": "״הולד אותנו מחדש, נאמנים ויראי אלוהים,״",
+      "translation_quote": "״חדש אותנו, שנחיה באמת וביראת אלוהים,״"
+    },
+    {
+      "location": "Lyrics, stanza beginning “Lord we are baptized”",
+      "severity": "major",
+      "source_quote": "“for Thy seed, with Thy subsistence,”",
+      "suggested_fix": "״למען זרעך, ובמזונך,״",
+      "translation_quote": "״למען זרעך, וקיומך,״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

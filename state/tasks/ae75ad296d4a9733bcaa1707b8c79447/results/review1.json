@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1330002-e517-4ab9-866f-5056be4700ba",
+    "response_id": "chatcmpl-EtDrpWKy2CdcbpO2x7z3c9IB3zGXQ",
+    "usage": {
+      "completion_tokens": 287,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2327,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1224,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2614
+    }
+  },
+  "received_at": "2026-12-09T18:16:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "alt text",
+        "severity": "minor",
+        "source_quote": "A sword over blue storm clouds and lightning above a dark tree line.",
+        "suggested_fix": "नीले तूफ़ानी बादलों और बिजली के ऊपर, अँधेरी पेड़ों की कतार के सामने एक तलवार।",
+        "translation_quote": "तूफ़ानी नीले बादलों और बिजली के ऊपर, अँधेरी वृक्ष-पंक्ति पर एक तलवार।"
+      },
+      {
+        "location": "कविता, चौथा पद",
+        "severity": "minor",
+        "source_quote": "stand firm in the good news of the gospel",
+        "suggested_fix": "सुसमाचार के शुभ समाचार में दृढ़ खड़ा रहूँ",
+        "translation_quote": "सुसमाचार के शुभ समाचार में दृढ़ खड़ा रहूँ"
+      },
+      {
+        "location": "कविता, पाँचवाँ पद",
+        "severity": "minor",
+        "source_quote": "Satan’s fiery darts / Of doubt, denial and deceit",
+        "suggested_fix": "शैतान के आग के बाणों का सामना करने के लिए तैयार रहूँ, / जो संदेह, इनकार और छल से भरे हैं,",
+        "translation_quote": "मैं शैतान के आग के बाणों का सामना करने के लिए तैयार रहूँ, / जो संदेह, इनकार और छल के बाण हैं,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

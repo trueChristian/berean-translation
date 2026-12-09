@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Throughout article: paragraphs beginning “I hear this statement…,” “I have noticed…,” “People are acting…,” and “I believe there’s a reason…”",
+      "severity": "major",
+      "source_quote": "“Anabaptist missions”; “Anabaptist mission”; “Anabaptists today”",
+      "suggested_fix": "Replace «قائلية المعمودية» with «المعمّدون بتجديد المعمودية» or another established Arabic equivalent of «Anabaptist», adjusting each phrase grammatically (for example, «إرساليات المعمّدين بتجديد المعمودية» and «كثير من المعمّدين بتجديد المعمودية اليوم»).",
+      "translation_quote": "«الإرساليات قائلية المعمودية»؛ «إرسالية قائلية المعمودية»؛ «كثير من قائلية المعمودية اليوم»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

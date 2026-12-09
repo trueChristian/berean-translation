@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e601b11e-8ec6-4752-a783-9450f59f374b",
+    "response_id": "chatcmpl-EtDrfhrPghUJpS6jkzPlOrgOh4188",
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 799,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9927
+    }
+  },
+  "received_at": "2026-12-09T18:16:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "Compromise Testimony",
+        "suggested_fix": "Testimonio sobre la transigencia",
+        "translation_quote": "Testimonio de compromiso"
+      },
+      {
+        "location": "Opening quotation, Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+        "suggested_fix": "«Hijitos, guardaos de los ídolos. Amén.» (1 Juan 5:21)",
+        "translation_quote": "«Hijitos, guardaos de los ídolos. Amén.» (Juan 5:21)"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“to love the Lord with all our might, heart, soul and strength”",
+        "suggested_fix": "«amar al Señor con todas nuestras fuerzas, corazón, alma y fuerza»",
+        "translation_quote": "«amar al Señor con todas nuestras fuerzas, corazón, alma y entendimiento»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First section, paragraph beginning “As touching the spiritual state…”; Philippians 4:8 quotation\",\"severity\":\"minor\",\"source_quote\":\"“Whatsoever things are honest, whatsoever things are just, pure, lovely, and of good report”\",\"suggested_fix\":\"«Όσα είναι σεμνά, όσα δίκαια, αγνά, αξιαγάπητα και έχουν καλή φήμη»\",\"translation_quote\":\"«Όσα είναι αληθινά, όσα σεμνά, όσα δίκαια, όσα αγνά, όσα αξιαγάπητα και όσα έχουν καλή φήμη»\"},{\"location\":\"Unbelieving wife section, final bullet; 2 Timothy 2:25–26 quotation\",\"severity\":\"minor\",\"source_quote\":\"“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil”\",\"suggested_fix\":\"«Να διδάσκεις με πραότητα όσους αντιτίθενται, μήπως ανανήψουν από την παγίδα του διαβόλου»\",\"translation_quote\":\"«Να διδάσκεις με πραότητα όσους αντιτίθενται, μήπως ο Θεός τούς δώσει μετάνοια ώστε να ανανήψουν από την παγίδα του διαβόλου»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1339,
+    "content_evidence_truncated": false,
+    "content_sha256": "8e1c09397d4a196f22e8a583c34195186ecf58daac4922800b3109081c3fb195",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1439,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1103,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14019
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

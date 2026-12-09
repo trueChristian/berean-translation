@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "«en fri utveksling av oppbyggelse, inspirasjon og byrder mellom oss»",
+      "translation_quote": "«en fri flyt av oppbyggelse, inspirasjon og byrder fra oss til dere, og fra dere til oss»"
+    },
+    {
+      "location": "First reader letter",
+      "severity": "major",
+      "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+      "suggested_fix": "«Jeg bruker hengende slør, kappekjoler og gensere.»",
+      "translation_quote": "«Jeg bruker hengende slør, kappekjoler og jumperkjoler.»"
+    },
+    {
+      "location": "Letter from Texas",
+      "severity": "major",
+      "source_quote": "“the materialistic and to-big-to-be-pure ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective ‘church programs’”",
+      "suggested_fix": "«de materialistiske og altfor store tjenestene, som ikke lenger kan være rene, og de mange velmenende, men villfarne virksomhetene som daglig oppslukes av massene av «menighetsprogrammer» som ikke lenger virker»",
+      "translation_quote": "«de materialistiske og altfor store til å kunne være rene tjenestene, som daglig slukes av massene av ikke lenger virksomme «menighetsprogrammer», selv om de som står bak dem, mener det godt, men er ført vill»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

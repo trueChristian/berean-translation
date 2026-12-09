@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "blockquote, paragraph beginning “Let’s look at another side of it”",
+      "severity": "minor",
+      "source_quote": "Is not marriage God’s all-wise plan?",
+      "suggested_fix": "বিয়ে কি ঈশ্বরের সর্বপ্রজ্ঞাময় পরিকল্পনা নয়?",
+      "translation_quote": "বিয়ে কি ঈশ্বরের সর্বজ্ঞ পরিকল্পনা নয়?"
+    },
+    {
+      "location": "Paragraph before the first blockquote",
+      "severity": "minor",
+      "source_quote": "...and as he was planting, he began to see the likeness between a marriage and a garden.",
+      "suggested_fix": "...আর বীজ বুনতে বুনতে তিনি বিয়ে ও বাগানের মধ্যে মিল দেখতে শুরু করলেন।",
+      "translation_quote": "বীজ বুনতে বুনতে তাঁর মনে বিয়ে আর বাগানের মধ্যে মিল দেখতে পেলেন।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

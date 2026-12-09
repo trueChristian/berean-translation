@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, quotation beginning “Thereupon, the Governor…”",
+      "severity": "major",
+      "source_quote": "“Thereupon, the Governor of that place, after they had been apprehended”",
+      "suggested_fix": "اس کے بعد، جب وہ گرفتار ہو چکے تھے، اُس جگہ کے حاکم نے اُنہیں ایمان سے برگشتہ کرنے کی پوری کوشش کی؛",
+      "translation_quote": "“اس کے بعد، جب اُس جگہ کے حاکم نے اُنہیں گرفتار کر لیا، تو اُنہیں ایمان سے برگشتہ کرنے کی پوری کوشش کی”"
+    },
+    {
+      "location": "Article, paragraph beginning “This kind of dedication…”",
+      "severity": "minor",
+      "source_quote": "“There may have been some who were courting”",
+      "suggested_fix": "ممکن ہے کہ کچھ نوجوان ایک دوسرے سے مل رہے ہوں",
+      "translation_quote": "“ممکن ہے کہ کچھ ایک دوسرے سے محبت کرتے ہوں”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

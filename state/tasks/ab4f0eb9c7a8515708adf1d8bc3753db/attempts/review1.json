@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Referencias bíblicas: primer párrafo; segundo párrafo; citas de Romanos, Apocalipsis y Efesios\",\"severity\":\"minor\",\"source_quote\":\"“I Sam. 3:1”; “II Cor. 3:3”; “Rom. 4:17b”; “Rev. 3:18c”; “Rev. 3:20”; “Eph. 3:20”\",\"suggested_fix\":\"Usar las formas convencionales en español para los nombres de los libros, conservando exactamente capítulos, versículos y letras: «1 Sam. 3:1», «2 Cor. 3:3», «Rom. 4:17b», «Apoc. 3:18c», «Apoc. 3:20» y «Ef. 3:20».\",\"translation_quote\":\"«I Sam. 3:1»; «II Cor. 3:3»; «Rom. 4:17b»; «Rev. 3:18c»; «Rev. 3:20»; «Eph. 3:20»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 682,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ceeae08a38bd4138bdcaf65fabc4fe33ced8901f7156f786e0777d60a1e12b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6108,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8046
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

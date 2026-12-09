@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "feba2e98-abf4-4d5d-8bae-c38822d8f354",
+    "response_id": "chatcmpl-EtDrgbZztK2qtuVhwCty0bj0f2W6y",
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10155
+    }
+  },
+  "received_at": "2026-12-09T18:16:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening epigraph, Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+        "suggested_fix": "<p><em>Figlioli, guardatevi<br />dagli idoli. Amen.</em> (1 Giovanni 5:21)</p>",
+        "translation_quote": "“Figlioli, guardatevi dagli idoli. Amen.” (Giovanni 5:21)"
+      },
+      {
+        "location": "Final paragraph (P.S.)",
+        "severity": "minor",
+        "source_quote": "“with all our might, heart, soul and strength”",
+        "suggested_fix": "«con tutte le nostre forze, con tutto il cuore, con tutta l’anima e con tutta la forza»",
+        "translation_quote": "«con tutte le nostre forze, con tutto il cuore, con tutta l’anima e con tutta la mente»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item 14",
+      "severity": "major",
+      "source_quote": "“draw the attention into the mind-mangling machine”",
+      "suggested_fix": "Η τηλεόραση είναι μια παγίδα για τον νου, που χρησιμοποιεί το ασυνήθιστο και το συναρπαστικό ως δόλωμα για να τραβήξει την προσοχή σε μια μηχανή που συνθλίβει τον νου.",
+      "translation_quote": "«να τραβήξει την προσοχή στη μηχανή που συνθλίβει τον νου»"
+    },
+    {
+      "location": "HTML, list item 21",
+      "severity": "major",
+      "source_quote": "“The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.”",
+      "suggested_fix": "Η ΛΑΓΝΕΙΑ ΤΩΝ ΜΑΤΙΩΝ είναι ένας ισχυρός, φιλοπερίεργος και εγωκεντρικός εχθρός της δικαιοσύνης.",
+      "translation_quote": "«Η ΕΠΙΘΥΜΙΑ ΤΩΝ ΜΑΤΙΩΝ είναι ένας ισχυρός, περίεργος και εγωκεντρικός εχθρός της δικαιοσύνης.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

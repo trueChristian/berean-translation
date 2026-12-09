@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jakob 5:16a quotation and following paragraph\",\"severity\":\"major\",\"source_quote\":\"“Confess your faults one to another” / “Confess... Your... Faults...”\",\"suggested_fix\":\"Bruk «bekjenn deres feil» i bibelverset, og «Bekjenn … feilene … deres …» i oppfølgingen, slik at teksten ikke snevrer «faults» inn til synder.\",\"translation_quote\":\"«Bekjenn derfor syndene for hverandre» / «Bekjenn … syndene … deres …»\"},{\"location\":\"1. Peter 3:8 quotation\",\"severity\":\"major\",\"source_quote\":\"“be pitiful, be courteous.”\",\"suggested_fix\":\"Endre avslutningen til «vær barmhjertige og høflige» for å gjengi begge egenskapene i kildeteksten.\",\"translation_quote\":\"«vær barmhjertige og ydmyke.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 802,
+    "content_evidence_truncated": false,
+    "content_sha256": "47d492306e47fd8296e87aebfd3799772400544f9ca5d3a1bd92a86998ad5494",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8146
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que comienza «¿Es nuestra fachada…?»\",\"severity\":\"minor\",\"source_quote\":\"“friends from a non-plain background”\",\"suggested_fix\":\"«amigos que no provienen de comunidades de vestimenta sencilla»\",\"translation_quote\":\"«amigos que no provienen de un entorno sencillo»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb5989774783fa7437f0cc5c9fe1e71b93382378a288f27153788b88b81b4e24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7935
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

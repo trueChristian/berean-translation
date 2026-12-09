@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo NOTA",
+      "severity": "major",
+      "source_quote": "“as he stood at the stake”",
+      "suggested_fix": "Cambiar “mientras él estaba atado al poste” por “mientras él estaba en el poste” para no afirmar que estaba atado.",
+      "translation_quote": "“mientras él estaba atado al poste”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

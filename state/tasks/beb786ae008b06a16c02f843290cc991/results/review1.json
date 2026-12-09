@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ba20fe7-3233-4c29-b2e2-5c295fde1066",
+    "response_id": "chatcmpl-EtDs6qsGnCFqt3wa9TUKIT9JLUXJL",
+    "usage": {
+      "completion_tokens": 1106,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13603,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12500,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14709
+    }
+  },
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Throughout the article: the instructions to apply branding irons (including Tharacus, Probus, and Andronicus’s torture scenes)",
+        "severity": "major",
+        "source_quote": "“Put the branding irons into the fire”; “Get the branding irons”; “Heat the branding irons red-hot”; “Press the branding irons on his back.”",
+        "suggested_fix": "Replace each instance of ״המתגים״ with an accurate term for heated branding irons, such as ״מוטות הצריבה״ or ״ברזלי הצריבה״, adjusting the surrounding wording as needed.",
+        "translation_quote": "Examples: ״הכניסו את המתגים המלובנים לאש״; ״הביאו את המתגים המלובנים״; ״חממו את המתגים עד שיהיו לוהטים״; ״הצמידו את המתגים לגבו״."
+      },
+      {
+        "location": "Tharacus’s response to the order to flay him",
+        "severity": "major",
+        "source_quote": "“And though thou cause my whole body to be flayed, I shall still not depart from my God”",
+        "suggested_fix": "״גם אם תפשיט את עורי מעל כל גופי, לא אעזוב את אלוהיי, המחזק אותי לשאת את כל כלי העינויים שלכם.״",
+        "translation_quote": "״גם אם תפשיט את עורו של כל גופי, לא אעזוב את אלוהיי, המחזק אותי לשאת את כל כלי העינויים שלכם.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

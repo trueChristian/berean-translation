@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Luke 4:18, first blockquote",
+      "severity": "major",
+      "source_quote": "“The Spirit of the LORD is upon me, because He hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind”",
+      "suggested_fix": "Lägg till efter ”förkunna glädjebud för de fattiga”: ”Han har sänt mig för att hela dem som har förkrossade hjärtan,”",
+      "translation_quote": "”Herrens Ande är över mig, ty han har smort mig till att förkunna glädjebud för de fattiga. Han har sänt mig att ropa ut frihet för de fångna och syn för de blinda”"
+    },
+    {
+      "location": "2 Timoteusbrevet 1:7",
+      "severity": "major",
+      "source_quote": "“For God hath not given us a spirit of fear”",
+      "suggested_fix": "Ändra ”modlöshetens ande” till ”rädslans ande”.",
+      "translation_quote": "”Ty Gud har inte gett oss modlöshetens ande”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

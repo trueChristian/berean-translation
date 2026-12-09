@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML image alt text\",\"severity\":\"minor\",\"source_quote\":\"“a man who has fallen through the ice”\",\"suggested_fix\":\"बर्फ तोड़कर नीचे पानी में गिरे हुए एक व्यक्ति की ओर हाथ बढ़ाते हुए डिर्क विलेम्स।\",\"translation_quote\":\"“बर्फ में गिरे हुए एक व्यक्ति की ओर हाथ बढ़ाते हुए डिर्क विलेम्स।”\"},{\"location\":\"Paragraph 1, quoted words\",\"severity\":\"minor\",\"source_quote\":\"“Well done, good and faithful servant”\",\"suggested_fix\":\"“शाबाश, अच्छे और विश्वासयोग्य दास”\",\"translation_quote\":\"“धन्य, अच्छे और विश्वासयोग्य दास”\"},{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“as he stood at the stake”\",\"suggested_fix\":\"“जब वह खंभे के पास खड़ा था”\",\"translation_quote\":\"“जब वह खंभे से बँधा खड़ा था”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1227,
+    "content_evidence_truncated": false,
+    "content_sha256": "53f31b1afd8afb16f3e6f50d426089a88a5b5c90a3b6a4350c492cf6f4203746",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4822
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

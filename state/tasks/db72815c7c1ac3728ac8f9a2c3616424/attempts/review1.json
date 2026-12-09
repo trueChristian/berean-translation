@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, quotation beginning “Thereupon, the Governor…”\",\"severity\":\"major\",\"source_quote\":\"“Thereupon, the Governor of that place, after they had been apprehended”\",\"suggested_fix\":\"اس کے بعد، جب وہ گرفتار ہو چکے تھے، اُس جگہ کے حاکم نے اُنہیں ایمان سے برگشتہ کرنے کی پوری کوشش کی؛\",\"translation_quote\":\"“اس کے بعد، جب اُس جگہ کے حاکم نے اُنہیں گرفتار کر لیا، تو اُنہیں ایمان سے برگشتہ کرنے کی پوری کوشش کی”\"},{\"location\":\"Article, paragraph beginning “This kind of dedication…”\",\"severity\":\"minor\",\"source_quote\":\"“There may have been some who were courting”\",\"suggested_fix\":\"ممکن ہے کہ کچھ نوجوان ایک دوسرے سے مل رہے ہوں\",\"translation_quote\":\"“ممکن ہے کہ کچھ ایک دوسرے سے محبت کرتے ہوں”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1022,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb617a86ecaf2385d27b5a24c3e52a29781cd0ee4a68bb825b6451a31903d00a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3894,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2791,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4725
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

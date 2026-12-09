@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final attribution/source line\",\"severity\":\"minor\",\"source_quote\":\"November 2004 Christ Life Ministries Feature Article at\",\"suggested_fix\":\"November 2004 Christ Life Ministries-spesiale artikel by\",\"translation_quote\":\"November 2004 Christ Life Ministries-kenmerkartikel by\"},{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"The McPastor is a touchy-feely guy\",\"suggested_fix\":\"Die McPastoor is ’n ou wat graag liefde en toegeneentheid betoon\",\"translation_quote\":\"Die McPastoor is ’n sentimentele ou\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "478a7786a5939ee4a00d0a2882bb3927168dba8f1e1e4133d8c5bd03b831d671",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 530,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3021,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1918,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3710
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

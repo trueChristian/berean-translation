@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c68e0cff-b940-4c92-848b-84054657aabd",
+    "response_id": "chatcmpl-EtDrdn8WLCTaJkXsOZEsAJUuoFRB9",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2892
+    }
+  },
+  "received_at": "2026-12-09T18:16:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 3, line 4",
+        "severity": "major",
+        "source_quote": "To stores of treasures their way shall win.",
+        "suggested_fix": "akan menemukan jalan menuju khazanah harta.",
+        "translation_quote": "akan memperoleh harta berlimpah di sepanjang jalan."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

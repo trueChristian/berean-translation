@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73b86692-8674-4bac-90f5-77cdb91c079d",
+    "response_id": "chatcmpl-EtDsQV0hsak483dbuTTQsPMjhZ0Zy",
+    "usage": {
+      "completion_tokens": 432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 345,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3717,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2614,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4149
+    }
+  },
+  "received_at": "2026-12-09T18:16:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 6",
+        "severity": "minor",
+        "source_quote": "“all their particular needs and necessities unto God”",
+        "suggested_fix": "«todas sus necesidades particulares a Dios»",
+        "translation_quote": "«todas sus necesidades y carencias particulares»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

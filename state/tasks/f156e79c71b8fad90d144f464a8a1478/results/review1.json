@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b629e99-3795-4edc-85be-d15c6f733225",
+    "response_id": "chatcmpl-EtG2WHmqepBCWWLcryXcnRC8uixw7",
+    "usage": {
+      "completion_tokens": 482,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1978,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 875,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2460
+    }
+  },
+  "received_at": "2026-12-09T18:16:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "תיאור התמונה הראשונה (alt text)",
+        "severity": "minor",
+        "source_quote": "“A miner with a darkened face.”",
+        "suggested_fix": "כורה שפניו כהות.",
+        "translation_quote": "“כורה שפניו מכוסות פיח.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

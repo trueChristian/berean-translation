@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 11066
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1056,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 938,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11382,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10279,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12438
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "বিশ্বাসী স্ত্রীর জন্য ঈশ্বরকে ধন্যবাদ দেওয়ার তালিকার প্রথম বুলেট",
+      "severity": "minor",
+      "source_quote": "“For her price is far above rubies”",
+      "suggested_fix": "“কারণ তাঁর মূল্য মানিক্যের চেয়েও অনেক বেশি”",
+      "translation_quote": "“কারণ তাঁর মূল্য প্রবালের চেয়েও অনেক বেশি”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:25+00:00",
   "id": "d647be863dbf32e3098131bfe60a3aaf",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ben",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/84253079e49e8a2673852ea117adf61df972c770a49070ef91f5aa0263a56dd3.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.091063,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

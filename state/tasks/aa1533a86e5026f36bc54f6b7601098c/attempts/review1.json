@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأخيرة، اقتباس زكريا 9:9\",\"severity\":\"major\",\"source_quote\":\"“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”\",\"suggested_fix\":\"استبدل الاقتباس بـ: «هوذا ملكك يأتي إليك، هو عادل ومخلّص، وديع وراكب على حمار، وعلى جحش ابن أتان»؛ واحذف عبارة الابتهاج المضافة التي لا ترد في المصدر.\",\"translation_quote\":\"«ابتهجي جدًا يا ابنة صهيون، اهتفي يا ابنة أورشليم. هوذا ملكك يأتي إليك، هو عادل ومنصور، وديع وراكب على حمار وعلى جحش ابن أتان»\"},{\"location\":\"فقرة «في عصر الكنيسة...»\",\"severity\":\"minor\",\"source_quote\":\"“penance”\",\"suggested_fix\":\"استخدم «سرّ التوبة» للدلالة على ممارسة التوبة الكنسية المقصودة هنا، بدلًا من «التوبة» بمعناها العام.\",\"translation_quote\":\"«التوبة»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1209,
+    "content_evidence_truncated": false,
+    "content_sha256": "ed5c89bf276ea4f9ed1b69e706feda07421a48a3468636a23b9b85fb17c4935d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8016
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

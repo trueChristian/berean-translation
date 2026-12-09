@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8231a9d7-4b42-4138-88e8-785de93d508b",
+    "response_id": "chatcmpl-EtEPvjL4e3fwqeaLgqujYjctJxu0P",
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 534,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1827,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3552
+    }
+  },
+  "received_at": "2026-12-09T18:16:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “The McYouth program”",
+        "severity": "minor",
+        "source_quote": "“to teen-sit them”",
+        "suggested_fix": "“para cuidar dos adolescentes”",
+        "translation_quote": "“para entretê-las”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

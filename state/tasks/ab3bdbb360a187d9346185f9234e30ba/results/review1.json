@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3b1874c-95df-4a33-8bee-cf5357178069",
+    "response_id": "chatcmpl-EtDsd7iADr2YmuMgLC0Aj3M0jtzPT",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4668
+    }
+  },
+  "received_at": "2026-12-09T18:16:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 5, kalimat putusan",
+        "severity": "minor",
+        "source_quote": "“have condemned and do condemn by these presents”",
+        "suggested_fix": "“dengan surat ini telah dan dengan ini menjatuhkan hukuman”",
+        "translation_quote": "“dengan surat ini telah menjatuhkan dan menjatuhkan kembali hukuman”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

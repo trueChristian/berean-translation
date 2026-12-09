@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59a33ea1-6bc6-4a22-be83-5b2f970d2f0e",
+    "response_id": "chatcmpl-EtDsUR5TBQxAic3uZ9DKuo5rWNSdZ",
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9750
+    }
+  },
+  "received_at": "2026-12-09T18:16:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, line beginning with S",
+        "severity": "minor",
+        "source_quote": "Singing",
+        "suggested_fix": "<strong>S</strong> cantar",
+        "translation_quote": "<strong>S</strong>om"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

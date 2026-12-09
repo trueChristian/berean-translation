@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "ימי הנעורים, paragraph 1",
+      "severity": "major",
+      "source_quote": "“the most of those who have been converted were young people”",
+      "suggested_fix": "Replace ״רוב המומרים היו צעירים״ with ״רוב האנשים שנושעו היו צעירים״.",
+      "translation_quote": "״רוב המומרים היו צעירים״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

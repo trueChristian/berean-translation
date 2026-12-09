@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 2854
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 783,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 626,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3105,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3102
+        },
+        "total_tokens": 3888
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Programu ya Vijana ya Mc”",
+      "severity": "major",
+      "source_quote": "“It’s designed to give the kids what they want and to teen-sit them so that their parents can go out...”",
+      "suggested_fix": "Replace “kuwalea kwa muda mfupi” with “kuwatunza vijana hao kwa muda” to convey that the program babysits the teenagers while their parents are out.",
+      "translation_quote": "“Ili kuwapa watoto wanachotaka na kuwalea kwa muda mfupi, ili wazazi wao waweze kutoka...”"
+    }
+  ],
   "id": "db7116a1c68c3bcc9027ddbc282970f0",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "swa",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c08550c017b5d85d858645ff626abaa15a6e80abb7550ea8bf51ba3e3ca4c3e2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.086623,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "fdb264122e838b41c85f16362d93c08100c4af35336c3e94ebd76e87c5ea0141",
   "translation_model_actual": "gpt-6-luna"

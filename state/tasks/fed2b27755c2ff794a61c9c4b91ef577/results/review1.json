@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c22ac374-9311-451f-9a95-6c67925fc5a1",
+    "response_id": "chatcmpl-EtDsd1spiAjOe2Pok1YghrfYAZxuN",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9998
+    }
+  },
+  "received_at": "2026-12-09T18:16:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening epigraph, Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+        "suggested_fix": "Ändere die Referenz zu „(1. Johannes 5,21)“; der zitierte Vers steht in 1 John, nicht im Johannesevangelium.",
+        "translation_quote": "„Kindlein, hütet euch vor den Götzen. Amen.“ (Johannes 5,21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

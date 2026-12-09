@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second quotation from Martyrs Mirror",
+      "severity": "major",
+      "source_quote": "“he had them stripped naked, in the coldest part of the winter, and cast into a very cold pool”",
+      "suggested_fix": "“lot han kle dem nakne og kaste dem i en svært kald dam midt på den kaldeste delen av vinteren”",
+      "translation_quote": "“lot han dem kle av seg og kaste dem i en svært kald dam i den kaldeste delen av vinteren”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Når vi ser på den andre taktikken”",
+      "severity": "minor",
+      "source_quote": "“accusing us of being somehow ‘holier than thou’”",
+      "suggested_fix": "For example: “beskylde oss for å mene at vi er helligere enn andre”",
+      "translation_quote": "“beskylde oss for å være ‘helligere enn deg’”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

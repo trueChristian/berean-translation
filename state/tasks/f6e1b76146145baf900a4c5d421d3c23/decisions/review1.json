@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 5",
+      "severity": "major",
+      "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
+      "suggested_fix": "Ganti “pertobatan yang jelas” dengan “pertobatan dan perubahan hidup yang nyata” atau ungkapan yang secara jelas menyatakan conversion, bukan sekadar repentance.",
+      "translation_quote": "“yaitu pertobatan yang jelas.”"
+    },
+    {
+      "location": "Paragraf 6",
+      "severity": "major",
+      "source_quote": "“I was working with God for His desire to seek a godly seed in me!”",
+      "suggested_fix": "Ubah “mewujudkan kerinduan-Nya akan keturunan yang saleh dalam diri saya” menjadi “mewujudkan kerinduan-Nya untuk memperoleh keturunan yang saleh melalui saya” agar tidak menyiratkan bahwa keturunan itu berada di dalam diri penulis.",
+      "translation_quote": "“saya bekerja bersama Allah untuk mewujudkan kerinduan-Nya akan keturunan yang saleh dalam diri saya!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

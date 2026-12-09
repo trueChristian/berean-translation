@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5c36b857-a689-9422-ab3e-6ae9c6b9e05b",
+    "response_id": "chatcmpl-EtDsqf5ptXY9wGR79swJqk3V5isX0",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7766
+    }
+  },
+  "received_at": "2026-12-09T18:16:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Nosso verniz é uma bênção...”",
+        "severity": "minor",
+        "source_quote": "“friends from a non-plain background”",
+        "suggested_fix": "“amigos de fora de um contexto de vida simples”",
+        "translation_quote": "“amigos de fora de um contexto conservador”"
+      },
+      {
+        "location": "Paragraph beginning “É uma ordem, não uma sugestão.”",
+        "severity": "minor",
+        "source_quote": "“Confess... Your... Faults...”",
+        "suggested_fix": "“Confesse... Suas... Culpas...”",
+        "translation_quote": "“Confesse... Suas... Culpa...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

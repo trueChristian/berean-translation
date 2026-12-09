@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66bd7de8-ca95-4933-9f0b-8ac40af34fde",
+    "response_id": "chatcmpl-EtDsDDOrrJM6tPhbL9nP8iwdWwbLt",
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 834,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3919,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6016
+    }
+  },
+  "received_at": "2026-12-09T18:16:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 3; article paragraph 6",
+        "severity": "minor",
+        "source_quote": "“on February 18th, 1996” / “on August 31st, 2002”",
+        "suggested_fix": "Gunakan format tanggal Indonesia tanpa akhiran ordinal: “pada 18 Februari 1996” dan “pada 31 Agustus 2002”.",
+        "translation_quote": "“pada 18 Februari<sup>th</sup>, 1996” / “pada 31 Agustus<sup>st</sup>, 2002”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

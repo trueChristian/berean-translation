@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation, Scripture reference",
+      "severity": "major",
+      "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+      "suggested_fix": "استبدل «يوحنا 5:21» بـ«يوحنا الأولى 5:21»؛ فالاقتباس هو من الآية الأخيرة في رسالة يوحنا الأولى، كما يوضح السياق لاحقًا.",
+      "translation_quote": "«أيها الأولاد الصغار، احفظوا أنفسكم من الأصنام. آمين.» (يوحنا 5:21)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

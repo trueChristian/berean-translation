@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "788ba913-e89a-4be1-a64d-a84a46cd65f0",
+    "response_id": "chatcmpl-EtDs5zjwKLIxRri3bQVfAC7P1Vmb6",
+    "usage": {
+      "completion_tokens": 625,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6661,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5558,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7286
+    }
+  },
+  "received_at": "2026-12-09T18:16:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo dopo la citazione lunga, «Trentatré anni fa…»",
+        "severity": "minor",
+        "source_quote": "We had “crop damage” and even “crop failure.”",
+        "suggested_fix": "Abbiamo subito «danni al raccolto» e persino «mancati raccolti».",
+        "translation_quote": "Abbiamo subito «danni al raccolto» e persino «perdite totali»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

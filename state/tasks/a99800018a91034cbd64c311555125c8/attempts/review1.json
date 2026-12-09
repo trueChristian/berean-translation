@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文，父亲与儿女属灵羊群一段\",\"severity\":\"major\",\"source_quote\":\"How tenderly, how religiously would such a father interact them to be his little spiritual flock, whose virtues he was to form by his example\",\"suggested_fix\":\"如何慈爱、虔敬地把他们养育成自己小小的属灵羊群；他要以身作则塑造他们的美德\",\"translation_quote\":\"这样的父亲会多么慈爱、多么虔敬地与他们相处，把他们视为自己小小的属灵羊群；他要以身作则塑造他们的美德\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "074e6f8f2c355b885d6c423a98bad9d2d2e1e2fbcd1377fa94cfc37d2a9018bd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3815,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2712,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4447
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

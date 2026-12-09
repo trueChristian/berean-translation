@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“turning his back toward the place of execution”",
+      "suggested_fix": "Replace “mahali pa kunyong’wa” with “mahali pa kutekeleza hukumu” or “mahali pa kuuawa” so it does not imply execution by hanging.",
+      "translation_quote": "“akageuza mgongo wake kuelekea mahali pa kunyong’wa”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

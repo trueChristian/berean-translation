@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6aa84edc-d31b-490b-909a-75cb178b31c8",
+    "response_id": "chatcmpl-EtDru8Pch5CPQPtXaj1wZYBl3LgWk",
+    "usage": {
+      "completion_tokens": 467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 317,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2373
+    }
+  },
+  "received_at": "2026-12-09T18:16:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 3, lines 3–4",
+        "severity": "major",
+        "source_quote": "God hath not promised smooth roads and wide, / Swift, easy travel, needing no guide; / Never a mountain rocky and steep, / Never a river turbid and deep.",
+        "suggested_fix": "Tak pernah dijanjikan bahwa kita tidak akan menjumpai gunung berbatu dan terjal, / atau sungai yang keruh dan dalam.",
+        "translation_quote": "Tak pernah ada gunung berbatu dan terjal, / Tak pernah ada sungai keruh dan dalam."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Conversioni premature, primo paragrafo",
+      "severity": "major",
+      "source_quote": "“the nature and desert of sin”",
+      "suggested_fix": "“la natura del peccato e la pena che merita”",
+      "translation_quote": "“la natura e il merito del peccato”"
+    },
+    {
+      "location": "Paragrafo sui risvegli dal 1820 al 1840",
+      "severity": "minor",
+      "source_quote": "“They affected the whole country”",
+      "suggested_fix": "“Toccarono l’intero paese”",
+      "translation_quote": "“Tocc arono l’intero paese”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

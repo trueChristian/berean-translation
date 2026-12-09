@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1, line 2\",\"severity\":\"minor\",\"source_quote\":\"Flower strewn pathways all our lives through;\",\"suggested_fix\":\"blomsterströdda stigar hela livet igenom;\",\"translation_quote\":\"blomsterströdda stigar genom hela livet att gå;\"},{\"location\":\"Poem, stanza 3, line 3\",\"severity\":\"minor\",\"source_quote\":\"Never a mountain rocky and steep,\",\"suggested_fix\":\"aldrig ett berg, stenigt och brant,\",\"translation_quote\":\"ingen bergsväg stenig och brant,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 535,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4f1c69ef3e06bd2e6fbe26bd0436bd3738baea820dd1d9157b0eab041af7930",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 788,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2642
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

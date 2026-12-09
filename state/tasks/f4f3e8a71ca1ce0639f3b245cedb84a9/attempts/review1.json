@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, primeiro parágrafo\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you”\",\"suggested_fix\":\"Substitua “encorajamento” por “preocupação” ou “encargo espiritual”, conforme o sentido de burden no contexto.\",\"translation_quote\":\"“um livre fluxo de edificação, inspiração e encorajamento”\"},{\"location\":\"HTML, carta da Inglaterra\",\"severity\":\"minor\",\"source_quote\":\"“I wear hanging veils and cape dresses and jumpers.”\",\"suggested_fix\":\"Traduza sem acrescentar que os véus cobrem os ombros; por exemplo: “Uso véus pendentes, vestidos com capa e vestidos tipo jumper.”\",\"translation_quote\":\"“Uso véus que cobrem os ombros, vestidos com capa e vestidos tipo avental.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 837,
+    "content_evidence_truncated": false,
+    "content_sha256": "3936984542ddb6f87dab0f9699c782d23af89dfa7f9f7d5ab77519702723ca47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3471,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2368,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4190
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Die Reue wird zwar…”",
+      "severity": "major",
+      "source_quote": "“While repentance will alleviate the awful load of sin with its condemnation from our breast”",
+      "suggested_fix": "Replace „Die Reue“ with „Die Umkehr“ (or „Die Buße“), preserving the source’s meaning of repentance rather than mere regret.",
+      "translation_quote": "“Die Reue wird zwar die schreckliche Last der Sünde und ihrer Verdammnis von unserer Brust nehmen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

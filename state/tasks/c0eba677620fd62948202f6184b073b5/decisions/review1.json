@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2; John 14:15–16 quotation",
+      "severity": "major",
+      "source_quote": "“If ye love Me, ye will keep My commandments”",
+      "suggested_fix": "«Если любите Меня, будете соблюдать Мои заповеди»",
+      "translation_quote": "«Если любите Меня, соблюдите Мои заповеди»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

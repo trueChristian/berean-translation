@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe d’ouverture de la scène avec Edna\",\"severity\":\"major\",\"source_quote\":\"“Washing and cooking for a dozen relief workers was strenuous work for Edna.”\",\"suggested_fix\":\"Remplacer « bénévoles » par « travailleurs humanitaires » ou une formulation équivalente qui ne précise pas qu’ils étaient bénévoles.\",\"translation_quote\":\"« Laver et cuisiner pour une douzaine de bénévoles était un travail épuisant pour Edna. »\"},{\"location\":\"Citation de 1 Pierre 3:8, intertitre 2\",\"severity\":\"major\",\"source_quote\":\"“be pitiful, be courteous”\",\"suggested_fix\":\"Remplacer « humbles » par « courtoises » afin de rendre « be courteous »; par exemple : « …miséricordieuses, courtoises. »\",\"translation_quote\":\"« …miséricordieuses, humbles. »\"},{\"location\":\"Paragraphe commençant par « “Soyez miséricordieuses.” »\",\"severity\":\"minor\",\"source_quote\":\"“My Spanish Bible says merciful.”\",\"suggested_fix\":\"Remplacer « compatissantes » par « miséricordieuses », conformément au terme anglais « merciful » et à la phrase précédente.\",\"translation_quote\":\"« Dans ma Bible espagnole, il est écrit “compatissantes”. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1257,
+    "content_evidence_truncated": false,
+    "content_sha256": "71e98c5d5b052115fe38ee77af1e5f44e9730f0f667ed172f6f20dd91cd4f934",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7464,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6361,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8431
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

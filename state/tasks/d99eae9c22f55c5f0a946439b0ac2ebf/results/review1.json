@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3438dc63-ce3b-43e5-b172-a4dfff88981f",
+    "response_id": "chatcmpl-EtDsWa68JBEn2xmlqVD82ApUzqFt0",
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6367,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5264,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6923
+    }
+  },
+  "received_at": "2026-12-09T18:16:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 2",
+        "severity": "major",
+        "source_quote": "They lived about 600 miles apart",
+        "suggested_fix": "Vivían a unos 600 millas de distancia",
+        "translation_quote": "Vivían a unos 600 kilómetros de distancia"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

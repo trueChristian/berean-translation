@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7cca3bc-913a-4089-89e7-57e6ea31cbcd",
+    "response_id": "chatcmpl-EtDs5K9C71p0Xm7sNttcM20K2H7o5",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6108,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8046
+    }
+  },
+  "received_at": "2026-12-09T18:16:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Referencias bíblicas: primer párrafo; segundo párrafo; citas de Romanos, Apocalipsis y Efesios",
+        "severity": "minor",
+        "source_quote": "“I Sam. 3:1”; “II Cor. 3:3”; “Rom. 4:17b”; “Rev. 3:18c”; “Rev. 3:20”; “Eph. 3:20”",
+        "suggested_fix": "Usar las formas convencionales en español para los nombres de los libros, conservando exactamente capítulos, versículos y letras: «1 Sam. 3:1», «2 Cor. 3:3», «Rom. 4:17b», «Apoc. 3:18c», «Apoc. 3:20» y «Ef. 3:20».",
+        "translation_quote": "«I Sam. 3:1»; «II Cor. 3:3»; «Rom. 4:17b»; «Rev. 3:18c»; «Rev. 3:20»; «Eph. 3:20»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

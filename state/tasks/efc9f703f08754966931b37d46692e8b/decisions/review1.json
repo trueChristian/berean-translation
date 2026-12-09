@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „Unser Feind macht die Herzen hart“",
+      "severity": "major",
+      "source_quote": "“Our enemy forms calloused hearts and sensitive skin; God creates sensitive hearts, but sturdy skin.”",
+      "suggested_fix": "„Unser Feind macht die Herzen hart und die Haut dick; Gott schafft empfindsame Herzen, aber eine dicke Haut.“",
+      "translation_quote": "„Unser Feind macht die Herzen hart und die Haut empfindlich; Gott schafft empfindsame Herzen, aber eine dicke Haut.“"
+    },
+    {
+      "location": "Absatz beginnend „‚Seid barmherzig.‘“",
+      "severity": "major",
+      "source_quote": "“Those who have been forgiven much will not run in horror when a sister begins to open up a can of worms.”",
+      "suggested_fix": "„Wer viel Vergebung erfahren hat, wird nicht entsetzt davonlaufen, wenn eine Schwester anfängt, eine unangenehme Sache zur Sprache zu bringen.“",
+      "translation_quote": "„Wer viel Vergebung erfahren hat, wird nicht entsetzt davonlaufen, wenn eine Schwester anfängt, eine ganze Büchse der Pandora zu öffnen.“"
+    },
+    {
+      "location": "Absatz beginnend „Besondere Vorsicht ist geboten“",
+      "severity": "minor",
+      "source_quote": "“can transplant the toxic root to others’ hearts.”",
+      "suggested_fix": "„kann diese giftige Wurzel in die Herzen anderer verpflanzen.“",
+      "translation_quote": "„kann diese giftige Wurzel in den Herzen anderer Wurzeln schlagen.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

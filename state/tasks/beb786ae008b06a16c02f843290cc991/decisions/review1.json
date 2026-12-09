@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Throughout the article: the instructions to apply branding irons (including Tharacus, Probus, and Andronicus’s torture scenes)",
+      "severity": "major",
+      "source_quote": "“Put the branding irons into the fire”; “Get the branding irons”; “Heat the branding irons red-hot”; “Press the branding irons on his back.”",
+      "suggested_fix": "Replace each instance of ״המתגים״ with an accurate term for heated branding irons, such as ״מוטות הצריבה״ or ״ברזלי הצריבה״, adjusting the surrounding wording as needed.",
+      "translation_quote": "Examples: ״הכניסו את המתגים המלובנים לאש״; ״הביאו את המתגים המלובנים״; ״חממו את המתגים עד שיהיו לוהטים״; ״הצמידו את המתגים לגבו״."
+    },
+    {
+      "location": "Tharacus’s response to the order to flay him",
+      "severity": "major",
+      "source_quote": "“And though thou cause my whole body to be flayed, I shall still not depart from my God”",
+      "suggested_fix": "״גם אם תפשיט את עורי מעל כל גופי, לא אעזוב את אלוהיי, המחזק אותי לשאת את כל כלי העינויים שלכם.״",
+      "translation_quote": "״גם אם תפשיט את עורו של כל גופי, לא אעזוב את אלוהיי, המחזק אותי לשאת את כל כלי העינויים שלכם.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

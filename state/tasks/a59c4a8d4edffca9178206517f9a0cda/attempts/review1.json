@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ayat 1 Petrus 3:8 dan paragraf yang dimulai “Rendah hati.”\",\"severity\":\"major\",\"source_quote\":\"“Finally, be ye all of one mind, having compassion one of another, love as brethren, be pitiful, be courteous.” ... “Be courteous.” One definition of courteous is “marked by respect for, and consideration of, others.”\",\"suggested_fix\":\"Ubah frasa penutup kutipan ayat menjadi “penyayang dan sopan” (misalnya: “mengasihi saudara-saudara, penyayang dan sopan”). Ubah label paragraf menjadi “Bersikap sopan.” agar sesuai dengan definisi tentang rasa hormat dan kepedulian.\",\"translation_quote\":\"“...mengasihi saudara-saudara, penyayang dan rendah hati.” ... “Rendah hati.” Salah satu definisi rendah hati adalah “ditandai dengan rasa hormat dan kepedulian terhadap orang lain.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 890,
+    "content_evidence_truncated": false,
+    "content_sha256": "c40d9f8541f6bebe8a1d5a0bc5f6eaa6aed82302cd85e818c13ab8daf1d46246",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7358,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6255,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8214
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

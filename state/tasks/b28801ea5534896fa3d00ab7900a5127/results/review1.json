@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "570e7ea2-b417-4f79-9083-df4a6fdd7073",
+    "response_id": "chatcmpl-EtDsLnhscOGoL0ne1wvUAAD1k5JlD",
+    "usage": {
+      "completion_tokens": 306,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1937,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3346
+    }
+  },
+  "received_at": "2026-12-09T18:16:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första stycket",
+        "severity": "major",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Ändra till exempelvis: ”Vi vill främja ett fritt flöde av uppbyggelse, inspiration och bördor från oss till er och från er till oss.”",
+        "translation_quote": "“ett fritt flöde av uppbyggelse, inspiration och bördor mellan oss och er, och mellan er och oss”"
+      },
+      {
+        "location": "Kundbrevet från England",
+        "severity": "minor",
+        "source_quote": "“I have no one to fellowship with.”",
+        "suggested_fix": "Överväg ”men jag har ingen att ha kristen gemenskap med” för att tydligare uttrycka gemenskap i tron.",
+        "translation_quote": "“men jag har ingen att umgås med i tron”"
+      },
+      {
+        "location": "Kundbrevet från Florida",
+        "severity": "minor",
+        "source_quote": "“Oh yes Lord, do it again as you have done in times past.”",
+        "suggested_fix": "Överväg ”Åh ja, Herre, gör det igen, som du har gjort förr” för att återge tilltalet och utropet tydligare.",
+        "translation_quote": "“Ja, Herre, gör det igen, som du har gjort förr.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39c14121-159e-4847-b24d-1f881bcb2dde",
+    "response_id": "chatcmpl-EtDrey8BV6tJY0aCgpWCZbaio6McQ",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 828,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8161
+    }
+  },
+  "received_at": "2026-12-09T18:16:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, paragraph beginning “Let’s look at another side of it”",
+        "severity": "minor",
+        "source_quote": "Is not marriage God’s all-wise plan?",
+        "suggested_fix": "বিয়ে কি ঈশ্বরের সর্বপ্রজ্ঞাময় পরিকল্পনা নয়?",
+        "translation_quote": "বিয়ে কি ঈশ্বরের সর্বজ্ঞ পরিকল্পনা নয়?"
+      },
+      {
+        "location": "Paragraph before the first blockquote",
+        "severity": "minor",
+        "source_quote": "...and as he was planting, he began to see the likeness between a marriage and a garden.",
+        "suggested_fix": "...আর বীজ বুনতে বুনতে তিনি বিয়ে ও বাগানের মধ্যে মিল দেখতে শুরু করলেন।",
+        "translation_quote": "বীজ বুনতে বুনতে তাঁর মনে বিয়ে আর বাগানের মধ্যে মিল দেখতে পেলেন।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

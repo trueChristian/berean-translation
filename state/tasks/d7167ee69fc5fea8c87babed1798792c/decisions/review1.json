@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, lyric stanza beginning «¿Sigues permaneciendo…?»",
+      "severity": "major",
+      "source_quote": "“Teach us singing, teach us praying, / with Thy Spirit fill, control.”",
+      "suggested_fix": "«Enséñanos a cantar, enséñanos a orar; / llénanos y gobiérnanos con tu Espíritu»",
+      "translation_quote": "«Enséñanos a cantar, enséñanos a orar; / llénanos y guíanos con tu Espíritu»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

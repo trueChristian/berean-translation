@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning « Le péché est la cause de toute tristesse »\",\"severity\":\"major\",\"source_quote\":\"“Sinner, the gospel, for as much as you despise it, is what belongs unto your peace.”\",\"suggested_fix\":\"« Pécheur, si méprisé que tu le tiennes, l’Évangile est ce qui appartient à ta paix. »\",\"translation_quote\":\"« Pécheur, l’Évangile, si méprisé que tu le sois, est ce qui appartient à ta paix. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 511,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4a3ad0d07bb7d0591860a63eb1771a3f64aba581385728f3850030f1f2c7e9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10045
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

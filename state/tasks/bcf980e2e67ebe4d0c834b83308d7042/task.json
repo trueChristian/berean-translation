@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1971
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 304,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 181,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2325,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1222,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2629
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Alt-Text des Bildes",
+      "severity": "minor",
+      "source_quote": "A pencil-style illustration of unborn twins curled together in a womb",
+      "suggested_fix": "Eine Illustration im Bleistiftstil zeigt ungeborene Zwillinge, die sich im Mutterleib aneinanderkuscheln",
+      "translation_quote": "Eine illustration im Bleistiftstil zeigt ungeborene Zwillinge, die sich im Mutterleib aneinanderkuscheln"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:15+00:00",
   "id": "bcf980e2e67ebe4d0c834b83308d7042",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "deu",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ed0517ebfabaf2efaa96bf7a3686dca1ac3f523664daefc8c3baa1259709d0cb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086199,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "32e5c502179e98f155119698bdf0ac575b0ae564fa6f0803ec8ccb710cb8511b",
   "translation_model_actual": "gpt-6-luna"

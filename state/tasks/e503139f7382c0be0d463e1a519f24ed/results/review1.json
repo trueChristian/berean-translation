@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74024aea-6428-4ba6-88c1-69444d4ae3f2",
+    "response_id": "chatcmpl-EtEMlHjsSHIr1CLsF8uFFqWlXF9e8",
+    "usage": {
+      "completion_tokens": 1204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 945,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10101
+    }
+  },
+  "received_at": "2026-12-09T18:16:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “The time of a gospel ministry”",
+        "severity": "minor",
+        "source_quote": "“Often did God send his messengers, rising early and sending them.”",
+        "suggested_fix": "«وكثيرًا ما أرسل الله رسله مبكرًا، وكان يرسلهم»",
+        "translation_quote": "«وكثيرًا ما أرسل الله رسله، مبكرًا ونهوضًا»"
+      },
+      {
+        "location": "Paragraph beginning “I believe there are some here tonight”",
+        "severity": "minor",
+        "source_quote": "“these fifty-two Sabbaths which have now gone over your heads”",
+        "suggested_fix": "«في أسابيع السبت الاثنين والخمسين التي مضت عليكم»",
+        "translation_quote": "«في أيام السبت الاثنين والخمسين التي مضت عليكم»"
+      },
+      {
+        "location": "Paragraph beginning “The natural day has got its dawn”",
+        "severity": "minor",
+        "source_quote": "“(John 7:3 7)”",
+        "suggested_fix": "«(يوحنا 7:37)»",
+        "translation_quote": "«(يوحنا 7:3 7)»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

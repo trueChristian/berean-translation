@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line beginning with S\",\"severity\":\"minor\",\"source_quote\":\"Singing\",\"suggested_fix\":\"<strong>S</strong> cantar\",\"translation_quote\":\"<strong>S</strong>om\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 238,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e6d6e765ef65622d5dd41a169b4084266f5153b04174c0b96b2f335c44a8f15",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7931,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9750
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

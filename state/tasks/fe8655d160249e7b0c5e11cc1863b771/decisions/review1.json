@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Första stycket efter bilden med jordgubbar",
+      "severity": "major",
+      "source_quote": "They lived about 600 miles apart",
+      "suggested_fix": "De bodde ungefär 965 kilometer från varandra",
+      "translation_quote": "De bodde ungefär 600 miles från varandra"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

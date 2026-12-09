@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa34c5b5-0be3-4fe5-a5aa-7b4d55ae0cc2",
+    "response_id": "chatcmpl-EtDsxdTEV3HzcAJuU3rdsNLAL0Evn",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14049
+    }
+  },
+  "received_at": "2026-12-09T18:16:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Параграф с приказом Максима пытать Андроника",
+        "severity": "minor",
+        "source_quote": "“Lay on and rack him well.”",
+        "suggested_fix": "«Пытайте его на дыбе как следует».",
+        "translation_quote": "«Пытайте его, как следует»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

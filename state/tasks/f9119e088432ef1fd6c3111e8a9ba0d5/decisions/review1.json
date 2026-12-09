@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, paragraph beginning “Ee, tusaidie…”",
+      "severity": "minor",
+      "source_quote": "“that we rightly Master call Thee,”",
+      "suggested_fix": "“ili tukuite kwa haki Mwalimu,”",
+      "translation_quote": "“ili tukuite kwa haki Bwana na Mwalimu,”"
+    },
+    {
+      "location": "Lyrics, final stanza",
+      "severity": "minor",
+      "source_quote": "“Grant us seeing, grant us hearing,”",
+      "suggested_fix": "“Utupe kuona, utupe kusikia,”",
+      "translation_quote": "“Utupe kuona, utu tupe kusikia,”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

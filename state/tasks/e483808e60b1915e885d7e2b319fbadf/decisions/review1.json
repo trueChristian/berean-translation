@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 2",
+      "severity": "minor",
+      "source_quote": "Flower strewn pathways all our lives through;",
+      "suggested_fix": "blomsterströdda stigar hela livet igenom;",
+      "translation_quote": "blomsterströdda stigar genom hela livet att gå;"
+    },
+    {
+      "location": "Poem, stanza 3, line 3",
+      "severity": "minor",
+      "source_quote": "Never a mountain rocky and steep,",
+      "suggested_fix": "aldrig ett berg, stenigt och brant,",
+      "translation_quote": "ingen bergsväg stenig och brant,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

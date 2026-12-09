@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Légende de l’image 2, citation de Genèse 18:19a",
+      "severity": "major",
+      "source_quote": "“For I know him, that he will command his children and his household after him”",
+      "suggested_fix": "« Car je le connais : il commandera à ses enfants et à sa maison après lui, et ils garderont la voie de l’Éternel.... » Gen 18:19a",
+      "translation_quote": "« Car je l’ai choisi, afin qu’il commande à ses enfants et à sa maison après lui, et qu’ils gardent la voie de l’Éternel.... » Gen 18:19a"
+    },
+    {
+      "location": "Dernière liste à puces, citation de 2 Timothée 2:25-26",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "« instruisant avec douceur ceux qui s’opposent, dans l’espoir qu’ils pourront se dégager du piège du diable, qui les tient captifs à sa volonté » (2 Tim 2:25, 26).",
+      "translation_quote": "« instruisant avec douceur ceux qui s’opposent, dans l’espoir que Dieu leur donnera de se repentir pour connaître la vérité, et de revenir à leur bon sens en se dégageant du piège du diable, qui les tient captifs à sa volonté » (2 Tim 2:25, 26)."
+    },
+    {
+      "location": "Liste sur l’épouse croyante, citation de Proverbes 31:30",
+      "severity": "minor",
+      "source_quote": "“Favor is deceitful, and beauty is vain”",
+      "suggested_fix": "« Le charme est trompeur, et la beauté est vaine ; mais la femme qui craint le Seigneur sera louée » (Prov 31:30).",
+      "translation_quote": "« La grâce est trompeuse, et la beauté est vaine ; mais la femme qui craint le Seigneur sera louée » (Prov 31:30)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

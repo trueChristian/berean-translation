@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57345df8-2a57-4032-8f04-29bd684052ef",
+    "response_id": "chatcmpl-EtDsPnw61Rnphd5JWGxCQha0LfkOQ",
+    "usage": {
+      "completion_tokens": 240,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4477,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3374,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4717
+    }
+  },
+  "received_at": "2026-12-09T18:16:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 3",
+        "severity": "major",
+        "source_quote": "He is a proper requirement for true spiritual ministration of the Word.",
+        "suggested_fix": "Replace „Dies ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort.“ with „Er ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort.“",
+        "translation_quote": "Dies ist eine angemessene Voraussetzung für einen wahrhaft geistlichen Dienst am Wort."
+      },
+      {
+        "location": "Absatz 9",
+        "severity": "major",
+        "source_quote": "Having done our duty we must still trust the Holy Spirit to bring conviction unto repentance with visible evidence, to the glory of God.",
+        "suggested_fix": "Replace „... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ...“ with „... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ...“",
+        "translation_quote": "... dass der Heilige Geist Menschen zur Buße überführt, die sich durch sichtbare Beweise zeigt ..."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

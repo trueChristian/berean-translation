@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4327
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 726,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 568,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4507,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3404,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5233
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, list under Philippians 4:7-8, fifth sub-item",
+      "severity": "major",
+      "source_quote": "<strong>Lovely</strong>—Research has proven that godly love cannot be portrayed over TV.",
+      "suggested_fix": "Remplacer <strong>Vertueux</strong> par <strong>Beau</strong> (ou <strong>Aimable</strong>) pour rendre « Lovely ».",
+      "translation_quote": "<strong>Vertueux</strong> — Des recherches ont prouvé que l’amour pieux ne peut pas être représenté à la télévision."
+    }
+  ],
   "id": "d38906f26e9892c8cf8a7d408bdb1930",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "fra",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f33354eb3dc536a546fe81b9b207302bee55df783fe098600cf82d98f1631222.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087355,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

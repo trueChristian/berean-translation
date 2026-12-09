@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "077594e9-1fac-46ac-973a-e63bc6320466",
+    "response_id": "chatcmpl-EtDrdlJU2qD9hpdixpajkDdL9S0AL",
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9225,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8122,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10218
+    }
+  },
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation, Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+        "suggested_fix": "استبدل «يوحنا 5:21» بـ«يوحنا الأولى 5:21»؛ فالاقتباس هو من الآية الأخيرة في رسالة يوحنا الأولى، كما يوضح السياق لاحقًا.",
+        "translation_quote": "«أيها الأولاد الصغار، احفظوا أنفسكم من الأصنام. آمين.» (يوحنا 5:21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

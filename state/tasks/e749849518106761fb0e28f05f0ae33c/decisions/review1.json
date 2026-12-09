@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“spend millions of dollars, and forfeit additional lives to rescue the stranded aviators.”",
+      "suggested_fix": "«تنفق ملايين الدولارات، وتفقد أرواحًا إضافية لإنقاذ الطيارين العالقين»",
+      "translation_quote": "«وتنفق ملايين الدولارات، وتعرّض أرواحًا أخرى للخطر لإنقاذ الطيارين العالقين»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

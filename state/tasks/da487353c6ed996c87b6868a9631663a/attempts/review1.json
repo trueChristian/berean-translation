@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“all their particular needs and necessities”\",\"suggested_fix\":\"“alla deras särskilda behov och angelägenheter”\",\"translation_quote\":\"“alla deras särskilda behov och önskemål”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 319,
+    "content_evidence_truncated": false,
+    "content_sha256": "b061660987874826c9e5b5942ad78650cf140c8b8aa03a0e761b64270c97376b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4600
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

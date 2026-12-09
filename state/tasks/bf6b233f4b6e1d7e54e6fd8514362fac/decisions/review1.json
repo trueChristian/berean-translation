@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "No Compromise",
+      "suggested_fix": "بلا سمجھوتہ",
+      "translation_quote": "بے سمجھوتا"
+    },
+    {
+      "location": "Paragraph beginning “The President said to Andronicus”",
+      "severity": "minor",
+      "source_quote": "“...to reverence the gods consent and sacrifice to the gods...”",
+      "suggested_fix": "”اگر تم نے دانش مندی سے سوچ کر معبودوں کی تعظیم کرنے اور ان کے آگے قربانی دینے کا فیصلہ کر لیا ہے تو کم از کم اپنی جوانی پر ترس کھاؤ، تاکہ تمہیں رہا کیا جا سکے۔“",
+      "translation_quote": "”اگر تم نے دانش مندی سے سوچ کر معبودوں کی تعظیم کا فیصلہ کر لیا ہے تو کم از کم اپنی جوانی پر ترس کھاؤ، معبودوں سے رضامند ہو کر ان کے آگے قربانی کرو، تاکہ تمہیں رہا کیا جا سکے۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

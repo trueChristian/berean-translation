@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 1973
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 287,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2327,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1224,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2614
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "alt text",
+      "severity": "minor",
+      "source_quote": "A sword over blue storm clouds and lightning above a dark tree line.",
+      "suggested_fix": "नीले तूफ़ानी बादलों और बिजली के ऊपर, अँधेरी पेड़ों की कतार के सामने एक तलवार।",
+      "translation_quote": "तूफ़ानी नीले बादलों और बिजली के ऊपर, अँधेरी वृक्ष-पंक्ति पर एक तलवार।"
+    },
+    {
+      "location": "कविता, चौथा पद",
+      "severity": "minor",
+      "source_quote": "stand firm in the good news of the gospel",
+      "suggested_fix": "सुसमाचार के शुभ समाचार में दृढ़ खड़ा रहूँ",
+      "translation_quote": "सुसमाचार के शुभ समाचार में दृढ़ खड़ा रहूँ"
+    },
+    {
+      "location": "कविता, पाँचवाँ पद",
+      "severity": "minor",
+      "source_quote": "Satan’s fiery darts / Of doubt, denial and deceit",
+      "suggested_fix": "शैतान के आग के बाणों का सामना करने के लिए तैयार रहूँ, / जो संदेह, इनकार और छल से भरे हैं,",
+      "translation_quote": "मैं शैतान के आग के बाणों का सामना करने के लिए तैयार रहूँ, / जो संदेह, इनकार और छल के बाण हैं,"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:09+00:00",
   "id": "ae75ad296d4a9733bcaa1707b8c79447",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "hin",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50b402d64fd6d3615899d1605730fc0699da119174fe4d9eed4adf8136fbdfb2.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.086109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8e14a0c54a7db8a0da31264f8a3e5473eb9846a2f3bd465f1c30b963d39644a9",
   "translation_model_actual": "gpt-6-luna"

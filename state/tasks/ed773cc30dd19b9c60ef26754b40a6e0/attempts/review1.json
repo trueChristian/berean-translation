@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6, desert-traveler analogy\",\"severity\":\"minor\",\"source_quote\":\"“seeing an oasis in the distance”\",\"suggested_fix\":\"Replace “chemchemi ya maji kwa mbali” with “oasi kwa mbali” to preserve the specific image of an oasis.\",\"translation_quote\":\"“wanapoona chemchemi ya maji kwa mbali”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fe19eebfee7a3e816fafa37e2de168fbf7e8505f49f5a309ea2397a1fa73756",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4948,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3845,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5816
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

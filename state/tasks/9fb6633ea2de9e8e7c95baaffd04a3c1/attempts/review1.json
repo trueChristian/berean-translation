@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second paragraph\",\"severity\":\"major\",\"source_quote\":\"“and thus he was again seized by the thief-catcher, and, at said place, after severe imprisonment and great trials proceeding from the deceitful papists, put to death at a lingering fire by these bloodthirsty, ravening wolves”\",\"suggested_fix\":\"“così fu nuovamente catturato dal cacciatore di ladri e, nel luogo suddetto, dopo una dura prigionia e grandi prove causate dai perfidi papisti, fu messo a morte con un fuoco lento da questi lupi sanguinari e rapaci”\",\"translation_quote\":\"“così il cacciatore di ladri lo catturò di nuovo e, nel luogo suddetto, dopo una dura prigionia e grandi prove causate dai perfidi papisti, lo mise a morte con un fuoco lento. Egli sopportò tutto con grande fermezza e confermò con la morte e il sangue la vera fede nella verità, come esempio istruttivo per tutti i pii cristiani di questo tempo e per l’eterna vergogna dei papisti tirannici e voraci.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1039,
+    "content_evidence_truncated": false,
+    "content_sha256": "39511ea6ad585c6a10aac332e36f69041e1f4505dea54f69326e4d687d5140e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3899,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2796,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4846
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

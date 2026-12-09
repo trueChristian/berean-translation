@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"Sinners were testified to and invited to come to Christ and the church.\",\"suggested_fix\":\"Aan zondaars werd getuigd en zij werden uitgenodigd om tot Christus en de kerk te komen.\",\"translation_quote\":\"Er werd getuigenis gegeven van zondaars en hun werd uitgenodigd tot Christus en de kerk te komen.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "32c263395ef4dfe522eba0bb08d844846bcc139accf58b73bf4f55d10122cf29",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5162
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

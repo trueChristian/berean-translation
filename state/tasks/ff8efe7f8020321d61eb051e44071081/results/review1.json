@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b5e4b8d7-88b6-4dea-a4b1-c2f8d2605966",
+    "response_id": "chatcmpl-EtDrjA9rGugaDnrgpv9qdiBOgjk22",
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1100,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2765
+    }
+  },
+  "received_at": "2026-12-09T18:16:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "she had now become the first missionary to her own people.",
+        "suggested_fix": "Ο κύριος Μόφατ ανακάλυψε ότι το κοριτσάκι το είχαν πάει κάποτε σε μια μακρινή φυλή, όπου άκουσε έναν ιεραπόστολο να μιλά στους ανθρώπους για την αγάπη του Ιησού· και τώρα εκείνη είχε γίνει η πρώτη ιεραπόστολος ανάμεσα στους δικούς της ανθρώπους.",
+        "translation_quote": "και τώρα εκείνη είχε γίνει η πρώτη ιεραπόστολος του δικού της λαού."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

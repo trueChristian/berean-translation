@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b878b50c-1339-4646-a745-5ec1d98c9210",
+    "response_id": "chatcmpl-EtDshn9LwyASkh7hl7GOB9qMhOOCs",
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3229
+    }
+  },
+  "received_at": "2026-12-09T18:16:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, secondo paragrafo",
+        "severity": "minor",
+        "source_quote": "“After that he applied a lighted match to the material that surrounded it”",
+        "suggested_fix": "«Dopodiché appiccò il fuoco al materiale che lo circondava con un fiammifero acceso»",
+        "translation_quote": "«Dopodiché avvicinò un fiammifero acceso al materiale che lo circondava»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

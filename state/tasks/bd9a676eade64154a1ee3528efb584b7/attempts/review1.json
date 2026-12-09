@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“the gears made a terrible grinding sound”\",\"suggested_fix\":\"“die ratte het ’n verskriklike skurende geluid gemaak”\",\"translation_quote\":\"“die ratte het ’n verskriklike skuur geluid gemaak”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 342,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ed82163eb01353532d67e36b96c081bf02414d09cccebe532e1166669c6d2db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3623,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2520,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4234
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

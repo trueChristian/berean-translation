@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Заключительное стихотворение, строки E, M, A, R\",\"severity\":\"minor\",\"source_quote\":\"“Encouraging / Memories / Arrangements / Resting”\",\"suggested_fix\":\"Заменить эти строки русскими соответствиями по смыслу: «Ободрение», «Воспоминания», «Подготовка» (или другой точный вариант для “Arrangements”), «Отдых». При необходимости скорректировать акростих, чтобы не подменять значения исходных слов.\",\"translation_quote\":\"«Единство / Мысли / Атмосфера / Радость покоя»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 809,
+    "content_evidence_truncated": false,
+    "content_sha256": "67553e0688aa6c264aba1141b900ba1525933da72809618915b919d263ad27cf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1363,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1190,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10891
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

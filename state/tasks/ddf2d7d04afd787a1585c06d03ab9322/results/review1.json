@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4afe347c-c530-4d05-9290-41810e71b523",
+    "response_id": "chatcmpl-EtDsGYIn4VVh6K1BtWOchyr0pq0At",
+    "usage": {
+      "completion_tokens": 448,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 341,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3254
+    }
+  },
+  "received_at": "2026-12-09T18:16:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "After that he applied a lighted match to the material that surrounded it",
+        "suggested_fix": "اس کے بعد اس نے اس کے گرد موجود مواد کو جلتی ہوئی تیلی لگائی",
+        "translation_quote": "اس کے بعد اس نے اس کے گرد موجود مواد کو جلتی ہوئی تیلی دکھائی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

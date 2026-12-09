@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “McChurch is staffed”",
+      "severity": "minor",
+      "source_quote": "“McChurch is staffed, not by professionals”",
+      "suggested_fix": "“Die McKirche wird nicht von Fachleuten betrieben, sondern …”",
+      "translation_quote": "“Die McKirche wird nicht von Fachleuten geleitet”"
+    },
+    {
+      "location": "HTML, paragraph beginning “The McYouth program”",
+      "severity": "minor",
+      "source_quote": "“to teen-sit them”",
+      "suggested_fix": "“und sie zu beaufsichtigen”",
+      "translation_quote": "“und sie beschäftigen”"
+    },
+    {
+      "location": "HTML, final attribution line",
+      "severity": "minor",
+      "source_quote": "“November 2004 Christ Life Ministries Feature Article at”",
+      "suggested_fix": "“Schwerpunktartikel vom November 2004 bei Christ Life Ministries”",
+      "translation_quote": "“Beitragsartikel vom November 2004 bei Christ Life Ministries”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kifungu cha “Into the hills,” maelezo ya makazi ya watu wa milimani\",\"severity\":\"major\",\"source_quote\":\"“practically unchurched”\",\"suggested_fix\":\"“kwa hakika hawakuwa na huduma ya kanisa”\",\"translation_quote\":\"“kwa hakika hawakuwa na huduma ya kanisa”\"},{\"location\":\"Kifungu cha “The preacher,” kichwa\",\"severity\":\"major\",\"source_quote\":\"“The preacher”\",\"suggested_fix\":\"“Mhubiri”\",\"translation_quote\":\"“Mhuni”\"},{\"location\":\"Kifungu cha “Into the hills,” nukuu ya shajara kuhusu dada maskini\",\"severity\":\"major\",\"source_quote\":\"“Her husband is somewhat dissipated”\",\"suggested_fix\":\"“Mumewe anakunywa pombe kupita kiasi kwa kiasi fulani”\",\"translation_quote\":\"“Mumewe amezama kwa kiasi fulani katika ulevi”\"},{\"location\":\"Kifungu cha “The preacher,” nukuu ya mfano wa laurel\",\"severity\":\"major\",\"source_quote\":\"“‘down with the staggers.’ This last is the name of the disease which is brought on by taking laurel.”\",\"suggested_fix\":\"“‘wakiwa wamelala kwa sababu ya ugonjwa wa kutetemeka.’ Hilo ndilo jina la ugonjwa unaosababishwa na kula laurel.”\",\"translation_quote\":\"“‘yakitetemeka kwa ugonjwa.’ Hilo ndilo jina la ugonjwa unaosababishwa na kula laurel.”\"},{\"location\":\"Kifungu cha “War,” historia ya Vita vya Mapinduzi\",\"severity\":\"major\",\"source_quote\":\"“they had been harangued by sympathizers of the American forces for refusing to partake in the rebellion against Great Britain.”\",\"suggested_fix\":\"“waliwaudhiwa kwa maneno na wafuasi wa majeshi ya Amerika kwa kukataa kushiriki katika uasi dhidi ya Uingereza.”\",\"translation_quote\":\"“waliwakashifu kwa maneno wafuasi wa majeshi ya Amerika kwa kukataa kushiriki katika uasi dhidi ya Uingereza.”\"},{\"location\":\"Kifungu cha “Underground Railroad,” muda wa mgeni kufika\",\"severity\":\"major\",\"source_quote\":\"“at 1 a.m.”\",\"suggested_fix\":\"“saa 1”\",\"translation_quote\":\"“saa 1 asubuhi”\"},{\"location\":\"Kifungu cha “Underground Railroad,” muda wa kundi kuondoka nyumbani kwa Abe\",\"severity\":\"major\",\"source_quote\":\"“Leaving Abe’s house about 11 p.m.”\",\"suggested_fix\":\"“Baada ya kuondoka nyumbani kwa Abe karibu saa 11 usiku”\",\"translation_quote\":\"“Baada ya kuondoka nyumbani kwa Abe karibu saa 11 jioni”\"},{\"location\":\"Kifungu cha “John’s final days,” tarehe na eneo\",\"severity\":\"major\",\"source_quote\":\"“In 1864 he made a trip to Hagerstown, Indiana”\",\"suggested_fix\":\"“Mwaka wa 1864 alisafiri hadi Hagerstown, Indiana”\",\"translation_quote\":\"“Mwaka wa 1864 alisafiri hadi Hagerstown, Indiana”\"},{\"location\":\"Kifungu cha “John’s final days,” nukuu ya hotuba ya mwisho\",\"severity\":\"major\",\"source_quote\":\"“to give knowledge to all around that one has not only been, but now is every day, with Jesus.”\",\"suggested_fix\":\"“kuwajulisha wote wanaotuzunguka kwamba mtu amekuwa pamoja na Yesu, na kwamba sasa yuko pamoja naye kila siku.”\",\"translation_quote\":\"“kuwajulisha wote wanaotuzunguka kwamba mtu amekuwa pamoja na Yesu, na kwamba sasa yuko pamoja naye kila siku.”\"},{\"location\":\"Kifungu cha “John’s final days,” jinsi John alivyosafiri hadi Maryland\",\"severity\":\"major\",\"source_quote\":\"“he took the train back to Maryland”\",\"suggested_fix\":\"“alisafiri kwa treni kurudi Maryland”\",\"translation_quote\":\"“alipanda treni kurudi Maryland”\"},{\"location\":\"Kifungu cha “John’s final days,” wakati wa safari ya Juni 15\",\"severity\":\"major\",\"source_quote\":\"“John went on Nell a few miles”\",\"suggested_fix\":\"“John alisafiri na Nell umbali wa maili chache”\",\"translation_quote\":\"“John alienda na Nell umbali wa maili chache”\"},{\"location\":\"Kifungu cha “John’s final days,” maelezo kuhusu rafiki aliyekuwa hatarini\",\"severity\":\"major\",\"source_quote\":\"“a non-Brethren friend”\",\"suggested_fix\":\"“rafiki ambaye hakuwa Mjumbe wa Brethren”\",\"translation_quote\":\"“rafiki yake ambaye hakuwa Mbrethren”\"},{\"location\":\"Kifungu cha “John’s final days,” maelezo ya kifo cha John\",\"severity\":\"major\",\"source_quote\":\"“his adherence to the principles of the kingdom of God certainly led up to his death.”\",\"suggested_fix\":\"“kushikamana kwake na kanuni za ufalme wa Mungu bila shaka kulichangia kifo chake.”\",\"translation_quote\":\"“kushikamana kwake na kanuni za ufalme wa Mungu bila shaka kuliongoza hadi kwenye kifo chake.”\"},{\"location\":\"Kifungu cha “Dying at his post,” hitimisho la mwandishi\",\"severity\":\"major\",\"source_quote\":\"“May you and I follow him as he followed Christ.”\",\"suggested_fix\":\"“Wewe na mimi na tumfuate kama alivyomfuata Kristo.”\",\"translation_quote\":\"“Wewe na mimi na tumfuate kama alivyomfuata Kristo.”\"},{\"location\":\"Kifungu cha “True Patriotism,” nukuu kuhusu upendo wa nchi\",\"severity\":\"major\",\"source_quote\":\"“Out of these affections spring the subordinate love for one’s country”\",\"suggested_fix\":\"“Kutokana na mapenzi haya hutoka upendo wa nchi ulio wa pili”\",\"translation_quote\":\"“Kutokana na mapenzi haya hutoka upendo wa pili kwa nchi ya mtu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 5145,
+    "content_evidence_truncated": false,
+    "content_sha256": "f91abb85cdc14135cffe6fa2c703551cdb406f02fb31fb02ffe9b8ba347c91d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1312,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27186
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third reader letter, salutation\",\"severity\":\"major\",\"source_quote\":\"Dearest Charity Christian Family,\",\"suggested_fix\":\"چیریٹی کرسچن فیملی کے عزیز ترین افراد،\",\"translation_quote\":\"خیراتی مسیحی خاندان کے عزیز ترین افراد،\"},{\"location\":\"First reader letter\",\"severity\":\"minor\",\"source_quote\":\"I am trying to live a plain and simple lifestyle.\",\"suggested_fix\":\"میں سادہ اور صاف ستھرا طرزِ زندگی اپنانے کی کوشش کر رہی ہوں۔\",\"translation_quote\":\"میں سادہ اور بے تکلف طرزِ زندگی اپنانے کی کوشش کر رہی ہوں۔\"},{\"location\":\"Final reader letter\",\"severity\":\"minor\",\"source_quote\":\"the lost Japanese whom I am reaching with the Gospel of Christ\",\"suggested_fix\":\"اُن جاپانی لوگوں کے لیے جو نجات سے محروم ہیں اور جن تک میں مسیح کی خوشخبری پہنچا رہا ہوں\",\"translation_quote\":\"اُن گم شدہ جاپانی لوگوں کے لیے جن تک میں مسیح کی خوشخبری پہنچا رہا ہوں\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1199,
+    "content_evidence_truncated": false,
+    "content_sha256": "639897c342f05f2432e079d3c4fcecc36bd9dd2e187e899ffa271a257955b542",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4831
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, alinea 6\",\"severity\":\"minor\",\"source_quote\":\"the ceremonially religious mainstream “churches.”\",\"suggested_fix\":\"de ceremonieel-religieuze hoofdstroomkerken\",\"translation_quote\":\"de ceremonieel religieuze hoofdstroomkerken\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 312,
+    "content_evidence_truncated": false,
+    "content_sha256": "4e77bd9dd3f4124216e6e3e9d33dd2819c016a6441756a135b155bdbedc2341d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3445,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2342,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4044
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

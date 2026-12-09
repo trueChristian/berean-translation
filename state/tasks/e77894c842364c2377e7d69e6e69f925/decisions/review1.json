@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ২",
+      "severity": "major",
+      "source_quote": "“as there had been some frost”",
+      "suggested_fix": "“তখন কিছুটা তুষারপাত হওয়ায়” বদলে “তখন কিছুটা তুষার জমেছিল বলে” লিখুন।",
+      "translation_quote": "“তখন কিছুটা তুষারপাত হওয়ায়”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f74c23ee-ceda-4d02-a8b9-991f832c2e65",
+    "response_id": "chatcmpl-EtDsByDlxPniP5NtzocXfxdhGlU80",
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 973,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17587
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "“will remove thy candlestick out of his place”",
+        "suggested_fix": "„werde ich deinen Leuchter von seiner Stelle entfernen“",
+        "translation_quote": "„werde ich deinen Leuchter von seiner Stelle wegstoßen“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

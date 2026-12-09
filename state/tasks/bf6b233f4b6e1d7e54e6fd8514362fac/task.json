@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 13948
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1040,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 810,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14300,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13197,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 15340
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "No Compromise",
+      "suggested_fix": "بلا سمجھوتہ",
+      "translation_quote": "بے سمجھوتا"
+    },
+    {
+      "location": "Paragraph beginning “The President said to Andronicus”",
+      "severity": "minor",
+      "source_quote": "“...to reverence the gods consent and sacrifice to the gods...”",
+      "suggested_fix": "”اگر تم نے دانش مندی سے سوچ کر معبودوں کی تعظیم کرنے اور ان کے آگے قربانی دینے کا فیصلہ کر لیا ہے تو کم از کم اپنی جوانی پر ترس کھاؤ، تاکہ تمہیں رہا کیا جا سکے۔“",
+      "translation_quote": "”اگر تم نے دانش مندی سے سوچ کر معبودوں کی تعظیم کا فیصلہ کر لیا ہے تو کم از کم اپنی جوانی پر ترس کھاؤ، معبودوں سے رضامند ہو کر ان کے آگے قربانی کرو، تاکہ تمہیں رہا کیا جا سکے۔"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:16+00:00",
   "id": "bf6b233f4b6e1d7e54e6fd8514362fac",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "urd",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/59d5c0bd5e4496df97e6533a62330e313f9483d9972f3aea596d6c7fb7147495.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.128237,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e88c6a1c3f72c70900eb3452d46babf07bb65e7d6d215fe10def57941f52c8ab",
   "translation_model_actual": "gpt-6-luna"

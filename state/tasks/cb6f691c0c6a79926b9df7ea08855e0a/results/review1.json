@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c33f2e1b-72a6-4f58-ad5f-0473b1ab2d1b",
+    "response_id": "chatcmpl-EtDrgiY01isuNct04RcXntsZi1pUA",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2131,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1028,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2758
+    }
+  },
+  "received_at": "2026-12-09T18:16:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Nukuu, Mithali 1:28",
+        "severity": "major",
+        "source_quote": "“they shall seek me early, but they shall not find me”",
+        "suggested_fix": "“watanitafuta mapema, lakini hawatanipata”",
+        "translation_quote": "“watanijua mapema, lakini hawatanipata”"
+      },
+      {
+        "location": "Nukuu, Mithali 1:32",
+        "severity": "major",
+        "source_quote": "“For the turning away of the simple shall slay them”",
+        "suggested_fix": "“Kwa maana kupotoka kwa wasio na busara kutawaangamiza”",
+        "translation_quote": "“Kwa maana kuasi kwa wajinga kutawaangamiza”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

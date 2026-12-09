@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "612a253e-f20c-4a69-aeca-a006968ded65",
+    "response_id": "chatcmpl-EtDrvgvaVI5Pt3qRsUu91JjVzfKx1",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5478
+    }
+  },
+  "received_at": "2026-12-09T18:16:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Orodha, kipengee cha 17",
+        "severity": "major",
+        "source_quote": "TV is the Roman coliseum of the 20th century, where multitudes flock to be entertained on gore.",
+        "suggested_fix": "Televisheni ni ukumbi wa mapigano wa Waroma wa karne ya 20, ambapo umati wa watu humiminika kutazama burudani ya umwagaji damu.",
+        "translation_quote": "Televisheni ni uwanja wa Waroma wa karne ya 20th, ambapo umati wa watu humiminika kutazama burudani ya umwagaji damu."
+      },
+      {
+        "location": "Orodha, kipengee cha 22, kigezo cha “Honest”",
+        "severity": "major",
+        "source_quote": "Honest—TV is dishonest, approving of sin and openly accepting the dishonorable as desirable.",
+        "suggested_fix": "<strong>Mwaminifu</strong>—Televisheni si mwaminifu; huunga mkono dhambi na kukubali waziwazi mambo yasiyo na heshima kuwa ya kutamanika.",
+        "translation_quote": "<strong>Ya haki</strong>—Televisheni si ya haki; huunga mkono dhambi na kukubali waziwazi mambo yasiyo na heshima kuwa ya kutamanika."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, quoted Scripture\",\"severity\":\"major\",\"source_quote\":\"“...for he that hath suffered in the flesh hath ceased from sin.”\",\"suggested_fix\":\"Change the closing phrase to “want wie na die vlees gely het, het met die sonde opgehou.”\",\"translation_quote\":\"“...want wie na die vlees gely het, het met die sonde afgereken.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "53ddc798b9d1b3e97951d94e4c39c85590f806a6e2647ccbc227cde852728289",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4253
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

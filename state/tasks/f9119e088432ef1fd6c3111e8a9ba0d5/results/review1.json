@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9624c97b-a5b7-4593-81c3-0332e14e7207",
+    "response_id": "chatcmpl-EtGSPA5Xvhwts93Sgzu5EhN26cBz8",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4430
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, paragraph beginning “Ee, tusaidie…”",
+        "severity": "minor",
+        "source_quote": "“that we rightly Master call Thee,”",
+        "suggested_fix": "“ili tukuite kwa haki Mwalimu,”",
+        "translation_quote": "“ili tukuite kwa haki Bwana na Mwalimu,”"
+      },
+      {
+        "location": "Lyrics, final stanza",
+        "severity": "minor",
+        "source_quote": "“Grant us seeing, grant us hearing,”",
+        "suggested_fix": "“Utupe kuona, utupe kusikia,”",
+        "translation_quote": "“Utupe kuona, utu tupe kusikia,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

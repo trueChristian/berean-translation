@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11031c55-c295-40f1-aeda-0b8b3225032e",
+    "response_id": "chatcmpl-EtDreLTCSlyNjJLDMqCQaw0KkKmLf",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11797,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10694,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12534
+    }
+  },
+  "received_at": "2026-12-09T18:16:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe sous « L’Ishmaël d’Abraham »",
+        "severity": "major",
+        "source_quote": "“Coming back from the battle after rescuing his brother Lot”",
+        "suggested_fix": "« De retour de la bataille où il avait secouru son frère Lot »",
+        "translation_quote": "« De retour de la bataille où il avait secouru son neveu Lot »"
+      },
+      {
+        "location": "Dernier paragraphe, citation d’Hébreux 10:22-24",
+        "severity": "major",
+        "source_quote": "“hold fast the profession of your faith without wavering”",
+        "suggested_fix": "« retenons fermement la profession de notre foi, sans fléchir »",
+        "translation_quote": "« retenons fermement l’espérance que nous professons, sans fléchir »"
+      },
+      {
+        "location": "Paragraphe sous « Chassez la servante et son fils »",
+        "severity": "major",
+        "source_quote": "“The Ishmael of carnality in our souls”",
+        "suggested_fix": "« L’Ismaël de la nature charnelle dans nos âmes »",
+        "translation_quote": "« L’Ismaël de la sensualité dans nos âmes »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

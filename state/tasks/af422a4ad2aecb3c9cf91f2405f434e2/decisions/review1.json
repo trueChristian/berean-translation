@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Psalm 118:24 quotation",
+      "severity": "minor",
+      "source_quote": "“This is (was) the day which the Lord hath made; and that we will (would) rejoice and be glad in it.”",
+      "suggested_fix": "“यह वही दिन है जिसे यहोवा ने बनाया है; हम इसमें आनन्दित होंगे (होते) और मगन रहेंगे।”",
+      "translation_quote": "“यह वही दिन है जिसे यहोवा ने बनाया है; हम इसमें (थे) आनन्दित होंगे और मगन रहेंगे।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

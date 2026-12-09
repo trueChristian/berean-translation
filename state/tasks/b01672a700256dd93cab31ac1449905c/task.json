@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2712
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 618,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 505,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3066,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1963,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3684
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Florida letter",
+      "severity": "minor",
+      "source_quote": "I have never had such a clear exposition of that troubling passage.",
+      "suggested_fix": "Ek het nog nooit so ’n duidelike uiteensetting van daardie ontstellende gedeelte gelees nie.",
+      "translation_quote": "ek het nog nooit so ’n duidelike uiteensetting van daardie ontstellende gedeelte gehoor nie"
+    }
+  ],
+  "finished_at": "2026-12-09T18:16:10+00:00",
   "id": "b01672a700256dd93cab31ac1449905c",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4432de926c6363d62e737c9e4e1cb1de3b15666ec9ab029c9df0ec354398d6a9.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086558,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "89a24ced2ba2122e1a6e2052df01752ecb3abe3d0463c92603e0d3f1046bfc3c",
   "translation_model_actual": "gpt-6-luna"

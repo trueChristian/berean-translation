@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3abcbda-01a7-4f0b-96a9-ee638dc3a739",
+    "response_id": "chatcmpl-EtDrvtIcXe6wzoCdFYNu4S7RecSdj",
+    "usage": {
+      "completion_tokens": 1173,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 937,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11441,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10338,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12614
+    }
+  },
+  "received_at": "2026-12-09T18:16:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final bullet list, quotation of 2 Timothy 2:25–26",
+        "severity": "major",
+        "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+        "suggested_fix": "Translate the printed quotation without adding the omitted clause about God granting repentance; for example: ’حلم سے مخالفوں کو سمجھائے، شاید وہ اپنے آپ کو ابلیس کے پھندے سے چھڑا لیں، جس نے انہیں اپنی مرضی کے مطابق اسیر کر رکھا ہے‘",
+        "translation_quote": "’حلم سے مخالفوں کو سمجھائے، شاید خدا انہیں توبہ کی توفیق دے تاکہ وہ سچائی کو پہچانیں، اور وہ ہوش میں آ کر ابلیس کے پھندے سے نکلیں، جس نے انہیں اپنی مرضی کے مطابق اسیر کر رکھا ہے‘"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

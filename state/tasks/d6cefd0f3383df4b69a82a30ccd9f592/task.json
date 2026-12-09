@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3267
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 369,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3621,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2518,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3990
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "major",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+      "suggested_fix": "«en fri utveksling av oppbyggelse, inspirasjon og byrder mellom oss»",
+      "translation_quote": "«en fri flyt av oppbyggelse, inspirasjon og byrder fra oss til dere, og fra dere til oss»"
+    },
+    {
+      "location": "First reader letter",
+      "severity": "major",
+      "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+      "suggested_fix": "«Jeg bruker hengende slør, kappekjoler og gensere.»",
+      "translation_quote": "«Jeg bruker hengende slør, kappekjoler og jumperkjoler.»"
+    },
+    {
+      "location": "Letter from Texas",
+      "severity": "major",
+      "source_quote": "“the materialistic and to-big-to-be-pure ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective ‘church programs’”",
+      "suggested_fix": "«de materialistiske og altfor store tjenestene, som ikke lenger kan være rene, og de mange velmenende, men villfarne virksomhetene som daglig oppslukes av massene av «menighetsprogrammer» som ikke lenger virker»",
+      "translation_quote": "«de materialistiske og altfor store til å kunne være rene tjenestene, som daglig slukes av massene av ikke lenger virksomme «menighetsprogrammer», selv om de som står bak dem, mener det godt, men er ført vill»"
+    }
+  ],
   "id": "d6cefd0f3383df4b69a82a30ccd9f592",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "nob",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/88d1513992952fbec0016597a26f2a093397b076848bcfd41b946eef898a7b2a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086963,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1d4247c27365d9188e4e9ef69a69db78677179ff6482597cb4cad18b4ca6a875",
   "translation_model_actual": "gpt-6-luna"

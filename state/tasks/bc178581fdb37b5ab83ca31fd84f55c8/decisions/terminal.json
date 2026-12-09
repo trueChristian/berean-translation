@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First stanza, line 2",
+      "severity": "minor",
+      "source_quote": "Large and lofty, or low and small;",
+      "suggested_fix": "Просторных и высоких, низких и малых;",
+      "translation_quote": "Просторных и светлых, низких и малых;"
+    },
+    {
+      "location": "Third stanza, line 4",
+      "severity": "minor",
+      "source_quote": "To stores of treasures their way shall win.",
+      "suggested_fix": "Найдут путь к сокровищам неисчислимым.",
+      "translation_quote": "Обретут доступ к сокровищам неисчислимым."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

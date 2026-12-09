@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Alinea onder “Beste broeders”, zin over de vrouwen in de gevangenis",
+      "severity": "minor",
+      "source_quote": "“the ladies in our county jail”",
+      "suggested_fix": "Vervang “de vrouwen in de gevangenis van onze county” door “de vrouwen in de gevangenis van onze county (district)” of een andere natuurlijke aanduiding voor de plaatselijke countygevangenis.",
+      "translation_quote": "“de vrouwen in de gevangenis van onze county”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

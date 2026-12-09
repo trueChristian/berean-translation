@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Programu ya Vijana ya Mc”",
+      "severity": "major",
+      "source_quote": "“It’s designed to give the kids what they want and to teen-sit them so that their parents can go out...”",
+      "suggested_fix": "Replace “kuwalea kwa muda mfupi” with “kuwatunza vijana hao kwa muda” to convey that the program babysits the teenagers while their parents are out.",
+      "translation_quote": "“Ili kuwapa watoto wanachotaka na kuwalea kwa muda mfupi, ili wazazi wao waweze kutoka...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c28bf98-7fef-4903-a526-36a089c28d23",
+    "response_id": "chatcmpl-EtDrioSMfVy8Xd8HllGRBKa3yqcyR",
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4781
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea onder “Beste broeders”, zin over de vrouwen in de gevangenis",
+        "severity": "minor",
+        "source_quote": "“the ladies in our county jail”",
+        "suggested_fix": "Vervang “de vrouwen in de gevangenis van onze county” door “de vrouwen in de gevangenis van onze county (district)” of een andere natuurlijke aanduiding voor de plaatselijke countygevangenis.",
+        "translation_quote": "“de vrouwen in de gevangenis van onze county”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

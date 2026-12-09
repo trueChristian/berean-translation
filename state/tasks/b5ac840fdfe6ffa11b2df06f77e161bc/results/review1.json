@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3aea86e0-23c5-40b4-8f80-252f850eb3d1",
+    "response_id": "chatcmpl-EtEFEiSiVI4pjOzebPraWBdvtbZ4b",
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1980,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1977
+      },
+      "total_tokens": 2479
+    }
+  },
+  "received_at": "2026-12-09T18:16:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first image alt text",
+        "severity": "minor",
+        "source_quote": "A miner with a darkened face.",
+        "suggested_fix": "En gruvarbetare med mörkt ansikte.",
+        "translation_quote": "En gruvarbetare med sotigt ansikte."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

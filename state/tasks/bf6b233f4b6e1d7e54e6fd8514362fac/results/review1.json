@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70960341-7b4b-48b6-82e6-69fb67dcb999",
+    "response_id": "chatcmpl-EtFjdBZBKz2g0A8CNHfyOOAdXzSeK",
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 810,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15340
+    }
+  },
+  "received_at": "2026-12-09T18:16:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "No Compromise",
+        "suggested_fix": "بلا سمجھوتہ",
+        "translation_quote": "بے سمجھوتا"
+      },
+      {
+        "location": "Paragraph beginning “The President said to Andronicus”",
+        "severity": "minor",
+        "source_quote": "“...to reverence the gods consent and sacrifice to the gods...”",
+        "suggested_fix": "”اگر تم نے دانش مندی سے سوچ کر معبودوں کی تعظیم کرنے اور ان کے آگے قربانی دینے کا فیصلہ کر لیا ہے تو کم از کم اپنی جوانی پر ترس کھاؤ، تاکہ تمہیں رہا کیا جا سکے۔“",
+        "translation_quote": "”اگر تم نے دانش مندی سے سوچ کر معبودوں کی تعظیم کا فیصلہ کر لیا ہے تو کم از کم اپنی جوانی پر ترس کھاؤ، معبودوں سے رضامند ہو کر ان کے آگے قربانی کرو، تاکہ تمہیں رہا کیا جا سکے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

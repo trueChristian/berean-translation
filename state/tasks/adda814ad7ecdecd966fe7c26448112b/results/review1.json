@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "facc7c07-9c2d-4025-b810-f4e8f5b50834",
+    "response_id": "chatcmpl-EtEL9Ax7uelsHn8BMz0fHv5MMUI1a",
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8940
+      },
+      "total_tokens": 9840
+    }
+  },
+  "received_at": "2026-12-09T18:16:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "ימי הנעורים, paragraph 1",
+        "severity": "major",
+        "source_quote": "“the most of those who have been converted were young people”",
+        "suggested_fix": "Replace ״רוב המומרים היו צעירים״ with ״רוב האנשים שנושעו היו צעירים״.",
+        "translation_quote": "״רוב המומרים היו צעירים״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

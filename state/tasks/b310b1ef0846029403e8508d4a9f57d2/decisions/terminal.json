@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “A memória fixa todas as impressões”",
+      "severity": "minor",
+      "source_quote": "“summoned by an inevitable remembrancer”",
+      "suggested_fix": "“convocado por um lembrete inevitável”",
+      "translation_quote": "“convocado por um memorialista inevitável”"
+    },
+    {
+      "location": "Paragraph beginning “Isso não deveria acontecer”",
+      "severity": "minor",
+      "source_quote": "“The truly religious man will be as sweet in irritating gnat stings as in crushing calamities”",
+      "suggested_fix": "“O homem verdadeiramente religioso será tão gentil diante das irritantes picadas de mosquitos quanto diante de calamidades esmagadoras”",
+      "translation_quote": "“O homem verdadeiramente religioso será tão sereno diante das irritantes picadas de mosquitos quanto diante de calamidades esmagadoras”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"পঞ্চম অনুচ্ছেদ, বন্ধুর উদ্ধৃতি\",\"severity\":\"minor\",\"source_quote\":\"the housemaid, who was brought to Jesus in my family\",\"suggested_fix\":\"আমার পরিবারের যে গৃহকর্মীকে যিশুর কাছে আনা হয়েছিল\",\"translation_quote\":\"আমার পরিবারের যে গৃহকর্মী যিশুর কাছে এসেছিল\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 546,
+    "content_evidence_truncated": false,
+    "content_sha256": "164055ab02fa42f5a82d14c513f5f99dc91ee382ef42c510177e0cd1b05487a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5333,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4230,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6013
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

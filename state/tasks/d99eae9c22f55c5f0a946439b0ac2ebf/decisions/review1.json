@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 2",
+      "severity": "major",
+      "source_quote": "They lived about 600 miles apart",
+      "suggested_fix": "Vivían a unos 600 millas de distancia",
+      "translation_quote": "Vivían a unos 600 kilómetros de distancia"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "797c048d-7fed-408c-9059-dd78ed61b529",
+    "response_id": "chatcmpl-EtDsOi0Z3BdubydMVAStAvLhKzE7r",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2406,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4442
+    }
+  },
+  "received_at": "2026-12-09T18:16:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Texas letter, final sentence",
+        "severity": "major",
+        "source_quote": "“purity of heart and singleness of mind is life to a decaying world”",
+        "suggested_fix": "Vervang “eenheid van geest” door “een onverdeelde geest” om de betekenis van singleness of mind te behouden.",
+        "translation_quote": "“zuiverheid van hart en eenheid van geest betekenen leven voor een wereld die aan het wegkwijnen is”"
+      },
+      {
+        "location": "Japan letter, final paragraph",
+        "severity": "minor",
+        "source_quote": "“the 2 books I have written in paperback”",
+        "suggested_fix": "Vervang “die ik in paperback heb geschreven” door “die ik als paperback heb uitgegeven” of “die in paperbackformaat zijn verschenen”.",
+        "translation_quote": "“de twee boeken te sturen die ik in paperback heb geschreven”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

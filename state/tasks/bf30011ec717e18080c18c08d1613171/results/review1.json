@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4914f8a5-76c7-48f9-ba07-0df063f36da1",
+    "response_id": "chatcmpl-EtDsHNfJ3v1EAsYxr3MxyPPOV3Pp8",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4834
+    }
+  },
+  "received_at": "2026-12-09T18:16:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Young woman’s letter, date",
+        "severity": "minor",
+        "source_quote": "“turning 18 on the 29th of this month”",
+        "suggested_fix": "«som fyller 18 år den 29. denne måneden»",
+        "translation_quote": "«som fyller 18 år den 29th denne måneden»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

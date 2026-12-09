@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef640c40-be86-47ac-a725-158b687b6979",
+    "response_id": "chatcmpl-EtDrfmGGc3H86UmrKSfaoDZfXaVmU",
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1873,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3772
+    }
+  },
+  "received_at": "2026-12-09T18:16:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “McChurch is staffed”",
+        "severity": "minor",
+        "source_quote": "“McChurch is staffed, not by professionals”",
+        "suggested_fix": "“Die McKirche wird nicht von Fachleuten betrieben, sondern …”",
+        "translation_quote": "“Die McKirche wird nicht von Fachleuten geleitet”"
+      },
+      {
+        "location": "HTML, paragraph beginning “The McYouth program”",
+        "severity": "minor",
+        "source_quote": "“to teen-sit them”",
+        "suggested_fix": "“und sie zu beaufsichtigen”",
+        "translation_quote": "“und sie beschäftigen”"
+      },
+      {
+        "location": "HTML, final attribution line",
+        "severity": "minor",
+        "source_quote": "“November 2004 Christ Life Ministries Feature Article at”",
+        "suggested_fix": "“Schwerpunktartikel vom November 2004 bei Christ Life Ministries”",
+        "translation_quote": "“Beitragsartikel vom November 2004 bei Christ Life Ministries”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

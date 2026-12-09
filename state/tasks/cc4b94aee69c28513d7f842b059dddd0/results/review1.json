@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0f4fbf0-65b8-4b07-8725-ac08e30a2276",
+    "response_id": "chatcmpl-EtDsYlukrVgxLb64Erid8LvWt0NnK",
+    "usage": {
+      "completion_tokens": 520,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 429,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2702
+    }
+  },
+  "received_at": "2026-12-09T18:16:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "blockquote, Proverbs 1:28",
+        "severity": "minor",
+        "source_quote": "“they shall seek me early”",
+        "suggested_fix": "’’وہ مجھے دل وجان سے تلاش کریں گے‘‘",
+        "translation_quote": "’’وہ مجھے بڑی صبح سے ڈھونڈیں گے‘‘"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

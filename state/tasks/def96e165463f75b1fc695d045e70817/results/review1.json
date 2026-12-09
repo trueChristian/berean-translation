@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b15478d-55ac-4378-9e16-a66a456cc9dc",
+    "response_id": "chatcmpl-EtEOgZ9N23dJLfZBeqFK4Dy3xW0s4",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3685,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2582,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4377
+    }
+  },
+  "received_at": "2026-12-09T18:16:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second quotation from Martyrs Mirror",
+        "severity": "major",
+        "source_quote": "“he had them stripped naked, in the coldest part of the winter, and cast into a very cold pool”",
+        "suggested_fix": "“lot han kle dem nakne og kaste dem i en svært kald dam midt på den kaldeste delen av vinteren”",
+        "translation_quote": "“lot han dem kle av seg og kaste dem i en svært kald dam i den kaldeste delen av vinteren”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Når vi ser på den andre taktikken”",
+        "severity": "minor",
+        "source_quote": "“accusing us of being somehow ‘holier than thou’”",
+        "suggested_fix": "For example: “beskylde oss for å mene at vi er helligere enn andre”",
+        "translation_quote": "“beskylde oss for å være ‘helligere enn deg’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

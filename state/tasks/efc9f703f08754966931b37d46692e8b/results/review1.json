@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b7b5cd1e-8d95-45d3-ab44-4db3d4a4c152",
+    "response_id": "chatcmpl-EtDsT3GkAkQRQVu8svRGsWG3eZ4fv",
+    "usage": {
+      "completion_tokens": 334,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7316,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6213,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7650
+    }
+  },
+  "received_at": "2026-12-09T18:16:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Unser Feind macht die Herzen hart“",
+        "severity": "major",
+        "source_quote": "“Our enemy forms calloused hearts and sensitive skin; God creates sensitive hearts, but sturdy skin.”",
+        "suggested_fix": "„Unser Feind macht die Herzen hart und die Haut dick; Gott schafft empfindsame Herzen, aber eine dicke Haut.“",
+        "translation_quote": "„Unser Feind macht die Herzen hart und die Haut empfindlich; Gott schafft empfindsame Herzen, aber eine dicke Haut.“"
+      },
+      {
+        "location": "Absatz beginnend „‚Seid barmherzig.‘“",
+        "severity": "major",
+        "source_quote": "“Those who have been forgiven much will not run in horror when a sister begins to open up a can of worms.”",
+        "suggested_fix": "„Wer viel Vergebung erfahren hat, wird nicht entsetzt davonlaufen, wenn eine Schwester anfängt, eine unangenehme Sache zur Sprache zu bringen.“",
+        "translation_quote": "„Wer viel Vergebung erfahren hat, wird nicht entsetzt davonlaufen, wenn eine Schwester anfängt, eine ganze Büchse der Pandora zu öffnen.“"
+      },
+      {
+        "location": "Absatz beginnend „Besondere Vorsicht ist geboten“",
+        "severity": "minor",
+        "source_quote": "“can transplant the toxic root to others’ hearts.”",
+        "suggested_fix": "„kann diese giftige Wurzel in die Herzen anderer verpflanzen.“",
+        "translation_quote": "„kann diese giftige Wurzel in den Herzen anderer Wurzeln schlagen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

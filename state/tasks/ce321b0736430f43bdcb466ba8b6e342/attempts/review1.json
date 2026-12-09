@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7\",\"severity\":\"major\",\"source_quote\":\"An entire sermon was preached on the evils of television.\",\"suggested_fix\":\"Hotuba nzima ilihubiriwa kuhusu maovu ya televisheni.\",\"translation_quote\":\"Mahubiri yote yalitolewa kuhusu maovu ya televisheni.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 340,
+    "content_evidence_truncated": false,
+    "content_sha256": "fb0a119cfc14f86194bd2ab3d607f7b528f4cc462fabdd7f0f8b0139d8c2d65b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5405
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

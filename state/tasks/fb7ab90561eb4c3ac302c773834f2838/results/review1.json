@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7605a12c-6351-4887-931b-3602d1654011",
+    "response_id": "chatcmpl-EtDsftoLMK1Gcl4sSLDAN6fRsYB1E",
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13361
+    }
+  },
+  "received_at": "2026-12-09T18:16:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “We do not know how long the mother…”",
+        "severity": "major",
+        "source_quote": "“Charity [love] suffereth long, and is kind...is not easily provoked...beareth all things; believeth all things; hopeth all things; endureth all things”",
+        "suggested_fix": "“Upendo huvumilia, hufadhili... haukasiriki upesi... hustahimili yote; huamini yote; hutumaini yote; huvumilia yote”",
+        "translation_quote": "“Upendo huvumilia, hufadhili... hauoni uchungu... hustahimili yote; huamini yote; huvumilia yote”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

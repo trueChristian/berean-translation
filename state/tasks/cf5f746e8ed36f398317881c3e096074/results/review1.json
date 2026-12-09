@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c9696284-ca41-4500-be32-d0ed6288cb76",
+    "response_id": "chatcmpl-EtDsGU9xwjr2S6EqmlHWt6Ps40kr0",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9707
+    }
+  },
+  "received_at": "2026-12-09T18:16:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Mfano wa Kimaisha, aya ya pili",
+        "severity": "minor",
+        "source_quote": "“Many times the new currency is in lower denominations than the one currently used”",
+        "suggested_fix": "“Mara nyingi sarafu mpya huwa katika noti za thamani ndogo kuliko zile zinazotumika sasa”",
+        "translation_quote": "“Mara nyingi sarafu mpya huwa katika madhehebu ya chini kuliko ile inayotumika sasa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

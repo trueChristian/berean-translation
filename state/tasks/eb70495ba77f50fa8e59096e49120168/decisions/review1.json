@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo sob “Depois de entrar no ministério”",
+      "severity": "major",
+      "source_quote": "“Least delight in those things wherein lieth our nearest communion with God”",
+      "suggested_fix": "“Ter o menor prazer naquilo em que consiste nossa comunhão mais íntima com Deus”",
+      "translation_quote": "“Pouco deleite naquilo em que consiste nossa comunhão mais íntima com Deus”"
+    },
+    {
+      "location": "HTML, parágrafo sob “Confiar na própria capacidade”",
+      "severity": "major",
+      "source_quote": "“the excellences and usefulness of (and the necessity of an interest in) Jesus Christ, and the new covenant”",
+      "suggested_fix": "“as excelências e a utilidade de Jesus Cristo e da nova aliança — bem como a necessidade de ter parte em Cristo e na nova aliança —”",
+      "translation_quote": "“as excelências e a utilidade de Jesus Cristo e da nova aliança — bem como a necessidade de se ter parte neles —”"
+    },
+    {
+      "location": "HTML, parágrafo iniciado por “Fomos indolentes”",
+      "severity": "major",
+      "source_quote": "“Even when we have been instant in season, we have not been so out of season”",
+      "suggested_fix": "“Mesmo quando fomos diligentes em ocasião oportuna, não o fomos fora de ocasião”",
+      "translation_quote": "“Mesmo quando nos dedicamos ao trabalho a tempo e fora de tempo, não o fizemos sempre”"
+    },
+    {
+      "location": "HTML, parágrafo iniciado por “Fomos frios”",
+      "severity": "major",
+      "source_quote": "“our looks are careless, even when our words are weighty”",
+      "suggested_fix": "“nosso semblante é descuidado, mesmo quando nossas palavras são ponderadas”",
+      "translation_quote": "“nosso olhar é descuidado, mesmo quando nossas palavras são profundas”"
+    },
+    {
+      "location": "HTML, parágrafo iniciado por “Usamos palavras da sabedoria humana”",
+      "severity": "major",
+      "source_quote": "“the enticing words of man’s wisdom”",
+      "suggested_fix": "“as palavras persuasivas da sabedoria humana”",
+      "translation_quote": "“as palavras persuasivas da sabedoria humana”"
+    },
+    {
+      "location": "HTML, parágrafo iniciado por “Não fomos homens de oração”",
+      "severity": "major",
+      "source_quote": "“Sleep, company, idle visiting, foolish talking and jesting, idle reading, and unprofitable occupations”",
+      "suggested_fix": "“O sono, a companhia, as visitas ociosas, as conversas tolas e os gracejos, a leitura ociosa e as ocupações infrutíferas”",
+      "translation_quote": "“O sono, as visitas, as visitas ociosas, as conversas tolas e os gracejos, a leitura ociosa e as ocupações infrutíferas”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

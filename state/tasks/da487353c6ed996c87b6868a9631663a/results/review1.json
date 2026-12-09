@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "27ef3be5-b596-4d10-9551-6f5f61763696",
+    "response_id": "chatcmpl-EtDrwMS6MbBGSgyXWDFJwHW41lQRv",
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4600
+    }
+  },
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "“all their particular needs and necessities”",
+        "suggested_fix": "“alla deras särskilda behov och angelägenheter”",
+        "translation_quote": "“alla deras särskilda behov och önskemål”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

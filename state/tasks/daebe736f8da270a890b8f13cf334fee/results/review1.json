@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f7690034-6567-447f-9a3c-1aa640f536db",
+    "response_id": "chatcmpl-EtDsAh21VGDvCfhrpexncypC7ztHU",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10148
+    }
+  },
+  "received_at": "2026-12-09T18:16:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Wakati Roho Mtakatifu anamiminwa mahali fulani ni siku ya neema ya pekee.”, Matthew 11:12 quotation",
+        "severity": "minor",
+        "source_quote": "“The kingdom of heaven suffers violence, and the violent take it by force”",
+        "suggested_fix": "“Ufalme wa mbinguni hupatwa na jeuri, nao watu wenye jeuri huuteka kwa nguvu”",
+        "translation_quote": "“Ufalme wa mbinguni hupata dhuluma, nao wenye nguvu wauteka kwa nguvu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1; paragraph 2 (the convert’s repeated reply); final paragraph (the quoted question)",
+      "severity": "major",
+      "source_quote": "“He has saved me!” ... “He has saved me!” ... “He has saved me”",
+      "suggested_fix": "Replace each “Amenisamehe!” with “Ameniokoa!” to preserve the source’s repeated claim that Jesus saved him, rather than forgave him.",
+      "translation_quote": "“Amenisamehe!” ... “Amenisamehe!” ... “Amenisamehe”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

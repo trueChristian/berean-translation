@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "তৃতীয় অনুচ্ছেদ; যিশাইয় ৩৩:২২ উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "“the LORD is our judge, the LORD is our lawgiver, the LORD is our king”",
+      "suggested_fix": "“কারণ সদাপ্রভুই আমাদের বিচারক, সদাপ্রভুই আমাদের আইনদাতা, সদাপ্রভুই আমাদের রাজা; তিনিই আমাদের উদ্ধার করবেন।”",
+      "translation_quote": "“কারণ সদাপ্রভুই আমাদের বিচারক, সদাপ্রভুই আমাদের ব্যবস্থাপক, সদাপ্রভুই আমাদের রাজা; তিনিই আমাদের উদ্ধার করবেন।”"
+    },
+    {
+      "location": "শেষ অনুচ্ছেদ; সখরিয় ৯:৯ উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "“he is just, and having salvation”",
+      "suggested_fix": "“তিনি ধার্মিক ও পরিত্রাণদাতা”",
+      "translation_quote": "“তিনি ধার্মিক ও পরিত্রাণপ্রাপ্ত”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

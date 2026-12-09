@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ο απόστολος Παύλος υπέμεινε…», quotation from 2 Corinthians 11:23–28",
+      "severity": "major",
+      "source_quote": "Beside those things that are without, that which cometh upon me daily, the care of all the churches.",
+      "suggested_fix": "Replace «Εκτός από αυτά που δεν αναφέρω, με πιέζει καθημερινά η μέριμνα για όλες τις εκκλησίες» with «Πέρα από όλα τα εξωτερικά, με πιέζει καθημερινά η μέριμνα για όλες τις εκκλησίες»; “those things that are without” refers to external matters, not things left unmentioned.",
+      "translation_quote": "Εκτός από αυτά που δεν αναφέρω, με πιέζει καθημερινά η μέριμνα για όλες τις εκκλησίες."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

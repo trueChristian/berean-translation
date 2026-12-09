@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"she had now become the first missionary to her own people.\",\"suggested_fix\":\"Ο κύριος Μόφατ ανακάλυψε ότι το κοριτσάκι το είχαν πάει κάποτε σε μια μακρινή φυλή, όπου άκουσε έναν ιεραπόστολο να μιλά στους ανθρώπους για την αγάπη του Ιησού· και τώρα εκείνη είχε γίνει η πρώτη ιεραπόστολος ανάμεσα στους δικούς της ανθρώπους.\",\"translation_quote\":\"και τώρα εκείνη είχε γίνει η πρώτη ιεραπόστολος του δικού της λαού.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 802,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e1c48e353c547bf4cfb79f5546a9aba6f6723f5b36889958102563962bf21d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1100,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2765
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

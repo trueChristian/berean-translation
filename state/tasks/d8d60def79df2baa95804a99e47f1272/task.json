@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "9ca76224557d440980d9a3fc20c86796",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 13357
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 888,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 763,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13659,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12556,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14547
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Isaiah 47 quotation, paragraph beginning “Nog ’n ontnugterende voorbeeld”",
+      "severity": "major",
+      "source_quote": "“I will take vengeance, and I will not meet thee as a man.”",
+      "suggested_fix": "“Ek sal wraak neem; Ek sal jou nie as ’n mens tegemoetkom nie.”",
+      "translation_quote": "“Ek sal wraak neem en niemand spaar nie.”"
+    }
+  ],
   "id": "d8d60def79df2baa95804a99e47f1272",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "afr",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24128ffd3f82f89d06fc444173a61ffa7cced6c578d02f384d48ddf4c3bca17b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.128916,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "80048c7061ff286302d94a845c497f5df4f812ed1a62af41283eae3b29690200",
   "translation_model_actual": "gpt-6-luna"

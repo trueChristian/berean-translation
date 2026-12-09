@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "51c65eeb-32a3-4154-a679-82f605b8835b",
+    "response_id": "chatcmpl-EtDrd3yhkUqziSBDVkm8ZYsLhfQFi",
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 806,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3829
+    }
+  },
+  "received_at": "2026-12-09T18:16:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "has an in-depth understanding of felt needs",
+        "suggested_fix": "heeft een diepgaand begrip van ervaren behoeften",
+        "translation_quote": "een diepgaand begrip heeft van gevoelde behoeften"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

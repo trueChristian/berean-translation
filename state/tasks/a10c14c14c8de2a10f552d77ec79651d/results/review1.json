@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2819c373-5bdc-4e00-8621-7a154187dfbf",
+    "response_id": "chatcmpl-EtDs01AV1MoHC54HwwogRxkR9BKaw",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7935
+    }
+  },
+  "received_at": "2026-12-09T18:16:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «¿Es nuestra fachada…?»",
+        "severity": "minor",
+        "source_quote": "“friends from a non-plain background”",
+        "suggested_fix": "«amigos que no provienen de comunidades de vestimenta sencilla»",
+        "translation_quote": "«amigos que no provienen de un entorno sencillo»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

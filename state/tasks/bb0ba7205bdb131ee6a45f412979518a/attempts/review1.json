@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:16:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Parágrafo iniciado por “Se um pai se considera intercessor...”\",\"severity\":\"minor\",\"source_quote\":\"so that his prayers will “availeth much.”\",\"suggested_fix\":\"...para que suas orações “tenham grande eficácia”.\",\"translation_quote\":\"para que suas orações “possam muito”.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e7934f3dd298e3d18f5337de839cec5c5e1d7e74647fb1fa1c59ad4809976cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2623,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4307
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

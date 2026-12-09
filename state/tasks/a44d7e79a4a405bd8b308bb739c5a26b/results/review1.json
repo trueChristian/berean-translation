@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a9643b10-d224-4ec3-af87-702884b6d271",
+    "response_id": "chatcmpl-EtDsH0QupqQHRxtFc31rNktxJUD6S",
+    "usage": {
+      "completion_tokens": 1078,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 907,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10305
+    }
+  },
+  "received_at": "2026-12-09T18:16:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning „Später begann ich zu flirten“",
+        "severity": "minor",
+        "source_quote": "“Shaking hands for fun, or sitting beside each other was wrong.”",
+        "suggested_fix": "„Zum Spaß Hände zu schütteln oder nebeneinanderzusitzen, war falsch.“",
+        "translation_quote": "„Aus Spaß Hände zu halten oder nebeneinanderzusitzen, war falsch.“"
+      },
+      {
+        "location": "Final poem, line beginning M",
+        "severity": "minor",
+        "source_quote": "“Memories”",
+        "suggested_fix": "„Erinnerungen“ (oder ein passendes M-Wort mit derselben Bedeutung).",
+        "translation_quote": "„Momente“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

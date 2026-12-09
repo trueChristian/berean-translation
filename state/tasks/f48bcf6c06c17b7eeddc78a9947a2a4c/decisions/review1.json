@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Jakobsbrevet 5:16a, citerad vers",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another, and pray one for another, that ye may be healed.”",
+      "suggested_fix": "”Bekänn era synder för varandra och be för varandra, så att ni blir botade.”",
+      "translation_quote": "”Bekänn därför era synder för varandra och be för varandra, så att ni blir botade.”"
+    },
+    {
+      "location": "Punkt 1, förklaringen efter citatet",
+      "severity": "major",
+      "source_quote": "“Confess... Your... Faults...”",
+      "suggested_fix": "”Bekänn … era … synder …”",
+      "translation_quote": "”Bekänn … era … fel …”"
+    },
+    {
+      "location": "Punkt 2, hänvisningen till Lukas",
+      "severity": "major",
+      "source_quote": "“See Luke 7:37.”",
+      "suggested_fix": "”-Se Lukas 7:47.”",
+      "translation_quote": "”-Se Lukas 7:37.”"
+    },
+    {
+      "location": "Avslutningen, uppmaningen att sticka ut huvudet",
+      "severity": "major",
+      "source_quote": "“Stick your head out from under your shell.”",
+      "suggested_fix": "”Stick ut huvudet ur skalet.”",
+      "translation_quote": "”Stick fram huvudet under skalet.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
