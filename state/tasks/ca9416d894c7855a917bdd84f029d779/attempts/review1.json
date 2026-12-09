@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T23:28:34+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, абзац «А как насчёт всех этих…», цитата из Псалма\",\n      \"severity\": \"major\",\n      \"source_quote\": \"when countries and individuals …trust in chariots, and some in horses\",\n      \"suggested_fix\": \"Заменить «когда страны и люди <em>…на колесницы, иные на коней» на «когда страны и люди <em>…уповают на колесницы, а иные на коней».\",\n      \"translation_quote\": \"когда страны и люди <em>…на колесницы, иные на коней\"\n    },\n    {\n      \"location\": \"html, четыре ссылки на Псалмы в абзаце «А как насчёт всех этих…»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Psalm 20:7a; Psalm 20:8a; Psalm 20:7b; Psalm 20:8b\",\n      \"suggested_fix\": \"Сохранить номера главы и стихов, напечатанные в источнике: соответственно «Псалом 20:7а», «Псалом 20:8а», «Псалом 20:7б», «Псалом 20:8б».\",\n      \"translation_quote\": \"Псалом 19:8а; Псалом 19:9а; Псалом 19:8б; Псалом 19:9б\"\n    },\n    {\n      \"location\": \"html, абзац «На мой взгляд…», цитата из Откровения 9:4-6\",\n      \"severity\": \"major\",\n      \"source_quote\": \"should be tormented five months … and shall desire to die, and death shall flee from them\",\n      \"suggested_fix\": \"Заменить соответствующий фрагмент на «будут мучиться пять месяцев … и пожелают умереть, но смерть убежит от них», не добавляя опущенные в английской статье слова библейского текста.\",\n      \"translation_quote\": \"должны были мучиться пять месяцев … и будут искать смерти, но не найдут её; пожелают умереть, но смерть убежит от них\"\n    },\n    {\n      \"location\": \"html, заключительная цитата из Иуды 1:24-25\",\n      \"severity\": \"major\",\n      \"source_quote\": \"To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever.\",\n      \"suggested_fix\": \"Заменить соответствующую часть цитаты на «Единому Премудрому Богу, Спасителю нашему, слава и величие, сила и власть, ныне и во веки». В источнике нет слов «через Иисуса Христа Господа нашего» и «прежде всех веков».\",\n      \"translation_quote\": \"Единому Премудрому Богу, Спасителю нашему через Иисуса Христа Господа нашего, слава и величие, сила и власть прежде всех веков, ныне и во все веки.\"\n    },\n    {\n      \"location\": \"html, второй абзац, последнее предложение\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"in the same way as each new sighting of a rainbow\",\n      \"suggested_fix\": \"Заменить «как и каждый новый увиденный нами радугой» на «как и всякий раз, когда мы видим радугу».\",\n      \"translation_quote\": \"как и каждый новый увиденный нами радугой\"\n    },\n    {\n      \"location\": \"html, абзац «Бог устроил нас так…»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"when “the shoe is on the other foot”, so to speak\",\n      \"suggested_fix\": \"Заменить буквальную кальку «когда, как говорится, „ботинок окажется на другой ноге“» на «когда мы сами окажемся на их месте».\",\n      \"translation_quote\": \"когда, как говорится, «ботинок окажется на другой ноге»\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 91\n}",
+    "content_bytes": 4299,
+    "content_evidence_truncated": false,
+    "content_sha256": "d39d9e5f74a3b8786d6581c9ad0c9026d344cb6ca32c1cf310008b7bfa3aea5c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1012,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8031,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6928,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9043
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
