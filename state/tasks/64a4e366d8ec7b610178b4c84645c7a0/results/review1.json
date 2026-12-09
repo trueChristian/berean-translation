@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26ab6d55-63b7-49e7-a1dd-ebea538a8ae1",
+    "response_id": "chatcmpl-Et8zCPoTWa572DBmoppXDNkrMFPL0",
+    "usage": {
+      "completion_tokens": 294,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 211,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1609,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1906
+    }
+  },
+  "received_at": "2026-12-09T10:21:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "They attend a small, home-based fellowship",
+        "suggested_fix": "Ze komen samen in een kleine huisgemeente",
+        "translation_quote": "Ze bezoeken een kleine, huiselijke gemeenschap"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
