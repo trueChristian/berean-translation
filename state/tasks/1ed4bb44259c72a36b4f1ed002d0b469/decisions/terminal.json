@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “In the Septuagint translation of the Old Testament”",
+      "severity": "major",
+      "source_quote": "“the word Ekklesia is used along with the Greek for Synagogue to translate the Hebrew Kahal”",
+      "suggested_fix": "Replace “عبادت گاہ کے لیے یونانی لفظ کے ساتھ” with “یہودی عبادت خانے کے لیے یونانی لفظ کے ساتھ” to preserve the reference to Synagogue as a term.",
+      "translation_quote": "“لفظ ایکلیسیا کو عبادت گاہ کے لیے یونانی لفظ کے ساتھ عبرانی لفظ قہال کے ترجمے میں استعمال کیا گیا ہے”"
+    },
+    {
+      "location": "Paragraph beginning “The author was once told by an agnostic”",
+      "severity": "major",
+      "source_quote": "“I think I would be a Christian [if it were not] for the Christians.”",
+      "suggested_fix": "Replace the bracketed phrase with “اگر مسیحی نہ ہوتے” so the quotation says that the speaker would be Christian but for Christians, without adding an explicit claim that they obstructed him.",
+      "translation_quote": "“میرے خیال میں میں مسیحی ہوتا [اگر مسیحی اس کی راہ میں رکاوٹ نہ ہوتے]۔”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

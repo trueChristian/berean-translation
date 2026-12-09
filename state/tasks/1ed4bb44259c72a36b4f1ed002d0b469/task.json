@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "898f5cc9e9434ff3ba1add6fe5e9bb4f",
   "campaign": "auto-59550a6b61b3eb3625fc1d9c25088d73236685bdab0726bc58729a822524e4b1",
   "created_at": "2026-12-07T10:21:25+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 13928
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article paragraph beginning “The author was once told…”",
-      "severity": "major",
-      "source_quote": "“I think I would be a Christian [if it were not] for the Christians.”",
-      "suggested_fix": "”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی اس کی راہ میں رکاوٹ نہ ہوتے]۔“",
-      "translation_quote": "”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی نہ ہوتے]۔“"
     },
     {
-      "location": "Article paragraph beginning “If ‘revival is the reception…”",
-      "severity": "major",
-      "source_quote": "“Four young men, together with individuals scattered throughout the Province, prayed down the Ulster Revival Of 1859.”",
-      "suggested_fix": "”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، دعا کے ذریعے 1859ء کی السٹر بیداری برپا کی۔“",
-      "translation_quote": "”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، 1859ء کی السٹر بیداری کے لیے دعا کی۔“"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1177,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 889,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9216,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8113,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10393
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph beginning “In the Septuagint translation of the Old Testament”",
+      "severity": "major",
+      "source_quote": "“the word Ekklesia is used along with the Greek for Synagogue to translate the Hebrew Kahal”",
+      "suggested_fix": "Replace “عبادت گاہ کے لیے یونانی لفظ کے ساتھ” with “یہودی عبادت خانے کے لیے یونانی لفظ کے ساتھ” to preserve the reference to Synagogue as a term.",
+      "translation_quote": "“لفظ ایکلیسیا کو عبادت گاہ کے لیے یونانی لفظ کے ساتھ عبرانی لفظ قہال کے ترجمے میں استعمال کیا گیا ہے”"
+    },
+    {
+      "location": "Paragraph beginning “The author was once told by an agnostic”",
+      "severity": "major",
+      "source_quote": "“I think I would be a Christian [if it were not] for the Christians.”",
+      "suggested_fix": "Replace the bracketed phrase with “اگر مسیحی نہ ہوتے” so the quotation says that the speaker would be Christian but for Christians, without adding an explicit claim that they obstructed him.",
+      "translation_quote": "“میرے خیال میں میں مسیحی ہوتا [اگر مسیحی اس کی راہ میں رکاوٹ نہ ہوتے]۔”"
+    }
+  ],
+  "finished_at": "2026-12-09T07:51:34+00:00",
   "id": "1ed4bb44259c72a36b4f1ed002d0b469",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "urd",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.089958,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e215e736c1acdb8dcfb1204d9f2318c83130759b6bf298e60a5f911c6667fd1f",
   "translation_model_actual": "gpt-6-luna"
