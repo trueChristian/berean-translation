@@ -20,9 +20,32 @@
       "event": "automatic_requested",
       "previous_task": "6709062c530465cef24acd99fb040cce",
       "task": "b65edd3cd1885f87f54c24a2aa5730b8"
+    },
+    {
+      "at": "2026-12-09T22:29:15+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "b65edd3cd1885f87f54c24a2aa5730b8"
     }
   ],
   "language": "heb",
   "latest_task": "b65edd3cd1885f87f54c24a2aa5730b8",
-  "published": null
+  "published": {
+    "html_path": "content/heb/articles/012aa548-e949-4010-aa9f-12c3456afa62.html",
+    "html_sha256": "00506b72efc7fad411a9acdda4aa2ae872ed615271741ce54c16790dcbaf2f25",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
+    "metadata_path": "content/heb/articles/012aa548-e949-4010-aa9f-12c3456afa62.json",
+    "metadata_sha256": "c84f2cdd962815c26f683122cf8311555cc47cc8896bc605f4b3b22d36a96375",
+    "model": "gpt-6.1-sol",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"he\" dir=\"rtl\" role=\"note\">\n  <p>מאמר זה תורגם באמצעות בינה מלאכותית של OpenAI (מודל: gpt-6.1-sol) וטרם נבדק בידי אדם. המקור באנגלית הוא הגרסה המוסמכת. במקרה של ספק לגבי המשמעות, יש לעיין במקור באנגלית. <a href=\"/en/articles/012aa548-e949-4010-aa9f-12c3456afa62/\" data-source-article-id=\"012aa548-e949-4010-aa9f-12c3456afa62\" hreflang=\"en\">המקור באנגלית</a></p>\n</aside>",
+    "published_at": "2026-12-09T22:29:15+00:00",
+    "quality_score": 98,
+    "review_model": "gpt-6.1-sol",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/ff7fcb428cf7fdef5d8bd945e6a8c6f098b8ad1197c6a4bc40e01e202b2499b9.json",
+    "task": "b65edd3cd1885f87f54c24a2aa5730b8",
+    "translation_key": "ae87eb1cb0d3f0e5bdf2a84c2429703d897b6c1c1018a49a7aa250696c080193"
+  }
 }

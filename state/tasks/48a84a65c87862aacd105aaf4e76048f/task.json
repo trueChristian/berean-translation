@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:22+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 3685
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 52,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 20,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2742,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1639,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2794
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة 4، اقتباس بولس",
-      "severity": "major",
-      "source_quote": "“A great door and effectual is opened unto us, and there are many adversaries.”",
-      "suggested_fix": "«لقد فُتح لنا باب عظيم وفعّال، وهناك خصوم كثيرون.»",
-      "translation_quote": "«قد انفتح لنا باب عظيم وفعّال، وهناك خصوم كثيرون.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:14+00:00",
   "id": "48a84a65c87862aacd105aaf4e76048f",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "ara",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9f5a46ddc7b33d823745535bf60c558b733ca0692f8db7ec3620dcbda6e42311.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.544064,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "507762e99d0b310aac6949426ba1dfca3c37cc2282af4a2332e3fc12129be22d",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:21+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 14132
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 87,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 55,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9498,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8395,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9585
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Remarks (by Finney), final paragraph",
-      "severity": "major",
-      "source_quote": "“a church like the first church”",
-      "suggested_fix": "Replace «كنيسة العهد الأول» with «الكنيسة الأولى» to refer to the early Christian church, not the first covenant.",
-      "translation_quote": "«كنيسة ككنيسة العهد الأول»"
-    },
-    {
-      "location": "Remarks (by Finney), final paragraph",
-      "severity": "minor",
-      "source_quote": "“old professors”",
-      "suggested_fix": "Replace «أصحاب الإيمان القديم» with «المسيحيين الذين يعلنون إيمانهم منذ زمن» or a similarly clear rendering of long-standing professing Christians.",
-      "translation_quote": "«لقد عثر بهم أصحاب الإيمان القديم»"
-    },
-    {
-      "location": "Answer to “What is the standard of dress?”",
-      "severity": "minor",
-      "source_quote": "“to that you have no fellowship with the designs and principles of those who are aiming to set off themselves”",
-      "suggested_fix": "Clarify that the instruction is not to share in those people’s designs and principles, rather than not to associate with the people themselves; for example: «ألا تشاركوا في مقاصد ومبادئ الذين يسعون إلى إبراز أنفسهم»",
-      "translation_quote": "«ألا تشاركوا أصحاب المقاصد والمبادئ الذين يسعون إلى التأنق واكتساب استحسان الناس»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:14+00:00",
   "id": "3d8d5151e7dbaac78609306f52c8202a",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "ara",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/3002b8be84be76b81db7340c534a630048a79ea1a411135ebdbb30f69fe17eb2.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.599238,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "450222693643e3a29519458b6233e72ce5f4194e4bcdca32b382fad1e898f916",
   "translation_model_actual": "gpt-6.1-sol"

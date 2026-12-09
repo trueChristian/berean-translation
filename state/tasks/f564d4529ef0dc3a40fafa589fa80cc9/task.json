@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:22+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 7260
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 264,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 119,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4966,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3863,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5230
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Section beginning “I very much enjoy the book reviews and home histories”",
+      "location": "html: המכתב מפליינפילד, הפסקה המתחילה ״מצאנו שהמגזינים״",
       "severity": "major",
-      "source_quote": "I have ordered the books that are highlighted in these sections and use them for devotions and/or homeschool studies.",
-      "suggested_fix": "Replace שיחות על אמונה with זמן התמסרות רוחני, so the sentence reads: הזמנתי את הספרים שמודגשים במדורים האלה, ואני משתמש בהם לזמן התמסרות רוחני ו/או ללימודי חינוך ביתי.",
-      "translation_quote": "הזמנתי את הספרים שמודגשים במדורים האלה, ואני משתמש בהם לשיחות על אמונה ו/או ללימודי חינוך ביתי."
+      "source_quote": "we have never been taught this concept of godly brokenness",
+      "suggested_fix": "החליפו את ״התפיסה הזאת של שבירות רוחנית לפני אלוהים״ ב״התפיסה הזאת של שברון רוח לפני אלוהים״.",
+      "translation_quote": "מעולם לא לימדו אותנו את התפיסה הזאת של שבירות רוחנית לפני אלוהים"
     }
   ],
+  "finished_at": "2026-12-09T22:29:16+00:00",
   "id": "f564d4529ef0dc3a40fafa589fa80cc9",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "heb",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/850ac7c90ddc250ab7f611ee75b23170626d36f7cbb8299606c076a23fe78445.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.559972,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "bab8430a933dfd9e5359795c8bbfa8b12e68e738c14b69d58ee9e9faf8c59431",
   "translation_model_actual": "gpt-6.1-sol"

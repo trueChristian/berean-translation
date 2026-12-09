@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:20+00:00",
   "events": [
@@ -28,18 +27,46 @@
         },
         "total_tokens": 13461
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 304,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 66,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9106,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8003,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9410
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Opening paragraph",
-      "severity": "major",
-      "source_quote": "“because of his UNWILLINGNESS for one thing. He was not willing that any should perish!”",
-      "suggested_fix": "Replace «بسبب عدم رضاه عن أمر واحد» with wording that conveys that he was unwilling for one thing to happen, for example: «لأنه لم يشأ أمرًا واحدًا: أن يهلك أحد!»",
-      "translation_quote": "«بسبب عدم رضاه عن أمر واحد. لم يشأ أن يهلك أحد!»"
+      "location": "html: فقرة الاقتباس التي تبدأ «جئنا إليك من قرية تشاباتونغ»",
+      "severity": "minor",
+      "source_quote": "usually a cleared area with some log benches under a tree",
+      "suggested_fix": "استبدال العبارة داخل القوسين بـ«وهي عادة مساحة أُخليت، وفيها بعض المقاعد المصنوعة من جذوع الأشجار تحت شجرة».",
+      "translation_quote": "وهي عادة مساحة أُخليت فيها بعض المقاعد المصنوعة من جذوع الأشجار تحت شجرة"
+    },
+    {
+      "location": "html: الفقرة التي تبدأ «ماذا ينبغي أن نفعل في مواجهة محدودية قدراتنا الجسدية؟»",
+      "severity": "minor",
+      "source_quote": "as I try to communicate the need and our burden to you",
+      "suggested_fix": "تصحيح «وعبأه علينا» إلى «وعبئه علينا».",
+      "translation_quote": "وأنا أحاول أن أوصل إليكم الاحتياج وعبأه علينا"
     }
   ],
+  "finished_at": "2026-12-09T22:29:15+00:00",
   "id": "92d1dfdd4f1f44b7fa7269394327ec2b",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ara",
@@ -128,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a8073e1640878814c9d8c1474e4db72760810fde82b4ba75e027dca21e13ad67.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +173,7 @@
     "total_reserved_usd": 0.599878,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6.1-sol"

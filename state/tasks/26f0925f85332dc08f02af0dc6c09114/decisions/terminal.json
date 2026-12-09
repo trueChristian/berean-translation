@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html، تیسرا پیراگراف، جملہ «ڈینیئل اور مجھے...»",
+      "severity": "major",
+      "source_quote": "Daniel and I have daily opportunities to die to our flesh.",
+      "suggested_fix": "اس جملے کو یوں درست کریں: «ڈینیئل اور مجھے ہر روز اپنے جسمانی نفس کی خواہشات کو مارنے کے مواقع ملتے ہیں۔»",
+      "translation_quote": "ڈینیئل اور مجھے ہر روز اپنے جسمانی نفس کے لیے مرنے کے مواقع ملتے ہیں۔"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

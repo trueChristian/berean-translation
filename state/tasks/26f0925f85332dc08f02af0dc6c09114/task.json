@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:20+00:00",
   "events": [
@@ -28,18 +27,40 @@
         },
         "total_tokens": 7679
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 330,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 185,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5235,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4132,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5565
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article paragraph beginning “Now I am not saying…”",
+      "location": "translation.html، تیسرا پیراگراف، جملہ «ڈینیئل اور مجھے...»",
       "severity": "major",
-      "source_quote": "Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.",
-      "suggested_fix": "مسیح نے شادی کو ایک وحدت کا رشتہ بنایا ہے۔ ہم ایک جسم ہیں۔",
-      "translation_quote": "مسیح نے شادی کو ایک ہی شخص کا رشتہ بنایا ہے۔ ہم ایک جسم ہیں۔"
+      "source_quote": "Daniel and I have daily opportunities to die to our flesh.",
+      "suggested_fix": "اس جملے کو یوں درست کریں: «ڈینیئل اور مجھے ہر روز اپنے جسمانی نفس کی خواہشات کو مارنے کے مواقع ملتے ہیں۔»",
+      "translation_quote": "ڈینیئل اور مجھے ہر روز اپنے جسمانی نفس کے لیے مرنے کے مواقع ملتے ہیں۔"
     }
   ],
+  "finished_at": "2026-12-09T22:29:13+00:00",
   "id": "26f0925f85332dc08f02af0dc6c09114",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "urd",
@@ -128,9 +149,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6f0343dcdc0695ab718c0f105ad98cc77e6618ae5e06f5f5a7af66fa414933c0.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +167,7 @@
     "total_reserved_usd": 0.566112,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 1,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6.1-sol"

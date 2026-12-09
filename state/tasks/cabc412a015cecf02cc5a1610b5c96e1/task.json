@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:20+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 7743
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 77,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 45,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5202,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4099,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5279
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “ওহ, আমার প্রিয় বোনেরা…”",
-      "severity": "major",
-      "source_quote": "Our times spent together are a concentrated sweetness that more than makes up for the time we are away from each other.",
-      "suggested_fix": "Replace “যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়” with “যা পরস্পর থেকে দূরে কাটানো সময়ের অভাবও পুষিয়ে দেয়” to convey that their time together compensates for the time they are apart.",
-      "translation_quote": "একসঙ্গে কাটানো সময়গুলো ঘন স্নিগ্ধতায় ভরা, যা পরস্পর থেকে দূরে থাকার সময়ের অভাবও পুষিয়ে দেয়।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:15+00:00",
   "id": "cabc412a015cecf02cc5a1610b5c96e1",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ben",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6f0343dcdc0695ab718c0f105ad98cc77e6618ae5e06f5f5a7af66fa414933c0.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.573535,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:29:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, paragraph 6, parenthetical remark\",\"severity\":\"minor\",\"source_quote\":\"(rich men are already preoccupied with needle eyes)\",\"suggested_fix\":\"החליפו את ״בעיני מחטים״ ב״בקופי מחט״, כדי להשתמש במונח העברי המקובל ולשמר את הרמיזה לדברי ישוע.\",\"translation_quote\":\"(העשירים כבר עסוקים בעיני מחטים)\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 480,
+    "content_evidence_truncated": false,
+    "content_sha256": "83cf02558cc0124fc22d454aa83350b632507a223e69d2b2e386f1a04ec89cc6",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 73,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3614,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2511,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3812
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

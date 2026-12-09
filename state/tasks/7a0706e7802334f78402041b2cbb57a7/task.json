@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:21+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 6662
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 322,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 107,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4368,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3265,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4690
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph 4, quotation beginning “Blessed collapse of all self-confidence”",
-      "severity": "major",
-      "source_quote": "the all-sufficient One, Who came to be my life",
-      "suggested_fix": "Replace “সেই সর্বসক্ষমজন, যিনি আমার জীবন” with “সেইজন, যিনি আমার জন্য সর্বতোভাবে যথেষ্ট এবং আমার জীবন” to convey that God is wholly sufficient, not merely capable.",
-      "translation_quote": "সেই সর্বসক্ষমজন, যিনি আমার জীবন"
+      "location": "translation.html: “ঈশ্বরের দ্বারা অন্ধ আত্মা” অধ্যায়ের উদ্ধৃতির প্রথম বাক্য",
+      "severity": "minor",
+      "source_quote": "Humility does not rest, in final count, upon bafflement and discouragement and self-disgust at our shabby lives",
+      "suggested_fix": "“আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর” অংশটি করুন “আমাদের হতবুদ্ধিতা, নিরুৎসাহবোধ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর”।",
+      "translation_quote": "বিনয় আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর"
     }
   ],
+  "finished_at": "2026-12-09T22:29:14+00:00",
   "id": "7a0706e7802334f78402041b2cbb57a7",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ben",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/375622b981b3387892dc8fb90f9ad8d63dc65462e59b792a70dd482b1d2f6f0f.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.563197,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6.1-sol"

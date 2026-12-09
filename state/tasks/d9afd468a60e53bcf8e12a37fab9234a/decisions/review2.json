@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.title",
+      "severity": "minor",
+      "source_quote": "In the Day of Thy Power",
+      "suggested_fix": "Перевести заголовок статьи: «В день силы Твоей». Английское название цитируемой книги в основном тексте можно сохранить.",
+      "translation_quote": "In the Day of Thy Power"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

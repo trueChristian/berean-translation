@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:29:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, paragraph beginning “Mungu ametupa fursa”\",\"severity\":\"minor\",\"source_quote\":\"an extra urgency and motivation\",\"suggested_fix\":\"Badilisha “uharaka na motisha wa ziada” kuwa “uharaka na motisha ya ziada”.\",\"translation_quote\":\"uharaka na motisha wa ziada\"},{\"location\":\"translation.html, final appeal paragraph\",\"severity\":\"minor\",\"source_quote\":\"When this burden settles on your heart, PRAY!\",\"suggested_fix\":\"Badilisha “OMENI!” kuwa “OMBENI!”\",\"translation_quote\":\"Mzigo huu unapokaa moyoni mwenu, OMENI!\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 623,
+    "content_evidence_truncated": false,
+    "content_sha256": "218e3090ee016a0ea92954ef3c123c2d6543c3464a33c621ad1c9222d8b1f78b",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 206,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 37,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9698
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "5d53028e-9188-4561-852e-e6b906d4ac3d",
+    "response_id": "chatcmpl-EtJwPAu0LCxeLY2XWbBeRytiIzFY6",
+    "usage": {
+      "completion_tokens": 264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 119,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5230
+    }
+  },
+  "received_at": "2026-12-09T22:29:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: המכתב מפליינפילד, הפסקה המתחילה ״מצאנו שהמגזינים״",
+        "severity": "major",
+        "source_quote": "we have never been taught this concept of godly brokenness",
+        "suggested_fix": "החליפו את ״התפיסה הזאת של שבירות רוחנית לפני אלוהים״ ב״התפיסה הזאת של שברון רוח לפני אלוהים״.",
+        "translation_quote": "מעולם לא לימדו אותנו את התפיסה הזאת של שבירות רוחנית לפני אלוהים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

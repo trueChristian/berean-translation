@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:29:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: فقرة الاقتباس التي تبدأ «جئنا إليك من قرية تشاباتونغ»\",\"severity\":\"minor\",\"source_quote\":\"usually a cleared area with some log benches under a tree\",\"suggested_fix\":\"استبدال العبارة داخل القوسين بـ«وهي عادة مساحة أُخليت، وفيها بعض المقاعد المصنوعة من جذوع الأشجار تحت شجرة».\",\"translation_quote\":\"وهي عادة مساحة أُخليت فيها بعض المقاعد المصنوعة من جذوع الأشجار تحت شجرة\"},{\"location\":\"html: الفقرة التي تبدأ «ماذا ينبغي أن نفعل في مواجهة محدودية قدراتنا الجسدية؟»\",\"severity\":\"minor\",\"source_quote\":\"as I try to communicate the need and our burden to you\",\"suggested_fix\":\"تصحيح «وعبأه علينا» إلى «وعبئه علينا».\",\"translation_quote\":\"وأنا أحاول أن أوصل إليكم الاحتياج وعبأه علينا\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "56fe231703e01b1b3723fffc612848897415de37116c1ae34529282c31ba9b9a",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 304,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9410
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

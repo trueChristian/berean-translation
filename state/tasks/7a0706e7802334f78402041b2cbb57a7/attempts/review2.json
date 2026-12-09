@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:29:14+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html: “ঈশ্বরের দ্বারা অন্ধ আত্মা” অধ্যায়ের উদ্ধৃতির প্রথম বাক্য\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Humility does not rest, in final count, upon bafflement and discouragement and self-disgust at our shabby lives\",\n      \"suggested_fix\": \"“আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর” অংশটি করুন “আমাদের হতবুদ্ধিতা, নিরুৎসাহবোধ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর”।\",\n      \"translation_quote\": \"বিনয় আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 98\n}",
+    "content_bytes": 1128,
+    "content_evidence_truncated": false,
+    "content_sha256": "71eb86a5bd63033a8aca2a509c523cba9496bf3176d46ef02ed8d42ef8f1ef21",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 322,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4690
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

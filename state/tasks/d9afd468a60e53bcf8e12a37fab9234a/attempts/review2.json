@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:29:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.title\",\"severity\":\"minor\",\"source_quote\":\"In the Day of Thy Power\",\"suggested_fix\":\"Перевести заголовок статьи: «В день силы Твоей». Английское название цитируемой книги в основном тексте можно сохранить.\",\"translation_quote\":\"In the Day of Thy Power\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d1a18238d4b353b2e45a05537c211d82807a0aa79fdc5c945df8538dd225532",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 288,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 191,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4338
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Mungu ametupa fursa”",
+      "severity": "minor",
+      "source_quote": "an extra urgency and motivation",
+      "suggested_fix": "Badilisha “uharaka na motisha wa ziada” kuwa “uharaka na motisha ya ziada”.",
+      "translation_quote": "uharaka na motisha wa ziada"
+    },
+    {
+      "location": "translation.html, final appeal paragraph",
+      "severity": "minor",
+      "source_quote": "When this burden settles on your heart, PRAY!",
+      "suggested_fix": "Badilisha “OMENI!” kuwa “OMBENI!”",
+      "translation_quote": "Mzigo huu unapokaa moyoni mwenu, OMENI!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

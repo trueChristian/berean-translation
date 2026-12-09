@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:19+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 18072
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 129,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 97,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11996,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10893,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12125
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Section 6, first paragraph",
-      "severity": "major",
-      "source_quote": "“We are then joining with an intercession at the right hand of God” and “his redemption as now carrying on by an intercession in heaven”",
-      "suggested_fix": "Replace both instances of “תפילת ההפגעה” with a clear Hebrew equivalent for intercession, such as “תפילה למען אחרים”; for example: “אנו מצטרפים לתפילה למען אחרים שלצד ימינו של אלוהים” and “גאולתו, המתממשת כעת בתפילה למען אחרים בשמים”.",
-      "translation_quote": "“אנו מצטרפים לתפילת ההפגעה שבימינו הימנית של אלוהים” and “גאולתו, המתממשת כעת בתפילת הפגעה בשמים”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:14+00:00",
   "id": "6d030d4ab27805910eb4db6ffe58fe48",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "heb",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/265737723e6e967e2333bf46d9a10cd86fd316b01e89c3509ede68b942b7c844.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.97944,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e16082cd5617daae2268b250fd23d6754243a47f94c4b4e1169db845689b0a0d",
   "translation_model_actual": "gpt-6.1-sol"

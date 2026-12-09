@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d551796b-9418-41f2-a976-c374fc54c0af",
+    "response_id": "chatcmpl-EtJud8IhyPLrSpjh042x767eR9Ht9",
+    "usage": {
+      "completion_tokens": 288,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 191,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4338
+    }
+  },
+  "received_at": "2026-12-09T22:29:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.title",
+        "severity": "minor",
+        "source_quote": "In the Day of Thy Power",
+        "suggested_fix": "Перевести заголовок статьи: «В день силы Твоей». Английское название цитируемой книги в основном тексте можно сохранить.",
+        "translation_quote": "In the Day of Thy Power"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

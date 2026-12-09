@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:29:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html: המכתב מפליינפילד, הפסקה המתחילה ״מצאנו שהמגזינים״\",\"severity\":\"major\",\"source_quote\":\"we have never been taught this concept of godly brokenness\",\"suggested_fix\":\"החליפו את ״התפיסה הזאת של שבירות רוחנית לפני אלוהים״ ב״התפיסה הזאת של שברון רוח לפני אלוהים״.\",\"translation_quote\":\"מעולם לא לימדו אותנו את התפיסה הזאת של שבירות רוחנית לפני אלוהים\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 603,
+    "content_evidence_truncated": false,
+    "content_sha256": "913424c231c9c3f429544a991d89240c153d7aa8ca6ddf132b11a3a6feaa8279",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 119,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5230
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

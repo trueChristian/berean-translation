@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:20+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 7160
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 115,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 83,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4880,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3777,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4995
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Я не утверждаю…”",
-      "severity": "major",
-      "source_quote": "Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.",
-      "suggested_fix": "Заменить «Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ» на формулировку, сохраняющую смысл подчеркнутого единства: «Христос задумал брак как отношения, в которых двое становятся ОДНИМ ЦЕЛЫМ».",
-      "translation_quote": "Христос задумал брак как союз ОДНОГО ЧЕЛОВЕКА С ДРУГИМ. Мы — одна плоть."
-    },
-    {
-      "location": "HTML, абзац, начинающийся «О, дорогие сестры…»",
-      "severity": "major",
-      "source_quote": "We can’t out-give God.",
-      "suggested_fix": "«Нам не превзойти Бога в щедрости.»",
-      "translation_quote": "Богу не переплюнуть в щедрости."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:14+00:00",
   "id": "2da4723691e3020ea42d47d915de7d4d",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "rus",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6f0343dcdc0695ab718c0f105ad98cc77e6618ae5e06f5f5a7af66fa414933c0.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.566768,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6.1-sol"

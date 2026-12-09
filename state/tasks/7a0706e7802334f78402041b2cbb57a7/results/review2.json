@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "747d9d06-5420-40f9-a785-8ff604db90cb",
+    "response_id": "chatcmpl-EtJuqnZXz6FQfVcyUZtI5f6PuKK0b",
+    "usage": {
+      "completion_tokens": 322,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 107,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4690
+    }
+  },
+  "received_at": "2026-12-09T22:29:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: “ঈশ্বরের দ্বারা অন্ধ আত্মা” অধ্যায়ের উদ্ধৃতির প্রথম বাক্য",
+        "severity": "minor",
+        "source_quote": "Humility does not rest, in final count, upon bafflement and discouragement and self-disgust at our shabby lives",
+        "suggested_fix": "“আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর” অংশটি করুন “আমাদের হতবুদ্ধিতা, নিরুৎসাহবোধ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর”।",
+        "translation_quote": "বিনয় আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

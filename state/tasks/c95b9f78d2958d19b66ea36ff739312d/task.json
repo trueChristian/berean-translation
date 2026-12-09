@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:21+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 9934
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6677,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5574,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6755
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Первый абзац, цитата Галатам 2:20",
-      "severity": "major",
-      "source_quote": "“I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me”",
-      "suggested_fix": "«Я распят с Христом, но живу; и уже не я живу, но живёт во мне Христос»",
-      "translation_quote": "«Я распят с Христом, и уже не я живу, но живёт во мне Христос»"
-    },
-    {
-      "location": "Абзац с цитатой А. У. Тозера, первое предложение цитаты",
-      "severity": "major",
-      "source_quote": "“The new cross lets Adam live without interfering in his life.”",
-      "suggested_fix": "«Новый крест позволяет Адаму жить и не вмешивается в его жизнь»",
-      "translation_quote": "«Новый крест позволяет Адаму жить, не вмешиваясь в его жизнь»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:15+00:00",
   "id": "c95b9f78d2958d19b66ea36ff739312d",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "rus",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/eae17bae0576ed47c7f5b2ba8f9723db22e6b263033b7e128f0424fa303cfa95.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.579549,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bee3e31202968000ca3d86a83c4fa56181ff3103388c9707eef355443b198b3b",
   "translation_model_actual": "gpt-6.1-sol"

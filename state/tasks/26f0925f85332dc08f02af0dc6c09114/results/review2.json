@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6d3b751d-5347-4270-bc32-382b4e00e435",
+    "response_id": "chatcmpl-EtJvYcVGdAVRDqVoQnfRBcrWUyQxZ",
+    "usage": {
+      "completion_tokens": 330,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 185,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5235,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4132,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5565
+    }
+  },
+  "received_at": "2026-12-09T22:29:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html، تیسرا پیراگراف، جملہ «ڈینیئل اور مجھے...»",
+        "severity": "major",
+        "source_quote": "Daniel and I have daily opportunities to die to our flesh.",
+        "suggested_fix": "اس جملے کو یوں درست کریں: «ڈینیئل اور مجھے ہر روز اپنے جسمانی نفس کی خواہشات کو مارنے کے مواقع ملتے ہیں۔»",
+        "translation_quote": "ڈینیئل اور مجھے ہر روز اپنے جسمانی نفس کے لیے مرنے کے مواقع ملتے ہیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:19+00:00",
   "events": [
@@ -28,60 +27,31 @@
         },
         "total_tokens": 4153
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 99,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 67,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2530,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1427,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2629
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "시 5연 3~4행",
-      "severity": "major",
-      "source_quote": "Can only be explained sublime! / Unless—forbear—such made distrust!",
-      "suggested_fix": "오직 숭고한 설명으로만 이해될 수 있네! / 그렇지 않다면—용서하라—불신을 낳았을 테니!",
-      "translation_quote": "오직 숭고하게 설명될 수밖에 없네! / 아니라면—용서하라—불신을 낳았으리!"
-    },
-    {
-      "location": "시 6연 1~4행",
-      "severity": "major",
-      "source_quote": "Unless it is that He’s not here / To strip our mock devotion bare; / To challenge our traditions dear, / Our pageants nor our icons spare.",
-      "suggested_fix": "그분이 여기 계시지 않기 때문이 아니라면, / 우리의 거짓된 헌신을 낱낱이 드러내시고, / 우리가 소중히 여기는 전통에 맞서시며, / 우리의 행렬과 성상도 가차 없이 다루실 테니.",
-      "translation_quote": "그분이 여기 계시지 않기에, / 우리의 조롱 섞인 헌신을 낱낱이 드러내지 않으시고; / 우리가 소중히 여기는 전통에 맞서거나, / 우리의 행렬이나 성상도 아끼지 않으실 테니."
-    },
-    {
-      "location": "시 7연 1~2행",
-      "severity": "major",
-      "source_quote": "Not here to ask, ‘Why call me Lord, / And yet My words explain away?’",
-      "suggested_fix": "‘어찌하여 나를 주님이라 부르면서도 / 내 말을 얼버무려 무시하느냐?’고 물으시려고 여기 계시지 않기에.",
-      "translation_quote": "“어찌하여 나를 주님이라 부르면서, / 그런데도 내 말을 얼버무려 무시하느냐?”고 묻지 않으시기에."
-    },
-    {
-      "location": "시 7연 4행",
-      "severity": "major",
-      "source_quote": "Would surely pierce His side today.",
-      "suggested_fix": "오늘도 틀림없이 그분의 옆구리를 찌르리라.",
-      "translation_quote": "오늘도 틀림없이 그분의 옆구리를 찌르리라."
-    },
-    {
-      "location": "시 8연 3행",
-      "severity": "major",
-      "source_quote": "The same whose will was sacrificed",
-      "suggested_fix": "자신의 뜻이 희생되신 바로 그분은",
-      "translation_quote": "자신의 뜻을 희생하신 바로 그분은"
-    },
-    {
-      "location": "시 9연 3행",
-      "severity": "minor",
-      "source_quote": "Obedience plain is better still",
-      "suggested_fix": "꾸밈없는 순종이 훨씬 더 낫네,",
-      "translation_quote": "소박한 순종이 훨씬 더 낫네,"
-    },
-    {
-      "location": "제목",
-      "severity": "minor",
-      "source_quote": "Like Fallen Leaves",
-      "suggested_fix": "떨어진 낙엽처럼",
-      "translation_quote": "낙엽처럼"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:15+00:00",
   "id": "b54501da57c6e17a63c0b33207317d41",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "kor",
@@ -170,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/8197d6c99f0c7e7867a8185b3637b0ec0ea7aabc9ec6540b462cdc42bc6c4407.json",
   "stage": "review2",
   "stage_budget": {
@@ -186,7 +158,7 @@
     "total_reserved_usd": 0.543068,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d34fd5148ea30913663a6f7e9726d942cbd54a0862a66f3a6851d18ee4d6a673",
   "translation_model_actual": "gpt-6.1-sol"

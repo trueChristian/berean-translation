@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:20+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 4812
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 105,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 73,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3281,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2178,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3386
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraphs 4–6 and 8",
-      "severity": "major",
-      "source_quote": "“the need for a real breaking among us”; “lack of brokenness that leads to prayer”; “on their faces in brokenness”; “began to break under the convicting power”",
-      "suggested_fix": "Use wording that consistently conveys spiritual brokenness or contrition, rather than replacing it with repentance or humility alone. For example: paragraph 4, “tulihisi kwamba tulihitaji kuvunjika moyo mbele za Mungu kwa dhati miongoni mwetu”; paragraph 5, “maombi na moyo uliovunjika” and “ukosefu wa moyo uliovunjika unaoongoza kwenye maombi”; paragraph 6, “wakiwa wameinama kifudifudi kwa moyo uliovunjika”; paragraph 8, “zilianza kuvunjika chini ya nguvu ya kusanyiko iliyozitia hatiani.”",
-      "translation_quote": "“tulihisi kwamba tulihitaji kutubu na kujinyenyekeza kwa dhati miongoni mwetu”; “maombi na toba ya unyenyekevu”; “kukosa unyenyekevu wa ndani kunakoongoza kwenye maombi”; “kwa toba na unyenyekevu”; “zilianza kuguswa na nguvu ya kusanyiko iliyowatia hatiani”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:13+00:00",
   "id": "281cffb67e84afefc33ab3a6a788cb49",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swa",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/e40e88fba45e9e49acd53e6f0b05610fa4bcbed69fcd2ca291a60e8f64c713a3.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.547257,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3d6a8ded98bbf0b438332f262e187421bea283903e9a86d37e263c39f353dec0",
   "translation_model_actual": "gpt-6.1-sol"

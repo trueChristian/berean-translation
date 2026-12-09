@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: המכתב מפליינפילד, הפסקה המתחילה ״מצאנו שהמגזינים״",
+      "severity": "major",
+      "source_quote": "we have never been taught this concept of godly brokenness",
+      "suggested_fix": "החליפו את ״התפיסה הזאת של שבירות רוחנית לפני אלוהים״ ב״התפיסה הזאת של שברון רוח לפני אלוהים״.",
+      "translation_quote": "מעולם לא לימדו אותנו את התפיסה הזאת של שבירות רוחנית לפני אלוהים"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: “ঈশ্বরের দ্বারা অন্ধ আত্মা” অধ্যায়ের উদ্ধৃতির প্রথম বাক্য",
+      "severity": "minor",
+      "source_quote": "Humility does not rest, in final count, upon bafflement and discouragement and self-disgust at our shabby lives",
+      "suggested_fix": "“আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর” অংশটি করুন “আমাদের হতবুদ্ধিতা, নিরুৎসাহবোধ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর”।",
+      "translation_quote": "বিনয় আমাদের হতবুদ্ধি, নিরুৎসাহ বা আমাদের জীর্ণ জীবন নিয়ে আত্মঘৃণার ওপর"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

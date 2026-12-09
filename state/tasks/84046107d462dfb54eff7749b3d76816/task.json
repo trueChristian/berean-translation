@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:20+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 22870
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 83,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14006,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12903,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14089
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Ενότητα «Η αγάπη που υπερισχύει», πρώτο παράθεμα",
-      "severity": "major",
-      "source_quote": "“My dear mother, I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”",
-      "suggested_fix": "Διόρθωση του νοήματος ώστε ο γιος να εύχεται στη μητέρα του τη χάρη, το έλεος και την παρηγοριά του Θεού, π.χ. «Αγαπητή μου μητέρα, εύχομαι να σου χαρίζει ο γεμάτος χάρη, αιώνιος και ελεήμων Πατέρας την αγάπη του Θεού και την παρηγοριά του Αγίου Πνεύματος».",
-      "translation_quote": "«Αγαπητή μου μητέρα, εύχομαι να έχεις τον γεμάτο χάρη, αιώνιο και ελεήμονα Πατέρα, την αγάπη του Θεού και την παρηγοριά του Αγίου Πνεύματος.»"
-    },
-    {
-      "location": "Ενότητα «Η αγάπη που υπερισχύει», πρώτο παράθεμα",
-      "severity": "major",
-      "source_quote": "“My very dear and affectionately beloved mother who bore me in your own body, and brought me into the world with great pain.”",
-      "suggested_fix": "Αποδώστε ότι η μητέρα τον κυοφόρησε στο σώμα της και τον γέννησε με μεγάλο πόνο, π.χ. «Πολυαγαπημένη μου μητέρα, που με κυοφόρησες στο σώμα σου και με έφερες στον κόσμο με μεγάλους πόνους».",
-      "translation_quote": "«Πολυαγαπημένη μου μητέρα, που με γέννησες από το ίδιο σου το σώμα και με έφερες στον κόσμο με μεγάλους πόνους.»"
-    },
-    {
-      "location": "Ενότητα «Η αγάπη που υπερισχύει», πρώτο παράθεμα",
-      "severity": "major",
-      "source_quote": "“Yes, your breasts have nourished me and you have nourished and instructed me in all truth.”",
-      "suggested_fix": "Διατηρήστε και τις δύο αναφορές στη μητρική φροντίδα και διδασκαλία: «Ναι, με έθρεψαν τα στήθη σου και με ανέθρεψες και με δίδαξες όλη την αλήθεια».",
-      "translation_quote": "«Ναι, με έθρεψαν τα στήθη σου και με ανέθρεψες και με δίδαξες όλη την αλήθεια.»"
-    },
-    {
-      "location": "Ενότητα «Μισούμε την αμαρτία και τον κόσμο», πρώτο παράθεμα",
-      "severity": "major",
-      "source_quote": "“The world is the place where suffering and persecution come. Don’t go out into it more than you have to.”",
-      "suggested_fix": "Αποδώστε ότι τα βάσανα και οι διωγμοί προέρχονται από τον κόσμο, όχι ότι «έρχονται» ως τόπος: «Ο κόσμος είναι ο τόπος απ’ όπου έρχονται τα βάσανα και οι διωγμοί. Μην βγαίνεις σε αυτόν περισσότερο απ’ όσο χρειάζεται».",
-      "translation_quote": "«Ο κόσμος είναι ο τόπος όπου έρχονται τα βάσανα και οι διωγμοί. Μην βγαίνεις σε αυτόν περισσότερο απ’ όσο χρειάζεται»."
-    },
-    {
-      "location": "Ενότητα «Η αληθινή πίστη», πρώτο παράθεμα",
-      "severity": "major",
-      "source_quote": "“Will our children die for it?”",
-      "suggested_fix": "Διατηρήστε το ερώτημα αν τα παιδιά θα πέθαιναν για την πίστη των γονιών: «Θα πέθαιναν τα παιδιά μας γι’ αυτήν;»",
-      "translation_quote": "«Θα πέθαιναν τα παιδιά μας γι’ αυτήν;»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:15+00:00",
   "id": "84046107d462dfb54eff7749b3d76816",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ell",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/cb766b933b4997a50f7601c042f522fa9a5568a47b367b700dfa70375a305cbd.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 0.636149,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6.1-sol"

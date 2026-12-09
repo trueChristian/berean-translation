@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4e6e6e7853934b1aa3469e37404883bf",
   "campaign": "auto-154f140e602986a1b4410209a2da37be433bd8bf4732ef0873c62cf7dfda2e6f",
   "created_at": "2026-12-09T21:27:19+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 8373
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 66,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 34,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5574,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4471,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5640
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Первый абзац",
-      "severity": "major",
-      "source_quote": "Unless you are willing to take up a life of prayer and keep it until the close, you had just as well not take up the Christian profession.",
-      "suggested_fix": "Если вы не готовы посвятить себя молитвенной жизни и оставаться верными ей до конца, вам лучше вовсе не исповедовать христианскую веру.",
-      "translation_quote": "Если вы не готовы посвятить жизнь молитве и оставаться верными ей до самого конца, вам лучше вовсе не исповедовать христианство."
-    },
-    {
-      "location": "Стихотворение, первая строфа",
-      "severity": "major",
-      "source_quote": "The arm that holds the shield and hand that takes the crown;",
-      "suggested_fix": "Рука, что держит щит, и рука, что принимает венец;",
-      "translation_quote": "Рука, что держит щит, и кисть, что принимает венец;"
-    },
-    {
-      "location": "Параграф «Взгляните на характер Иисуса»",
-      "severity": "major",
-      "source_quote": "As through the process of assimilation food is transformed into an active, living being",
-      "suggested_fix": "Как пища в процессе усвоения становится частью живого, деятельного существа,",
-      "translation_quote": "Подобно тому как в процессе усвоения пища превращается в живое, деятельное существо,"
-    },
-    {
-      "location": "Стихотворение, вторая строфа",
-      "severity": "major",
-      "source_quote": "Christian, bow before thy God in fervent prayer,",
-      "suggested_fix": "Христианин, преклонись перед Богом в усердной молитве,",
-      "translation_quote": "Христианин, смиренно пади пред Богом в усердной молитве,"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:29:16+00:00",
   "id": "eeac2122e45d6609901576923d2c38da",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "rus",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f3f8291ab93f840346f724979a6821fd3bf7dfcc9a115291f2fa89566e950a8c.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.571993,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6834ea2c38cfd67cd636f85527a49fc11987abe86837dd045ce903ccf27b107f",
   "translation_model_actual": "gpt-6.1-sol"

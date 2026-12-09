@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html: فقرة الاقتباس التي تبدأ «جئنا إليك من قرية تشاباتونغ»",
+      "severity": "minor",
+      "source_quote": "usually a cleared area with some log benches under a tree",
+      "suggested_fix": "استبدال العبارة داخل القوسين بـ«وهي عادة مساحة أُخليت، وفيها بعض المقاعد المصنوعة من جذوع الأشجار تحت شجرة».",
+      "translation_quote": "وهي عادة مساحة أُخليت فيها بعض المقاعد المصنوعة من جذوع الأشجار تحت شجرة"
+    },
+    {
+      "location": "html: الفقرة التي تبدأ «ماذا ينبغي أن نفعل في مواجهة محدودية قدراتنا الجسدية؟»",
+      "severity": "minor",
+      "source_quote": "as I try to communicate the need and our burden to you",
+      "suggested_fix": "تصحيح «وعبأه علينا» إلى «وعبئه علينا».",
+      "translation_quote": "وأنا أحاول أن أوصل إليكم الاحتياج وعبأه علينا"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}
