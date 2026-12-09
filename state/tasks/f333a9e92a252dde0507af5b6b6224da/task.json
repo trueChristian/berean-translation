@@ -5,11 +5,201 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d4236cecc6084a6d984cbd4990483c6b",
   "campaign": "auto-5645d308ac801e3e327eb50a8aed7d07db6332fdd25d9455a9ba12e333458eb3",
   "created_at": "2026-12-07T09:08:06+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 2721,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10180,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10177,
+          "cached_tokens": 0
+        },
+        "total_tokens": 12901
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, paragraph beginning «كنت في متجر بقالة»",
+      "severity": "major",
+      "source_quote": "we did not cause conviction in her heart",
+      "suggested_fix": "استبدل «لم نحدث اقترانًا في قلبها» بـ«لم نُثر في قلبها تبكيتًا على الخطية».",
+      "translation_quote": "لم نحدث اقترانًا في قلبها"
+    },
+    {
+      "location": "html, paragraph beginning «في هايتي»",
+      "severity": "major",
+      "source_quote": "Light exposes darkness: it brings conviction.",
+      "suggested_fix": "استبدل «يجلب الاقتداء» بـ«يُحدث تبكيتًا على الخطية».",
+      "translation_quote": "النور يكشف الظلمة: يجلب الاقتداء."
+    },
+    {
+      "location": "html, paragraph beginning «فلماذا نحن عرض ثقافي»",
+      "severity": "major",
+      "source_quote": "reproducing the cultural norms that the world holds dear ... the things this world has come to accept",
+      "suggested_fix": "استبدل «نستلِد المعايير الثقافية» بـ«نعيد إنتاج المعايير الثقافية»، و«الأشياء التي صارح بها هذا العالم» بـ«الأشياء التي بات هذا العالم يقبلها».",
+      "translation_quote": "نستلِد المعايير الثقافية ... الأشياء التي صارح بها هذا العالم"
+    },
+    {
+      "location": "html, paragraph beginning «هنا لديك رجل»",
+      "severity": "major",
+      "source_quote": "if he does not find this treasure, then sell all that he has, and purchase the treasure, he will perish—forever",
+      "suggested_fix": "استبدل الجملة الشرطية بـ«إن لم يجد هذا الكنز ثم يبع كل ما له ويشترِ الكنز، فسيهلك—إلى الأبد».",
+      "translation_quote": "إن لم يجد هذا الكنز، ثم باع كل ما له، واشتراه، فسيهلك—إلى الأبد"
+    },
+    {
+      "location": "html, Jeremiah 17:9 quotation",
+      "severity": "major",
+      "source_quote": "The heart is deceitful above all things, and desperately wicked",
+      "suggested_fix": "استبدل «القلب خدعان أكثر من كل شيء وباطل» بـ«القلب أخدع من كل شيء، وشرّه مستفحل».",
+      "translation_quote": "القلب خدعان أكثر من كل شيء وباطل"
+    },
+    {
+      "location": "html, John 3:4 quotation",
+      "severity": "major",
+      "source_quote": "can he enter the second time into his mother’s womb, and be born?",
+      "suggested_fix": "استبدل السؤال الثاني بـ«أيستطيع أن يدخل بطن أمه مرة ثانية ويولد؟».",
+      "translation_quote": "أما يقدر أن يرجع إلى بطن أمّه ويحيا المرة الثانية؟"
+    },
+    {
+      "location": "html, Galatians 5:24 quotation",
+      "severity": "major",
+      "source_quote": "have crucified the flesh with the affections and lusts",
+      "suggested_fix": "استبدل «مع شهواته وآراءه» بـ«مع أهوائه وشهواته».",
+      "translation_quote": "صلبوا الجسد مع شهواته وآراءه"
+    },
+    {
+      "location": "html, first Scripture list, Hebrews 4:2",
+      "severity": "major",
+      "source_quote": "the word preached did not profit them, not being mixed with faith in them that heard it",
+      "suggested_fix": "استبدل نص الاقتباس بـ«…لم تنفعهم الكلمة المبشَّر بها، لأنها لم تمتزج بالإيمان عند الذين سمعوها –عبرانيين 4:2.» مع إبقاء وسم em.",
+      "translation_quote": "أما الكلمة المسموعة فلم تنفعهم لئلا تكون مختلطة بالإيمان عند سامعيها"
+    },
+    {
+      "location": "html, first Scripture list, Hebrews 11:6",
+      "severity": "major",
+      "source_quote": "But without faith it is impossible to please him…",
+      "suggested_fix": "استبدل نص الاقتباس بـ«ولكن بدون إيمان يستحيل إرضاؤه… –عبرانيين 11:6.» مع إبقاء وسم em؛ احذف العبارة المضافة غير الموجودة في المصدر.",
+      "translation_quote": "ولكن بدون الإيمان لا يقدر أن يرضى، لأنه لا يقترب إلى الله من يُحبّ أن يكون موجودًا إلا بالإيمان…"
+    },
+    {
+      "location": "html, first Scripture list, John 10:9",
+      "severity": "major",
+      "source_quote": "I am the door: by me if any man enter in, he shall be saved",
+      "suggested_fix": "استبدل «إن دخل أحد بي خلاّصًا يَخْلُص» بـ«إن دخل بي أحد يخلص».",
+      "translation_quote": "إن دخل أحد بي خلاّصًا يَخْلُص"
+    },
+    {
+      "location": "html, first Scripture list, Revelation 3:20",
+      "severity": "major",
+      "source_quote": "will sup with him, and he with me",
+      "suggested_fix": "استبدل «وأسْتَهي معه وهو معي» بـ«وأتعشّى معه وهو معي».",
+      "translation_quote": "وأسْتَهي معه وهو معي"
+    },
+    {
+      "location": "html, first Scripture list, John 9:35-38",
+      "severity": "major",
+      "source_quote": "And Jesus said unto him",
+      "suggested_fix": "استبدل «فقال له» بـ«فقال له يسوع» لاستعادة نسبة الكلام الصريحة.",
+      "translation_quote": "فقال له: إنك قد رأيته"
+    },
+    {
+      "location": "html, paragraph beginning «هنا نرى»",
+      "severity": "major",
+      "source_quote": "The great I AM, THAT I AM ... the fear of man",
+      "suggested_fix": "استبدل «أنا هو الكائن، ذاك أنا هو» بـ«أَهْيَهِ الَّذِي أَهْيَهْ العظيم»، و«الخوف من الرجل» بـ«الخوف من الناس».",
+      "translation_quote": "أنا هو الكائن، ذاك أنا هو ... الخوف من الرجل"
+    },
+    {
+      "location": "html, paragraph beginning «إذا كنا مولودين»",
+      "severity": "major",
+      "source_quote": "We will stop trying to reform the goats among us.",
+      "suggested_fix": "استبدل «المعزّين بيننا» بـ«الجداء الذين بيننا» للحفاظ على مقابلة الجداء بالغنم.",
+      "translation_quote": "سنتوقف عن محاولة إصلاح المعزّين بيننا"
+    },
+    {
+      "location": "html, Ezekiel 36:26-27 quotation",
+      "severity": "major",
+      "source_quote": "cause you to walk in my statutes",
+      "suggested_fix": "استبدل «فأَسلك بحسب فرائضي» بـ«وأجعلكم تسلكون بحسب فرائضي».",
+      "translation_quote": "وأضع روحي في داخلكم فأَسلك بحسب فرائضي"
+    },
+    {
+      "location": "html, paragraph beginning «لنَنهِ هذه الحياة»",
+      "severity": "major",
+      "source_quote": "our Bibles",
+      "suggested_fix": "استبدل «من إنجيلنا» بـ«من كتبنا المقدسة»؛ فالمقصود الكتاب المقدس كله لا الإنجيل وحده.",
+      "translation_quote": "نستمد التشجيع والبصيرة من إنجيلنا"
+    },
+    {
+      "location": "html, second Scripture list, Matthew 21:21",
+      "severity": "major",
+      "source_quote": "Be thou removed, and be thou cast into the sea; it shall be done",
+      "suggested_fix": "استبدل «اخلُف وانطلق في البحر فيُصنع لكم» بـ«انتقل وانطرح في البحر، فيكون ذلك».",
+      "translation_quote": "اخلُف وانطلق في البحر فيُصنع لكم"
+    },
+    {
+      "location": "html, paragraph beginning «أحبائي»",
+      "severity": "major",
+      "source_quote": "It is a sobering thought.",
+      "suggested_fix": "استبدل «إنها فكرة تُبكّرك» بـ«إنها فكرة تدعو إلى التأمل الجاد».",
+      "translation_quote": "إنها فكرة تُبكّرك"
+    },
+    {
+      "location": "html, paragraph beginning «لا ندع الحية»",
+      "severity": "major",
+      "source_quote": "God wants to give us the Kingdom",
+      "suggested_fix": "استبدل «يريدنا الله أن يمنحنا الملكوت» بـ«يريد الله أن يمنحنا الملكوت».",
+      "translation_quote": "يريدنا الله أن يمنحنا الملكوت"
+    },
+    {
+      "location": "html, paragraph beginning «يمكننا أن نملأ رؤوسنا»",
+      "severity": "major",
+      "source_quote": "if we are not quickened by the Spirit of God",
+      "suggested_fix": "استبدل «إن لم يُقوَّنا روح الله» بـ«إن لم يُحيِنا روح الله»؛ المقصود الإحياء الروحي لا مجرد التقوية.",
+      "translation_quote": "إن لم يُقوَّنا روح الله"
+    },
+    {
+      "location": "html, figure/img/@alt",
+      "severity": "minor",
+      "source_quote": "A pale crocus blooming through melting snow",
+      "suggested_fix": "استبدل قيمة alt بـ«زهرة زعفران شاحبة تتفتح عبر الثلج الذائب» مع إبقاء سائر سمات الصورة.",
+      "translation_quote": "شقائق ناعمة شاحبة تتفتح عبر ثلج ذائب"
+    },
+    {
+      "location": "html, Galatians 5:22-23 quotation",
+      "severity": "minor",
+      "source_quote": "meekness",
+      "suggested_fix": "استبدل «وديعة النفس» بـ«وداعة».",
+      "translation_quote": "وديعة النفس"
+    },
+    {
+      "location": "html, third paragraph and second Scripture list, 1 Corinthians 10:13",
+      "severity": "minor",
+      "source_quote": "souls are added to the kingdom ... will not suffer you to be tempted",
+      "suggested_fix": "استبدل «إلى ملكوت» بـ«إلى الملكوت»، و«الله لا يدعكم يُجرّبون» بـ«الله لا يدعكم تُجرَّبون».",
+      "translation_quote": "تُضاف النفوس إلى ملكوت ... الله لا يدعكم يُجرّبون"
+    },
+    {
+      "location": "html, paragraphs beginning «كلما ظل هذا العالم» and «يمكننا أن نملأ رؤوسنا»",
+      "severity": "minor",
+      "source_quote": "that lighthouse ... until the last generation has been fully submerged",
+      "suggested_fix": "وحّد التأنيث في صورة المنارة: «تلك المنارة ... تضربها، لكنها لا تتحرك. نورها ... أساسها ... غايتها». واستبدل «حتى تُغمر الجيل الأخير» بـ«حتى يُغمر الجيل الأخير».",
+      "translation_quote": "ذلك المنارة ... تضربه، لكنه ... نوره ... أساسه ... غايته ... حتى تُغمر الجيل الأخير"
+    }
+  ],
   "id": "f333a9e92a252dde0507af5b6b6224da",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "ara",
@@ -98,11 +288,13 @@
     }
   },
   "protected": false,
+  "quality_score": 65,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/fd006f3144de976329b408867c5ed33ed80fe393c62d7c79f01f54f10a8134c7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +307,7 @@
     "total_reserved_usd": 0.786087,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "d14a8e9ac7f4c07525900d0c21ec1a6c29c2da40405328d077639b18af091bf1",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
