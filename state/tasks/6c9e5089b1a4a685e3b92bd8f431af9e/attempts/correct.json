@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T10:04:31+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"ca098c32-fa2a-4cde-b2de-4c1f8332a529\\\">\\n  <p>因为，正如经上所说，你们若不再次变得像小孩子，并且重生，就不能领受那真实存在的父，也永远不能进入天国。</p>\\n\\n  <p>那么，外人怎样才能获准进入呢？依我看来，是这样：他先被登记入册，成为公民，并得到一位与他建立父子关系的父亲。当这一切发生时：</p>\\n\\n  <ul>\\n    <li>他将专心于父的事</li>\\n    <li>他将被认为配得成为父的继承人</li>\\n    <li>他将与父自己亲爱的儿子一同分享父的国</li>\\n  </ul>\\n\\n  <p>因为这就是长子教会，由许多良善的孩子组成；他们是“那些登记在天上的长子，与千千万万的天使一同欢庆盛典。”我们也都是长子，是由上帝养育的，是长子真正的朋友。</p>\\n\\n  <p>我们是在认识上帝这件事上先于所有其他人的人；我们是最先从罪中被拽离的人，也是最先与魔鬼分离的人。~奥利金</p>\\n</article>\\n\",\"section\":\"早期教会之声\",\"subtitle\":null,\"title\":\"来吧，来吧，我的年轻人！\"}",
+    "content_bytes": 1143,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7993f3154f2192552db41133de6f6196f96e691da316f684d2dedacc434d3e0",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 408,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 41,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 895,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 2338
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}
