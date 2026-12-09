@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "“There is none righteous” quotation, paragraph beginning “上帝希望我们成为纯洁圣洁的子民”",
+      "severity": "major",
+      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+      "suggested_fix": "将经文出处改为“（罗马书3:10）”。",
+      "translation_quote": "“没有义人，连一个也没有！”（罗马书33:10）"
+    },
+    {
+      "location": "“Thou shalt not kill” quotation, paragraph beginning “那么这条诫命呢”",
+      "severity": "major",
+      "source_quote": "“Thou shalt not kill.” (Exodus 21:13)",
+      "suggested_fix": "将经文出处改为“（出埃及记20:13）”。",
+      "translation_quote": "“不可杀人。”（出埃及记21:13）"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

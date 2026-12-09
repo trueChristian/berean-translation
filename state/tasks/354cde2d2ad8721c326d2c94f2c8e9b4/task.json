@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 9141
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 936,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 636,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6351,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5248,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7287
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[16]: source /article[1]/p[3]/em[1] ('start', 'em', ()); translation /article[1]/p[3]/sup[1] ('start', 'sup', ())",
-      "translation_quote": ""
+      "location": "Paragraph 3, quotation about Addison’s birth",
+      "severity": "major",
+      "source_quote": "“he was laid out for dead as soon as he was born.”",
+      "suggested_fix": "«اعتُبر ميتًا فور ولادته»",
+      "translation_quote": "«وُضع بين الموتى فور ولادته»"
+    },
+    {
+      "location": "Paragraph on Addison’s marriage, quoted passage",
+      "severity": "major",
+      "source_quote": "“it neither found them nor made them equal.”",
+      "suggested_fix": "«لم يجدهما متساويين ولم يجعلهما كذلك»",
+      "translation_quote": "«فلم يجدهما متوافقين ولم يجعلهما كذلك»"
+    },
+    {
+      "location": "Final paragraph, concluding quotation",
+      "severity": "major",
+      "source_quote": "“employed to recommend to the reader his real interest, the care of pleasing the Author of his being.”",
+      "suggested_fix": "«سُخّر كل سحر الخيال وكل قوة الحجة ليبيّن للقارئ مصلحته الحقيقية، وهي الحرص على إرضاء خالق وجوده»",
+      "translation_quote": "«سخّر كل سحر الخيال وكل قوة الحجة ليحث القارئ على الاهتمام الحقيقي به، وهو أن يحرص على إرضاء خالق وجوده»"
     }
   ],
+  "finished_at": "2026-12-09T22:27:47+00:00",
   "id": "354cde2d2ad8721c326d2c94f2c8e9b4",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ara",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.088404,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

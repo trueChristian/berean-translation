@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 독자 편지, 사역명\",\"severity\":\"minor\",\"source_quote\":\"the Charity Gospel Tape Ministry\",\"suggested_fix\":\"이 고유 사역명을 음역해 “채리티 복음 테이프 사역”으로 옮기는 것을 고려해 주세요.\",\"translation_quote\":\"자선 복음 테이프 사역\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "41448ec42c18b8efd7a45fdf49c245ec7d75f7ffb14128c676b35cd7f17917be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4099
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

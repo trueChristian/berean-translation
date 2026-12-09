@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 7338
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 915,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 807,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5132,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4029,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6047
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article, paragraph beginning “He that doeth good…”",
+      "location": "פסקה 4",
       "severity": "major",
-      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
-      "suggested_fix": "Replace ״העושה את האמת בא אל האור״ with ״העושה טוב בא אל האור״, preserving the source’s meaning “does good.”",
-      "translation_quote": "״העושה את האמת בא אל האור, למען ייגלו מעשיו, כי נעשו באלוהים.״"
+      "source_quote": "The same principle is true as to deeds of grace.",
+      "suggested_fix": "אותו עיקרון נכון גם ביחס למעשים הנובעים מחסד האל.",
+      "translation_quote": "אותו עיקרון נכון גם ביחס למעשי חסד."
     }
   ],
+  "finished_at": "2026-12-09T22:28:06+00:00",
   "id": "5a41fa7c1ae4c90fef31c27d2c221568",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "heb",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087938,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

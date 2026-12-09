@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 6823
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph quoting Hosea 4:1 and the following paragraph",
-      "severity": "major",
-      "source_quote": "“because there is no truth, nor mercy, nor knowledge of God in the land” / “There is no truth, and there is no mercy in the land.”",
-      "suggested_fix": "Translate “truth” as “waarheid” and “mercy” as “barmhartigheid” in both places; for example: “omdat er geen waarheid, geen barmhartigheid en geen kennis van God in het land is” and “Er is geen waarheid en er is geen barmhartigheid in het land.”",
-      "translation_quote": "“omdat er geen trouw, geen liefde en geen kennis van God in het land is” / “Er is geen trouw en er is geen liefde in het land.”"
     },
     {
-      "location": "Paragraph quoting 2 Peter 3:18",
-      "severity": "major",
-      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ”",
-      "suggested_fix": "Change “onze Heer en Redder Jezus Christus” to “onze Heer Jezus Christus.”",
-      "translation_quote": "“te groeien in de genade en kennis van onze Heer en Redder Jezus Christus”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 866,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 700,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4818,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3715,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5684
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Article, paragraph 1",
+      "severity": "minor",
+      "source_quote": "When He speaks to us of anguish",
+      "suggested_fix": "Wanneer Hij tot ons spreekt over diepe smart",
+      "translation_quote": "Wanneer Hij tot ons spreekt over angst"
+    },
+    {
+      "location": "Article, paragraph 11",
+      "severity": "major",
+      "source_quote": "Now, before you can not have God in your thoughts, you must have God in your thoughts.",
+      "suggested_fix": "Om God buiten je gedachten te houden, moet je Hem eerst in je gedachten hebben.",
+      "translation_quote": "Voordat je God niet in je gedachten kunt houden, moet je Hem eerst in je gedachten hebben."
+    }
+  ],
+  "finished_at": "2026-12-09T22:28:05+00:00",
   "id": "56aef7278ecd2fa3f928f1dd6daa5df5",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "nld",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.087848,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

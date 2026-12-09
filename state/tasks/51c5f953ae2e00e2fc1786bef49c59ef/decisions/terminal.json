@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, the three quotations in the list citing Hebrews 13:7, 13:17, and 13:24",
+      "severity": "major",
+      "source_quote": "“Remember them which have the rule over you”; “Obey them that have the rule over you”; “Salute all them that have the rule over you”",
+      "suggested_fix": "Translate each occurrence so it preserves the source’s explicit idea of ruling or exercising authority, for example: “Dink aan dié wat oor julle heers,” “Gehoorsaam dié wat oor julle heers,” and “Groet dié wat oor julle heers.”",
+      "translation_quote": "“Dink aan julle voorgangers”; “Gehoorsaam julle voorgangers”; “Groet al julle voorgangers”"
+    },
+    {
+      "location": "HTML, Scripture references throughout; specifically 1 Thess 5:12-13, 1 Tim 3:4-5, 1 Peter 5:2-3, Titus 1:5, Acts 1:20, Acts 20:28, Hebrews 13:7, 13:17, 13:24, Phil 4:3, Gal 1:8, 1 John 4:1, and 2 Peter 1:16",
+      "severity": "minor",
+      "source_quote": "Examples include “(1 Peter 5:2-3)” and “(Acts 20:28).”",
+      "suggested_fix": "Use conventional Afrikaans Bible-book names in these references while retaining the exact chapter and verse numbers and ranges; for example, “(1 Petrus 5:2-3)” and “(Handelinge 20:28).”",
+      "translation_quote": "Examples include “(1 Peter 5:2-3)” and “(Acts 20:28).”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

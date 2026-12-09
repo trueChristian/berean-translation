@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "774bcafe-10a1-4de7-bb05-73f68bd2e038",
+    "response_id": "chatcmpl-EtKEkoqhiDWfDQDEm5hesNS3AlDHM",
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 785,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14524
+    }
+  },
+  "received_at": "2026-12-09T22:27:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph quoting Luke 3:21–23, near the end of the article",
+        "severity": "major",
+        "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+        "suggested_fix": "“Yesu mwenyewe alipokuwa na umri wa kama miaka thelathini . . . ”",
+        "translation_quote": "“Yesu mwenyewe alipoanza huduma yake alikuwa na umri wa kama miaka thelathini . . . ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

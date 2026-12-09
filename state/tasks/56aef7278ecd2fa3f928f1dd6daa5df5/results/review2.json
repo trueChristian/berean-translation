@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "61ad8fbf-8208-4ad5-ae00-a6f56e6d1859",
+    "response_id": "chatcmpl-EtKF1Yq999mF0hqWddyN4vM1PzAbf",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5684
+    }
+  },
+  "received_at": "2026-12-09T22:28:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 1",
+        "severity": "minor",
+        "source_quote": "When He speaks to us of anguish",
+        "suggested_fix": "Wanneer Hij tot ons spreekt over diepe smart",
+        "translation_quote": "Wanneer Hij tot ons spreekt over angst"
+      },
+      {
+        "location": "Article, paragraph 11",
+        "severity": "major",
+        "source_quote": "Now, before you can not have God in your thoughts, you must have God in your thoughts.",
+        "suggested_fix": "Om God buiten je gedachten te houden, moet je Hem eerst in je gedachten hebben.",
+        "translation_quote": "Voordat je God niet in je gedachten kunt houden, moet je Hem eerst in je gedachten hebben."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

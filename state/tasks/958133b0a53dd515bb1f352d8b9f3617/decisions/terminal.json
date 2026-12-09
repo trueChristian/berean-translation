@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sezione «2. Mosè contro Core», citazione (Num 16:1-11)",
+      "severity": "major",
+      "source_quote": "“...ye take too much upon you, ye sons of Levi.”",
+      "suggested_fix": "Sostituisci «Basta, figli di Levi!» con «Vi prendete troppo, figli di Levi!»; inoltre, nel primo rimprovero, rendi «ye take too much upon you» con «vi prendete troppe libertà» invece di «Basta!».",
+      "translation_quote": "«Basta! Tutta la comunità è santa...». ... «L’uomo che il Signore sceglierà sarà santo. Basta, figli di Levi!»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

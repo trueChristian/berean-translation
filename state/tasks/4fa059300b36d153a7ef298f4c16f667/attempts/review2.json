@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 12, משפט 1\",\"severity\":\"minor\",\"source_quote\":\"David was a man of valor who was mighty in the Spirit of God.\",\"suggested_fix\":\"דוד היה איש חיל, גיבור בכוחה של רוח אלוהים.\",\"translation_quote\":\"דוד היה איש חיל, גיבור בכוחו של רוח אלוהים.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "c52a4b81d24d0ed535126b169e0352b3e460e05031154e30d5d61f58b278a257",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 515,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 409,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4145,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3042,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4660
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

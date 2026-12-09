@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "86434a68-b354-4c5a-9471-99395d69876a",
+    "response_id": "chatcmpl-EtKFJXON8stbw156uXBTT3TTXEE8f",
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3443,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2340,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4018
+    }
+  },
+  "received_at": "2026-12-09T22:28:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, ultimo paragrafo",
+        "severity": "major",
+        "source_quote": "“Let the heavy laden who found peace through the concert not keep silent!”",
+        "suggested_fix": "«Non tacciano coloro che, oppressi da pesanti fardelli, hanno trovato pace attraverso il concerto!»",
+        "translation_quote": "«Non tacciano i carichi di pesi che hanno trovato la pace attraverso il concerto!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

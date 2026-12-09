@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 40536
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Ο Κλήμης της Ρώμης — δεύτερο στοιχείο λίστας",
-      "severity": "major",
-      "source_quote": "“they appointed those ministers already mentioned”",
-      "suggested_fix": "«διόρισαν τους προαναφερθέντες λειτουργούς»",
-      "translation_quote": "«διόρισαν τους προαναφερθέντες διακόνους και πρεσβυτέρους»"
     },
     {
-      "location": "Παράγραφος μετά τα αποσπάσματα του Κλήμη — πρόταση για τη χειροτονημένη διακονία",
-      "severity": "major",
-      "source_quote": "“since our assembly had ordained ministry”",
-      "suggested_fix": "«αφού η σύναξή μας είχε χειροτονημένη διακονία»",
-      "translation_quote": "«αφού η σύναξή μας είχε χειροτονημένους διακόνους»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 244,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 25292,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 24189,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25536
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "«Η κατ’ οίκον Εκκλησία της Κίνας», δεύτερη παράγραφος",
+      "severity": "major",
+      "source_quote": "“Reading his book, Spiritual Authority, you will quickly see that he would have seen this kind of talk against delegated spiritual authority as nothing less than the work of the devil.”",
+      "suggested_fix": "«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την αμφισβήτηση της ανατεθειμένης πνευματικής εξουσίας έργο του διαβόλου και τίποτε λιγότερο.»",
+      "translation_quote": "«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την επίθεση στην εξουσία που έχει ανατεθεί από τον Θεό ως έργο του διαβόλου και τίποτε λιγότερο.»"
+    }
+  ],
+  "finished_at": "2026-12-09T22:27:35+00:00",
   "id": "2173a27002642193c827f65ca4ace4cb",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ell",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.135982,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "79ec4d101c7a338fce696b95a00376f1dc51b2a4dbf08f926df354684adda4a1",
   "translation_model_actual": "gpt-6-luna"

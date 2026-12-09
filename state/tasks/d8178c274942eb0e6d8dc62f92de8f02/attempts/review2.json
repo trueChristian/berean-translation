@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning «شكرًا لكم على هذا المنشور»\",\"severity\":\"major\",\"source_quote\":\"the Charity Gospel Tape Ministry\",\"suggested_fix\":\"سنواصل الصلاة من أجلكم ومن أجل خدمة أشرطة الإنجيل الخيرية.\",\"translation_quote\":\"خدمة أشرطة إنجيل المحبة\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 416,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3ab24bd5c3b76dea4e745882d18567f2fa9880e957d4f52b40db8b814c86361",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4006
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

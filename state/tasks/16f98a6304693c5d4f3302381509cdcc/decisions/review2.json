@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang dimulai “Sang Rasul memberikan obatnya”",
+      "severity": "minor",
+      "source_quote": "“He is the Author and Finisher of our faith.”",
+      "suggested_fix": "“Dialah Perintis dan Penyempurna iman kita.”",
+      "translation_quote": "“Dialah Pemula dan Penyempurna iman kita.”"
+    },
+    {
+      "location": "Paragraf terakhir",
+      "severity": "minor",
+      "source_quote": "“Your God by Whom you have been created and re-created”",
+      "suggested_fix": "“Allahmu, yang telah menciptakanmu dan menciptakanmu kembali”",
+      "translation_quote": "“Allahmu, yang telah menciptakan dan menciptakanmu kembali”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

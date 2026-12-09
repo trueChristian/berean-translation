@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ff105c5-cad1-44b5-894a-a34f494207b8",
+    "response_id": "chatcmpl-EtKEkQhC8XV9iDmSPLDp4H9h0AXoZ",
+    "usage": {
+      "completion_tokens": 1010,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15005,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13902,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16015
+    }
+  },
+  "received_at": "2026-12-09T22:27:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph about divorce",
+        "severity": "major",
+        "source_quote": "“it isolates victims, champions assailants”",
+        "suggested_fix": "Vervang “verheerlik aanvallers” met “steun aanvallers” of “tree vir aanvallers in” om die betekenis van “champions” te behou.",
+        "translation_quote": "“dit isoleer slagoffers, verheerlik aanvallers”"
+      },
+      {
+        "location": "“Die begin,” list of marriage fundamentals, and section “’n Saamklewing”",
+        "severity": "major",
+        "source_quote": "“A cleaving together”",
+        "suggested_fix": "Gebruik “’n hegte verbintenis” of “’n aaneenklewing” in die lys en as opskrif; “saamklewing” dui gewoonlik op saamwoon en mis die betekenis van heg verbind wees.",
+        "translation_quote": "“’n Saamklewing”"
+      },
+      {
+        "location": "Paragraph beginning “Hy sien selfs die foute”",
+        "severity": "minor",
+        "source_quote": "“to atone, redeem, forgive, reconcile and empower these destroyed lives”",
+        "suggested_fix": "Vermy die herhaling van “versoen”; byvoorbeeld: “om vir hierdie verwoeste lewens versoening te doen, hulle te verlos en te vergewe, hulle te herstel en hulle krag te gee.”",
+        "translation_quote": "“om hierdie verwoeste lewens te versoen, te verlos, te vergewe, te versoen en krag te gee”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

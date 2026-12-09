@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "The second Scripture quotation after Romans 13:1",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church ...” (Ro 13:23)",
+      "suggested_fix": "Behoud de in de bron afgedrukte verwijzing en vertaal die als “(Rom 13:23)”.",
+      "translation_quote": "“En nadat zij in elke gemeente oudsten hadden aangesteld ...” (Hand 14:23)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

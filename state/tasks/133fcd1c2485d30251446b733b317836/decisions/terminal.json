@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “जब वेदी से लिया हुआ जलता कोयला…”",
+      "severity": "minor",
+      "source_quote": "“God used him in a might way.”",
+      "suggested_fix": "“परमेश्वर ने उसका सामर्थ्यशाली ढंग से उपयोग किया।”",
+      "translation_quote": "“परमेश्वर ने उसका महान रूप से उपयोग किया।”"
+    },
+    {
+      "location": "HTML, same paragraph, sentence beginning “वह आध्यात्मिक मार्गदर्शक…”",
+      "severity": "minor",
+      "source_quote": "“He wants to use you mightily as a spiritual adviser”",
+      "suggested_fix": "“वह आध्यात्मिक मार्गदर्शक के रूप में सामर्थ्यशाली ढंग से आपका उपयोग करना चाहता है”",
+      "translation_quote": "“वह आध्यात्मिक मार्गदर्शक के रूप में आपका महान रूप से उपयोग करना चाहता है”"
+    },
+    {
+      "location": "HTML, paragraph beginning “मैं फिर कहता हूँ…”",
+      "severity": "minor",
+      "source_quote": "“Every evangelist who was used mightily in revival work”",
+      "suggested_fix": "“जागृति के कार्य में जिन प्रचारकों का सामर्थ्यशाली ढंग से उपयोग हुआ”",
+      "translation_quote": "“जागृति के कार्य में जिन प्रचारकों का महान रूप से उपयोग हुआ”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

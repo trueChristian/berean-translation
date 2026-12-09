@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Artikel, bagian “Perubahan Gaya Hidup untuk Mencegah Kanker”, paragraf tembakau",
+      "severity": "major",
+      "source_quote": "It also increases the risk of head cancer, neck cancers, esophageal cancer, stomach cancer, and cancers of the liver and bladder.",
+      "suggested_fix": "Tembakau juga meningkatkan risiko kanker kepala, kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih.",
+      "translation_quote": "Tembakau juga meningkatkan risiko kanker kepala dan kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih."
+    },
+    {
+      "location": "Artikel, bagian “Kemoterapi”, paragraf efek samping",
+      "severity": "major",
+      "source_quote": "Nausea, vomiting, and blood count alterations (low white cell counts) are other common side effects.",
+      "suggested_fix": "Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya.",
+      "translation_quote": "Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya."
+    },
+    {
+      "location": "Artikel, bagian “Memilih dengan Bijaksana”, paragraf doa dan pengasuh medis",
+      "severity": "major",
+      "source_quote": "Prayers can be for healing. It can also be for caring, Christian, medical caregivers, and for wisdom in choosing the best treatments.",
+      "suggested_fix": "Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa bagi para tenaga medis yang penuh kepedulian dan beragama Kristen, serta memohon hikmat dalam memilih pengobatan terbaik.",
+      "translation_quote": "Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa agar para tenaga medis yang merawat pasien bersikap penuh kepedulian dan beriman Kristen, serta memohon hikmat dalam memilih pengobatan terbaik."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ca5ac07c-99d0-41e1-b690-7bef411d0b42",
+    "response_id": "chatcmpl-EtKEs0KTFxvkK721jdvV9Ry5dPKBY",
+    "usage": {
+      "completion_tokens": 309,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12061
+    }
+  },
+  "received_at": "2026-12-09T22:27:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অস্ত্রোপচার, অনুচ্ছেদ ৩",
+        "severity": "major",
+        "source_quote": "“the surgery simply brought things to a head”",
+        "suggested_fix": "“অস্ত্রোপচার কেবল তখন পরিস্থিতিকে চূড়ান্ত পর্যায়ে নিয়ে এসেছিল”",
+        "translation_quote": "“অস্ত্রোপচার কেবল পরিস্থিতিকে চূড়ান্ত পর্যায়ে নিয়ে এসেছিল”"
+      },
+      {
+        "location": "ইমিউনোথেরাপি, রোগীর উদাহরণ",
+        "severity": "major",
+        "source_quote": "“I had a patient who took immunotherapy for melanoma that had spread to his lymph glands.”",
+        "suggested_fix": "“আমার এক রোগী ইমিউনোথেরাপি নিয়েছিলেন; তাঁর মেলানোমা লসিকাগ্রন্থিতে ছড়িয়ে পড়েছিল।”",
+        "translation_quote": "“আমার এক রোগী ছিলেন, যাঁর লিম্ফগ্রন্থিতে ছড়িয়ে পড়া মেলানোমার জন্য ইমিউনোথেরাপি নেওয়া হয়েছিল।”"
+      },
+      {
+        "location": "ছোটখাটো কাজে সাহায্য করুন, পৌলের উদ্ধৃতি",
+        "severity": "minor",
+        "source_quote": "“1 Corinthians 12:26”",
+        "suggested_fix": "“১ করিন্থীয় 12:26”",
+        "translation_quote": "“1 করিন্থীয় 12:26”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

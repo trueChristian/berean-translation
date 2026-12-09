@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 19872
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 88,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13305,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12202,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13393
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Miz. Frazzle section, paragraph beginning «أولًا، عليها أن تدرك»",
+      "location": "HTML, فقرة «السيدة فوضى» بعد وصف السيدة توتر",
       "severity": "major",
-      "source_quote": "“the children that God has loaned to her for just a little while”",
-      "suggested_fix": "فهي لم تكن أمينة في تعليم أطفالها، الذين ائتمنها الله عليهم لفترة قصيرة فحسب، الطاعة الفورية.",
-      "translation_quote": "«أطفالها أعانها الله بهم لفترة قصيرة فحسب»"
-    },
-    {
-      "location": "Opening narrative, paragraph beginning «نظرت عبر غرفة الحضانة»",
-      "severity": "major",
-      "source_quote": "“That wasn’t the first time his ears were boxed!”",
-      "suggested_fix": "«لم تكن تلك أول مرة يُصفَع فيها على أذنيه!»",
-      "translation_quote": "«لم تكن تلك أول مرة يُلْوى فيها أذنه!»"
+      "source_quote": "She administered a quick crack on the leg",
+      "suggested_fix": "فضربته سريعًا على ساقه",
+      "translation_quote": "فضربته سريعًا على ساقه"
     }
   ],
+  "finished_at": "2026-12-09T22:27:27+00:00",
   "id": "0697b5c8ec35c3d96efbfc3779931ca6",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.129531,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

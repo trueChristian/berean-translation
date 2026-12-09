@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 1",
+      "severity": "minor",
+      "source_quote": "When He speaks to us of anguish",
+      "suggested_fix": "Wanneer Hij tot ons spreekt over diepe smart",
+      "translation_quote": "Wanneer Hij tot ons spreekt over angst"
+    },
+    {
+      "location": "Article, paragraph 11",
+      "severity": "major",
+      "source_quote": "Now, before you can not have God in your thoughts, you must have God in your thoughts.",
+      "suggested_fix": "Om God buiten je gedachten te houden, moet je Hem eerst in je gedachten hebben.",
+      "translation_quote": "Voordat je God niet in je gedachten kunt houden, moet je Hem eerst in je gedachten hebben."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

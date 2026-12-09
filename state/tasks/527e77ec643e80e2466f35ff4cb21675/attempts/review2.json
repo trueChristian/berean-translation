@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Justin Martyr, quoted passage\",\"severity\":\"major\",\"source_quote\":\"“And, Whosoever shall marry her that is from another husband, commits adultery.”\",\"suggested_fix\":\"“আর যে কেউ তালাকপ্রাপ্তা নারীকে বিয়ে করে, সে ব্যভিচার করে।”\",\"translation_quote\":\"“আর যে কেউ অন্যের স্বামী থেকে আসা নারীকে বিয়ে করে, সে ব্যভিচার করে।”\"},{\"location\":\"Paragraph beginning “On the other hand…”\",\"severity\":\"minor\",\"source_quote\":\"“forced the Church to seek the face of God.”\",\"suggested_fix\":\"“মণ্ডলীকে ঈশ্বরের মুখাপেক্ষী হতে বাধ্য করেছিল।”\",\"translation_quote\":\"“মণ্ডলীকে ঈশ্বরের অনুগ্রহ কামনা করতে বাধ্য করেছিল।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1075,
+    "content_evidence_truncated": false,
+    "content_sha256": "349103c71d32bb71c0ffd15778e06d87d7014ef915a25dbafb12e25054cb37b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1024,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 813,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12842
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

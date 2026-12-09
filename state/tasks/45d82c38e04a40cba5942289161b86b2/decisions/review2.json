@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Judul, catatan pembuka, dan paragraf pengantar",
+      "severity": "major",
+      "source_quote": "“A Christ-centered Courtship is a series of messages on godly courtship” and “A Christ-Centered Courtship Series”; “Today’s topic is about waiting on God’s timing and plan for marriage.”",
+      "suggested_fix": "Ganti “Perjodohan yang Berpusat pada Kristus” dengan “Masa Perkenalan Menuju Pernikahan yang Berpusat pada Kristus” pada catatan pembuka dan judul. Gunakan “masa perkenalan” untuk “courtship” pada bagian terkait, misalnya: “Dalam edisi terakhir, kita membahas Jebakan Iblis bagi pria dan wanita. Topik hari ini adalah menantikan waktu dan rencana Allah bagi pernikahan.”",
+      "translation_quote": "“Perjodohan yang Berpusat pada Kristus adalah serangkaian pesan tentang perjodohan yang saleh”; “Seri Perjodohan yang Berpusat pada Kristus”; “menantikan waktu dan rencana Allah bagi pernikahan.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

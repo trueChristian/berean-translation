@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "The meetings at the Tourist Mennonite Church",
+      "suggested_fix": "המפגשים בכנסיית Tourist Mennonite Church",
+      "translation_quote": "המפגשים בכנסיית התיירים המנוניטית"
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "Methodist circuit riders",
+      "suggested_fix": "מטיפים מתודיסטים נודדים",
+      "translation_quote": "נודדים מתודיסטים"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

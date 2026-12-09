@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 2670
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 555,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2187,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1084,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2863
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML paragraph 3, sentence 1",
+      "location": "الفقرة الثالثة",
       "severity": "major",
-      "source_quote": "He took the Emperor at his word.",
-      "suggested_fix": "فقد أخذ الجندي بكلام الإمبراطور.",
-      "translation_quote": "فقد أخذ الإمبراطور عند كلمته."
+      "source_quote": "My friends, if God says anything, let us take Him at His word.",
+      "suggested_fix": "يا أصدقائي، إذا قال الله شيئًا، فلنأخذ بكلامه ونصدّقه.",
+      "translation_quote": "يا أصدقائي، إذا قال الله شيئًا، فلنأخذه عند كلمته."
     }
   ],
+  "finished_at": "2026-12-09T22:28:15+00:00",
   "id": "7b02039467d7415caea36fa79bbc91ae",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ara",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08615,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3e8125c2b4bb427ab860a97cbc58db2a4861bd1741af76e33c40992b44d8b401",
   "translation_model_actual": "gpt-6-luna"

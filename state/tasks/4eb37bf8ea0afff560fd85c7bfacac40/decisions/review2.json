@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, eerste alinea",
+      "severity": "minor",
+      "source_quote": "“sharp pointed knives”",
+      "suggested_fix": "Vertaal dit als “scherpe, puntige messen” om ook “pointed” weer te geven.",
+      "translation_quote": "“scherpe messen”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

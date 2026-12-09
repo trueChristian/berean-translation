@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 9395
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 846,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 731,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6368,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5265,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7214
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraphe commençant par « Un jour, en allant à l’église »",
-      "severity": "major",
-      "source_quote": "“I began to trust and rest and believe in miracles again. That was all!! But that was everything.”",
-      "suggested_fix": "Remplacer « J’ai recommencé à faire confiance, à me reposer et à croire aux miracles. C’était tout !! Mais c’était tout. » par « J’ai recommencé à faire confiance, à me reposer et à croire aux miracles. C’était tout !! Mais c’était tout ce qu’il fallait. »",
-      "translation_quote": "« J’ai recommencé à faire confiance, à me reposer et à croire aux miracles. C’était tout !! Mais c’était tout. »"
-    },
-    {
-      "location": "Poème, deuxième strophe",
+      "location": "Poème, 2e strophe",
       "severity": "minor",
-      "source_quote": "“Sold Joseph captive to a foreign land;”",
-      "suggested_fix": "Corriger « Vendìrent Joseph » en « Vendirent Joseph ».",
-      "translation_quote": "« Vendìrent Joseph comme captif dans un pays étranger ; »"
+      "source_quote": "“Twas’ not by chance the hands of faithless brethren”",
+      "suggested_fix": "« Ce ne fut pas le hasard si les mains de frères qui l’avaient trahi »",
+      "translation_quote": "« Ce ne fut pas le hasard si les mains de frères sans foi »"
     }
   ],
+  "finished_at": "2026-12-09T22:27:33+00:00",
   "id": "183e040428824f46df63d5c5cb554179",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "fra",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088649,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cc3497bb47c8b9c48a09acc78910185aed78c481f1504545e9171f2b3325fcda",
   "translation_model_actual": "gpt-6-luna"

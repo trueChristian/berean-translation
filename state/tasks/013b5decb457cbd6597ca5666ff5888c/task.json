@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4274
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 594,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 556,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3089,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1986,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3683
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“And wasn’t the testimony of the young Moldovan martyr Ivan Moiseyev’s persecutors one that we would all like to have?”",
-      "suggested_fix": "Change to: „והאם לא הייתה עדותם של רודפיו של המרטיר הצעיר ממולדובה, איוואן מויסייב, עדות שכולנו היינו רוצים שתיאמר עלינו?“",
-      "translation_quote": "„והאם לא הייתה עדותם של רודפיו של המרטיר הצעיר ממולדובה, איוואן מויסייב, עדות שכולנו היינו רוצים להשמיע?“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:25+00:00",
   "id": "013b5decb457cbd6597ca5666ff5888c",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "heb",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086719,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "34d3d98086e14aa9bbbbf9ca85d0dc70b6a2e2eda37bc5f9305ece7983b8be85",
   "translation_model_actual": "gpt-6-luna"

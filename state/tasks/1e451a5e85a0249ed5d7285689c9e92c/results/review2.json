@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc697825-0115-4d6a-9063-85cac8829441",
+    "response_id": "chatcmpl-EtKEj01M5iPCGXyy4bmi0Y2HtyW4z",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8070
+    }
+  },
+  "received_at": "2026-12-09T22:27:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম সংজ্ঞা, ঈশ্বরের গুণাবলি-সংক্রান্ত অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“These are God’s inimitable and incommunicable attributes”",
+        "suggested_fix": "“এগুলো ঈশ্বরের অননুকরণীয় ও অপ্রদানযোগ্য গুণ”",
+        "translation_quote": "“এগুলো ঈশ্বরের অননুকরণীয় ও অবিভাজ্য গুণ”"
+      },
+      {
+        "location": "প্রথম সংজ্ঞা, যাকোবের উদ্ধৃতির আগে",
+        "severity": "major",
+        "source_quote": "“Jas. 1: 2627”",
+        "suggested_fix": "“যাকোব ১:২৬-২৭”",
+        "translation_quote": "“যাকোব ১:২৬২৭”"
+      },
+      {
+        "location": "উপসংহার, প্রথম অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“they are not traveling that road”",
+        "suggested_fix": "“তারা সেই পথে চলছে না”",
+        "translation_quote": "“তারা সেই পথে চলেনি”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 10, quotation and following explanation",
+      "severity": "major",
+      "source_quote": "“Though they knew God, they would not have God in their thoughts.” Now, before you can not have God in your thoughts, you must have God in your thoughts.",
+      "suggested_fix": "Translate both instances consistently as “Meskipun mereka mengenal Allah, mereka tidak mau memikirkan Allah.” Then render the explanation as “Nah, sebelum seseorang dapat tidak memikirkan Allah, Allah harus terlebih dahulu ada dalam pikirannya.”",
+      "translation_quote": "“Sekalipun mereka mengenal Allah, mereka tidak mau mengakui Dia dalam pikiran mereka.” Nah, sebelum kita dapat tidak mengakui Allah dalam pikiran kita, Allah harus terlebih dahulu ada dalam pikiran kita."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

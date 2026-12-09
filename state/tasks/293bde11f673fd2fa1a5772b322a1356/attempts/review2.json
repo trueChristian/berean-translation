@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Then God answered my heart’s cry”\",\"severity\":\"minor\",\"source_quote\":\"“He sent us a Godly Home set from Charity Ministries.”\",\"suggested_fix\":\"«Μας έστειλε το εκπαιδευτικό υλικό Godly Home από την Charity Ministries.»\",\"translation_quote\":\"«Μας έστειλε μια σειρά μαθημάτων για το Godly Home από την Charity Ministries.»\"},{\"location\":\"Paragraph beginning “God,” I said\",\"severity\":\"minor\",\"source_quote\":\"“the called out ones in Windhoek”\",\"suggested_fix\":\"«εκείνους που έχουν κληθεί να ξεχωρίσουν στο Βίντχουκ»\",\"translation_quote\":\"«τους κλητούς στο Βίντχουκ»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 828,
+    "content_evidence_truncated": false,
+    "content_sha256": "126bb67ee20dea96fb12b509d3a47105d6cc57da3e6a172e1e40a68ff14594e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1066,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 867,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11278
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

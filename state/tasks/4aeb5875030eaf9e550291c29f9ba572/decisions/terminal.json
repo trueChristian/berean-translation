@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Abschnitt „Was ist Heiligkeit?“, erster Listenpunkt, Absatz 3",
+      "severity": "major",
+      "source_quote": "These are God’s inimitable and incommunicable attributes",
+      "suggested_fix": "Dies sind Gottes unnachahmliche und unmitteilbare Eigenschaften",
+      "translation_quote": "Dies sind Gottes unaussprechliche und unmitteilbare Eigenschaften"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

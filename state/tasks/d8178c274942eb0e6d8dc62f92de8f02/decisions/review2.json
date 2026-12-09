@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning «شكرًا لكم على هذا المنشور»",
+      "severity": "major",
+      "source_quote": "the Charity Gospel Tape Ministry",
+      "suggested_fix": "سنواصل الصلاة من أجلكم ومن أجل خدمة أشرطة الإنجيل الخيرية.",
+      "translation_quote": "خدمة أشرطة إنجيل المحبة"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "083acb44-891c-4efb-b3f6-417eb69760e0",
+    "response_id": "chatcmpl-EtKEtrfQF2QP2qOwNxdq29iitdmbB",
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9273
+    }
+  },
+  "received_at": "2026-12-09T22:28:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Closing paragraph",
+        "severity": "major",
+        "source_quote": "“Forsake not thy mercies.”",
+        "suggested_fix": "Replace with: ״אל תזנח את רחמי האל.״",
+        "translation_quote": "״אל תוותר על רחמיך.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

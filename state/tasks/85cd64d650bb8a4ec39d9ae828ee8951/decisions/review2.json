@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article title",
+      "severity": "minor",
+      "source_quote": "The Reformed Pastor",
+      "suggested_fix": "Consider “Die Gereformeerde Predikant” to use the standard Afrikaans term for a Protestant minister in this context.",
+      "translation_quote": "Die Gereformeerde Pastoor"
+    },
+    {
+      "location": "The Book, paragraph on family ministry",
+      "severity": "minor",
+      "source_quote": "“Moreover, the master of a family needs to preach to his own family, as a schoolmaster does to his students.”",
+      "suggested_fix": "Use “preek” for the specific action in the source, for example: “Verder moet die hoof van ’n gesin vir sy eie gesin preek, soos ’n skoolmeester vir sy leerlinge.”",
+      "translation_quote": "“Verder moet die hoof van ’n gesin sy eie gesin onderrig, soos ’n skoolmeester sy leerlinge onderrig.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

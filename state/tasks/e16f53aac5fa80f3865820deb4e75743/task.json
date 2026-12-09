@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -48,18 +47,89 @@
         },
         "total_tokens": 10374
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 803,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7043,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5940,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7846
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[66]: source /article[1]/p[17]/em[4] ('start', 'em', ()); translation /article[1]/p[17] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Theolojia ya Baxter, quoted phrase “Mere Christianity”",
+      "severity": "major",
+      "source_quote": "“Mere Christianity.”",
+      "suggested_fix": "“Ukristo wa Kawaida”",
+      "translation_quote": "“Ukristo Halisi.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “He divides this topic”",
+      "severity": "major",
+      "source_quote": "“If fervency then is not also accompanied with reverence to God, it will have little effect on the hearers.”",
+      "suggested_fix": "“Basi, ikiwa bidii haiambatani pia na kumcha Mungu, haitakuwa na matokeo mengi kwa wasikilizaji.”",
+      "translation_quote": "“Basi, ikiwa bidii haiambatani pia na kumcha Mungu, haitakuwa na matokeo mengi kwa wasikilizaji.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “He warns”",
+      "severity": "major",
+      "source_quote": "“It is possible also that many a man has warned others not to come to that place of torment which they have hastened to themselves.”",
+      "suggested_fix": "“Inawezekana pia kwamba mtu fulani amewaonya wengine wasiende mahali pa mateso ambako yeye mwenyewe ameharakisha kwenda.”",
+      "translation_quote": "“Inawezekana pia kwamba watu wengi wamewaonya wengine wasiende mahali pa mateso ambako wao wenyewe wameharakisha kwenda.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “One of the biggest qualities”",
+      "severity": "major",
+      "source_quote": "“One of the biggest qualities that he said the pastor must work the most to maintain all through his life and ministry is was that of humility.”",
+      "suggested_fix": "“Mojawapo ya sifa kuu ambazo alisema mchungaji lazima ajitahidi zaidi kuzidumisha katika maisha na huduma yake yote ni unyenyekevu.”",
+      "translation_quote": "“Mojawapo ya sifa muhimu zaidi ambazo alisema mchungaji anapaswa kujitahidi sana kuzidumisha katika maisha na huduma yake yote ni unyenyekevu.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “In the second part”",
+      "severity": "major",
+      "source_quote": "“the people-pleaser and the lukewarm”",
+      "suggested_fix": "“wanaotaka kuwapendeza watu na wale vuguvugu kiimani”",
+      "translation_quote": "“wanaotaka kuwapendeza watu na vuguvugu”"
+    },
+    {
+      "location": "The Book, paragraph beginning “Finally”",
+      "severity": "major",
+      "source_quote": "“Were they worthy of My blood, and yet they are not worthy of your labor?”",
+      "suggested_fix": "“Je, walistahili damu yangu, na bado hawastahili kazi yako?”",
+      "translation_quote": "“Walikuwa wanastahili damu yangu, lakini hawastahili kazi yako?”"
+    },
+    {
+      "location": "The Book, paragraph beginning “Judging from the quotes”",
+      "severity": "major",
+      "source_quote": "“Being a minister who did so faithfully, Baxter could justly be called a true ‘Reformed Pastor.’”",
+      "suggested_fix": "“Kwa kuwa Baxter alifanya hivyo kwa uaminifu, angeweza kuitwa kwa haki ‘Mchungaji Aliyefanywa Upya.’”",
+      "translation_quote": "“Kwa kuwa Baxter alikuwa mhudumu aliyetimiza hayo kwa uaminifu mkubwa, alistahili kuitwa ‘Mchungaji Aliyefanywa Upya.’”"
+    },
+    {
+      "location": "The Challenge, final sentence",
+      "severity": "major",
+      "source_quote": "“our good pastor and shepherd, Jesus Christ.”",
+      "suggested_fix": "“mchungaji na mzee wa kundi wetu mwema, Yesu Kristo.”",
+      "translation_quote": "“mchungaji na mchungaji mkuu wetu mwema, Yesu Kristo.”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:34+00:00",
   "id": "e16f53aac5fa80f3865820deb4e75743",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swa",
@@ -148,9 +218,11 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/88853a3c81086d33a889c68f552b8dccae68c4797a26090be288202d3405e259.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +238,7 @@
     "total_reserved_usd": 0.089109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0127c02b439c8630a93618c50f1387a8d454709d6510e1f9312710f924ea0c37",
   "translation_model_actual": "gpt-6-luna"

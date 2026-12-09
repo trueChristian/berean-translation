@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1683a1e3-5e7f-4c07-9de5-de4763fcecc7",
+    "response_id": "chatcmpl-EtKEkw78iavJUXhYH0bCpVZIdTT2F",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4226
+    }
+  },
+  "received_at": "2026-12-09T22:27:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, раздел «Книжники», вводный абзац",
+        "severity": "major",
+        "source_quote": "“the poor obedient Christ”",
+        "suggested_fix": "Заменить на «бедного и послушного Христа».",
+        "translation_quote": "«смиренного послушного Христа»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

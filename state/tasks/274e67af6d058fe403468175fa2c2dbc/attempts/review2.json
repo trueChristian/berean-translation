@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf di bawah “Atenagoras”\",\"severity\":\"minor\",\"source_quote\":\"“for a second marriage is only auspicious .”\",\"suggested_fix\":\"“sebab pernikahan kedua hanyalah sesuatu yang membawa keberuntungan.”\",\"translation_quote\":\"“sebab pernikahan kedua hanyalah menguntungkan .”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 367,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0f37b36f56787dd2f1afa15db14d2df73f18ae80e52cf6e35d4e414fc091e87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9509,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11332
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

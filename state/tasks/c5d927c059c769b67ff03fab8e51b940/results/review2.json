@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f24a3a67-7ce5-4d34-aec1-979844f70864",
+    "response_id": "chatcmpl-EtKErWznFjmyuh6B2tgRWDJB84FSw",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2576,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4419
+    }
+  },
+  "received_at": "2026-12-09T22:28:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+        "suggested_fix": "Replace “क्रांतिकारी ईसाई आंदोलन” with “कट्टरपंथी ईसाई आंदोलन” to convey “radical Christian movement” without suggesting a political revolution.",
+        "translation_quote": "“गृह-चर्च और क्रांतिकारी ईसाई आंदोलन को अपने दायरे में समेटना”"
+      },
+      {
+        "location": "“हम कौन हैं?” paragraph",
+        "severity": "major",
+        "source_quote": "“Starting out as an outreach newsletter”",
+        "suggested_fix": "Replace “एक जनसंपर्क समाचार-पत्र के रूप में शुरू हुई” with “एक सेवा-प्रचार समाचार-पत्र के रूप में शुरू हुई” or another rendering that conveys a newsletter for outreach, not public relations.",
+        "translation_quote": "“एक जनसंपर्क समाचार-पत्र के रूप में शुरू हुई”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

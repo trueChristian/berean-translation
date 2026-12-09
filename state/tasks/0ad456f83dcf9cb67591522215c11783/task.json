@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6022
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 400,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 368,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4384,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3281,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4784
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, sista blockcitatet (Kolosserbrevet 1:12–13)",
-      "severity": "major",
-      "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light”",
-      "suggested_fix": "Ändra ”gjort er värdiga” till ”gjort oss värdiga”.",
-      "translation_quote": "“Tacka Fadern, som har gjort er värdiga att få del i arvet bland de heliga i ljuset.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:29+00:00",
   "id": "0ad456f83dcf9cb67591522215c11783",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swe",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ece0fe536509454063962295d6248273ea1ae23ff90a12003b50f30eb0df9582",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 16123
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 678,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 640,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10861,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9758,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11539
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf yang diawali “Namun, pemaparan Alkitab tentang kemurnian…”; paragraf “Kemurnian pribadi dan kemurnian tubuh…”; paragraf “Doa yang tidak menuntun…”",
-      "severity": "major",
-      "source_quote": "“purity of the external body of believers”",
-      "suggested_fix": "Ganti “tubuh lahiriah orang-orang percaya” pada kemunculan-kemunculan ini dengan “komunitas orang percaya yang tampak” atau “gereja yang kelihatan”, sesuai konteks, agar jelas bahwa yang dimaksud adalah tubuh gereja yang terlihat, bukan tubuh fisik orang percaya.",
-      "translation_quote": "“kemurnian tubuh lahiriah orang-orang percaya”; “dikeluarkan dari tubuh lahiriah orang-orang percaya”; “kemurnian tubuh lahiriah orang-orang percaya”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:51+00:00",
   "id": "399c1f0298f3eb91186dd65d87c0397d",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.091443,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6f3594246b035643bf9b0d7230b6844641a9c9b9f355ae5c5698a396a29780e0",
   "translation_model_actual": "gpt-6-luna"

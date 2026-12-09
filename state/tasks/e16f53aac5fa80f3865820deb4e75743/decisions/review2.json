@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "Theolojia ya Baxter, quoted phrase “Mere Christianity”",
+      "severity": "major",
+      "source_quote": "“Mere Christianity.”",
+      "suggested_fix": "“Ukristo wa Kawaida”",
+      "translation_quote": "“Ukristo Halisi.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “He divides this topic”",
+      "severity": "major",
+      "source_quote": "“If fervency then is not also accompanied with reverence to God, it will have little effect on the hearers.”",
+      "suggested_fix": "“Basi, ikiwa bidii haiambatani pia na kumcha Mungu, haitakuwa na matokeo mengi kwa wasikilizaji.”",
+      "translation_quote": "“Basi, ikiwa bidii haiambatani pia na kumcha Mungu, haitakuwa na matokeo mengi kwa wasikilizaji.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “He warns”",
+      "severity": "major",
+      "source_quote": "“It is possible also that many a man has warned others not to come to that place of torment which they have hastened to themselves.”",
+      "suggested_fix": "“Inawezekana pia kwamba mtu fulani amewaonya wengine wasiende mahali pa mateso ambako yeye mwenyewe ameharakisha kwenda.”",
+      "translation_quote": "“Inawezekana pia kwamba watu wengi wamewaonya wengine wasiende mahali pa mateso ambako wao wenyewe wameharakisha kwenda.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “One of the biggest qualities”",
+      "severity": "major",
+      "source_quote": "“One of the biggest qualities that he said the pastor must work the most to maintain all through his life and ministry is was that of humility.”",
+      "suggested_fix": "“Mojawapo ya sifa kuu ambazo alisema mchungaji lazima ajitahidi zaidi kuzidumisha katika maisha na huduma yake yote ni unyenyekevu.”",
+      "translation_quote": "“Mojawapo ya sifa muhimu zaidi ambazo alisema mchungaji anapaswa kujitahidi sana kuzidumisha katika maisha na huduma yake yote ni unyenyekevu.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “In the second part”",
+      "severity": "major",
+      "source_quote": "“the people-pleaser and the lukewarm”",
+      "suggested_fix": "“wanaotaka kuwapendeza watu na wale vuguvugu kiimani”",
+      "translation_quote": "“wanaotaka kuwapendeza watu na vuguvugu”"
+    },
+    {
+      "location": "The Book, paragraph beginning “Finally”",
+      "severity": "major",
+      "source_quote": "“Were they worthy of My blood, and yet they are not worthy of your labor?”",
+      "suggested_fix": "“Je, walistahili damu yangu, na bado hawastahili kazi yako?”",
+      "translation_quote": "“Walikuwa wanastahili damu yangu, lakini hawastahili kazi yako?”"
+    },
+    {
+      "location": "The Book, paragraph beginning “Judging from the quotes”",
+      "severity": "major",
+      "source_quote": "“Being a minister who did so faithfully, Baxter could justly be called a true ‘Reformed Pastor.’”",
+      "suggested_fix": "“Kwa kuwa Baxter alifanya hivyo kwa uaminifu, angeweza kuitwa kwa haki ‘Mchungaji Aliyefanywa Upya.’”",
+      "translation_quote": "“Kwa kuwa Baxter alikuwa mhudumu aliyetimiza hayo kwa uaminifu mkubwa, alistahili kuitwa ‘Mchungaji Aliyefanywa Upya.’”"
+    },
+    {
+      "location": "The Challenge, final sentence",
+      "severity": "major",
+      "source_quote": "“our good pastor and shepherd, Jesus Christ.”",
+      "suggested_fix": "“mchungaji na mzee wa kundi wetu mwema, Yesu Kristo.”",
+      "translation_quote": "“mchungaji na mchungaji mkuu wetu mwema, Yesu Kristo.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

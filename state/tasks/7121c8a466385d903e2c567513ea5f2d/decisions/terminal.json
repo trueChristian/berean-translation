@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 7, line 4",
+      "severity": "minor",
+      "source_quote": "To pull that plow; it needs my folk.",
+      "suggested_fix": "וְלמשוך במחרשה; לשם כך נחוצים בני מיני.",
+      "translation_quote": "וימשכו את המחרשה; אנשי הם הנחוצים."
+    },
+    {
+      "location": "Stanza 12, line 1",
+      "severity": "minor",
+      "source_quote": "I yield myself, all Yours to use",
+      "suggested_fix": "אני מוסר את עצמי, כולִי לשימושך,",
+      "translation_quote": "אני מוסר את עצמי, כולו שלך לשימוש,"
+    },
+    {
+      "location": "Stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "Have healthy, full, e’en sated been.",
+      "suggested_fix": "היו בריאים, שבעים ושבעים עד תום.",
+      "translation_quote": "היו בריאים, שבעים, ואף שבעים עד תום."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

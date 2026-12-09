@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Our hearts welled in us as we shared sweet fellowship”",
+      "suggested_fix": "Överväg ”Våra hjärtan fylldes när vi hade innerlig gemenskap” för att undvika att lägga till den uttryckliga glädjen.",
+      "translation_quote": "“Våra hjärtan svällde av glädje när vi hade innerlig gemenskap”"
+    },
+    {
+      "location": "HTML, alt-text for second image",
+      "severity": "minor",
+      "source_quote": "“Fellowship building with people and bicycles”",
+      "suggested_fix": "Överväg ”Samlingslokal med människor och cyklar”.",
+      "translation_quote": "“Gemenskapsbyggnad med människor och cyklar”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

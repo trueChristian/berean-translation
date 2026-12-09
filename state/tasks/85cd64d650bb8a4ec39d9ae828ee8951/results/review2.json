@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c200d33-9109-44c6-8eb4-c97f814dc7fa",
+    "response_id": "chatcmpl-EtKFH0y1nafGkFeqCu2fHKWw55vOe",
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 807,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8038
+    }
+  },
+  "received_at": "2026-12-09T22:28:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article title",
+        "severity": "minor",
+        "source_quote": "The Reformed Pastor",
+        "suggested_fix": "Consider “Die Gereformeerde Predikant” to use the standard Afrikaans term for a Protestant minister in this context.",
+        "translation_quote": "Die Gereformeerde Pastoor"
+      },
+      {
+        "location": "The Book, paragraph on family ministry",
+        "severity": "minor",
+        "source_quote": "“Moreover, the master of a family needs to preach to his own family, as a schoolmaster does to his students.”",
+        "suggested_fix": "Use “preek” for the specific action in the source, for example: “Verder moet die hoof van ’n gesin vir sy eie gesin preek, soos ’n skoolmeester vir sy leerlinge.”",
+        "translation_quote": "“Verder moet die hoof van ’n gesin sy eie gesin onderrig, soos ’n skoolmeester sy leerlinge onderrig.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

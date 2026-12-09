@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4227
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 613,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3272,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2169,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3885
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "html, letter beginning «Дорогие братья»",
-      "severity": "major",
-      "source_quote": "“I told my children that the TV is having faults”",
-      "suggested_fix": "Заменить на: «поэтому я сказал детям, что у телевизора есть недостатки»",
-      "translation_quote": "«поэтому сказал детям, что телевизор — это зло»"
+      "location": "Последнее письмо, абзац о Великом поручении",
+      "severity": "minor",
+      "source_quote": "“not spin our wheels at home”",
+      "suggested_fix": "Например: «а не тратить силы впустую, оставаясь дома»",
+      "translation_quote": "«а не топтаться на месте дома»"
     }
   ],
+  "finished_at": "2026-12-09T22:27:28+00:00",
   "id": "07c9b139d1c965f663f263a50e3e9b42",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "rus",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086759,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e340216782a694ed5c23557b8ad1435133bae137f8337204f602252d17ee57c1",
   "translation_model_actual": "gpt-6-luna"

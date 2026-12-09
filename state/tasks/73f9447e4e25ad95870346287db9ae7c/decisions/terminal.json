@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah quotation, paragraph beginning “Zaidi ya miaka 700...”",
+      "severity": "major",
+      "source_quote": "“For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire.”",
+      "suggested_fix": "Rekebisha sehemu hii ili ihifadhi maana iliyochapishwa: “Kwa maana kila vita vya shujaa huwa na kelele za fujo, na mavazi yaliyokunjwa katika damu; lakini haya yatateketezwa kwa moto na kuni za moto.”",
+      "translation_quote": "“Kwa maana kila kiatu cha shujaa apigaye kelele vitani, na kila vazi lililokunjwa-kunjwa katika damu, vitakuwa vya kuchomwa moto, vitateketezwa kabisa.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

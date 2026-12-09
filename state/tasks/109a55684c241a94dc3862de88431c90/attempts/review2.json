@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"the nearby village of Bern\",\"suggested_fix\":\"قریبی قصبے برن\",\"translation_quote\":\"قریبی شہر برن\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 246,
+    "content_evidence_truncated": false,
+    "content_sha256": "acf44b303b8c7c972fe5abc14d026169ccde7fe29e8a091a2c068f96a76f8461",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6395,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8190
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

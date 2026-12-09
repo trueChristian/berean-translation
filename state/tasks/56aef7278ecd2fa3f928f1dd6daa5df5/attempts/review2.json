@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"When He speaks to us of anguish\",\"suggested_fix\":\"Wanneer Hij tot ons spreekt over diepe smart\",\"translation_quote\":\"Wanneer Hij tot ons spreekt over angst\"},{\"location\":\"Article, paragraph 11\",\"severity\":\"major\",\"source_quote\":\"Now, before you can not have God in your thoughts, you must have God in your thoughts.\",\"suggested_fix\":\"Om God buiten je gedachten te houden, moet je Hem eerst in je gedachten hebben.\",\"translation_quote\":\"Voordat je God niet in je gedachten kunt houden, moet je Hem eerst in je gedachten hebben.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 664,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7af0d0dc70fc9a0188f3a159fb34c2bb1b380ddc73bacb351a974543e5ccc05",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4818,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3715,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5684
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

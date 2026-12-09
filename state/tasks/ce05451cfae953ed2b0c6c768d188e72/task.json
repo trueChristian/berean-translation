@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 4256
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 639,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 494,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3206,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2103,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3845
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[6]: source /article[1]/p[1]/strong[1]/em[1] ('start', 'em', ()); translation /article[1]/p[1]/strong[1] ('end', 'strong')",
-      "translation_quote": ""
+      "location": "首段，关于“祝福角”的来信邀请",
+      "severity": "minor",
+      "source_quote": "Send us a testimony for “The Blessing Corner” of God’s blessing in some area of obedience",
+      "suggested_fix": "请寄来见证，讲述你在某方面顺服上帝时所蒙的福，供“祝福角”刊登",
+      "translation_quote": "请寄来见证，讲述上帝在某方面顺服中所赐的福，刊登在“祝福角”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:31+00:00",
   "id": "ce05451cfae953ed2b0c6c768d188e72",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "cmn",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4a44144c86bea6868a1a930117aad2fc4b8bc4295ac42bf7b9de5be3208a881c.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.086771,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e340216782a694ed5c23557b8ad1435133bae137f8337204f602252d17ee57c1",
   "translation_model_actual": "gpt-6-luna"

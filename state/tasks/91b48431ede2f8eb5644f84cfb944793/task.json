@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4821
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 873,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 834,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3399,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2296,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4272
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Scribes, paragraph beginning “Nor to the side of the scribes”",
-      "severity": "major",
-      "source_quote": "“take the poor obedient Christ who:” and “[These scribes] take Him as their satisfaction”",
-      "suggested_fix": "将两处“满足”改为能表达赎罪意义的“赎罪的满足”，例如：“他们把那位贫穷、顺服的基督当作他们赎罪的满足……”以及“［这些文士］把祂当作他们赎罪的满足”。",
-      "translation_quote": "“他们把那位贫穷、顺服的基督拿来当作满足”以及“［这些文士］把祂当作他们的满足”"
-    },
-    {
-      "location": "Paragraph beginning “Yes, the Father must also be a fanatic”",
-      "severity": "major",
-      "source_quote": "“They make of Christ, after His humanity, what the pope has made out of the saints, namely a golden calf.”",
-      "suggested_fix": "改为：“他们把基督（就其人性而言）变成教皇把圣徒变成的东西，也就是一只金牛犊。”",
-      "translation_quote": "“他们把基督按其人性所作的，变成教皇对圣徒所作的东西，也就是一只金牛犊。”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:26+00:00",
   "id": "91b48431ede2f8eb5644f84cfb944793",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "cmn",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086779,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2bcbf2b19332da78dee75d596ee52f345dc6c351d93715ac21d7ec942d4c9ef8",
   "translation_model_actual": "gpt-6-luna"

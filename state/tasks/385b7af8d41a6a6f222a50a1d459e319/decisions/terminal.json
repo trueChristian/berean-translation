@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “He began his censure…”",
+      "severity": "major",
+      "source_quote": "“the true believer and the unsaved”",
+      "suggested_fix": "Replace “অরক্ষিতদের” with “যারা পরিত্রাণ পায়নি” so the contrast is between true believers and those who are not saved.",
+      "translation_quote": "“সত্যিকারের বিশ্বাসী ও অরক্ষিতদের মধ্যে পার্থক্য”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

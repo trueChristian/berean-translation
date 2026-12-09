@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00b199e0-a7db-4fc6-b28f-b5a7e8f3f764",
+    "response_id": "chatcmpl-EtKEk8LG6Skx3fA3a6gQfqAH0FPgS",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7239,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6136,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7767
+    }
+  },
+  "received_at": "2026-12-09T22:27:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML heading “THE SACRIFICE OF TIME”",
+        "severity": "minor",
+        "source_quote": "THE SACRIFICE OF TIME",
+        "suggested_fix": "DIE OPOFFERING VAN TYD",
+        "translation_quote": "DIE OPoffering VAN TYD"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

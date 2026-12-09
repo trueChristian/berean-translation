@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"by a large variety of conservative Anabaptists from all over the country\",\"suggested_fix\":\"por uma grande variedade de anabatistas conservadores de todo o país\",\"translation_quote\":\"por um grande número de anabatistas conservadores de todo o país\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 383,
+    "content_evidence_truncated": false,
+    "content_sha256": "84ede9669dc8090737b6fc1063dc6c14bbdaf2802129167959814027d8d7a613",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4039
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

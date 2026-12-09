@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 4129
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 577,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 485,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3141,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2038,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3718
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "if the church is persecuted",
-      "suggested_fix": "ikiwa kanisa litateswa",
-      "translation_quote": "ikiwa kanisa litaadhibiwa"
-    },
-    {
       "location": "Paragraph 8",
       "severity": "minor",
       "source_quote": "Everyday sacrifice is not glamorous.",
-      "suggested_fix": "Kujitoa mhanga kila siku si jambo la kuvutia.",
+      "suggested_fix": "Kujitoa na kujinyima katika maisha ya kila siku si jambo la kuvutia.",
       "translation_quote": "Kujitoa mhanga kila siku si jambo la kuvutia."
-    },
-    {
-      "location": "Paragraph 9",
-      "severity": "minor",
-      "source_quote": "your answer will be instinctive",
-      "suggested_fix": "jibu lako litakuwa la kisilika",
-      "translation_quote": "jibu lako litakuwa la moja kwa moja"
     }
   ],
+  "finished_at": "2026-12-09T22:28:01+00:00",
   "id": "4eb057ee340d5d5c73694774bb38d283",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086705,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "34d3d98086e14aa9bbbbf9ca85d0dc70b6a2e2eda37bc5f9305ece7983b8be85",
   "translation_model_actual": "gpt-6-luna"

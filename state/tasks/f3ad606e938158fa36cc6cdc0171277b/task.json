@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 4605
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 752,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3328,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2225,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4080
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[31]: source /article[1]/p[9] ('end', 'p'); translation /article[1]/p[9]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Paragraph beginning “Dear Brethren”",
+      "severity": "minor",
+      "source_quote": "“By the grace of God, I am pastor, but I have this devil’s box at home”",
+      "suggested_fix": "Change “nilikuwa na kisanduku hiki cha Ibilisi nyumbani” to “nina kisanduku hiki cha Ibilisi nyumbani” to preserve the present-tense statement.",
+      "translation_quote": "“Kwa neema ya Mungu, mimi ni mchungaji, lakini nilikuwa na kisanduku hiki cha Ibilisi nyumbani.”"
+    },
+    {
+      "location": "Paragraph beginning “Dear Remnant”",
+      "severity": "minor",
+      "source_quote": "“Your Godly ministries have touched and changed many lives.”",
+      "suggested_fix": "Change “Huduma zenu za kimungu” to “Huduma zenu zinazomtumikia Mungu” to convey ministries characterized by devotion to God, rather than ministries that are divine.",
+      "translation_quote": "“Huduma zenu za kimungu zimegusa na kubadilisha maisha ya watu wengi.”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:37+00:00",
   "id": "f3ad606e938158fa36cc6cdc0171277b",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swa",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4a44144c86bea6868a1a930117aad2fc4b8bc4295ac42bf7b9de5be3208a881c.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.086755,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e340216782a694ed5c23557b8ad1435133bae137f8337204f602252d17ee57c1",
   "translation_model_actual": "gpt-6-luna"

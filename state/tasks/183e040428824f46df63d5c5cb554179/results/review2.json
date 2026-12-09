@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f12ca723-c122-4125-ace9-e9c5bc9990b3",
+    "response_id": "chatcmpl-EtKJYOCTTadOI6S6yvz9u5mFqE4S3",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7214
+    }
+  },
+  "received_at": "2026-12-09T22:27:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, 2e strophe",
+        "severity": "minor",
+        "source_quote": "“Twas’ not by chance the hands of faithless brethren”",
+        "suggested_fix": "« Ce ne fut pas le hasard si les mains de frères qui l’avaient trahi »",
+        "translation_quote": "« Ce ne fut pas le hasard si les mains de frères sans foi »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

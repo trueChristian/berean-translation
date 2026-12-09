@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Closing paragraph",
+      "severity": "major",
+      "source_quote": "“Forsake not thy mercies.”",
+      "suggested_fix": "Replace with: ״אל תזנח את רחמי האל.״",
+      "translation_quote": "״אל תוותר על רחמיך.״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

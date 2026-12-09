@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 10353
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 617,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7091,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5988,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7708
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[19]: source /article[1]/p[8]/sup[1] ('start', 'sup', ()); translation /article[1]/p[8] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph beginning ״הוא הטיף באומץ״",
+      "severity": "major",
+      "source_quote": "asserted that unbaptised children were not damned",
+      "suggested_fix": "... וטען שילדים שלא הוטבלו אינם נידונים לאבדון.",
+      "translation_quote": "וטען שילדים שלא הוטבלו אינם ארורים"
     }
   ],
+  "finished_at": "2026-12-09T22:28:28+00:00",
   "id": "ae2cf0e8f6113eac933312d7ac8ce491",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "heb",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9d6d0a628bc62ae7b3845211cc3420b129c9966da766a70aca8e40b45e73ae48.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.089179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "908041dcc27145988db042327f2b95c5d1e44fa3b84c19d810fef22974bafac7",
   "translation_model_actual": "gpt-6-luna"

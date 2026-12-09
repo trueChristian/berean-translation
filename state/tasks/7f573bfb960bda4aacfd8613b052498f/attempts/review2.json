@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz zu 2. Könige 10,29\",\"severity\":\"major\",\"source_quote\":\"“Howbeit”.\",\"suggested_fix\":\"„Dennoch“\",\"translation_quote\":\"„Jedoch“.\"},{\"location\":\"Absatz zu Jehus Reformen\",\"severity\":\"major\",\"source_quote\":\"“Jehu took no heed to walk in the law of the LORD God of Israel with all his heart.”\",\"suggested_fix\":\"„Jehu achtete nicht darauf, mit ganzem Herzen im Gesetz des HERRN, des Gottes Israels, zu wandeln.“\",\"translation_quote\":\"„Jehu achtete nicht darauf, von ganzem Herzen im Gesetz des HERRN, des Gottes Israels, zu wandeln.“\"},{\"location\":\"Absatz „Jehu – der Missionar“\",\"severity\":\"major\",\"source_quote\":\"“a group of unevangelized primitive people”\",\"suggested_fix\":\"„eine Gruppe nicht evangelisierter indigener Menschen“\",\"translation_quote\":\"„eine Gruppe nicht evangelisierter, als primitiv bezeichneter Menschen“\"},{\"location\":\"Absatz „Jehu – der Evangelist“\",\"severity\":\"major\",\"source_quote\":\"“They will boldly stand on the housetops wearing sandwich boards”\",\"suggested_fix\":\"„Sie stellen sich mutig mit umgehängten Werbetafeln auf die Dächer“\",\"translation_quote\":\"„Sie stellen sich mutig mit Sandwich-Tafeln umgehängt auf Dächer“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1293,
+    "content_evidence_truncated": false,
+    "content_sha256": "09fb13cfbc66cc07af099481aa6efaf01b9c17e02254add44a702e5324da5bb8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 328,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6158
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

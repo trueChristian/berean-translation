@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c444d62f-802b-4a3a-93b5-2e537d05c30c",
+    "response_id": "chatcmpl-EtKF03VQZEuiEvpSwo0R3ZdyP55nZ",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3272,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2169,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3885
+    }
+  },
+  "received_at": "2026-12-09T22:27:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Последнее письмо, абзац о Великом поручении",
+        "severity": "minor",
+        "source_quote": "“not spin our wheels at home”",
+        "suggested_fix": "Например: «а не тратить силы впустую, оставаясь дома»",
+        "translation_quote": "«а не топтаться на месте дома»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Justin Martyr, quoted passage",
+      "severity": "major",
+      "source_quote": "“And, Whosoever shall marry her that is from another husband, commits adultery.”",
+      "suggested_fix": "“আর যে কেউ তালাকপ্রাপ্তা নারীকে বিয়ে করে, সে ব্যভিচার করে।”",
+      "translation_quote": "“আর যে কেউ অন্যের স্বামী থেকে আসা নারীকে বিয়ে করে, সে ব্যভিচার করে।”"
+    },
+    {
+      "location": "Paragraph beginning “On the other hand…”",
+      "severity": "minor",
+      "source_quote": "“forced the Church to seek the face of God.”",
+      "suggested_fix": "“মণ্ডলীকে ঈশ্বরের মুখাপেক্ষী হতে বাধ্য করেছিল।”",
+      "translation_quote": "“মণ্ডলীকে ঈশ্বরের অনুগ্রহ কামনা করতে বাধ্য করেছিল।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

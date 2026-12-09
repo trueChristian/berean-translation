@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd370340-02ff-9f0d-9242-ca7de202023e",
+    "response_id": "chatcmpl-EtKF9unEkGHw1vraJsNtLJQ37cCHp",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6351,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5248,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7287
+    }
+  },
+  "received_at": "2026-12-09T22:27:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, quotation about Addison’s birth",
+        "severity": "major",
+        "source_quote": "“he was laid out for dead as soon as he was born.”",
+        "suggested_fix": "«اعتُبر ميتًا فور ولادته»",
+        "translation_quote": "«وُضع بين الموتى فور ولادته»"
+      },
+      {
+        "location": "Paragraph on Addison’s marriage, quoted passage",
+        "severity": "major",
+        "source_quote": "“it neither found them nor made them equal.”",
+        "suggested_fix": "«لم يجدهما متساويين ولم يجعلهما كذلك»",
+        "translation_quote": "«فلم يجدهما متوافقين ولم يجعلهما كذلك»"
+      },
+      {
+        "location": "Final paragraph, concluding quotation",
+        "severity": "major",
+        "source_quote": "“employed to recommend to the reader his real interest, the care of pleasing the Author of his being.”",
+        "suggested_fix": "«سُخّر كل سحر الخيال وكل قوة الحجة ليبيّن للقارئ مصلحته الحقيقية، وهي الحرص على إرضاء خالق وجوده»",
+        "translation_quote": "«سخّر كل سحر الخيال وكل قوة الحجة ليحث القارئ على الاهتمام الحقيقي به، وهو أن يحرص على إرضاء خالق وجوده»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

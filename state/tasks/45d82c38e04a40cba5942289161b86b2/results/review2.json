@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f28d1caf-0716-4931-896f-9a5d88699d9f",
+    "response_id": "chatcmpl-EtKEkiEotcoENvqFbFJaYWJgvOKUL",
+    "usage": {
+      "completion_tokens": 1043,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13064,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11961,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14107
+    }
+  },
+  "received_at": "2026-12-09T22:27:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Judul, catatan pembuka, dan paragraf pengantar",
+        "severity": "major",
+        "source_quote": "“A Christ-centered Courtship is a series of messages on godly courtship” and “A Christ-Centered Courtship Series”; “Today’s topic is about waiting on God’s timing and plan for marriage.”",
+        "suggested_fix": "Ganti “Perjodohan yang Berpusat pada Kristus” dengan “Masa Perkenalan Menuju Pernikahan yang Berpusat pada Kristus” pada catatan pembuka dan judul. Gunakan “masa perkenalan” untuk “courtship” pada bagian terkait, misalnya: “Dalam edisi terakhir, kita membahas Jebakan Iblis bagi pria dan wanita. Topik hari ini adalah menantikan waktu dan rencana Allah bagi pernikahan.”",
+        "translation_quote": "“Perjodohan yang Berpusat pada Kristus adalah serangkaian pesan tentang perjodohan yang saleh”; “Seri Perjodohan yang Berpusat pada Kristus”; “menantikan waktu dan rencana Allah bagi pernikahan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

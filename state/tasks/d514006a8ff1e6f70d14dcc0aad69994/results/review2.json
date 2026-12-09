@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "04b78565-1f16-4c08-a15c-8c8057b3c4d8",
+    "response_id": "chatcmpl-EtKFKMFL0gOnwa6t5jdRvdylyYj1C",
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15960
+    }
+  },
+  "received_at": "2026-12-09T22:28:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ronald Martin quotation, sentence about oaths that harmed the person who made them",
+        "severity": "major",
+        "source_quote": "“Oaths that turned out in be for the hurt of the one who uttered them stood (Ps 15:41).”",
+        "suggested_fix": "Replace “(Zab. 15:4)” with “(Zab. 15:41)” to preserve the printed reference numbers.",
+        "translation_quote": "“Viapo ambavyo baadaye vilimdhuru aliyekuwa ameviapa vilibaki (Zab. 15:4).”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

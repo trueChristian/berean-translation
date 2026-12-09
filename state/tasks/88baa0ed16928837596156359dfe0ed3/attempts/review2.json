@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artikel, bagian “Perubahan Gaya Hidup untuk Mencegah Kanker”, paragraf tembakau\",\"severity\":\"major\",\"source_quote\":\"It also increases the risk of head cancer, neck cancers, esophageal cancer, stomach cancer, and cancers of the liver and bladder.\",\"suggested_fix\":\"Tembakau juga meningkatkan risiko kanker kepala, kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih.\",\"translation_quote\":\"Tembakau juga meningkatkan risiko kanker kepala dan kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih.\"},{\"location\":\"Artikel, bagian “Kemoterapi”, paragraf efek samping\",\"severity\":\"major\",\"source_quote\":\"Nausea, vomiting, and blood count alterations (low white cell counts) are other common side effects.\",\"suggested_fix\":\"Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya.\",\"translation_quote\":\"Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya.\"},{\"location\":\"Artikel, bagian “Memilih dengan Bijaksana”, paragraf doa dan pengasuh medis\",\"severity\":\"major\",\"source_quote\":\"Prayers can be for healing. It can also be for caring, Christian, medical caregivers, and for wisdom in choosing the best treatments.\",\"suggested_fix\":\"Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa bagi para tenaga medis yang penuh kepedulian dan beragama Kristen, serta memohon hikmat dalam memilih pengobatan terbaik.\",\"translation_quote\":\"Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa agar para tenaga medis yang merawat pasien bersikap penuh kepedulian dan beriman Kristen, serta memohon hikmat dalam memilih pengobatan terbaik.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1809,
+    "content_evidence_truncated": false,
+    "content_sha256": "72783b9ea2573fd4a1d6db087770b1a3e3b0ee7958bf99f59e91998b80aec211",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 424,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9307,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10834
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 61:3 quotation\",\"severity\":\"major\",\"source_quote\":\"“to give unto them beauty for ashes”\",\"suggested_fix\":\"”انہیں راکھ کے بدلے جمال، ماتم کے بدلے خوشی کا تیل، اور شکستہ روح کے بدلے حمد کا لباس دیا جائے؛\",\"translation_quote\":\"”... انہیں راکھ کے بدلے سہرا، ماتم کے بدلے خوشی کا تیل، اور شکستہ روح کے بدلے حمد کا لباس دیا جائے؛\"},{\"location\":\"Narrative paragraph about the Sunday morning song service\",\"severity\":\"major\",\"source_quote\":\"“I believe, Lord, help my unbelief.”\",\"suggested_fix\":\"”خداوند، میں ایمان لاتا ہوں؛ میری بے ایمانی میں مدد کر۔“\",\"translation_quote\":\"”خداوند، میں ایمان لاتا ہوں؛ میری بے ایمانی کا علاج کر۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 967,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c17409fb9bb971e4f1c561f7588233b9ee54a989626165bec3f7eb2d3219962",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10809,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9706,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11756
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

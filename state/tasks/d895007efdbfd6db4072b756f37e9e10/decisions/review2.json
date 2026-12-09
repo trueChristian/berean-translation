@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Diktens sjätte strof",
+      "severity": "major",
+      "source_quote": "“Whence all that sod would break and turn / Potential fruits which now are spurned.”",
+      "suggested_fix": "”som kunde bryta upp och vända all den där jorden / till möjliga frukter som nu förkastas.”",
+      "translation_quote": "“med vilket all den där jorden kunde brytas och vändas / till möjliga frukter som nu försmås.”"
+    },
+    {
+      "location": "Diktens tolfte strof",
+      "severity": "major",
+      "source_quote": "“For labors long my life I’ll lose.”",
+      "suggested_fix": "”För långvarigt arbete ska jag ge mitt liv.”",
+      "translation_quote": "“I långvarigt arbete ska jag förlora mitt liv.”"
+    },
+    {
+      "location": "Diktens trettonde strof",
+      "severity": "major",
+      "source_quote": "“My Lord, if life’s prime morn You’ll spend”",
+      "suggested_fix": "”Min Herre, om du låter min livs vår förbrukas”",
+      "translation_quote": "“min Herre, om du tar min livs vår”"
+    },
+    {
+      "location": "Diktens femtonde strof",
+      "severity": "major",
+      "source_quote": "“So Lord, I give myself away, / For either or for both, I pray.”",
+      "suggested_fix": "”Så Herre, ger jag mig själv / för det ena eller båda, ber jag.”",
+      "translation_quote": "“Så Herre, ger jag mig själv, / för det ena eller båda, ber jag.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd896b7d-2220-464e-9a48-b2a2825f36bb",
+    "response_id": "chatcmpl-EtKEluvVEHzNhEHVSGZw5CeoODraP",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 727,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9426,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8323,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10308
+    }
+  },
+  "received_at": "2026-12-09T22:28:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, ‘하나님을 만날 준비를 할 기회가 또 있으리라는 약속은 없습니다’ 문단",
+        "severity": "minor",
+        "source_quote": "“Today is the day of salvation, now is the accepted time”",
+        "suggested_fix": "“오늘이 구원의 날이요, 지금이 받아 주시는 때이니”라고 옮겨 ‘오늘’과 ‘지금’의 구분을 살려 주세요.",
+        "translation_quote": "“지금은 구원의 날이요, 지금은 받아 주시는 때이니”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

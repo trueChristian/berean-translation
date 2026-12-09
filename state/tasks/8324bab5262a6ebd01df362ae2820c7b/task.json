@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 10398
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 942,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 677,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7207,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6104,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8149
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Абзац под заголовком «НЕОТСТУПНАЯ МОЛИТВА», цитата Сэмюэла Брэнгла",
+      "location": "HTML, paragraph 2 (prayer with authority)",
       "severity": "major",
-      "source_quote": "“All great soul-winners have been men of much and mighty prayer”",
-      "suggested_fix": "«Все великие благовестники были людьми, много и усердно молившимися»",
-      "translation_quote": "«Все великие душепопечители были людьми, много и усердно молившимися»"
+      "source_quote": "“but such as I have I give thee: In the name of Jesus Christ of Nazareth rise up and walk.”",
+      "suggested_fix": "Заменить цитату на «а что имею, то даю тебе: во имя Иисуса Христа Назорея встань и ходи» — без добавления предшествующих слов.",
+      "translation_quote": "«серебра и золота нет у меня; а что имею, то даю тебе: во имя Иисуса Христа Назорея встань и ходи»"
+    },
+    {
+      "location": "HTML, paragraph 2 (prayer during Stephen’s stoning)",
+      "severity": "major",
+      "source_quote": "“as they stoned Stephen, calling upon God.”",
+      "suggested_fix": "Заменить окончание цитаты на «когда побивали камнями Стефана, взывавшего к Богу».",
+      "translation_quote": "«когда побивали камнями Стефана, который молился»"
     }
   ],
+  "finished_at": "2026-12-09T22:28:19+00:00",
   "id": "8324bab5262a6ebd01df362ae2820c7b",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "rus",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.089149,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
   "translation_model_actual": "gpt-6-luna"

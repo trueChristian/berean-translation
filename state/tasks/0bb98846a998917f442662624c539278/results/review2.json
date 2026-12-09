@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed5eaa20-4e04-4ecf-a99a-650d747c7d33",
+    "response_id": "chatcmpl-EtKEiCJTWvJZaj4IUy87fBCCwZ5Xd",
+    "usage": {
+      "completion_tokens": 874,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7423,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6320,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8297
+    }
+  },
+  "received_at": "2026-12-09T22:27:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "بیکسٹر کا الٰہیات، پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "The Calvinists called him an Armenian in disguise",
+        "suggested_fix": "کیلونسٹوں نے انہیں بھیس بدلے ہوئے آرمینین الٰہیات کا پیروکار کہا",
+        "translation_quote": "کیلونسٹوں نے انہیں بھیس بدلے ہوئے آرمینیائی عقیدے کا حامل کہا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

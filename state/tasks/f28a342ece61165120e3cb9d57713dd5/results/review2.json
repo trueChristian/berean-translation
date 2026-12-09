@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6eebfa17-7200-4fb4-a200-00e1720bbc38",
+    "response_id": "chatcmpl-EtKFfHhpJjCIkRFkJ08FspUHCA0ZM",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15077
+    }
+  },
+  "received_at": "2026-12-09T22:28:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section “Wat God heeft samengevoegd”, paragraph beginning “Ronald Martin spreekt…”",
+        "severity": "major",
+        "source_quote": "“Oaths that turned out in be for the hurt of the one who uttered them stood (Ps 15:41).”",
+        "suggested_fix": "Wijzig “(Ps. 15:4)” in “(Ps. 15:41)”, zodat het gedrukte referentienummer behouden blijft.",
+        "translation_quote": "“Zelfs eden die nadelig bleken voor degene die ze had afgelegd, bleven gelden (Ps. 15:4).”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

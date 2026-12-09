@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f86b8d3c-0bcc-4e52-98a2-732ee1bd5085",
+    "response_id": "chatcmpl-EtKGQpvHJv2JeT8Hk4tXKD0WLR55q",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7296
+    }
+  },
+  "received_at": "2026-12-09T22:28:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, stanza 9",
+        "severity": "major",
+        "source_quote": "“Ten thousand thousand precious gifts”",
+        "suggested_fix": "עשרה מיליון מתנות יקרות",
+        "translation_quote": "“עשרת אלפים כפול עשרת אלפים מתנות יקרות”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

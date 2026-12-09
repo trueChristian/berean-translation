@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 7238
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 753,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6017
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning «“Творящий истину…»",
-      "severity": "major",
-      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
-      "suggested_fix": "«Творящий добро приходит к свету, дабы явны были дела его, потому что они в Боге соделаны»",
-      "translation_quote": "«Творящий истину идёт к свету, дабы явны были дела его, потому что они в Боге соделаны»"
-    },
-    {
-      "location": "HTML, список цитат, пункт 6",
-      "severity": "major",
-      "source_quote": "“We live in the Spirit.”",
-      "suggested_fix": "«Мы живём в Духе»",
-      "translation_quote": "«Мы живём духом»"
-    },
-    {
-      "location": "HTML, список цитат, пункт 9",
-      "severity": "major",
-      "source_quote": "“Thou hast wrought all our deeds in us.”",
-      "suggested_fix": "«Ты совершил все дела наши в нас»",
-      "translation_quote": "«Ты совершил все дела наши»"
+      "location": "HTML, абзац «Апостол указывает средство», предложение о Награде",
+      "severity": "minor",
+      "source_quote": "The Reward to Whom we look for all things that were done through Him and unto Him.",
+      "suggested_fix": "Награда, на Которую мы уповаем, ожидая всего совершённого через Него и для Него.",
+      "translation_quote": "Награда, от Которой мы ожидаем всего, совершённого через Него и для Него."
     }
   ],
+  "finished_at": "2026-12-09T22:27:32+00:00",
   "id": "1768bae21cb7d359248f8da3305722b9",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "rus",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087928,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

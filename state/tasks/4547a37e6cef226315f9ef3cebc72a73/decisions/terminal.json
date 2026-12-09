@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Der Bundescharakter der Ehe darf nicht übersehen werden”",
+      "severity": "major",
+      "source_quote": "“those who believe that marriage is simply the forming of ‘one flesh,’ and those who believe that marriage is strictly a covenant.”",
+      "suggested_fix": "Replace „dass Ehe einfach das Zustandekommen eines ‚Ein-Fleisch‘-Bundes ist“ with „dass Ehe einfach das Zustandekommen einer ‚Ein-Fleisch‘-Verbindung ist“ so the first position is not incorrectly described as a covenant.",
+      "translation_quote": "„diejenigen, die glauben, dass Ehe einfach das Zustandekommen eines ‚Ein-Fleisch‘-Bundes ist“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

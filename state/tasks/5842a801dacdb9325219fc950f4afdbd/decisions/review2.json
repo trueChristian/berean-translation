@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “오라”는 자비로운 초청의 말입니다",
+      "severity": "minor",
+      "source_quote": "“As I live, I have no pleasure in the death of him that dieth.”",
+      "suggested_fix": "“내가 살아 있음을 두고 말하노니, 죽는 자의 죽음을 기뻐하지 않는다.”",
+      "translation_quote": "“죽는 자의 죽음을 기뻐하지 않는 것이 내가 살아 있음을 두고 하는 맹세다.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

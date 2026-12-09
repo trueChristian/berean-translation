@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 10, quotation and following explanation\",\"severity\":\"major\",\"source_quote\":\"“Though they knew God, they would not have God in their thoughts.” Now, before you can not have God in your thoughts, you must have God in your thoughts.\",\"suggested_fix\":\"Translate both instances consistently as “Meskipun mereka mengenal Allah, mereka tidak mau memikirkan Allah.” Then render the explanation as “Nah, sebelum seseorang dapat tidak memikirkan Allah, Allah harus terlebih dahulu ada dalam pikirannya.”\",\"translation_quote\":\"“Sekalipun mereka mengenal Allah, mereka tidak mau mengakui Dia dalam pikiran mereka.” Nah, sebelum kita dapat tidak mengakui Allah dalam pikiran kita, Allah harus terlebih dahulu ada dalam pikiran kita.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 826,
+    "content_evidence_truncated": false,
+    "content_sha256": "735395b2f2b429b5e2a14f2b45f1305f61bedc0448c05bd2792e37943a615bfe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5699
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

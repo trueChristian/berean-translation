@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "অস্ত্রোপচার, অনুচ্ছেদ ৩",
+      "severity": "major",
+      "source_quote": "“the surgery simply brought things to a head”",
+      "suggested_fix": "“অস্ত্রোপচার কেবল তখন পরিস্থিতিকে চূড়ান্ত পর্যায়ে নিয়ে এসেছিল”",
+      "translation_quote": "“অস্ত্রোপচার কেবল পরিস্থিতিকে চূড়ান্ত পর্যায়ে নিয়ে এসেছিল”"
+    },
+    {
+      "location": "ইমিউনোথেরাপি, রোগীর উদাহরণ",
+      "severity": "major",
+      "source_quote": "“I had a patient who took immunotherapy for melanoma that had spread to his lymph glands.”",
+      "suggested_fix": "“আমার এক রোগী ইমিউনোথেরাপি নিয়েছিলেন; তাঁর মেলানোমা লসিকাগ্রন্থিতে ছড়িয়ে পড়েছিল।”",
+      "translation_quote": "“আমার এক রোগী ছিলেন, যাঁর লিম্ফগ্রন্থিতে ছড়িয়ে পড়া মেলানোমার জন্য ইমিউনোথেরাপি নেওয়া হয়েছিল।”"
+    },
+    {
+      "location": "ছোটখাটো কাজে সাহায্য করুন, পৌলের উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "“1 Corinthians 12:26”",
+      "suggested_fix": "“১ করিন্থীয় 12:26”",
+      "translation_quote": "“1 করিন্থীয় 12:26”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf kutipan tentang Bunyan dan tetangganya\",\"severity\":\"minor\",\"source_quote\":\"“a new and religious man”\",\"suggested_fix\":\"Ganti dengan “orang yang baru saja menjadi religius” agar maknanya tidak terbaca sebagai “orang baru”.\",\"translation_quote\":\"“orang baru yang religius”\"},{\"location\":\"Paragraf tentang Bunyan yang memutuskan menikmati kesenangan dosa\",\"severity\":\"minor\",\"source_quote\":\"“as rapidly and intensely as possible”\",\"suggested_fix\":\"Gunakan “secepat dan sepuas-puasnya” atau padanan alami lain yang mempertahankan makna ‘secepat dan seintens mungkin’.\",\"translation_quote\":\"“secepat dan seintens mungkin”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 737,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e4270964ca4df88fb3923b1b89b4355defa60fdc0882a4f529321e2f6c53a24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6689
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“Yet we are commanded to ‘grow in the grace and knowledge of the Lord Jesus Christ.’ We are commanded to love God with all of our mind.”",
+      "suggested_fix": "„Dabei sind wir geboten, ‚in der Gnade und Erkenntnis unseres Herrn Jesus Christus zu wachsen‘. Wir sind geboten, Gott mit unserem ganzen Verstand zu lieben.“",
+      "translation_quote": "„Dabei sind wir aufgefordert, ‚in der Gnade und Erkenntnis unseres Herrn Jesus Christus zu wachsen‘. Wir sind aufgefordert, Gott mit unserem ganzen Verstand zu lieben.“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

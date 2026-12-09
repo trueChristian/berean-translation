@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Premier paragraphe, citation sur Elstow Green, paragraphe sur le sermon et paragraphe sur les divertissements du sabbat",
+      "severity": "major",
+      "source_quote": "“it is Sabbath evening”; “the sin of Sabbath-breaking”; “to spend his Sabbaths in the same riot as before.”",
+      "suggested_fix": "Dans ces passages, traduire « Sabbath » par « dimanche » pour rendre le sens historique, par exemple « le dimanche soir », « le péché de profaner le dimanche » et « passer ses dimanches dans la même débauche qu’auparavant ».",
+      "translation_quote": "« c’est le soir du sabbat » ; « le péché de profanation du sabbat » ; « passer ses sabbats dans la même débauche qu’auparavant »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

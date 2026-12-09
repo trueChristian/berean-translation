@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 17515
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 925,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 732,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11607,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10504,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12532
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "প্রথম উদ্ধৃতির পরের দ্বিতীয় শাস্ত্র-উদ্ধৃতি",
+      "location": "Romans quotation, second blockquote after the paragraph beginning “I know this verse…”",
       "severity": "major",
-      "source_quote": "“And when they had ordained them elders in every church... (Ro 13:23)”",
-      "suggested_fix": "উদ্ধৃতির শেষে “(প্রেরিত 14:23)” লিখুন। উদ্ধৃতিটি প্রেরিত 14:23-এর; রোমীয় 13:23 নয়।",
-      "translation_quote": "“আর প্রত্যেক মণ্ডলীতে তাঁদের প্রাচীন নিযুক্ত করে... (রো 13:23)”"
+      "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.” (Ro 13:23)",
+      "suggested_fix": "Keep the printed source reference, using the Bengali book name: “...।” (রোমীয় 13:23)",
+      "translation_quote": "“আর প্রত্যেক মণ্ডলীতে তাঁদের প্রাচীন নিযুক্ত করে, উপবাসসহ প্রার্থনা করার পর, তাঁরা যাঁর ওপর বিশ্বাস করেছিলেন সেই প্রভুর হাতে তাঁদের সমর্পণ করলেন।” (প্রেরিত 14:23)"
     }
   ],
+  "finished_at": "2026-12-09T22:28:21+00:00",
   "id": "88d87a1e22d97afc092eb74345a71687",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ben",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091215,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "74c457f5005601a5708420deaf12d8c74f6c06ebd62d74ee4b0a0d2931a3918e",
   "translation_model_actual": "gpt-6-luna"

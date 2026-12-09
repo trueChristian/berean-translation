@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e25d961-ad3d-48a7-99a1-15d648d8b3aa",
+    "response_id": "chatcmpl-EtKEjXI2BTk1AU8Py0lUfr2WNtUfy",
+    "usage": {
+      "completion_tokens": 244,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25536
+    }
+  },
+  "received_at": "2026-12-09T22:27:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "«Η κατ’ οίκον Εκκλησία της Κίνας», δεύτερη παράγραφος",
+        "severity": "major",
+        "source_quote": "“Reading his book, Spiritual Authority, you will quickly see that he would have seen this kind of talk against delegated spiritual authority as nothing less than the work of the devil.”",
+        "suggested_fix": "«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την αμφισβήτηση της ανατεθειμένης πνευματικής εξουσίας έργο του διαβόλου και τίποτε λιγότερο.»",
+        "translation_quote": "«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την επίθεση στην εξουσία που έχει ανατεθεί από τον Θεό ως έργο του διαβόλου και τίποτε λιγότερο.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

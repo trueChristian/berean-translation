@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5521
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 437,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 405,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3915,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2812,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4352
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, first paragraph, sentence beginning «Ένιωσα ότι ίσως…»",
-      "severity": "major",
-      "source_quote": "“...taking more effort to find those examples of radical faith and pure worship around us, and tell how it is lived out today practically in real lives.”",
-      "suggested_fix": "Replace «και να περιγράφω πώς αυτή βιώνεται πρακτικά σήμερα, στην αληθινή ζωή» with «και να δείχνω πώς βιώνεται έμπρακτα σήμερα στην καθημερινή ζωή» to retain the source’s meaning of explaining how these examples are lived out in real lives.",
-      "translation_quote": "«...παραδείγματα ριζοσπαστικής πίστης και καθαρής λατρείας και να περιγράφω πώς αυτή βιώνεται πρακτικά σήμερα, στην αληθινή ζωή.»"
-    },
-    {
-      "location": "HTML, first paragraph, final sentence",
-      "severity": "major",
-      "source_quote": "“...I’ll just have to wear something like a surgical mask and gown!”",
-      "suggested_fix": "Replace «χειρουργική μάσκα και ποδιά» with «χειρουργική μάσκα και ιατρική ρόμπα»; the source refers to a medical gown, not an apron.",
-      "translation_quote": "«...κάτι σαν χειρουργική μάσκα και ποδιά!»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:37+00:00",
   "id": "25296febfb4d5dc4b97e3db8be5e4149",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ell",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086799,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2fdbb8f51ef5b241daf54ec2cf8ea5f73a974a7641036b021c8c4dfb42583e15",
   "translation_model_actual": "gpt-6-luna"

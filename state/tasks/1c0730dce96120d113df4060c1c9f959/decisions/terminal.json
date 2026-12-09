@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML، پیراگراف 4",
+      "severity": "major",
+      "source_quote": "“He fought with death; he died hard; but he died a Christian.”",
+      "suggested_fix": "«اس نے موت سے لڑائی کی؛ اس کی جان مشکل سے نکلی؛ لیکن وہ مسیحی ہی مرا۔»",
+      "translation_quote": "«وہ موت سے لڑا؛ اُس نے بڑی مشکل سے جان دی؛ لیکن وہ مسیحی ہی مرا۔»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

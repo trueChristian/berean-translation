@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پیراگراف 6\",\"severity\":\"major\",\"source_quote\":\"a coveted position sitting in the city gate\",\"suggested_fix\":\"شہر کے دروازے پر بیٹھنے کا ایک مطلوبہ عہدہ\",\"translation_quote\":\"شہر کے دروازے پر بیٹھنے کا مطلوبہ منصب\"},{\"location\":\"پیراگراف 11\",\"severity\":\"major\",\"source_quote\":\"He was spending a significant amount of time on his knees\",\"suggested_fix\":\"وہ گھٹنوں کے بل بیٹھ کر خاصا وقت گزار رہا تھا\",\"translation_quote\":\"وہ گھٹنوں پر جھک کر خاصا وقت ... گزار رہا تھا\"},{\"location\":\"پیراگراف 12\",\"severity\":\"major\",\"source_quote\":\"with nothing but the clothes on his back and only part of his family\",\"suggested_fix\":\"صرف اپنے بدن کے کپڑوں اور اپنے خاندان کے چند افراد کے ساتھ\",\"translation_quote\":\"وہ صرف وہی کپڑے لے کر بچ نکلا جو اس کے تن پر تھے، اور اپنے خاندان کے بھی صرف کچھ افراد کے ساتھ\"},{\"location\":\"پیراگراف 14\",\"severity\":\"major\",\"source_quote\":\"Let the sodomites have Sodom to themselves, or fight it out with the Mormons if they wish\",\"suggested_fix\":\"سدومیوں کو سدوم اپنے پاس رکھنے دیں، یا اگر وہ چاہیں تو مورمنوں سے لڑتے رہیں\",\"translation_quote\":\"ہم جنس پرستوں کو سدوم اپنے پاس رکھنے دیں، یا اگر چاہیں تو مورمنوں سے لڑتے رہیں\"},{\"location\":\"پیراگراف 14\",\"severity\":\"major\",\"source_quote\":\"without us Christians sitting in the city gates making a nuisance of ourselves\",\"suggested_fix\":\"اور ہم مسیحی شہر کے دروازوں پر بیٹھ کر خود کو ان کے لیے باعثِ زحمت نہ بنائیں\",\"translation_quote\":\"ہم مسیحی شہر کے دروازوں پر بیٹھ کر خود کو ان کے لیے باعثِ زحمت نہ بنائیں\"},{\"location\":\"پیراگراف 15\",\"severity\":\"major\",\"source_quote\":\"My kingdom is not of this world: if My kingdom were of this world, then would My servants fight....\",\"suggested_fix\":\"’’میری بادشاہی اس دنیا کی نہیں؛ اگر میری بادشاہی اس دنیا کی ہوتی تو میرے خادم لڑتے....‘‘\",\"translation_quote\":\"’’میری بادشاہی اس دنیا کی نہیں؛ اگر میری بادشاہی اس دنیا کی ہوتی تو میرے خادم لڑتے....‘‘\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2611,
+    "content_evidence_truncated": false,
+    "content_sha256": "51d1aea756c33a52012175d7b530cf59fbb6069d9015b0bbcc0e4bf7e779c1d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5193
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

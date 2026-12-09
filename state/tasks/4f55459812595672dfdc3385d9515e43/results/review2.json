@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93c164fb-7d13-405c-b905-e1c5f9699f18",
+    "response_id": "chatcmpl-EtKExJrru84E3dUEUDGg0iUoA8l36",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5647
+    }
+  },
+  "received_at": "2026-12-09T22:28:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“Yet we are commanded to ‘grow in the grace and knowledge of the Lord Jesus Christ.’ We are commanded to love God with all of our mind.”",
+        "suggested_fix": "„Dabei sind wir geboten, ‚in der Gnade und Erkenntnis unseres Herrn Jesus Christus zu wachsen‘. Wir sind geboten, Gott mit unserem ganzen Verstand zu lieben.“",
+        "translation_quote": "„Dabei sind wir aufgefordert, ‚in der Gnade und Erkenntnis unseres Herrn Jesus Christus zu wachsen‘. Wir sind aufgefordert, Gott mit unserem ganzen Verstand zu lieben.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

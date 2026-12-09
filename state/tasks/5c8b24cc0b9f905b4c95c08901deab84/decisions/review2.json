@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “The narratives of Scripture…”",
+      "severity": "major",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "Replace «vokse i nåde og kjennskap til vår Herre og frelser Jesus Kristus» with «vokse i nåde og kjennskap til vår Herre Jesus Kristus».",
+      "translation_quote": "«vokse i nåde og kjennskap til vår Herre og frelser Jesus Kristus»"
+    },
+    {
+      "location": "Paragraph beginning “There is no truth…”",
+      "severity": "major",
+      "source_quote": "“everything that pertains to life and godliness comes through the true knowledge of him who has called us”",
+      "suggested_fix": "Add «sanne» before «kunnskapen»: «alt som tjener til liv og gudsfrykt, gjennom den sanne kunnskapen om ham som kalte oss».",
+      "translation_quote": "«alt som tjener til liv og gudsfrykt, gjennom kunnskapen om ham som kalte oss»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

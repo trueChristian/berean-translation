@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf kutipan tentang Bunyan dan tetangganya",
+      "severity": "minor",
+      "source_quote": "“a new and religious man”",
+      "suggested_fix": "Ganti dengan “orang yang baru saja menjadi religius” agar maknanya tidak terbaca sebagai “orang baru”.",
+      "translation_quote": "“orang baru yang religius”"
+    },
+    {
+      "location": "Paragraf tentang Bunyan yang memutuskan menikmati kesenangan dosa",
+      "severity": "minor",
+      "source_quote": "“as rapidly and intensely as possible”",
+      "suggested_fix": "Gunakan “secepat dan sepuas-puasnya” atau padanan alami lain yang mempertahankan makna ‘secepat dan seintens mungkin’.",
+      "translation_quote": "“secepat dan seintens mungkin”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

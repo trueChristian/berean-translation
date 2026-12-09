@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «يريد الله لنا أن نكون شعبًا طاهرًا وقديسًا»\",\"severity\":\"major\",\"source_quote\":\"“There is none righteous, no, not one!” (Romans 33:10)\",\"suggested_fix\":\"«ليس بار ولا واحد!» (رومية 33:10)\",\"translation_quote\":\"«ليس بار ولا واحد!» (رومية 3:10)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0e583601052dd6811065c4ebad22c60230eb49e388bf7c8a0272133c5c9b2ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8526,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7423,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9156
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

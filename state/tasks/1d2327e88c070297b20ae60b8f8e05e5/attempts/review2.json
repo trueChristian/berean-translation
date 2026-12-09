@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تبدأ «ومن أهم الصفات...»\",\"severity\":\"major\",\"source_quote\":\"“The very heart of the Gospel is the need to be self abased.”\",\"suggested_fix\":\"«إن جوهر الإنجيل نفسه هو ضرورة أن يتضع المرء»\",\"translation_quote\":\"«إن جوهر الإنجيل نفسه هو ضرورة اتضاع الذات»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 449,
+    "content_evidence_truncated": false,
+    "content_sha256": "07e7ee6b17529f234feaca0037d9fe84deac6e84378b61c16483eda2a67e3ce0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 102,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6964
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

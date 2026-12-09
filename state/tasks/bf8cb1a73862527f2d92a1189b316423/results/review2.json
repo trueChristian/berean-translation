@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "158e284e-505f-4d74-b00c-f88685ba1eee",
+    "response_id": "chatcmpl-EtKEm3lO0jOurnVoZa5WVSlp8GXEp",
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6839
+    }
+  },
+  "received_at": "2026-12-09T22:28:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe, citation sur Elstow Green, paragraphe sur le sermon et paragraphe sur les divertissements du sabbat",
+        "severity": "major",
+        "source_quote": "“it is Sabbath evening”; “the sin of Sabbath-breaking”; “to spend his Sabbaths in the same riot as before.”",
+        "suggested_fix": "Dans ces passages, traduire « Sabbath » par « dimanche » pour rendre le sens historique, par exemple « le dimanche soir », « le péché de profaner le dimanche » et « passer ses dimanches dans la même débauche qu’auparavant ».",
+        "translation_quote": "« c’est le soir du sabbat » ; « le péché de profanation du sabbat » ; « passer ses sabbats dans la même débauche qu’auparavant »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

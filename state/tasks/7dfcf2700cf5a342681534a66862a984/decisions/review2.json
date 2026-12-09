@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "শেষের মূল কাহিনির অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "he was happier than he had ever been in his life!",
+      "suggested_fix": "শেষে যখন তিনি আবার বিছানায় গেলেন, তখন জীবনে এর আগে কখনো এত সুখী হননি!",
+      "translation_quote": "শেষে যখন তিনি আবার বিছানায় গেলেন, তখন জীবনে এর আগে কখনো না-হওয়া সুখী ছিলেন!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

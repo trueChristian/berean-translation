@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third letter, paragraph beginning “Nous, à notre époque moderne”\",\"severity\":\"minor\",\"source_quote\":\"“the humble truth of another brother”\",\"suggested_fix\":\"“la vérité humble d’un autre frère” → “la vérité présentée humblement par un autre frère”\",\"translation_quote\":\"“la vérité humble d’un autre frère”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 423,
+    "content_evidence_truncated": false,
+    "content_sha256": "437927f1850b6153b2f1debff7c3b1bbde50940af1b5b6081fe9c6873915a182",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3250,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2147,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3993
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

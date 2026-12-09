@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 16321
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 947,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 721,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10809,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9706,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11756
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[5]: source /article[1]/blockquote[1]/p[1]/br[3] ('start', 'br', ()); translation /article[1]/blockquote[1]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Isaiah 61:3 quotation",
+      "severity": "major",
+      "source_quote": "“to give unto them beauty for ashes”",
+      "suggested_fix": "”انہیں راکھ کے بدلے جمال، ماتم کے بدلے خوشی کا تیل، اور شکستہ روح کے بدلے حمد کا لباس دیا جائے؛",
+      "translation_quote": "”... انہیں راکھ کے بدلے سہرا، ماتم کے بدلے خوشی کا تیل، اور شکستہ روح کے بدلے حمد کا لباس دیا جائے؛"
+    },
+    {
+      "location": "Narrative paragraph about the Sunday morning song service",
+      "severity": "major",
+      "source_quote": "“I believe, Lord, help my unbelief.”",
+      "suggested_fix": "”خداوند، میں ایمان لاتا ہوں؛ میری بے ایمانی میں مدد کر۔“",
+      "translation_quote": "”خداوند، میں ایمان لاتا ہوں؛ میری بے ایمانی کا علاج کر۔“"
     }
   ],
+  "finished_at": "2026-12-09T22:28:28+00:00",
   "id": "aa675ffefbfab390c538be6e2985285f",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "urd",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2ad049b6c81cd8aea8799a019e45535ca61a15153bb209bac9b93748bd0f0761.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.09085,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cca3ef2199c89897618ac8ec50c5662eb64ef109ae4fd83c893764c56dc695a3",
   "translation_model_actual": "gpt-6-luna"

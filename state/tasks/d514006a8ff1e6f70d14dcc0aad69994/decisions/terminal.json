@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Ronald Martin quotation, sentence about oaths that harmed the person who made them",
+      "severity": "major",
+      "source_quote": "“Oaths that turned out in be for the hurt of the one who uttered them stood (Ps 15:41).”",
+      "suggested_fix": "Replace “(Zab. 15:4)” with “(Zab. 15:41)” to preserve the printed reference numbers.",
+      "translation_quote": "“Viapo ambavyo baadaye vilimdhuru aliyekuwa ameviapa vilibaki (Zab. 15:4).”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, four repeated questions after the paragraphs on sin, salvation, holiness, and danger\",\"severity\":\"minor\",\"source_quote\":\"“ARE YOU ASLEEP?”\",\"suggested_fix\":\"Replace “SCHLAFEN SIE ÜBERHAUPT?” with “SCHLAFEN SIE?” at each occurrence to preserve the source’s direct question without adding emphasis.\",\"translation_quote\":\"“SCHLAFEN SIE ÜBERHAUPT?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 450,
+    "content_evidence_truncated": false,
+    "content_sha256": "56bd94ec57794deba9f451e5dc19a4d2c632214d098d4c0e60d25641fd736dab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8355,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7252,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9149
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85c263ec-b917-4d2b-87a7-a78fc7862bb5",
+    "response_id": "chatcmpl-EtKEijeBLzKUZVVxENNjST1G0MxNq",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7810
+    }
+  },
+  "received_at": "2026-12-09T22:27:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Ο Θεός δεν είναι τεμπέλης”",
+        "severity": "minor",
+        "source_quote": "“with his exacting passion”",
+        "suggested_fix": "με τον σχολαστικό του ζήλο",
+        "translation_quote": "«με την ακριβολογημένη του ορμή»"
+      },
+      {
+        "location": "HTML, paragraph beginning “Πολλοί άνθρωποι έχουν ζήλο”",
+        "severity": "minor",
+        "source_quote": "“the arduous demands of frontier life”",
+        "suggested_fix": "τις σκληρές απαιτήσεις της ζωής σε απομακρυσμένες περιοχές",
+        "translation_quote": "«τις σκληρές απαιτήσεις της ζωής στα σύνορα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

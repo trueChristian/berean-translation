@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"“Forsake not thy mercies.”\",\"suggested_fix\":\"«Μην εγκαταλείψεις τα ελέη Του.»\",\"translation_quote\":\"«Μην εγκαταλείψεις το έλεός σου.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 325,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a9360b8f1e0990e972806f21d285c56c40c07000fb87509a8eb7f96b276835d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10741
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

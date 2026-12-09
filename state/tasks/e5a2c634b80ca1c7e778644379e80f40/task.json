@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 18559
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 935,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 763,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12248,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11145,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13183
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[7]: source /article[1]/p[2]/sup[1] ('start', 'sup', ()); translation /article[1]/p[2] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph beginning “This Kingdom was ushered in…”",
+      "severity": "major",
+      "source_quote": "“This Kingdom was ushered in 2000 years ago by its King, Jesus Christ.”",
+      "suggested_fix": "Replace “בידי מלכה, ישוע המשיח” with “בידי המלך שלה, ישוע המשיח” to convey “by its King”; also render “was ushered in” as “החלה” or “נכנסה לתוקף” rather than “נוסדה.”",
+      "translation_quote": "“מלכות זו נוסדה לפני 2,000 שנה בידי מלכה, ישוע המשיח.”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:35+00:00",
   "id": "e5a2c634b80ca1c7e778644379e80f40",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "heb",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/32a853d80b133fcd40125ffb5e0292470de3c602e58ea6346efd8e0370078025.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.092178,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
   "translation_model_actual": "gpt-6-luna"

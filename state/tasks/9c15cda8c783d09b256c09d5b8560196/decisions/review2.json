@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Quote following the paragraph beginning “I know this verse…”",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+      "suggested_fix": "Change the reference to «(Πραξ 14:23)»; the quoted passage is Acts 14:23, not Romans 13:23.",
+      "translation_quote": "«Και αφού χειροτόνησαν πρεσβυτέρους σε κάθε εκκλησία...». (Ρω 13:23)"
+    },
+    {
+      "location": "Paragraph beginning “Compare your life with the Scriptures”",
+      "severity": "minor",
+      "source_quote": "“a zealous, dogmatic spirit is not.”",
+      "suggested_fix": "Use «αλλά ο ζήλος και το δογματικό πνεύμα δεν είναι» to correct the grammatical form.",
+      "translation_quote": "«Η υπομονή είναι καρπός του Πνεύματος, αλλά το ζήλο και το δογματικό πνεύμα δεν είναι.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39bfd7c3-10e2-4aed-aa8a-94cea98d95ac",
+    "response_id": "chatcmpl-EtKElSH4Y4EcWM4IVLa6286PfZib1",
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3435,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2332,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4082
+    }
+  },
+  "received_at": "2026-12-09T22:28:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Jeg ber innstendig alle …»",
+        "severity": "major",
+        "source_quote": "«… ask Him to-day, upon their knees, if He has not some work for them to do now.»",
+        "suggested_fix": "Endre til «… spørre ham i dag, på kne, om han har et arbeid de skal gjøre nå.»",
+        "translation_quote": "«… spørre ham i dag, på kne, om han ikke har et arbeid de skal gjøre nå.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

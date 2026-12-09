@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, ‘자녀를 훈육하십시오’ 단락, 잠언 13:24 인용\",\"severity\":\"minor\",\"source_quote\":\"“he that loveth him chasteneth him betimes (speedily)”\",\"suggested_fix\":\"“아들을 사랑하는 자는 속히 징계하느니라”처럼 ‘속히’의 의미를 살려 번역하십시오.\",\"translation_quote\":\"“아들을 사랑하는 자는 근실히 징계하느니라”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 471,
+    "content_evidence_truncated": false,
+    "content_sha256": "353967be3c669de2630cf7023254e136f99495d2629a8c201fdf603c1ffba45a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8720,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7617,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9430
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

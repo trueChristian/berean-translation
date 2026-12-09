@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الثانية\",\"severity\":\"major\",\"source_quote\":\"There is no question of creed or of dogma in this movement.\",\"suggested_fix\":\"ليست هذه الحركة مسألة عقيدة أو مذهب.\",\"translation_quote\":\"لا مجال في هذه الحركة للخلاف حول العقيدة أو المذهب.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "8528af23218800b6dc4637d5cf33136ec0272bdabe0fa263eaf7a3129fc536d4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3986
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

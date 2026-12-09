@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 13256
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf tentang penghakiman dosa, kutipan Kejadian 6:5-6",
-      "severity": "major",
-      "source_quote": "“And GOD saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.., and it grieved him at his heart.”",
-      "suggested_fix": "Terjemahkan kutipan sesuai isi sumber, misalnya: “TUHAN melihat, bahwa kejahatan manusia besar di bumi dan bahwa segala kecenderungan pikiran hatinya selalu jahat semata-mata, dan hal itu menyedihkan hati-Nya.” Jangan menambahkan pernyataan bahwa TUHAN menyesal telah menjadikan manusia.",
-      "translation_quote": "“TUHAN melihat, bahwa kejahatan manusia besar di bumi dan bahwa segala kecenderungan hatinya selalu membuahkan kejahatan belaka... maka menyesallah TUHAN, bahwa Ia telah menjadikan manusia di bumi, dan hal itu memilukan hati-Nya.”"
     },
     {
-      "location": "Paragraf tentang standar kekudusan Allah, kutipan Roma 33:10",
-      "severity": "major",
-      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
-      "suggested_fix": "Pertahankan nomor referensi yang tercetak dalam sumber: ubah “(Roma 3:10)” menjadi “(Roma 33:10)”.",
-      "translation_quote": "“Tidak ada yang benar, seorang pun tidak!” (Roma 3:10)"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1016,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 869,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8857,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7754,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9873
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Bagian “3. Repent of Your Sin.”, kutipan Kisah Para Rasul 3:19",
+      "severity": "major",
+      "source_quote": "“Repent ye therefore, and be converted, that your sins may be blotted out.”",
+      "suggested_fix": "Allah memerintahkan, “Karena itu bertobatlah dan berbaliklah, supaya dosamu dihapuskan.”",
+      "translation_quote": "“Karena itu sadarlah dan bertobatlah, supaya dosamu dihapuskan.”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:27:27+00:00",
   "id": "06a1aff539403551e34b65a07c80be35",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ind",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.0899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

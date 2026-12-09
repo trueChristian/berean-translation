@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c02abe1e-e401-42a4-aa54-6b4dc3854ea9",
+    "response_id": "chatcmpl-EtKEmTbga9cfXQLVKDVvhNiIQu7mX",
+    "usage": {
+      "completion_tokens": 346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3426,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2323,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3772
+    }
+  },
+  "received_at": "2026-12-09T22:28:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2",
+        "severity": "major",
+        "source_quote": "“every representation of conservative Anabaptist”",
+        "suggested_fix": "Ganti “orang-orang dari setiap kelompok Anabaptis konservatif” dengan “perwakilan dari setiap kelompok Anabaptis konservatif” agar makna perwakilan beragam kelompok tidak berubah menjadi semua orang dari kelompok-kelompok itu.",
+        "translation_quote": "“orang-orang dari setiap kelompok Anabaptis konservatif”"
+      },
+      {
+        "location": "Paragraf 3",
+        "severity": "major",
+        "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+        "suggested_fix": "Ganti bagian ini dengan “buku-buku yang bertujuan merangkul gereja rumah dan gerakan Kristen radikal ke dalam lingkupnya” untuk mempertahankan makna kelompok/buku itu menarik kedua gerakan tersebut ke dalam lingkupnya.",
+        "translation_quote": "“buku-buku yang bertujuan menarik gereja rumah dan gerakan Kristen radikal ke dalam lingkupnya”"
+      },
+      {
+        "location": "Paragraf 5",
+        "severity": "minor",
+        "source_quote": "“early Christian trials and martyrs”",
+        "suggested_fix": "Ganti “kisah pencobaan dan para martir Kristen mula-mula” dengan “kisah-kisah penganiayaan dan para martir Kristen mula-mula” agar “trials” dalam konteks sejarah Kristen lebih tepat disampaikan sebagai penganiayaan.",
+        "translation_quote": "“kisah pencobaan dan para martir Kristen mula-mula”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

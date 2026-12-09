@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Premier paragraphe, citation sur Elstow Green, paragraphe sur le sermon et paragraphe sur les divertissements du sabbat\",\"severity\":\"major\",\"source_quote\":\"“it is Sabbath evening”; “the sin of Sabbath-breaking”; “to spend his Sabbaths in the same riot as before.”\",\"suggested_fix\":\"Dans ces passages, traduire « Sabbath » par « dimanche » pour rendre le sens historique, par exemple « le dimanche soir », « le péché de profaner le dimanche » et « passer ses dimanches dans la même débauche qu’auparavant ».\",\"translation_quote\":\"« c’est le soir du sabbat » ; « le péché de profanation du sabbat » ; « passer ses sabbats dans la même débauche qu’auparavant »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 780,
+    "content_evidence_truncated": false,
+    "content_sha256": "027b5ddada6c95a75a3f7072b3581c833e9e9978b4c3470dc5a1a4427d4496fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1026,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 821,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6839
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

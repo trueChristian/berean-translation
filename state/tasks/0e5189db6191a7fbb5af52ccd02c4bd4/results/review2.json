@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c75e849b-6661-4037-bc64-1d6f03863990",
+    "response_id": "chatcmpl-EtKF6j8kgp81MiuhruPswkHFiTBd1",
+    "usage": {
+      "completion_tokens": 1004,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 707,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6513,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5410,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7517
+    }
+  },
+  "received_at": "2026-12-09T22:27:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, punkt 3, första stycket",
+        "severity": "minor",
+        "source_quote": "If you can go along with David in Psalm 119, where he speaks of his love and delight in God’s law, in your own experience; when a man feels in some good measure what David declares concerning himself towards the law of God, then may God’s law be said to be written in his heart.",
+        "suggested_fix": "Om du i din egen erfarenhet kan känna igen dig i Davids ord i Psalm 119, där han talar om sin kärlek till och glädje i Guds lag, och i någon mån känner det David säger om sin inställning till Guds lag, då kan man säga att Guds lag är skriven i ditt hjärta.",
+        "translation_quote": "Om du i din egen erfarenhet kan känna igen dig i Davids ord i Psalm 119, där han talar om sin kärlek till och glädje i Guds lag, då kan man säga att Guds lag är skriven i ditt hjärta. När en människa i någon mån känner det David säger om sin egen inställning till Guds lag, då kan man säga att Guds lag är skriven i hennes hjärta."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

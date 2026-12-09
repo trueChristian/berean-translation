@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d855f5d-c203-4420-8c64-489121882002",
+    "response_id": "chatcmpl-EtKEs46mDfWTbIXNPeHdptCywOPEE",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 807,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6047
+    }
+  },
+  "received_at": "2026-12-09T22:28:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 4",
+        "severity": "major",
+        "source_quote": "The same principle is true as to deeds of grace.",
+        "suggested_fix": "אותו עיקרון נכון גם ביחס למעשים הנובעים מחסד האל.",
+        "translation_quote": "אותו עיקרון נכון גם ביחס למעשי חסד."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

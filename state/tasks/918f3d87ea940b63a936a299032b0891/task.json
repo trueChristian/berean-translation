@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,89 @@
         },
         "total_tokens": 13199
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Kifungu cha 3",
-      "severity": "major",
-      "source_quote": "“Church of England” serving as youth workers",
-      "suggested_fix": "Kanisa la Anglikana” tukihudumu kama wafanyakazi wa vijana",
-      "translation_quote": "“Kanisa la Uingereza” tukihudumu kama wafanyakazi wa vijana"
     },
     {
-      "location": "Vifungu vya 3 na 6",
-      "severity": "major",
-      "source_quote": "“charismatic confusion” (kifungu cha 3); “the charismatic world has taken over the DRC” (kifungu cha 6)",
-      "suggested_fix": "Tumia “machafuko ya karismatiki” katika kifungu cha 3 na “ulimwengu wa karismatiki umetawala DRC” katika kifungu cha 6; “charismatic” haimaanishi moja kwa moja “Pentecostal.”",
-      "translation_quote": "“machafuko mengi ya kipentekoste” (kifungu cha 3); “ulimwengu wa kipentekoste umetawala DRC” (kifungu cha 6)"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 716,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8794,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7691,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9510
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Picha 1, maandishi mbadala (alt)",
+      "severity": "major",
+      "source_quote": "alt=\"Four children in a small cart\"",
+      "suggested_fix": "alt=\"Watoto wanne wakiwa kwenye mkokoteni mdogo\"",
+      "translation_quote": "alt=\"Watoto wanne ndani ya mkokoteni mdogo\""
+    },
+    {
+      "location": "Aya ya 2",
+      "severity": "major",
+      "source_quote": "“to come back to Namibia and be ‘nobody.’”",
+      "suggested_fix": "“kurudi Namibia na kuwa ‘mtu asiye na cheo.’”",
+      "translation_quote": "“kurudi Namibia na kuwa ‘si mtu yeyote.’”"
+    },
+    {
+      "location": "Aya ya 8",
+      "severity": "major",
+      "source_quote": "“My coworker’s wife was completely out of place and I felt it my duty to correct him and his wife.”",
+      "suggested_fix": "“Mke wa mfanyakazi mwenzangu alikuwa amepotoka kabisa, nami nilihisi kuwa ni wajibu wangu kumrekebisha yeye na mke wake.”",
+      "translation_quote": "“Mke wa mfanyakazi mwenzangu hakuwa kabisa katika nafasi yake, nami nilihisi kuwa ni wajibu wangu kumrekebisha yeye na mke wake.”"
+    },
+    {
+      "location": "Aya ya 10",
+      "severity": "major",
+      "source_quote": "“The very next day we were asked to leave the church, or repent.”",
+      "suggested_fix": "“Siku iliyofuata tu tuliombwa kuliacha kanisa au kutubu.”",
+      "translation_quote": "“Siku iliyofuata tu tuliombwa kuliacha kanisa au kutubu.”"
+    },
+    {
+      "location": "Aya ya 11",
+      "severity": "major",
+      "source_quote": "“the called out ones in Windhoek, who will stand for the truth of God’s Word.”",
+      "suggested_fix": "“wale walioitwa kutoka ulimwenguni huko Windhoek, watakaosimama kutetea kweli ya Neno la Mungu.”",
+      "translation_quote": "“wale walioitwa kutoka ulimwenguni huko Windhoek, watakaosimama kuitetea kweli ya Neno la Mungu.”"
+    },
+    {
+      "location": "Aya ya 15",
+      "severity": "major",
+      "source_quote": "“The Lord had me just where He wanted me, for in death there is life.”",
+      "suggested_fix": "“Bwana alikuwa amenifikisha mahali hasa aliponitaka, kwa maana katika kifo kuna uzima.”",
+      "translation_quote": "“Bwana alikuwa amenifikisha mahali hasa aliponitaka, kwa maana katika kifo kuna uzima.”"
+    },
+    {
+      "location": "Aya ya 17",
+      "severity": "major",
+      "source_quote": "“During every eight weeks my father travels all over Namibia”",
+      "suggested_fix": "“Kila baada ya wiki nane baba yangu husafiri kote Namibia”",
+      "translation_quote": "“Kila baada ya wiki nane baba yangu husafiri kote Namibia”"
+    },
+    {
+      "location": "Aya ya 19",
+      "severity": "major",
+      "source_quote": "“Yet Brother Flyod and other mission projects are all happening due to God’s cry.”",
+      "suggested_fix": "“Hata hivyo, Ndugu Flyod na miradi mingine ya umisionari yote inaendelea kwa sababu ya kilio cha Mungu.”",
+      "translation_quote": "“Hata hivyo, Ndugu Flyod na miradi mingine ya umisionari inaendelea kwa sababu ya wito wa Mungu.”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:28:25+00:00",
   "id": "918f3d87ea940b63a936a299032b0891",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swa",
@@ -175,7 +238,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +258,7 @@
     "total_reserved_usd": 0.089875,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
   "translation_model_actual": "gpt-6-luna"

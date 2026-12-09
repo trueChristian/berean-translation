@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پاراگراف 10، شارلٹ سے شادی کے اقتباس میں\",\"severity\":\"major\",\"source_quote\":\"“it neither found them nor made them equal.”\",\"suggested_fix\":\"”اس نے نہ انہیں برابر پایا اور نہ انہیں برابر بنایا۔“\",\"translation_quote\":\"”اس نے نہ انہیں پہلے سے خوش پایا اور نہ انہیں برابر بنایا۔“\"},{\"location\":\"پاراگراف 12، لارڈ واروک کی شخصیت\",\"severity\":\"major\",\"source_quote\":\"“rough and loose in character”\",\"suggested_fix\":\"”جس کا کردار درشت اور بدچلن تھا“\",\"translation_quote\":\"”جس کا کردار سخت اور آزاد منش تھا“\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 794,
+    "content_evidence_truncated": false,
+    "content_sha256": "f065eec85e480fe5cd75e066814650517753ba40f5e7a0373bccac32bcf263ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6626,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5523,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7431
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

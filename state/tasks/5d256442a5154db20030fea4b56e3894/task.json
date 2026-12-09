@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 11962
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 756,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 718,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8210,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7107,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8966
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Alinea onder ‘Disciplineer je kinderen’, citaat bij Spr. 19:18",
-      "severity": "major",
-      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
-      "suggested_fix": "‘Tuchtig uw zoon zolang er hoop is, en laat u niet weerhouden door zijn geween.’",
-      "translation_quote": "‘Tuchtig uw zoon, want er is hoop, maar laat uw ziel niet verlangen naar zijn dood’"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:07+00:00",
   "id": "5d256442a5154db20030fea4b56e3894",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "nld",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.090126,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

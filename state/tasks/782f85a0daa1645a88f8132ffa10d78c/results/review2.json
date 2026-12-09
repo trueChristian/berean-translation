@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8fd86f46-39bf-47b6-9b00-b2b14f935967",
+    "response_id": "chatcmpl-EtKEqyPpwRAqxkKh5yw4px2lNVysp",
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 434,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4590
+    }
+  },
+  "received_at": "2026-12-09T22:28:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第2段",
+        "severity": "minor",
+        "source_quote": "conventional churches with professionally trained ministers",
+        "suggested_fix": "像我们这样的教会，其讲道质量不应比那些牧者受过专业训练的传统教会差分毫。",
+        "translation_quote": "像我们这样的教会，其讲道质量不应比那些有受过专业训练的牧者的传统教会差分毫。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

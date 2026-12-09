@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 4553
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragrafo che inizia «Ancora, quando si parla di opere»",
-      "severity": "major",
-      "source_quote": "«through faith in Christ the crucified one»",
-      "suggested_fix": "Sostituire «per mezzo della fede in Cristo crocifisso» con «per mezzo della fede in Cristo crocifisso» è già presente; per chiarire il nesso con «allontanarsi», rendere «allontanarsi ... per mezzo della fede» come «un distacco ... che avviene per mezzo della fede in Cristo crocifisso»",
-      "translation_quote": "«Ciò significa allontanarsi dalle opere, dalle creature e da se stessi, per mezzo della fede in Cristo crocifisso.»"
     },
     {
-      "location": "HTML, paragrafo dopo l’elenco delle citazioni di Luca e Marco",
-      "severity": "major",
-      "source_quote": "«All who would believe in Him should not perish in their death, but be delivered from death.»",
-      "suggested_fix": "Rendere «non perissero nella morte» con «non perissero, ma fossero liberati dalla morte», mantenendo il contrasto espresso dall’originale.",
-      "translation_quote": "«affinché tutti coloro che avrebbero creduto in lui non perissero nella morte, ma fossero liberati dalla morte.»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 211,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3384,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2281,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3595
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragrafo sotto «Farisei»",
+      "severity": "major",
+      "source_quote": "“is reckoned unto righteousness (Rom. 4)”",
+      "suggested_fix": "Sostituire «è considerata giustizia» con «è considerata giustizia»? La resa va precisata come «è computata come giustizia (Romani 4)».",
+      "translation_quote": "“è considerata giustizia (Romani 4)”"
+    },
+    {
+      "location": "HTML, paragrafo sotto «Scribi»",
+      "severity": "major",
+      "source_quote": "“should not perish in their death, but be delivered from death”",
+      "suggested_fix": "Ripristinare il riferimento alla loro morte: «non perissero nella loro morte, ma fossero liberati dalla morte».",
+      "translation_quote": "“non perissero, ma fossero liberati dalla morte”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:27:37+00:00",
   "id": "24a00310df66a333c507094e83f912ab",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ita",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.086765,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "2bcbf2b19332da78dee75d596ee52f345dc6c351d93715ac21d7ec942d4c9ef8",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 6618
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 820,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 662,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4899,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3796,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5719
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “O Apóstolo oferece o remédio”",
+      "location": "List of Scripture quotations, seventh item",
       "severity": "major",
-      "source_quote": "“The Reward to Whom we look for all things that were done through Him and unto Him.”",
-      "suggested_fix": "Replace “A recompensa de quem esperamos receber tudo o que foi feito por meio dele e para ele” with “Aquele que é a recompensa e a quem buscamos, por tudo o que foi feito por meio dele e para ele.”",
-      "translation_quote": "“A recompensa de quem esperamos receber tudo o que foi feito por meio dele e para ele.”"
+      "source_quote": "“If we be dead with Christ....”",
+      "suggested_fix": "“Se estamos mortos com Cristo....”",
+      "translation_quote": "“Se morremos com Cristo....”"
+    },
+    {
+      "location": "Paragraph beginning “The Apostle gives the remedy,” sentence beginning “He is the Author and Finisher”",
+      "severity": "major",
+      "source_quote": "“The Beginning from Whom all flows.”",
+      "suggested_fix": "“O princípio de quem tudo flui.”",
+      "translation_quote": "“O princípio de quem tudo flui.”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:16+00:00",
   "id": "7e528f97b868c313168a4382b777741e",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "por",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.087945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

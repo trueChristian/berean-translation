@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ae1c8ac-ed04-4dcc-9c11-d691fe15f498",
+    "response_id": "chatcmpl-EtKEkKE3y3KmAYtrXt5BtpYHzcZzc",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7172
+    }
+  },
+  "received_at": "2026-12-09T22:27:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "The Author of Pilgrim’s Progress",
+        "suggested_fix": "کتاب «Pilgrim’s Progress» کے مصنف",
+        "translation_quote": "عازمِ سفرِ زائر کے مصنف"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

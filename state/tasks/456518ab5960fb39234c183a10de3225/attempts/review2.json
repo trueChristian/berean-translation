@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kutipan penutup\",\"severity\":\"major\",\"source_quote\":\"“I will sing unto the LORD as long as I live: I will sing praise to my God while I have my being.” Psalm 14:33\",\"suggested_fix\":\"“Aku akan menyanyi bagi TUHAN seumur hidupku: aku akan bermazmur bagi Allahku selama aku masih ada.” Mazmur 14:33\",\"translation_quote\":\"“Aku akan menyanyi bagi TUHAN seumur hidupku: aku akan bermazmur bagi Allahku selama aku masih ada.” Mazmur 104:33\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 524,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0dd4dffa97e0ae5fd37df43c9b239e71b20b2139e3116730ffa4dc6373bdb52",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 481,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 328,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10700
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

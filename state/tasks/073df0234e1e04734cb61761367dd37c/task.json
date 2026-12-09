@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 13244
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 841,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 803,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8893,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7790,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9734
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “... it is appointed unto men once to die...”",
-      "severity": "major",
-      "source_quote": "“For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.” (2 Corinthians 5:10)",
-      "suggested_fix": "Efter meningen om att var och en får igen för vad han har gjort, lägg till: ”Gud ska föra varje verk till dom, också allt som är dolt, vare sig det är gott eller ont.”",
-      "translation_quote": "”Vi måste alla träda fram inför Kristi domstol, så att var och en får igen för vad han har gjort i sitt jordiska liv, gott eller ont.” (Andra Korinthierbrevet 5:10)"
-    },
-    {
-      "location": "Paragraph beginning “Gud vill att vi ska vara ett rent och heligt folk.”",
-      "severity": "major",
-      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
-      "suggested_fix": "Ändra hänvisningen till ”(Romarbrevet 3:10)”; citatet identifierar Romarbrevet 3:10, medan kapitel 33 inte finns i Romarbrevet.",
-      "translation_quote": "”Det finns ingen rättfärdig, inte en enda!” (Romarbrevet 33:10)"
-    },
-    {
-      "location": "Paragraph beginning “Vad sägs om det här budet?”",
-      "severity": "minor",
-      "source_quote": "“he that hateth his brother is a murderer.” (1 (John 3:15)",
-      "suggested_fix": "Rätta parentesen i hänvisningen: ”(Första Johannesbrevet 3:15)”.",
-      "translation_quote": "”Den som hatar sin broder är en mördare.” (1 (Johannesbrevet 3:15)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:27+00:00",
   "id": "073df0234e1e04734cb61761367dd37c",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swe",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.0899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

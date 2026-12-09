@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"首段引文\",\"severity\":\"minor\",\"source_quote\":\"part of the “we” of Michael Sattler’s congregation at Horb\",\"suggested_fix\":\"若能成为迈克尔·萨特勒在霍尔布的会众这个“我们”群体中的一员\",\"translation_quote\":\"若能成为迈克尔·萨特勒在霍尔布的会众……中的一员\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "28cb70d1bf9f8e9f914a304ea061d1e75685bfb08c810ac1a1360f57cb4c93e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 601,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3834
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

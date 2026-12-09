@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 24466
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1453,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 999,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15434,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14331,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16887
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Throughout; heading “The Preparation Sleep” and subsequent references to “preparation sleep”",
+      "location": "Scripture quotations throughout, especially Genesis 2:19–22; Luke 2:39–42, 42–50, 51–52; 1 Timothy 2:1–4; Hebrews 13:15; and 1 Corinthians 7:2–28, 32–34",
       "severity": "major",
-      "source_quote": "“The Preparation Sleep”; “Preparation sleep is a sleep that is willing to die to self”; “We may not understand it all, but let’s prepare, germinate, grow, and increase”",
-      "suggested_fix": "Use a Hebrew phrase that clearly means sleep, not a year—for example, change “שנת ההכנה” to “תרדמת ההכנה” throughout, including the heading and references in the body.",
-      "translation_quote": "“שנת ההכנה”; heading: “שנת ההכנה.”"
-    },
-    {
-      "location": "Bible reading subsection; 2 Timothy reference",
-      "severity": "major",
-      "source_quote": "“2 Timothy 2:15 says”",
-      "suggested_fix": "Correct the reference to “טימותיאוס ב׳ ב׳:15” (or the conventional Hebrew form for 2 Timothy 2:15), keeping the quotation attached to that reference.",
-      "translation_quote": "“בטימותיאוס ב׳ ג׳:15 נאמר”"
-    },
-    {
-      "location": "Summary; Luke 3:22 quotation and following paragraph",
-      "severity": "major",
-      "source_quote": "“Thou art my beloved Son; in thee I am well pleased”; “Thou art My beloved Son, in whom I am well-pleased!”",
-      "suggested_fix": "Render the statement of divine approval as well-pleased, for example “אתה בני אהובי; בך אני שבע רצון,” and use the same wording in the following paragraph.",
-      "translation_quote": "“אַתָּה בְּנִי אֲהוּבִי, בְּךָ רָצִיתִי”; “אתה בני אהובי, בך רציתי!”"
+      "source_quote": "“And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam…” (Genesis 2:19–22); “And the child grew, and waxed strong in spirit…” (Luke 2:39–42); “I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks…” (1 Timothy 2:1–4).",
+      "suggested_fix": "Translate the quoted English passages as printed into contemporary Hebrew, preserving their meaning and all references, rather than substituting the wording of the Hebrew Bible. For example, render the Genesis and Luke quotations in clear contemporary Hebrew while retaining their cited chapter and verse numbers.",
+      "translation_quote": "״וַיִּצֶר יְהוָה אֱלֹהִים מִן־הָאֲדָמָה כָּל־חַיַּת הַשָּׂדֶה…״ (בראשית ב׳:19–22); ״וְהַיֶּלֶד גָּדֵל וְהִתְחַזֵּק בָּרוּחַ…״ (לוקס ב׳:39–42); ״לָכֵן אֲנִי מַפְצִיר לְהַעֲלוֹת תְּחִנּוֹת, תְּפִלּוֹת…״ (טימותיאוס א׳ ב׳:1–4)."
     }
   ],
+  "finished_at": "2026-12-09T22:27:29+00:00",
   "id": "0d974df712fd7d694afaacf6f60ba3de",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "heb",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.128496,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

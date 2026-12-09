@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "List of Scripture quotations, seventh item",
+      "severity": "major",
+      "source_quote": "“If we be dead with Christ....”",
+      "suggested_fix": "“Se estamos mortos com Cristo....”",
+      "translation_quote": "“Se morremos com Cristo....”"
+    },
+    {
+      "location": "Paragraph beginning “The Apostle gives the remedy,” sentence beginning “He is the Author and Finisher”",
+      "severity": "major",
+      "source_quote": "“The Beginning from Whom all flows.”",
+      "suggested_fix": "“O princípio de quem tudo flui.”",
+      "translation_quote": "“O princípio de quem tudo flui.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

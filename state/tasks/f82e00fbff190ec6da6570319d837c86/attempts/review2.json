@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Mafundisho kuhusu wazee; nukuu inayotangulia maelezo kuhusu desturi ya kanisa la kwanza\",\"severity\":\"major\",\"source_quote\":\"“And when they had ordained them elders in every church...” (Ro 13:23)\",\"suggested_fix\":\"Badili rejea “(Rum 13:23)” kuwa “(Mdo 14:23)”; nukuu hii inahusu kuwachagua wazee katika kila kanisa.\",\"translation_quote\":\"“Na walipokwisha kuwachagua wazee katika kila kanisa...” (Rum 13:23)\"},{\"location\":\"Maonyo kwa Wazee; aya kuhusu ufalme wa Yesu\",\"severity\":\"major\",\"source_quote\":\"“The natural person desires the fame, power, and honor that comes with a title”\",\"suggested_fix\":\"Badili “Mtu wa kawaida” kuwa “Mtu wa asili” ili kuhifadhi maana ya “the natural person,” badala ya kumaanisha mtu wa kawaida.\",\"translation_quote\":\"“Mtu wa kawaida hutamani umaarufu, mamlaka na heshima inayoambatana na cheo”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 940,
+    "content_evidence_truncated": false,
+    "content_sha256": "9104e07f24c9cb3c4b7c57544e1752d1fce6905192409113d57d430eab4621c1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1013,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12045
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

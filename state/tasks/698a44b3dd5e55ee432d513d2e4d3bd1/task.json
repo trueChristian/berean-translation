@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 13165
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 841,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 803,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8910,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7807,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9751
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “God wants us to be a pure and holy people”",
-      "severity": "major",
-      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
-      "suggested_fix": "“Daar is niemand regverdig nie, selfs nie een nie!” (Romeine 33:10)",
-      "translation_quote": "“Daar is niemand regverdig nie, selfs nie een nie!” (Romeine 3:10)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:10+00:00",
   "id": "698a44b3dd5e55ee432d513d2e4d3bd1",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "afr",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.089904,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

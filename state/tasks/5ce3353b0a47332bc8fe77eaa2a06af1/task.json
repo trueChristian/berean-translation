@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 17246
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 662,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 624,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11702,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10599,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12364
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Het boek Jakobus stelt de vraag”",
-      "severity": "major",
-      "source_quote": "“Ye lust, and have not: ye kill, and desire to have, and cannot obtain”",
-      "suggested_fix": "Vervang “u doodt en bent jaloers” door “u doodt en begeert te hebben” om de bronbetekenis van “desire to have” weer te geven.",
-      "translation_quote": "“U verlangt, maar u hebt niet; u doodt en bent jaloers, maar u kunt niets verkrijgen”"
-    },
-    {
-      "location": "HTML, paragraph beginning “Toen ik tot bekering kwam”",
-      "severity": "minor",
-      "source_quote": "“we decided to seek legal release from the Army”",
-      "suggested_fix": "Wijzig “onze wettelijke ontslag” in “ons wettelijk ontslag”.",
-      "translation_quote": "“besloten we als gewetensbezwaarden om onze wettelijke ontslag uit het leger aan te vragen”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:07+00:00",
   "id": "5ce3353b0a47332bc8fe77eaa2a06af1",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "nld",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.092165,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
   "translation_model_actual": "gpt-6-luna"

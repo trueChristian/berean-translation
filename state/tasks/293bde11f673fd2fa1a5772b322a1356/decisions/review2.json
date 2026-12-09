@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Then God answered my heart’s cry”",
+      "severity": "minor",
+      "source_quote": "“He sent us a Godly Home set from Charity Ministries.”",
+      "suggested_fix": "«Μας έστειλε το εκπαιδευτικό υλικό Godly Home από την Charity Ministries.»",
+      "translation_quote": "«Μας έστειλε μια σειρά μαθημάτων για το Godly Home από την Charity Ministries.»"
+    },
+    {
+      "location": "Paragraph beginning “God,” I said",
+      "severity": "minor",
+      "source_quote": "“the called out ones in Windhoek”",
+      "suggested_fix": "«εκείνους που έχουν κληθεί να ξεχωρίσουν στο Βίντχουκ»",
+      "translation_quote": "«τους κλητούς στο Βίντχουκ»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

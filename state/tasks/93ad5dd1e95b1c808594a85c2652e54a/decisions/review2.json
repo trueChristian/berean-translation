@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“the house church and radical Christian movement”",
+      "suggested_fix": "Replace “انقلابی مسیحی تحریک” with “ریڈیکل مسیحی تحریک” or “بنیاد پرست مسیحی تحریک” to avoid implying a political revolution.",
+      "translation_quote": "“گھریلو کلیسیا اور انقلابی مسیحی تحریک”"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“Methodist circuit riders”",
+      "suggested_fix": "Use wording that preserves their itinerant role, such as “میتھوڈسٹ مبلغین جو مختلف علاقوں میں سفر کر کے تبلیغ کرتے تھے”.",
+      "translation_quote": "“میتھوڈسٹ مبلغین”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

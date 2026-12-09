@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f6b04eb1-75fe-4dde-83a9-be10fc84a2da",
+    "response_id": "chatcmpl-EtKElqHRqi7E1HPrsD8HCbWHMbJEK",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21544,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20441,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22431
+    }
+  },
+  "received_at": "2026-12-09T22:28:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, the three quotations in the list citing Hebrews 13:7, 13:17, and 13:24",
+        "severity": "major",
+        "source_quote": "“Remember them which have the rule over you”; “Obey them that have the rule over you”; “Salute all them that have the rule over you”",
+        "suggested_fix": "Translate each occurrence so it preserves the source’s explicit idea of ruling or exercising authority, for example: “Dink aan dié wat oor julle heers,” “Gehoorsaam dié wat oor julle heers,” and “Groet dié wat oor julle heers.”",
+        "translation_quote": "“Dink aan julle voorgangers”; “Gehoorsaam julle voorgangers”; “Groet al julle voorgangers”"
+      },
+      {
+        "location": "HTML, Scripture references throughout; specifically 1 Thess 5:12-13, 1 Tim 3:4-5, 1 Peter 5:2-3, Titus 1:5, Acts 1:20, Acts 20:28, Hebrews 13:7, 13:17, 13:24, Phil 4:3, Gal 1:8, 1 John 4:1, and 2 Peter 1:16",
+        "severity": "minor",
+        "source_quote": "Examples include “(1 Peter 5:2-3)” and “(Acts 20:28).”",
+        "suggested_fix": "Use conventional Afrikaans Bible-book names in these references while retaining the exact chapter and verse numbers and ranges; for example, “(1 Petrus 5:2-3)” and “(Handelinge 20:28).”",
+        "translation_quote": "Examples include “(1 Peter 5:2-3)” and “(Acts 20:28).”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -68,39 +67,54 @@
         },
         "total_tokens": 10682
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 482,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6904,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5801,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7386
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "लेख, क्रमांकित सूची का पहला बिंदु, पहली अनुच्छेद",
+      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, पहला बिंदु",
       "severity": "major",
-      "source_quote": "“Amaziah did that which was right in the sight of the Lord, but not with a perfect heart all that he did was not acceptable to God, who searcheth the hearts and trieth the reins of the children of men”",
-      "suggested_fix": "अमस्याह ने प्रभु की दृष्टि में उचित काम किया, लेकिन पूरे मन से नहीं। वह सब जो उसने किया, परमेश्वर को स्वीकार्य नहीं था; परमेश्वर मनुष्यों की संतानों के हृदयों को खोजता और उनके अंतर्मन को परखता है।",
-      "translation_quote": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन पूरे मन से नहीं; उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था। वह मनुष्यों के बच्चों के हृदयों को जाँचता और उनकी अंतरतम भावनाओं को परखता है”"
+      "source_quote": "“Amaziah did that which was right in the sight of the Lord, but not with a perfect heart all that he did was not acceptable to God”",
+      "suggested_fix": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन उसका मन सिद्ध नहीं था; इसलिए उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था।”",
+      "translation_quote": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन पूरे मन से नहीं; उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था।”"
     },
     {
-      "location": "लेख, क्रमांकित सूची का दूसरा बिंदु, दूसरा अनुच्छेद",
+      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, दूसरा बिंदु",
       "severity": "major",
-      "source_quote": "“he that copies after Jesus Christ, after that copy which he has set us and which is delivered to us by the evangelists, is holy”",
-      "suggested_fix": "जो यीशु मसीह के उस उदाहरण का अनुसरण करता है जिसे उन्होंने हमारे लिए रखा और जिसे सुसमाचार-लेखकों ने हमें दिया, वह पवित्र है।",
-      "translation_quote": "“जो यीशु मसीह के बनाए हुए और सुसमाचार लेखकों द्वारा हमें दिए गए प्रतिरूप के अनुसार चलता है, वह पवित्र है।”"
+      "source_quote": "“wonderful instances of condescension, humility, meekness, lowliness, love to men, love to his enemies, charity and patience”",
+      "suggested_fix": "“दूसरों के प्रति कृपालुता, दीनता, नम्रता, विनम्रता, मनुष्यों से प्रेम, अपने शत्रुओं से प्रेम, उदारता और धीरज के आश्चर्यजनक उदाहरण”",
+      "translation_quote": "“दूसरों के प्रति कृपालुता, विनम्रता, नम्रता, दीनता, मनुष्यों से प्रेम, अपने शत्रुओं से प्रेम, उदारता और धीरज के आश्चर्यजनक उदाहरण”"
     },
     {
-      "location": "लेख, क्रमांकित सूची का दूसरा बिंदु, तीसरा अनुच्छेद",
+      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, तीसरा बिंदु",
       "severity": "major",
-      "source_quote": "“wonderful instances of condescension, humility, meekness, lowliness, love to men”",
-      "suggested_fix": "“दूसरों के प्रति कृपालुता, विनम्रता, नम्रता, दीनता और मनुष्यों से प्रेम के आश्चर्यजनक उदाहरण”",
-      "translation_quote": "“दूसरों के प्रति विनम्रता, नम्रता, दीनता, मनुष्यों से प्रेम”"
-    },
-    {
-      "location": "लेख, क्रमांकित सूची का तीसरा बिंदु, तीसरा अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“11 Cor. 3:3”",
-      "suggested_fix": "“2 कुरिन्थियों 3:3”",
-      "translation_quote": "“11 कुरिन्थियों 3:3”"
+      "source_quote": "“If you feel Christ’s Sermon upon the Mount engraver on the fleshly tables of your hearts”",
+      "suggested_fix": "“यदि तुम्हें मसीह का पहाड़ी उपदेश अपने हृदय की मांसल पट्टियों पर अंकित महसूस होता है”",
+      "translation_quote": "“यदि तुम्हें मसीह का पहाड़ी उपदेश अपने हृदय की मांसल पट्टियों पर अंकित महसूस होता है”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:06+00:00",
   "id": "581f56a55ef334c5520c91f039c821d7",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "hin",
@@ -209,7 +223,7 @@
     "total_reserved_usd": 0.088824,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

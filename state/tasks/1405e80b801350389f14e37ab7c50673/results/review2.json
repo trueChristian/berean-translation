@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e47f562e-727f-4b4b-9e07-22154b5b1724",
+    "response_id": "chatcmpl-EtKHmk2YvzS3cZUXEC8P4GkSQLtWY",
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9776
+    }
+  },
+  "received_at": "2026-12-09T22:27:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romans 5:12 quotation",
+        "severity": "major",
+        "source_quote": "“...and so death passed upon all men, for that all have sinned.”",
+        "suggested_fix": "«Посему, как одним человеком грех вошел в мир, и грехом смерть, так и смерть перешла во всех человеков, потому что все согрешили»",
+        "translation_quote": "«Посему, как одним человеком грех вошел в мир, и грехом смерть, так и смерть перешла во всех человеков, потому что в нем все согрешили»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

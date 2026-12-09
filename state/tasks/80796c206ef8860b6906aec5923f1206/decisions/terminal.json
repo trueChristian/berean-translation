@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "巴克斯特的神学，首段",
+      "severity": "major",
+      "source_quote": "To describe himself and his teaching he coined the phrase “Mere Christianity.”",
+      "suggested_fix": "他用“单纯的基督教”这一说法来描述自己及其教导。",
+      "translation_quote": "他用“纯粹基督教”这个说法来描述自己及其教导。"
+    },
+    {
+      "location": "牧者的谦卑引文",
+      "severity": "major",
+      "source_quote": "Indeed, pride is a greater sin than whoredom and drunkenness…",
+      "suggested_fix": "确实，骄傲比淫乱和醉酒是更大的罪……",
+      "translation_quote": "确实，骄傲比淫乱和醉酒是更大的罪……"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

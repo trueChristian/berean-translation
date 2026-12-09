@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “This Kingdom was ushered in…”",
+      "severity": "major",
+      "source_quote": "“This Kingdom was ushered in 2000 years ago by its King, Jesus Christ.”",
+      "suggested_fix": "Replace “בידי מלכה, ישוע המשיח” with “בידי המלך שלה, ישוע המשיח” to convey “by its King”; also render “was ushered in” as “החלה” or “נכנסה לתוקף” rather than “נוסדה.”",
+      "translation_quote": "“מלכות זו נוסדה לפני 2,000 שנה בידי מלכה, ישוע המשיח.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

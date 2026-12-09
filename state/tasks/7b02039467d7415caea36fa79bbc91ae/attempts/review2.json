@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الثالثة\",\"severity\":\"major\",\"source_quote\":\"My friends, if God says anything, let us take Him at His word.\",\"suggested_fix\":\"يا أصدقائي، إذا قال الله شيئًا، فلنأخذ بكلامه ونصدّقه.\",\"translation_quote\":\"يا أصدقائي، إذا قال الله شيئًا، فلنأخذه عند كلمته.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 439,
+    "content_evidence_truncated": false,
+    "content_sha256": "163767bfc50282197c7f2fffee3dd9caaa1e299c21653d76f2a7d74fdab16485",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 555,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2863
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

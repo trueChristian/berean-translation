@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "cd014f5bd987821317c42b975c37a416b87fcb463fee87a794ea7f26cca4af9a",
   "base_metadata_sha256": "7e34ef140ea15011b4229038263e2ec811cc698a0147346be477a406696479a6",
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 19614
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1043,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 771,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13064,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11961,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14107
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Kesimpulan, kutipan Lukas 3:21–23",
+      "location": "Judul, catatan pembuka, dan paragraf pengantar",
       "severity": "major",
-      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
-      "suggested_fix": "Ganti bagian akhir kutipan menjadi: “Yesus sendiri berumur kira-kira tiga puluh tahun . . . ”",
-      "translation_quote": "“Ketika memulai pelayanan-Nya, Yesus berumur kira-kira tiga puluh tahun . . . ”"
+      "source_quote": "“A Christ-centered Courtship is a series of messages on godly courtship” and “A Christ-Centered Courtship Series”; “Today’s topic is about waiting on God’s timing and plan for marriage.”",
+      "suggested_fix": "Ganti “Perjodohan yang Berpusat pada Kristus” dengan “Masa Perkenalan Menuju Pernikahan yang Berpusat pada Kristus” pada catatan pembuka dan judul. Gunakan “masa perkenalan” untuk “courtship” pada bagian terkait, misalnya: “Dalam edisi terakhir, kita membahas Jebakan Iblis bagi pria dan wanita. Topik hari ini adalah menantikan waktu dan rencana Allah bagi pernikahan.”",
+      "translation_quote": "“Perjodohan yang Berpusat pada Kristus adalah serangkaian pesan tentang perjodohan yang saleh”; “Seri Perjodohan yang Berpusat pada Kristus”; “menantikan waktu dan rencana Allah bagi pernikahan.”"
     }
   ],
+  "finished_at": "2026-12-09T22:27:57+00:00",
   "id": "45d82c38e04a40cba5942289161b86b2",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ind",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.128482,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

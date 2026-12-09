@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, four repeated questions after the paragraphs on sin, salvation, holiness, and danger",
+      "severity": "minor",
+      "source_quote": "“ARE YOU ASLEEP?”",
+      "suggested_fix": "Replace “SCHLAFEN SIE ÜBERHAUPT?” with “SCHLAFEN SIE?” at each occurrence to preserve the source’s direct question without adding emphasis.",
+      "translation_quote": "“SCHLAFEN SIE ÜBERHAUPT?”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

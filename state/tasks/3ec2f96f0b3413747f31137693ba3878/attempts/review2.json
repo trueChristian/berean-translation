@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“we will have a different style of service tomorrow, something short and attractive with little preaching.”\",\"suggested_fix\":\"Replace ״מחר נקיים תפילה בסגנון אחר״ with ״מחר נקיים שירות בסגנון אחר״ to preserve “service” rather than change it to “prayer.”\",\"translation_quote\":\"״מחר נקיים תפילה בסגנון אחר, משהו קצר ומושך, עם מעט הטפה.״\"},{\"location\":\"Paragraph 9\",\"severity\":\"major\",\"source_quote\":\"“the dramatic entertainment has been God’s link in the chain of the conversion”\",\"suggested_fix\":\"Replace ״הבידור הדרמטי היה עבורו חוליה״ with ״הבידור הדרמטי היה עבורו חוליה שאלוהים השתמש בה״ to preserve the attribution to God.\",\"translation_quote\":\"״הבידור הדרמטי היה עבורו חוליה בשרשרת שהובילה להמרתו!״\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1056,
+    "content_evidence_truncated": false,
+    "content_sha256": "98623f862a0cb2b6f96f3f85e8640c1a9e2bb54d02622ec3a11fbbd50ce887cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3484,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2381,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4445
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

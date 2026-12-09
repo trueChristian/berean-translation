@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b09f18ab-3a36-4f34-98cb-ab987cf8f5d0",
+    "response_id": "chatcmpl-EtKEjf8oK4K7YTLswjAd6C8MExU7n",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10490,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9387,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11353
+    }
+  },
+  "received_at": "2026-12-09T22:27:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation; repeated in the final quotation",
+        "severity": "major",
+        "source_quote": "“I will sing unto the LORD as long as I live”",
+        "suggested_fix": "Replace “Nitamtukuza BWANA maadamu niko hai” with “Nitamwimbia BWANA maadamu niko hai” in both quotations.",
+        "translation_quote": "“Nitamtukuza BWANA maadamu niko hai”"
+      },
+      {
+        "location": "Final paragraph of the second advice item",
+        "severity": "minor",
+        "source_quote": "“the more you do it, the better you get.”",
+        "suggested_fix": "Replace “ndivyo unavyolizoea zaidi” with “ndivyo unavyokuwa bora zaidi.”",
+        "translation_quote": "“kadiri unavyolifanya zaidi, ndivyo unavyolizoea zaidi.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

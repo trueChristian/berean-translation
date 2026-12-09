@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Mamma Vrolik section, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"She is their best friend and that they are hers.\",\"suggested_fix\":\"They weet dat sy hul beste vriendin is en dat hulle háár beste vriende is.\",\"translation_quote\":\"Hulle weet dat sy hul beste vriendin is en dat hulle hare is.\"},{\"location\":\"Miz. Frazzle section, obedience-training paragraph\",\"severity\":\"minor\",\"source_quote\":\"The child must obey promptly, cheerfully, and thoroughly.\",\"suggested_fix\":\"Die kind moet dadelik, met ’n blymoedige gesindheid en volledig gehoorsaam.\",\"translation_quote\":\"Die kind moet dadelik, met ’n gewillige gesindheid en volledig gehoorsaam.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 732,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a9d61a2756b6ae79378da25bc7795e6d0097f434f795ac36d01b831ed160f41",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14601
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

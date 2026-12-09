@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 14922
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 714,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10012,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8909,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10726
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Dernier paragraphe",
-      "severity": "major",
-      "source_quote": "Like the statement “Charity begins at home,” so does hospitality.",
-      "suggested_fix": "Remplacer « La charité bien ordonnée commence par soi-même » par « La charité commence par les siens » pour conserver l’idée que la charité s’exerce d’abord envers sa famille.",
-      "translation_quote": "Comme le dit l’expression « La charité bien ordonnée commence par soi-même », il en va de même pour l’hospitalité."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:06+00:00",
   "id": "5ae27f61b78491319f8b39b71b674a27",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "fra",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.091008,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7197d5660f51e785062e98bd34ae43d588521127c8617f6aee9e741fda3fdb84",
   "translation_model_actual": "gpt-6-luna"

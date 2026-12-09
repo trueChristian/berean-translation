@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2dad6f83-8eaf-4fec-b0a3-bf09649d3546",
+    "response_id": "chatcmpl-EtKEyqtC719wwlBmI2BmtLhTXLUSv",
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3946,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5697
+    }
+  },
+  "received_at": "2026-12-09T22:28:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph of the section beginning «Apostelen gir botemiddelet», sentence beginning «Han er opphavsmannen»",
+        "severity": "major",
+        "source_quote": "The Reward to Whom we look for all things that were done through Him and unto Him.",
+        "suggested_fix": "Lønnen som vi ser fram til, for alt som er gjort ved ham og for ham.",
+        "translation_quote": "Lønnen, som vi ser fram til for alt som er gjort ved ham og for ham."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

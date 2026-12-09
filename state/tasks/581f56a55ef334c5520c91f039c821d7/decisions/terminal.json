@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, पहला बिंदु",
+      "severity": "major",
+      "source_quote": "“Amaziah did that which was right in the sight of the Lord, but not with a perfect heart all that he did was not acceptable to God”",
+      "suggested_fix": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन उसका मन सिद्ध नहीं था; इसलिए उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था।”",
+      "translation_quote": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन पूरे मन से नहीं; उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था।”"
+    },
+    {
+      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, दूसरा बिंदु",
+      "severity": "major",
+      "source_quote": "“wonderful instances of condescension, humility, meekness, lowliness, love to men, love to his enemies, charity and patience”",
+      "suggested_fix": "“दूसरों के प्रति कृपालुता, दीनता, नम्रता, विनम्रता, मनुष्यों से प्रेम, अपने शत्रुओं से प्रेम, उदारता और धीरज के आश्चर्यजनक उदाहरण”",
+      "translation_quote": "“दूसरों के प्रति कृपालुता, विनम्रता, नम्रता, दीनता, मनुष्यों से प्रेम, अपने शत्रुओं से प्रेम, उदारता और धीरज के आश्चर्यजनक उदाहरण”"
+    },
+    {
+      "location": "पैराग्राफ: “पवित्रता क्या है” के अंतर्गत, तीसरा बिंदु",
+      "severity": "major",
+      "source_quote": "“If you feel Christ’s Sermon upon the Mount engraver on the fleshly tables of your hearts”",
+      "suggested_fix": "“यदि तुम्हें मसीह का पहाड़ी उपदेश अपने हृदय की मांसल पट्टियों पर अंकित महसूस होता है”",
+      "translation_quote": "“यदि तुम्हें मसीह का पहाड़ी उपदेश अपने हृदय की मांसल पट्टियों पर अंकित महसूस होता है”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

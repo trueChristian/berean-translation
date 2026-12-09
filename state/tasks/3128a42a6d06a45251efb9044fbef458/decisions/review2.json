@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "פסקת הציטוטים ממשלי, המשפט המסתיים ב״ואתה מכין אותו לגבך שלך״",
+      "severity": "minor",
+      "source_quote": "“Spare the rod, and you spoil the child; use it not on him, and you lay up one for your own back.”",
+      "suggested_fix": "״החוסך בשבטו מקלקל את ילדו; אם לא תשתמש בו עליו, אתה מכין לעצמך צרות.״",
+      "translation_quote": "״חושׂך בשבטו — מקלקל את ילדו; אל תשתמש בו עליו, ואתה מכין אותו לגבך שלך.״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম সংজ্ঞা, ঈশ্বরের গুণাবলি-সংক্রান্ত অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“These are God’s inimitable and incommunicable attributes”",
+      "suggested_fix": "“এগুলো ঈশ্বরের অননুকরণীয় ও অপ্রদানযোগ্য গুণ”",
+      "translation_quote": "“এগুলো ঈশ্বরের অননুকরণীয় ও অবিভাজ্য গুণ”"
+    },
+    {
+      "location": "প্রথম সংজ্ঞা, যাকোবের উদ্ধৃতির আগে",
+      "severity": "major",
+      "source_quote": "“Jas. 1: 2627”",
+      "suggested_fix": "“যাকোব ১:২৬-২৭”",
+      "translation_quote": "“যাকোব ১:২৬২৭”"
+    },
+    {
+      "location": "উপসংহার, প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“they are not traveling that road”",
+      "suggested_fix": "“তারা সেই পথে চলছে না”",
+      "translation_quote": "“তারা সেই পথে চলেনি”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

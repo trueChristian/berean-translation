@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “जब वेदी से लिया हुआ जलता कोयला…”\",\"severity\":\"minor\",\"source_quote\":\"“God used him in a might way.”\",\"suggested_fix\":\"“परमेश्वर ने उसका सामर्थ्यशाली ढंग से उपयोग किया।”\",\"translation_quote\":\"“परमेश्वर ने उसका महान रूप से उपयोग किया।”\"},{\"location\":\"HTML, same paragraph, sentence beginning “वह आध्यात्मिक मार्गदर्शक…”\",\"severity\":\"minor\",\"source_quote\":\"“He wants to use you mightily as a spiritual adviser”\",\"suggested_fix\":\"“वह आध्यात्मिक मार्गदर्शक के रूप में सामर्थ्यशाली ढंग से आपका उपयोग करना चाहता है”\",\"translation_quote\":\"“वह आध्यात्मिक मार्गदर्शक के रूप में आपका महान रूप से उपयोग करना चाहता है”\"},{\"location\":\"HTML, paragraph beginning “मैं फिर कहता हूँ…”\",\"severity\":\"minor\",\"source_quote\":\"“Every evangelist who was used mightily in revival work”\",\"suggested_fix\":\"“जागृति के कार्य में जिन प्रचारकों का सामर्थ्यशाली ढंग से उपयोग हुआ”\",\"translation_quote\":\"“जागृति के कार्य में जिन प्रचारकों का महान रूप से उपयोग हुआ”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1812,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e705667b9745d3cec183b54addc1b685d92b3e16d2ce9ce38af27c2dd38f144",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1121,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 819,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6638
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "39c59139-f64f-4381-9d49-0e22834c864c",
+    "response_id": "chatcmpl-EtKFfpekl3su4dBwddYW1Sh9FMFTz",
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11607,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10504,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12532
+    }
+  },
+  "received_at": "2026-12-09T22:28:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Romans quotation, second blockquote after the paragraph beginning “I know this verse…”",
+        "severity": "major",
+        "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.” (Ro 13:23)",
+        "suggested_fix": "Keep the printed source reference, using the Bengali book name: “...।” (রোমীয় 13:23)",
+        "translation_quote": "“আর প্রত্যেক মণ্ডলীতে তাঁদের প্রাচীন নিযুক্ত করে, উপবাসসহ প্রার্থনা করার পর, তাঁরা যাঁর ওপর বিশ্বাস করেছিলেন সেই প্রভুর হাতে তাঁদের সমর্পণ করলেন।” (প্রেরিত 14:23)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

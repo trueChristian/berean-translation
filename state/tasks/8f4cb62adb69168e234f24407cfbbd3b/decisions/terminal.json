@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation, description of Bunyan’s eyebrows",
+      "severity": "minor",
+      "source_quote": "“the shaggy eyebrows”",
+      "suggested_fix": "Replace “nyusi nene na zilizochanika” with “nyusi zenye manyoya marefu/ yaliyosimama” or another natural rendering of “shaggy eyebrows.”",
+      "translation_quote": "“yule mwenye nyusi nene na zilizochanika”"
+    },
+    {
+      "location": "Opening quotation, Bunyan’s oath",
+      "severity": "minor",
+      "source_quote": "“a loud oath at once bellows from young Bunyan”",
+      "suggested_fix": "Replace “kiapo kikuu” with “kiapo kikubwa kwa sauti” or another idiomatic phrase conveying that the oath is loud.",
+      "translation_quote": "“kiapo kikuu kinasikika kutoka kwa Bunyan kijana”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

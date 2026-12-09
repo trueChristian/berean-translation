@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "«Η κατ’ οίκον Εκκλησία της Κίνας», δεύτερη παράγραφος",
+      "severity": "major",
+      "source_quote": "“Reading his book, Spiritual Authority, you will quickly see that he would have seen this kind of talk against delegated spiritual authority as nothing less than the work of the devil.”",
+      "suggested_fix": "«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την αμφισβήτηση της ανατεθειμένης πνευματικής εξουσίας έργο του διαβόλου και τίποτε λιγότερο.»",
+      "translation_quote": "«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την επίθεση στην εξουσία που έχει ανατεθεί από τον Θεό ως έργο του διαβόλου και τίποτε λιγότερο.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

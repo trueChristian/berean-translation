@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «وذات يوم، بينما كان يعبر إلى الحقل»؛ الاقتباس عن البر",
+      "severity": "major",
+      "source_quote": "“it was not my good frame of heart that made my righteousness better, nor my bad frame that made my righteousness worse”",
+      "suggested_fix": "استبدل «صفاء قلبي الحسن لا يجعل برّي أفضل، ولا صفاء قلبي السيئ يجعله أسوأ» بـ «حال قلبي الصالحة لا تجعل برّي أفضل، ولا حال قلبي السيئة تجعله أسوأ».",
+      "translation_quote": "«صفاء قلبي الحسن لا يجعل برّي أفضل، ولا صفاء قلبي السيئ يجعله أسوأ»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

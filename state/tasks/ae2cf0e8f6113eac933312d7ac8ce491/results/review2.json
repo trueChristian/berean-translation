@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "def4e9ed-7a86-443d-9bce-b217f3653493",
+    "response_id": "chatcmpl-EtKEvzqeLJKtCjQwSyaDEME30Gc1A",
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7708
+    }
+  },
+  "received_at": "2026-12-09T22:28:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning ״הוא הטיף באומץ״",
+        "severity": "major",
+        "source_quote": "asserted that unbaptised children were not damned",
+        "suggested_fix": "... וטען שילדים שלא הוטבלו אינם נידונים לאבדון.",
+        "translation_quote": "וטען שילדים שלא הוטבלו אינם ארורים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

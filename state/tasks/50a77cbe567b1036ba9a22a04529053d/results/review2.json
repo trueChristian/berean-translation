@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28576d5b-dd30-4609-822c-af1285722851",
+    "response_id": "chatcmpl-EtKFDO0Smt73yk6GCWrVEzmXbz3pD",
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 441,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5044
+    }
+  },
+  "received_at": "2026-12-09T22:28:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kolosser 1,12–13",
+        "severity": "major",
+        "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance...”",
+        "suggested_fix": "Ändere „der euch befähigt hat“ zu „der uns befähigt hat“, damit das „us“ der Vorlage erhalten bleibt.",
+        "translation_quote": "„Danket dem Vater, der euch befähigt hat, Anteil am Erbe der Heiligen im Licht zu haben.“"
+      },
+      {
+        "location": "Hebräer 12,28",
+        "severity": "major",
+        "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably...”",
+        "suggested_fix": "Gib „let us have grace“ als „lasst uns Gnade haben“ oder gleichbedeutend wieder; ersetze die Aussage, dankbar zu sein, nicht durch diese andere Bedeutung.",
+        "translation_quote": "„Da wir also ein unerschütterliches Reich empfangen, lasst uns dankbar sein und Gott mit Ehrfurcht und heiliger Scheu so dienen, dass es ihm gefällt.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

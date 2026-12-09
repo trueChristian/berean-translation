@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3689
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 704,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 666,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2754,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1651,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3458
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 1 and paragraph 5",
-      "severity": "major",
-      "source_quote": "“furnish the peat and wood” / “Peat and wood, peat and wood!”",
-      "suggested_fix": "Replace “mboji” in both places with “peat” or an established Kiswahili equivalent for peat fuel; “mboji” means compost and changes the material being offered and cried out.",
-      "translation_quote": "“kutoa pesa zake mwenyewe za kununua mboji na kuni” / “Mboji na kuni, mboji na kuni!”"
-    },
-    {
-      "location": "Paragraph 5",
-      "severity": "major",
-      "source_quote": "“As soon as the execution was over”",
-      "suggested_fix": "Change “baada ya kunyongwa” to “baada ya kuuawa” or “baada ya kumalizika kwa hukumu ya kifo”; the source says the execution was over but does not say he was hanged.",
-      "translation_quote": "“Mara tu baada ya kunyongwa”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:01+00:00",
   "id": "4b6c9cff260a40acb8b7e7c0eb1c49ed",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086496,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "aeff096a4bc987e0eb78d4be83591ebae58eb2abb045d6b32341136652148c52",
   "translation_model_actual": "gpt-6-luna"

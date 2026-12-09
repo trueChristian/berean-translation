@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning ״אם אנחנו באמת תלמידיו״\",\"severity\":\"major\",\"source_quote\":\"“Let the sodomites have Sodom to themselves”\",\"suggested_fix\":\"Replace ״הסדומאים״ with ״הסדומיטים״ here, to preserve the source’s reference to homosexuals rather than residents of ancient Sodom.\",\"translation_quote\":\"״שהסדומאים ישאירו את סדום לעצמם״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 485,
+    "content_evidence_truncated": false,
+    "content_sha256": "acda763173f95a58ea4217e378232ae8ea582808548d478756429c1a9bdea7d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4464,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3361,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5296
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

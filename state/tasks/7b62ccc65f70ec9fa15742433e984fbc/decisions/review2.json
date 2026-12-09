@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Jeg ber innstendig alle …»",
+      "severity": "major",
+      "source_quote": "«… ask Him to-day, upon their knees, if He has not some work for them to do now.»",
+      "suggested_fix": "Endre til «… spørre ham i dag, på kne, om han har et arbeid de skal gjøre nå.»",
+      "translation_quote": "«… spørre ham i dag, på kne, om han ikke har et arbeid de skal gjøre nå.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

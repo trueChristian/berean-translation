@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Picha 1, maandishi mbadala (alt)\",\"severity\":\"major\",\"source_quote\":\"alt=\\\"Four children in a small cart\\\"\",\"suggested_fix\":\"alt=\\\"Watoto wanne wakiwa kwenye mkokoteni mdogo\\\"\",\"translation_quote\":\"alt=\\\"Watoto wanne ndani ya mkokoteni mdogo\\\"\"},{\"location\":\"Aya ya 2\",\"severity\":\"major\",\"source_quote\":\"“to come back to Namibia and be ‘nobody.’”\",\"suggested_fix\":\"“kurudi Namibia na kuwa ‘mtu asiye na cheo.’”\",\"translation_quote\":\"“kurudi Namibia na kuwa ‘si mtu yeyote.’”\"},{\"location\":\"Aya ya 8\",\"severity\":\"major\",\"source_quote\":\"“My coworker’s wife was completely out of place and I felt it my duty to correct him and his wife.”\",\"suggested_fix\":\"“Mke wa mfanyakazi mwenzangu alikuwa amepotoka kabisa, nami nilihisi kuwa ni wajibu wangu kumrekebisha yeye na mke wake.”\",\"translation_quote\":\"“Mke wa mfanyakazi mwenzangu hakuwa kabisa katika nafasi yake, nami nilihisi kuwa ni wajibu wangu kumrekebisha yeye na mke wake.”\"},{\"location\":\"Aya ya 10\",\"severity\":\"major\",\"source_quote\":\"“The very next day we were asked to leave the church, or repent.”\",\"suggested_fix\":\"“Siku iliyofuata tu tuliombwa kuliacha kanisa au kutubu.”\",\"translation_quote\":\"“Siku iliyofuata tu tuliombwa kuliacha kanisa au kutubu.”\"},{\"location\":\"Aya ya 11\",\"severity\":\"major\",\"source_quote\":\"“the called out ones in Windhoek, who will stand for the truth of God’s Word.”\",\"suggested_fix\":\"“wale walioitwa kutoka ulimwenguni huko Windhoek, watakaosimama kutetea kweli ya Neno la Mungu.”\",\"translation_quote\":\"“wale walioitwa kutoka ulimwenguni huko Windhoek, watakaosimama kuitetea kweli ya Neno la Mungu.”\"},{\"location\":\"Aya ya 15\",\"severity\":\"major\",\"source_quote\":\"“The Lord had me just where He wanted me, for in death there is life.”\",\"suggested_fix\":\"“Bwana alikuwa amenifikisha mahali hasa aliponitaka, kwa maana katika kifo kuna uzima.”\",\"translation_quote\":\"“Bwana alikuwa amenifikisha mahali hasa aliponitaka, kwa maana katika kifo kuna uzima.”\"},{\"location\":\"Aya ya 17\",\"severity\":\"major\",\"source_quote\":\"“During every eight weeks my father travels all over Namibia”\",\"suggested_fix\":\"“Kila baada ya wiki nane baba yangu husafiri kote Namibia”\",\"translation_quote\":\"“Kila baada ya wiki nane baba yangu husafiri kote Namibia”\"},{\"location\":\"Aya ya 19\",\"severity\":\"major\",\"source_quote\":\"“Yet Brother Flyod and other mission projects are all happening due to God’s cry.”\",\"suggested_fix\":\"“Hata hivyo, Ndugu Flyod na miradi mingine ya umisionari yote inaendelea kwa sababu ya kilio cha Mungu.”\",\"translation_quote\":\"“Hata hivyo, Ndugu Flyod na miradi mingine ya umisionari inaendelea kwa sababu ya wito wa Mungu.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 2783,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad786e58200abc57a3c025e2558659e1d1859085ce8c4319c1c7a8c351af4f0b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8794,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7691,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9510
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poème, 2e strophe\",\"severity\":\"minor\",\"source_quote\":\"“Twas’ not by chance the hands of faithless brethren”\",\"suggested_fix\":\"« Ce ne fut pas le hasard si les mains de frères qui l’avaient trahi »\",\"translation_quote\":\"« Ce ne fut pas le hasard si les mains de frères sans foi »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "27bb5be6f972008476146e081d93be4781e79699a879c3aa02d391e9558ef8fe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 731,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7214
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

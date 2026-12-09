@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“the Charity Gospel Tape Ministry”\",\"suggested_fix\":\"Replace ״צדקה״ with a transliteration of the ministry’s name, for example: ״משרד קלטות הבשורה של צ׳ריטי״.\",\"translation_quote\":\"״צדקה״\"},{\"location\":\"Paragraph 9\",\"severity\":\"major\",\"source_quote\":\"“the Lord had delivered me and my family”\",\"suggested_fix\":\"Translate the deliverance in context as release or liberation: ״ה׳ שחרר אותי ואת משפחתי״.\",\"translation_quote\":\"ה׳ הושיע אותי ואת משפחתי\"},{\"location\":\"Paragraph 12\",\"severity\":\"major\",\"source_quote\":\"“base our Christianity on the Bible”\",\"suggested_fix\":\"Use the broader Christian-scripture term ״כתבי הקודש״ rather than ״התנ״ך״: ״שנבסס את הנצרות שלנו על כתבי הקודש״.\",\"translation_quote\":\"שנבסס את הנצרות שלנו על התנ״ך\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1024,
+    "content_evidence_truncated": false,
+    "content_sha256": "84192b7736b7874a85f048c47c52ca1313b13b3d7c00ef5e769711ac73c30003",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 998,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4284
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "268158cc-9f22-4a94-b233-8895dcfa6286",
+    "response_id": "chatcmpl-EtKFBYGgjwq11r2v9HlUejnGPb4PP",
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6689
+    }
+  },
+  "received_at": "2026-12-09T22:28:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf kutipan tentang Bunyan dan tetangganya",
+        "severity": "minor",
+        "source_quote": "“a new and religious man”",
+        "suggested_fix": "Ganti dengan “orang yang baru saja menjadi religius” agar maknanya tidak terbaca sebagai “orang baru”.",
+        "translation_quote": "“orang baru yang religius”"
+      },
+      {
+        "location": "Paragraf tentang Bunyan yang memutuskan menikmati kesenangan dosa",
+        "severity": "minor",
+        "source_quote": "“as rapidly and intensely as possible”",
+        "suggested_fix": "Gunakan “secepat dan sepuas-puasnya” atau padanan alami lain yang mempertahankan makna ‘secepat dan seintens mungkin’.",
+        "translation_quote": "“secepat dan seintens mungkin”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

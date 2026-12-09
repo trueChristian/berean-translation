@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 11157
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 692,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 611,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7498,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6395,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8190
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[19]: source /article[1]/p[8]/sup[1] ('start', 'sup', ()); translation /article[1]/p[8] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "the nearby village of Bern",
+      "suggested_fix": "قریبی قصبے برن",
+      "translation_quote": "قریبی شہر برن"
     }
   ],
+  "finished_at": "2026-12-09T22:27:31+00:00",
   "id": "109a55684c241a94dc3862de88431c90",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "urd",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9d6d0a628bc62ae7b3845211cc3420b129c9966da766a70aca8e40b45e73ae48.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.089175,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "908041dcc27145988db042327f2b95c5d1e44fa3b84c19d810fef22974bafac7",
   "translation_model_actual": "gpt-6-luna"

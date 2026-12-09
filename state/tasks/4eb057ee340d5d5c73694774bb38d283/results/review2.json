@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c12e415-9f5e-4a56-9703-f880fc1714fa",
+    "response_id": "chatcmpl-EtKEkyOpMBb4F0Q8m1YreS3sl10dP",
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3141,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2038,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3718
+    }
+  },
+  "received_at": "2026-12-09T22:28:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "Everyday sacrifice is not glamorous.",
+        "suggested_fix": "Kujitoa na kujinyima katika maisha ya kila siku si jambo la kuvutia.",
+        "translation_quote": "Kujitoa mhanga kila siku si jambo la kuvutia."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

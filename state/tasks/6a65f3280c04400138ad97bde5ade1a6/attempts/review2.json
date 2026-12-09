@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf oor Addison se huwelik\",\"severity\":\"major\",\"source_quote\":\"They were married in August 1716 in his 44th year.\",\"suggested_fix\":\"Hulle is in Augustus 1716 getroud, in sy 44ste lewensjaar.\",\"translation_quote\":\"Hulle is in Augustus 1716 getroud, toe hy 44 jaar oud was.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 358,
+    "content_evidence_truncated": false,
+    "content_sha256": "5432b2402397ff5103d8a971571b0e655c7520d33edf50f18bd8eca24c00cd8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7255
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

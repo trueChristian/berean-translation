@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 8744
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 601,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6131,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5028,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6732
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Final article paragraph before “¡Qué fruto!”",
-      "severity": "major",
-      "source_quote": "“You can always count on God to make the ‘afterward’ of difficulty, if rightly overcome, a thousand times richer than the ‘forward.’”",
-      "suggested_fix": "«Siempre puedes contar con que Dios hará que el “después” de la dificultad, si se supera de la manera correcta, sea mil veces más rico que lo que queda por delante»",
-      "translation_quote": "«Siempre puedes contar con que Dios hará que el “después” de la dificultad, si se supera de la manera correcta, sea mil veces más rico que el “antes”»"
-    },
-    {
-      "location": "Paragraph beginning «Un día, de camino a la iglesia»",
+      "location": "HTML, paragraph beginning «Un día, de camino a la iglesia»",
       "severity": "minor",
-      "source_quote": "“I calmed the storm and raised the dead”",
-      "suggested_fix": "«Calmé la tempestad y resucité a los muertos»",
-      "translation_quote": "«Calm é la tempestad y resucité a los muertos»"
+      "source_quote": "“I calmed the storm”",
+      "suggested_fix": "«Calmé la tempestad»",
+      "translation_quote": "«Calm é la tempestad»"
     }
   ],
+  "finished_at": "2026-12-09T22:28:11+00:00",
   "id": "6ca35c3d178b9795d07913840d92f6f7",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "spa",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088655,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cc3497bb47c8b9c48a09acc78910185aed78c481f1504545e9171f2b3325fcda",
   "translation_model_actual": "gpt-6-luna"

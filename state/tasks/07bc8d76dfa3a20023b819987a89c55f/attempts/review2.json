@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Ο Θεός δεν είναι τεμπέλης”\",\"severity\":\"minor\",\"source_quote\":\"“with his exacting passion”\",\"suggested_fix\":\"με τον σχολαστικό του ζήλο\",\"translation_quote\":\"«με την ακριβολογημένη του ορμή»\"},{\"location\":\"HTML, paragraph beginning “Πολλοί άνθρωποι έχουν ζήλο”\",\"severity\":\"minor\",\"source_quote\":\"“the arduous demands of frontier life”\",\"suggested_fix\":\"τις σκληρές απαιτήσεις της ζωής σε απομακρυσμένες περιοχές\",\"translation_quote\":\"«τις σκληρές απαιτήσεις της ζωής στα σύνορα»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 785,
+    "content_evidence_truncated": false,
+    "content_sha256": "6d3f44b7317c16d55f73b51c07c20e7c147c0659f36103b2dde77c4edac71351",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7810
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

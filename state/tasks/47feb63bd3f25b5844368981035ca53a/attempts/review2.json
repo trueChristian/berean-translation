@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang Abraham; kutipan Roma 4:20-22\",\"severity\":\"major\",\"source_quote\":\"“He staggered not at the promise of God through unbelief; but was strong in faith, giving glory to God; And being fully persuaded that, what he had promised, he was able also to perform. And therefore it was imputed to him for righteousness”\",\"suggested_fix\":\"Ganti kutipan dengan terjemahan setia, misalnya: “Terhadap janji Allah ia tidak bimbang karena ketidakpercayaan, melainkan dikuatkan dalam iman dan memuliakan Allah, serta dengan penuh keyakinan bahwa Allah berkuasa melaksanakan apa yang telah dijanjikan-Nya. Karena itu hal tersebut diperhitungkan kepadanya sebagai kebenaran” (Roma 4:20-22).\",\"translation_quote\":\"“Dengan tidak menjadi lemah dalam iman, ia tidak memperhatikan tubuhnya sendiri yang sudah sangat lemah, karena umurnya kira-kira seratus tahun, dan ia tidak memperhatikan rahim Sara yang telah tertutup. Tetapi terhadap janji Allah ia tidak bimbang karena ketidakpercayaan, malah ia diperkuat dalam imannya dan memuliakan Allah, dengan penuh keyakinan bahwa Allah berkuasa untuk melaksanakan apa yang telah Ia janjikan. Karena itu hal ini diperhitungkan kepadanya sebagai kebenaran” (Roma 4:20-22).\"},{\"location\":\"Paragraf penutup; kutipan Yakobus 4:4-6\",\"severity\":\"major\",\"source_quote\":\"“The spirit that dwelleth in us lusteth to envy? But he giveth more grace.”\",\"suggested_fix\":\"Terjemahkan dengan mempertahankan makna bahwa roh yang diam di dalam kita mengingini dengan cemburu, lalu Allah memberi lebih banyak kasih karunia. Contoh: “Roh yang diam di dalam kita mengingini dengan cemburu? Tetapi Ia memberi lebih banyak kasih karunia.”\",\"translation_quote\":\"“Roh yang ditempatkan Allah di dalam diri kita, diingini-Nya dengan cemburu’? Tetapi kasih karunia yang dianugerahkan-Nya kepada kita lebih besar daripada itu.”\"},{\"location\":\"Alt gambar kedua\",\"severity\":\"minor\",\"source_quote\":\"alt=\\\"Men gathered in an assembly room\\\"\",\"suggested_fix\":\"alt=\\\"Para pria berkumpul di sebuah ruang pertemuan\\\"\",\"translation_quote\":\"alt=\\\"Para pria berkumpul di sebuah ruang sidang\\\"\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 2195,
+    "content_evidence_truncated": false,
+    "content_sha256": "20bb820e3672426b40bf3b5ee1edc4c1dcc909213c070ae1ba3bda06ce7318c7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1197,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13312
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

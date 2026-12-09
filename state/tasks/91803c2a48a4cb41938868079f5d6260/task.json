@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 19271
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 748,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 606,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12989,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11886,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13737
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, section « Prière », citation d’Hébreux 13:15",
+      "location": "Section « Consacrer votre vie au service de Dieu », citation de 1 Corinthiens 7:2–28, 32–34",
       "severity": "major",
-      "source_quote": "“the fruit of our lips giving thanks to his name”",
-      "suggested_fix": "Remplacer « le fruit de lèvres qui confessent son nom » par « le fruit de lèvres qui rendent grâce à son nom ».",
-      "translation_quote": "« le fruit de lèvres qui confessent son nom »"
-    },
-    {
-      "location": "HTML, section « Quand suis-je prêt pour le mariage ? », liste de questions, point 1",
-      "severity": "minor",
-      "source_quote": "“Or do I have major ups and downs?”",
-      "suggested_fix": "Remplacer « Ou est-ce que je connais de fortes hauts et bas ? » par « Ou est-ce que je connais de fortes hausses et de fortes baisses ? »",
-      "translation_quote": "« Ou est-ce que je connais de fortes hauts et bas ? »"
-    },
-    {
-      "location": "HTML, intertitre « Bible reading »",
-      "severity": "minor",
-      "source_quote": "“Bible reading”",
-      "suggested_fix": "Remplacer l’intertitre par « Lire la Bible » et supprimer les caractères invisibles présents dans « Lis​​ant la Bible ».",
-      "translation_quote": "« Lis​​ant la Bible »"
+      "source_quote": "“Art thou loosed from a wife? seek not a wife.”",
+      "suggested_fix": "Remplacer par : « Es-tu dégagé de tout lien avec une femme ? Ne cherche pas de femme. »",
+      "translation_quote": "« N’es-tu pas lié à une femme ? Ne cherche pas de femme. »"
     }
   ],
+  "finished_at": "2026-12-09T22:28:25+00:00",
   "id": "91803c2a48a4cb41938868079f5d6260",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "fra",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.128489,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

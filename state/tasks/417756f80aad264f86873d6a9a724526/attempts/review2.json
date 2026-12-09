@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 10, quotation beginning “Though they knew God”\",\"severity\":\"minor\",\"source_quote\":\"“Though they knew God, they would not have God in their thoughts.”\",\"suggested_fix\":\"“Hoewel hulle God geken het, wou hulle Hom nie in hulle gedagtes hê nie.”\",\"translation_quote\":\"“Hoewel hulle God geken het, het hulle Hom nie in hulle gedagtes gehou nie.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 447,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d690bea9f56ff677625a7db019c3622dc4cc5f14b350f8e3b9673b2d0aa5009",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5725
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

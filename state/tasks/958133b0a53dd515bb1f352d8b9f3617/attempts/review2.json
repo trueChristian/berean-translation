@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sezione «2. Mosè contro Core», citazione (Num 16:1-11)\",\"severity\":\"major\",\"source_quote\":\"“...ye take too much upon you, ye sons of Levi.”\",\"suggested_fix\":\"Sostituisci «Basta, figli di Levi!» con «Vi prendete troppo, figli di Levi!»; inoltre, nel primo rimprovero, rendi «ye take too much upon you» con «vi prendete troppe libertà» invece di «Basta!».\" ,\"translation_quote\":\"«Basta! Tutta la comunità è santa...». ... «L’uomo che il Signore sceglierà sarà santo. Basta, figli di Levi!»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 596,
+    "content_evidence_truncated": false,
+    "content_sha256": "117e318082c22f86d33985d4903ad8103ace1fd82294ecf39d221518c9de5555",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11568
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

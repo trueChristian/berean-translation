@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 18076
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 794,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 647,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12109,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11006,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12903
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[7]: source /article[1]/p[2]/sup[1] ('start', 'sup', ()); translation /article[1]/p[2] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Stycke 7",
+      "severity": "minor",
+      "source_quote": "my own society’s life-blood flowed to the beats and demands of valueless pragmatism",
+      "suggested_fix": "Jag upptäckte att min egen samhälls livsblod flöt i takt med den värdelösa pragmatismens rytmer och krav.",
+      "translation_quote": "Jag upptäckte att min egen samhälls livsblod flöt i takt med det värdelösa pragmatismens rytmer och krav."
     }
   ],
+  "finished_at": "2026-12-09T22:28:32+00:00",
   "id": "d271b9475fa0f0ca86caf58119d409ba",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swe",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/32a853d80b133fcd40125ffb5e0292470de3c602e58ea6346efd8e0370078025.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.092169,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
   "translation_model_actual": "gpt-6-luna"

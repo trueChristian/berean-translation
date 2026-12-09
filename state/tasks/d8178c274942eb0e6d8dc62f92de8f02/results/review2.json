@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f3b8c1b-dfba-4138-973f-f192cd9c492d",
+    "response_id": "chatcmpl-EtKEt0LYxmPjgyQYf4svm71RvDZpz",
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3228,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2125,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4006
+    }
+  },
+  "received_at": "2026-12-09T22:28:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning «شكرًا لكم على هذا المنشور»",
+        "severity": "major",
+        "source_quote": "the Charity Gospel Tape Ministry",
+        "suggested_fix": "سنواصل الصلاة من أجلكم ومن أجل خدمة أشرطة الإنجيل الخيرية.",
+        "translation_quote": "خدمة أشرطة إنجيل المحبة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

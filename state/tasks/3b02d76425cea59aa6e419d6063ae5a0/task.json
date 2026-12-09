@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 19152
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 933,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 739,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12168,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11065,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13101
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «Ένα άλλο Σαββατοκύριακο»",
-      "severity": "major",
-      "source_quote": "“...they proved to be angels unawares.”",
-      "suggested_fix": "«...και αποδείχθηκαν άγγελοι που φιλοξενήσαμε χωρίς να το γνωρίζουμε.»",
-      "translation_quote": "«...και αποδείχθηκαν άγγελοι χωρίς να το ξέρουν.»"
+      "location": "Paragraph beginning «Τέλος, πρέπει να το κάνουμε για τον Κύριο»",
+      "severity": "minor",
+      "source_quote": "“However it yielded wonderful fruit.”",
+      "suggested_fix": "Replace «υπέροπους καρπούς» with «υπέροχους καρπούς».",
+      "translation_quote": "«Όμως απέφερε υπέροπους καρπούς.»"
+    },
+    {
+      "location": "Paragraph beginning «Αυτός ήταν ακριβώς ο σκοπός»",
+      "severity": "minor",
+      "source_quote": "“while they discipled him”",
+      "suggested_fix": "Replace «τον μαθητεύαν» with «τον μαθητεύανε» or «τον μαθήτευαν».",
+      "translation_quote": "«όταν εκείνοι τον μαθητεύαν»"
     }
   ],
+  "finished_at": "2026-12-09T22:27:52+00:00",
   "id": "3b02d76425cea59aa6e419d6063ae5a0",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ell",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.09101,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7197d5660f51e785062e98bd34ae43d588521127c8617f6aee9e741fda3fdb84",
   "translation_model_actual": "gpt-6-luna"

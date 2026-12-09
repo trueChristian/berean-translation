@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “আরেক সপ্তাহান্তে”\",\"severity\":\"major\",\"source_quote\":\"“they proved to be angels unawares.”\",\"suggested_fix\":\"“পরে বোঝা গেল, অজান্তেই তাঁরা স্বর্গদূতদের আপ্যায়ন করেছিলেন।”\",\"translation_quote\":\"“পরে বোঝা গেল, তাঁরা অজান্তে আসা স্বর্গদূত।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 560,
+    "content_evidence_truncated": false,
+    "content_sha256": "1804033d80e7fbf8d35f1d4e0d8612d26c915bac972a716f28c8c394da976fc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11724
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

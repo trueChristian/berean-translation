@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Third letter, paragraph beginning “Nous, à notre époque moderne”",
+      "severity": "minor",
+      "source_quote": "“the humble truth of another brother”",
+      "suggested_fix": "“la vérité humble d’un autre frère” → “la vérité présentée humblement par un autre frère”",
+      "translation_quote": "“la vérité humble d’un autre frère”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

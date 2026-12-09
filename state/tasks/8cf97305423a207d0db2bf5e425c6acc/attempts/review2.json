@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Closing paragraph\",\"severity\":\"major\",\"source_quote\":\"“Forsake not thy mercies.”\",\"suggested_fix\":\"Replace with: ״אל תזנח את רחמי האל.״\",\"translation_quote\":\"״אל תוותר על רחמיך.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 296,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f78f8533597776c77aa149fbc07c23b03663129cb0771386e60746c3f5fa641",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8432,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7329,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9273
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

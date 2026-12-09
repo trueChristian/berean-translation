@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 4702
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 998,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 737,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3286,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2183,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4284
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[31]: source /article[1]/p[9] ('end', 'p'); translation /article[1]/p[9]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“the Charity Gospel Tape Ministry”",
+      "suggested_fix": "Replace ״צדקה״ with a transliteration of the ministry’s name, for example: ״משרד קלטות הבשורה של צ׳ריטי״.",
+      "translation_quote": "״צדקה״"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“the Lord had delivered me and my family”",
+      "suggested_fix": "Translate the deliverance in context as release or liberation: ״ה׳ שחרר אותי ואת משפחתי״.",
+      "translation_quote": "ה׳ הושיע אותי ואת משפחתי"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "major",
+      "source_quote": "“base our Christianity on the Bible”",
+      "suggested_fix": "Use the broader Christian-scripture term ״כתבי הקודש״ rather than ״התנ״ך״: ״שנבסס את הנצרות שלנו על כתבי הקודש״.",
+      "translation_quote": "שנבסס את הנצרות שלנו על התנ״ך"
     }
   ],
+  "finished_at": "2026-12-09T22:27:59+00:00",
   "id": "48889be8e80af9781470ff03e4989353",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "heb",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4a44144c86bea6868a1a930117aad2fc4b8bc4295ac42bf7b9de5be3208a881c.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.086768,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e340216782a694ed5c23557b8ad1435133bae137f8337204f602252d17ee57c1",
   "translation_model_actual": "gpt-6-luna"

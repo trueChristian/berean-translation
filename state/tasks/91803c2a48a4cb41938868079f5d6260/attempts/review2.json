@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section « Consacrer votre vie au service de Dieu », citation de 1 Corinthiens 7:2–28, 32–34\",\"severity\":\"major\",\"source_quote\":\"“Art thou loosed from a wife? seek not a wife.”\",\"suggested_fix\":\"Remplacer par : « Es-tu dégagé de tout lien avec une femme ? Ne cherche pas de femme. »\",\"translation_quote\":\"« N’es-tu pas lié à une femme ? Ne cherche pas de femme. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 463,
+    "content_evidence_truncated": false,
+    "content_sha256": "9fa9351c1307fcdc71ceca241e56cefe538b46e8d0207d661014acf810a5da3a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13737
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 15645
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 812,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 474,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10440,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9337,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11252
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Marejeo ya aya katika kisanduku cha nukuu",
+      "location": "Aside, third and fourth Scripture quotations",
       "severity": "major",
       "source_quote": "“A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality...” Titus 3:2; “...But a lover of hospitality, a lover of good men....” Titus 1:8",
-      "suggested_fix": "Badilisha marejeo ya aya hizo kuwa Tito 1:8 kwa nukuu ya askofu, na Tito 3:2 kwa nukuu ya “mpenda ukarimu,” ili kuendana na utambulisho wa aya chanzo.",
-      "translation_quote": "“Basi imempasa askofu ... mkaribishaji...” Tito 3:2; “...Bali awe mpenda ukarimu, mpenda watu wema....” Tito 1:8"
+      "suggested_fix": "Keep the quotations in their current order, but change the first reference to “Tito 3:2” and the second to “Tito 1:8”.",
+      "translation_quote": "“Basi imempasa askofu awe mtu asiyelaumika, mume wa mke mmoja, mwenye kiasi, mwenye busara, mwenye tabia njema, mkaribishaji...” Tito 1:8; “...Bali awe mpenda ukarimu, mpenda watu wema....” Tito 3:2"
+    },
+    {
+      "location": "Paragraph beginning “Agano Jipya lina ujumbe...”",
+      "severity": "major",
+      "source_quote": "Luke 4:18 “...he hath sent me to heal the brokenhearted, to preach deliverance to the captives...”",
+      "suggested_fix": "Restore the omitted healing clause in the quotation, for example: “amenituma kuwaponya waliovunjika moyo, kuwatangazia wafungwa kufunguliwa kwao...”",
+      "translation_quote": "Luka 4:18 “...amenituma kuwatangazia wafungwa kufunguliwa kwao...”"
     }
   ],
+  "finished_at": "2026-12-09T22:27:56+00:00",
   "id": "42cf790d4306a988fe1cf48d863537e3",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swa",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.091,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7197d5660f51e785062e98bd34ae43d588521127c8617f6aee9e741fda3fdb84",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“believing scholarship joined with earnest spirituality”\",\"suggested_fix\":\"وما تحتاج إليه خدمة اليوم هو علمٌ راسخٌ مشبعٌ بالإيمان، مقترنٌ بروحانية جادة\",\"translation_quote\":\"«علم راسخ بالإيمان مقترن بروحانية جادة»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 447,
+    "content_evidence_truncated": false,
+    "content_sha256": "c2b28d284e6006e090690e5638f1a6c16b04c06002972c70f8b288dc3502bc72",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1058,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 944,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4451
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

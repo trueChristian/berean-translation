@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4204
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3196,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2093,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3740
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 6",
-      "severity": "major",
-      "source_quote": "the same goals of a relationship with God, an evangelized world and a holy eternity.",
-      "suggested_fix": "Replace “ulimwengu uliohubiriwa injili” with “ulimwengu ambao injili imehubiriwa kote” to express a world that has been evangelized.",
-      "translation_quote": "malengo yale yale ya kuwa na uhusiano na Mungu, ulimwengu uliohubiriwa injili na umilele mtakatifu."
-    },
-    {
-      "location": "Paragraphs 5, 8, and 9",
-      "severity": "minor",
-      "source_quote": "making a difference",
-      "suggested_fix": "For a more idiomatic rendering, replace “kufanya tofauti” with “kuleta mabadiliko” in the corresponding instances.",
-      "translation_quote": "kufanya tofauti; wanapofanya tofauti; sababu ya kufanya tofauti"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:11+00:00",
   "id": "7048fc2b29382108543b39f5ced96478",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086704,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "304c78ce691d34baba8ff30566a4e0e2afbe42a0758d0b264e8b5787d6c0a938",
   "translation_model_actual": "gpt-6-luna"

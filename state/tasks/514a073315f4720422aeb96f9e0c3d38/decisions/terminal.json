@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Finally, we must do it unto the Lord”",
+      "severity": "minor",
+      "source_quote": "“our kitchen table becomes an altar where fires are lighted that burn in other’s souls.”",
+      "suggested_fix": "Replace ״אשיות״ with a natural Hebrew word for fires, such as ״להבות״: ״ושולחן המטבח שלנו נעשה למזבח שבו נדלקות להבות הבוערות בנפשותיהם של אחרים.״",
+      "translation_quote": "״ושולחן המטבח שלנו נעשה למזבח שבו ניצתות אשיות הבוערות בנפשותיהם של אחרים.״"
+    },
+    {
+      "location": "Paragraph beginning “Finally, we must do it unto the Lord”",
+      "severity": "minor",
+      "source_quote": "“the guests from the rescue mission that stayed in our home one weekend during our revivals.”",
+      "suggested_fix": "Use a phrase that identifies the guests as coming from the rescue mission, without implying that the shelter rehabilitated them: ״האורחים מהמסגרת להצלת חסרי בית שהתארחו בביתנו...״",
+      "translation_quote": "״האורחים מבית המחסה שהשתקמו, שהתארחו בביתנו...״"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 18799
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 915,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 626,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12752,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11649,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13667
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Zusammenfassung, Zitat aus Lukas 3,21–23",
-      "severity": "major",
-      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
-      "suggested_fix": "Replace „Und Jesus war etwa dreißig Jahre alt, als er seinen Dienst begann …“ with „Und Jesus war etwa dreißig Jahre alt …“",
-      "translation_quote": "„Und Jesus war etwa dreißig Jahre alt, als er seinen Dienst begann …“"
+      "location": "HTML: Abschnitt „Der Vorbereitungsschlaf“, Absatz beginnend „Wir sprechen nicht …“; außerdem „In bestimmten Lebensbereichen sterben“ und Schlussabsatz",
+      "severity": "minor",
+      "source_quote": "“Preparation sleep is a sleep that is willing to die to self”",
+      "suggested_fix": "Die wiederkehrende Wendung „sich selbst sterben“ idiomatischer als „dem eigenen Ich sterben“ oder „sich selbst verleugnen“ wiedergeben, z. B. „Vorbereitungsschlaf ist ein Schlaf, in dem man bereit ist, dem eigenen Ich zu sterben und seine Identität und eigenen Pläne aufzugeben.“",
+      "translation_quote": "„Vorbereitungsschlaf ist ein Schlaf, in dem man bereit ist, sich selbst zu sterben“"
+    },
+    {
+      "location": "HTML: Überschrift „Einen Christus ähnlichen Charakter entwickeln“ und beide folgenden Absätze",
+      "severity": "minor",
+      "source_quote": "“Developing a Christlike character”",
+      "suggested_fix": "„Christusähnlichen“ zusammenschreiben: „Einen christusähnlichen Charakter entwickeln“; die gleiche Schreibweise auch in den folgenden Absätzen verwenden.",
+      "translation_quote": "„Einen Christus ähnlichen Charakter entwickeln“"
     }
   ],
+  "finished_at": "2026-12-09T22:27:58+00:00",
   "id": "46b0962b527f1190b4b4b169befece6b",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "deu",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.128482,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

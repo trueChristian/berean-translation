@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষের দিকের অনুচ্ছেদ, “personal conversion involves two things” উদ্ধৃতি\",\"severity\":\"minor\",\"source_quote\":\"“personal conversion involves two things: a well informed judgment of basic issues, and the change of will that is brought about by this truth.”\",\"suggested_fix\":\"“ব্যক্তিগত মনপরিবর্তনের দুটি বিষয় রয়েছে: মৌলিক বিষয়গুলো সম্পর্কে সুস্পষ্ট জ্ঞান, এবং এই সত্যের দ্বারা সৃষ্ট ইচ্ছার পরিবর্তন।”\",\"translation_quote\":\"“ব্যক্তিগত রূপান্তরের দুটি বিষয় রয়েছে: মৌলিক বিষয়গুলোর বিষয়ে সুস্পষ্ট জ্ঞান, এবং এই সত্যের দ্বারা সৃষ্ট ইচ্ছার পরিবর্তন।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 1119,
+    "content_evidence_truncated": false,
+    "content_sha256": "b595c3c6fdce7bd904ea785dbd965480ed5940b92c5d6ff55a4dfbfd84949b46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1336,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1147,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7480,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6377,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8816
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

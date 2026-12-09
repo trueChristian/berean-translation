@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Citation du verset après le paragraphe sur les anciens établis dans chaque Église",
+      "severity": "major",
+      "source_quote": "« And when they had ordained them elders in every church... » (Ro 13:23)",
+      "suggested_fix": "Remplacer la référence par « (Ac 14:23) » : le passage cité est Actes 14:23, et non Romains 13:23.",
+      "translation_quote": "« Et ils établirent des anciens dans chaque Église... » (Ro 13:23)"
+    },
+    {
+      "location": "Citation de 1 Corinthiens 11:29–31",
+      "severity": "major",
+      "source_quote": "« For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord’s body. »",
+      "suggested_fix": "Rendre aussi l’idée de « unworthily », par exemple : « Car celui qui mange et boit indignement, sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même. »",
+      "translation_quote": "« Car celui qui mange et boit sans discerner le corps du Seigneur mange et boit un jugement contre lui-même. »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

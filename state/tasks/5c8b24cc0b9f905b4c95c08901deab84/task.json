@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,47 @@
         },
         "total_tokens": 6969
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 958,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 698,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4977,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3874,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5935
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraphs 7–8: Hosea 4:1 quotation and its explanation",
+      "location": "Paragraph beginning “The narratives of Scripture…”",
       "severity": "major",
-      "source_quote": "“because there is no truth, nor mercy, nor knowledge of God in the land” / “There is no truth, and there is no mercy in the land.”",
-      "suggested_fix": "Replace «ikke kjærlighet» with «ikke barmhjertighet» in the Hosea quotation, and replace «kjærlighet» with «barmhjertighet» in both explanatory sentences that repeat this contrast.",
-      "translation_quote": "«fordi det ikke finnes sannhet, ikke kjærlighet og ikke kunnskap om Gud i landet» / «Det finnes ingen sannhet, og det finnes ingen kjærlighet i landet.»"
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "Replace «vokse i nåde og kjennskap til vår Herre og frelser Jesus Kristus» with «vokse i nåde og kjennskap til vår Herre Jesus Kristus».",
+      "translation_quote": "«vokse i nåde og kjennskap til vår Herre og frelser Jesus Kristus»"
+    },
+    {
+      "location": "Paragraph beginning “There is no truth…”",
+      "severity": "major",
+      "source_quote": "“everything that pertains to life and godliness comes through the true knowledge of him who has called us”",
+      "suggested_fix": "Add «sanne» before «kunnskapen»: «alt som tjener til liv og gudsfrykt, gjennom den sanne kunnskapen om ham som kalte oss».",
+      "translation_quote": "«alt som tjener til liv og gudsfrykt, gjennom kunnskapen om ham som kalte oss»"
     }
   ],
+  "finished_at": "2026-12-09T22:28:07+00:00",
   "id": "5c8b24cc0b9f905b4c95c08901deab84",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "nob",
@@ -168,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +216,7 @@
     "total_reserved_usd": 0.087856,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

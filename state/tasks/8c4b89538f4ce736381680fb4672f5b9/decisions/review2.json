@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "major",
+      "source_quote": "“every representation of conservative Anabaptist”",
+      "suggested_fix": "Ganti “orang-orang dari setiap kelompok Anabaptis konservatif” dengan “perwakilan dari setiap kelompok Anabaptis konservatif” agar makna perwakilan beragam kelompok tidak berubah menjadi semua orang dari kelompok-kelompok itu.",
+      "translation_quote": "“orang-orang dari setiap kelompok Anabaptis konservatif”"
+    },
+    {
+      "location": "Paragraf 3",
+      "severity": "major",
+      "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+      "suggested_fix": "Ganti bagian ini dengan “buku-buku yang bertujuan merangkul gereja rumah dan gerakan Kristen radikal ke dalam lingkupnya” untuk mempertahankan makna kelompok/buku itu menarik kedua gerakan tersebut ke dalam lingkupnya.",
+      "translation_quote": "“buku-buku yang bertujuan menarik gereja rumah dan gerakan Kristen radikal ke dalam lingkupnya”"
+    },
+    {
+      "location": "Paragraf 5",
+      "severity": "minor",
+      "source_quote": "“early Christian trials and martyrs”",
+      "suggested_fix": "Ganti “kisah pencobaan dan para martir Kristen mula-mula” dengan “kisah-kisah penganiayaan dan para martir Kristen mula-mula” agar “trials” dalam konteks sejarah Kristen lebih tepat disampaikan sebagai penganiayaan.",
+      "translation_quote": "“kisah pencobaan dan para martir Kristen mula-mula”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

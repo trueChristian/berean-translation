@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, раздел «Книжники», вводный абзац",
+      "severity": "major",
+      "source_quote": "“the poor obedient Christ”",
+      "suggested_fix": "Заменить на «бедного и послушного Христа».",
+      "translation_quote": "«смиренного послушного Христа»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

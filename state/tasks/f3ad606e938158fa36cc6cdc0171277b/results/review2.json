@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "141928bd-b9d4-404a-818e-c78d29bda85f",
+    "response_id": "chatcmpl-EtKFx5gKA3nxysi7imLqUCgRYsTl8",
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4080
+    }
+  },
+  "received_at": "2026-12-09T22:28:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Dear Brethren”",
+        "severity": "minor",
+        "source_quote": "“By the grace of God, I am pastor, but I have this devil’s box at home”",
+        "suggested_fix": "Change “nilikuwa na kisanduku hiki cha Ibilisi nyumbani” to “nina kisanduku hiki cha Ibilisi nyumbani” to preserve the present-tense statement.",
+        "translation_quote": "“Kwa neema ya Mungu, mimi ni mchungaji, lakini nilikuwa na kisanduku hiki cha Ibilisi nyumbani.”"
+      },
+      {
+        "location": "Paragraph beginning “Dear Remnant”",
+        "severity": "minor",
+        "source_quote": "“Your Godly ministries have touched and changed many lives.”",
+        "suggested_fix": "Change “Huduma zenu za kimungu” to “Huduma zenu zinazomtumikia Mungu” to convey ministries characterized by devotion to God, rather than ministries that are divine.",
+        "translation_quote": "“Huduma zenu za kimungu zimegusa na kubadilisha maisha ya watu wengi.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

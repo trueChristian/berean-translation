@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 20000
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 974,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 724,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12826,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11723,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13800
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[48]: source /article[1]/blockquote[4]/p[1]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/blockquote[4]/p[1]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Quote following the paragraph beginning “I know this verse…”",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+      "suggested_fix": "Change the reference to «(Πραξ 14:23)»; the quoted passage is Acts 14:23, not Romans 13:23.",
+      "translation_quote": "«Και αφού χειροτόνησαν πρεσβυτέρους σε κάθε εκκλησία...». (Ρω 13:23)"
+    },
+    {
+      "location": "Paragraph beginning “Compare your life with the Scriptures”",
+      "severity": "minor",
+      "source_quote": "“a zealous, dogmatic spirit is not.”",
+      "suggested_fix": "Use «αλλά ο ζήλος και το δογματικό πνεύμα δεν είναι» to correct the grammatical form.",
+      "translation_quote": "«Η υπομονή είναι καρπός του Πνεύματος, αλλά το ζήλο και το δογματικό πνεύμα δεν είναι.»"
     }
   ],
+  "finished_at": "2026-12-09T22:28:27+00:00",
   "id": "9c15cda8c783d09b256c09d5b8560196",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ell",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/28d46eb18b3e48de69ab0ac6873346ebf2b5ab9b54603ef21de3027315cff247.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091218,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "74c457f5005601a5708420deaf12d8c74f6c06ebd62d74ee4b0a0d2931a3918e",
   "translation_model_actual": "gpt-6-luna"

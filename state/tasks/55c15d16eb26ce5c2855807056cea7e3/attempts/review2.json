@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sottotitolo\",\"severity\":\"major\",\"source_quote\":\"The Author of Pilgrim’s Progress\",\"suggested_fix\":\"«L’autore di Il pellegrinaggio del cristiano»\",\"translation_quote\":\"L’autore de Il viaggio del pellegrino\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 293,
+    "content_evidence_truncated": false,
+    "content_sha256": "c8e5a444d7b1dbe51ed1aee254cbdad70c8acc5467ff158f46f308aa149c2241",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 83,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5997
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"두 번째 이미지 대체 텍스트\",\"severity\":\"minor\",\"source_quote\":\"Fellowship building with people and bicycles\",\"suggested_fix\":\"사람들과 자전거가 있는 교제 장소 건물\",\"translation_quote\":\"사람들과 자전거가 있는 교제 건물\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 339,
+    "content_evidence_truncated": false,
+    "content_sha256": "f32f52b1dd88e69ab3d980508562ed6de5093048b7c198912f41719bbb5d5d59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4288
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

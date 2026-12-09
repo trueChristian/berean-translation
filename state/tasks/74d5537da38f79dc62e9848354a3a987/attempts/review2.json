@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第三段，“Today He is as truly available”\",\"severity\":\"minor\",\"source_quote\":\"“Today He is as truly available, and as mighty in power, as He was on the day of Pentecost.”\",\"suggested_fix\":\"“今天，祂仍像五旬节那日一样真实地可供我们经历，能力也同样强大。”\",\"translation_quote\":\"“今天，祂仍像五旬节那日一样真实地与我们同在，能力也同样强大。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 498,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea06ff01c1f71094d433614c6629593cf1be6221f4474ad830a9748d311e22ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3000
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

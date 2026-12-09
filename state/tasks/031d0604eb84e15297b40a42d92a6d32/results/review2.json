@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3ef3961-d0a9-4b3f-933a-f4e68e3b8ae2",
+    "response_id": "chatcmpl-EtKEinmyER5FX4zDfyalbplXD1d8r",
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 322,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3607,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3604,
+        "cached_tokens": 0
+      },
+      "total_tokens": 4107
+    }
+  },
+  "received_at": "2026-12-09T22:27:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, opening paragraph",
+        "severity": "minor",
+        "source_quote": "Especially useful would be pictures of real church life, i.e. brothers preaching, baptisms, fellowship times, church work days, etc.",
+        "suggested_fix": "Bilder fra det virkelige menighetslivet ville være særlig nyttige, for eksempel bilder av brødre som forkynner, dåp, fellesskapssamlinger, dugnader i menigheten og lignende.",
+        "translation_quote": "Særlig nyttige ville bilder fra det virkelige menighetslivet være, for eksempel brødre som forkynner, dåp, fellesskapssamlinger, dugnader i menigheten og lignende."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section “Wat God heeft samengevoegd”, paragraph beginning “Ronald Martin spreekt…”",
+      "severity": "major",
+      "source_quote": "“Oaths that turned out in be for the hurt of the one who uttered them stood (Ps 15:41).”",
+      "suggested_fix": "Wijzig “(Ps. 15:4)” in “(Ps. 15:41)”, zodat het gedrukte referentienummer behouden blijft.",
+      "translation_quote": "“Zelfs eden die nadelig bleken voor degene die ze had afgelegd, bleven gelden (Ps. 15:4).”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

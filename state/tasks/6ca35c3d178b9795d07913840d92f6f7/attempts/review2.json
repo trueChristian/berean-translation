@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Un día, de camino a la iglesia»\",\"severity\":\"minor\",\"source_quote\":\"“I calmed the storm”\",\"suggested_fix\":\"«Calmé la tempestad»\",\"translation_quote\":\"«Calm é la tempestad»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 291,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f49a14b6da28e11f0e73aca99a462bf0123d8e3ed0e43dd1393c0a72214ba71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6131,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5028,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6732
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

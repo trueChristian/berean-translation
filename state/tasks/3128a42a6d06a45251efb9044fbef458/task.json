@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 12484
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1392,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1206,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8381,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7278,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9773
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning ״הוראת הכתובים בעניין זה״; quotation of Proverbs 19:18",
-      "severity": "major",
-      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
-      "suggested_fix": "Replace the quotation with: ״יסר את בנך בעוד יש תקווה, ואל תחוס עליו מפני בכיו״.",
-      "translation_quote": "״יסר בנך כי יש תקווה, ואל המיתו אל תשא נפשך״"
-    },
-    {
-      "location": "Paragraph beginning ״בבית נוצרי״",
+      "location": "פסקת הציטוטים ממשלי, המשפט המסתיים ב״ואתה מכין אותו לגבך שלך״",
       "severity": "minor",
-      "source_quote": "“the exhortation of Ephesians 6:4 is preceded by instruction to ‘be filled with the Spirit’”",
-      "suggested_fix": "Replace ״הה exhortation באפסים ו׳:4״ with ״ההנחיה באפסים ו׳:4״.",
-      "translation_quote": "״הה exhortation באפסים ו׳:4 קודמת להוראה״"
-    },
-    {
-      "location": "Final paragraph, sentence beginning ״על איוב הקדוש״",
-      "severity": "major",
-      "source_quote": "“the effectual fervent prayer of a righteous man availeth much”",
-      "suggested_fix": "Replace ״תפילת צדיק, כשהיא נישאת בהתמדה, יש בה כוח רב״ with ״לתפילתו הנלהבת והיעילה של צדיק יש כוח רב״.",
-      "translation_quote": "״תפילת צדיק, כשהיא נישאת בהתמדה, יש בה כוח רב״"
+      "source_quote": "“Spare the rod, and you spoil the child; use it not on him, and you lay up one for your own back.”",
+      "suggested_fix": "״החוסך בשבטו מקלקל את ילדו; אם לא תשתמש בו עליו, אתה מכין לעצמך צרות.״",
+      "translation_quote": "״חושׂך בשבטו — מקלקל את ילדו; אל תשתמש בו עליו, ואתה מכין אותו לגבך שלך.״"
     }
   ],
+  "finished_at": "2026-12-09T22:27:43+00:00",
   "id": "3128a42a6d06a45251efb9044fbef458",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "heb",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.090139,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

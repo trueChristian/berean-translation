@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “আরেক সপ্তাহান্তে”",
+      "severity": "major",
+      "source_quote": "“they proved to be angels unawares.”",
+      "suggested_fix": "“পরে বোঝা গেল, অজান্তেই তাঁরা স্বর্গদূতদের আপ্যায়ন করেছিলেন।”",
+      "translation_quote": "“পরে বোঝা গেল, তাঁরা অজান্তে আসা স্বর্গদূত।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2 (prayer with authority)\",\"severity\":\"major\",\"source_quote\":\"“but such as I have I give thee: In the name of Jesus Christ of Nazareth rise up and walk.”\",\"suggested_fix\":\"Заменить цитату на «а что имею, то даю тебе: во имя Иисуса Христа Назорея встань и ходи» — без добавления предшествующих слов.\",\"translation_quote\":\"«серебра и золота нет у меня; а что имею, то даю тебе: во имя Иисуса Христа Назорея встань и ходи»\"},{\"location\":\"HTML, paragraph 2 (prayer during Stephen’s stoning)\",\"severity\":\"major\",\"source_quote\":\"“as they stoned Stephen, calling upon God.”\",\"suggested_fix\":\"Заменить окончание цитаты на «когда побивали камнями Стефана, взывавшего к Богу».\",\"translation_quote\":\"«когда побивали камнями Стефана, который молился»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1136,
+    "content_evidence_truncated": false,
+    "content_sha256": "5cba435f55f16ebc5fec5f8acf9bd475842de6045ef69cc29185f71c8d6ab8b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 942,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8149
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

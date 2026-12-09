@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72f2475d-99f0-4daa-a9b4-f6906a88cdae",
+    "response_id": "chatcmpl-EtKGeQVKACfjxQnE7GX9aHMfBAyAy",
+    "usage": {
+      "completion_tokens": 559,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10799
+    }
+  },
+  "received_at": "2026-12-09T22:27:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The quotation about appointing elders in every church",
+        "severity": "major",
+        "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting...” (Ro 13:23)",
+        "suggested_fix": "“E, tendo-lhes designado presbíteros em cada igreja e orado com jejuns...” (At 14:23)",
+        "translation_quote": "“E, tendo-lhes designado presbíteros em cada igreja e orado com jejuns...” (Rm 13:23)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

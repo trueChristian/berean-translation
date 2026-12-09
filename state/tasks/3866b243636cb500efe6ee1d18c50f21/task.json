@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14803
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 559,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 418,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10240,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9137,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10799
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Citação de 1 Coríntios 11:29–31",
+      "location": "The quotation about appointing elders in every church",
       "severity": "major",
-      "source_quote": "“For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord’s body.”",
-      "suggested_fix": "“Pois quem come e bebe indignamente come e bebe juízo para si, não discernindo o corpo do Senhor.”",
-      "translation_quote": "“Pois quem come e bebe sem discernir o corpo do Senhor come e bebe juízo para si.”"
+      "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting...” (Ro 13:23)",
+      "suggested_fix": "“E, tendo-lhes designado presbíteros em cada igreja e orado com jejuns...” (At 14:23)",
+      "translation_quote": "“E, tendo-lhes designado presbíteros em cada igreja e orado com jejuns...” (Rm 13:23)"
     }
   ],
+  "finished_at": "2026-12-09T22:27:50+00:00",
   "id": "3866b243636cb500efe6ee1d18c50f21",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "por",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "74c457f5005601a5708420deaf12d8c74f6c06ebd62d74ee4b0a0d2931a3918e",
   "translation_model_actual": "gpt-6-luna"

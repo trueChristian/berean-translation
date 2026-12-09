@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"The meetings at the Tourist Mennonite Church\",\"suggested_fix\":\"המפגשים בכנסיית Tourist Mennonite Church\",\"translation_quote\":\"המפגשים בכנסיית התיירים המנוניטית\"},{\"location\":\"HTML, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"Methodist circuit riders\",\"suggested_fix\":\"מטיפים מתודיסטים נודדים\",\"translation_quote\":\"נודדים מתודיסטים\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0cd0f2b673abf0ee9b59425a01c98f8e223665b60376593b0e05f044d9d47db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1027,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 884,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3610,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2507,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4637
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

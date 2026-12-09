@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 10050
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6928,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5825,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7472
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Абзац «Книга», цитата Деяния 20:28",
-      "severity": "major",
-      "source_quote": "“to feed the church of God, which he hath purchased with his own blood.”",
-      "suggested_fix": "Заменить в цитате «Церковь Господа и Бога» на «Церковь Бога», сохранив остальной текст цитаты.",
-      "translation_quote": "«…пасти Церковь Господа и Бога, которую Он приобрел Себе Кровию Своею»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:08+00:00",
   "id": "5f3286a8199eb55d51cf78077a4e2cf5",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "rus",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.089111,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0127c02b439c8630a93618c50f1387a8d454709d6510e1f9312710f924ea0c37",
   "translation_model_actual": "gpt-6-luna"

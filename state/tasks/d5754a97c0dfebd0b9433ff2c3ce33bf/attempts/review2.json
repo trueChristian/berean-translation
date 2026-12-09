@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الثالثة\",\"severity\":\"major\",\"source_quote\":\"the growing trend of books aimed at gathering up the house church and radical Christian movement into its folds\",\"suggested_fix\":\"تنامي تيار الكتب التي تسعى إلى ضم حركة الكنائس المنزلية والحركة المسيحية الراديكالية إلى صفوفها\",\"translation_quote\":\"تنامي تيار الكتب التي تسعى إلى استقطاب حركة الكنائس المنزلية والحركة المسيحية الراديكالية.\"},{\"location\":\"الفقرة الرابعة\",\"severity\":\"major\",\"source_quote\":\"Charity Christian Fellowship\",\"suggested_fix\":\"زمالة تشاريتي المسيحية\",\"translation_quote\":\"شركة الزمالة المسيحية للمحبة\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 886,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca3e2a42dbf76042c781f912abf075d9db245965b844d05d9d34e248622af9ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3672
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

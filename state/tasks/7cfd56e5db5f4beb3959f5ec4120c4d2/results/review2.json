@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e54fe7e4-bee3-4b41-95e6-12aadce687f0",
+    "response_id": "chatcmpl-EtKElLrY4ZMJkTZXFosGBKoCwhjt8",
+    "usage": {
+      "completion_tokens": 205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5095,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6403
+    }
+  },
+  "received_at": "2026-12-09T22:28:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद: “येहू—सुधारक”",
+        "severity": "major",
+        "source_quote": "Tracts are passed out at Catholic seminaries and at the front door of convents.",
+        "suggested_fix": "कैथोलिक मदरसों में और कॉन्वेंटों के मुख्य द्वार पर पर्चे बाँटे जाते हैं।",
+        "translation_quote": "कैथोलिक धर्मशालाओं में और कॉन्वेंटों के मुख्य द्वार पर पर्चे बाँटे जाते हैं।"
+      },
+      {
+        "location": "अनुच्छेद: “जोश अच्छा है, लेकिन…”",
+        "severity": "minor",
+        "source_quote": "It may put you behind the pulpit.",
+        "suggested_fix": "वह आपको मंच पर पल्पिट के पीछे पहुँचा सकता है।",
+        "translation_quote": "वह आपको मंच पर पुलपिट के पीछे पहुँचा सकता है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

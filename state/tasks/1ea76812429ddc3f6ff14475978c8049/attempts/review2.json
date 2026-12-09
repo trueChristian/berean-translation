@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first list, item 5\",\"severity\":\"minor\",\"source_quote\":\"and bring yourselves into contempt.\",\"suggested_fix\":\"নিজেদের অবজ্ঞার পাত্র করে তুলবেন।\",\"translation_quote\":\"এবং নিজেদের অবজ্ঞার মধ্যে ফেলবেন।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 400,
+    "content_evidence_truncated": false,
+    "content_sha256": "6f7ac1dcaf42261e1e45bf0e4d5593d52968d40bfe24f0d729ce157293370079",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5122,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4019,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5859
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

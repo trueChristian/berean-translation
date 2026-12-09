@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bagian “3. Repent of Your Sin.”, kutipan Kisah Para Rasul 3:19\",\"severity\":\"major\",\"source_quote\":\"“Repent ye therefore, and be converted, that your sins may be blotted out.”\",\"suggested_fix\":\"Allah memerintahkan, “Karena itu bertobatlah dan berbaliklah, supaya dosamu dihapuskan.”\",\"translation_quote\":\"“Karena itu sadarlah dan bertobatlah, supaya dosamu dihapuskan.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "ea914a0b99bc897908224bd6c32c2e95956ec7f7de57acca251a9f7c8b779306",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1016,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 869,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9873
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

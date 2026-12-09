@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 14048
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 789,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 656,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9613,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8510,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10402
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “Em outro fim de semana...”",
+      "location": "Parágrafo sobre a primeira visita à casa, citação da mãe (p. 30)",
       "severity": "major",
-      "source_quote": "“...they proved to be angels unawares.”",
-      "suggested_fix": "“...e eles se revelaram anjos sem que nós soubéssemos.”",
-      "translation_quote": "“...e eles se revelaram anjos sem o saberem.”"
+      "source_quote": "“Mama must smack your hand. It grabbed a toy.....“",
+      "suggested_fix": "“A mamãe precisa dar um tapinha na sua mão. Você pegou um brinquedo.....”",
+      "translation_quote": "“A mamãe precisa dar um tapinha na sua mão. Ela pegou um brinquedo.....“"
     }
   ],
+  "finished_at": "2026-12-09T22:27:37+00:00",
   "id": "2573d92a1304738f9a831acf134f472c",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "por",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.09102,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7197d5660f51e785062e98bd34ae43d588521127c8617f6aee9e741fda3fdb84",
   "translation_model_actual": "gpt-6-luna"

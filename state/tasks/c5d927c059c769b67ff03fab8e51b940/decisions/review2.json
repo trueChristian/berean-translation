@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“books aimed at gathering up the house church and radical Christian movement into its folds”",
+      "suggested_fix": "Replace “क्रांतिकारी ईसाई आंदोलन” with “कट्टरपंथी ईसाई आंदोलन” to convey “radical Christian movement” without suggesting a political revolution.",
+      "translation_quote": "“गृह-चर्च और क्रांतिकारी ईसाई आंदोलन को अपने दायरे में समेटना”"
+    },
+    {
+      "location": "“हम कौन हैं?” paragraph",
+      "severity": "major",
+      "source_quote": "“Starting out as an outreach newsletter”",
+      "suggested_fix": "Replace “एक जनसंपर्क समाचार-पत्र के रूप में शुरू हुई” with “एक सेवा-प्रचार समाचार-पत्र के रूप में शुरू हुई” or another rendering that conveys a newsletter for outreach, not public relations.",
+      "translation_quote": "“एक जनसंपर्क समाचार-पत्र के रूप में शुरू हुई”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

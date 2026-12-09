@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Последний абзац",
+      "severity": "minor",
+      "source_quote": "his subsequent Christian experience was one of growing comfort and prevailing peace.",
+      "suggested_fix": "...в дальнейшем его христианская жизнь была отмечена возрастающим утешением и всё более глубоким миром.",
+      "translation_quote": "в дальнейшем его христианская жизнь была отмечена возрастающим утешением и преобладающим миром."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

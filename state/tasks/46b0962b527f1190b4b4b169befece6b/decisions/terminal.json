@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML: Abschnitt „Der Vorbereitungsschlaf“, Absatz beginnend „Wir sprechen nicht …“; außerdem „In bestimmten Lebensbereichen sterben“ und Schlussabsatz",
+      "severity": "minor",
+      "source_quote": "“Preparation sleep is a sleep that is willing to die to self”",
+      "suggested_fix": "Die wiederkehrende Wendung „sich selbst sterben“ idiomatischer als „dem eigenen Ich sterben“ oder „sich selbst verleugnen“ wiedergeben, z. B. „Vorbereitungsschlaf ist ein Schlaf, in dem man bereit ist, dem eigenen Ich zu sterben und seine Identität und eigenen Pläne aufzugeben.“",
+      "translation_quote": "„Vorbereitungsschlaf ist ein Schlaf, in dem man bereit ist, sich selbst zu sterben“"
+    },
+    {
+      "location": "HTML: Überschrift „Einen Christus ähnlichen Charakter entwickeln“ und beide folgenden Absätze",
+      "severity": "minor",
+      "source_quote": "“Developing a Christlike character”",
+      "suggested_fix": "„Christusähnlichen“ zusammenschreiben: „Einen christusähnlichen Charakter entwickeln“; die gleiche Schreibweise auch in den folgenden Absätzen verwenden.",
+      "translation_quote": "„Einen Christus ähnlichen Charakter entwickeln“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

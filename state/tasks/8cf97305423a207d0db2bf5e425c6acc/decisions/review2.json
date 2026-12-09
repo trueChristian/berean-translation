@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Closing paragraph",
+      "severity": "major",
+      "source_quote": "“Forsake not thy mercies.”",
+      "suggested_fix": "Replace with: ״אל תזנח את רחמי האל.״",
+      "translation_quote": "״אל תוותר על רחמיך.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

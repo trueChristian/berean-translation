@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 8974
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 860,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 691,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6390,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5287,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7250
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "First numbered section, paragraph citing James 1",
-      "severity": "major",
-      "source_quote": "Jas. 1: 2627",
-      "suggested_fix": "Jak. 1:26-27",
-      "translation_quote": "Jak. 1: 2627"
-    },
-    {
-      "location": "Second numbered section, paragraph citing Matthew",
-      "severity": "major",
-      "source_quote": "Matt. 111 :29",
-      "suggested_fix": "Matt. 11:29",
-      "translation_quote": "Matt. 111 :29"
+      "location": "Article, section “Wat is heiligheid?”, point 2, paragraph beginning “Hebt u de vier evangeliën ooit gelezen”",
+      "severity": "minor",
+      "source_quote": "“astonishing instances of condescension, humility, meekness”",
+      "suggested_fix": "Vervang “toegeeflijkheid” door “nederige dienstbaarheid” of “zich vernederen”; bijvoorbeeld: “verbazingwekkende voorbeelden van nederige dienstbaarheid, nederigheid, zachtmoedigheid…”",
+      "translation_quote": "“verbazingwekkende voorbeelden van toegeeflijkheid, nederigheid, zachtmoedigheid”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:13+00:00",
   "id": "7534c920c37218e23f06b7818eace14a",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "nld",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088819,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

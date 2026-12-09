@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a86ae7de-792d-4e5a-a427-9f8bb3e4815e",
+    "response_id": "chatcmpl-EtKElFUH0xrq31XVq1JBtzZMbQa7T",
+    "usage": {
+      "completion_tokens": 83,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5997
+    }
+  },
+  "received_at": "2026-12-09T22:28:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sottotitolo",
+        "severity": "major",
+        "source_quote": "The Author of Pilgrim’s Progress",
+        "suggested_fix": "«L’autore di Il pellegrinaggio del cristiano»",
+        "translation_quote": "L’autore de Il viaggio del pellegrino"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

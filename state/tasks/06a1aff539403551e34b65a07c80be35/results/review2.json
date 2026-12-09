@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c2ab0e17-719e-46a5-b4d6-cbbd0e58717a",
+    "response_id": "chatcmpl-EtKFgTQpE8qMgS3DX0t0VU2wYyDRr",
+    "usage": {
+      "completion_tokens": 1016,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 869,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9873
+    }
+  },
+  "received_at": "2026-12-09T22:27:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bagian “3. Repent of Your Sin.”, kutipan Kisah Para Rasul 3:19",
+        "severity": "major",
+        "source_quote": "“Repent ye therefore, and be converted, that your sins may be blotted out.”",
+        "suggested_fix": "Allah memerintahkan, “Karena itu bertobatlah dan berbaliklah, supaya dosamu dihapuskan.”",
+        "translation_quote": "“Karena itu sadarlah dan bertobatlah, supaya dosamu dihapuskan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

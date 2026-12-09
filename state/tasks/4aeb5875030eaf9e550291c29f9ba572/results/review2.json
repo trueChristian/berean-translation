@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ed7b9b5-1d88-4478-b4bc-897b60acd636",
+    "response_id": "chatcmpl-EtKEsYLrhzM5aciDCVQOjFvLMaCAm",
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6997
+    }
+  },
+  "received_at": "2026-12-09T22:28:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Abschnitt „Was ist Heiligkeit?“, erster Listenpunkt, Absatz 3",
+        "severity": "major",
+        "source_quote": "These are God’s inimitable and incommunicable attributes",
+        "suggested_fix": "Dies sind Gottes unnachahmliche und unmitteilbare Eigenschaften",
+        "translation_quote": "Dies sind Gottes unaussprechliche und unmitteilbare Eigenschaften"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

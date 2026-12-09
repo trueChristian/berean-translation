@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 13160
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 710,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 565,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8720,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7617,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9430
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "본문 3단락, 로마서 2:20 인용 뒤",
-      "severity": "major",
-      "source_quote": "“For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
-      "suggested_fix": "인용문 끝에 빠진 성경 구절 내용을 덧붙여 번역하십시오. 예: “이는 사람이 자기 집을 다스릴 줄 알지 못하면 어찌 하나님의 교회를 돌보리요?”",
-      "translation_quote": "“사람이 자기 집을 다스릴 줄 알지 못하면 어찌 하나님의 교회를 돌보리요?”(디모데전서 3:5, 6)."
-    },
-    {
-      "location": "본문 마지막 단락, 욥기 1:5 인용",
-      "severity": "major",
-      "source_quote": "“rose up early in the morning and offered burnt offerings according to the number of them all” (Job 1:5).",
-      "suggested_fix": "‘아침 일찍 일어났다’는 내용을 인용문에 포함하십시오. 예: “아침 일찍 일어나 그들의 수대로 번제를 드렸으니”",
-      "translation_quote": "“그들의 명수대로 번제를 드렸으니”(욥기 1:5)"
+      "location": "본문, ‘자녀를 훈육하십시오’ 단락, 잠언 13:24 인용",
+      "severity": "minor",
+      "source_quote": "“he that loveth him chasteneth him betimes (speedily)”",
+      "suggested_fix": "“아들을 사랑하는 자는 속히 징계하느니라”처럼 ‘속히’의 의미를 살려 번역하십시오.",
+      "translation_quote": "“아들을 사랑하는 자는 근실히 징계하느니라”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:12+00:00",
   "id": "713cd6ea280819dadef145400aef9af2",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "kor",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.090138,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

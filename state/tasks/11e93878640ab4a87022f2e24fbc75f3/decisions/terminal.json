@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“Forsake not thy mercies.”",
+      "suggested_fix": "«Μην εγκαταλείψεις τα ελέη Του.»",
+      "translation_quote": "«Μην εγκαταλείψεις το έλεός σου.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

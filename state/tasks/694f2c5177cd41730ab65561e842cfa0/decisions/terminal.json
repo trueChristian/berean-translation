@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, ultimo paragrafo",
+      "severity": "major",
+      "source_quote": "“Let the heavy laden who found peace through the concert not keep silent!”",
+      "suggested_fix": "«Non tacciano coloro che, oppressi da pesanti fardelli, hanno trovato pace attraverso il concerto!»",
+      "translation_quote": "«Non tacciano i carichi di pesi che hanno trovato la pace attraverso il concerto!»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

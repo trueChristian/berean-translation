@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, абзац «Апостол указывает средство», предложение о Награде\",\"severity\":\"minor\",\"source_quote\":\"The Reward to Whom we look for all things that were done through Him and unto Him.\",\"suggested_fix\":\"Награда, на Которую мы уповаем, ожидая всего совершённого через Него и для Него.\",\"translation_quote\":\"Награда, от Которой мы ожидаем всего, совершённого через Него и для Него.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 631,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c6238deb7cb9a7f08cedc1dfd2d43f274be4d11dd9f213a0c5cda543127de46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6017
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

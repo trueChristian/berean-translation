@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo sotto «Farisei»",
+      "severity": "major",
+      "source_quote": "“is reckoned unto righteousness (Rom. 4)”",
+      "suggested_fix": "Sostituire «è considerata giustizia» con «è considerata giustizia»? La resa va precisata come «è computata come giustizia (Romani 4)».",
+      "translation_quote": "“è considerata giustizia (Romani 4)”"
+    },
+    {
+      "location": "HTML, paragrafo sotto «Scribi»",
+      "severity": "major",
+      "source_quote": "“should not perish in their death, but be delivered from death”",
+      "suggested_fix": "Ripristinare il riferimento alla loro morte: «non perissero nella loro morte, ma fossero liberati dalla morte».",
+      "translation_quote": "“non perissero, ma fossero liberati dalla morte”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

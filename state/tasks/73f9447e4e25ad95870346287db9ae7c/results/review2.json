@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8719f70-06c2-44d8-9049-ea9a9de3b723",
+    "response_id": "chatcmpl-EtKG0d5Si1fIVEP8GAouhgccGQGvH",
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 865,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13633
+    }
+  },
+  "received_at": "2026-12-09T22:28:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah quotation, paragraph beginning “Zaidi ya miaka 700...”",
+        "severity": "major",
+        "source_quote": "“For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire.”",
+        "suggested_fix": "Rekebisha sehemu hii ili ihifadhi maana iliyochapishwa: “Kwa maana kila vita vya shujaa huwa na kelele za fujo, na mavazi yaliyokunjwa katika damu; lakini haya yatateketezwa kwa moto na kuni za moto.”",
+        "translation_quote": "“Kwa maana kila kiatu cha shujaa apigaye kelele vitani, na kila vazi lililokunjwa-kunjwa katika damu, vitakuwa vya kuchomwa moto, vitateketezwa kabisa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

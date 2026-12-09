@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «يريد الله لنا أن نكون شعبًا طاهرًا وقديسًا»",
+      "severity": "major",
+      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+      "suggested_fix": "«ليس بار ولا واحد!» (رومية 33:10)",
+      "translation_quote": "«ليس بار ولا واحد!» (رومية 3:10)"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

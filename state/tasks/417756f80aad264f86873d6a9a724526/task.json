@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6855
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 778,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4947,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3844,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5725
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraphs 7–8: Hosea 4:1 quotation and its explanation",
-      "severity": "major",
-      "source_quote": "“there is no truth, nor mercy, nor knowledge of God in the land” ... “There is no truth, and there is no mercy in the land.”",
-      "suggested_fix": "Replace “trou of liefde” in the Hosea quotation with “waarheid of barmhartigheid” and replace “liefde” with “barmhartigheid” in the following explanation, preserving the existing HTML structure.",
-      "translation_quote": "“daar is geen trou of liefde of kennis van God in die land nie” ... “Daar is geen waarheid en daar is geen liefde in die land nie.”"
+      "location": "Paragraph 10, quotation beginning “Though they knew God”",
+      "severity": "minor",
+      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+      "suggested_fix": "“Hoewel hulle God geken het, wou hulle Hom nie in hulle gedagtes hê nie.”",
+      "translation_quote": "“Hoewel hulle God geken het, het hulle Hom nie in hulle gedagtes gehou nie.”"
     }
   ],
+  "finished_at": "2026-12-09T22:27:55+00:00",
   "id": "417756f80aad264f86873d6a9a724526",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "afr",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08785,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

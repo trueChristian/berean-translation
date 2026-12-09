@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,61 @@
         },
         "total_tokens": 8143
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 328,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5830,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4727,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6158
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Missionary section, paragraph beginning “I am reminded”",
+      "location": "Absatz zu 2. Könige 10,29",
+      "severity": "major",
+      "source_quote": "“Howbeit”.",
+      "suggested_fix": "„Dennoch“",
+      "translation_quote": "„Jedoch“."
+    },
+    {
+      "location": "Absatz zu Jehus Reformen",
+      "severity": "major",
+      "source_quote": "“Jehu took no heed to walk in the law of the LORD God of Israel with all his heart.”",
+      "suggested_fix": "„Jehu achtete nicht darauf, mit ganzem Herzen im Gesetz des HERRN, des Gottes Israels, zu wandeln.“",
+      "translation_quote": "„Jehu achtete nicht darauf, von ganzem Herzen im Gesetz des HERRN, des Gottes Israels, zu wandeln.“"
+    },
+    {
+      "location": "Absatz „Jehu – der Missionar“",
       "severity": "major",
       "source_quote": "“a group of unevangelized primitive people”",
-      "suggested_fix": "Replace “ursprünglich lebender Menschen” with “als primitiv bezeichneter Menschen” to preserve the source’s description without changing it to a claim about how they live.",
-      "translation_quote": "“eine Gruppe nicht evangelisierter, ursprünglich lebender Menschen”"
+      "suggested_fix": "„eine Gruppe nicht evangelisierter indigener Menschen“",
+      "translation_quote": "„eine Gruppe nicht evangelisierter, als primitiv bezeichneter Menschen“"
+    },
+    {
+      "location": "Absatz „Jehu – der Evangelist“",
+      "severity": "major",
+      "source_quote": "“They will boldly stand on the housetops wearing sandwich boards”",
+      "suggested_fix": "„Sie stellen sich mutig mit umgehängten Werbetafeln auf die Dächer“",
+      "translation_quote": "„Sie stellen sich mutig mit Sandwich-Tafeln umgehängt auf Dächer“"
     }
   ],
+  "finished_at": "2026-12-09T22:28:17+00:00",
   "id": "7f573bfb960bda4aacfd8613b052498f",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "deu",
@@ -168,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +230,7 @@
     "total_reserved_usd": 0.088205,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8284333926370de64cb36eeb7cc7d55f38026242019002da5f5d31a818981b4e",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 19295
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 760,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12899,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11796,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13881
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[74]: source /article[1]/p[26]/em[1] ('start', 'em', ()); translation /article[1]/p[26] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Miz. Frazzle section, paragraph beginning “Obedience training is a scriptural principle”",
+      "severity": "major",
+      "source_quote": "“A child left to himself, bringeth his mother to shame.”",
+      "suggested_fix": "将引文改为“放任孩子自作主张，使他母亲蒙羞。”，保留原文所说的放任孩子不受管束这一含义。",
+      "translation_quote": "“放纵的儿子，使母亲羞愧。”"
+    },
+    {
+      "location": "Mrs. Tension section, final paragraph",
+      "severity": "minor",
+      "source_quote": "“With God all things are possible.”",
+      "suggested_fix": "可译为“在上帝凡事都能。”，避免在原文引文中增添未印出的前半句。",
+      "translation_quote": "“在人这是不能的，在神凡事都能。”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:17+00:00",
   "id": "806425275cd1e367a6c305e47fce6282",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "cmn",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f6599b510c646adc3e3ff8b23613df0ab5b0bbe00cab9755e9f64f42cf4bce15.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.129542,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

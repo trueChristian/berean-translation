@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Scripture quotations throughout, especially Genesis 2:19–22; Luke 2:39–42, 42–50, 51–52; 1 Timothy 2:1–4; Hebrews 13:15; and 1 Corinthians 7:2–28, 32–34",
+      "severity": "major",
+      "source_quote": "“And out of the ground the LORD God formed every beast of the field, and every fowl of the air; and brought them unto Adam…” (Genesis 2:19–22); “And the child grew, and waxed strong in spirit…” (Luke 2:39–42); “I exhort therefore, that, first of all, supplications, prayers, intercessions, and giving of thanks…” (1 Timothy 2:1–4).",
+      "suggested_fix": "Translate the quoted English passages as printed into contemporary Hebrew, preserving their meaning and all references, rather than substituting the wording of the Hebrew Bible. For example, render the Genesis and Luke quotations in clear contemporary Hebrew while retaining their cited chapter and verse numbers.",
+      "translation_quote": "״וַיִּצֶר יְהוָה אֱלֹהִים מִן־הָאֲדָמָה כָּל־חַיַּת הַשָּׂדֶה…״ (בראשית ב׳:19–22); ״וְהַיֶּלֶד גָּדֵל וְהִתְחַזֵּק בָּרוּחַ…״ (לוקס ב׳:39–42); ״לָכֵן אֲנִי מַפְצִיר לְהַעֲלוֹת תְּחִנּוֹת, תְּפִלּוֹת…״ (טימותיאוס א׳ ב׳:1–4)."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

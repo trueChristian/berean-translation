@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "अनुच्छेद: “येहू—सुधारक”",
+      "severity": "major",
+      "source_quote": "Tracts are passed out at Catholic seminaries and at the front door of convents.",
+      "suggested_fix": "कैथोलिक मदरसों में और कॉन्वेंटों के मुख्य द्वार पर पर्चे बाँटे जाते हैं।",
+      "translation_quote": "कैथोलिक धर्मशालाओं में और कॉन्वेंटों के मुख्य द्वार पर पर्चे बाँटे जाते हैं।"
+    },
+    {
+      "location": "अनुच्छेद: “जोश अच्छा है, लेकिन…”",
+      "severity": "minor",
+      "source_quote": "It may put you behind the pulpit.",
+      "suggested_fix": "वह आपको मंच पर पल्पिट के पीछे पहुँचा सकता है।",
+      "translation_quote": "वह आपको मंच पर पुलपिट के पीछे पहुँचा सकता है।"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

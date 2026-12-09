@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60de721c-1d86-4112-b6d7-0328dc46fb87",
+    "response_id": "chatcmpl-EtKEl0Vh81FdwdetGAoJwo7khlO8g",
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5382
+    }
+  },
+  "received_at": "2026-12-09T22:28:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二部分第2条",
+        "severity": "minor",
+        "source_quote": "if you have married one of such a sick or childish temper",
+        "suggested_fix": "若你们与这样一个性情病弱或幼稚的人结了婚，就必须决心忍耐，并照这样的情形对待他。",
+        "translation_quote": "若你们娶嫁的是一个性情病弱或幼稚的人，就必须决心忍耐，并照这样的情形对待他。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

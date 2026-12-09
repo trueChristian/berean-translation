@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dca42f44-d01b-4092-b56a-65b3c61337eb",
+    "response_id": "chatcmpl-EtKEkg8sO3aZ2XRGMBZpuIa68WhH1",
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5638
+    }
+  },
+  "received_at": "2026-12-09T22:28:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 6, citation de 2 Pierre 3:18",
+        "severity": "major",
+        "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+        "suggested_fix": "Remplacer « croître dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ » par « croître dans la grâce et dans la connaissance du Seigneur Jésus-Christ ».",
+        "translation_quote": "« croître dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

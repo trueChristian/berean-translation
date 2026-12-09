@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “He began his censure…”\",\"severity\":\"major\",\"source_quote\":\"“the true believer and the unsaved”\",\"suggested_fix\":\"Replace “অরক্ষিতদের” with “যারা পরিত্রাণ পায়নি” so the contrast is between true believers and those who are not saved.\",\"translation_quote\":\"“সত্যিকারের বিশ্বাসী ও অরক্ষিতদের মধ্যে পার্থক্য”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 568,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe53804df74f1344321df482340aaf97687bd43c3d116a54726c37670971c552",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8479
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -19,26 +19,39 @@
       "event": "automatic_requested",
       "previous_task": "2672d6520c87dcaaa8cc4bc07c7e6b49",
       "task": "040a3b30ffb64657fcf1ab6f5e7434fc"
+    },
+    {
+      "archive": "state/publication-history/hin/97efa86c-46a8-499e-850a-d626dce2fd7c/7bc47ee5eab279b8d3028b06567641480f5131a836ab0d8f7ef4ddd3d5cf67be.json",
+      "at": "2026-12-09T22:27:26+00:00",
+      "event": "publication_replaced",
+      "previous_task": "2672d6520c87dcaaa8cc4bc07c7e6b49",
+      "task": "040a3b30ffb64657fcf1ab6f5e7434fc"
+    },
+    {
+      "at": "2026-12-09T22:27:26+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "040a3b30ffb64657fcf1ab6f5e7434fc"
     }
   ],
   "language": "hin",
   "latest_task": "040a3b30ffb64657fcf1ab6f5e7434fc",
   "published": {
     "html_path": "content/hin/articles/97efa86c-46a8-499e-850a-d626dce2fd7c.html",
-    "html_sha256": "bba548b9b6ac7e6e1658f4a0237753361201ddc23a769b5a6019419b872cd45e",
+    "html_sha256": "73e775820f35fee3ed981d24a967735088360984f4c4ecf2965c2da4b2a18cd8",
     "human_review": null,
     "human_reviewed": false,
     "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
     "metadata_path": "content/hin/articles/97efa86c-46a8-499e-850a-d626dce2fd7c.json",
-    "metadata_sha256": "6712f6aad27afecd5e45d7302ce5254593c0126f12a980fc25b6ca8b978c9c99",
-    "model": "gpt-5-mini-2025-08-07",
-    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"hi\" dir=\"ltr\" role=\"note\">\n  <p>इस लेख का अनुवाद OpenAI (मॉडल: gpt-5-mini-2025-08-07) द्वारा कृत्रिम बुद्धिमत्ता से किया गया है और अभी इसकी मानवीय समीक्षा नहीं हुई है। अंग्रेज़ी मूल पाठ ही प्रामाणिक संस्करण है। अर्थ के बारे में संदेह होने पर कृपया अंग्रेज़ी मूल पाठ देखें। <a href=\"/en/articles/97efa86c-46a8-499e-850a-d626dce2fd7c/\" data-source-article-id=\"97efa86c-46a8-499e-850a-d626dce2fd7c\" hreflang=\"en\">अंग्रेज़ी मूल पाठ</a></p>\n</aside>",
-    "published_at": "2026-10-02T13:03:20+00:00",
-    "quality_score": 98,
-    "review_model": "gpt-5-mini-2025-08-07",
-    "source_revision": "7b6e977d0f0e2288ef90baea2b04b83b84f0ae1b",
-    "source_snapshot": "state/sources/1f918b0ea8340bcf17f023b66bf22d08b2185fd15382de583ea5e89a31c88725.json",
-    "task": "2672d6520c87dcaaa8cc4bc07c7e6b49",
-    "translation_key": "151c676a3a3f4de7275eee354cc0c629e172ecc2dbb372f12ae064df79d4e44e"
+    "metadata_sha256": "d5ebea10bfa97f68e5c9bf395a60585fc3617dbfb20643bda211b06f98027262",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"hi\" dir=\"ltr\" role=\"note\">\n  <p>इस लेख का अनुवाद OpenAI (मॉडल: gpt-6-luna) द्वारा कृत्रिम बुद्धिमत्ता से किया गया है और अभी इसकी मानवीय समीक्षा नहीं हुई है। अंग्रेज़ी मूल पाठ ही प्रामाणिक संस्करण है। अर्थ के बारे में संदेह होने पर कृपया अंग्रेज़ी मूल पाठ देखें। <a href=\"/en/articles/97efa86c-46a8-499e-850a-d626dce2fd7c/\" data-source-article-id=\"97efa86c-46a8-499e-850a-d626dce2fd7c\" hreflang=\"en\">अंग्रेज़ी मूल पाठ</a></p>\n</aside>",
+    "published_at": "2026-12-09T22:27:26+00:00",
+    "quality_score": 97,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
+    "task": "040a3b30ffb64657fcf1ab6f5e7434fc",
+    "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6"
   }
 }

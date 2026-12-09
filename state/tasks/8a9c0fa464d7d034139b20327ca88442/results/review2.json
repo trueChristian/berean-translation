@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "df49109f-e74f-480b-a35a-684d3e2bbbb1",
+    "response_id": "chatcmpl-EtKEyO66LGBWVyP2sSS3wuazhGs4k",
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9978,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8875,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10865
+    }
+  },
+  "received_at": "2026-12-09T22:28:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Параграф о проводах гостей",
+        "severity": "minor",
+        "source_quote": "“they waved and waved and blinked the porch lights as we drove out the lane.”",
+        "suggested_fix": "«долго махали нам и мигали фонарями на крыльце, пока мы выезжали со двора»",
+        "translation_quote": "«долго махали нам и мигали крыльными фонарями, пока мы выезжали со двора»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

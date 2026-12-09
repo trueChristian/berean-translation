@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bc1da70-b1ba-4d93-b140-05eb781a6c4e",
+    "response_id": "chatcmpl-EtKEkdBqYoe4K9rotGnSI2t3BMsS1",
+    "usage": {
+      "completion_tokens": 933,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11065,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13101
+    }
+  },
+  "received_at": "2026-12-09T22:27:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Τέλος, πρέπει να το κάνουμε για τον Κύριο»",
+        "severity": "minor",
+        "source_quote": "“However it yielded wonderful fruit.”",
+        "suggested_fix": "Replace «υπέροπους καρπούς» with «υπέροχους καρπούς».",
+        "translation_quote": "«Όμως απέφερε υπέροπους καρπούς.»"
+      },
+      {
+        "location": "Paragraph beginning «Αυτός ήταν ακριβώς ο σκοπός»",
+        "severity": "minor",
+        "source_quote": "“while they discipled him”",
+        "suggested_fix": "Replace «τον μαθητεύαν» with «τον μαθητεύανε» or «τον μαθήτευαν».",
+        "translation_quote": "«όταν εκείνοι τον μαθητεύαν»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

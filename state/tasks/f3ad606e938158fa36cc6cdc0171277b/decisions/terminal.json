@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Dear Brethren”",
+      "severity": "minor",
+      "source_quote": "“By the grace of God, I am pastor, but I have this devil’s box at home”",
+      "suggested_fix": "Change “nilikuwa na kisanduku hiki cha Ibilisi nyumbani” to “nina kisanduku hiki cha Ibilisi nyumbani” to preserve the present-tense statement.",
+      "translation_quote": "“Kwa neema ya Mungu, mimi ni mchungaji, lakini nilikuwa na kisanduku hiki cha Ibilisi nyumbani.”"
+    },
+    {
+      "location": "Paragraph beginning “Dear Remnant”",
+      "severity": "minor",
+      "source_quote": "“Your Godly ministries have touched and changed many lives.”",
+      "suggested_fix": "Change “Huduma zenu za kimungu” to “Huduma zenu zinazomtumikia Mungu” to convey ministries characterized by devotion to God, rather than ministries that are divine.",
+      "translation_quote": "“Huduma zenu za kimungu zimegusa na kubadilisha maisha ya watu wengi.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 9194
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1004,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 707,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6513,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5410,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7517
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Artikel, punkt 1, tredje stycket",
-      "severity": "major",
-      "source_quote": "These are God’s inimitable and incommunicable attributes",
-      "suggested_fix": "Dessa är Guds ojämförliga och icke överförbara egenskaper",
-      "translation_quote": "Dessa är Guds ojämförliga och överförbara egenskaper"
+      "location": "HTML, punkt 3, första stycket",
+      "severity": "minor",
+      "source_quote": "If you can go along with David in Psalm 119, where he speaks of his love and delight in God’s law, in your own experience; when a man feels in some good measure what David declares concerning himself towards the law of God, then may God’s law be said to be written in his heart.",
+      "suggested_fix": "Om du i din egen erfarenhet kan känna igen dig i Davids ord i Psalm 119, där han talar om sin kärlek till och glädje i Guds lag, och i någon mån känner det David säger om sin inställning till Guds lag, då kan man säga att Guds lag är skriven i ditt hjärta.",
+      "translation_quote": "Om du i din egen erfarenhet kan känna igen dig i Davids ord i Psalm 119, där han talar om sin kärlek till och glädje i Guds lag, då kan man säga att Guds lag är skriven i ditt hjärta. När en människa i någon mån känner det David säger om sin egen inställning till Guds lag, då kan man säga att Guds lag är skriven i hennes hjärta."
     }
   ],
+  "finished_at": "2026-12-09T22:27:30+00:00",
   "id": "0e5189db6191a7fbb5af52ccd02c4bd4",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swe",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08882,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

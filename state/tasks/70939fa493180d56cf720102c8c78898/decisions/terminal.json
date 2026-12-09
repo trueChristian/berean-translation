@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "प्रार्थना अनुभाग, 1 तीमुथियुस 2:1–4 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty.”",
+      "suggested_fix": "“राजाओं और सब अधिकार में रहनेवालों के लिए भी, ताकि हम पूरी भक्ति और गंभीरता के साथ शांतिपूर्ण और चैन का जीवन बिताएँ।”",
+      "translation_quote": "“राजाओं और सब ऊँचे पदवालों के लिए भी, ताकि हम पूरी भक्ति और गंभीरता के साथ शांतिपूर्ण और चैन का जीवन बिताएँ।”"
+    },
+    {
+      "location": "प्रार्थना अनुभाग, विशेष प्रार्थना के बाद की सलाह",
+      "severity": "major",
+      "source_quote": "“Take one or two of these areas, and seek God for grace to overcome them.”",
+      "suggested_fix": "“इनमें से एक या दो क्षेत्रों को चुनें और उन पर जय पाने के लिए परमेश्वर से अनुग्रह माँगें।”",
+      "translation_quote": "“इनमें से एक या दो क्षेत्र चुनें और उन पर जय पाने के अनुग्रह के लिए परमेश्वर से विनती करें।”"
+    },
+    {
+      "location": "अपने जीवन के क्षेत्रों के लिए मरें, अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“You need to die to your flesh so you can have that germination come forth into newness of life.”",
+      "suggested_fix": "“आपको अपनी शारीरिक/पापी प्रकृति के लिए मरना होगा, ताकि वह अंकुरण नए जीवन के रूप में फूट सके।”",
+      "translation_quote": "“आपको अपनी देह के लिए मरना होगा, ताकि वह अंकुरण नए जीवन के रूप में फूट सके।”"
+    },
+    {
+      "location": "सारांश, लूका 3:21–23 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+      "suggested_fix": "“और यीशु स्वयं लगभग तीस वर्ष के थे…”",
+      "translation_quote": "“और जब यीशु ने उपदेश देना आरम्भ किया, तब वह लगभग तीस वर्ष के थे…”"
+    },
+    {
+      "location": "सारांश, लूका 3:21–23 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Thou art my beloved Son; in thee I am well pleased.”",
+      "suggested_fix": "“तू मेरा प्रिय पुत्र है; तुझसे मैं प्रसन्न हूँ।”",
+      "translation_quote": "“तू मेरा प्रिय पुत्र है; मैं तुझसे प्रसन्न हूँ।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

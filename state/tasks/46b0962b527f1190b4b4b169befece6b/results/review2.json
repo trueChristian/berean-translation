@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b9e1f66-a297-47b8-b4d4-0280a090c47b",
+    "response_id": "chatcmpl-EtKExiWiMaRKusOCsUFu9IyokTa70",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13667
+    }
+  },
+  "received_at": "2026-12-09T22:27:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: Abschnitt „Der Vorbereitungsschlaf“, Absatz beginnend „Wir sprechen nicht …“; außerdem „In bestimmten Lebensbereichen sterben“ und Schlussabsatz",
+        "severity": "minor",
+        "source_quote": "“Preparation sleep is a sleep that is willing to die to self”",
+        "suggested_fix": "Die wiederkehrende Wendung „sich selbst sterben“ idiomatischer als „dem eigenen Ich sterben“ oder „sich selbst verleugnen“ wiedergeben, z. B. „Vorbereitungsschlaf ist ein Schlaf, in dem man bereit ist, dem eigenen Ich zu sterben und seine Identität und eigenen Pläne aufzugeben.“",
+        "translation_quote": "„Vorbereitungsschlaf ist ein Schlaf, in dem man bereit ist, sich selbst zu sterben“"
+      },
+      {
+        "location": "HTML: Überschrift „Einen Christus ähnlichen Charakter entwickeln“ und beide folgenden Absätze",
+        "severity": "minor",
+        "source_quote": "“Developing a Christlike character”",
+        "suggested_fix": "„Christusähnlichen“ zusammenschreiben: „Einen christusähnlichen Charakter entwickeln“; die gleiche Schreibweise auch in den folgenden Absätzen verwenden.",
+        "translation_quote": "„Einen Christus ähnlichen Charakter entwickeln“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

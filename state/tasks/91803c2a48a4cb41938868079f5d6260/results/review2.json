@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ed0a08b-5de9-40f4-9148-9cb0ce355e13",
+    "response_id": "chatcmpl-EtKEme1SOfECCCvLLGr9PGTZ7kXN7",
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13737
+    }
+  },
+  "received_at": "2026-12-09T22:28:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section « Consacrer votre vie au service de Dieu », citation de 1 Corinthiens 7:2–28, 32–34",
+        "severity": "major",
+        "source_quote": "“Art thou loosed from a wife? seek not a wife.”",
+        "suggested_fix": "Remplacer par : « Es-tu dégagé de tout lien avec une femme ? Ne cherche pas de femme. »",
+        "translation_quote": "« N’es-tu pas lié à une femme ? Ne cherche pas de femme. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

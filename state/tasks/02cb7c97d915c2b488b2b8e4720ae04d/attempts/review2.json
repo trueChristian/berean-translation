@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 1\",\"severity\":\"minor\",\"source_quote\":\"Many unpleasant things were used of God to show us on the way that we are in today.\",\"suggested_fix\":\"אלוהים השתמש בדברים לא נעימים רבים כדי להראות לנו את הדרך שהובילה למקום שבו אנו נמצאים כיום.\",\"translation_quote\":\"אלוהים השתמש בדברים לא נעימים רבים כדי להראות לנו בדרך את המצב שבו אנו נמצאים כיום.\"},{\"location\":\"פסקה 3\",\"severity\":\"minor\",\"source_quote\":\"They were what you could call a house fellowship that has grown into a church.\",\"suggested_fix\":\"הם היו, אפשר לומר, קהילה ביתית שגדלה והפכה לכנסייה.\",\"translation_quote\":\"הם היו מעין חבורת בית, שגדלה והפכה לכנסייה.\"},{\"location\":\"פסקה 4\",\"severity\":\"minor\",\"source_quote\":\"I had no vocation\",\"suggested_fix\":\"לא היה לי עיסוק\",\"translation_quote\":\"לא הייתה לי עבודה\"},{\"location\":\"פסקה 5\",\"severity\":\"minor\",\"source_quote\":\"My quiet times were almost nonexistent.\",\"suggested_fix\":\"כמעט שלא היו לי זמני התייחדות שקטים עם אלוהים.\",\"translation_quote\":\"כמעט שלא היו לי זמנים שקטים.\"},{\"location\":\"פסקה 6\",\"severity\":\"minor\",\"source_quote\":\"Glory, victory over self was slowly coming in view.\",\"suggested_fix\":\"התהילה — הניצחון על העצמי — החלה אט־אט להיראות באופק.\",\"translation_quote\":\"התהילה והניצחון על העצמי החלו אט־אט להיראות באופק.\"},{\"location\":\"פסקה 9\",\"severity\":\"minor\",\"source_quote\":\"I came back, and knew we were going to lose all again for the third time around.\",\"suggested_fix\":\"כשחזרתי, ידעתי שאנחנו עומדים לאבד שוב את הכול, בפעם השלישית.\",\"translation_quote\":\"כשחזרתי, ידעתי שנאבד שוב הכול, בפעם השלישית.\"},{\"location\":\"alt לתמונה 8\",\"severity\":\"minor\",\"source_quote\":\"Congregation at a church service\",\"suggested_fix\":\"מתפללים מתכנסים בטקס בכנסייה\",\"translation_quote\":\"קהילה במהלך תפילה בכנסייה\"},{\"location\":\"כיתוב לתמונה 8\",\"severity\":\"minor\",\"source_quote\":\"Grootfontein Church Service\",\"suggested_fix\":\"טקס בכנסייה בגרוטפונטיין\",\"translation_quote\":\"תפילה בכנסייה בגרוטפונטיין\"},{\"location\":\"פסקה 12\",\"severity\":\"minor\",\"source_quote\":\"During every eight weeks my father travels all over Namibia\",\"suggested_fix\":\"אבי נוסע ברחבי נמיביה אחת לשמונה שבועות\",\"translation_quote\":\"אבי נוסע ברחבי נמיביה מדי שמונה שבועות\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 2890,
+    "content_evidence_truncated": false,
+    "content_sha256": "7060fae68007e751e049c42782d7ca512b4073eb4a0101d85c74b3f4d2a934d7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8720,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7617,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9352
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

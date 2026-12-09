@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "bb8f33544201a6b7eeeaa3adc8986cc1981f97e4d5a2a237ef7c7c268984bf11",
   "base_metadata_sha256": "9ea84b572df6016f7d805172c2524c6fa66d31407b2872596804e6546c1ed3d8",
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,53 @@
         },
         "total_tokens": 17358
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 986,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 732,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11432,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10329,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12418
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "याकूब 5:16 के बाद वाला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“how we can best lift them up to the throne”",
-      "suggested_fix": "“और हम उन्हें प्रार्थना में परमेश्वर के सिंहासन के सामने कैसे उठा सकते हैं।”",
-      "translation_quote": "“और हम उसे सिंहासन तक कैसे पहुँचा सकते हैं।”"
+      "location": "फल और सब्ज़ियों के लाभ वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "fruits and vegetables are rich in antioxidants, vitamins, and minerals",
+      "suggested_fix": "फल और सब्ज़ियाँ एंटीऑक्सिडेंट, विटामिन और खनिजों से भरपूर होती हैं",
+      "translation_quote": "फल और सब्ज़ियाँ एंटीऑक्सिडेंट, विटामिन और खनिजों से भरपूर होते हैं"
     },
     {
-      "location": "‘कैंसर से ऊर्जा छीन लेता है’ अनुभाग, दूसरा अनुच्छेद",
+      "location": "डॉक्टर द्वारा कैंसर पहचानने से चूकने की कहानी वाला अनुच्छेद",
       "severity": "minor",
-      "source_quote": "“A ten- or fifteen-minute visit may be all that they can handle.”",
-      "suggested_fix": "“दस या पंद्रह मिनट की मुलाकात ही उनके लिए संभव हो सकती है।”",
-      "translation_quote": "“दस या पंद्रह मिनट की मुलाकात ही उसकी सहनशक्ति की सीमा हो सकती है।”"
+      "source_quote": "the story of how their doctor missed their cancer",
+      "suggested_fix": "उसके डॉक्टर कैंसर पहचानने से कैसे चूक गए",
+      "translation_quote": "उसके डॉक्टर ने उसका कैंसर कैसे पहचानने से चूक गए"
     },
     {
-      "location": "‘कैंसर से बचाव के लिए जीवनशैली में बदलाव’ अनुभाग, फल और सब्ज़ियों वाला अनुच्छेद",
+      "location": "अंत टिप्पणियाँ शीर्षक",
       "severity": "minor",
-      "source_quote": "“at least two servings of fruit and five servings of vegetables per day”",
-      "suggested_fix": "“रोज़ाना कम से कम फल की दो सर्विंग और सब्ज़ियों की पाँच सर्विंग खाने की सलाह दी जाती है।”",
-      "translation_quote": "“रोज़ाना कम से कम दो बार फल और पाँच बार सब्ज़ियाँ खाने की सलाह दी जाती है।”"
+      "source_quote": "Endnotes:",
+      "suggested_fix": "अंतिम टिप्पणियाँ:",
+      "translation_quote": "अंत टिप्पणियाँ:"
     }
   ],
+  "finished_at": "2026-12-09T22:27:45+00:00",
   "id": "33e2e0f43c1408adbc67a300e758030e",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "hin",
@@ -182,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +222,7 @@
     "total_reserved_usd": 0.09136,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1cb3112fc6d1b492550fdf4a40c76572ed826e73d75209f1eacd0cc15b1cbc0b",
   "translation_model_actual": "gpt-6-luna"

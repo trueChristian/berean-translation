@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ, প্রথম বাক্য\",\"severity\":\"minor\",\"source_quote\":\"PASTOR, IF YOU ARE SHARING you are not caring for your people.\",\"suggested_fix\":\"পাস্টর, আপনি যদি শুধু কথা বলে যান, তবে আপনার লোকদের যত্ন নিচ্ছেন না।\",\"translation_quote\":\"পাস্টর, আপনি যদি আপনার বক্তব্য ভাগ করে বলেন, তবে আপনি আপনার লোকদের যত্ন নিচ্ছেন না।\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 687,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4b13e0972f915c9bb4d13b0c3f3bc6220d14cd0a6cea6450031b5a12c2de571",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3701
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

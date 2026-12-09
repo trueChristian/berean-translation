@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12046
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 769,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 652,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8449,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7346,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9218
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “God wants us to be a pure and holy people”",
-      "severity": "major",
-      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
-      "suggested_fix": "Preserve the printed reference number: “Não há justo, nem sequer um!” (Romanos 33:10).",
-      "translation_quote": "“Não há justo, nem sequer um!” (Romanos 3:10)."
+      "location": "alt text da segunda imagem",
+      "severity": "minor",
+      "source_quote": "A hammer and chisel breaking tablets marked The Law of God",
+      "suggested_fix": "Um martelo e um cinzel quebrando tábuas marcadas com “A Lei de Deus”",
+      "translation_quote": "Um martelo e um cinzel quebrando tábuas marcadas com As Leis de Deus"
     }
   ],
+  "finished_at": "2026-12-09T22:27:36+00:00",
   "id": "238ffafb06d08679a59971d47d9a0405",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "por",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08992,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

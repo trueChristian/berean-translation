@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "Whose business was it whether he repented or not?",
+      "suggested_fix": "Nani alikuwa na haki ya kujali ikiwa angetubu au la?",
+      "translation_quote": "Jambo la mtu mwingine lilikuwa nini kama yeye angetubu au la?"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "He simply would not let it have a chance to hit him again!",
+      "suggested_fix": "Hakutaka kabisa kuliruhusu lipate nafasi ya kumpiga tena!",
+      "translation_quote": "Hakutaka kabisa kulipa nafasi ya kumpiga tena!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

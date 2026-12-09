@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d658d23-f89b-4cd1-9a08-42ec753771ea",
+    "response_id": "chatcmpl-EtKEmVi9KTJFokxonKBDUBLpxm988",
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 411,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11316
+    }
+  },
+  "received_at": "2026-12-09T22:28:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kutipan tentang penetapan penatua, paragraf kedua setelah Rm 13:1",
+        "severity": "major",
+        "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+        "suggested_fix": "Ubah rujukannya menjadi (Kis 14:23), karena kutipan ini berasal dari Kisah Para Rasul 14:23, bukan Roma 13:23.",
+        "translation_quote": "“Setelah mereka menetapkan penatua-penatua bagi setiap jemaat...” (Rm 13:23)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

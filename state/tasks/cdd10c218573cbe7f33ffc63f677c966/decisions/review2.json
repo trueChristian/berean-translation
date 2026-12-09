@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "초대 교회의 장로 임명에 관한 인용문",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.” (Ro 13:23)",
+      "suggested_fix": "인용문 끝의 장절 표기를 “(행 14:23)”으로 고치세요.",
+      "translation_quote": "“그리고 그들은 각 교회에서 장로들을 세우고 금식하며 기도한 뒤, 그들이 믿는 주님께 그들을 맡겼습니다.” (롬 13:23)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

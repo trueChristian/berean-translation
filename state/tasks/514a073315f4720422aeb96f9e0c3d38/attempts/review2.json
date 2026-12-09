@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Finally, we must do it unto the Lord”\",\"severity\":\"minor\",\"source_quote\":\"“our kitchen table becomes an altar where fires are lighted that burn in other’s souls.”\",\"suggested_fix\":\"Replace ״אשיות״ with a natural Hebrew word for fires, such as ״להבות״: ״ושולחן המטבח שלנו נעשה למזבח שבו נדלקות להבות הבוערות בנפשותיהם של אחרים.״\",\"translation_quote\":\"״ושולחן המטבח שלנו נעשה למזבח שבו ניצתות אשיות הבוערות בנפשותיהם של אחרים.״\"},{\"location\":\"Paragraph beginning “Finally, we must do it unto the Lord”\",\"severity\":\"minor\",\"source_quote\":\"“the guests from the rescue mission that stayed in our home one weekend during our revivals.”\",\"suggested_fix\":\"Use a phrase that identifies the guests as coming from the rescue mission, without implying that the shelter rehabilitated them: ״האורחים מהמסגרת להצלת חסרי בית שהתארחו בביתנו...״\",\"translation_quote\":\"״האורחים מבית המחסה שהשתקמו, שהתארחו בביתנו...״\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1235,
+    "content_evidence_truncated": false,
+    "content_sha256": "83a26f03368d0796cf986658b984b8cfec9135b6d36b620abb4fa95a8f9abfda",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1161,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 874,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9121,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11385
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

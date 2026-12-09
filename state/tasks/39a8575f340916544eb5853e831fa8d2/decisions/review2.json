@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Op een dag hoorde hij echter…”",
+      "severity": "minor",
+      "source_quote": "“the Lord Jesus was looking down upon him in rebuke and deep displeasure.”",
+      "suggested_fix": "Vervang “met verwijt en diepe ongenade” door “met verwijt en diep ongenoegen”.",
+      "translation_quote": "“de Heer Jezus op hem neerkeek met verwijt en diepe ongenade.”"
+    },
+    {
+      "location": "Article, final paragraph",
+      "severity": "minor",
+      "source_quote": "“He was complete in Christ Jesus”",
+      "suggested_fix": "Vervang “Hij was volmaakt in Christus Jezus” door “Hij was volkomen in Christus Jezus”.",
+      "translation_quote": "“Hij was volmaakt in Christus Jezus”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

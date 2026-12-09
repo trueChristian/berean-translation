@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, first sentence\",\"severity\":\"minor\",\"source_quote\":\"“PASTOR, IF YOU ARE SHARING you are not caring for your people.”\",\"suggested_fix\":\"“PASTOOR, AS JY JOU BOODSKAP DEEL, SORG JY NIE VIR JOU MENSE NIE.”\",\"translation_quote\":\"“PASTOOR, AS JY DEEL, SORG JY NIE VIR JOU MENSE NIE.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "b9a694e1882be0648fe2e65c8cb7e0e0e145c453fa36077dee5de6442f367e39",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3620
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

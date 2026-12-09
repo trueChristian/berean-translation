@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Последний абзац\",\"severity\":\"minor\",\"source_quote\":\"his subsequent Christian experience was one of growing comfort and prevailing peace.\",\"suggested_fix\":\"...в дальнейшем его христианская жизнь была отмечена возрастающим утешением и всё более глубоким миром.\",\"translation_quote\":\"в дальнейшем его христианская жизнь была отмечена возрастающим утешением и преобладающим миром.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 639,
+    "content_evidence_truncated": false,
+    "content_sha256": "63996e4c2e1430811f82512dcde4f299f4cb646ac0fe147d47b99ef5e91d3337",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5896,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4793,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6691
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

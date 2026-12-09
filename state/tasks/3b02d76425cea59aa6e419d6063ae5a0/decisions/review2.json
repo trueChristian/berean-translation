@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Τέλος, πρέπει να το κάνουμε για τον Κύριο»",
+      "severity": "minor",
+      "source_quote": "“However it yielded wonderful fruit.”",
+      "suggested_fix": "Replace «υπέροπους καρπούς» with «υπέροχους καρπούς».",
+      "translation_quote": "«Όμως απέφερε υπέροπους καρπούς.»"
+    },
+    {
+      "location": "Paragraph beginning «Αυτός ήταν ακριβώς ο σκοπός»",
+      "severity": "minor",
+      "source_quote": "“while they discipled him”",
+      "suggested_fix": "Replace «τον μαθητεύαν» with «τον μαθητεύανε» or «τον μαθήτευαν».",
+      "translation_quote": "«όταν εκείνοι τον μαθητεύαν»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

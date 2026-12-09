@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Romarbrevet-citatet efter stycket om Guds ord",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church ...” (Ro 13:23)",
+      "suggested_fix": "Byt hänvisningen till (Apg 14:23), som är versen som innehåller det citerade innehållet.",
+      "translation_quote": "”När de hade utsett äldste i varje församling ...” (Ro 13:23)"
+    },
+    {
+      "location": "Citatet under ”2. Mose mot Korach”, inledningen av Korachs tal",
+      "severity": "major",
+      "source_quote": "“Ye take too much upon you”",
+      "suggested_fix": "Återge anklagelsen om att Mose och Aron tar sig för mycket, till exempel: ”Ni tar er för mycket till” eller ”Ni har tagit er för stora friheter”.",
+      "translation_quote": "”Nu får det vara nog!”"
+    },
+    {
+      "location": "Hänvisningar till Bibelböcker genom artikeln",
+      "severity": "minor",
+      "source_quote": "Examples: “(Ro 13:1)”, “(1Ti 5:17)”, “(2Th 3:1)”, “(1 Cor 9:1–2)”",
+      "suggested_fix": "Använd vedertagna svenska bokförkortningar, exempelvis ”Rom”, ”1 Tim”, ”2 Thess” och ”1 Kor”, och gör motsvarande ändringar i övriga hänvisningar.",
+      "translation_quote": "Examples: “(Ro 13:1)”, “(1Ti 5:17)”, “(2Th 3:1)”, “(1 Cor 9:1–2)”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

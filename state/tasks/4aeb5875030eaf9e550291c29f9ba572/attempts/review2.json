@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Abschnitt „Was ist Heiligkeit?“, erster Listenpunkt, Absatz 3\",\"severity\":\"major\",\"source_quote\":\"These are God’s inimitable and incommunicable attributes\",\"suggested_fix\":\"Dies sind Gottes unnachahmliche und unmitteilbare Eigenschaften\",\"translation_quote\":\"Dies sind Gottes unaussprechliche und unmitteilbare Eigenschaften\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 417,
+    "content_evidence_truncated": false,
+    "content_sha256": "fcd8f71e6e18246781d8dcbdda3ca2d694ac6d2612648e4f8390974a6faf337e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 623,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6997
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

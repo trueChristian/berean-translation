@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 4301
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 702,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3254,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2151,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3956
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "첫 번째 문단",
-      "severity": "major",
-      "source_quote": "“part of the ‘we’ of Michael Sattler’s congregation at Horb”",
-      "suggested_fix": "“마이클 새틀러의 호르브 회중에서 ‘우리’의 일부”",
-      "translation_quote": "“마이클 새틀러가 호르브에서 이끌던 회중의 ‘우리’ 가운데 한 사람”"
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“Until we find the unity that comes through Christ, we can forget about making a difference.”",
+      "suggested_fix": "“그리스도를 통해 오는 하나 됨을 찾기 전까지는 의미 있는 변화를 일으키는 일은 생각도 말아야 한다.”",
+      "translation_quote": "“그리스도를 통해 오는 하나 됨을 찾기 전까지는 세상을 바꾸는 일은 생각도 말아야 한다.”"
     },
     {
-      "location": "아홉 번째 문단",
+      "location": "Paragraph 8",
       "severity": "minor",
-      "source_quote": "“all those early believers individually while they were waiting in their houses”",
-      "suggested_fix": "“집에서 기다리던 초기 신자들 각자에게 따로”",
-      "translation_quote": "“기다리던 초기 신자들을 집집마다 따로”"
+      "source_quote": "“Individualism takes nothing.”",
+      "suggested_fix": "“개인주의에는 아무런 희생도 따르지 않는다.”",
+      "translation_quote": "“개인주의에는 아무것도 필요하지 않다.”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:09+00:00",
   "id": "65c590dd949c1d068ebd085a57d20e2d",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "kor",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086715,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "304c78ce691d34baba8ff30566a4e0e2afbe42a0758d0b264e8b5787d6c0a938",
   "translation_model_actual": "gpt-6-luna"

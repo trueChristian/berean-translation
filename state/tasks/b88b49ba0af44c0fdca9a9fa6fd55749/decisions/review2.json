@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“edification, inspiration and burden”",
+      "suggested_fix": "“আত্মিক উন্নতি, অনুপ্রেরণা ও ভার”",
+      "translation_quote": "“উপদেশ, অনুপ্রেরণা ও ভার”"
+    },
+    {
+      "location": "Final paragraph, matchstick illustration",
+      "severity": "minor",
+      "source_quote": "“I took one matchstick”",
+      "suggested_fix": "“আমি একটি দেশলাই কাঠি নিয়েছিলাম”",
+      "translation_quote": "“আমি একটি কাঠি নিয়ে”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

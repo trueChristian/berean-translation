@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 4814
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 171,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3501,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2398,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3672
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[9]: source /article[1]/p[3]/em[1] ('start', 'em', ()); translation /article[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "الفقرة الثالثة",
+      "severity": "major",
+      "source_quote": "the growing trend of books aimed at gathering up the house church and radical Christian movement into its folds",
+      "suggested_fix": "تنامي تيار الكتب التي تسعى إلى ضم حركة الكنائس المنزلية والحركة المسيحية الراديكالية إلى صفوفها",
+      "translation_quote": "تنامي تيار الكتب التي تسعى إلى استقطاب حركة الكنائس المنزلية والحركة المسيحية الراديكالية."
+    },
+    {
+      "location": "الفقرة الرابعة",
+      "severity": "major",
+      "source_quote": "Charity Christian Fellowship",
+      "suggested_fix": "زمالة تشاريتي المسيحية",
+      "translation_quote": "شركة الزمالة المسيحية للمحبة"
     }
   ],
+  "finished_at": "2026-12-09T22:28:33+00:00",
   "id": "d5754a97c0dfebd0b9433ff2c3ce33bf",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ara",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6fea18f38ff4603fa81d05c859abe111b062d68712f6376cbc67566a6d8b294d.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.087004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a1ab4e3c72d7caf55b92f52f5506205494ba34148d6989decd8edc40ddcb1849",
   "translation_model_actual": "gpt-6-luna"

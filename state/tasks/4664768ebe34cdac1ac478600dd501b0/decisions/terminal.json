@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph quoting Luke 3:21–23, near the end of the article",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+      "suggested_fix": "“Yesu mwenyewe alipokuwa na umri wa kama miaka thelathini . . . ”",
+      "translation_quote": "“Yesu mwenyewe alipoanza huduma yake alikuwa na umri wa kama miaka thelathini . . . ”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

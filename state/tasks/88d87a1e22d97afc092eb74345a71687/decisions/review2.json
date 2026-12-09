@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Romans quotation, second blockquote after the paragraph beginning “I know this verse…”",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.” (Ro 13:23)",
+      "suggested_fix": "Keep the printed source reference, using the Bengali book name: “...।” (রোমীয় 13:23)",
+      "translation_quote": "“আর প্রত্যেক মণ্ডলীতে তাঁদের প্রাচীন নিযুক্ত করে, উপবাসসহ প্রার্থনা করার পর, তাঁরা যাঁর ওপর বিশ্বাস করেছিলেন সেই প্রভুর হাতে তাঁদের সমর্পণ করলেন।” (প্রেরিত 14:23)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

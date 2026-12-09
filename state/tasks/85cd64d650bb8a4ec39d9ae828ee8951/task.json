@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 10316
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1030,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 807,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7008,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5905,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8038
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "The Book, paragraph beginning “In the second part of the book”",
-      "severity": "major",
-      "source_quote": "“Your bread is not more important than their eternal salvation, is it?”",
-      "suggested_fix": "“Jou brood is tog nie belangriker as hulle ewige redding nie, of hoe?”",
-      "translation_quote": "“Is jou brood belangriker as hulle ewige redding?”"
+      "location": "Article title",
+      "severity": "minor",
+      "source_quote": "The Reformed Pastor",
+      "suggested_fix": "Consider “Die Gereformeerde Predikant” to use the standard Afrikaans term for a Protestant minister in this context.",
+      "translation_quote": "Die Gereformeerde Pastoor"
+    },
+    {
+      "location": "The Book, paragraph on family ministry",
+      "severity": "minor",
+      "source_quote": "“Moreover, the master of a family needs to preach to his own family, as a schoolmaster does to his students.”",
+      "suggested_fix": "Use “preek” for the specific action in the source, for example: “Verder moet die hoof van ’n gesin vir sy eie gesin preek, soos ’n skoolmeester vir sy leerlinge.”",
+      "translation_quote": "“Verder moet die hoof van ’n gesin sy eie gesin onderrig, soos ’n skoolmeester sy leerlinge onderrig.”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:20+00:00",
   "id": "85cd64d650bb8a4ec39d9ae828ee8951",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "afr",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.089114,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0127c02b439c8630a93618c50f1387a8d454709d6510e1f9312710f924ea0c37",
   "translation_model_actual": "gpt-6-luna"

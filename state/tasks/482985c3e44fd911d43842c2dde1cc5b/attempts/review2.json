@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citation du verset après le paragraphe sur les anciens établis dans chaque Église\",\"severity\":\"major\",\"source_quote\":\"« And when they had ordained them elders in every church... » (Ro 13:23)\",\"suggested_fix\":\"Remplacer la référence par « (Ac 14:23) » : le passage cité est Actes 14:23, et non Romains 13:23.\",\"translation_quote\":\"« Et ils établirent des anciens dans chaque Église... » (Ro 13:23)\"},{\"location\":\"Citation de 1 Corinthiens 11:29–31\",\"severity\":\"major\",\"source_quote\":\"« For he that eateth and drinketh unworthily, eateth and drinketh damnation to himself, not discerning the Lord’s body. »\",\"suggested_fix\":\"Rendre aussi l’idée de « unworthily », par exemple : « Car celui qui mange et boit indignement, sans discerner le corps du Seigneur, mange et boit un jugement contre lui-même. »\",\"translation_quote\":\"« Car celui qui mange et boit sans discerner le corps du Seigneur mange et boit un jugement contre lui-même. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1045,
+    "content_evidence_truncated": false,
+    "content_sha256": "5cc71aaf8879fb32afb85d979f2ceb223c1663fe0d515b160926a1662d3778dc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10748,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9645,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11508
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

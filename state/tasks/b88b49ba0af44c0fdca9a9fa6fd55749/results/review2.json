@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "965ccb0f-8cb2-4801-b137-382e18aa9040",
+    "response_id": "chatcmpl-EtKEm4sV1Us9LeFzbuPQcvUv4K0QM",
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4314
+    }
+  },
+  "received_at": "2026-12-09T22:28:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“edification, inspiration and burden”",
+        "suggested_fix": "“আত্মিক উন্নতি, অনুপ্রেরণা ও ভার”",
+        "translation_quote": "“উপদেশ, অনুপ্রেরণা ও ভার”"
+      },
+      {
+        "location": "Final paragraph, matchstick illustration",
+        "severity": "minor",
+        "source_quote": "“I took one matchstick”",
+        "suggested_fix": "“আমি একটি দেশলাই কাঠি নিয়েছিলাম”",
+        "translation_quote": "“আমি একটি কাঠি নিয়ে”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

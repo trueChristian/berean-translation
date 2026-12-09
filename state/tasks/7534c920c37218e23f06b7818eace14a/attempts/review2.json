@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, section “Wat is heiligheid?”, point 2, paragraph beginning “Hebt u de vier evangeliën ooit gelezen”\",\"severity\":\"minor\",\"source_quote\":\"“astonishing instances of condescension, humility, meekness”\",\"suggested_fix\":\"Vervang “toegeeflijkheid” door “nederige dienstbaarheid” of “zich vernederen”; bijvoorbeeld: “verbazingwekkende voorbeelden van nederige dienstbaarheid, nederigheid, zachtmoedigheid…”\",\"translation_quote\":\"“verbazingwekkende voorbeelden van toegeeflijkheid, nederigheid, zachtmoedigheid”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 626,
+    "content_evidence_truncated": false,
+    "content_sha256": "26dcb708e756d216c8bcf0b64303375cd67f8cfb21bc6242793d16e72b36d334",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7250
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

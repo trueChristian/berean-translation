@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״הוא הטיף באומץ״",
+      "severity": "major",
+      "source_quote": "asserted that unbaptised children were not damned",
+      "suggested_fix": "... וטען שילדים שלא הוטבלו אינם נידונים לאבדון.",
+      "translation_quote": "וטען שילדים שלא הוטבלו אינם ארורים"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

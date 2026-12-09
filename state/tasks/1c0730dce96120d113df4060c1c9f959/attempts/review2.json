@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML، پیراگراف 4\",\"severity\":\"major\",\"source_quote\":\"“He fought with death; he died hard; but he died a Christian.”\",\"suggested_fix\":\"«اس نے موت سے لڑائی کی؛ اس کی جان مشکل سے نکلی؛ لیکن وہ مسیحی ہی مرا۔»\",\"translation_quote\":\"«وہ موت سے لڑا؛ اُس نے بڑی مشکل سے جان دی؛ لیکن وہ مسیحی ہی مرا۔»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 490,
+    "content_evidence_truncated": false,
+    "content_sha256": "45542ab875f14ed749ef334d3972c5064b95913608892f46e0f0a52bd33aa0e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 121,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3355
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

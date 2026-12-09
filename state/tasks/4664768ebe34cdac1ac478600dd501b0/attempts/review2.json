@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph quoting Luke 3:21–23, near the end of the article\",\"severity\":\"major\",\"source_quote\":\"“And Jesus himself began to be about thirty years of age . . . ”\",\"suggested_fix\":\"“Yesu mwenyewe alipokuwa na umri wa kama miaka thelathini . . . ”\",\"translation_quote\":\"“Yesu mwenyewe alipoanza huduma yake alikuwa na umri wa kama miaka thelathini . . . ”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 471,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec58f83230db438982bedee11c11966b5387f8bedd68ad1e869c73cf6c818788",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 934,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 785,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13590,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12487,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14524
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3936a769-68ab-4f50-9d80-a6b7b60839c5",
+    "response_id": "chatcmpl-EtKF8Rw29hH0MDmDGvi6LgaI0wXX8",
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3254,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2151,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3956
+    }
+  },
+  "received_at": "2026-12-09T22:28:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "“Until we find the unity that comes through Christ, we can forget about making a difference.”",
+        "suggested_fix": "“그리스도를 통해 오는 하나 됨을 찾기 전까지는 의미 있는 변화를 일으키는 일은 생각도 말아야 한다.”",
+        "translation_quote": "“그리스도를 통해 오는 하나 됨을 찾기 전까지는 세상을 바꾸는 일은 생각도 말아야 한다.”"
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "“Individualism takes nothing.”",
+        "suggested_fix": "“개인주의에는 아무런 희생도 따르지 않는다.”",
+        "translation_quote": "“개인주의에는 아무것도 필요하지 않다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

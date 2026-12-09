@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"List of Scripture quotations, seventh item\",\"severity\":\"major\",\"source_quote\":\"“If we be dead with Christ....”\",\"suggested_fix\":\"“Se estamos mortos com Cristo....”\",\"translation_quote\":\"“Se morremos com Cristo....”\"},{\"location\":\"Paragraph beginning “The Apostle gives the remedy,” sentence beginning “He is the Author and Finisher”\",\"severity\":\"major\",\"source_quote\":\"“The Beginning from Whom all flows.”\",\"suggested_fix\":\"“O princípio de quem tudo flui.”\",\"translation_quote\":\"“O princípio de quem tudo flui.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 626,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc1e87a2da3886052288c2cfbed670c809faf9cbbecc3754292ae3b28c959780",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 820,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 662,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4899,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3796,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5719
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

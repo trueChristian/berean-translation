@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 15795
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 863,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 659,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10490,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9387,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11353
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[6]: source /article[1]/blockquote[1]/p[1]/br[4] ('start', 'br', ()); translation /article[1]/blockquote[1]/p[1] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Opening Scripture quotation; repeated in the final quotation",
+      "severity": "major",
+      "source_quote": "“I will sing unto the LORD as long as I live”",
+      "suggested_fix": "Replace “Nitamtukuza BWANA maadamu niko hai” with “Nitamwimbia BWANA maadamu niko hai” in both quotations.",
+      "translation_quote": "“Nitamtukuza BWANA maadamu niko hai”"
+    },
+    {
+      "location": "Final paragraph of the second advice item",
+      "severity": "minor",
+      "source_quote": "“the more you do it, the better you get.”",
+      "suggested_fix": "Replace “ndivyo unavyolizoea zaidi” with “ndivyo unavyokuwa bora zaidi.”",
+      "translation_quote": "“kadiri unavyolifanya zaidi, ndivyo unavyolizoea zaidi.”"
     }
   ],
+  "finished_at": "2026-12-09T22:27:31+00:00",
   "id": "1108204bb161be8eb28441702f0797ab",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2ad049b6c81cd8aea8799a019e45535ca61a15153bb209bac9b93748bd0f0761.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.090843,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cca3ef2199c89897618ac8ec50c5662eb64ef109ae4fd83c893764c56dc695a3",
   "translation_model_actual": "gpt-6-luna"

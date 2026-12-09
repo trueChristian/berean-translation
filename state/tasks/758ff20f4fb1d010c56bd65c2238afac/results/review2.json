@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "327e1364-25c2-4b08-8126-2dc9d14a3988",
+    "response_id": "chatcmpl-EtKElFsHQ5EaL63Dzu4v50HgtjivF",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3986
+    }
+  },
+  "received_at": "2026-12-09T22:28:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثانية",
+        "severity": "major",
+        "source_quote": "There is no question of creed or of dogma in this movement.",
+        "suggested_fix": "ليست هذه الحركة مسألة عقيدة أو مذهب.",
+        "translation_quote": "لا مجال في هذه الحركة للخلاف حول العقيدة أو المذهب."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“a small sign with only three words”",
+      "suggested_fix": "Replace «جس پر صرف تین الفاظ لکھے تھے» with «جس پر صرف ایک مختصر پیغام لکھا تھا»؛ the Urdu slogan itself has more than three words.",
+      "translation_quote": "«سڑک کے کنارے ایک چھوٹا سا نشان، جس پر صرف تین الفاظ لکھے تھے»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

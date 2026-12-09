@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "پاراگراف 10، شارلٹ سے شادی کے اقتباس میں",
+      "severity": "major",
+      "source_quote": "“it neither found them nor made them equal.”",
+      "suggested_fix": "”اس نے نہ انہیں برابر پایا اور نہ انہیں برابر بنایا۔“",
+      "translation_quote": "”اس نے نہ انہیں پہلے سے خوش پایا اور نہ انہیں برابر بنایا۔“"
+    },
+    {
+      "location": "پاراگراف 12، لارڈ واروک کی شخصیت",
+      "severity": "major",
+      "source_quote": "“rough and loose in character”",
+      "suggested_fix": "”جس کا کردار درشت اور بدچلن تھا“",
+      "translation_quote": "”جس کا کردار سخت اور آزاد منش تھا“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

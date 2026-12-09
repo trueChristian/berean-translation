@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 11072
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 26,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7380,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6277,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7406
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “He boldly preached against moral corruption”",
-      "severity": "major",
-      "source_quote": "“asserted that unbaptised children were not damned”",
-      "suggested_fix": "Replace “बपतिस्मा न पाए बच्चे दंडित नहीं होते” with “बपतिस्मा न पाए बच्चे नरक-दंड के भागी नहीं होते” to preserve the claim about damnation.",
-      "translation_quote": "“बपतिस्मा न पाए बच्चे दंडित नहीं होते”"
-    },
-    {
-      "location": "Paragraph beginning “Yet Zwingli found it quite difficult”",
-      "severity": "minor",
-      "source_quote": "“it was considered normal and even unavoidable for priests to behave promiscuously”",
-      "suggested_fix": "Replace “पुरोहितों का व्यभिचारी व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था” with “पुरोहितों का स्वच्छंद यौन व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था” to retain the broader meaning of “promiscuously.”",
-      "translation_quote": "“पुरोहितों का व्यभिचारी व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था”"
-    },
-    {
-      "location": "Paragraph beginning “He began his censure of this little group”",
-      "severity": "minor",
-      "source_quote": "“The Radicals retorted back with accusations equally severe.”",
-      "suggested_fix": "Correct the agreement to “उग्रवादियों ने भी उतने ही कठोर आरोप लगाकर जवाब दिया।”",
-      "translation_quote": "“उग्रवादियों ने भी उतनी ही कठोर आरोपों से जवाब दिया।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:41+00:00",
   "id": "2db2be0c3f10450f8faba0a69ea9f4a1",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "hin",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.089173,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "908041dcc27145988db042327f2b95c5d1e44fa3b84c19d810fef22974bafac7",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الثالثة",
+      "severity": "major",
+      "source_quote": "the growing trend of books aimed at gathering up the house church and radical Christian movement into its folds",
+      "suggested_fix": "تنامي تيار الكتب التي تسعى إلى ضم حركة الكنائس المنزلية والحركة المسيحية الراديكالية إلى صفوفها",
+      "translation_quote": "تنامي تيار الكتب التي تسعى إلى استقطاب حركة الكنائس المنزلية والحركة المسيحية الراديكالية."
+    },
+    {
+      "location": "الفقرة الرابعة",
+      "severity": "major",
+      "source_quote": "Charity Christian Fellowship",
+      "suggested_fix": "زمالة تشاريتي المسيحية",
+      "translation_quote": "شركة الزمالة المسيحية للمحبة"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

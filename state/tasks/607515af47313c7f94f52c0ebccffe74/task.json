@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 4899
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 706,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3505,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2402,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4211
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article paragraph 3; quoted article title",
-      "severity": "major",
-      "source_quote": "“Will the Real <em>Pagan</em> Please Stand Up?”",
-      "suggested_fix": "Replace the title with “Vänligen, låt den verkliga <em>hedningen</em> träda fram!”",
-      "translation_quote": "”Kan den verkliga <em>hedningen</em> vara vänlig och träda fram?”"
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Our hearts welled in us as we shared sweet fellowship”",
+      "suggested_fix": "Överväg ”Våra hjärtan fylldes när vi hade innerlig gemenskap” för att undvika att lägga till den uttryckliga glädjen.",
+      "translation_quote": "“Våra hjärtan svällde av glädje när vi hade innerlig gemenskap”"
     },
     {
-      "location": "Article paragraph 5",
+      "location": "HTML, alt-text for second image",
       "severity": "minor",
-      "source_quote": "“revival preachers and histories”",
-      "suggested_fix": "Change “historiker” to “historiska skildringar” to refer to historical accounts rather than historians.",
-      "translation_quote": "“väckelsepredikanter och historiker”"
+      "source_quote": "“Fellowship building with people and bicycles”",
+      "suggested_fix": "Överväg ”Samlingslokal med människor och cyklar”.",
+      "translation_quote": "“Gemenskapsbyggnad med människor och cyklar”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:08+00:00",
   "id": "607515af47313c7f94f52c0ebccffe74",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swe",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.086999,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a1ab4e3c72d7caf55b92f52f5506205494ba34148d6989decd8edc40ddcb1849",
   "translation_model_actual": "gpt-6-luna"

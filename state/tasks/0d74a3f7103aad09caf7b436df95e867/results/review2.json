@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ecccb5b9-c794-4a8c-9d50-f0b188aebaea",
+    "response_id": "chatcmpl-EtKEi8S6cNpJcr4HNorJmwaK1tZEu",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11547,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10444,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12355
+    }
+  },
+  "received_at": "2026-12-09T22:27:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo sobre la Gran Ilustración",
+        "severity": "minor",
+        "source_quote": "After the so-called Great Enlightenment of the 18th Century",
+        "suggested_fix": "Después de la llamada Gran Ilustración del siglo XVIII",
+        "translation_quote": "Después de la llamada Gran Ilustración del siglo 18<sup>o</sup>"
+      },
+      {
+        "location": "HTML, párrafo sobre ejércitos y fuerzas nacionales",
+        "severity": "minor",
+        "source_quote": "multi-layered national task forces labeled “Home Land Security”",
+        "suggested_fix": "fuerzas nacionales de tarea de varios niveles, denominadas «Seguridad Nacional»",
+        "translation_quote": "fuerzas nacionales de trabajo de múltiples niveles, denominadas «Seguridad del Territorio Nacional»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

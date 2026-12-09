@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“the Charity Gospel Tape Ministry”",
+      "suggested_fix": "Replace ״צדקה״ with a transliteration of the ministry’s name, for example: ״משרד קלטות הבשורה של צ׳ריטי״.",
+      "translation_quote": "״צדקה״"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“the Lord had delivered me and my family”",
+      "suggested_fix": "Translate the deliverance in context as release or liberation: ״ה׳ שחרר אותי ואת משפחתי״.",
+      "translation_quote": "ה׳ הושיע אותי ואת משפחתי"
+    },
+    {
+      "location": "Paragraph 12",
+      "severity": "major",
+      "source_quote": "“base our Christianity on the Bible”",
+      "suggested_fix": "Use the broader Christian-scripture term ״כתבי הקודש״ rather than ״התנ״ך״: ״שנבסס את הנצרות שלנו על כתבי הקודש״.",
+      "translation_quote": "שנבסס את הנצרות שלנו על התנ״ך"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

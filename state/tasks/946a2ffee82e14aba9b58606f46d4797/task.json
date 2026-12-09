@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 12069
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "Never has the most important work been left to so few.",
-      "suggested_fix": "সবচেয়ে গুরুত্বপূর্ণ কাজটি এত অল্প কয়েকজনের ওপর ছেড়ে দেওয়ার ঘটনা আগে কখনো ঘটেনি—এমন নয়।",
-      "translation_quote": "সবচেয়ে গুরুত্বপূর্ণ কাজটি এত অল্প কয়েকজনের ওপর কখনোই ছেড়ে দেওয়া হয়নি।"
     },
     {
-      "location": "Paragraph under “EFFECTUAL PRAYER”",
-      "severity": "minor",
-      "source_quote": "God is waiting for His church to call upon Him with faith, believing that He will answer and effectually work on behalf of the prayers of the church.",
-      "suggested_fix": "ঈশ্বর তাঁর মণ্ডলী তাঁর কাছে বিশ্বাসের সঙ্গে ডাকুক—এই অপেক্ষায় আছেন; মণ্ডলী বিশ্বাস করবে যে তিনি উত্তর দেবেন এবং মণ্ডলীর প্রার্থনার জবাবে কার্যকরভাবে কাজ করবেন।",
-      "translation_quote": "ঈশ্বর তাঁর মণ্ডলী তাঁর কাছে বিশ্বাসের সঙ্গে ডাকুক—এই অপেক্ষায় আছেন; মণ্ডলী বিশ্বাস করবে যে তিনি উত্তর দেবেন এবং তার প্রার্থনার পক্ষে কার্যকরভাবে কাজ করবেন।"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 788,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7863,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6760,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8737
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "title",
+      "severity": "major",
+      "source_quote": "THE PRAYER MEETING IS DEAD!",
+      "suggested_fix": "প্রার্থনা-সভা মৃত!",
+      "translation_quote": "প্রার্থনা-সভা মৃতপ্রায়!"
+    }
+  ],
+  "finished_at": "2026-12-09T22:28:26+00:00",
   "id": "946a2ffee82e14aba9b58606f46d4797",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ben",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.089155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8364d3ab-173a-48b5-8f17-9c6b59fc43e0",
+    "response_id": "chatcmpl-EtKEw5cnMXfR6SYm5uLiyMiOWf8s0",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1866,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3830
+    }
+  },
+  "received_at": "2026-12-09T22:27:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला पैराग्राफ, मिस्टर रोब की उद्धृत स्वीकारोक्ति",
+        "severity": "minor",
+        "source_quote": "“I resolved that I would cry aloud, and not spare”",
+        "suggested_fix": "“मैंने निश्चय किया कि मैं ऊँची आवाज़ में पुकारूँगा और कोई कसर नहीं छोड़ूँगा”",
+        "translation_quote": "“मैं ऊँची आवाज़ में पुकारूँगा और कुछ नहीं छिपाऊँगा”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

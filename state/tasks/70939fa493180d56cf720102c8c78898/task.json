@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,68 @@
         },
         "total_tokens": 21026
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 565,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13948,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12845,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14513
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[3]: source /article[1]/p[1]/em[1] ('end', 'em'); translation /article[1]/p[1]/em[1]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "प्रार्थना अनुभाग, 1 तीमुथियुस 2:1–4 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“For kings, and for all that are in authority; that we may lead a quiet and peaceable life in all godliness and honesty.”",
+      "suggested_fix": "“राजाओं और सब अधिकार में रहनेवालों के लिए भी, ताकि हम पूरी भक्ति और गंभीरता के साथ शांतिपूर्ण और चैन का जीवन बिताएँ।”",
+      "translation_quote": "“राजाओं और सब ऊँचे पदवालों के लिए भी, ताकि हम पूरी भक्ति और गंभीरता के साथ शांतिपूर्ण और चैन का जीवन बिताएँ।”"
+    },
+    {
+      "location": "प्रार्थना अनुभाग, विशेष प्रार्थना के बाद की सलाह",
+      "severity": "major",
+      "source_quote": "“Take one or two of these areas, and seek God for grace to overcome them.”",
+      "suggested_fix": "“इनमें से एक या दो क्षेत्रों को चुनें और उन पर जय पाने के लिए परमेश्वर से अनुग्रह माँगें।”",
+      "translation_quote": "“इनमें से एक या दो क्षेत्र चुनें और उन पर जय पाने के अनुग्रह के लिए परमेश्वर से विनती करें।”"
+    },
+    {
+      "location": "अपने जीवन के क्षेत्रों के लिए मरें, अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“You need to die to your flesh so you can have that germination come forth into newness of life.”",
+      "suggested_fix": "“आपको अपनी शारीरिक/पापी प्रकृति के लिए मरना होगा, ताकि वह अंकुरण नए जीवन के रूप में फूट सके।”",
+      "translation_quote": "“आपको अपनी देह के लिए मरना होगा, ताकि वह अंकुरण नए जीवन के रूप में फूट सके।”"
+    },
+    {
+      "location": "सारांश, लूका 3:21–23 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+      "suggested_fix": "“और यीशु स्वयं लगभग तीस वर्ष के थे…”",
+      "translation_quote": "“और जब यीशु ने उपदेश देना आरम्भ किया, तब वह लगभग तीस वर्ष के थे…”"
+    },
+    {
+      "location": "सारांश, लूका 3:21–23 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Thou art my beloved Son; in thee I am well pleased.”",
+      "suggested_fix": "“तू मेरा प्रिय पुत्र है; तुझसे मैं प्रसन्न हूँ।”",
+      "translation_quote": "“तू मेरा प्रिय पुत्र है; मैं तुझसे प्रसन्न हूँ।”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:11+00:00",
   "id": "70939fa493180d56cf720102c8c78898",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "hin",
@@ -148,9 +197,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +217,7 @@
     "total_reserved_usd": 0.128488,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

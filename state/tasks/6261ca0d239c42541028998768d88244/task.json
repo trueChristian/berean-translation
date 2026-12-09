@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 12916
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8727,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7624,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9271
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Quote citing Genesis 6:5-6",
-      "severity": "major",
-      "source_quote": "“and it grieved him at his heart.”",
-      "suggested_fix": "Remove the added sentence “Und es reute den HERRN, dass er den Menschen auf Erden gemacht hatte,” so the quotation conveys only the prose printed in the source.",
-      "translation_quote": "„… Und es reute den HERRN, dass er den Menschen auf Erden gemacht hatte, und es bekümmerte ihn in seinem Herzen.“"
-    },
-    {
-      "location": "Quote citing Romans 33:10",
-      "severity": "major",
-      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
-      "suggested_fix": "Keep the printed reference number as „Römer 33,10“; do not change it to Römer 3,10.",
-      "translation_quote": "„Da ist keiner gerecht, auch nicht einer!“ (Römer 3,10)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:09+00:00",
   "id": "6261ca0d239c42541028998768d88244",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "deu",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.0899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

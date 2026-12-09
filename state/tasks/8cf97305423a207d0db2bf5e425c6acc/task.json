@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 12392
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 841,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 745,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8432,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7329,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9273
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "פסקה המתחילה „אנשים אלה אינם רואים שהם זקוקים למושיע”",
+      "location": "Closing paragraph",
       "severity": "major",
-      "source_quote": "“he who believeth not shall he damned”",
-      "suggested_fix": "„ומי שאינו מאמין יידון לעונש נצחי.”",
-      "translation_quote": "„ומי שאינו מאמין יידון.”"
-    },
-    {
-      "location": "הפסקה האחרונה",
-      "severity": "minor",
-      "source_quote": "“Awake, thou that sleepest”",
-      "suggested_fix": "„הקץ, אתה הישן” (או „התעורר, הישן”).",
-      "translation_quote": "„הקץָ, אתה הישן”"
-    },
-    {
-      "location": "פסקה המתחילה „התפללו, אני מתחנן בפניכם”",
-      "severity": "minor",
-      "source_quote": "“he cannot get there without conversion”",
-      "suggested_fix": "„אך אינו יכול להגיע לשם בלי חזרה בתשובה.”",
-      "translation_quote": "„אך אינו יכול להגיע לשם בלי המרה.”"
+      "source_quote": "“Forsake not thy mercies.”",
+      "suggested_fix": "Replace with: ״אל תזנח את רחמי האל.״",
+      "translation_quote": "״אל תוותר על רחמיך.״"
     }
   ],
+  "finished_at": "2026-12-09T22:28:23+00:00",
   "id": "8cf97305423a207d0db2bf5e425c6acc",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "heb",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.08977,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6034e88578b801bcf99fab28c0e7f99e855a7ebd084ebc0ba2f64af0ddeebfbd",
   "translation_model_actual": "gpt-6-luna"

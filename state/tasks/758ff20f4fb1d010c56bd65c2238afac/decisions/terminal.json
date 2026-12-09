@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الثانية",
+      "severity": "major",
+      "source_quote": "There is no question of creed or of dogma in this movement.",
+      "suggested_fix": "ليست هذه الحركة مسألة عقيدة أو مذهب.",
+      "translation_quote": "لا مجال في هذه الحركة للخلاف حول العقيدة أو المذهب."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

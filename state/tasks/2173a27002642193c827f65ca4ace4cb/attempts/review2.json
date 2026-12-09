@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"«Η κατ’ οίκον Εκκλησία της Κίνας», δεύτερη παράγραφος\",\"severity\":\"major\",\"source_quote\":\"“Reading his book, Spiritual Authority, you will quickly see that he would have seen this kind of talk against delegated spiritual authority as nothing less than the work of the devil.”\",\"suggested_fix\":\"«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την αμφισβήτηση της ανατεθειμένης πνευματικής εξουσίας έργο του διαβόλου και τίποτε λιγότερο.»\",\"translation_quote\":\"«Διαβάζοντας το βιβλίο του <em>Spiritual Authority</em>, θα δείτε γρήγορα ότι θα θεωρούσε αυτού του είδους την επίθεση στην εξουσία που έχει ανατεθεί από τον Θεό ως έργο του διαβόλου και τίποτε λιγότερο.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1143,
+    "content_evidence_truncated": false,
+    "content_sha256": "a82e96ce907f5e181c7117c44fa9bcba6aa69b0f7bc1f9ff2eff1e6cd7fe007c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 244,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25536
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

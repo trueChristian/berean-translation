@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «ومن أهم الصفات...»",
+      "severity": "major",
+      "source_quote": "“The very heart of the Gospel is the need to be self abased.”",
+      "suggested_fix": "«إن جوهر الإنجيل نفسه هو ضرورة أن يتضع المرء»",
+      "translation_quote": "«إن جوهر الإنجيل نفسه هو ضرورة اتضاع الذات»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

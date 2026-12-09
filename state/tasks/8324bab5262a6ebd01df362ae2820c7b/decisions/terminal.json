@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2 (prayer with authority)",
+      "severity": "major",
+      "source_quote": "“but such as I have I give thee: In the name of Jesus Christ of Nazareth rise up and walk.”",
+      "suggested_fix": "Заменить цитату на «а что имею, то даю тебе: во имя Иисуса Христа Назорея встань и ходи» — без добавления предшествующих слов.",
+      "translation_quote": "«серебра и золота нет у меня; а что имею, то даю тебе: во имя Иисуса Христа Назорея встань и ходи»"
+    },
+    {
+      "location": "HTML, paragraph 2 (prayer during Stephen’s stoning)",
+      "severity": "major",
+      "source_quote": "“as they stoned Stephen, calling upon God.”",
+      "suggested_fix": "Заменить окончание цитаты на «когда побивали камнями Стефана, взывавшего к Богу».",
+      "translation_quote": "«когда побивали камнями Стефана, который молился»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

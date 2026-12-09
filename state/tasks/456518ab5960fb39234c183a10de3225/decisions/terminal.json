@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Kutipan penutup",
+      "severity": "major",
+      "source_quote": "“I will sing unto the LORD as long as I live: I will sing praise to my God while I have my being.” Psalm 14:33",
+      "suggested_fix": "“Aku akan menyanyi bagi TUHAN seumur hidupku: aku akan bermazmur bagi Allahku selama aku masih ada.” Mazmur 14:33",
+      "translation_quote": "“Aku akan menyanyi bagi TUHAN seumur hidupku: aku akan bermazmur bagi Allahku selama aku masih ada.” Mazmur 104:33"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

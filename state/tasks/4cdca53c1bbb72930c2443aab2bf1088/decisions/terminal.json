@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 6, citation de 2 Pierre 3:18",
+      "severity": "major",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "Remplacer « croître dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ » par « croître dans la grâce et dans la connaissance du Seigneur Jésus-Christ ».",
+      "translation_quote": "« croître dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

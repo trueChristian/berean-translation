@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 7179
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 806,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 676,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5063,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3960,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5869
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “The Hebrew there…”",
-      "severity": "major",
-      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
-      "suggested_fix": "“Ingawa walimjua Mungu, hawakutaka kuwa na Mungu katika mawazo yao.”",
-      "translation_quote": "“Ingawa walimjua Mungu, hawakumtukuza kama ndiye Mungu.”"
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "Replace “Bwana na Mwokozi wetu Yesu Kristo” with “Bwana Yesu Kristo” to avoid adding “and our Savior,” which is not in the source wording.",
+      "translation_quote": "“kukulia katika neema na maarifa ya Bwana na Mwokozi wetu Yesu Kristo.”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:03+00:00",
   "id": "515b67e850ac3a3fb2fd74390c92b529",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swa",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087845,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

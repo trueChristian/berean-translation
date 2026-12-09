@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "949d73de-2fce-4a2b-95a7-11acdd93c124",
+    "response_id": "chatcmpl-EtKEkKb57VQabDo5uWM7yStljMLz7",
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3484,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2381,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4445
+    }
+  },
+  "received_at": "2026-12-09T22:27:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“we will have a different style of service tomorrow, something short and attractive with little preaching.”",
+        "suggested_fix": "Replace ״מחר נקיים תפילה בסגנון אחר״ with ״מחר נקיים שירות בסגנון אחר״ to preserve “service” rather than change it to “prayer.”",
+        "translation_quote": "״מחר נקיים תפילה בסגנון אחר, משהו קצר ומושך, עם מעט הטפה.״"
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "major",
+        "source_quote": "“the dramatic entertainment has been God’s link in the chain of the conversion”",
+        "suggested_fix": "Replace ״הבידור הדרמטי היה עבורו חוליה״ with ״הבידור הדרמטי היה עבורו חוליה שאלוהים השתמש בה״ to preserve the attribution to God.",
+        "translation_quote": "״הבידור הדרמטי היה עבורו חוליה בשרשרת שהובילה להמרתו!״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation; repeated in the final quotation",
+      "severity": "major",
+      "source_quote": "“I will sing unto the LORD as long as I live”",
+      "suggested_fix": "Replace “Nitamtukuza BWANA maadamu niko hai” with “Nitamwimbia BWANA maadamu niko hai” in both quotations.",
+      "translation_quote": "“Nitamtukuza BWANA maadamu niko hai”"
+    },
+    {
+      "location": "Final paragraph of the second advice item",
+      "severity": "minor",
+      "source_quote": "“the more you do it, the better you get.”",
+      "suggested_fix": "Replace “ndivyo unavyolizoea zaidi” with “ndivyo unavyokuwa bora zaidi.”",
+      "translation_quote": "“kadiri unavyolifanya zaidi, ndivyo unavyolizoea zaidi.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

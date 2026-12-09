@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,46 +67,47 @@
         },
         "total_tokens": 10322
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 194,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6764,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5661,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6958
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "第2段，乔治·怀特腓德引语",
+      "location": "巴克斯特的神学，首段",
       "severity": "major",
-      "source_quote": "“I am greatly refreshed to find what a sweet savor of good Mr. Baxter’s doctrine, works, and discipline remain unto this day.”",
-      "suggested_fix": "将引语修为：“我深感欣慰，巴克斯特先生的教义、著作和纪律至今仍留下如此美好的馨香。”",
-      "translation_quote": "“我非常欣慰地发现，直到今天，巴克斯特先生教义、著作和纪律所留下的美好馨香仍然存在。”"
+      "source_quote": "To describe himself and his teaching he coined the phrase “Mere Christianity.”",
+      "suggested_fix": "他用“单纯的基督教”这一说法来描述自己及其教导。",
+      "translation_quote": "他用“纯粹基督教”这个说法来描述自己及其教导。"
     },
     {
-      "location": "第4段，巴克斯特神学名称",
+      "location": "牧者的谦卑引文",
       "severity": "major",
-      "source_quote": "“To describe himself and his teaching he coined the phrase ‘Mere Christianity.’”",
-      "suggested_fix": "改为“他用‘纯粹基督教’这个说法来描述自己及其教导。”",
-      "translation_quote": "“他用‘纯粹的基督教’这个说法来描述自己及其教导。”"
-    },
-    {
-      "location": "第4段，序言引语",
-      "severity": "major",
-      "source_quote": "“By ‘Reformed,’ Baxter did not mean Protestant or even Calvinist; he meant a revitalized pastor, renewed in heart and spirit to serve God fully.”",
-      "suggested_fix": "将引语修为：“巴克斯特所说的‘改革宗’，并不是指新教徒，甚至也不是指加尔文主义者；他的意思是一位重新得力的牧者，心灵和灵性都更新，好全心服事上帝。”",
-      "translation_quote": "“巴克斯特所说的‘改革宗’，并不是指新教徒，甚至也不是指加尔文主义者；他的意思是一位重新得力的牧者，心灵更新，能够全然服事上帝。”"
-    },
-    {
-      "location": "第16段，纪律松弛的后果",
-      "severity": "major",
-      "source_quote": "“We also make good men separate themselves from our churches by our laxity of discipline when we permit the worst of men to remain uncensored.”",
-      "suggested_fix": "改为“我们放任纪律松弛，容许最恶劣的人留在教会中而不加以谴责，也因此使好人离开我们的教会。”",
-      "translation_quote": "“我们放任纪律松弛，让最恶劣的人不受责备地留在教会中，也使得好人离开我们的教会。”"
-    },
-    {
-      "location": "第17段，基督的引语",
-      "severity": "major",
-      "source_quote": "“Did I die for them and you will not look after them?”",
-      "suggested_fix": "改为“我为他们死了，你们却不照看他们吗？”",
-      "translation_quote": "“我为他们死了，你们却不照看他们吗？”"
+      "source_quote": "Indeed, pride is a greater sin than whoredom and drunkenness…",
+      "suggested_fix": "确实，骄傲比淫乱和醉酒是更大的罪……",
+      "translation_quote": "确实，骄傲比淫乱和醉酒是更大的罪……"
     }
   ],
+  "finished_at": "2026-12-09T22:28:17+00:00",
   "id": "80796c206ef8860b6906aec5923f1206",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "cmn",
@@ -196,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +216,7 @@
     "total_reserved_usd": 0.089125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0127c02b439c8630a93618c50f1387a8d454709d6510e1f9312710f924ea0c37",
   "translation_model_actual": "gpt-6-luna"

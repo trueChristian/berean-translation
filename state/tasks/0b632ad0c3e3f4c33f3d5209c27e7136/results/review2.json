@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1002e9aa-a103-403d-a67b-3b287f961e04",
+    "response_id": "chatcmpl-EtKEjKJsm1pFJKWYdkvNEAQik1sfX",
+    "usage": {
+      "completion_tokens": 939,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6700
+    }
+  },
+  "received_at": "2026-12-09T22:27:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «وذات يوم، بينما كان يعبر إلى الحقل»؛ الاقتباس عن البر",
+        "severity": "major",
+        "source_quote": "“it was not my good frame of heart that made my righteousness better, nor my bad frame that made my righteousness worse”",
+        "suggested_fix": "استبدل «صفاء قلبي الحسن لا يجعل برّي أفضل، ولا صفاء قلبي السيئ يجعله أسوأ» بـ «حال قلبي الصالحة لا تجعل برّي أفضل، ولا حال قلبي السيئة تجعله أسوأ».",
+        "translation_quote": "«صفاء قلبي الحسن لا يجعل برّي أفضل، ولا صفاء قلبي السيئ يجعله أسوأ»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

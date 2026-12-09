@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79e7073c-94e0-46bd-a261-d3b3f0abbfd6",
+    "response_id": "chatcmpl-EtKFhSyO1AoWPJIozLECr51GesrbT",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12899,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11796,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13881
+    }
+  },
+  "received_at": "2026-12-09T22:28:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Miz. Frazzle section, paragraph beginning “Obedience training is a scriptural principle”",
+        "severity": "major",
+        "source_quote": "“A child left to himself, bringeth his mother to shame.”",
+        "suggested_fix": "将引文改为“放任孩子自作主张，使他母亲蒙羞。”，保留原文所说的放任孩子不受管束这一含义。",
+        "translation_quote": "“放纵的儿子，使母亲羞愧。”"
+      },
+      {
+        "location": "Mrs. Tension section, final paragraph",
+        "severity": "minor",
+        "source_quote": "“With God all things are possible.”",
+        "suggested_fix": "可译为“在上帝凡事都能。”，避免在原文引文中增添未印出的前半句。",
+        "translation_quote": "“在人这是不能的，在神凡事都能。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

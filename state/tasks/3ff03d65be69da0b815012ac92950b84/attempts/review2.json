@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"minor\",\"source_quote\":\"The Author of Pilgrim’s Progress\",\"suggested_fix\":\"کتاب «Pilgrim’s Progress» کے مصنف\",\"translation_quote\":\"عازمِ سفرِ زائر کے مصنف\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 290,
+    "content_evidence_truncated": false,
+    "content_sha256": "3bc4be3ad080d8f0a1cc9e2e82f537f5e2985af363473ef288faaf79c6831c42",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7172
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

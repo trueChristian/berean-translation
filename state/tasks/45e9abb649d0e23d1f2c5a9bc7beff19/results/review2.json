@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd3942b9-e9cd-4c9d-9284-321f4b354730",
+    "response_id": "chatcmpl-EtKEr13ylPNMSJ5SGxrQF4iG86ybT",
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9458
+    }
+  },
+  "received_at": "2026-12-09T22:27:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“There is none righteous” quotation, paragraph beginning “上帝希望我们成为纯洁圣洁的子民”",
+        "severity": "major",
+        "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+        "suggested_fix": "将经文出处改为“（罗马书3:10）”。",
+        "translation_quote": "“没有义人，连一个也没有！”（罗马书33:10）"
+      },
+      {
+        "location": "“Thou shalt not kill” quotation, paragraph beginning “那么这条诫命呢”",
+        "severity": "major",
+        "source_quote": "“Thou shalt not kill.” (Exodus 21:13)",
+        "suggested_fix": "将经文出处改为“（出埃及记20:13）”。",
+        "translation_quote": "“不可杀人。”（出埃及记21:13）"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

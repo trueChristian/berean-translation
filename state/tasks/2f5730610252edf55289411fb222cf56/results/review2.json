@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01cfad28-70da-407d-a9b9-a26b0f4301e7",
+    "response_id": "chatcmpl-EtKFl1EL3WxkEzYkZtqioMBBVV3Yv",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4288
+    }
+  },
+  "received_at": "2026-12-09T22:27:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "두 번째 이미지 대체 텍스트",
+        "severity": "minor",
+        "source_quote": "Fellowship building with people and bicycles",
+        "suggested_fix": "사람들과 자전거가 있는 교제 장소 건물",
+        "translation_quote": "사람들과 자전거가 있는 교제 건물"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

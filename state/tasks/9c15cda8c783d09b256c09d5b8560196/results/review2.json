@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "96ee27da-62f7-46f4-b452-25cd25b4a86c",
+    "response_id": "chatcmpl-EtKEmh2W6iD3kIEK9fmxSXvM5haeU",
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13800
+    }
+  },
+  "received_at": "2026-12-09T22:28:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quote following the paragraph beginning “I know this verse…”",
+        "severity": "major",
+        "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+        "suggested_fix": "Change the reference to «(Πραξ 14:23)»; the quoted passage is Acts 14:23, not Romans 13:23.",
+        "translation_quote": "«Και αφού χειροτόνησαν πρεσβυτέρους σε κάθε εκκλησία...». (Ρω 13:23)"
+      },
+      {
+        "location": "Paragraph beginning “Compare your life with the Scriptures”",
+        "severity": "minor",
+        "source_quote": "“a zealous, dogmatic spirit is not.”",
+        "suggested_fix": "Use «αλλά ο ζήλος και το δογματικό πνεύμα δεν είναι» to correct the grammatical form.",
+        "translation_quote": "«Η υπομονή είναι καρπός του Πνεύματος, αλλά το ζήλο και το δογματικό πνεύμα δεν είναι.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

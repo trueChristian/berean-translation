@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57366c71-a667-4839-8729-b03f955ac8e5",
+    "response_id": "chatcmpl-EtKElVzI1eNWImJPaltZun9oQ2c5I",
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10688,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9585,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11491
+    }
+  },
+  "received_at": "2026-12-09T22:28:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “अंततः, हमें यह सब प्रभु के लिए करना चाहिए।”",
+        "severity": "major",
+        "source_quote": "“the guests from the rescue mission that stayed in our home one weekend during our revivals”",
+        "suggested_fix": "“हमारे जागृति सभाओं के दौरान एक सप्ताहांत हमारे घर में ठहरे बचाव मिशन के मेहमान”",
+        "translation_quote": "“हमारे पुनरुत्थान सभाओं के दौरान एक सप्ताहांत हमारे घर में ठहरे थे; वे बचाव मिशन से आए थे।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

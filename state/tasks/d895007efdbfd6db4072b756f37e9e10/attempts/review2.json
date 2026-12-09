@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Diktens sjätte strof\",\"severity\":\"major\",\"source_quote\":\"“Whence all that sod would break and turn / Potential fruits which now are spurned.”\",\"suggested_fix\":\"”som kunde bryta upp och vända all den där jorden / till möjliga frukter som nu förkastas.”\",\"translation_quote\":\"“med vilket all den där jorden kunde brytas och vändas / till möjliga frukter som nu försmås.”\"},{\"location\":\"Diktens tolfte strof\",\"severity\":\"major\",\"source_quote\":\"“For labors long my life I’ll lose.”\",\"suggested_fix\":\"”För långvarigt arbete ska jag ge mitt liv.”\",\"translation_quote\":\"“I långvarigt arbete ska jag förlora mitt liv.”\"},{\"location\":\"Diktens trettonde strof\",\"severity\":\"major\",\"source_quote\":\"“My Lord, if life’s prime morn You’ll spend”\",\"suggested_fix\":\"”Min Herre, om du låter min livs vår förbrukas”\",\"translation_quote\":\"“min Herre, om du tar min livs vår”\"},{\"location\":\"Diktens femtonde strof\",\"severity\":\"major\",\"source_quote\":\"“So Lord, I give myself away, / For either or for both, I pray.”\",\"suggested_fix\":\"”Så Herre, ger jag mig själv / för det ena eller båda, ber jag.”\",\"translation_quote\":\"“Så Herre, ger jag mig själv, / för det ena eller båda, ber jag.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1325,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb89716b3d93b84a444384f5d0313cd76b5ba01140bad1f810d298f23ef20a92",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 353,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3445
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza 9",
+      "severity": "major",
+      "source_quote": "“Ten thousand thousand precious gifts”",
+      "suggested_fix": "עשרה מיליון מתנות יקרות",
+      "translation_quote": "“עשרת אלפים כפול עשרת אלפים מתנות יקרות”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

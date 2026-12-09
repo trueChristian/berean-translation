@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo sobre a primeira visita à casa, citação da mãe (p. 30)",
+      "severity": "major",
+      "source_quote": "“Mama must smack your hand. It grabbed a toy.....“",
+      "suggested_fix": "“A mamãe precisa dar um tapinha na sua mão. Você pegou um brinquedo.....”",
+      "translation_quote": "“A mamãe precisa dar um tapinha na sua mão. Ela pegou um brinquedo.....“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

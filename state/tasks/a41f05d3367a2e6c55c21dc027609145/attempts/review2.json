@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"the early Church often cuts through many of our longstanding facades and institutional excuses\",\"suggested_fix\":\"Com essa vantagem, a Igreja primitiva muitas vezes desmascara muitas das nossas fachadas de longa data e desculpas institucionais.\",\"translation_quote\":\"a Igreja primitiva muitas vezes atravessa muitas das nossas fachadas antigas e desculpas institucionais\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 502,
+    "content_evidence_truncated": false,
+    "content_sha256": "4dfe9988338508110ecbbc14f23d1c7949679d5e7f1816c2ee2d74c701f85a1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 938,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 813,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10302,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9199,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11240
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

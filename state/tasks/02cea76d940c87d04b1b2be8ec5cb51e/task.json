@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 9024
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 660,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 622,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6107,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5004,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6767
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poema, estrofe 5",
-      "severity": "major",
-      "source_quote": "“God meant it unto good,” no “second causes,” / Mingled their discord with his song of praise.",
-      "suggested_fix": "“‘Deus o destinou para o bem’; nenhuma ‘causa secundária’ / Misturou sua discórdia à sua canção de louvor.”",
-      "translation_quote": "“Deus o destinou para o bem”; nenhuma “causa secundária” / Misturou sua discórdia à sua canção de louvor."
-    },
-    {
-      "location": "Parágrafo final do poema e parágrafo seguinte",
-      "severity": "major",
-      "source_quote": "Thine eyes shall see the hand which, now, thou trusteth, / And magnify His love through endless days. ... remember that God means it unto good.",
-      "suggested_fix": "No poema: “Teus olhos verão a mão em que agora confias, / E engrandecerão Seu amor por dias sem fim.” No parágrafo seguinte: “lembre-se de que Deus faz com que tudo resulte em bem.”",
-      "translation_quote": "Teus olhos verão a mão em que agora confias, / E engrandecerão Seu amor por dias sem fim. ... lembre-se de que Deus o destina para o bem."
-    },
-    {
-      "location": "Parágrafo sobre Hebreus 12:11",
-      "severity": "major",
-      "source_quote": "You can always count on God to make the “afterward” of difficulty, if rightly overcome, a thousand times richer than the “forward.”",
-      "suggested_fix": "“Você sempre pode contar com Deus para fazer com que o ‘depois’ da dificuldade, se vencida da maneira certa, seja mil vezes mais rico do que o ‘antes’.”",
-      "translation_quote": "Você sempre pode contar com Deus para fazer com que o “depois” da dificuldade, se enfrentada da maneira certa, seja mil vezes mais rico do que o “antes”."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:26+00:00",
   "id": "02cea76d940c87d04b1b2be8ec5cb51e",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "por",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.08866,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cc3497bb47c8b9c48a09acc78910185aed78c481f1504545e9171f2b3325fcda",
   "translation_model_actual": "gpt-6-luna"

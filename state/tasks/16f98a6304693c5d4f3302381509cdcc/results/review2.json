@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9815687-351d-4991-9958-816e48f6c3cf",
+    "response_id": "chatcmpl-EtKIDCGjyr5O1hWbyTXnAoWV4iUnz",
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5152,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4049,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6016
+    }
+  },
+  "received_at": "2026-12-09T22:27:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang dimulai “Sang Rasul memberikan obatnya”",
+        "severity": "minor",
+        "source_quote": "“He is the Author and Finisher of our faith.”",
+        "suggested_fix": "“Dialah Perintis dan Penyempurna iman kita.”",
+        "translation_quote": "“Dialah Pemula dan Penyempurna iman kita.”"
+      },
+      {
+        "location": "Paragraf terakhir",
+        "severity": "minor",
+        "source_quote": "“Your God by Whom you have been created and re-created”",
+        "suggested_fix": "“Allahmu, yang telah menciptakanmu dan menciptakanmu kembali”",
+        "translation_quote": "“Allahmu, yang telah menciptakan dan menciptakanmu kembali”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

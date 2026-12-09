@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3b7eb356-5d44-4eb7-894f-09f3e7ad1006",
+    "response_id": "chatcmpl-EtKEmoj4OvTbauKHrbXPV7D2CHD6C",
+    "usage": {
+      "completion_tokens": 171,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3672
+    }
+  },
+  "received_at": "2026-12-09T22:28:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثالثة",
+        "severity": "major",
+        "source_quote": "the growing trend of books aimed at gathering up the house church and radical Christian movement into its folds",
+        "suggested_fix": "تنامي تيار الكتب التي تسعى إلى ضم حركة الكنائس المنزلية والحركة المسيحية الراديكالية إلى صفوفها",
+        "translation_quote": "تنامي تيار الكتب التي تسعى إلى استقطاب حركة الكنائس المنزلية والحركة المسيحية الراديكالية."
+      },
+      {
+        "location": "الفقرة الرابعة",
+        "severity": "major",
+        "source_quote": "Charity Christian Fellowship",
+        "suggested_fix": "زمالة تشاريتي المسيحية",
+        "translation_quote": "شركة الزمالة المسيحية للمحبة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

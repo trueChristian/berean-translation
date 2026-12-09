@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 13818
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 730,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 627,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9635,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8532,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10365
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Citação de Isaías 61:3",
+      "location": "HTML, paragraph quoting Colossians 3:16",
       "severity": "major",
-      "source_quote": "“to give unto them beauty for ashes”",
-      "suggested_fix": "“para lhes dar beleza em vez de cinzas”",
-      "translation_quote": "“que se lhes dê uma coroa em vez de cinzas”"
+      "source_quote": "“singing with grace in your hearts to the Lord”",
+      "suggested_fix": "“cantando com graça no coração ao Senhor”",
+      "translation_quote": "“cantando com gratidão no coração a Deus”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:09+00:00",
   "id": "62410587e2e2c19a19ca308f24ef57b4",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "por",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090864,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cca3ef2199c89897618ac8ec50c5662eb64ef109ae4fd83c893764c56dc695a3",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening question and repeated refrain throughout the article (including the paragraph beginning «إن كان ضميرك يوبّخك»)\",\"severity\":\"major\",\"source_quote\":\"“Are you asleep about your soul?”\",\"suggested_fix\":\"في السؤال الافتتاحي، استبدل «هل أنت نائم بشأن نفسك؟» بـ«هل أنت غافل عن نفسك؟» or, more literally, «هل أنت نائم بشأن نفسك؟» is not idiomatic; use «هل أنت غافل عن حال نفسك؟». In the paragraph beginning «إن كان ضميرك يوبّخك»، use «ما زلت غافلًا» to preserve the soul-related meaning. Check each repeated question and refrain against its immediate context.\",\"translation_quote\":\"«هل أنت <strong>نائم</strong> بشأن نفسك؟»؛ «أنك ما زلت <strong>نائمًا</strong>»\"},{\"location\":\"Paragraph beginning «هؤلاء الناس لا يرون حاجتهم إلى مخلّص»\",\"severity\":\"major\",\"source_quote\":\"“he who believeth not shall he damned.”\",\"suggested_fix\":\"استبدل «وإن من لا يؤمن يُدان ويُعاقَب» بـ«وإن من لا يؤمن يُدان ويُحكم عليه بالهلاك».\",\"translation_quote\":\"«وإن من لا يؤمن يُدان ويُعاقَب»\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1376,
+    "content_evidence_truncated": false,
+    "content_sha256": "25b20e30c1ba68e4f7d17fbe50cd527924b3427be8e40cf72d88e45438dc050e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7112,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9277
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

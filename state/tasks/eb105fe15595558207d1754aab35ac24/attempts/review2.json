@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Евр 13:7, комментарий к стиху и Евр 13:17\",\"severity\":\"major\",\"source_quote\":\"“Remember them which have the rule over you” … “That word rule sounds rather strong to us” … “Obey them that have the rule over you”\",\"suggested_fix\":\"Передайте ключевое слово rule в обоих стихах и комментарии как «начальствующие» / «начальствовать», например: «Поминайте начальствующих над вами…»; «Слово „начальствующие“ звучит для нас… довольно строго»; «Повинуйтесь начальствующим над вами…».\",\"translation_quote\":\"«Поминайте наставников ваших…»; «Для нас, американцев с независимым характером, слово „наставники“ звучит довольно строго»; «Повинуйтесь наставникам вашим…»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1126,
+    "content_evidence_truncated": false,
+    "content_sha256": "85e3c84a59598e433391be55e16cc75b2b6204c7fc223fa3da9de488f36828b5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10718,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9615,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11534
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

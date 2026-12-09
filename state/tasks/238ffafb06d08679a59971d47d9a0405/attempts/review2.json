@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"alt text da segunda imagem\",\"severity\":\"minor\",\"source_quote\":\"A hammer and chisel breaking tablets marked The Law of God\",\"suggested_fix\":\"Um martelo e um cinzel quebrando tábuas marcadas com “A Lei de Deus”\",\"translation_quote\":\"Um martelo e um cinzel quebrando tábuas marcadas com As Leis de Deus\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 385,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f95742527c10fbc94583cabca6e7d9ac17445d49b8a00569a7b688f7d4a3d02",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 769,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9218
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph quoting Colossians 3:16\",\"severity\":\"major\",\"source_quote\":\"“singing with grace in your hearts to the Lord”\",\"suggested_fix\":\"“cantando com graça no coração ao Senhor”\",\"translation_quote\":\"“cantando com gratidão no coração a Deus”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 346,
+    "content_evidence_truncated": false,
+    "content_sha256": "d06ab24bc2894cf6fb4f8300c013e282ce3368b2dc9cc753ab2a06f90ffb426c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9635,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8532,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10365
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

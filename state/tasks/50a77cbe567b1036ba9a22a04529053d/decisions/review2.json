@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Kolosser 1,12–13",
+      "severity": "major",
+      "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance...”",
+      "suggested_fix": "Ändere „der euch befähigt hat“ zu „der uns befähigt hat“, damit das „us“ der Vorlage erhalten bleibt.",
+      "translation_quote": "„Danket dem Vater, der euch befähigt hat, Anteil am Erbe der Heiligen im Licht zu haben.“"
+    },
+    {
+      "location": "Hebräer 12,28",
+      "severity": "major",
+      "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably...”",
+      "suggested_fix": "Gib „let us have grace“ als „lasst uns Gnade haben“ oder gleichbedeutend wieder; ersetze die Aussage, dankbar zu sein, nicht durch diese andere Bedeutung.",
+      "translation_quote": "„Da wir also ein unerschütterliches Reich empfangen, lasst uns dankbar sein und Gott mit Ehrfurcht und heiliger Scheu so dienen, dass es ihm gefällt.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6d0eb8c-e376-44e6-b29c-a8465e5649af",
+    "response_id": "chatcmpl-EtKEjvP9PHQQfOdfq5sITx027jzw5",
+    "usage": {
+      "completion_tokens": 789,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9613,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8510,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10402
+    }
+  },
+  "received_at": "2026-12-09T22:27:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo sobre a primeira visita à casa, citação da mãe (p. 30)",
+        "severity": "major",
+        "source_quote": "“Mama must smack your hand. It grabbed a toy.....“",
+        "suggested_fix": "“A mamãe precisa dar um tapinha na sua mão. Você pegou um brinquedo.....”",
+        "translation_quote": "“A mamãe precisa dar um tapinha na sua mão. Ela pegou um brinquedo.....“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

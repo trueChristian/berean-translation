@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 2333
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 322,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 290,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1975,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 872,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2297
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Ubeti wa pili, mstari wa kwanza",
-      "severity": "major",
-      "source_quote": "Weary and homesick and distressed,",
-      "suggested_fix": "Wakiwa wamechoka, wakitamani nyumbani na kufadhaika,",
-      "translation_quote": "Wakiwa wamechoka, wameikumbuka nyumbani na kufadhaika,"
-    },
-    {
-      "location": "Ubeti wa tatu, mstari wa nne",
-      "severity": "major",
-      "source_quote": "A hawk is hovering in the sky;",
-      "suggested_fix": "Mwewe anazunguka angani;",
-      "translation_quote": "Tai anazunguka angani;"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:28+00:00",
   "id": "09e3c45d1c29736ba37ca6a4abf28d53",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.085945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c237b9c59a738187d4c274a25fa274fa6fc6927664cc7b9971efa6524cdd6fba",
   "translation_model_actual": "gpt-6-luna"

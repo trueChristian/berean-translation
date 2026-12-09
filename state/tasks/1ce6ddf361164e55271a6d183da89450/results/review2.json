@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "687e4a4e-9f9a-4a18-9a66-0b1a456c46a6",
+    "response_id": "chatcmpl-EtKFfFKi50QHN4lHRLRR5h75NPMYK",
+    "usage": {
+      "completion_tokens": 547,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 435,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3108
+    }
+  },
+  "received_at": "2026-12-09T22:27:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“his ultimate citadel is the citadel of the human will”",
+        "suggested_fix": "המטיף לעולם לא צריך לפנות לקהל מבלי לזכור שהמעוז העליון הוא רצונו של האדם.",
+        "translation_quote": "“המצודה האחרונה שעליו לכבוש היא רצונו של האדם”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “This Kingdom was ushered in…”\",\"severity\":\"major\",\"source_quote\":\"“This Kingdom was ushered in 2000 years ago by its King, Jesus Christ.”\",\"suggested_fix\":\"Replace “בידי מלכה, ישוע המשיח” with “בידי המלך שלה, ישוע המשיח” to convey “by its King”; also render “was ushered in” as “החלה” or “נכנסה לתוקף” rather than “נוסדה.”\",\"translation_quote\":\"“מלכות זו נוסדה לפני 2,000 שנה בידי מלכה, ישוע המשיח.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 635,
+    "content_evidence_truncated": false,
+    "content_sha256": "f928647f6d4f064b9d3ab5be78d93d7e315dcdff20c985204dc0eb7ee2affb1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13183
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

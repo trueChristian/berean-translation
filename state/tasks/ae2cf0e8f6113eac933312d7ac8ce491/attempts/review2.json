@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning ״הוא הטיף באומץ״\",\"severity\":\"major\",\"source_quote\":\"asserted that unbaptised children were not damned\",\"suggested_fix\":\"... וטען שילדים שלא הוטבלו אינם נידונים לאבדון.\",\"translation_quote\":\"וטען שילדים שלא הוטבלו אינם ארורים\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 405,
+    "content_evidence_truncated": false,
+    "content_sha256": "db83cc511e2c61aa526edf29c2bea5d51ab6b3b451f0f32e51c0a32b5e014be4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 617,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7708
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

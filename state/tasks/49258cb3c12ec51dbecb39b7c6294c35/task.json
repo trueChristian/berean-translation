@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5019
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3559,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2456,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4103
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Second image alt text; heading “Scribes”; the paragraph beginning “Nor to the side…”; and the paragraph beginning “[These scribes]”",
-      "severity": "major",
-      "source_quote": "“Scribes”; “a group of scribes standing together”; “the side of the scribes”; “[These scribes]”",
-      "suggested_fix": "Replace “অধ্যাপক/অধ্যাপকেরা” with “শাস্ত্রজ্ঞ/শাস্ত্রজ্ঞরা” in the image alt text, heading, and both paragraphs, preserving the existing HTML structure.",
-      "translation_quote": "“একদল অধ্যাপক একসঙ্গে দাঁড়িয়ে আছেন”; “অধ্যাপকেরা”; “তারা অধ্যাপকদের দিকেও ঝোঁকে না”; “[এই অধ্যাপকেরা]”"
-    },
-    {
-      "location": "Subtitle",
-      "severity": "minor",
-      "source_quote": "“early Anabaptist martyr, Michael Sattler”",
-      "suggested_fix": "For a more direct rendering, use “প্রারম্ভিক আনাব্যাপ্টিস্ট শহিদ মাইকেল স্যাটলারের দৃষ্টিতে”.",
-      "translation_quote": "“প্রারম্ভিক আনাব্যাপ্টিস্ট শহিদ মাইকেল স্যাটলারের চোখে”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:00+00:00",
   "id": "49258cb3c12ec51dbecb39b7c6294c35",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ben",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08677,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2bcbf2b19332da78dee75d596ee52f345dc6c351d93715ac21d7ec942d4c9ef8",
   "translation_model_actual": "gpt-6-luna"

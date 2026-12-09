@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 16458
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1013,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 736,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11032,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9929,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12045
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[50]: source /article[1]/blockquote[4]/p[1]/em[1]/strong[2] ('start', 'strong', ()); translation /article[1]/blockquote[4]/p[1]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Mafundisho kuhusu wazee; nukuu inayotangulia maelezo kuhusu desturi ya kanisa la kwanza",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+      "suggested_fix": "Badili rejea “(Rum 13:23)” kuwa “(Mdo 14:23)”; nukuu hii inahusu kuwachagua wazee katika kila kanisa.",
+      "translation_quote": "“Na walipokwisha kuwachagua wazee katika kila kanisa...” (Rum 13:23)"
+    },
+    {
+      "location": "Maonyo kwa Wazee; aya kuhusu ufalme wa Yesu",
+      "severity": "major",
+      "source_quote": "“The natural person desires the fame, power, and honor that comes with a title”",
+      "suggested_fix": "Badili “Mtu wa kawaida” kuwa “Mtu wa asili” ili kuhifadhi maana ya “the natural person,” badala ya kumaanisha mtu wa kawaida.",
+      "translation_quote": "“Mtu wa kawaida hutamani umaarufu, mamlaka na heshima inayoambatana na cheo”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:37+00:00",
   "id": "f82e00fbff190ec6da6570319d837c86",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/28d46eb18b3e48de69ab0ac6873346ebf2b5ab9b54603ef21de3027315cff247.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091208,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "74c457f5005601a5708420deaf12d8c74f6c06ebd62d74ee4b0a0d2931a3918e",
   "translation_model_actual": "gpt-6-luna"

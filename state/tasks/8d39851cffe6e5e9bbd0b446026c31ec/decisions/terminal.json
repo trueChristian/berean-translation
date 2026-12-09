@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“cancer is not a single entity”",
+      "suggested_fix": "“kanker is geen enkelvoudige entiteit”",
+      "translation_quote": "“kanker geen op zichzelf staande aandoening”"
+    },
+    {
+      "location": "Lifestyle Changes to Prevent Cancers, paragraph beginning “On the positive side of things”",
+      "severity": "major",
+      "source_quote": "“will reduce the risk of colon cancer”",
+      "suggested_fix": "Vervang “darmkanker” door “dikkedarmkanker”.",
+      "translation_quote": "“het risico op darmkanker verkleinen”"
+    },
+    {
+      "location": "Hesitate to Give Advice, first paragraph",
+      "severity": "minor",
+      "source_quote": "“Your ‘cousin’ may have had cancer”",
+      "suggested_fix": "Gebruik “neef of nicht” om het niet nader gespecificeerde geslacht van de cousin te behouden.",
+      "translation_quote": "“uw ‘neef’ kanker gehad”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

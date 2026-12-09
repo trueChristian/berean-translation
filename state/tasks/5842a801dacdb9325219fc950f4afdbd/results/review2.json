@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb68cf5c-2ffb-485a-98a2-068d1d258293",
+    "response_id": "chatcmpl-EtKFVjm5d243t87FFqxVaCwaTKwXp",
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8965,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7862,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9845
+    }
+  },
+  "received_at": "2026-12-09T22:28:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “오라”는 자비로운 초청의 말입니다",
+        "severity": "minor",
+        "source_quote": "“As I live, I have no pleasure in the death of him that dieth.”",
+        "suggested_fix": "“내가 살아 있음을 두고 말하노니, 죽는 자의 죽음을 기뻐하지 않는다.”",
+        "translation_quote": "“죽는 자의 죽음을 기뻐하지 않는 것이 내가 살아 있음을 두고 하는 맹세다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

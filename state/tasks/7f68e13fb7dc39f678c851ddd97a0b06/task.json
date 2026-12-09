@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -68,39 +67,31 @@
         },
         "total_tokens": 9908
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 770,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 733,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6672,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5569,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7442
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "First numbered section, paragraph beginning “Heiligheid is die beeld van God”",
-      "severity": "major",
-      "source_quote": "“These are God’s inimitable and incommunicable attributes”",
-      "suggested_fix": "“Dit is God se onnavolgbare en nie-meedeelbare eienskappe”",
-      "translation_quote": "“Dit is God se navolgbare en onverdeelbare eienskappe”"
-    },
-    {
-      "location": "First numbered section, paragraph citing James",
-      "severity": "major",
-      "source_quote": "“Jas. 1: 2627”",
-      "suggested_fix": "“Jak. 1:26–27”",
-      "translation_quote": "“Jak. 1: 2627”"
-    },
-    {
-      "location": "Second numbered section, paragraph citing Matthew",
-      "severity": "major",
-      "source_quote": "“Matt. 111 :29”",
-      "suggested_fix": "“Matt. 11:29”",
-      "translation_quote": "“Matt. 111 :29”"
-    },
-    {
-      "location": "Third numbered section, final paragraph",
-      "severity": "major",
-      "source_quote": "“11 Cor. 3:3”",
-      "suggested_fix": "“2 Kor. 3:3”",
-      "translation_quote": "“11 Kor. 3:3”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:28:17+00:00",
   "id": "7f68e13fb7dc39f678c851ddd97a0b06",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "afr",
@@ -189,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +200,7 @@
     "total_reserved_usd": 0.08882,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

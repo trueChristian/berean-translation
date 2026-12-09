@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Ο Θεός δεν είναι τεμπέλης”",
+      "severity": "minor",
+      "source_quote": "“with his exacting passion”",
+      "suggested_fix": "με τον σχολαστικό του ζήλο",
+      "translation_quote": "«με την ακριβολογημένη του ορμή»"
+    },
+    {
+      "location": "HTML, paragraph beginning “Πολλοί άνθρωποι έχουν ζήλο”",
+      "severity": "minor",
+      "source_quote": "“the arduous demands of frontier life”",
+      "suggested_fix": "τις σκληρές απαιτήσεις της ζωής σε απομακρυσμένες περιοχές",
+      "translation_quote": "«τις σκληρές απαιτήσεις της ζωής στα σύνορα»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

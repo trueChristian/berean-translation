@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 6876
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 557,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4900,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3797,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5457
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragrafo 10, citazione sulla scelta consapevole di ignorare Dio",
-      "severity": "major",
-      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
-      "suggested_fix": "«Pur avendo conosciuto Dio, non vollero tenerlo nei loro pensieri»",
-      "translation_quote": "«Pur avendo conosciuto Dio, non lo hanno glorificato come Dio, né lo hanno ringraziato»"
+      "location": "Secondo paragrafo",
+      "severity": "minor",
+      "source_quote": "how to loose themselves from oppression",
+      "suggested_fix": "come liberarsi dall’oppressione",
+      "translation_quote": "come sciogliersi dall’oppressione"
     }
   ],
+  "finished_at": "2026-12-09T22:27:56+00:00",
   "id": "41a56127a53b1ea94cfc23244694d014",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ita",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087849,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

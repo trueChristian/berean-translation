@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Op een dag hoorde hij echter…”\",\"severity\":\"minor\",\"source_quote\":\"“the Lord Jesus was looking down upon him in rebuke and deep displeasure.”\",\"suggested_fix\":\"Vervang “met verwijt en diepe ongenade” door “met verwijt en diep ongenoegen”.\" ,\"translation_quote\":\"“de Heer Jezus op hem neerkeek met verwijt en diepe ongenade.”\"},{\"location\":\"Article, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“He was complete in Christ Jesus”\",\"suggested_fix\":\"Vervang “Hij was volmaakt in Christus Jezus” door “Hij was volkomen in Christus Jezus”.\" ,\"translation_quote\":\"“Hij was volmaakt in Christus Jezus”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 748,
+    "content_evidence_truncated": false,
+    "content_sha256": "69ddfb2f63794f28e895a332c0b103f7bc10f06c02621108e9f74361ffa041fd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1099,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 904,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6831
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

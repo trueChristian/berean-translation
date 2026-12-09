@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 11210
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1336,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1147,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7480,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6377,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8816
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "The Book, paragraph beginning “He divides this topic…”",
-      "severity": "major",
-      "source_quote": "“Perspiration is no substitute for inspiration.”",
-      "suggested_fix": "“পরিশ্রম অনুপ্রেরণার বিকল্প নয়।”",
-      "translation_quote": "“ঘাম ঝরানো অনুপ্রেরণার বিকল্প নয়।”"
+      "location": "শেষের দিকের অনুচ্ছেদ, “personal conversion involves two things” উদ্ধৃতি",
+      "severity": "minor",
+      "source_quote": "“personal conversion involves two things: a well informed judgment of basic issues, and the change of will that is brought about by this truth.”",
+      "suggested_fix": "“ব্যক্তিগত মনপরিবর্তনের দুটি বিষয় রয়েছে: মৌলিক বিষয়গুলো সম্পর্কে সুস্পষ্ট জ্ঞান, এবং এই সত্যের দ্বারা সৃষ্ট ইচ্ছার পরিবর্তন।”",
+      "translation_quote": "“ব্যক্তিগত রূপান্তরের দুটি বিষয় রয়েছে: মৌলিক বিষয়গুলোর বিষয়ে সুস্পষ্ট জ্ঞান, এবং এই সত্যের দ্বারা সৃষ্ট ইচ্ছার পরিবর্তন।”"
     }
   ],
+  "finished_at": "2026-12-09T22:28:19+00:00",
   "id": "8326df6b4d23c016f4fa410ee2e15a4d",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ben",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0127c02b439c8630a93618c50f1387a8d454709d6510e1f9312710f924ea0c37",
   "translation_model_actual": "gpt-6-luna"

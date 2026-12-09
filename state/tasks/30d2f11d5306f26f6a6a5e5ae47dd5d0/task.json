@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7975
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 937,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 899,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5478,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4375,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6415
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "문단 ‘한 가지는 분명합니다’의 첫 번째 인용문",
-      "severity": "major",
-      "source_quote": "“Wherefore brethren, having these promises, let us cleanse ourselves from all filthiness of the flesh.”",
-      "suggested_fix": "“그러므로 형제들아, 우리가 이런 약속을 가졌으니 육체의 모든 더러움에서 우리 자신을 깨끗하게 하자.”처럼 원문에 없는 ‘영’을 덧붙이지 않도록 수정하십시오.",
-      "translation_quote": "“그러므로 사랑하는 자들아, 우리가 이런 약속을 가졌으니 육과 영의 온갖 더러운 것에서 우리 자신을 깨끗하게 하자.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:27:43+00:00",
   "id": "30d2f11d5306f26f6a6a5e5ae47dd5d0",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "kor",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08797,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9b40fe7894c030fbb6b3bfd37ae92260436ee4eb813586220ecec3b3837af94c",
   "translation_model_actual": "gpt-6-luna"

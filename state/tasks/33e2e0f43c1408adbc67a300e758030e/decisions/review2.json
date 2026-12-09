@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "फल और सब्ज़ियों के लाभ वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "fruits and vegetables are rich in antioxidants, vitamins, and minerals",
+      "suggested_fix": "फल और सब्ज़ियाँ एंटीऑक्सिडेंट, विटामिन और खनिजों से भरपूर होती हैं",
+      "translation_quote": "फल और सब्ज़ियाँ एंटीऑक्सिडेंट, विटामिन और खनिजों से भरपूर होते हैं"
+    },
+    {
+      "location": "डॉक्टर द्वारा कैंसर पहचानने से चूकने की कहानी वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "the story of how their doctor missed their cancer",
+      "suggested_fix": "उसके डॉक्टर कैंसर पहचानने से कैसे चूक गए",
+      "translation_quote": "उसके डॉक्टर ने उसका कैंसर कैसे पहचानने से चूक गए"
+    },
+    {
+      "location": "अंत टिप्पणियाँ शीर्षक",
+      "severity": "minor",
+      "source_quote": "Endnotes:",
+      "suggested_fix": "अंतिम टिप्पणियाँ:",
+      "translation_quote": "अंत टिप्पणियाँ:"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

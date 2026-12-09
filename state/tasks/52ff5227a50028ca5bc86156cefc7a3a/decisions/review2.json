@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, ‘하나님을 만날 준비를 할 기회가 또 있으리라는 약속은 없습니다’ 문단",
+      "severity": "minor",
+      "source_quote": "“Today is the day of salvation, now is the accepted time”",
+      "suggested_fix": "“오늘이 구원의 날이요, 지금이 받아 주시는 때이니”라고 옮겨 ‘오늘’과 ‘지금’의 구분을 살려 주세요.",
+      "translation_quote": "“지금은 구원의 날이요, 지금은 받아 주시는 때이니”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

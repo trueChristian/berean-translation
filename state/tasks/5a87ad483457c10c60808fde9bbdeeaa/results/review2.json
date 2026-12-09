@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a6db486-3e93-4dc1-8b4b-e403e8ad99f5",
+    "response_id": "chatcmpl-EtKFQGq0KVsXMOflDvI6qYZPG6a10",
+    "usage": {
+      "completion_tokens": 279,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8470
+    }
+  },
+  "received_at": "2026-12-09T22:28:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artículo, párrafo sobre la estancia en Amana",
+        "severity": "major",
+        "source_quote": "The Lord during our stay at Amana also added Malachi, our first boy.",
+        "suggested_fix": "El Señor también nos dio a Malachi, nuestro primer hijo varón, durante nuestra estancia en Amana.",
+        "translation_quote": "Durante nuestra estancia en Amana, el Señor también nos añadió a Malachi, nuestro primer hijo varón."
+      },
+      {
+        "location": "Artículo, párrafo sobre la división de la iglesia",
+        "severity": "major",
+        "source_quote": "No, you will stay in Windhoek and take the responsibility of the called out ones in Windhoek",
+        "suggested_fix": "No, te quedarás en Windhoek y asumirás la responsabilidad por los llamados a salir en Windhoek",
+        "translation_quote": "No, se quedarán en Windhoek y asumirán la responsabilidad por los llamados a salir en Windhoek"
+      },
+      {
+        "location": "Artículo, párrafo sobre la visita de Dios al hermano Flyod",
+        "severity": "major",
+        "source_quote": "We are trusting God to visit him some time in the near future.",
+        "suggested_fix": "Confiamos en que Dios lo visite en un futuro próximo.",
+        "translation_quote": "Confiamos en que Dios lo visite en algún momento cercano."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

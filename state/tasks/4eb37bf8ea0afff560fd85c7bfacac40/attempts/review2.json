@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, eerste alinea\",\"severity\":\"minor\",\"source_quote\":\"“sharp pointed knives”\",\"suggested_fix\":\"Vertaal dit als “scherpe, puntige messen” om ook “pointed” weer te geven.\",\"translation_quote\":\"“scherpe messen”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 305,
+    "content_evidence_truncated": false,
+    "content_sha256": "028351f7f614eaa3697cfee9704355eb9448508d0a10b7bedbf29aaa607bf2da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 540,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3361
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Romans 5:12 quotation",
+      "severity": "major",
+      "source_quote": "“...and so death passed upon all men, for that all have sinned.”",
+      "suggested_fix": "«Посему, как одним человеком грех вошел в мир, и грехом смерть, так и смерть перешла во всех человеков, потому что все согрешили»",
+      "translation_quote": "«Посему, как одним человеком грех вошел в мир, и грехом смерть, так и смерть перешла во всех человеков, потому что в нем все согрешили»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

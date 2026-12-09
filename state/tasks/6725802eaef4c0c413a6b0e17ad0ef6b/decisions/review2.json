@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“fall into any evil accident on this particular day”",
+      "suggested_fix": "«يتعرضوا لحادث مؤسف في هذا اليوم بعينه»",
+      "translation_quote": "«يتعرضوا لحادث شرير في هذا اليوم بعينه»"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“to steady your soul and to guide you”",
+      "suggested_fix": "«لكي يثبت نفوسكم ويرشدكم»",
+      "translation_quote": "«لكي يثبت أنفسكم ويرشدكم»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

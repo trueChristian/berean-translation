@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"首段，关于“祝福角”的来信邀请\",\"severity\":\"minor\",\"source_quote\":\"Send us a testimony for “The Blessing Corner” of God’s blessing in some area of obedience\",\"suggested_fix\":\"请寄来见证，讲述你在某方面顺服上帝时所蒙的福，供“祝福角”刊登\",\"translation_quote\":\"请寄来见证，讲述上帝在某方面顺服中所赐的福，刊登在“祝福角”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "82e5857ce26520b25788228167994c049ddb0a91f106bfb18fc8ec80d0c4eab2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2103,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3845
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

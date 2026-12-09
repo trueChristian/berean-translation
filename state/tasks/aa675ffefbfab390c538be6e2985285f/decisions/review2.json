@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 61:3 quotation",
+      "severity": "major",
+      "source_quote": "“to give unto them beauty for ashes”",
+      "suggested_fix": "”انہیں راکھ کے بدلے جمال، ماتم کے بدلے خوشی کا تیل، اور شکستہ روح کے بدلے حمد کا لباس دیا جائے؛",
+      "translation_quote": "”... انہیں راکھ کے بدلے سہرا، ماتم کے بدلے خوشی کا تیل، اور شکستہ روح کے بدلے حمد کا لباس دیا جائے؛"
+    },
+    {
+      "location": "Narrative paragraph about the Sunday morning song service",
+      "severity": "major",
+      "source_quote": "“I believe, Lord, help my unbelief.”",
+      "suggested_fix": "”خداوند، میں ایمان لاتا ہوں؛ میری بے ایمانی میں مدد کر۔“",
+      "translation_quote": "”خداوند، میں ایمان لاتا ہوں؛ میری بے ایمانی کا علاج کر۔“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

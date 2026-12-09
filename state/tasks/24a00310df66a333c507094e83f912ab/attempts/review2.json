@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:27:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo sotto «Farisei»\",\"severity\":\"major\",\"source_quote\":\"“is reckoned unto righteousness (Rom. 4)”\",\"suggested_fix\":\"Sostituire «è considerata giustizia» con «è considerata giustizia»? La resa va precisata come «è computata come giustizia (Romani 4)».\",\"translation_quote\":\"“è considerata giustizia (Romani 4)”\"},{\"location\":\"HTML, paragrafo sotto «Scribi»\",\"severity\":\"major\",\"source_quote\":\"“should not perish in their death, but be delivered from death”\",\"suggested_fix\":\"Ripristinare il riferimento alla loro morte: «non perissero nella loro morte, ma fossero liberati dalla morte».\",\"translation_quote\":\"“non perissero, ma fossero liberati dalla morte”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 781,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9120080a43334a96064ddebbdaa00b867a8b74e150c2940df8f364b831c433a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 211,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3595
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "Replace “Bwana na Mwokozi wetu Yesu Kristo” with “Bwana Yesu Kristo” to avoid adding “and our Savior,” which is not in the source wording.",
+      "translation_quote": "“kukulia katika neema na maarifa ya Bwana na Mwokozi wetu Yesu Kristo.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9666182c-b634-4904-8ed8-6da75766765d",
+    "response_id": "chatcmpl-EtKFGDWZ20ZzXdSdjf5m0vrpK9Txh",
+    "usage": {
+      "completion_tokens": 1392,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1206,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8381,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7278,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9773
+    }
+  },
+  "received_at": "2026-12-09T22:27:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקת הציטוטים ממשלי, המשפט המסתיים ב״ואתה מכין אותו לגבך שלך״",
+        "severity": "minor",
+        "source_quote": "“Spare the rod, and you spoil the child; use it not on him, and you lay up one for your own back.”",
+        "suggested_fix": "״החוסך בשבטו מקלקל את ילדו; אם לא תשתמש בו עליו, אתה מכין לעצמך צרות.״",
+        "translation_quote": "״חושׂך בשבטו — מקלקל את ילדו; אל תשתמש בו עליו, ואתה מכין אותו לגבך שלך.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6bf9b209-7ca6-4745-8133-fc50d357a9c3",
+    "response_id": "chatcmpl-EtKEjAWLg1sfMTLmbdouRSceYqbfT",
+    "usage": {
+      "completion_tokens": 286,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5941
+    }
+  },
+  "received_at": "2026-12-09T22:27:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo sobre las mujeres de Bedford",
+        "severity": "major",
+        "source_quote": "They spoke in a personal and vital way about God’s work in their souls, the views they had obtained of their sinfulness and of God’s love in Christ Jesus",
+        "suggested_fix": "Hablaban de manera personal y vivaz de la obra de Dios en sus almas, de la comprensión que habían alcanzado de su pecaminosidad y del amor de Dios en Cristo Jesús",
+        "translation_quote": "Hablaban de manera personal y vivaz de la obra de Dios en sus almas, de la comprensión que habían alcanzado de su pecaminosidad y del amor de Dios en Cristo Jesús"
+      },
+      {
+        "location": "HTML, cita sobre la visión despierta",
+        "severity": "major",
+        "source_quote": "It showed me that none could enter into life but those who were in downright earnest, and unless they left that wicked world behind them",
+        "suggested_fix": "Esto me mostró que nadie podía entrar en la vida sino quienes se entregaban con total seriedad, y que no podían hacerlo a menos que dejaran atrás ese mundo malvado",
+        "translation_quote": "Esto me mostró que nadie podía entrar en la vida sino quienes se entregaban por completo, y que debían dejar atrás ese mundo malvado"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

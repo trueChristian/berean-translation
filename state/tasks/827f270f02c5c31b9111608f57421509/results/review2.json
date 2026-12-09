@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b8c1cd09-a9b8-4214-b3ab-bc7c0dc3bc4c",
+    "response_id": "chatcmpl-EtKFhx1BFzewy3jp7fIhiSAL85EZT",
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4553
+    }
+  },
+  "received_at": "2026-12-09T22:28:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“the frivolities of the day”",
+        "suggested_fix": "Replace “সেদিনের তুচ্ছ আমোদ-প্রমোদ” with “আজকের দিনের তুচ্ছ আমোদ-প্রমোদ” to convey the contemporary sense of “of the day.”",
+        "translation_quote": "“সেদিনের তুচ্ছ আমোদ-প্রমোদ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

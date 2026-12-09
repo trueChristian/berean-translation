@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f9476b80-945f-4049-bd36-4336e6022fd1",
+    "response_id": "chatcmpl-EtKEttOVV5Andw8oQaG2HDWCLNQfN",
+    "usage": {
+      "completion_tokens": 815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6070,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4967,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6885
+    }
+  },
+  "received_at": "2026-12-09T22:28:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening quotation, description of Bunyan’s eyebrows",
+        "severity": "minor",
+        "source_quote": "“the shaggy eyebrows”",
+        "suggested_fix": "Replace “nyusi nene na zilizochanika” with “nyusi zenye manyoya marefu/ yaliyosimama” or another natural rendering of “shaggy eyebrows.”",
+        "translation_quote": "“yule mwenye nyusi nene na zilizochanika”"
+      },
+      {
+        "location": "Opening quotation, Bunyan’s oath",
+        "severity": "minor",
+        "source_quote": "“a loud oath at once bellows from young Bunyan”",
+        "suggested_fix": "Replace “kiapo kikuu” with “kiapo kikubwa kwa sauti” or another idiomatic phrase conveying that the oath is loud.",
+        "translation_quote": "“kiapo kikuu kinasikika kutoka kwa Bunyan kijana”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

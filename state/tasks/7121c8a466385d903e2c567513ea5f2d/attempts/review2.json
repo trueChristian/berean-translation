@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:28:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 7, line 4\",\"severity\":\"minor\",\"source_quote\":\"To pull that plow; it needs my folk.\",\"suggested_fix\":\"וְלמשוך במחרשה; לשם כך נחוצים בני מיני.\",\"translation_quote\":\"וימשכו את המחרשה; אנשי הם הנחוצים.\"},{\"location\":\"Stanza 12, line 1\",\"severity\":\"minor\",\"source_quote\":\"I yield myself, all Yours to use\",\"suggested_fix\":\"אני מוסר את עצמי, כולִי לשימושך,\",\"translation_quote\":\"אני מוסר את עצמי, כולו שלך לשימוש,\"},{\"location\":\"Stanza 1, line 4\",\"severity\":\"minor\",\"source_quote\":\"Have healthy, full, e’en sated been.\",\"suggested_fix\":\"היו בריאים, שבעים ושבעים עד תום.\",\"translation_quote\":\"היו בריאים, שבעים, ואף שבעים עד תום.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 872,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa4c37059db1576dd61496dd62e85c3c34658724f16aad1ce2ee821c537d28f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 880,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4234
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

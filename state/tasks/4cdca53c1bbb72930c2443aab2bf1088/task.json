@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 6897
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 789,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 643,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4849,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3746,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5638
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraphe 11, citation de Paul",
+      "location": "Paragraphe 6, citation de 2 Pierre 3:18",
       "severity": "major",
-      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
-      "suggested_fix": "« Bien qu’ils aient connu Dieu, ils ne voulaient pas le garder dans leurs pensées. »",
-      "translation_quote": "« Bien qu’ils aient connu Dieu, ils ne l’ont pas glorifié comme Dieu et ne lui ont pas rendu grâces. »"
-    },
-    {
-      "location": "Paragraphe 8, citation de 2 Pierre 1:3",
-      "severity": "major",
-      "source_quote": "“everything that pertains to life and godliness comes through the true knowledge of him who has called us”",
-      "suggested_fix": "« tout ce qui concerne la vie et la piété vient de la véritable connaissance de celui qui nous a appelés »",
-      "translation_quote": "« tout ce qui contribue à la vie et à la piété nous a été donné par sa divine puissance, au moyen de la connaissance de celui qui nous a appelés »"
-    },
-    {
-      "location": "Paragraphe 2, citation fictive sur les savoirs du peuple",
-      "severity": "minor",
-      "source_quote": "“how to give hugs to women”",
-      "suggested_fix": "« comment prendre les femmes dans ses bras »",
-      "translation_quote": "« comment faire des accolades aux femmes »"
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "Remplacer « croître dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ » par « croître dans la grâce et dans la connaissance du Seigneur Jésus-Christ ».",
+      "translation_quote": "« croître dans la grâce et dans la connaissance de notre Seigneur et Sauveur Jésus-Christ »"
     }
   ],
+  "finished_at": "2026-12-09T22:28:01+00:00",
   "id": "4cdca53c1bbb72930c2443aab2bf1088",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "fra",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 87,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.087854,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

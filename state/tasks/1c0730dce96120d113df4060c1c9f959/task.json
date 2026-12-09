@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 4356
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 121,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3234,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2131,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3355
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "پیراگراف 4",
+      "location": "HTML، پیراگراف 4",
       "severity": "major",
-      "source_quote": "Our forefathers, singing in the midst of the fire.",
-      "suggested_fix": "ہمارے اسلاف، جو آگ کی بھٹی کے بیچ گیت گا رہے تھے۔",
-      "translation_quote": "ہمارے آباء و اجداد، جو آگ کے درمیان گیت گا رہے تھے۔"
+      "source_quote": "“He fought with death; he died hard; but he died a Christian.”",
+      "suggested_fix": "«اس نے موت سے لڑائی کی؛ اس کی جان مشکل سے نکلی؛ لیکن وہ مسیحی ہی مرا۔»",
+      "translation_quote": "«وہ موت سے لڑا؛ اُس نے بڑی مشکل سے جان دی؛ لیکن وہ مسیحی ہی مرا۔»"
     }
   ],
+  "finished_at": "2026-12-09T22:27:33+00:00",
   "id": "1c0730dce96120d113df4060c1c9f959",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "urd",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086714,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "34d3d98086e14aa9bbbbf9ca85d0dc70b6a2e2eda37bc5f9305ece7983b8be85",
   "translation_model_actual": "gpt-6-luna"

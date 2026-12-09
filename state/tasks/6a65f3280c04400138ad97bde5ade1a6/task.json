@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 9403
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Gesanglirieke, strofe 9",
-      "severity": "major",
-      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
-      "suggested_fix": "“en ’n vrolike hart wat dié gawes met vreugde geniet, is ook nie die minste daarvan nie.”",
-      "translation_quote": "“en laaste onder hulle is nie ’n vrolike hart / wat dié gawes met vreugde geniet nie.”"
     },
     {
-      "location": "Paragraaf oor Addison se huwelik, aangehaalde sin",
-      "severity": "major",
-      "source_quote": "“if uncontradicted report can be credited”",
-      "suggested_fix": "“as berigte wat nie weerspreek is nie, geglo kan word”",
-      "translation_quote": "“as ongeëwenaarde berigte geglo kan word”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 843,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 722,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6412,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5309,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7255
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraaf oor Addison se huwelik",
+      "severity": "major",
+      "source_quote": "They were married in August 1716 in his 44th year.",
+      "suggested_fix": "Hulle is in Augustus 1716 getroud, in sy 44ste lewensjaar.",
+      "translation_quote": "Hulle is in Augustus 1716 getroud, toe hy 44 jaar oud was."
+    }
+  ],
+  "finished_at": "2026-12-09T22:28:10+00:00",
   "id": "6a65f3280c04400138ad97bde5ade1a6",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "afr",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.0884,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

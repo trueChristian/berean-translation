@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "f19cb63bc42b4bacbcd69c572b4d392c",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,95 @@
         },
         "total_tokens": 13157
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 632,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8720,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7617,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9352
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "“where both of us were living fully in the world as drug abusers and fornicators”",
-      "suggested_fix": "״שבה שנינו חיינו חיי עולם הזה כמכורים לסמים וכמי שמקיימים יחסי מין מחוץ לנישואים״",
-      "translation_quote": "״שבה שנינו חיינו חיי עולם מלאים כמכורים לסמים וכמי שמקיימים יחסי מין מחוץ לנישואים״"
+      "location": "פסקה 1",
+      "severity": "minor",
+      "source_quote": "Many unpleasant things were used of God to show us on the way that we are in today.",
+      "suggested_fix": "אלוהים השתמש בדברים לא נעימים רבים כדי להראות לנו את הדרך שהובילה למקום שבו אנו נמצאים כיום.",
+      "translation_quote": "אלוהים השתמש בדברים לא נעימים רבים כדי להראות לנו בדרך את המצב שבו אנו נמצאים כיום."
     },
     {
-      "location": "Paragraphs 7, 9, and 10",
-      "severity": "major",
-      "source_quote": "“a Godly Home set from Charity Ministries”; “Charity’s sermons”; “Charity’s web site”",
-      "suggested_fix": "השתמשו בשם הארגון בתעתיק, למשל ״משרדי צ׳ריטי״, בכל שלושת המקומות: ״סדרת ׳בית ירא אלוהים׳ ממשרדי צ׳ריטי״; ״הדרשות של צ׳ריטי״; ״אתר האינטרנט של צ׳ריטי״.",
-      "translation_quote": "״סדרת הספרים ׳בית ירא אלוהים׳ של משרד צדקה״; ״דרשות של ׳צדקה׳״; ״מאתר האינטרנט של ׳צדקה׳״"
+      "location": "פסקה 3",
+      "severity": "minor",
+      "source_quote": "They were what you could call a house fellowship that has grown into a church.",
+      "suggested_fix": "הם היו, אפשר לומר, קהילה ביתית שגדלה והפכה לכנסייה.",
+      "translation_quote": "הם היו מעין חבורת בית, שגדלה והפכה לכנסייה."
+    },
+    {
+      "location": "פסקה 4",
+      "severity": "minor",
+      "source_quote": "I had no vocation",
+      "suggested_fix": "לא היה לי עיסוק",
+      "translation_quote": "לא הייתה לי עבודה"
+    },
+    {
+      "location": "פסקה 5",
+      "severity": "minor",
+      "source_quote": "My quiet times were almost nonexistent.",
+      "suggested_fix": "כמעט שלא היו לי זמני התייחדות שקטים עם אלוהים.",
+      "translation_quote": "כמעט שלא היו לי זמנים שקטים."
+    },
+    {
+      "location": "פסקה 6",
+      "severity": "minor",
+      "source_quote": "Glory, victory over self was slowly coming in view.",
+      "suggested_fix": "התהילה — הניצחון על העצמי — החלה אט־אט להיראות באופק.",
+      "translation_quote": "התהילה והניצחון על העצמי החלו אט־אט להיראות באופק."
+    },
+    {
+      "location": "פסקה 9",
+      "severity": "minor",
+      "source_quote": "I came back, and knew we were going to lose all again for the third time around.",
+      "suggested_fix": "כשחזרתי, ידעתי שאנחנו עומדים לאבד שוב את הכול, בפעם השלישית.",
+      "translation_quote": "כשחזרתי, ידעתי שנאבד שוב הכול, בפעם השלישית."
+    },
+    {
+      "location": "alt לתמונה 8",
+      "severity": "minor",
+      "source_quote": "Congregation at a church service",
+      "suggested_fix": "מתפללים מתכנסים בטקס בכנסייה",
+      "translation_quote": "קהילה במהלך תפילה בכנסייה"
+    },
+    {
+      "location": "כיתוב לתמונה 8",
+      "severity": "minor",
+      "source_quote": "Grootfontein Church Service",
+      "suggested_fix": "טקס בכנסייה בגרוטפונטיין",
+      "translation_quote": "תפילה בכנסייה בגרוטפונטיין"
+    },
+    {
+      "location": "פסקה 12",
+      "severity": "minor",
+      "source_quote": "During every eight weeks my father travels all over Namibia",
+      "suggested_fix": "אבי נוסע ברחבי נמיביה אחת לשמונה שבועות",
+      "translation_quote": "אבי נוסע ברחבי נמיביה מדי שמונה שבועות"
     }
   ],
+  "finished_at": "2026-12-09T22:27:25+00:00",
   "id": "02cb7c97d915c2b488b2b8e4720ae04d",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "heb",
@@ -175,7 +244,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +264,7 @@
     "total_reserved_usd": 0.089889,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
   "translation_model_actual": "gpt-6-luna"

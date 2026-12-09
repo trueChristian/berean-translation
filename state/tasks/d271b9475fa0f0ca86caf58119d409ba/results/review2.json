@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "856d36df-2db0-4228-b933-2a21e9c2d112",
+    "response_id": "chatcmpl-EtKF82RWkp2Sp5gV4k1BpbMPG5Ysv",
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12903
+    }
+  },
+  "received_at": "2026-12-09T22:28:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycke 7",
+        "severity": "minor",
+        "source_quote": "my own society’s life-blood flowed to the beats and demands of valueless pragmatism",
+        "suggested_fix": "Jag upptäckte att min egen samhälls livsblod flöt i takt med den värdelösa pragmatismens rytmer och krav.",
+        "translation_quote": "Jag upptäckte att min egen samhälls livsblod flöt i takt med det värdelösa pragmatismens rytmer och krav."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

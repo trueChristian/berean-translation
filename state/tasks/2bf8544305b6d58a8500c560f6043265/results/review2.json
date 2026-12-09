@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c20e5579-8a75-4efc-bdcd-7afa176a1cb6",
+    "response_id": "chatcmpl-EtKF9DcEEwH3vquBP1INlgQOGamz2",
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10024
+    }
+  },
+  "received_at": "2026-12-09T22:27:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Brother Flyod paragraph",
+        "severity": "major",
+        "source_quote": "We are trusting God to visit him some time in the near future.",
+        "suggested_fix": "가까운 장래에 우리가 그를 방문할 수 있도록 하나님께서 길을 열어 주시기를 믿고 있습니다.",
+        "translation_quote": "가까운 장래에 그를 찾아가도록 하나님께서 길을 열어 주시기를 믿고 있습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}
