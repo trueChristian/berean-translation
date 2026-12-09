@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “הוריו”\",\"severity\":\"major\",\"source_quote\":\"“looking out onto the unreached harvest fields of the world”\",\"suggested_fix\":\"Replace “שדות הקציר הבלתי־נושעים של העולם” with “שדות הקציר שטרם הגיעו אליהם ברחבי העולם” to convey that these fields had not yet been reached.\",\"translation_quote\":\"“והביטו בשדות הקציר הבלתי־נושעים של העולם”\"},{\"location\":\"“אופיו,” second list item\",\"severity\":\"major\",\"source_quote\":\"“At age seven, he joined the junior Mission Band.”\",\"suggested_fix\":\"Replace “ללהקת המיסיון הצעירה” with “לאגודת המיסיון לנוער” (or another phrasing that identifies a youth mission organization, not a musical band).\",\"translation_quote\":\"“בגיל שבע הצטרף ללהקת המיסיון הצעירה.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 994,
+    "content_evidence_truncated": false,
+    "content_sha256": "1e2e6fa4c63f7577a600edab3eeee17fdaa51ed674f5209d931ed40b20482361",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1081,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8536,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7433,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9617
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

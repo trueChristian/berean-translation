@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70878402-8205-482f-a548-ef143de2741e",
+    "response_id": "chatcmpl-EtEdEtT0IdoNFwBl2r5jm2X9TNoqF",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11666
+    }
+  },
+  "received_at": "2026-12-09T18:43:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “I think some of these thoughts…”",
+        "severity": "major",
+        "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+        "suggested_fix": "“Bwana, ikiwa uwepo wako hauendi pamoja nasi, usinipeleke kutoka hapa.”",
+        "translation_quote": "“Bwana, ikiwa uwepo wako hauendi pamoja nasi, usitupandishe kutoka hapa.”"
+      },
+      {
+        "location": "Section 1, paragraph after heading “1.”",
+        "severity": "major",
+        "source_quote": "“other challenging material that will grow us from ‘a young man’ to a Moses.”",
+        "suggested_fix": "“maandishi mengine yenye changamoto yatakayotukuza kutoka kuwa ‘kijana’ na kuwa Musa” → “maandishi mengine yenye changamoto yatakayotukuza” is not faithful; use “maandishi mengine yenye changamoto yatakayotusaidia kukua kutoka kuwa ‘kijana’ na kuwa Musa.”",
+        "translation_quote": "“maandishi mengine yenye changamoto yatakayotukuza kutoka kuwa ‘kijana’ na kuwa Musa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a2b4af86-361e-4898-b92a-a65042886c4b",
+    "response_id": "chatcmpl-EtEeQ4UgrwgOuIO9TU39RoAJMZExd",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12042,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10939,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12808
+    }
+  },
+  "received_at": "2026-12-09T18:43:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sezione 1, primo paragrafo",
+        "severity": "major",
+        "source_quote": "“purify our souls and make them the inhabitants of heavenly and immortal bodies”",
+        "suggested_fix": "“purificare le nostre anime e far sì che abitino corpi celesti e immortali.”",
+        "translation_quote": "“purificare le nostre anime e farne le dimore di corpi celesti e immortali”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

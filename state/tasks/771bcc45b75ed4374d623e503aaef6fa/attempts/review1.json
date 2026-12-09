@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HOW CAN WE BE SAVED? — Acts 16:31 quotation\",\"severity\":\"major\",\"source_quote\":\"“believe on the Lord Jesus Christ, and you will be saved.”\",\"suggested_fix\":\"“mwaminini Bwana Yesu Kristo, nawe utaokoka.”\",\"translation_quote\":\"“mwaminini Bwana Yesu, nawe utaokoka.”\"},{\"location\":\"HOW CAN I KNOW IF I AM SAVED? — paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“he is selfish by nature.”\",\"suggested_fix\":\"“kwa sababu kwa asili yeye ni mbinafsi.”\",\"translation_quote\":\"“kwa sababu kwa asili yeye ni mchoyo.”\"},{\"location\":\"CONCLUSION — paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“May we weep when our Savior’s suffering is mentioned”\",\"suggested_fix\":\"“Tulie tunapotajiwa mateso ya Mwokozi wetu”\",\"translation_quote\":\"“Tuliwe machozi mateso ya Mwokozi wetu yanapotajwa”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 897,
+    "content_evidence_truncated": false,
+    "content_sha256": "2647d3cbf145ed2e0e753a3647887f820523a5b27cee5e051ca37df73f1d9f91",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 617,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5491,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7462
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Стихотворение, первый абзац",
+      "severity": "major",
+      "source_quote": "Hungry, but not for food,",
+      "suggested_fix": "Голодная, но не от нехватки еды,",
+      "translation_quote": "Она голодна, но не до еды,"
+    },
+    {
+      "location": "Стихотворение, первый абзац",
+      "severity": "minor",
+      "source_quote": "That always slants the wrong way, / Going crookedly,",
+      "suggested_fix": "Которая всё время тянет не туда, / Которая движется криво,",
+      "translation_quote": "Что всё время тянет не туда, / Она едет криво,"
+    },
+    {
+      "location": "Стихотворение, заключительная строфа",
+      "severity": "minor",
+      "source_quote": "With His two-edged sword / Cuts open my heart",
+      "suggested_fix": "Своим обоюдоострым мечом / Вскрывает моё сердце",
+      "translation_quote": "Своим обоюдоострым мечом / Не пронзит моё сердце,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

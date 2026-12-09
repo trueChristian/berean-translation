@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "397dd0d8-35bd-4e56-a630-53a170245f81",
+    "response_id": "chatcmpl-EtEfAWZePzbJKp3aTwl14jAbSdwoi",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2378
+    }
+  },
+  "received_at": "2026-12-09T18:43:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first stanza, line 4",
+        "severity": "minor",
+        "source_quote": "To live out His purpose, to fulfill His plan.",
+        "suggested_fix": "তাঁর উদ্দেশ্য বাস্তবায়ন করে, পূর্ণ করব তাঁর পরিকল্পনা।",
+        "translation_quote": "তাঁর উদ্দেশ্য বাঁচিয়ে, পূর্ণ করব তাঁর পরিকল্পনা।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

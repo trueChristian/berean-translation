@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "797da611-999f-4a90-8c59-9416a94a1137",
+    "response_id": "chatcmpl-EtEdPTxguG9GOeDHUkCBIPClAhoU3",
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9585,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8482,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10447
+    }
+  },
+  "received_at": "2026-12-09T18:42:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Основной текст, ответ на вопрос о стандарте одежды",
+        "severity": "minor",
+        "source_quote": "“in all your equipage, and dress, and furniture”",
+        "suggested_fix": "«во всём — в вашем убранстве, одежде и обстановке»",
+        "translation_quote": "«во всём — в экипаже, одежде и обстановке»"
+      },
+      {
+        "location": "Основной текст, ответ на возражение о препятствиях для обращения",
+        "severity": "minor",
+        "source_quote": "“Many respectable people will become disgusted with religion”",
+        "suggested_fix": "«Многие уважаемые люди будут испытывать отвращение к религии»",
+        "translation_quote": "«Многие уважаемые люди разочаруются в религии»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

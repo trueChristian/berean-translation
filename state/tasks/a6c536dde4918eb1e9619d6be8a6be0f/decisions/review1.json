@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning «Μια μέρα καθόμουν…»",
+      "severity": "minor",
+      "source_quote": "“I was interested.”",
+      "suggested_fix": "«Ενδιαφέρθηκα.»",
+      "translation_quote": "«Συγκινήθηκα.»"
+    },
+    {
+      "location": "Article paragraph beginning «Μια μέρα καθόμουν…»",
+      "severity": "minor",
+      "source_quote": "“from bereavement”",
+      "suggested_fix": "«εξαιτίας του πένθους για την απώλεια αγαπημένου προσώπου»",
+      "translation_quote": "«εξαιτίας μιας απώλειας»"
+    },
+    {
+      "location": "Article paragraph beginning «Αγαπητοί αδελφοί, σας καλώ…»",
+      "severity": "minor",
+      "source_quote": "“the only steadfast thing you can point to is Jehovah”",
+      "suggested_fix": "«το μόνο σταθερό στήριγμα στο οποίο μπορείτε να προσβλέπετε είναι ο Ιεχωβά»",
+      "translation_quote": "«το μόνο σταθερό πράγμα στο οποίο μπορείτε να δείξετε είναι ο Ιεχωβά»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d61ba105-7aba-42ff-ba91-0f68073289e2",
+    "response_id": "chatcmpl-EtEd2NtfaLCvk8RDoUR60a9IoV02n",
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3251
+    }
+  },
+  "received_at": "2026-12-09T18:43:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final stanza",
+        "severity": "major",
+        "source_quote": "“There but for the grace of God / Am I.”",
+        "suggested_fix": "Replace the final line with “Ningekuwa katika hali hiyo” to express that, but for God’s grace, the speaker could be in her situation.",
+        "translation_quote": "“Kama si neema ya Mungu / Ningekuwa mimi.”"
+      },
+      {
+        "location": "Poem, first stanza",
+        "severity": "minor",
+        "source_quote": "“Pale and pinched,”",
+        "suggested_fix": "Use “Mweupe na mwenye uso uliokonda” to convey a pale, drawn face rather than a wrinkled one.",
+        "translation_quote": "“Mweupe na wenye mikunjo,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

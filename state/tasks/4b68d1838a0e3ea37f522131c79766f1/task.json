@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2267
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 843,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 689,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2517,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1414,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3360
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Poem, second stanza",
+      "severity": "minor",
+      "source_quote": "“To become / Unlost.”",
+      "suggested_fix": "“Agar ia bisa / Tidak lagi tersesat.”",
+      "translation_quote": "“Agar ia bisa / Menemukan jalan pulang.”"
+    },
+    {
+      "location": "Poem, second stanza",
+      "severity": "minor",
+      "source_quote": "“I know her because I always watch for her.”",
+      "suggested_fix": "“Aku mengenalnya karena aku selalu mengamatinya.”",
+      "translation_quote": "“Aku mengenalnya karena aku selalu mencarinya.”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:42:58+00:00",
   "id": "4b68d1838a0e3ea37f522131c79766f1",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3d7397f9a887db725d3e3668b0e00d4547af71e390fde47dcac5de9e1c78ada4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086225,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f554d6f-1fb8-44d4-bc58-d6ffb787f499",
+    "response_id": "chatcmpl-EtEfm7NmOQ7YvlSUilrvDtxSzjucU",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3881,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2778,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4527
+    }
+  },
+  "received_at": "2026-12-09T18:42:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "“Give a testimony”",
+        "suggested_fix": "Ändra till ”Berätta ditt vittnesbörd” för att tydligare återge det kristna vittnesbördet om tron.",
+        "translation_quote": "“Berätta om ditt eget liv”"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“Men spend hours seeking after a fish or a deer”",
+        "suggested_fix": "Ändra till exempelvis ”Män tillbringar timmar med att fiska eller jaga hjort”.",
+        "translation_quote": "“Män tillbringar timmar med att jaga fisk eller hjort”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

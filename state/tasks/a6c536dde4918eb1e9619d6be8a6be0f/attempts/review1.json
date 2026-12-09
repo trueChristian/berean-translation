@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning «Μια μέρα καθόμουν…»\",\"severity\":\"minor\",\"source_quote\":\"“I was interested.”\",\"suggested_fix\":\"«Ενδιαφέρθηκα.»\",\"translation_quote\":\"«Συγκινήθηκα.»\"},{\"location\":\"Article paragraph beginning «Μια μέρα καθόμουν…»\",\"severity\":\"minor\",\"source_quote\":\"“from bereavement”\",\"suggested_fix\":\"«εξαιτίας του πένθους για την απώλεια αγαπημένου προσώπου»\",\"translation_quote\":\"«εξαιτίας μιας απώλειας»\"},{\"location\":\"Article paragraph beginning «Αγαπητοί αδελφοί, σας καλώ…»\",\"severity\":\"minor\",\"source_quote\":\"“the only steadfast thing you can point to is Jehovah”\",\"suggested_fix\":\"«το μόνο σταθερό στήριγμα στο οποίο μπορείτε να προσβλέπετε είναι ο Ιεχωβά»\",\"translation_quote\":\"«το μόνο σταθερό πράγμα στο οποίο μπορείτε να δείξετε είναι ο Ιεχωβά»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1146,
+    "content_evidence_truncated": false,
+    "content_sha256": "24eb7c4758cdc809fed8b05605dd17335bf8186a0f7ac1c3771b533fc58ea993",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7257
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

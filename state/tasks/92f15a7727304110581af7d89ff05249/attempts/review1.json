@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“compassing their altar in the grove, compassing it round and round”\",\"suggested_fix\":\"“wat hul altaar in die bos omring, dit aan alle kante omring”\",\"translation_quote\":\"“wat hul altaar in die bos omring, dit al om en al omring”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 375,
+    "content_evidence_truncated": false,
+    "content_sha256": "5eb2a14c1d248e3465246af2d3d89f903f406fee0a3306cb5a22a557e8bc371a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6194
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

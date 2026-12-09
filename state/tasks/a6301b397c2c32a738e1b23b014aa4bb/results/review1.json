@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd716a52-6df2-4093-b743-b6dd84590a71",
+    "response_id": "chatcmpl-EtEd4eL8qxc2hwO5CP0yr5Qg0PoeH",
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7075
+    }
+  },
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Imagen 3, texto alternativo",
+        "severity": "minor",
+        "source_quote": "Six people standing together in a room lined with cassette boxes",
+        "suggested_fix": "Seis personas de pie en una habitación cuyas paredes están cubiertas de cajas de casetes",
+        "translation_quote": "Seis personas juntas en una habitación con estantes de cajas de casetes"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

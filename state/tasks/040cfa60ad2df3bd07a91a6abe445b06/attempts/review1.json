@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second figure caption\",\"severity\":\"major\",\"source_quote\":\"Charity<br>Gospel<br>Tape Ministry\",\"suggested_fix\":\"Charity<br>Evangeliums-<br>Kassetten-Dienst\",\"translation_quote\":\"Wohltätigkeits-<br>Evangeliums-<br>Kassetten-Dienst\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 316,
+    "content_evidence_truncated": false,
+    "content_sha256": "ab5410153444dad61850fc2b60345e3b00ef6e1a1b6cbe4c8980bd4bbdf7f0b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 454,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 351,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2756,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1653,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3210
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

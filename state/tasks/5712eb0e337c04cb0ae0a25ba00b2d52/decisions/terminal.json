@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, alinea 5",
+      "severity": "minor",
+      "source_quote": "Tricky Tricki complex.",
+      "suggested_fix": "Vertaal ook ‘Tricky’, bijvoorbeeld: ‘Een lastig Tricki-complex.’",
+      "translation_quote": "Tricki-complex."
+    },
+    {
+      "location": "HTML, alinea 6",
+      "severity": "minor",
+      "source_quote": "“Mission” trips are not enhanced by being rich men’s playgrounds (rich men are already preoccupied with needle eyes).",
+      "suggested_fix": "Maak de beeldspraak natuurlijker en behoud de verwijzing naar het oog van de naald, bijvoorbeeld: ‘Zendingsreizen worden er niet beter op als ze speelplaatsen voor rijke mensen zijn (rijke mensen hebben al moeite om door het oog van de naald te gaan).’",
+      "translation_quote": "Zendingsreizen worden er niet beter op als ze speelplaatsen voor rijke mensen zijn (rijke mensen zijn al bezig met naaldenogen)."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

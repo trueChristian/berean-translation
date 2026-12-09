@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b1a5ad4b-ef69-4fd1-b3fd-c2e268b99154",
+    "response_id": "chatcmpl-EtEeEgOSX2mw92LfdfilrKkLrduMc",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12090,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10987,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12925
+    }
+  },
+  "received_at": "2026-12-09T18:43:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Die begeerte van die oë…”",
+        "severity": "minor",
+        "source_quote": "“motor homes”",
+        "suggested_fix": "Vervang “motorhuise” met “motorwoonwaens”.",
+        "translation_quote": "“motorhuise”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2, quoted definition\",\"severity\":\"minor\",\"source_quote\":\"“It is more than a great ingathering of souls.”\",\"suggested_fix\":\"“Het is meer dan een grote oogst van zielen.”\",\"translation_quote\":\"“Het is meer dan een grote inzameling van zielen.”\"},{\"location\":\"HTML paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"“he is stirred from desire to desperation.”\",\"suggested_fix\":\"“wordt zijn verlangen aangewakkerd tot een dringend verlangen.”\",\"translation_quote\":\"“wordt dat verlangen aangewakkerd tot wanhoop.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 624,
+    "content_evidence_truncated": false,
+    "content_sha256": "cfda4e1ee2249e0b476d6674b77fcfde3d88efc0da70ab3356c9d478ee0aea0e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 557,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4737
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

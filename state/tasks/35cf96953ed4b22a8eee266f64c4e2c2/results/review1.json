@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ada808a-88b4-4071-937b-487ff89c03be",
+    "response_id": "chatcmpl-EtEeCbbSKA7JsYTP8mussCyQpiU1y",
+    "usage": {
+      "completion_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 395,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5313
+    }
+  },
+  "received_at": "2026-12-09T18:42:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe commençant par « Certaines des décisions… »",
+        "severity": "major",
+        "source_quote": "“he is sometimes gone overnight because he is not able to make it back before dark on his bicycle.”",
+        "suggested_fix": "« Il lui arrive d’être absent toute la nuit, car il ne peut pas rentrer à vélo avant la tombée de la nuit. »",
+        "translation_quote": "« il lui arrive de passer la nuit dehors, car il ne peut pas rentrer à vélo avant la tombée de la nuit. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

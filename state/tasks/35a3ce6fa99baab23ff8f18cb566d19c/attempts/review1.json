@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"We acknowledge that they are the ministries; without them, there would be no ministry.\",\"suggested_fix\":\"हम मानते हैं कि सेवकाई का अस्तित्व इन्हीं लोगों से है; इनके बिना कोई सेवकाई नहीं होती।\",\"translation_quote\":\"हम मानते हैं कि सेवकाई वही लोग हैं; उनके बिना कोई सेवकाई नहीं होती।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 661,
+    "content_evidence_truncated": false,
+    "content_sha256": "e99e33246e8235aebb642ad4cd82c7d3640d4187ba1758be134cbe3ff13e29da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3571
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

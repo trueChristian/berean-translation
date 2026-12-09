@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f6558e9-4dbe-4e29-b4f6-7cb1a66e5d44",
+    "response_id": "chatcmpl-EtEd143TDiVMU5oI1ZJ9W9K0mN0VT",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6065
+    }
+  },
+  "received_at": "2026-12-09T18:42:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ, “अँधेरे से बाहर निकलना”",
+        "severity": "major",
+        "source_quote": "“as they learn to walk in the Spirit”",
+        "suggested_fix": "“पवित्र आत्मा के अनुसार चलना सीखते समय”",
+        "translation_quote": "“आत्मा में चलना सीखते समय”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

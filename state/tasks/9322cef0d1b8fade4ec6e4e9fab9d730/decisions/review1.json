@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Légende de l’image, après la citation de Jeronime Käls",
+      "severity": "minor",
+      "source_quote": "“later generations who would live godly in Christ Jesus would need to be added”",
+      "suggested_fix": "Le manuscrit original des Chroniques huttérites a laissé des espaces et des pages blanches dans le Tableau des martyrs, probablement parce que ses auteurs s’attendaient à devoir y ajouter les martyrs des générations ultérieures qui vivraient pieusement en Jésus-Christ.",
+      "translation_quote": "« les noms de générations ultérieures qui vivraient pieusement en Jésus-Christ »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

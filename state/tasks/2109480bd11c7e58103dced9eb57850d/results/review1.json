@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60df03e9-9c0e-4326-94d3-cdc1550d590b",
+    "response_id": "chatcmpl-EtEdTPX2D0dIWZCdYZMAhTbyZdRa4",
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2231
+    }
+  },
+  "received_at": "2026-12-09T18:42:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second poem, opening line",
+        "severity": "minor",
+        "source_quote": "O Master, grant that I may not so much seek",
+        "suggested_fix": "Å Mester, la meg ikke så mye søke",
+        "translation_quote": "Å Mester, gi at jeg ikke så mye søker"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

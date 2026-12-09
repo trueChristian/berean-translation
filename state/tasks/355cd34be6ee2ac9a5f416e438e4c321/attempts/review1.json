@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الرابعة\",\"severity\":\"major\",\"source_quote\":\"“...instead of racing over the continent to throw your offerings at the next tournament.”\",\"suggested_fix\":\"استبدل «لتلقي تبرعاتك في البطولة التالية» بعبارة مثل «لتنفق أموالك في البطولة التالية»؛ فالمقصود هنا إنفاق المال في البطولة، لا تلقي التبرعات.\",\"translation_quote\":\"«بدلًا من اجتياز القارة مسرعًا لتلقي تبرعاتك في البطولة التالية.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 662,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b9f2ee296f2491506c8ef53f85b07aebce0e37572bd6a128233d125b1e5dac3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4355
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

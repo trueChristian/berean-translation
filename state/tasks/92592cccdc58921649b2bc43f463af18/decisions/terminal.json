@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "fellowship based around a person/personality",
+      "suggested_fix": "<em>한 인물/개성</em>을 중심으로 한 교제",
+      "translation_quote": "<em>한 인물/인품</em>을 중심으로 한 교제"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

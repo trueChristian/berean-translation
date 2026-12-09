@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,67 @@
         },
         "total_tokens": 7557
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 553,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7910,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6807,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8463
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article body, opening paragraph",
+      "severity": "minor",
+      "source_quote": "“packing up our household items and renting our house to a local brother”",
+      "suggested_fix": "Replace «pakket vi sammen eiendelene våre og leide ut huset vårt» with «pakket vi ned innboet vårt og leide ut huset vårt» to retain the sense of household belongings.",
+      "translation_quote": "«pakket vi sammen eiendelene våre og leide ut huset vårt»"
+    },
+    {
+      "location": "Article body, paragraph beginning «Men av alle sidene»",
+      "severity": "minor",
+      "source_quote": "“It is quite a sobering sight to see.”",
+      "suggested_fix": "Replace «Det er et ganske nøkternt syn» with «Det er et ganske rystende syn» or «Det er et alvorstungt syn»; «nøkternt» does not convey the solemn, sobering impression.",
+      "translation_quote": "«Det er et ganske nøkternt syn.»"
+    },
+    {
+      "location": "Article body, paragraph beginning «De visste ikke da»",
+      "severity": "minor",
+      "source_quote": "“the terrible 30 Years’ War”",
+      "suggested_fix": "Use the conventional Norwegian name «trettiårskrigen» (lowercase, as a common historical name).",
+      "translation_quote": "«den forferdelige trettiårskrigen»"
+    },
+    {
+      "location": "Article body, quotation beginning «Mange i vår tid»",
+      "severity": "minor",
+      "source_quote": "“He rages and roars. He rants and he raves”",
+      "suggested_fix": "Replace «Den skriker og raser» with «Den skjenner og raser» or «Den fnyser og raser» to retain the distinct sense of ranting/raving after «raser og brøler».",
+      "translation_quote": "«Den raser og brøler. Den skriker og raser»"
+    },
+    {
+      "location": "Article body, caption beneath images 4–5",
+      "severity": "minor",
+      "source_quote": "“probably because they expected that later generations who would live godly in Christ Jesus would need to be added”",
+      "suggested_fix": "Clarify that it is the names of later generations’ martyrs that would be entered, e.g. «sannsynligvis fordi de ventet at martyrer fra senere generasjoner, som ville leve gudfryktig i Kristus Jesus, måtte føres inn».",
+      "translation_quote": "«sannsynligvis fordi de forventet at senere generasjoner som ville leve gudfryktig i Kristus Jesus, skulle føres inn»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:42:54+00:00",
   "id": "44752ff33aeaac819c5fe2122c55c687",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "nob",
@@ -120,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/aa9616bb0f7c6a80438e665c7a0af0744b4cb5070d2561a567be01dd25c1f2d2.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +196,7 @@
     "total_reserved_usd": 0.08957,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9184927b7a4c294565a402290556b06c1e5e5ab034e88bf9c2f1bfa1747e4f57",
   "translation_model_actual": "gpt-6-luna"

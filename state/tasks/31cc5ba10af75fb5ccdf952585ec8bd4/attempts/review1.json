@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1, line 2\",\"severity\":\"minor\",\"source_quote\":\"Teeming masses abroad, the man at your door,\",\"suggested_fix\":\"πλήθη που σφύζουν στο εξωτερικό, ο άνθρωπος στην πόρτα σου,\",\"translation_quote\":\"πλήθη που σφύζουν παντού, ο άνθρωπος στην πόρτα σου,\"},{\"location\":\"Poem, stanza 5, line 2\",\"severity\":\"minor\",\"source_quote\":\"The homeless, the prostitute, the sick and distressed;\",\"suggested_fix\":\"ο άστεγος, η πόρνη, ο άρρωστος και ο ταλαιπωρημένος·\",\"translation_quote\":\"ο άστεγος, η πόρνη, ο άρρωστος και ο κατατρεγμένος·\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 783,
+    "content_evidence_truncated": false,
+    "content_sha256": "b335392a8ad126bb084197803b6fb2a4f3ee422220dc3a62d62c530e06aba623",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4137
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

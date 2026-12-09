@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4d8e151-2261-4363-86ba-571570eda444",
+    "response_id": "chatcmpl-EtEcyExkHzC0X2IjFaW1pcdmhbnoo",
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 397,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5498
+    }
+  },
+  "received_at": "2026-12-09T18:42:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "Oorweeg “’n vrye vloei van opbouing, inspirasie en gedeelde laste tussen ons en julle” om die wedersydse deel van geestelike laste natuurliker uit te druk.",
+        "translation_quote": "“’n vrye vloei van opbouing, inspirasie en laste tussen ons en julle, en julle en ons”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

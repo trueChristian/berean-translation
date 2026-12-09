@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8962
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 646,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9278,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8175,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9924
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Sono anche entusiasta per diverse ragioni»",
+      "severity": "major",
+      "source_quote": "Though for centuries the Konkombas have undoubtedly not been God’s people",
+      "suggested_fix": "Sebbene per secoli i Konkomba non siano stati il popolo di Dio, Dio, nel suo piano redentivo, sta operando proprio ora…",
+      "translation_quote": "Per secoli i Konkomba non sono stati senza dubbio il popolo di Dio"
+    }
+  ],
   "id": "7c08654a19db157f3e06868300ec0612",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ita",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a8073e1640878814c9d8c1474e4db72760810fde82b4ba75e027dca21e13ad67.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090639,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6-luna"

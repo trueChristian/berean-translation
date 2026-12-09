@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "54f0f3de-2687-46e9-92a1-670acbc7fb6c",
+    "response_id": "chatcmpl-EtEfpWyTDCfqkB410hOmIFjVKJK8Q",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2860,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1757,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3773
+    }
+  },
+  "received_at": "2026-12-09T18:42:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML article, second paragraph",
+        "severity": "major",
+        "source_quote": "Brother David Mong informed me",
+        "suggested_fix": "بھائی ڈیوڈ مونگ نے مجھے بتایا",
+        "translation_quote": "بھائی ڈینیڈ مونگ نے مجھے بتایا"
+      },
+      {
+        "location": "HTML article, third paragraph",
+        "severity": "major",
+        "source_quote": "We acknowledge that they are the ministries; without them, there would be no ministry.",
+        "suggested_fix": "ہم تسلیم کرتے ہیں کہ یہی لوگ خدمت کی اصل بنیاد ہیں؛ اُن کے بغیر کوئی خدمت نہ ہوتی۔",
+        "translation_quote": "ہم تسلیم کرتے ہیں کہ یہی خدمتیں ہیں؛ اُن کے بغیر کوئی خدمت نہ ہوتی۔"
+      },
+      {
+        "location": "HTML article, second paragraph",
+        "severity": "minor",
+        "source_quote": "Have you ever experienced a multitude of fervent men worshipping God together?",
+        "suggested_fix": "کیا آپ نے کبھی پُرجوش مردوں کے ایک بڑے مجمع کو مل کر خدا کی عبادت کرتے ہوئے محسوس کیا ہے؟",
+        "translation_quote": "کیا آپ نے کبھی پُرجوش مردوں کے ایک بڑے مجمع کو مل کر خدا کی عبادت کرتے دیکھا ہے؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Queridas amigas”",
+      "severity": "major",
+      "source_quote": "“... show me how to be the godly wife He designed me to be and (often imperfectly but with a steadfast heart) I have yielded my heart to His service.”",
+      "suggested_fix": "Replace “e a quem (muitas vezes de modo imperfeito, mas com o coração firme) entreguei meu coração para servir” with “e (muitas vezes de modo imperfeito, mas com o coração firme) entreguei meu coração ao serviço de Deus”.",
+      "translation_quote": "“... para me mostrar como ser a esposa piedosa que ele me criou para ser e a quem (muitas vezes de modo imperfeito, mas com o coração firme) entreguei meu coração para servir.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

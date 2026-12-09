@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 4–6, including “breaking among us,” “brokenness,” and “in brokenness”",
+      "severity": "major",
+      "source_quote": "“we were sensing the need for a real breaking among us”; “the lack of brokenness that leads to prayer”; “Brother Gerhard preached on prayer and brokenness”; “on their faces in brokenness”",
+      "suggested_fix": "In these contexts, replace “kuvunjika moyo” with wording that conveys spiritual contrition rather than discouragement, such as “mioyo iliyovunjika” or “hali ya toba na unyenyekevu wa ndani,” as appropriate to the sentence.",
+      "translation_quote": "“tulihisi kwamba tulihitaji kuvunjika moyo kwa kweli miongoni mwetu”; “ukosefu wa kuvunjika moyo kunakoongoza kwenye maombi”; “kuhusu maombi na kuvunjika moyo”; “katika hali ya kuvunjika moyo”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“Mose dismissed the meeting for any who wanted to leave. Those who left slipped out in total silence.”",
+      "suggested_fix": "Replace “Mose alifunga mkutano kwa wale waliotaka kuondoka” with “Mose aliwaachia huru wale waliotaka kuondoka,” making clear that those people were released to leave while the assembly continued.",
+      "translation_quote": "“Mose alifunga mkutano kwa wale waliotaka kuondoka.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ba73135-c69e-4e2e-869e-0279eab29f6a",
+    "response_id": "chatcmpl-EtEd4KiaeY05PUzpdhVcCJotznoRF",
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 386,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5592,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4489,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6163
+    }
+  },
+  "received_at": "2026-12-09T18:43:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section 1, paragraph 3",
+        "severity": "major",
+        "source_quote": "We are a homeschooling family of four members",
+        "suggested_fix": "نحن عائلة مكوّنة من أربعة أفراد نتلقى أبناءنا تعليمهم في المنزل،",
+        "translation_quote": "نحن عائلة تتلقى أبناءها الأربعة تعليمهم في المنزل،"
+      },
+      {
+        "location": "HTML, section 1, paragraph 5",
+        "severity": "major",
+        "source_quote": "my child training was awful and my dear husband’s too",
+        "suggested_fix": "لكن تربيتي لأطفالي كانت سيئة للغاية، وكذلك تربية زوجي لأطفاله.",
+        "translation_quote": "لكن تربيتي لأطفالي كانت سيئة للغاية، وكذلك تربية زوجي العزيز لي."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Τα κομμάτια του χρόνου σου έχουν αξία»\",\"severity\":\"minor\",\"source_quote\":\"He gathers them up as they fall one by one and sees them as the whole basketful they will be.\",\"suggested_fix\":\"Τα μαζεύει καθώς πέφτουν ένα ένα και τα βλέπει σαν να αποτελούν ένα ολόκληρο καλάθι.\",\"translation_quote\":\"Τα μαζεύει καθώς πέφτουν ένα ένα και τα βλέπει σαν ολόκληρο καλάθι που θα γίνουν.\"},{\"location\":\"First bullet list, second item\",\"severity\":\"minor\",\"source_quote\":\"To take time with your children in work and in play.\",\"suggested_fix\":\"Να περνάς χρόνο μαζί με τα παιδιά σου, δουλεύοντας και παίζοντας.\",\"translation_quote\":\"Να αφιερώνεις χρόνο στα παιδιά σου, στη δουλειά και στο παιχνίδι.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1057,
+    "content_evidence_truncated": false,
+    "content_sha256": "cdb9391ca4465d9213a3c3b12179865d3a642a7b00766309aacb09fd3bdbe8a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5269,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4166,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6119
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

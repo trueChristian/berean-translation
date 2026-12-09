@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c013ab4c-d758-4678-926a-b9ebc437d51c",
+    "response_id": "chatcmpl-EtEh20MkZHajGWD0crABBNb5Ij861",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3687
+    }
+  },
+  "received_at": "2026-12-09T18:43:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "כיתוב התמונה השנייה, תיאור התמונה השלישית, והפסקה על המתנדבים",
+        "severity": "major",
+        "source_quote": "“Charity Gospel Tape Ministry”; “Charity Christian Missions”; “the Charity and Ephrata fellowships”",
+        "suggested_fix": "שמרו על Charity כשם פרטי ותעתקו אותו בעקביות: בכיתוב „שירות קלטות הבשורה של צ'ריטי”; בתיאור התמונה „לוגו הגלובוס של מיסיוני צ'ריטי הנוצריים, ועליו המילים העולם מחכה”; ובפסקה „קהילות צ'ריטי ואפרתה”.",
+        "translation_quote": "„שירות קלטות הבשורה של צדקה”; „מיסיון הנוצרים צדקה”; „קהילות צדקה ואפרתה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

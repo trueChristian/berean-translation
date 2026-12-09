@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 1, paragraph 3",
+      "severity": "major",
+      "source_quote": "We are a homeschooling family of four members",
+      "suggested_fix": "نحن عائلة مكوّنة من أربعة أفراد نتلقى أبناءنا تعليمهم في المنزل،",
+      "translation_quote": "نحن عائلة تتلقى أبناءها الأربعة تعليمهم في المنزل،"
+    },
+    {
+      "location": "HTML, section 1, paragraph 5",
+      "severity": "major",
+      "source_quote": "my child training was awful and my dear husband’s too",
+      "suggested_fix": "لكن تربيتي لأطفالي كانت سيئة للغاية، وكذلك تربية زوجي لأطفاله.",
+      "translation_quote": "لكن تربيتي لأطفالي كانت سيئة للغاية، وكذلك تربية زوجي العزيز لي."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

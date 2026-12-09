@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"إننا نرغب في تعزيز تدفّق حر للبنيان والإلهام والعبء الروحي من جانبنا إليكم، ومن جانبكم إلينا.\",\"translation_quote\":\"“تدفق حر للتشجيع والبِنيان والإلهام والعبء من جانبنا إليكم، ومن جانبكم إلينا”\"},{\"location\":\"Letter about C.S. Lewis\",\"severity\":\"minor\",\"source_quote\":\"“after a woman in our church asked my husband and I about his books”\",\"suggested_fix\":\"بعد أن سألتني امرأة في كنيستنا أنا وزوجي عن كتبه.\",\"translation_quote\":\"“بعد أن سألت امرأة في كنيستنا زوجي وأنا عن كتبه”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 944,
+    "content_evidence_truncated": false,
+    "content_sha256": "ad5a52eaa8cc3d9f9356be79365f22f9433f8b7ebc4a0808e95ee1a8a9dfe168",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5577
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

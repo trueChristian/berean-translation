@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a87d544d-fd34-4951-9e7d-9c9783aadb2b",
+    "response_id": "chatcmpl-EtEdDOuc0z5e21tN0KNQuKGRUcp77",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 804,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27248
+    }
+  },
+  "received_at": "2026-12-09T18:43:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “We can expect deception…”",
+        "severity": "minor",
+        "source_quote": "“reprobate minds”",
+        "suggested_fix": "Replace “nia zilizokataliwa” with “akili zilizokataliwa” to preserve the source’s reference to minds.",
+        "translation_quote": "“nia zilizokataliwa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section after Hamlin, NY, first paragraph",
+      "severity": "major",
+      "source_quote": "“It is godly and hard-hitting in self-denial and unworldliness.”",
+      "suggested_fix": "“Het is godvruchtig en stelt hoge eisen op het gebied van zelfverloochening en wereldmijding.”",
+      "translation_quote": "“Ze zijn godvruchtig en trekken krachtig ten strijde tegen zelfverloochening en wereldsgezindheid.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

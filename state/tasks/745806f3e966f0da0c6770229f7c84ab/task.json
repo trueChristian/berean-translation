@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1704
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 588,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1915,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 812,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2503
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First stanza, line 7",
+      "severity": "minor",
+      "source_quote": "Bringing down the richest treasure",
+      "suggested_fix": "Bring den rikeste skatten",
+      "translation_quote": "Bring den rikeste skatt"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:20+00:00",
   "id": "745806f3e966f0da0c6770229f7c84ab",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "nob",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3b9d83d5a720180517e49d6e15454cfa3883c05a4d8eacdc13bf5ddbe0bbe354.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.085934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6aa1b9b7d41950ccdbc0226e58bab7bc619f5520924ba46580d31332823262e3",
   "translation_model_actual": "gpt-6-luna"

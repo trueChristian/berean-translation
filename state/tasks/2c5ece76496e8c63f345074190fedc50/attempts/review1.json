@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf kutipan sahabat\",\"severity\":\"minor\",\"source_quote\":\"Your fragments are His just as much as the whole meal.\",\"suggested_fix\":\"Potongan-potongan waktu Anda sama milik-Nya seperti seluruh hidangan itu.\",\"translation_quote\":\"Potongan-potongan waktu Anda adalah milik-Nya, sama seperti seluruh waktu yang utuh.\"},{\"location\":\"Butir daftar yang dimulai “Share with your husband”\",\"severity\":\"minor\",\"source_quote\":\"God only asks us to point each person we meet to Him.\",\"suggested_fix\":\"Allah hanya meminta kita menunjukkan jalan kepada-Nya kepada setiap orang yang kita jumpai.\",\"translation_quote\":\"Allah hanya meminta kita menunjukkan jalan kepada-Nya kepada setiap orang yang kita jumpai.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 779,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b2a3b33accf6fe14a4eb0e15dc075c7d3c245eb19e5caa389d6b8bce3891270",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4583,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3480,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5266
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

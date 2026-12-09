@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Baris 3 puisi pertama\",\"severity\":\"minor\",\"source_quote\":\"“To seek His approval in all that I am”\",\"suggested_fix\":\"“Mencari perkenan-Nya dalam seluruh keberadaanku”\",\"translation_quote\":\"“Mencari perkenan-Nya dalam segala yang kulakukan”\"},{\"location\":\"Baris 2 puisi ketiga\",\"severity\":\"minor\",\"source_quote\":\"“will meet Him ‘up there’.”\",\"suggested_fix\":\"“akan bertemu dengan-Nya ‘di surga’.”\",\"translation_quote\":\"“akan bertemu dengan-Nya ‘di sana’.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 569,
+    "content_evidence_truncated": false,
+    "content_sha256": "99eab220d36a4bd5f9d9044401479616dc389555b632decda4f431d20238cc26",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2365
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

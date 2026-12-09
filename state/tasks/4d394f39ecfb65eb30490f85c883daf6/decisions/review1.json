@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Основной текст, ответ на вопрос о стандарте одежды",
+      "severity": "minor",
+      "source_quote": "“in all your equipage, and dress, and furniture”",
+      "suggested_fix": "«во всём — в вашем убранстве, одежде и обстановке»",
+      "translation_quote": "«во всём — в экипаже, одежде и обстановке»"
+    },
+    {
+      "location": "Основной текст, ответ на возражение о препятствиях для обращения",
+      "severity": "minor",
+      "source_quote": "“Many respectable people will become disgusted with religion”",
+      "suggested_fix": "«Многие уважаемые люди будут испытывать отвращение к религии»",
+      "translation_quote": "«Многие уважаемые люди разочаруются в религии»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

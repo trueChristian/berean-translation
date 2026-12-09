@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ca230700-1569-4087-b782-5c4c78d32441",
+    "response_id": "chatcmpl-EtEd1pync6ALDzT8SrYiQJqUAzPdz",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5343
+    }
+  },
+  "received_at": "2026-12-09T18:43:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3",
+        "severity": "minor",
+        "source_quote": "Men spend hours seeking after a fish or a deer, and they come home carrying their trophy.",
+        "suggested_fix": "Οι άντρες περνούν ώρες ψαρεύοντας ή κυνηγώντας ένα ελάφι και επιστρέφουν στο σπίτι κρατώντας το τρόπαιό τους.",
+        "translation_quote": "Οι άντρες περνούν ώρες κυνηγώντας ένα ψάρι ή ένα ελάφι και επιστρέφουν στο σπίτι κρατώντας το τρόπαιό τους."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

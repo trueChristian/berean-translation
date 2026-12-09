@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "68671035-f55a-4fcb-9eb2-035fea605f14",
+    "response_id": "chatcmpl-EtEczhqrGpoXlnJqd4aS6F4gkTatp",
+    "usage": {
+      "completion_tokens": 232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2739,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1636,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2971
+    }
+  },
+  "received_at": "2026-12-09T18:42:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraaf 6",
+        "severity": "major",
+        "source_quote": "“This cross must be the uncompromised mark (or the stigma) of real Christians.”",
+        "suggested_fix": "Vervang ‘het onverkorte kenmerk’ door ‘het ononderhandelbare kenmerk’ of een andere formulering die aangeeft dat dit kenmerk niet mag worden afgezwakt of aangetast.",
+        "translation_quote": "“Dit kruis moet het onverkorte kenmerk (of het stigma) van ware christenen zijn.”"
+      },
+      {
+        "location": "HTML, paragraaf 7",
+        "severity": "major",
+        "source_quote": "“Their only intention is to ‘be saved,’ not to be smitten.”",
+        "suggested_fix": "Vervang ‘niet getroffen te worden’ door een formulering die de tegenstelling met ‘gered te worden’ weergeeft, bijvoorbeeld ‘niet te worden neergeslagen’.",
+        "translation_quote": "“Hun enige bedoeling is ‘gered te worden’, niet getroffen te worden.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

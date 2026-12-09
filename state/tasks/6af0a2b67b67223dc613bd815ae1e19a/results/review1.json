@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bfc4aef-450b-4323-bc0f-9b3d805e4cba",
+    "response_id": "chatcmpl-EtEfGdGVURfJ1Bm8OlBALOecVWxN7",
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7801
+    }
+  },
+  "received_at": "2026-12-09T18:43:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "Seed Sower Award",
+        "suggested_fix": "Auszeichnung für den Sämann",
+        "translation_quote": "Säer des Samens"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

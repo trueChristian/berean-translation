@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2, quoted definition",
+      "severity": "minor",
+      "source_quote": "“It is more than a great ingathering of souls.”",
+      "suggested_fix": "“Het is meer dan een grote oogst van zielen.”",
+      "translation_quote": "“Het is meer dan een grote inzameling van zielen.”"
+    },
+    {
+      "location": "HTML paragraph 8",
+      "severity": "minor",
+      "source_quote": "“he is stirred from desire to desperation.”",
+      "suggested_fix": "“wordt zijn verlangen aangewakkerd tot een dringend verlangen.”",
+      "translation_quote": "“wordt dat verlangen aangewakkerd tot wanhoop.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

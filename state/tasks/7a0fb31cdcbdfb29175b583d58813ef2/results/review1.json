@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4101c3ae-a7e9-44ed-8995-69811ec5f630",
+    "response_id": "chatcmpl-EtEdZDb2T11qy1fVxP4uw7L4PK5Rc",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9392,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8289,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10228
+    }
+  },
+  "received_at": "2026-12-09T18:43:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "异议：关于是否与众不同",
+        "severity": "minor",
+        "source_quote": "“if thine eye be single”",
+        "suggested_fix": "将引文改为通顺表达，例如“眼睛若明亮”，并保留其引文形式。",
+        "translation_quote": "“眼睛若了亮”"
+      },
+      {
+        "location": "补充的话（芬尼），第三段",
+        "severity": "minor",
+        "source_quote": "“The more there are of them, the more occasion infidelity seems to find for her jeers and scoffs.”",
+        "suggested_fix": "将“不信主义似乎就越有把柄可以讥笑嘲弄”改为“不信者似乎就越有理由讥笑嘲弄”。",
+        "translation_quote": "“他们越多，不信主义似乎就越有把柄可以讥笑嘲弄。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

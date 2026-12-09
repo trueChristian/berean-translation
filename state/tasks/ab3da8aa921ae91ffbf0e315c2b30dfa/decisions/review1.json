@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Set 110 title",
+      "severity": "major",
+      "source_quote": "THE WORD MADE FLESH",
+      "suggested_fix": "<h3>Reeks 110<br>DIE WOORD HET VLEES GEWORD</h3>",
+      "translation_quote": "’N WOORD WAT VLEES GEWORD HET"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

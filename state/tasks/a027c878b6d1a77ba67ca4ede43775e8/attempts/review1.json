@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ek sou sê ’n onderwyser...”\",\"severity\":\"minor\",\"source_quote\":\"They would have to prove themselves a little before we would incorporate them from right off the street into the place in San Ramón.\",\"suggested_fix\":\"Hulle sal eers ’n bietjie moet wys dat hulle gereed is voordat ons hulle reg van die straat af in die plek in San Ramón opneem.\",\"translation_quote\":\"Hulle sal eers ’n bietjie moet bewys wat hulle werd is voordat ons hulle reg van die straat af in die plek in San Ramón opneem.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 607,
+    "content_evidence_truncated": false,
+    "content_sha256": "d723d92318e00f22403b351486a44a2e6987eae9e60282e6b19bb15af770b419",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8311
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

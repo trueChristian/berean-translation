@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "minor",
+      "source_quote": "Pride is a subtle sin.",
+      "suggested_fix": "غرور ایک نہایت پوشیدہ گناہ ہے۔",
+      "translation_quote": "غرور ایک باریک بین گناہ ہے۔"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "Of all garments, none is so graceful, none wears so well, and none is so rare, as true humility.",
+      "suggested_fix": "تمام لباسوں میں سچی فروتنی جیسا خوبصورت، دیرپا اور نایاب کوئی نہیں۔",
+      "translation_quote": "تمام لباسوں میں کوئی بھی سچے فروتنانہ مزاج جتنا خوب صورت نہیں، کوئی اتنا دیرپا نہیں، اور کوئی اتنا نایاب نہیں۔"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

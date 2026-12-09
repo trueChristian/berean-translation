@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 10074
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 428,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10428,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9325,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10856
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraphe commençant « Un jour, Moïse poserait… »",
+      "severity": "major",
+      "source_quote": "“...at his (Joshua’s) word shall they go out, and at his word shall they come in.”",
+      "suggested_fix": "« … sur son ordre, ils sortiront, et sur son ordre, ils rentreront. »",
+      "translation_quote": "« … c’est sur son ordre [celui de Josué] qu’ils sortiront, et sur son ordre qu’ils rentreront. »"
+    },
+    {
+      "location": "Paragraphe commençant « Nous ne subissons pas… »",
+      "severity": "major",
+      "source_quote": "“They will then creep in and slay us.”",
+      "suggested_fix": "« Puis ils s’insinueront en nous et nous abattront. »",
+      "translation_quote": "« Puis ils s’insinueront en nous et nous tueront. »"
+    },
+    {
+      "location": "Paragraphe commençant « À vous tous qui vous reconnaissez en Josué… »",
+      "severity": "minor",
+      "source_quote": "“The four points I’ve mentioned above were things that were clearly in his life and very applicable to us.”",
+      "suggested_fix": "« Les quatre points mentionnés plus haut étaient clairement présents dans sa vie et s’appliquent très bien à nous. »",
+      "translation_quote": "« Les quatre points que j’ai mentionnés plus haut étaient clairement présents dans sa vie et s’appliquent très bien à nous. »"
+    },
+    {
+      "location": "Paragraphe commençant « À vous tous, “Josués”… »",
+      "severity": "minor",
+      "source_quote": "“But let us ‘wait’ on our face, on the floor of the tabernacle…”",
+      "suggested_fix": "« Mais attendons prosternés, le visage contre le sol du tabernacle… »",
+      "translation_quote": "« Mais “attendons” prosternés, sur le sol du tabernacle… »"
+    }
+  ],
   "id": "45e78aba90fa42e9600b806ded06fb1b",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "fra",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d8659b611f75f2518676b2b784218f1fb0f26b068832eb24a889976d410fc6f6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a5e22f3a51578cdff72aff91a6f1874b1ab0e883f152fd8ecff6e0d2e8774c82",
   "translation_model_actual": "gpt-6-luna"

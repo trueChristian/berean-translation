@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, letter beginning “Dear Remnant,” paragraph starting “The study on Meekness 101”",
+      "severity": "major",
+      "source_quote": "“The study on Meekness 101 (Nov/Dec 2000, pg. 29) was also helpful.”",
+      "suggested_fix": "“Studien om saktmodets grunder (november/december 2000, s. 29) var också till hjälp.”",
+      "translation_quote": "“Studien om ödmjukhetens grunder (november/december 2000, s. 29) var också till hjälp.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

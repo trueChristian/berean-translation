@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6125
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 584,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6408,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5305,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7169
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "첫 문단",
+      "severity": "minor",
+      "source_quote": "the joy of opening my home to the homeless child",
+      "suggested_fix": "집 없는 아이에게 우리 집을 열어 주는 기쁨",
+      "translation_quote": "집을 떠도는 아이에게 우리 집을 열어 주는 기쁨"
+    },
+    {
+      "location": "첫 문단",
+      "severity": "minor",
+      "source_quote": "the scholars with their eager (and sometimes not-so-eager) faces",
+      "suggested_fix": "열의에 찬 (때로는 그렇지 않은) 얼굴을 한 학생들",
+      "translation_quote": "열의에 찬 (때로는 그렇지 않은) 얼굴을 한 학자들"
+    }
+  ],
+  "finished_at": "2026-12-09T18:42:51+00:00",
   "id": "3d0f9aa39c33d62b1f64ee5c508498b5",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/442153906acf68e7099acc56f3615568d05b2f7548d894a0b706ecd6544043e1.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088643,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e365998d90b58284d87f493fc8aef563761d33e3482efc7144879aa05a65c2d5",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ceba470-ab45-4d23-a8e3-4b6ac35adcf7",
+    "response_id": "chatcmpl-EtEgi81iFW7dlFo5XUel2gG3w5h5R",
+    "usage": {
+      "completion_tokens": 898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9187
+    }
+  },
+  "received_at": "2026-12-09T18:43:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Ναι, θα είναι εγκαταλελειμμένα παιδιά»",
+        "severity": "minor",
+        "source_quote": "“basically making their own way”",
+        "suggested_fix": "Replace «ουσιαστικά τα βγάζοντας πέρα μόνα τους» with «ουσιαστικά βγάζοντας μόνα τους τα προς το ζην» or «ουσιαστικά τα βγάζουν πέρα μόνα τους».",
+        "translation_quote": "«ουσιαστικά τα βγάζοντας πέρα μόνα τους»"
+      },
+      {
+        "location": "HTML, paragraph beginning «Αυτή τη στιγμή, υπάρχουν περίπου επτά άνθρωποι»",
+        "severity": "minor",
+        "source_quote": "“in our little community”",
+        "suggested_fix": "Change «στην μικρή μας κοινότητα» to «στη μικρή μας κοινότητα».",
+        "translation_quote": "«στην μικρή μας κοινότητα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

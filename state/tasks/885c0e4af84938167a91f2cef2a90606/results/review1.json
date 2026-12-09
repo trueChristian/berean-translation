@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b94ffa63-c21c-47cd-bc09-3a5bf2c75718",
+    "response_id": "chatcmpl-EtEgQ7LYd54MARMk266Rf6ds40Nye",
+    "usage": {
+      "completion_tokens": 575,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1801,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 698,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2376
+    }
+  },
+  "received_at": "2026-12-09T18:43:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "تیسرا بند، دوسری سطر",
+        "severity": "minor",
+        "source_quote": "“will meet Him ‘up there’”",
+        "suggested_fix": "“وہ اُس سے آسمان پر جا کر ملیں۔”",
+        "translation_quote": "“وہ اُس سے وہاں جا کر ملیں۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

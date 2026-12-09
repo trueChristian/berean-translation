@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, introductory paragraph 4, final sentence\",\"severity\":\"major\",\"source_quote\":\"Happy teaching. -The Editors\",\"suggested_fix\":\"Viel Freude beim Unterrichten. – Die Herausgeber\",\"translation_quote\":\"Viel Freude beim Unterrichten.\"},{\"location\":\"HTML, heading “The Dangers of Pride,” paragraph\",\"severity\":\"minor\",\"source_quote\":\"“he popped his bubble”\",\"suggested_fix\":\"Erinnert die Kinder an die Redewendung „Seine Seifenblase ist geplatzt“ und erklärt, dass sie sich auf Stolz im Leben eines Menschen bezieht.\",\"translation_quote\":\"„Er hat seine Blase zum Platzen gebracht“\"},{\"location\":\"HTML, heading “The Lust for Flesh,” paragraph\",\"severity\":\"minor\",\"source_quote\":\"“raw flesh is often the end of a gluttonous spirit”\",\"suggested_fix\":\"Erinnert sie daran, dass rohes Fleisch oft das Ende eines gefräßigen Geistes ist.\",\"translation_quote\":\"„rohes Fleisch ist oft das Ende eines ausschweifenden Lebenswandels“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1031,
+    "content_evidence_truncated": false,
+    "content_sha256": "96adcd55cbb06d936eeeaaf37da7ae8dd3f8bd7b53457e7de4a1fc534a42912f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5818
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

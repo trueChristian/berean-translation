@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8e8590b0-e0c7-43e2-8c4a-d85406041a1a",
+    "response_id": "chatcmpl-EtEd2NzwP3aTIoHvQCsJ3BBzCTwuQ",
+    "usage": {
+      "completion_tokens": 379,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 284,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2293
+    }
+  },
+  "received_at": "2026-12-09T18:43:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prima strofa, secondo verso",
+        "severity": "minor",
+        "source_quote": "Pierce the clouds of nature’s night;",
+        "suggested_fix": "Squarcia le nubi della notte che avvolge la natura;",
+        "translation_quote": "squarcia le nubi della notte della natura;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

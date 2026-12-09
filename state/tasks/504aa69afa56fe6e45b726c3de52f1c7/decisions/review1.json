@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Last poem stanza, final line",
+      "severity": "major",
+      "source_quote": "Against the velvet roses calling thee.",
+      "suggested_fix": "Dhidi ya waridi za velvet zinazokuita.",
+      "translation_quote": "Dhidi ya maridi ya velvet yanayokuita."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "הערות (מאת פיני), הפסקה האחרונה",
+      "severity": "minor",
+      "source_quote": "“Yet after all, the great body of them is a disgrace to religion.”",
+      "suggested_fix": "ובכל זאת, רובם מביישים את הדת.",
+      "translation_quote": "ובכל זאת, הגוף הגדול שלהם הוא חרפה לדת."
+    },
+    {
+      "location": "התנגדות ותשובה: „לא משנה איך נתלבש...”, פסקת התשובה",
+      "severity": "minor",
+      "source_quote": "“Just as well might the profane swearer say...”",
+      "suggested_fix": "באותה מידה יכול אדם המשתמש בלשון גסה לומר:",
+      "translation_quote": "באותה מידה יכול המחלל את שם האלוהים לומר:"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

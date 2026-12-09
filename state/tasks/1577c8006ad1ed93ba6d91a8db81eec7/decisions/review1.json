@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "How does it work? paragraph",
+      "severity": "major",
+      "source_quote": "“The occult uses the same method, but prays to a familiar spirit.”",
+      "suggested_fix": "“Die okkulte gebruik dieselfde metode, maar bid tot ’n gees wat aan die persoon bekend is.”",
+      "translation_quote": "“Die okkulte gebruik dieselfde metode, maar bid tot ’n bekende gees.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

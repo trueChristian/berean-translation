@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc00c72f-0893-4816-99a5-f9e74f9b6c58",
+    "response_id": "chatcmpl-EtEhtqb3VP52pcLE72coX6316EfUs",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 825,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12804
+    }
+  },
+  "received_at": "2026-12-09T18:43:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "major",
+        "source_quote": "~Century 21~",
+        "suggested_fix": "~2000-talet~",
+        "translation_quote": "~1900-talet~"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

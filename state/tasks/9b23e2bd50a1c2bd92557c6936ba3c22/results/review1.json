@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "905d3c9f-7bd7-4983-8d97-171a23c6b6b6",
+    "response_id": "chatcmpl-EtEdskvGPFlBfGa2qJ8MAxi69LhWP",
+    "usage": {
+      "completion_tokens": 1049,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4036,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2933,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5085
+    }
+  },
+  "received_at": "2026-12-09T18:43:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "major",
+        "source_quote": "“ninety-eight readings of two pages each”",
+        "suggested_fix": "Ändra till ”nittioåtta läsningar på två sidor vardera” för att bevara att varje läsning omfattar två sidor.",
+        "translation_quote": "“nittioåtta tvåsidiga läsningar”"
+      },
+      {
+        "location": "HTML, fourth paragraph, quoted passage",
+        "severity": "major",
+        "source_quote": "“Blessed bereavement which casts me for companionship upon Jesus.”",
+        "suggested_fix": "Återge sorgen som följer av en närståendes död, till exempel: ”Välsignad den sorg efter en förlust som får mig att söka Jesu sällskap.”",
+        "translation_quote": "“Välsignad den sorg som gör att jag söker Jesu sällskap.”"
+      },
+      {
+        "location": "HTML, sixth paragraph, quoted passage",
+        "severity": "major",
+        "source_quote": "“The belittler is chagrined that one as obviously superior as he should not have done better”",
+        "suggested_fix": "Ändra till ”Den som förringar sig själv är förargad över att en så uppenbart överlägsen person som han själv inte har presterat bättre” så att det framgår att personen är besviken på sin egen prestation.",
+        "translation_quote": "“Den som förringar sig själv är förargad över att en så uppenbart överlägsen person som han inte borde ha gjort bättre”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

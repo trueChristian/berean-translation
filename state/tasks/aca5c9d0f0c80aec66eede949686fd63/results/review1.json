@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d22c7fa6-c75c-4899-9dbb-45307bb7bc8a",
+    "response_id": "chatcmpl-EtEdNuHVOoIHAoPC0MoiKt09bhDjU",
+    "usage": {
+      "completion_tokens": 118,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2384
+    }
+  },
+  "received_at": "2026-12-09T18:43:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 4",
+        "severity": "major",
+        "source_quote": "“Or an assurance based upon Christ living within, producing victory over sin?”",
+        "suggested_fix": "ביטחון המבוסס על המשיח החי בתוך האדם, ומחולל ניצחון על החטא?",
+        "translation_quote": "ביטחון המבוסס על המשיח החי בקרב האדם, ומחולל ניצחון על החטא?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

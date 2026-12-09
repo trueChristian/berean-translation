@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Premier poème, deuxième vers\",\"severity\":\"minor\",\"source_quote\":\"In a swirling velvet frame;\",\"suggested_fix\":\"Dans un cadre de velours tourbillonnant ;\",\"translation_quote\":\"Dans un tourbillon de velours ;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 288,
+    "content_evidence_truncated": false,
+    "content_sha256": "34ffb49ef7e5ec526569960efbbd050e06552804427a0f11ae95f76b3c3d0e1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1071,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2857
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

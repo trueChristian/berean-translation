@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 7, quotation from Isaiah 52:8",
+      "severity": "major",
+      "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).",
+      "suggested_fix": "“Hulle sal oog in oog sien wanneer die Here na Sion terugkeer” (Jes. 52:8).",
+      "translation_quote": "“Hulle sal mekaar van aangesig tot aangesig sien wanneer die Here na Sion terugkeer” (Jes. 52:8)."
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“he is stirred from desire to desperation.”",
+      "suggested_fix": "“word hy van verlange tot ’n dringende verlange gedryf”",
+      "translation_quote": "“word hy van verlange tot wanhoop gedryf”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

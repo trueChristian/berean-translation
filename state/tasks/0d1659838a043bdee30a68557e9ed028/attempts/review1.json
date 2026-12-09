@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Gedicht, strofe 3\",\"severity\":\"minor\",\"source_quote\":\"They are brothers and sisters, they are FAMILY.\",\"suggested_fix\":\"Het zijn broers en zussen, ze zijn FAMILIE.\",\"translation_quote\":\"Het zijn broers en zussen, het is FAMILIE.\"},{\"location\":\"Gedicht, strofe 4\",\"severity\":\"minor\",\"source_quote\":\"The filthy, the neat freak, the hoarder next door,\",\"suggested_fix\":\"De viezerik, de overdreven nette persoon, de hamsteraar naast de deur,\",\"translation_quote\":\"De viezerik, de smetvreesachtige, de hamsteraar naast de deur,\"},{\"location\":\"Gedicht, strofe 2\",\"severity\":\"minor\",\"source_quote\":\"The guy with a Mohawk or a bad attitude;\",\"suggested_fix\":\"De gast met een hanenkam of een slechte houding;\",\"translation_quote\":\"De gast met een hanenkam of een slecht humeur;\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 848,
+    "content_evidence_truncated": false,
+    "content_sha256": "e388da55cd129825412a0e4546d282521850cbf4a94908c5df56f157566726f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3030,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1927,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पत्रिका के नए अंक पर पत्र, अनुच्छेद 1\",\"severity\":\"major\",\"source_quote\":\"“we have never been taught this concept of godly brokenness”\",\"suggested_fix\":\"“हमें परमेश्वर के सामने दीन और टूटे मन से रहने की इस अवधारणा के बारे में कभी शिक्षा नहीं दी गई।”\",\"translation_quote\":\"“हमें इस ईश्वरीय टूटेपन की अवधारणा के बारे में कभी शिक्षा नहीं दी गई।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 749,
+    "content_evidence_truncated": false,
+    "content_sha256": "7abc5a9741cb1ad0d4cac559230dd2685514af44f6829756e41af442393c749a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 779,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5880
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

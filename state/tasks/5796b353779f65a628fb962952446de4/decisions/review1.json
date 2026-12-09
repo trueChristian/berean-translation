@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third paragraph, quotation beginning “It isn’t the big shot”",
+      "severity": "major",
+      "source_quote": "God uses the man whom he has crushed until he is nothing but a doormat",
+      "suggested_fix": "Deus usa o homem que ele esmagou até que não seja nada além de um capacho",
+      "translation_quote": "Deus usa o homem que esmagou até que ele não seja nada além de um capacho"
+    },
+    {
+      "location": "HTML, seventh paragraph, children’s club rule",
+      "severity": "major",
+      "source_quote": "Nobody act big, nobody act small, everybody act medium.",
+      "suggested_fix": "Ninguém aja como se fosse importante, ninguém aja como se fosse insignificante, todos ajam de modo mediano.",
+      "translation_quote": "Ninguém se faça de importante, ninguém se faça de insignificante, todos ajam com naturalidade."
+    },
+    {
+      "location": "Metadata, title",
+      "severity": "minor",
+      "source_quote": "Royal Insignia",
+      "suggested_fix": "Insígnia Real",
+      "translation_quote": "Royal Insignia"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

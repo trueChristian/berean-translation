@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرات الافتتاحية، مثال الزوج\",\"severity\":\"major\",\"source_quote\":\"“He is very happy living on a superficial level, going to church, living his own life and putting in his two cents to Christianity.”\",\"suggested_fix\":\"«إنه سعيد جدًا بأن يعيش حياة سطحية، ويذهب إلى الكنيسة، ويعيش حياته كما يشاء، ولا يقدّم للمسيحية إلا رأيه العابر»\",\"translation_quote\":\"«إنه سعيد جدًا بأن يعيش حياة سطحية، يذهب إلى الكنيسة، ويعيش حياته كما يشاء، ويضيف رأيه الخاص إلى المسيحية»\"},{\"location\":\"فقرة «إنسان القلب الخفي»\",\"severity\":\"major\",\"source_quote\":\"“This holy adornment far surpasses pretty hair and make-up. It will get your husband’s attention way more than a pretty girl would.”\",\"suggested_fix\":\"«هذه الزينة المقدسة تفوق بكثير جمال الشعر والمكياج. وستلفت انتباه زوجك أكثر بكثير مما تفعله فتاة جميلة»\",\"translation_quote\":\"«وهذه الزينة المقدسة تفوق بكثير جمال الشعر والمكياج. وستلفت انتباه زوجك أكثر بكثير مما تفعله فتاة جميلة»\"},{\"location\":\"فقرة «روح توقير»\",\"severity\":\"major\",\"source_quote\":\"“Imagine if the President were to come to your house for lunch. When he knocked on the door and you let him in, what would he read on your face?”\",\"suggested_fix\":\"«تصوّري أن الرئيس جاء إلى بيتك لتناول الغداء. عندما يطرق الباب وتسمحين له بالدخول، ماذا سيقرأ على وجهك؟»\",\"translation_quote\":\"«تصوّري أن الرئيس جاء إلى بيتك لتناول الغداء. عندما يطرق الباب وتدخلينه، ماذا سيقرأ على وجهك؟»\"},{\"location\":\"فقرة «روح توقير»\",\"severity\":\"major\",\"source_quote\":\"“Some would say fear (I know how you feel), but if he really did come you would respect him highly.”\",\"suggested_fix\":\"«قد يقول بعضهم: الخوف (أعرف ما تشعرين به)، لكنك لو جاء حقًا لاحترمته كثيرًا»\",\"translation_quote\":\"«قد يقول بعضهم: الخوف (أعرف ما تشعرين به)، لكنك لو جاء حقًا لاحترمته كثيرًا»\"},{\"location\":\"الخاتمة\",\"severity\":\"major\",\"source_quote\":\"“Let us leave behind the beggarly elements of the women of the world and put on the Lord Jesus Christ.”\",\"suggested_fix\":\"«فلنترك وراءنا العناصر الوضيعة لدى نساء العالم ونلبس الرب يسوع المسيح»\",\"translation_quote\":\"«فلنترك وراءنا أركان العالم الوضيعة ونلبس الرب يسوع المسيح»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 3003,
+    "content_evidence_truncated": false,
+    "content_sha256": "863e09a563cb4efee5ab98720d5fbae4d8bbee8cd6c732920d92fd5b9f123f2b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6673,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5570,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7286
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

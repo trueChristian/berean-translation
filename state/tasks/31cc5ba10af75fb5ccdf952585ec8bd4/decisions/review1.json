@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 2",
+      "severity": "minor",
+      "source_quote": "Teeming masses abroad, the man at your door,",
+      "suggested_fix": "πλήθη που σφύζουν στο εξωτερικό, ο άνθρωπος στην πόρτα σου,",
+      "translation_quote": "πλήθη που σφύζουν παντού, ο άνθρωπος στην πόρτα σου,"
+    },
+    {
+      "location": "Poem, stanza 5, line 2",
+      "severity": "minor",
+      "source_quote": "The homeless, the prostitute, the sick and distressed;",
+      "suggested_fix": "ο άστεγος, η πόρνη, ο άρρωστος και ο ταλαιπωρημένος·",
+      "translation_quote": "ο άστεγος, η πόρνη, ο άρρωστος και ο κατατρεγμένος·"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

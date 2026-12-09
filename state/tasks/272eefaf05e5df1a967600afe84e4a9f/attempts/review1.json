@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title and closing signature\",\"severity\":\"major\",\"source_quote\":\"Title: “My Lord, and My lord”; closing: “Deeply in love with my Lord and my lord,”\",\"suggested_fix\":\"Preserve the distinction between Christ as “my Lord” and the husband as “my lord,” for example: title “אדוני ואדוני הארצי”; closing “אוהבת מעומק לבי את אדוני ואת אדוני הארצי,”\",\"translation_quote\":\"Title: “אדוני, ואדוני”; closing: “אוהבת מעומק לבי את אדוני ואת אדוני,”\"},{\"location\":\"Paragraph beginning “A few months ago…”\",\"severity\":\"major\",\"source_quote\":\"“If I have no conviction of any sin”\",\"suggested_fix\":\"Replace “איני חשה אשמה על חטא כלשהו” with “אם איני משוכנעת שחטאתי” to convey lack of conviction about having sinned, rather than lack of guilt.\",\"translation_quote\":\"“אם איני חשה אשמה על חטא כלשהו”\"},{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“It humbles me.”\",\"suggested_fix\":\"Replace “הדבר משפיל אותי” with “הדבר מעורר בי ענווה.”\",\"translation_quote\":\"“הדבר משפיל אותי.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1320,
+    "content_evidence_truncated": false,
+    "content_sha256": "784043eb573c323c66965bad1825f80995be90eabba734d32f172a0974890742",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5838
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

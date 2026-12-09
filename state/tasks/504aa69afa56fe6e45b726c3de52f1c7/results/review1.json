@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "99e568b4-4903-45ad-ab1a-9d35ba05e85d",
+    "response_id": "chatcmpl-EtEd1zhsx3j7cIPY0EeEO7v8tg0Eo",
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1096,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2704
+    }
+  },
+  "received_at": "2026-12-09T18:43:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Last poem stanza, final line",
+        "severity": "major",
+        "source_quote": "Against the velvet roses calling thee.",
+        "suggested_fix": "Dhidi ya waridi za velvet zinazokuita.",
+        "translation_quote": "Dhidi ya maridi ya velvet yanayokuita."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

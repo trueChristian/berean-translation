@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1489c8d-4ace-40d4-a8b3-477672313046",
+    "response_id": "chatcmpl-EtEdBDrKOBbzxnvJ68hG62ehvd9Vr",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1989,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4126
+    }
+  },
+  "received_at": "2026-12-09T18:42:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Figure 2, figcaption",
+        "severity": "minor",
+        "source_quote": "Charity Gospel Tape Ministry",
+        "suggested_fix": "Διακονία Κασέτας του Charity Gospel",
+        "translation_quote": "Φιλανθρωπική<br>Ευαγγελική<br>Διακονία Κασέτας"
+      },
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "Five hundred and fifty of us men gathered together",
+        "suggested_fix": "Συγκεντρωθήκαμε πεντακόσιοι πενήντα άνδρες",
+        "translation_quote": "Πεντακόσιοι πενήντα άνδρες συγκεντρωθήκαμε"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "We acknowledge that they are the ministries; without them, there would be no ministry.",
+        "suggested_fix": "Αναγνωρίζουμε ότι αυτοί οι άνθρωποι αποτελούν τις διακονίες· χωρίς αυτούς, δεν θα υπήρχε διακονία.",
+        "translation_quote": "Αναγνωρίζουμε ότι αυτοί είναι οι διακονίες· χωρίς αυτούς, δεν θα υπήρχε διακονία."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

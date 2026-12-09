@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “یہ سلسلہ کیوں رک گیا؟”\",\"severity\":\"major\",\"source_quote\":\"“or is it because I have grown so much like the world that I am no longer a threat?”\",\"suggested_fix\":\"کیا ظلم و ستم اس لیے رک گیا ہے کہ دنیا ایک بہتر جگہ بن گئی ہے؛ یا اس لیے کہ میں دنیا جیسا اتنا ہو گیا ہوں کہ اب دنیا کے لیے کوئی خطرہ نہیں رہا؟\",\"translation_quote\":\"“یا اس لیے کہ میں دنیا جیسا اتنا ہو گیا ہوں کہ اب کوئی خطرہ نہیں رہا؟”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 684,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2bc9cc68570413a9d8794f0b660e990e2a8b15e09730e723ca038e6fc8d09f5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 703,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9344
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

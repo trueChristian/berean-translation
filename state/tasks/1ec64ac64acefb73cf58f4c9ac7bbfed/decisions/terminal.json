@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 2",
+      "severity": "minor",
+      "source_quote": "“Teeming masses abroad”",
+      "suggested_fix": "“Die wogenden Menschenmassen im Ausland”",
+      "translation_quote": "“Die Massen in der Ferne”"
+    },
+    {
+      "location": "Poem, stanza 3, line 4",
+      "severity": "minor",
+      "source_quote": "“The loser, the user, the old man who’s sad”",
+      "suggested_fix": "“Der Versager, der Drogenkonsument, der traurige alte Mann”",
+      "translation_quote": "“Der Versager, der Konsument, der traurige alte Mann”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

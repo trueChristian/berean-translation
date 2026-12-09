@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "09401b76-d6d2-4df2-942b-d4b232523279",
+    "response_id": "chatcmpl-EtEd1sUO0CKVwXXQis0k0hSmvDME4",
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2481,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1378,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3480
+    }
+  },
+  "received_at": "2026-12-09T18:43:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 4, second line",
+        "severity": "major",
+        "source_quote": "And scarce begrudged Him half His years",
+        "suggested_fix": "और उन्हें उनकी आधी उम्र भी देने में दुनिया ने मुश्किल से ही कंजूसी की",
+        "translation_quote": "और उन्हें आधे वर्ष भी देने में मुश्किल से राज़ी था"
+      },
+      {
+        "location": "Stanza 9, third and fourth lines",
+        "severity": "major",
+        "source_quote": "Obedience plain is better still / Than all religion’s vain display.",
+        "suggested_fix": "सीधी-सादी आज्ञाकारिता धर्म के सारे व्यर्थ दिखावे से भी उत्तम है।",
+        "translation_quote": "सीधी-सादी आज्ञाकारिता इससे भी उत्तम है / कि धर्म का सारा दिखावा व्यर्थ हो।"
+      },
+      {
+        "location": "Stanza 5, second line",
+        "severity": "minor",
+        "source_quote": "Such retribution fitting, just,",
+        "suggested_fix": "ऐसा प्रतिफल, उचित और न्यायसंगत,",
+        "translation_quote": "ऐसा प्रतिकार, उचित और न्यायसंगत,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

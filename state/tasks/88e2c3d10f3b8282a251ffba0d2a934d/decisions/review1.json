@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poème, première strophe",
+      "severity": "minor",
+      "source_quote": "“Hungry, but not for food,”",
+      "suggested_fix": "« Affamée, mais pas d’une faim matérielle, »",
+      "translation_quote": "« Affamée, mais pas de nourriture, »"
+    },
+    {
+      "location": "Poème, dernière strophe",
+      "severity": "minor",
+      "source_quote": "“With His two-edged sword / Cuts open my heart”",
+      "suggested_fix": "« De son épée à deux tranchants / Fend mon cœur »",
+      "translation_quote": "« De son épée à deux tranchants, / Ouvre mon cœur, »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम attribution/date पंक्ति\",\"severity\":\"minor\",\"source_quote\":\"November 21, 2000\",\"suggested_fix\":\"21 नवंबर, 2000\",\"translation_quote\":\"नवंबर 21, 2000\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 275,
+    "content_evidence_truncated": false,
+    "content_sha256": "bbd426ea97a521a6265a8b9a6baf6c1eab9db3c9494add1aedf72d8fae461439",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2825
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

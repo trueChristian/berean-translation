@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6613
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1129,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 934,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6967,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5864,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8096
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Under “En mild ande,” final sentence of paragraph",
+      "severity": "major",
+      "source_quote": "He knows what the real world is like.",
+      "suggested_fix": "Han vet hur den verkliga världen ser ut.",
+      "translation_quote": "Hon vet hur den verkliga världen ser ut."
+    },
+    {
+      "location": "Paragraph beginning “Låt oss gå ännu lite djupare,” sentence about clothing",
+      "severity": "minor",
+      "source_quote": "This is a right statement; I believe in modest and moderate attire for the Christian.",
+      "suggested_fix": "Det är ett riktigt påstående; jag tror på anständig och måttfull klädsel för den kristna.",
+      "translation_quote": "Det ligger något i det; jag tror på anständig och måttfull klädsel för den kristna."
+    }
+  ],
   "id": "8bf975d1b03a6b68d005d08125914e49",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "swe",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3429a488f5d1de67217220bffdcf072c238e1ead0d360ba1c617852d01824056.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6ff3de111ec3715f3fdb2988d75847429ccaaefc6dda558b9f7081aa3648e429",
   "translation_model_actual": "gpt-6-luna"

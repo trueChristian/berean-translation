@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Unge menneske», sentence about the next tournament",
+      "severity": "minor",
+      "source_quote": "“to throw your offerings at the next tournament”",
+      "suggested_fix": "«for å slenge bidragene dine inn i den neste turneringen»",
+      "translation_quote": "«for å slenge tilbudene dine inn i den neste turneringen»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Del rom med et søsken», sentence beginning «Gjør alt dette»",
+      "severity": "minor",
+      "source_quote": "“Tricky Tricki complex.”",
+      "suggested_fix": "«Tricki-komplekset er innfløkt.»",
+      "translation_quote": "«Tricki-komplekset er en felle.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

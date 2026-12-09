@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poema, strofa 1",
+      "severity": "minor",
+      "source_quote": "“Teeming masses abroad”",
+      "suggested_fix": "“Le folle brulicanti all’estero”",
+      "translation_quote": "“Le folle brulicanti lontano”"
+    },
+    {
+      "location": "Poema, strofa 3",
+      "severity": "major",
+      "source_quote": "“The loser, the user”",
+      "suggested_fix": "“Il fallito, il tossicodipendente”",
+      "translation_quote": "“Il fallito, il consumatore”"
+    },
+    {
+      "location": "Poema, strofa 5",
+      "severity": "major",
+      "source_quote": "“The soldier, the veteran, the suicidal, depressed”",
+      "suggested_fix": "“Il soldato, il veterano, chi ha tendenze suicide, il depresso”",
+      "translation_quote": "“Il soldato, il veterano, il suicida, il depresso”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

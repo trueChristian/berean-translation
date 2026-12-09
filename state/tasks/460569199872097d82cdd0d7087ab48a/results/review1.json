@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "62626d70-25db-40e2-a15f-322a02129572",
+    "response_id": "chatcmpl-EtEdDiKaNHLuMydfy3LPYCNaCFtK0",
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 592,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1071,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2857
+    }
+  },
+  "received_at": "2026-12-09T18:42:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier poème, deuxième vers",
+        "severity": "minor",
+        "source_quote": "In a swirling velvet frame;",
+        "suggested_fix": "Dans un cadre de velours tourbillonnant ;",
+        "translation_quote": "Dans un tourbillon de velours ;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

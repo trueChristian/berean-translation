@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «Чего Библия требует от пробудившегося грешника?»",
+      "severity": "major",
+      "source_quote": "“The awakened sinner can count on God to enable him to do this.”",
+      "suggested_fix": "«Пробудившийся грешник может рассчитывать на то, что Бог даст ему силы сделать это»",
+      "translation_quote": "«Пробудившийся грешник может рассчитывать на то, что Бог даст ему возможность сделать это»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

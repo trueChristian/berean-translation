@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Een ander hoofdstuk laat…”; quotation\",\"severity\":\"major\",\"source_quote\":\"“Blessed bereavement which casts me for companionship upon Jesus.”\",\"suggested_fix\":\"Vervang “Gezegend verlies dat mij ertoe brengt Jezus als metgezel te zoeken” door “Gezegend verlies van een dierbare, dat mij ertoe brengt bij Jezus gezelschap te zoeken.”\",\"translation_quote\":\"“Gezegend verlies dat mij ertoe brengt Jezus als metgezel te zoeken.”\"},{\"location\":\"HTML, paragraph beginning “Een ander hoofdstuk laat…”; quotation\",\"severity\":\"major\",\"source_quote\":\"“I now have the all-sufficient One”\",\"suggested_fix\":\"Vervang “nu heb ik Hem die alles kan voorzien” door “nu heb ik de Algenoegzame.”\",\"translation_quote\":\"“nu heb ik Hem die alles kan voorzien”\"},{\"location\":\"HTML, paragraph beginning “Kleine kinderen…”; children’s club rule\",\"severity\":\"major\",\"source_quote\":\"“Nobody act big, nobody act small, everybody act medium.”\",\"suggested_fix\":\"Vervang “Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gewoon voordoen” door “Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gemiddeld gedragen.”\",\"translation_quote\":\"“Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gewoon voordoen.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1468,
+    "content_evidence_truncated": false,
+    "content_sha256": "debcf006789639f74c7944e9d2dd7ab17bea233716c4a07cd03c3407233fee40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4922
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "267780ab-9428-4a00-a7ae-82848f8908b7",
+    "response_id": "chatcmpl-EtEdRxJ53S1kxkMJ4ronZRWYK33mc",
+    "usage": {
+      "completion_tokens": 827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12724
+    }
+  },
+  "received_at": "2026-12-09T18:43:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, James 4:4 quotation",
+        "severity": "minor",
+        "source_quote": "Ye adulterers and adulteresses",
+        "suggested_fix": "Adultères, hommes et femmes,",
+        "translation_quote": "Adultères et adultères"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

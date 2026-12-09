@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2985
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1013,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3254,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2151,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4267
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraphs 4–6, including “breaking among us,” “brokenness,” and “in brokenness”",
+      "severity": "major",
+      "source_quote": "“we were sensing the need for a real breaking among us”; “the lack of brokenness that leads to prayer”; “Brother Gerhard preached on prayer and brokenness”; “on their faces in brokenness”",
+      "suggested_fix": "In these contexts, replace “kuvunjika moyo” with wording that conveys spiritual contrition rather than discouragement, such as “mioyo iliyovunjika” or “hali ya toba na unyenyekevu wa ndani,” as appropriate to the sentence.",
+      "translation_quote": "“tulihisi kwamba tulihitaji kuvunjika moyo kwa kweli miongoni mwetu”; “ukosefu wa kuvunjika moyo kunakoongoza kwenye maombi”; “kuhusu maombi na kuvunjika moyo”; “katika hali ya kuvunjika moyo”"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "major",
+      "source_quote": "“Mose dismissed the meeting for any who wanted to leave. Those who left slipped out in total silence.”",
+      "suggested_fix": "Replace “Mose alifunga mkutano kwa wale waliotaka kuondoka” with “Mose aliwaachia huru wale waliotaka kuondoka,” making clear that those people were released to leave while the assembly continued.",
+      "translation_quote": "“Mose alifunga mkutano kwa wale waliotaka kuondoka.”"
+    }
+  ],
   "id": "6f02a00435c472de78214c12ed3a5a69",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e40e88fba45e9e49acd53e6f0b05610fa4bcbed69fcd2ca291a60e8f64c713a3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086729,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "3d6a8ded98bbf0b438332f262e187421bea283903e9a86d37e263c39f353dec0",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Premier couplet, deuxième vers",
+      "severity": "minor",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "Perce les nuées de la nuit de la nature ;",
+      "translation_quote": "Perce les nuées de la nuit de notre nature ;"
+    },
+    {
+      "location": "Deuxième couplet, cinquième vers",
+      "severity": "minor",
+      "source_quote": "Hear, O hear our supplication,",
+      "suggested_fix": "Ô écoute, écoute notre supplication,",
+      "translation_quote": "Écoute, oh, écoute notre supplication,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

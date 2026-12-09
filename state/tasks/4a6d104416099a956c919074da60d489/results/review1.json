@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "741e747e-dc48-4957-8ab8-73c897350968",
+    "response_id": "chatcmpl-EtEd0SypF647UgzLhG7fNQh4bd6z3",
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2552
+    }
+  },
+  "received_at": "2026-12-09T18:42:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый куплет, строка 2",
+        "severity": "major",
+        "source_quote": "Pierce the clouds of nature’s night;",
+        "suggested_fix": "Пробейся сквозь тучи ночи природы;",
+        "translation_quote": "Пробейся сквозь ночную тьму;"
+      },
+      {
+        "location": "Первый куплет, строка 3",
+        "severity": "major",
+        "source_quote": "Come, great Source of joy and gladness,",
+        "suggested_fix": "Приди, великий Источник радости и счастья,",
+        "translation_quote": "Источник радости и счастья,"
+      },
+      {
+        "location": "Второй куплет, строка 7",
+        "severity": "major",
+        "source_quote": "Rest upon this congregation,",
+        "suggested_fix": "Почий на этом собрании,",
+        "translation_quote": "Пребудь в этом собрании,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

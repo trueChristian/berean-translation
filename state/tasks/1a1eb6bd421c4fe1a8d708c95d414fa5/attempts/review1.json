@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, абзац 6\",\"severity\":\"minor\",\"source_quote\":\"offer them a gospel tape or a tract\",\"suggested_fix\":\"предложите им аудиокассету с проповедью Евангелия или трактат\",\"translation_quote\":\"предложите им аудиокассету с Евангелием или трактат\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 423,
+    "content_evidence_truncated": false,
+    "content_sha256": "12290990616ef6da87cf6a7bc678d73c6d891ee6171f760a81495f3c183bcba8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 641,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 529,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3855,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2752,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4496
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

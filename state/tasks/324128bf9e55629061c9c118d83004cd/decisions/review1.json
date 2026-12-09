@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Non sto dicendo…” and paragraph beginning “Oh, care sorelle…”",
+      "severity": "major",
+      "source_quote": "“When Daniel speaks into my life…”; “whenever my dear husband speaks into my life.”",
+      "suggested_fix": "In entrambe le occorrenze, rendere l’idea di una guida che incide sulla vita della narratrice, per esempio: «Quando Daniel interviene nella mia vita» e «ogni volta che il mio caro marito interviene nella mia vita»; non «mi parla della mia vita».",
+      "translation_quote": "“Quando Daniel mi parla della mia vita…”; “ogni volta che il mio caro marito mi parla della mia vita.”"
+    },
+    {
+      "location": "Article, paragraph beginning “Scrivo come una giovane donna…”",
+      "severity": "minor",
+      "source_quote": "“my husband as my spiritual head”",
+      "suggested_fix": "«mio marito come mio capo spirituale»",
+      "translation_quote": "“mio marito come mia guida spirituale”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

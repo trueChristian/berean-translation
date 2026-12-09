@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, eighth poem stanza, third line\",\"severity\":\"major\",\"source_quote\":\"The same whose will was sacrificed\",\"suggested_fix\":\"den samme hvis vilje ble ofret\",\"translation_quote\":\"den samme som ofret sin vilje\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 289,
+    "content_evidence_truncated": false,
+    "content_sha256": "b878daee74cdb62829fd4f9f3f0d06b2c39082b4a7b693a4bb81f58c0982a1ab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3186
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

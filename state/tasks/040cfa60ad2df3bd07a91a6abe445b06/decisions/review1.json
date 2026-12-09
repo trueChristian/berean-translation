@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second figure caption",
+      "severity": "major",
+      "source_quote": "Charity<br>Gospel<br>Tape Ministry",
+      "suggested_fix": "Charity<br>Evangeliums-<br>Kassetten-Dienst",
+      "translation_quote": "Wohltätigkeits-<br>Evangeliums-<br>Kassetten-Dienst"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

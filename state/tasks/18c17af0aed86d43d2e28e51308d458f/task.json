@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3812
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 416,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4166,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3063,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4582
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문 2문단, 제목 설명 인용",
+      "severity": "major",
+      "source_quote": "Man, God’s highest creation, fell by pride, which has henceforth become the insignia of the kingdom of this world.",
+      "suggested_fix": "하나님의 가장 뛰어난 창조물인 인간은 교만으로 타락했고, 그 이후 교만은 이 세상 왕국의 표장이 되었습니다.",
+      "translation_quote": "하나님의 가장 뛰어난 창조물인 인간은 교만으로 타락했고, 그로 인해 교만은 이 세상 왕국의 표장이 되었습니다."
+    },
+    {
+      "location": "본문 3문단, 깨어진 사람에 관한 인용",
+      "severity": "major",
+      "source_quote": "God uses the man whom he has crushed until he is nothing but a doormat for people to walk on in order that they might come to Jesus.",
+      "suggested_fix": "하나님께서는 사람들을 예수께 나아오게 하시려고, 그를 짓밟아 사람들이 밟고 다니는 발판밖에 되지 않을 때까지 부수신 사람을 사용하십니다.",
+      "translation_quote": "하나님께서는 사람을 짓밟아 사람들이 예수께 나아갈 수 있도록 그가 그저 사람들의 발에 밟히는 발판밖에 되지 않을 때까지 부수신 뒤에 그를 사용하십니다."
+    },
+    {
+      "location": "본문 7문단, 어린이들의 규칙",
+      "severity": "major",
+      "source_quote": "Nobody act big, nobody act small, everybody act medium.",
+      "suggested_fix": "아무도 잘난 체하지 말고, 아무도 자신을 낮추지 말고, 모두 적당히 행동하자.",
+      "translation_quote": "아무도 잘난 체하지 말고, 아무도 자신을 낮추지 말고, 모두 적당히 행동하자."
+    }
+  ],
   "id": "18c17af0aed86d43d2e28e51308d458f",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "kor",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/375622b981b3387892dc8fb90f9ad8d63dc65462e59b792a70dd482b1d2f6f0f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08728,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

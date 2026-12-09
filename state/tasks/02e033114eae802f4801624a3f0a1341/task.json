@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5773
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 962,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 810,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6127,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5024,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7089
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Absatz 2; Absatz 15",
+      "severity": "major",
+      "source_quote": "“my Daddy God” / “my Father God”",
+      "suggested_fix": "Ersetze die Formulierungen durch „meines Vaters im Himmel“ (oder eine andere Formulierung, die eindeutig Gott als Vater bezeichnet), nicht durch „meines Vaters und Gottes“ bzw. „meines Vaters, Gott“.",
+      "translation_quote": "„an der Schulter meines Vaters und Gottes“; „durch die treue Antwort meines Vaters, Gott“"
+    }
+  ],
   "id": "02e033114eae802f4801624a3f0a1341",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "deu",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/442153906acf68e7099acc56f3615568d05b2f7548d894a0b706ecd6544043e1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088633,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e365998d90b58284d87f493fc8aef563761d33e3482efc7144879aa05a65c2d5",
   "translation_model_actual": "gpt-6-luna"

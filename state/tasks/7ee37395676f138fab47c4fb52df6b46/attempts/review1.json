@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Umuhimu wa kufanya kazi nyumbani”\",\"severity\":\"major\",\"source_quote\":\"“doesn’t Satan still tempt us mothers with thoughts such as desiring a ‘sense of selfhood’ or ‘usefulness’?”\",\"suggested_fix\":\"Replace the clause with “lakini je, Shetani bado anatujaribu sisi akina mama kwa mawazo kama vile kutamani ‘hisia ya kujitambua’ au ‘kuwa na manufaa’?”\",\"translation_quote\":\"“lakini je, Shetani bado hawajaribu sisi akina mama kwa mawazo kama vile kutamani ‘hisia ya kujitambua’ au ‘kuwa na manufaa’?”\"},{\"location\":\"Paragraph beginning “Wakati huo wanawake wengi…”\",\"severity\":\"major\",\"source_quote\":\"“the influence of the immoral, outspoken women of the North”\",\"suggested_fix\":\"Replace “wazinzi” with “wasio na maadili,” so the phrase reads “wanawake wa Kaskazini wasio na maadili na wenye kusema waziwazi.”\",\"translation_quote\":\"“wanawake wa Kaskazini waliokuwa wazinzi na wenye kusema waziwazi”\"},{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"“The friendship of this world is enmity with God.”\",\"suggested_fix\":\"Translate the quoted idea as “Kuwa rafiki wa dunia ni kuwa adui wa Mungu.”\",\"translation_quote\":\"“Kuipenda dunia ni kuwa adui wa Mungu.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1346,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ccd1dd30632881ea4ff093d63727f80e941bf0521ae8b4a36457496c52b41ea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6479
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

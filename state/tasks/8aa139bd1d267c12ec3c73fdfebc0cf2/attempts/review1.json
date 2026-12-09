@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “דבר אלוהים”\",\"severity\":\"minor\",\"source_quote\":\"“filling the empty spaces of time with the water of the Word”\",\"suggested_fix\":\"הם מילאו את זמנם הפנוי במי דבר אלוהים, ולא בעיתון ולא בטלוויזיה.\",\"translation_quote\":\"“הם מילאו את זמנם הפנוי במי הדבר, ולא בעיתון ולא בטלוויזיה.”\"},{\"location\":\"Paragraph under “האמונה האמיתית”\",\"severity\":\"minor\",\"source_quote\":\"“This is the longing of every sincere parent.”\",\"suggested_fix\":\"זוהי הכמיהה של כל הורה כן.\",\"translation_quote\":\"“זהו הכמיהה של כל הורה כן.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 780,
+    "content_evidence_truncated": false,
+    "content_sha256": "eae9508d5eac7d283cecb93feadb51366067fcf6274b82660980423a2e137093",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 806,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12888
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

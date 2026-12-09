@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “הוריו”",
+      "severity": "major",
+      "source_quote": "“looking out onto the unreached harvest fields of the world”",
+      "suggested_fix": "Replace “שדות הקציר הבלתי־נושעים של העולם” with “שדות הקציר שטרם הגיעו אליהם ברחבי העולם” to convey that these fields had not yet been reached.",
+      "translation_quote": "“והביטו בשדות הקציר הבלתי־נושעים של העולם”"
+    },
+    {
+      "location": "“אופיו,” second list item",
+      "severity": "major",
+      "source_quote": "“At age seven, he joined the junior Mission Band.”",
+      "suggested_fix": "Replace “ללהקת המיסיון הצעירה” with “לאגודת המיסיון לנוער” (or another phrasing that identifies a youth mission organization, not a musical band).",
+      "translation_quote": "“בגיל שבע הצטרף ללהקת המיסיון הצעירה.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

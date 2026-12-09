@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 7, quoted Scripture (Isaia 52:8)",
+      "severity": "major",
+      "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion”",
+      "suggested_fix": "«Si vedranno faccia a faccia, quando il Signore ritornerà a Sion»",
+      "translation_quote": "«Vedranno con i loro occhi, quando il Signore ritornerà a Sion»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

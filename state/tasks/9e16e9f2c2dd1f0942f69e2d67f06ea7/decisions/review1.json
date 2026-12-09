@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, second stanza: lines about the crowd pointing the way",
+      "severity": "major",
+      "source_quote": "Or just too busy to point the way / To become / Unlost.",
+      "suggested_fix": "या रास्ता बताने के लिए इशारा करने में इतने व्यस्त कि वह खोई हुई न रहे।",
+      "translation_quote": "या रास्ता बताने में इतने व्यस्त हैं कि / उसे / खोया हुआ न रहने दें।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

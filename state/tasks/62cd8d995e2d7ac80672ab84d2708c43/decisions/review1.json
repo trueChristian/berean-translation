@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Kuna maneno mengine…”; quoted phrase and following sentence",
+      "severity": "major",
+      "source_quote": "“They may, without the word, be won.” Your husband can be won without the word.",
+      "suggested_fix": "Replace both instances of “kuongozwa” with wording that conveys being won over, such as “waweze kuvutwa pasipo neno” and “Mume wako anaweza kuvutwa pasipo neno.”",
+      "translation_quote": "“waweze kuongozwa pasipo neno.” Mume wako anaweza kuongozwa pasipo neno."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

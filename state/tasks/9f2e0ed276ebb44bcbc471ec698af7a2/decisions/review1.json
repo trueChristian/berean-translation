@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״הם באים ונושאים מתנות״",
+      "severity": "minor",
+      "source_quote": "“a chicken and a dozen yams”",
+      "suggested_fix": "״תרנגולת ותריסר יאם״",
+      "translation_quote": "״תרנגולת ותריסר בטטות״"
+    },
+    {
+      "location": "Paragraph beginning ״יקיריי, אלה דברים אמיתיים״",
+      "severity": "minor",
+      "source_quote": "“these are actual words pled with me”",
+      "suggested_fix": "״אלה דברים אמיתיים שאנשים התחננו בפניי לומר״",
+      "translation_quote": "״אלה דברים אמיתיים שהתחננו בפניי״"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

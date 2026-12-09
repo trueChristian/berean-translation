@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22047831-62b9-421e-a78f-e1c809c8e262",
+    "response_id": "chatcmpl-EtEgEWTNcV4z6Mi4XuoU32KHsqjzO",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5566
+    }
+  },
+  "received_at": "2026-12-09T18:42:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“行在光明中”段落，关于演示逐渐遮住孩子眼睛的句子",
+        "severity": "minor",
+        "source_quote": "Soon he will be blind, seeing nothing.",
+        "suggested_fix": "很快，他就会什么也看不见了。",
+        "translation_quote": "很快，孩子就会什么也看不见，变成盲人。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

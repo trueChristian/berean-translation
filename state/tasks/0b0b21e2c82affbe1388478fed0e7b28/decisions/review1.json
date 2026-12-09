@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list item beginning «Делитесь с мужем…»",
+      "severity": "major",
+      "source_quote": "God only asks us to point each person we meet to Him.",
+      "suggested_fix": "Бог просит нас лишь указывать каждому встреченному человеку путь к Нему.",
+      "translation_quote": "Бог просит нас лишь указывать Ему каждого встреченного человека."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ৫",
+      "severity": "major",
+      "source_quote": "“The church of the Philippians was his first European church, founded on his second missionary journey.”",
+      "suggested_fix": "“ফিলিপীয়দের মণ্ডলী ছিল তাঁর প্রথম ইউরোপীয় মণ্ডলী, যা তাঁর দ্বিতীয় মিশনারি যাত্রায় প্রতিষ্ঠিত হয়েছিল।”",
+      "translation_quote": "“ফিলিপীয়দের মণ্ডলী ছিল তাঁর প্রথম ইউরোপীয় মণ্ডলী, যা তাঁর দ্বিতীয় মিশরীয় যাত্রায় প্রতিষ্ঠিত হয়েছিল।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

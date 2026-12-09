@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Стихотворение, строфа «Half shyly the Church approached the World»\",\"severity\":\"minor\",\"source_quote\":\"“Half shyly the Church approached the World”\",\"suggested_fix\":\"«Немного робея, Церковь приблизилась к Миру»\",\"translation_quote\":\"«Полустесняясь, Церковь приблизилась к Миру»\"},{\"location\":\"Основной текст, абзац о том, что христианин не подражает миру\",\"severity\":\"minor\",\"source_quote\":\"“We do not follow the world’s sports.”\",\"suggested_fix\":\"«Мы не увлекаемся мирским спортом»\",\"translation_quote\":\"«Мы не следуем за мирским спортом»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 836,
+    "content_evidence_truncated": false,
+    "content_sha256": "9327b1dd56499f71fdf1076b0cd9377f61d324f9d87fb90d959a6db2759b170d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1163,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 973,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13138
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f436b531-0416-43d1-a2b9-08b18a671155",
+    "response_id": "chatcmpl-EtEdk8R0gkW555042x3eH1vy5aTif",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4861,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3758,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5458
+    }
+  },
+  "received_at": "2026-12-09T18:42:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening list, first bullet",
+        "severity": "minor",
+        "source_quote": "A meaningful lesson in family devotions",
+        "suggested_fix": "Полезный урок из семейного богослужения",
+        "translation_quote": "Полезный урок из семейного чтения"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

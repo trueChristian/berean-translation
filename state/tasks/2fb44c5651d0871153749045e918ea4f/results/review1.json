@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30e4390a-b69d-4b31-82ce-add981dff16d",
+    "response_id": "chatcmpl-EtEcz1PIfd7w3s0SkJNknV7T2dQAr",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10096
+    }
+  },
+  "received_at": "2026-12-09T18:42:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تقتبس فيلبي 2:3-4",
+        "severity": "minor",
+        "source_quote": "Let nothing be done through strife or vainglory",
+        "suggested_fix": "<em>«لا تفعلوا شيئًا بتحزّب أو بعُجب، بل بتواضع، حاسبين بعضكم البعض أفضل من أنفسكم. لا تنظروا كل واحد إلى ما هو لنفسه، بل كل واحد إلى ما هو لآخرين أيضًا».</em>",
+        "translation_quote": "«لا شيئًا بتحزب أو بعجب، بل بتواضع، حاسبين بعضكم البعض أفضل من أنفسهم."
+      },
+      {
+        "location": "العنوان الفرعي قبل صورة الكرسي",
+        "severity": "minor",
+        "source_quote": "Destroy the self life",
+        "suggested_fix": "دمّروا حياة الذات",
+        "translation_quote": "دمّروا حياة الذات"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

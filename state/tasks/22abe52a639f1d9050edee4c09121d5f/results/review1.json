@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c1ef6a9-9780-42de-8588-69149a876053",
+    "response_id": "chatcmpl-EtEczZlfg0AJtWBm501Fxwk9fvxmY",
+    "usage": {
+      "completion_tokens": 454,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 371,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2366
+    }
+  },
+  "received_at": "2026-12-09T18:42:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primeira estrofe, verso 6",
+        "severity": "minor",
+        "source_quote": "As a gracious shower descend,",
+        "suggested_fix": "Desce como uma chuva de graça,",
+        "translation_quote": "Desce como chuva abundante,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

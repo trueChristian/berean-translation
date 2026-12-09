@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Der Schatz der Charakterbildung bei den Kindern”",
+      "severity": "minor",
+      "source_quote": "“a by-product of homeschooling is that the children know each other so well”",
+      "suggested_fix": "„eine Folge des Hausunterrichts ist, dass die Kinder einander so gut kennen“",
+      "translation_quote": "„eine Nebenwirkung des Hausunterrichts ist, dass die Kinder einander sehr gut kennen“"
+    },
+    {
+      "location": "Editor’s closing comment in the first blockquote",
+      "severity": "minor",
+      "source_quote": "“Others may be dealing with areas of disease in their bodies”",
+      "suggested_fix": "„Andere mögen mit Krankheiten in ihrem Körper zu kämpfen haben“",
+      "translation_quote": "„Andere mögen mit Krankheitsbereichen in ihrem Körper zu kämpfen haben“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

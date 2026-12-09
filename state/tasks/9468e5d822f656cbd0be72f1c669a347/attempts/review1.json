@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“Men spend hours seeking after a fish or a deer”\",\"suggested_fix\":\"“Mans bestee ure daaraan om vis te vang of ’n takbok te jag”\",\"translation_quote\":\"“Mans bestee ure daaraan om ’n vis of ’n takbok te jag”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 351,
+    "content_evidence_truncated": false,
+    "content_sha256": "023cc6a767a8f91d64147a9acf9dd7eb59d57a0ffa2015c8aa2be6a6235e1a16",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3965,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2862,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

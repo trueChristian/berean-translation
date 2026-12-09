@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71d596cb-ca9b-41cd-93ad-5bc4be88f1f4",
+    "response_id": "chatcmpl-EtEdRVV0L6TM8Z6Mu82OXUJYv7Tu5",
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4652
+    }
+  },
+  "received_at": "2026-12-09T18:42:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 3, Zitat über die Rettung der Sünder",
+        "severity": "major",
+        "source_quote": "“Can my God His wrath forbear?”",
+        "suggested_fix": "„Kann mein Gott seinen Zorn zurückhalten?“",
+        "translation_quote": "„Kann mein Gott seinen Zorn verzeihn?“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

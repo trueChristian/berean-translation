@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "figcaption under the second image",
+      "severity": "major",
+      "source_quote": "Charity Gospel Tape Ministry",
+      "suggested_fix": "Служение кассетного евангельского служения в Чарити",
+      "translation_quote": "Благотворительное служение евангельских кассет"
+    },
+    {
+      "location": "Paragraph beginning “Please remember us all”",
+      "severity": "major",
+      "source_quote": "“A great door and effectual is opened unto us, and there are many adversaries.”",
+      "suggested_fix": "«Для нас открылась великая и действенная дверь, и противников много»",
+      "translation_quote": "«для нас открылась великая и широкая дверь, но противников много»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

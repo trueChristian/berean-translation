@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"According to the Greek\",\"suggested_fix\":\"Ifølge den greske teksten\",\"translation_quote\":\"Ifølge gresk\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 231,
+    "content_evidence_truncated": false,
+    "content_sha256": "35b011d5dc426c878ef98a41202baa7d5734780707424d8db45061ad4c5d2d57",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3352
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

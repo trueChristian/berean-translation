@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "329eb31a-7e6f-48da-afc9-2325f5528f1f",
+    "response_id": "chatcmpl-EtEcy36xbe5hQfqAoX6Edde73lO2V",
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3015
+    }
+  },
+  "received_at": "2026-12-09T18:42:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 5, line 1",
+        "severity": "minor",
+        "source_quote": "A heart with not a thought for me or mine",
+        "suggested_fix": "এমন হৃদয়, যাতে আমার বা আমার নিজের বলে যা কিছু আছে, সে বিষয়ে কোনো ভাবনা নেই",
+        "translation_quote": "এমন হৃদয়, যাতে আমার বা আমার আপনজনদের কথা নেই"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

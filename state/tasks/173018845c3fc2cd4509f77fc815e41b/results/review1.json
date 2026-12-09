@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13cc2007-0658-4f9b-8db1-0894ebe7d911",
+    "response_id": "chatcmpl-EtEdrrwpanp82IIQnxwuHw2yEQpN5",
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5077,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3974,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5854
+    }
+  },
+  "received_at": "2026-12-09T18:42:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Gift of Time, Psalm 90:12 quotation",
+        "severity": "minor",
+        "source_quote": "“Teach us to number our days, that we may apply our hearts unto wisdom.”",
+        "suggested_fix": "”Lär oss att räkna våra dagar, så att vi vänder våra hjärtan till vishet.”",
+        "translation_quote": "”Lär oss att räkna våra dagar, så att vi får visa hjärtan.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “To me, this is a verse…”\",\"severity\":\"major\",\"source_quote\":\"“Joshua became a mighty leader of God’s people and a beautiful type of Jesus Christ.”\",\"suggested_fix\":\"استبدل «ومثالًا جميلًا ليسوع المسيح» بـ«ورمزًا جميلًا ليسوع المسيح» للحفاظ على معنى كونه صورةً ترمز إلى المسيح.\",\"translation_quote\":\"«صار قائدًا عظيمًا لشعب الله، ومثالًا جميلًا ليسوع المسيح.»\"},{\"location\":\"Heading 4, paragraph immediately following\",\"severity\":\"major\",\"source_quote\":\"“But until we move forward in the fray, our enemy stays in control.”\",\"suggested_fix\":\"«لكن عدوّنا يظل مسيطرًا إلى أن نمضي قدمًا في خضم المعركة.»\",\"translation_quote\":\"«لكن ما دام عدوّنا يظل مسيطرًا، فلن نتقدم إلى الأمام في خضم المعركة.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1055,
+    "content_evidence_truncated": false,
+    "content_sha256": "facfc14748329ca2f766046bcacc4cc6c29974c3614a078109ea4ce470f29a52",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11257
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"8단락\",\"severity\":\"major\",\"source_quote\":\"When the improbable had become the impossible, then Abraham’s faith was made perfect\",\"suggested_fix\":\"“불가능해 보이던 일이 불가능해졌을 때, 아브라함의 믿음은 온전해졌고 약속이 이루어지리라고 확신했다. 그리고 실제로 그렇게 되었다.”\",\"translation_quote\":\"불가능해 보이던 일이 불가능한 일이 되었을 때, 아브라함의 믿음은 온전해졌고 약속이 이루어지리라고 확신했다. 그리고 실제로 그렇게 되었다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 634,
+    "content_evidence_truncated": false,
+    "content_sha256": "3a3e622ebeba992561b72cfebcae712d5933ec5ad1d6fbb5f3a1762a380e55c7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4277
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

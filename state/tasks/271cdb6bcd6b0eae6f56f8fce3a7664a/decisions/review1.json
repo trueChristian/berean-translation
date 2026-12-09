@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4, quotation beginning «Μακάρια η κατάρρευση κάθε αυτοπεποίθησης»",
+      "severity": "major",
+      "source_quote": "“for I now have the all-sufficient One”",
+      "suggested_fix": "Αντικαταστήστε το «τον Παντοδύναμο» με «Εκείνον που μου αρκεί απόλυτα» (ή άλλη διατύπωση που αποδίδει την επάρκεια, όχι την παντοδυναμία).",
+      "translation_quote": "«γιατί τώρα έχω τον Παντοδύναμο»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

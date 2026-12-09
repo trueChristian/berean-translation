@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant « Un jour, Moïse poserait… »",
+      "severity": "major",
+      "source_quote": "“...at his (Joshua’s) word shall they go out, and at his word shall they come in.”",
+      "suggested_fix": "« … sur son ordre, ils sortiront, et sur son ordre, ils rentreront. »",
+      "translation_quote": "« … c’est sur son ordre [celui de Josué] qu’ils sortiront, et sur son ordre qu’ils rentreront. »"
+    },
+    {
+      "location": "Paragraphe commençant « Nous ne subissons pas… »",
+      "severity": "major",
+      "source_quote": "“They will then creep in and slay us.”",
+      "suggested_fix": "« Puis ils s’insinueront en nous et nous abattront. »",
+      "translation_quote": "« Puis ils s’insinueront en nous et nous tueront. »"
+    },
+    {
+      "location": "Paragraphe commençant « À vous tous qui vous reconnaissez en Josué… »",
+      "severity": "minor",
+      "source_quote": "“The four points I’ve mentioned above were things that were clearly in his life and very applicable to us.”",
+      "suggested_fix": "« Les quatre points mentionnés plus haut étaient clairement présents dans sa vie et s’appliquent très bien à nous. »",
+      "translation_quote": "« Les quatre points que j’ai mentionnés plus haut étaient clairement présents dans sa vie et s’appliquent très bien à nous. »"
+    },
+    {
+      "location": "Paragraphe commençant « À vous tous, “Josués”… »",
+      "severity": "minor",
+      "source_quote": "“But let us ‘wait’ on our face, on the floor of the tabernacle…”",
+      "suggested_fix": "« Mais attendons prosternés, le visage contre le sol du tabernacle… »",
+      "translation_quote": "« Mais “attendons” prosternés, sur le sol du tabernacle… »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

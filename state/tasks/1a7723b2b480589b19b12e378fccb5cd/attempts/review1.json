@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“the saving of God-conscious sinners during revival”\",\"suggested_fix\":\"وفي وصفه خلاص الخطاة الواعين بالله أثناء النهضة، يقول المؤلف:\",\"translation_quote\":\"“خلاص الخطاة الذين أيقظهم الله أثناء النهضة”\"},{\"location\":\"Paragraph 7, Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"“They shall see, eye to eye, when the Lord returneth to Zion”\",\"suggested_fix\":\"«سيرون عيانًا عيانًا حين يرجع الرب إلى صهيون»\",\"translation_quote\":\"«يرون عينًا لعين حين يرجع الرب إلى صهيون»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 773,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0ec09fe2307bc2f5ff7c3b5dfe3466d3e549d83281852a840ede4cb5aa1dcec",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 776,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4733
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "when I was working in the ghetto of Chicago",
+      "suggested_fix": "quando lavoravo nel ghetto di Chicago",
+      "translation_quote": "quando lavoravo nei quartieri poveri di Chicago"
+    },
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "You and your partner can take turns knocking on the doors and meeting the people.",
+      "suggested_fix": "Voi e il vostro compagno potete alternarvi nel bussare alle porte e incontrare le persone.",
+      "translation_quote": "Tu e il tuo compagno potete alternarvi nel bussare alle porte e incontrare le persone."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 연, 두 번째 행\",\"severity\":\"minor\",\"source_quote\":\"Pierce the clouds of nature’s night;\",\"suggested_fix\":\"자연의 밤에 드리운 구름을 꿰뚫어 주소서;\",\"translation_quote\":\"자연의 밤의 구름을 꿰뚫어 주소서;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 331,
+    "content_evidence_truncated": false,
+    "content_sha256": "4f3fd61840d8e814310cecd26fff932e2b2f0a14daef8b125359529a47da034f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 297,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2380
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

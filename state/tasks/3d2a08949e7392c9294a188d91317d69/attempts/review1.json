@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter from Pascagoula, paragraph beginning “What a blessing this last…”; also letter from Troy, paragraph beginning “I have read your magazine…”\",\"severity\":\"major\",\"source_quote\":\"“this last Remnant” / “Your last issue featured”\",\"suggested_fix\":\"Use a Kiswahili expression meaning “the most recent issue” in both places, such as “toleo la hivi karibuni,” rather than “toleo la mwisho.”\",\"translation_quote\":\"“Toleo hili la mwisho la The Remnant” / “Toleo lenu la mwisho lilikuwa na makala”\"},{\"location\":\"Rubio family letter, long paragraph beginning “In the year 1995…”\",\"severity\":\"major\",\"source_quote\":\"“Our Papas are taking their place”\",\"suggested_fix\":\"Clarify that the fathers/husbands in their families are taking their proper roles; for example, “Waume wetu, wakiwa baba, wanachukua nafasi zao.”\",\"translation_quote\":\"“Baba zetu wanachukua nafasi zao”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1003,
+    "content_evidence_truncated": false,
+    "content_sha256": "cf09d7829d3eb5f7c739284dfee4bcb27675c2f91e1e8837e39af75a9fb2baf6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 998,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6773
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

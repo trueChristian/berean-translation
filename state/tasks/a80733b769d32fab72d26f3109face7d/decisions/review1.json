@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Новый веб-сайт Charity Ministries»",
+      "severity": "major",
+      "source_quote": "The new Charity Ministries web site is receiving three thousand solid visits per month",
+      "suggested_fix": "Новый веб-сайт Charity Ministries ежемесячно получает три тысячи реальных посещений со всего мира.",
+      "translation_quote": "Новый веб-сайт Charity Ministries ежемесячно посещают три тысячи человек со всего мира."
+    },
+    {
+      "location": "HTML, заголовок набора 115",
+      "severity": "minor",
+      "source_quote": "THE MAKING OF A PRINCESS",
+      "suggested_fix": "СТАНОВЛЕНИЕ ПРИНЦЕССЫ",
+      "translation_quote": "КАК ВЫРАСТИТЬ ПРИНЦЕССУ"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

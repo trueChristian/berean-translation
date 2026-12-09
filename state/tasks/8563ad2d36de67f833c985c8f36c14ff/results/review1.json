@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ba61319-70c5-4164-9566-9b71310515f4",
+    "response_id": "chatcmpl-EtEdThXQoqkDiefk9EeXYOSiMlYVv",
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2001,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 898,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2947
+    }
+  },
+  "received_at": "2026-12-09T18:43:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, line 2",
+        "severity": "minor",
+        "source_quote": "Pierce the clouds of nature’s night;",
+        "suggested_fix": "Replace with «Διαπέρασε τα σύννεφα της νύχτας της φύσης·» to retain the source’s cloud image without adding rays.",
+        "translation_quote": "διαπέρασε τη νύχτα της φύσης με τις ακτίνες σου·"
+      },
+      {
+        "location": "First stanza, line 4",
+        "severity": "major",
+        "source_quote": "Breathe Your life and spread Your light.",
+        "suggested_fix": "Replace «δώσε μας τη ζωή σου» with «Εμφύσησε τη ζωή σου μέσα μας», preserving the image of breathing life.",
+        "translation_quote": "δώσε μας τη ζωή σου και άπλωσε το φως σου."
+      },
+      {
+        "location": "Second stanza, final two lines",
+        "severity": "major",
+        "source_quote": "Rest upon this congregation, / With the fullness of Your grace.",
+        "suggested_fix": "Replace «Ανάπαυσε πάνω σε αυτή τη σύναξη» with «Αναπαύσου πάνω σε αυτή τη σύναξη», so the Spirit is asked to rest upon the congregation.",
+        "translation_quote": "Ανάπαυσε πάνω σε αυτή τη σύναξη, / με την πληρότητα της χάρης σου."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a9ca610f-70d7-4f97-8046-59060d5a0a50",
+    "response_id": "chatcmpl-EtEhgBFXKwCDmHDHw0Qch6AeHxe3s",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2562,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1459,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3211
+    }
+  },
+  "received_at": "2026-12-09T18:43:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, première strophe",
+        "severity": "minor",
+        "source_quote": "“Hungry, but not for food,”",
+        "suggested_fix": "« Affamée, mais pas d’une faim matérielle, »",
+        "translation_quote": "« Affamée, mais pas de nourriture, »"
+      },
+      {
+        "location": "Poème, dernière strophe",
+        "severity": "minor",
+        "source_quote": "“With His two-edged sword / Cuts open my heart”",
+        "suggested_fix": "« De son épée à deux tranchants / Fend mon cœur »",
+        "translation_quote": "« De son épée à deux tranchants, / Ouvre mon cœur, »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

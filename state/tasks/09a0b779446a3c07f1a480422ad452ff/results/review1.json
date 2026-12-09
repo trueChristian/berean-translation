@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87601806-e0ad-4bee-beb4-b723d7b88b64",
+    "response_id": "chatcmpl-EtEdIRBQFHzQHsm8OKfaW5vKjIBvN",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5699
+    }
+  },
+  "received_at": "2026-12-09T18:42:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "I had to be honest to the Lord’s faithfulness in the past.",
+        "suggested_fix": "Jag måste erkänna Herrens trofasthet i det förflutna.",
+        "translation_quote": "Jag måste vara ärlig inför Herren om hans trofasthet i det förflutna."
+      },
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "the least hindrance to the souls to whom we are ministering",
+        "suggested_fix": "så litet hinder som möjligt för själarna vi tjänar",
+        "translation_quote": "till så litet hinder som möjligt för de människor vi tjänar"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

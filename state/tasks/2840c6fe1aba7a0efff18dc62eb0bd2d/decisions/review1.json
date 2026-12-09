@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "major",
+      "source_quote": "My Lord, and My lord",
+      "suggested_fix": "我的主，和我的主人",
+      "translation_quote": "我的主，我的主"
+    },
+    {
+      "location": "Final paragraph, closing signature",
+      "severity": "major",
+      "source_quote": "Deeply in love with my Lord and my lord,",
+      "suggested_fix": "深深地爱着我的主和我的主人，",
+      "translation_quote": "深深地爱着我的主和我的主，"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

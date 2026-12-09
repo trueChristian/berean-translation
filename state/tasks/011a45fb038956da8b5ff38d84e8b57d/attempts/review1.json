@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"כותרת משנה לסדרה 113\",\"severity\":\"minor\",\"source_quote\":\"YOUNG MEN WHO PLEASED GOD\",\"suggested_fix\":\"בחורים שמצאו חן בעיני אלוהים\",\"translation_quote\":\"צעירים שריצו את אלוהים\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 311,
+    "content_evidence_truncated": false,
+    "content_sha256": "b02457d18d3deeac17e78865b67e9b23d4c62c69584772a416696aca23b40272",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7742
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

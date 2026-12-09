@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “I think some of these thoughts…”",
+      "severity": "major",
+      "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+      "suggested_fix": "“Bwana, ikiwa uwepo wako hauendi pamoja nasi, usinipeleke kutoka hapa.”",
+      "translation_quote": "“Bwana, ikiwa uwepo wako hauendi pamoja nasi, usitupandishe kutoka hapa.”"
+    },
+    {
+      "location": "Section 1, paragraph after heading “1.”",
+      "severity": "major",
+      "source_quote": "“other challenging material that will grow us from ‘a young man’ to a Moses.”",
+      "suggested_fix": "“maandishi mengine yenye changamoto yatakayotukuza kutoka kuwa ‘kijana’ na kuwa Musa” → “maandishi mengine yenye changamoto yatakayotukuza” is not faithful; use “maandishi mengine yenye changamoto yatakayotusaidia kukua kutoka kuwa ‘kijana’ na kuwa Musa.”",
+      "translation_quote": "“maandishi mengine yenye changamoto yatakayotukuza kutoka kuwa ‘kijana’ na kuwa Musa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

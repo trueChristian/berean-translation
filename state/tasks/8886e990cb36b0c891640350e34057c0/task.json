@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6139
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1051,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 799,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6493,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5390,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7544
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “What can save us…” (Acts 16:31 quotation)",
+      "severity": "major",
+      "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
+      "suggested_fix": "״האמינו באדון ישוע המשיח ותיוושעו״",
+      "translation_quote": "״האמינו באדון ישוע ותיוושעו״"
+    },
+    {
+      "location": "HTML, paragraph beginning “How can you believe…” (Ezekiel 36 quotation)",
+      "severity": "major",
+      "source_quote": "“I will put My Spirit within you and cause you to walk in my statutes, and you will keep my judgments and do them.”",
+      "suggested_fix": "״את רוחי אתן בקרבכם, ואגרום לכם ללכת בחוקותיי; תשמרו את משפטיי ותעשו אותם״.",
+      "translation_quote": "״ואת רוחי אתן בקרבכם, ועשיתי את אשר בחוקיי תלכו ומשפטיי תשמרו ועשיתם״."
+    }
+  ],
   "id": "8886e990cb36b0c891640350e34057c0",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "heb",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/91ea944eed401a4c973d8399af6120c4d10cae2c026a5281aae67b674d7092ee.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.088743,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9758af7100223c5c3bec547da78ad616c7ad21b722b0cacb8f044ed094e2dee1",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"“the poisoned missiles shot forth from the batteries of hell”\",\"suggested_fix\":\"Ganti “baterai neraka” dengan “kubu-kubu neraka” agar metafora posisi artileri terdengar wajar dalam bahasa Indonesia.\",\"translation_quote\":\"“anak panah beracun yang ditembakkan dari baterai neraka”\"},{\"location\":\"Paragraf 9\",\"severity\":\"minor\",\"source_quote\":\"“This is an excuse that many allow Satan to make for them.”\",\"suggested_fix\":\"Ubah menjadi “Inilah alasan yang banyak orang biarkan Iblis ajukan sebagai dalih bagi mereka.”\",\"translation_quote\":\"“Inilah alasan yang dibiarkan Iblis kemukakan oleh banyak orang demi mereka.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 768,
+    "content_evidence_truncated": false,
+    "content_sha256": "7eb6ddf992ed77e196e5975fc1142cb9c0eae43e6c2eb1d80fcb9ffc49d5c5c2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5589,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 5586
+      },
+      "total_tokens": 6383
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

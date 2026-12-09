@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second image alt text\",\"severity\":\"minor\",\"source_quote\":\"“A woman wearing a hat and looking into a hand mirror.”\",\"suggested_fix\":\"«Μια γυναίκα με καπέλο κοιτάζεται σε ένα καθρεφτάκι χειρός.»\",\"translation_quote\":\"«Μια γυναίκα με καπέλο κοιτάζει σε έναν καθρεφτάκι χειρός.»\"},{\"location\":\"HTML, Remarks by Finney, paragraph beginning “At that same time”\",\"severity\":\"minor\",\"source_quote\":\"“One holy church, that is really crucified to the world, and the world to them, would do more to recommend Christianity”\",\"suggested_fix\":\"«Μία άγια εκκλησία, πραγματικά σταυρωμένη ως προς τον κόσμο και με τον κόσμο σταυρωμένο ως προς αυτήν, θα έκανε περισσότερα για να προβάλει τον χριστιανισμό»\",\"translation_quote\":\"«Μία άγια εκκλησία, πραγματικά σταυρωμένη ως προς τον κόσμο και με τον κόσμο σταυρωμένο ως προς αυτήν, θα συνιστούσε τον χριστιανισμό»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1286,
+    "content_evidence_truncated": false,
+    "content_sha256": "d462ca337567cb1b780643e84b94518fd2b4039e25d6501aac2bdcd1e9a95402",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1045,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12281
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

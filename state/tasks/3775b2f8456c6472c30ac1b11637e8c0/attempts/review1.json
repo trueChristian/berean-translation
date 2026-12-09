@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 3, Zitat über die Rettung der Sünder\",\"severity\":\"major\",\"source_quote\":\"“Can my God His wrath forbear?”\",\"suggested_fix\":\"„Kann mein Gott seinen Zorn zurückhalten?“\",\"translation_quote\":\"„Kann mein Gott seinen Zorn verzeihn?“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 335,
+    "content_evidence_truncated": false,
+    "content_sha256": "56922452ab840f82e582238487ab0107ad0f88adb293fd4b22bba831ca84a35c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 611,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4652
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

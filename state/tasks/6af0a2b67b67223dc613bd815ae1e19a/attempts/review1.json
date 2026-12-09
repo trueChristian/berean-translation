@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"minor\",\"source_quote\":\"Seed Sower Award\",\"suggested_fix\":\"Auszeichnung für den Sämann\",\"translation_quote\":\"Säer des Samens\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 228,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c8961a8af59f014a4f81d0a631cead674e730b0064de616c1923b8202cd7fff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7801
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ας εξετάσουμε λίγο βαθύτερα…»",
+      "severity": "minor",
+      "source_quote": "“I would rather see a sermon, than hear one any day”",
+      "suggested_fix": "«Θα προτιμούσα να δω ένα κήρυγμα παρά να ακούσω ένα, οποιαδήποτε μέρα»",
+      "translation_quote": "«Θα προτιμούσα να δω ένα κήρυγμα παρά να ακούσω ένα οποιαδήποτε μέρα»"
+    },
+    {
+      "location": "Heading «Πράο πνεύμα», first sentence of paragraph",
+      "severity": "minor",
+      "source_quote": "“Someone who is meek has given up.”",
+      "suggested_fix": "«Ο πράος άνθρωπος έχει παραιτηθεί από τα δικαιώματά του»",
+      "translation_quote": "«Ο πράος άνθρωπος έχει παραιτηθεί.»"
+    },
+    {
+      "location": "Closing paragraph",
+      "severity": "minor",
+      "source_quote": "“the beggarly elements of the women of the world”",
+      "suggested_fix": "«τα ευτελή στοιχεία των γυναικών του κόσμου»",
+      "translation_quote": "«τα φτωχά στοιχεία των γυναικών του κόσμου»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

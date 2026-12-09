@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a8aed9c-2d01-46cc-beea-08de4c92e6a5",
+    "response_id": "chatcmpl-EtEfO15nbRA4F2AxVvn9UxmwR1Qhg",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4499
+    }
+  },
+  "received_at": "2026-12-09T18:42:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7, quoted club rule",
+        "severity": "major",
+        "source_quote": "Nobody act big, nobody act small, everybody act medium.",
+        "suggested_fix": "Que nadie se las dé de importante, que nadie se haga menos, que todos se mantengan en un término medio.",
+        "translation_quote": "Que nadie se las dé de importante, que nadie se haga menos, que todos actúen con naturalidad."
+      },
+      {
+        "location": "HTML, paragraph 4, quoted passage",
+        "severity": "minor",
+        "source_quote": "Blessed bankruptcy",
+        "suggested_fix": "Bendita bancarrota",
+        "translation_quote": "Bendida bancarrota"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

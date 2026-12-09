@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 1, line 3\",\"severity\":\"major\",\"source_quote\":\"“The angry, the ugly, the frightened, confused;”\",\"suggested_fix\":\"“Wenye hasira, wasio na mvuto, walioogopa, waliochanganyikiwa;”\",\"translation_quote\":\"“Wenye hasira, wabaya, walioogopa, waliochanganyikiwa;”\"},{\"location\":\"Poem, stanza 5, line 4\",\"severity\":\"major\",\"source_quote\":\"“The lesbian, the hippie just ‘tryin’ to be real,’”\",\"suggested_fix\":\"“Msagaji, hippie anayejitahidi tu ‘kuwa halisi,’”\",\"translation_quote\":\"“Msagaji, mhuni anayejitahidi tu ‘kuwa halisi,’”\"},{\"location\":\"Poem, stanza 7, line 4\",\"severity\":\"minor\",\"source_quote\":\"“A toy, or a promise of some special gift.”\",\"suggested_fix\":\"“Kifaa cha kuchezea, au ahadi ya zawadi ya pekee.”\",\"translation_quote\":\"“Toyi, au ahadi ya zawadi ya pekee.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 909,
+    "content_evidence_truncated": false,
+    "content_sha256": "06633083e7bc1fb92b34d463968fe2852a653f822b5e503a372a14681d145a1d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4030
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

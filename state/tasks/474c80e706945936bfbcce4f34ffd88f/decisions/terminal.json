@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 1",
+      "severity": "minor",
+      "source_quote": "On the verge of His crucifixion",
+      "suggested_fix": "Kurz vor seiner Kreuzigung",
+      "translation_quote": "Am Vorabend seiner Kreuzigung"
+    },
+    {
+      "location": "HTML, Absatz 6",
+      "severity": "minor",
+      "source_quote": "useful in the economy of the kingdom",
+      "suggested_fix": "im Gefüge des Königreichs nützlich",
+      "translation_quote": "im Haushalt des Königreichs ... nützlich"
+    },
+    {
+      "location": "HTML, Absatz 7",
+      "severity": "minor",
+      "source_quote": "utterly human methodologies",
+      "suggested_fix": "durch und durch menschliche Methoden",
+      "translation_quote": "zutiefst menschliche Methoden"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

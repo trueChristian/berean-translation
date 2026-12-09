@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primeira estrofe, verso 6\",\"severity\":\"minor\",\"source_quote\":\"As a gracious shower descend,\",\"suggested_fix\":\"Desce como uma chuva de graça,\",\"translation_quote\":\"Desce como chuva abundante,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 271,
+    "content_evidence_truncated": false,
+    "content_sha256": "d98353ef99458c39c2fb69aaabc1ee36f930e03c3c8cc1a101d6eb1c14a3a410",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 454,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 371,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2366
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

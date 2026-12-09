@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "minor",
+      "source_quote": "It is a dreadful fact, that pride is one of the commonest sins which beset human nature.",
+      "suggested_fix": "Страшный факт состоит в том, что гордость — один из самых распространённых грехов, тяготеющих над человеческой природой.",
+      "translation_quote": "Ужасно осознавать, что гордость — один из самых распространённых грехов, тяготеющих над человеческой природой."
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "Of all garments, none is so graceful, none wears so well, and none is so rare, as true humility.",
+      "suggested_fix": "Ни одна одежда не выглядит столь изящно, не сохраняет свой вид так долго и не встречается так редко, как истинное смирение.",
+      "translation_quote": "Ни одна одежда не выглядит столь изящно, не носится так хорошо и не встречается так редко, как истинное смирение."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

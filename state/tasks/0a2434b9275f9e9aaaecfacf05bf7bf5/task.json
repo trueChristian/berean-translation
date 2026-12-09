@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1475
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 602,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1704,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 601,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2306
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, third paragraph (poem), first line",
+      "severity": "minor",
+      "source_quote": "He went before the face of the Lord",
+      "suggested_fix": "그는 주님보다 앞서 나아가",
+      "translation_quote": "그는 주님의 앞에 나아가"
+    }
+  ],
+  "finished_at": "2026-12-09T18:42:26+00:00",
   "id": "0a2434b9275f9e9aaaecfacf05bf7bf5",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/396a2c09fcecf43fd60202ed5388abbf6dcc049a8b2299e3a7031e9b2c0c5b00.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.085813,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "be57971bc26928a561420ef171b6096b2cce252f114b8b320fa3d944b6e71069",
   "translation_model_actual": "gpt-6-luna"

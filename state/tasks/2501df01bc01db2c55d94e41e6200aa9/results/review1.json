@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de71163c-f172-4d2b-9363-6033e2629d9e",
+    "response_id": "chatcmpl-EtEczqO28jBDdxo0EdRIo68qLevKV",
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3065
+    }
+  },
+  "received_at": "2026-12-09T18:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, tercera estrofa",
+        "severity": "minor",
+        "source_quote": "Drowning in sorrow of mind —",
+        "suggested_fix": "Ahogándose en la tristeza de su mente —",
+        "translation_quote": "Ahogándose en la tristeza de su mente —"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

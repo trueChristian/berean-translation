@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ: নদীর ধারের শিশুদের আঠা ব্যবহার\",\"severity\":\"major\",\"source_quote\":\"The children on the river inhale 65 bags daily of glue.\",\"suggested_fix\":\"নদীর ধারের শিশুরা প্রতিদিন আঠার ৬৫টি প্যাকেটের বাষ্প শ্বাসের সঙ্গে টানে।\",\"translation_quote\":\"নদীর ধারের শিশুরা প্রতিদিন 65টি আঠার প্যাকেটের গন্ধ শোঁকে।\"},{\"location\":\"অনুচ্ছেদ: লিমার নদীর তীরের শিশুদের বর্ণনা\",\"severity\":\"major\",\"source_quote\":\"They have some pretty serious needs. Very immoral. They have no parents.\",\"suggested_fix\":\"তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক। তাদের কোনো বাবা-মা নেই।\",\"translation_quote\":\"তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক পরিবেশে থাকে। তাদের কোনো বাবা-মা নেই।\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1394,
+    "content_evidence_truncated": false,
+    "content_sha256": "4859c72cae8b2002846d59e99c63e84f1c8a9628fb5fafaa2756c94ae3692dc5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8508
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

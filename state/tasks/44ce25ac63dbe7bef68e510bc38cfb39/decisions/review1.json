@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "John D. Martin section, Beatitudes paragraph on persecution",
+      "severity": "major",
+      "source_quote": "“Blessed are they which are persecuted for righteousness’ sake”—If we are truly following Christ and advancing His kingdom, we can expect opposition.",
+      "suggested_fix": "“Heri wanaoteswa kwa ajili ya haki”—Tukimfuata Kristo kweli na kuendeleza ufalme wake, tunaweza kutarajia upinzani.",
+      "translation_quote": "“Heri wenye kuudhiwa kwa ajili ya haki”—Tukimfuata Kristo kweli na kuendeleza ufalme wake, tunaweza kutarajia upinzani."
+    },
+    {
+      "location": "Introduction, opening paragraph",
+      "severity": "minor",
+      "source_quote": "We heard many inspiring, challenging, and convicting messages",
+      "suggested_fix": "Tulisikia jumbe nyingi zenye kututia moyo, kutupa changamoto, na kutuchochea kutafakari na kutubu",
+      "translation_quote": "Tulisikia jumbe nyingi zenye kututia moyo, kutupa changamoto, na kutuhukumu"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

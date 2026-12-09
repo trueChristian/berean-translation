@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b1eadd42-597f-4dc9-a39f-aeb2e2ce1530",
+    "response_id": "chatcmpl-EtEedADyqMTOfv2iQ8KELs7iX4PPj",
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5928,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4825,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6640
+    }
+  },
+  "received_at": "2026-12-09T18:43:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “प्रार्थना से आत्मा…”",
+        "severity": "minor",
+        "source_quote": "a sweeter balm of hope to be shed upon your soul",
+        "suggested_fix": "आशा का और मधुर मरहम आपकी आत्मा पर उँडेला जाए",
+        "translation_quote": "आशा के और मधुर मरहम के लिए, जो आपकी आत्मा पर उँडे़ला जाए"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

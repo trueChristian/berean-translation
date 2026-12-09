@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "8단락",
+      "severity": "major",
+      "source_quote": "When the improbable had become the impossible, then Abraham’s faith was made perfect",
+      "suggested_fix": "“불가능해 보이던 일이 불가능해졌을 때, 아브라함의 믿음은 온전해졌고 약속이 이루어지리라고 확신했다. 그리고 실제로 그렇게 되었다.”",
+      "translation_quote": "불가능해 보이던 일이 불가능한 일이 되었을 때, 아브라함의 믿음은 온전해졌고 약속이 이루어지리라고 확신했다. 그리고 실제로 그렇게 되었다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

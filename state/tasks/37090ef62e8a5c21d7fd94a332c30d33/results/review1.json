@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18b30ec5-2a6b-45b4-8f15-7fade88cace4",
+    "response_id": "chatcmpl-EtEfNBMN5Hp900Tv8rZsRpVQYmO8A",
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12316
+    }
+  },
+  "received_at": "2026-12-09T18:42:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Your house is too plain”",
+        "severity": "minor",
+        "source_quote": "“Your house is too plain” said the proud old World,",
+        "suggested_fix": "«Tu casa es demasiado sencilla», dijo el orgulloso y viejo Mundo,",
+        "translation_quote": "«Tu casa es demasiado sencilla», dijo el orgulloso Mundo,"
+      },
+      {
+        "location": "Poem, stanza beginning “But some were away”",
+        "severity": "minor",
+        "source_quote": "But some were away at the midnight bowl,",
+        "suggested_fix": "Pero algunos estaban en la bolera a medianoche,",
+        "translation_quote": "Pero algunos estaban en el boliche a medianoche,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

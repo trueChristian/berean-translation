@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Answer to “Would you make us all into Methodists?”\",\"severity\":\"major\",\"source_quote\":\"“used to have power with God in prayer”\",\"suggested_fix\":\"Remplacer « avaient le pouvoir de prier auprès de Dieu » par « avaient de l’efficacité auprès de Dieu dans la prière » pour rendre l’idée d’une prière puissante et efficace.\",\"translation_quote\":\"« avaient le pouvoir de prier auprès de Dieu »\"},{\"location\":\"Remarks (by Finney), final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“They are so stumbled by old professors that many of them do more hurt than good.”\",\"suggested_fix\":\"Remplacer « Les anciens croyants les font tant trébucher » par « Les chrétiens de longue date les font tant trébucher » afin de rendre le sens de « old professors ».\",\"translation_quote\":\"« Les anciens croyants les font tant trébucher »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 937,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5da83c15e98d62e1113f3c983b9f9d79dd8bb3d3a270bd0ab2b11f12d67d4b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10498
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

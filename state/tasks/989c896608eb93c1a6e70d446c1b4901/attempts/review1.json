@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second poem, opening and first three lines of the emphasized stanza\",\"severity\":\"minor\",\"source_quote\":\"O Master, grant that I may not so much seek / To be consoled...as to console / To be understood...as to understand / To be loved...as to love\",\"suggested_fix\":\"О Владыка, даруй мне стремиться не столько к утешению... сколько утешать; не столько к пониманию... сколько понимать; не столько к любви... сколько любить\",\"translation_quote\":\"О Владыка, даруй мне не столько стремиться / Чтобы меня утешали... сколько утешать / Чтобы меня понимали... сколько понимать / Чтобы меня любили... сколько любить\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 928,
+    "content_evidence_truncated": false,
+    "content_sha256": "5d0ececbbf8790cc49f69349d3da4dd301fad9079d201d69250392026095119e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 643,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1716,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 613,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2546
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

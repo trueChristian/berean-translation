@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Last poem stanza, final line\",\"severity\":\"major\",\"source_quote\":\"Against the velvet roses calling thee.\",\"suggested_fix\":\"Dhidi ya waridi za velvet zinazokuita.\",\"translation_quote\":\"Dhidi ya maridi ya velvet yanayokuita.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 302,
+    "content_evidence_truncated": false,
+    "content_sha256": "99bc54d5495d093c28363bfe62e312105208b13c86968c16d013c21118785bac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 505,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1096,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2704
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

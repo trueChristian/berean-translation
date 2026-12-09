@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, second stanza, opening line",
+      "severity": "major",
+      "source_quote": "O Master, grant that I may not so much seek",
+      "suggested_fix": "يا سيدي، امنحني ألا أسعى إلى أن أُعزّى بقدر ما أسعى إلى أن أُعزّي",
+      "translation_quote": "يا سيدي، امنحني ألا أسعى كثيرًا"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

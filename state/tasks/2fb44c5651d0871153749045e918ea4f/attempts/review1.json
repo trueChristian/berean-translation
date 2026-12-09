@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تقتبس فيلبي 2:3-4\",\"severity\":\"minor\",\"source_quote\":\"Let nothing be done through strife or vainglory\",\"suggested_fix\":\"<em>«لا تفعلوا شيئًا بتحزّب أو بعُجب، بل بتواضع، حاسبين بعضكم البعض أفضل من أنفسكم. لا تنظروا كل واحد إلى ما هو لنفسه، بل كل واحد إلى ما هو لآخرين أيضًا».</em>\",\"translation_quote\":\"«لا شيئًا بتحزب أو بعجب، بل بتواضع، حاسبين بعضكم البعض أفضل من أنفسهم.\"},{\"location\":\"العنوان الفرعي قبل صورة الكرسي\",\"severity\":\"minor\",\"source_quote\":\"Destroy the self life\",\"suggested_fix\":\"دمّروا حياة الذات\",\"translation_quote\":\"دمّروا حياة الذات\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 896,
+    "content_evidence_truncated": false,
+    "content_sha256": "836ad2b6429657365623e06f0fd22c000251929f09f205f07a96ba05b830c3ad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9212,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8109,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10096
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

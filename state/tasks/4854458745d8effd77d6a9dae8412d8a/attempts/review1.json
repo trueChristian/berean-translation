@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Laatste alinea\",\"severity\":\"minor\",\"source_quote\":\"none wears so well\",\"suggested_fix\":\"dat zo lang mooi blijft\",\"translation_quote\":\"dat zo goed blijft dragen\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 239,
+    "content_evidence_truncated": false,
+    "content_sha256": "95d37794c6159cf49cae73a911a23e06187574f32c030d9681f83857a4d013b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 380,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 309,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2378
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

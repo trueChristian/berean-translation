@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4bade1c0-37b8-47a3-b39f-d7a04db3b8b2",
+    "response_id": "chatcmpl-EtEgoLdEG9LlEaJ7hg1DGWASyIdYq",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3076
+    }
+  },
+  "received_at": "2026-12-09T18:43:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third stanza, line 2",
+        "severity": "major",
+        "source_quote": "We cannot call it less than godless sin",
+        "suggested_fix": "ولا يمكننا أن نعدّها أقل من خطيئة آثمة أمام الله",
+        "translation_quote": "ولا يمكننا أن نعدّها أقل من خطيئة لا تعرف الله"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79563c12-d801-4048-bfb3-1d5582ec8fb9",
+    "response_id": "chatcmpl-EtEfD948dq14G54pyJyuE6k7MBZ02",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3874
+    }
+  },
+  "received_at": "2026-12-09T18:42:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, “No one moved for twenty minutes” 단락",
+        "severity": "major",
+        "source_quote": "Mose dismissed the meeting for any who wanted to leave.",
+        "suggested_fix": "모세는 떠나고 싶은 사람은 가도 좋다고 알렸습니다.",
+        "translation_quote": "모세는 떠나고 싶은 사람들은 가도 좋다며 모임을 마쳤습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

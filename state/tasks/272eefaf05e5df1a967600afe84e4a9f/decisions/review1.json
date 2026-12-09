@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Title and closing signature",
+      "severity": "major",
+      "source_quote": "Title: “My Lord, and My lord”; closing: “Deeply in love with my Lord and my lord,”",
+      "suggested_fix": "Preserve the distinction between Christ as “my Lord” and the husband as “my lord,” for example: title “אדוני ואדוני הארצי”; closing “אוהבת מעומק לבי את אדוני ואת אדוני הארצי,”",
+      "translation_quote": "Title: “אדוני, ואדוני”; closing: “אוהבת מעומק לבי את אדוני ואת אדוני,”"
+    },
+    {
+      "location": "Paragraph beginning “A few months ago…”",
+      "severity": "major",
+      "source_quote": "“If I have no conviction of any sin”",
+      "suggested_fix": "Replace “איני חשה אשמה על חטא כלשהו” with “אם איני משוכנעת שחטאתי” to convey lack of conviction about having sinned, rather than lack of guilt.",
+      "translation_quote": "“אם איני חשה אשמה על חטא כלשהו”"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“It humbles me.”",
+      "suggested_fix": "Replace “הדבר משפיל אותי” with “הדבר מעורר בי ענווה.”",
+      "translation_quote": "“הדבר משפיל אותי.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "495339e1-5380-498e-8906-0ac89ff1e517",
+    "response_id": "chatcmpl-EtEeBXILIHeLf80PD8dLxQ4HDmFkD",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2310,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1207,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2897
+    }
+  },
+  "received_at": "2026-12-09T18:43:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 2문단",
+        "severity": "minor",
+        "source_quote": "fellowship based around a person/personality",
+        "suggested_fix": "<em>한 인물/개성</em>을 중심으로 한 교제",
+        "translation_quote": "<em>한 인물/인품</em>을 중심으로 한 교제"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

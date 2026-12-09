@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 3, line 2\",\"severity\":\"minor\",\"source_quote\":\"We cannot call it less than godless sin\",\"suggested_fix\":\"Não podemos chamá-lo de outra coisa senão pecado contrário a Deus\",\"translation_quote\":\"Não podemos chamá-lo de outra coisa senão pecado ímpio\"},{\"location\":\"Poem, stanza 5, line 1\",\"severity\":\"minor\",\"source_quote\":\"A heart with not a thought for me or mine\",\"suggested_fix\":\"Um coração que não pense em mim nem no que é meu\",\"translation_quote\":\"Um coração sem pensar em mim ou no que é meu\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d1efd311b53c3431199bdb1a234f00e180bb7b628e9de7c7500ba0268849075",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2970
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

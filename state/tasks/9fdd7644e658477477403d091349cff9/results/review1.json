@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "265c62aa-7053-403c-90a0-d19e77556ac1",
+    "response_id": "chatcmpl-EtF3SFFGxoFcTbSD2XajXuA9EoBIN",
+    "usage": {
+      "completion_tokens": 146,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3488
+      },
+      "total_tokens": 3637
+    }
+  },
+  "received_at": "2026-12-09T18:43:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 4",
+        "severity": "major",
+        "source_quote": "“Mission” trips are not enhanced by being rich men’s playgrounds (rich men are already preoccupied with needle eyes).",
+        "suggested_fix": "„Missionsreisen“ werden nicht dadurch aufgewertet, dass sie zu Spielplätzen für reiche Leute werden (reiche Leute sind ohnehin schon mit Nadelöhren beschäftigt).",
+        "translation_quote": "Missionsreisen werden nicht dadurch aufgewertet, dass sie zu Spielplätzen für reiche Leute werden (reiche Leute sind ohnehin schon mit Nadelöhren beschäftigt)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

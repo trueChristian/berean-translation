@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первое четверостишие, строка 2\",\"severity\":\"minor\",\"source_quote\":\"To follow His precepts, to heed and obey,\",\"suggested_fix\":\"Чтобы следовать Его заповедям, внимать им и повиноваться,\",\"translation_quote\":\"Чтобы следовать Его заповедям, внимать Ему и повиноваться,\"},{\"location\":\"Третье четверостишие, строка 1\",\"severity\":\"minor\",\"source_quote\":\"If Christ is my life, I'd be burdened with prayer\",\"suggested_fix\":\"Если Христос — моя жизнь, я чувствовал бы бремя молитвы\",\"translation_quote\":\"Если Христос — моя жизнь, я с усердием молился бы\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 856,
+    "content_evidence_truncated": false,
+    "content_sha256": "af82f07fef613850140305ba4527bf91c750555736f0f6de567bc9e52102dfa0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2331
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

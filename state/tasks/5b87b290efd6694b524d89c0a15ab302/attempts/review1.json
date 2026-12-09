@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Betraktninger (av Finney), avsnittet som begynner «Samtidig ville kristne»\",\"severity\":\"major\",\"source_quote\":\"One holy church, that is really crucified to the world, and the world to them\",\"suggested_fix\":\"Én hellig kirke, virkelig død for verden, og verden død for den, ville gjøre mer for å anbefale kristendommen …\",\"translation_quote\":\"Én hellig kirke, virkelig korsfestet for verden, og med verden korsfestet for den, ville gjøre mer for å anbefale kristendommen\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 561,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c442fa6208ebeb27505e2b1ae411bc4b7371c5cf929174869eed99267a6cda8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9573,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8470,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10244
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "title; paragraph beginning “남편이 죄를 용서할 수 있다는 말은 아닙니다”; paragraph beginning “사랑하는 자매 여러분”; closing signature",
+      "severity": "major",
+      "source_quote": "Title: “My Lord, and My lord”; body: “they ARE our earthly lord”; closing: “Deeply in love with my Lord and my lord”",
+      "suggested_fix": "대소문자로 구별되는 원문의 ‘Lord’(하나님)와 ‘lord’(남편)의 대비를 한국어에서도 살려 주세요. 예: 제목 “나의 주님, 그리고 나의 주인”, 본문의 “남편은 우리의 지상의 주인입니다”, 서명 “저의 주님과 제 주인을 깊이 사랑하며,”",
+      "translation_quote": "Title: “나의 주님, 그리고 나의 주님”; body: “남편은 우리의 지상에서의 주님입니다”; closing: “저의 주님과 제 주님을 깊이 사랑하며,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

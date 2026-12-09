@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d0a7a3d-3bb7-434b-b3af-a530728ca277",
+    "response_id": "chatcmpl-EtEdNqAR2lAFWrtg25oWYYrABnSPM",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4031,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2928,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4799
+    }
+  },
+  "received_at": "2026-12-09T18:43:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7, quotation of Isaiah 52:8",
+        "severity": "major",
+        "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).",
+        "suggested_fix": "«Увидят они глаз в глаз, когда Господь возвратится на Сион» (Ис. 52:8).",
+        "translation_quote": "«Увидят они очами своими, что Господь возвращается на Сион» (Ис. 52:8)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

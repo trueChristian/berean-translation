@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, second stanza",
+      "severity": "major",
+      "source_quote": "Or just too busy to point the way / To become / Unlost.",
+      "suggested_fix": "Of het gewoon te druk hebben om haar de weg te wijzen / Zodat ze / De weg terug kan vinden.",
+      "translation_quote": "Of het gewoon te druk hebben om de weg te wijzen / Om zelf / De weg terug te vinden."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “To me, this is a verse…”",
+      "severity": "major",
+      "source_quote": "“Joshua became a mighty leader of God’s people and a beautiful type of Jesus Christ.”",
+      "suggested_fix": "استبدل «ومثالًا جميلًا ليسوع المسيح» بـ«ورمزًا جميلًا ليسوع المسيح» للحفاظ على معنى كونه صورةً ترمز إلى المسيح.",
+      "translation_quote": "«صار قائدًا عظيمًا لشعب الله، ومثالًا جميلًا ليسوع المسيح.»"
+    },
+    {
+      "location": "Heading 4, paragraph immediately following",
+      "severity": "major",
+      "source_quote": "“But until we move forward in the fray, our enemy stays in control.”",
+      "suggested_fix": "«لكن عدوّنا يظل مسيطرًا إلى أن نمضي قدمًا في خضم المعركة.»",
+      "translation_quote": "«لكن ما دام عدوّنا يظل مسيطرًا، فلن نتقدم إلى الأمام في خضم المعركة.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

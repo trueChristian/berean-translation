@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Cuerpo, párrafo 5\",\"severity\":\"minor\",\"source_quote\":\"Tricky Tricki complex.\",\"suggested_fix\":\"El complejo complicado de Tricki.\",\"translation_quote\":\"El complejo de Tricki.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 254,
+    "content_evidence_truncated": false,
+    "content_sha256": "43075b00574ad08c0eb95e75d6239e316abb2e4e6ead035ee5599a05007b9f82",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 829,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4242
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

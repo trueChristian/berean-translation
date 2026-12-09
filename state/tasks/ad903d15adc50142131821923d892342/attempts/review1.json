@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 3, quoted passage\",\"severity\":\"major\",\"source_quote\":\"God uses the man whom he has crushed until he is nothing but a doormat for people to walk on in order that they might come to Jesus.\",\"suggested_fix\":\"Dio si serve dell’uomo che ha schiacciato finché non è altro che uno zerbino su cui la gente cammina, affinché quelle persone possano venire a Gesù.\",\"translation_quote\":\"Dio si serve dell’uomo che ha schiacciato finché non è altro che uno zerbino su cui la gente cammina, affinché possa venire a Gesù.\"},{\"location\":\"HTML paragraph 7, children’s club rule\",\"severity\":\"major\",\"source_quote\":\"Nobody act big, nobody act small, everybody act medium.\",\"suggested_fix\":\"Nessuno faccia il gradasso, nessuno faccia il piccolo, tutti si comportino a metà.\",\"translation_quote\":\"Nessuno faccia il gradasso, nessuno si sminuisca, tutti si comportino normalmente.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 970,
+    "content_evidence_truncated": false,
+    "content_sha256": "2829f464c0a8b2f95fc916f4ba028d3d5bfef2ebba94863d836c3aa8e05a3fa3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4877
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

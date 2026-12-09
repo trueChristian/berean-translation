@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "While that sounds good and looks good on paper",
+      "suggested_fix": "ومع أن ذلك يبدو حسنًا عند سماعه ويبدو حسنًا على الورق",
+      "translation_quote": "ومع أن ذلك يبدو حسنًا ويبدو حسنًا على الورق"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

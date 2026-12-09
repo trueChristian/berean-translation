@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a29fc9ac-1876-4732-95ea-3ff07ce6effe",
+    "response_id": "chatcmpl-EtEd3aWtb5hqgFcO3Uxp6GjxhExN1",
+    "usage": {
+      "completion_tokens": 1005,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7893
+    }
+  },
+  "received_at": "2026-12-09T18:43:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning ״הבה נעמיק מעט בעדותם״",
+        "severity": "major",
+        "source_quote": "“The Bible refers to this hidden man as a beautifying adornment. This holy adornment far surpasses pretty hair and make-up.”",
+        "suggested_fix": "Replace ״העד הקדוש הזה״ with ״העדי הקדוש הזה״ so the sentence refers to an adornment, not a witness.",
+        "translation_quote": "״התנ״ך מתאר את האדם הנסתר הזה כעדי יפה. העד הקדוש הזה עולה בהרבה על שיער יפה ואיפור.״"
+      },
+      {
+        "location": "Paragraph beginning ״הבה נעמיק מעט בעדותם״, quotation from Ephesians 4:24",
+        "severity": "major",
+        "source_quote": "“which after God is created in righteousness and true holiness.”",
+        "suggested_fix": "Replace ״אשר נברא בדמות אלוהים בצדקה ובקדושה של האמת״ with ״אשר נברא על פי אלוהים בצדקה ובקדושה אמיתית״ to preserve the printed meaning of “after God” and “true holiness.”",
+        "translation_quote": "״אשר נברא בדמות אלוהים בצדקה ובקדושה של האמת״"
+      },
+      {
+        "location": "Paragraph beginning ״אלוהים רוצה להשתמש בחייך הקדושים״",
+        "severity": "minor",
+        "source_quote": "“he will be convicted, challenged and drawn to the Lord.”",
+        "suggested_fix": "Replace ״הוא יורשע״ with ״הוא ייווכח״ or ״מצפונו ייסר אותו״ to convey spiritual conviction rather than legal condemnation.",
+        "translation_quote": "״הוא יורשע, יאותגר ויימשך אל האדון״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

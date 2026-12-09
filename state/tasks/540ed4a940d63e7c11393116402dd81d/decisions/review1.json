@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "John D. Martin section, paragraph beginning “Selig sind die Friedensstifter”",
+      "severity": "major",
+      "source_quote": "“and hath committed unto us the word of reconciliation.”",
+      "suggested_fix": "„und hat uns das Wort der Versöhnung anvertraut.“",
+      "translation_quote": "„und hat das Wort der Versöhnung in uns gelegt.“"
+    },
+    {
+      "location": "David Janzen section, opening paragraph",
+      "severity": "minor",
+      "source_quote": "“what really does it look like in action?”",
+      "suggested_fix": "„aber wie zeigt sich echter Glaube wirklich im Handeln?“",
+      "translation_quote": "„aber wie sieht er sich im Handeln wirklich aus?“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

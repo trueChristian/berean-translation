@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״הבה נעמיק מעט בעדותם״",
+      "severity": "major",
+      "source_quote": "“The Bible refers to this hidden man as a beautifying adornment. This holy adornment far surpasses pretty hair and make-up.”",
+      "suggested_fix": "Replace ״העד הקדוש הזה״ with ״העדי הקדוש הזה״ so the sentence refers to an adornment, not a witness.",
+      "translation_quote": "״התנ״ך מתאר את האדם הנסתר הזה כעדי יפה. העד הקדוש הזה עולה בהרבה על שיער יפה ואיפור.״"
+    },
+    {
+      "location": "Paragraph beginning ״הבה נעמיק מעט בעדותם״, quotation from Ephesians 4:24",
+      "severity": "major",
+      "source_quote": "“which after God is created in righteousness and true holiness.”",
+      "suggested_fix": "Replace ״אשר נברא בדמות אלוהים בצדקה ובקדושה של האמת״ with ״אשר נברא על פי אלוהים בצדקה ובקדושה אמיתית״ to preserve the printed meaning of “after God” and “true holiness.”",
+      "translation_quote": "״אשר נברא בדמות אלוהים בצדקה ובקדושה של האמת״"
+    },
+    {
+      "location": "Paragraph beginning ״אלוהים רוצה להשתמש בחייך הקדושים״",
+      "severity": "minor",
+      "source_quote": "“he will be convicted, challenged and drawn to the Lord.”",
+      "suggested_fix": "Replace ״הוא יורשע״ with ״הוא ייווכח״ or ״מצפונו ייסר אותו״ to convey spiritual conviction rather than legal condemnation.",
+      "translation_quote": "״הוא יורשע, יאותגר ויימשך אל האדון״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

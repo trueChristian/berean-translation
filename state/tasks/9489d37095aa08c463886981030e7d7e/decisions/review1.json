@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "诗歌第5节，第3行",
+      "severity": "major",
+      "source_quote": "The gay man, the biker in leather and steel,",
+      "suggested_fix": "同性恋男子、穿着皮衣骑着钢铁坐骑的骑士；",
+      "translation_quote": "穿着皮衣、骑着钢铁坐骑的同性恋男子；"
+    },
+    {
+      "location": "诗歌第6节，第2行",
+      "severity": "minor",
+      "source_quote": "The self-sufficient know-it-all, the snobby church crowd;",
+      "suggested_fix": "自给自足、自以为无所不知的人，自命不凡的教会人群；",
+      "translation_quote": "自以为无所不知、自命不凡的教会人群；"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

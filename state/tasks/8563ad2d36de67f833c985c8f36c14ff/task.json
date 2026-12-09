@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 1647
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 946,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 639,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2001,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 898,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2947
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First stanza, line 2",
+      "severity": "minor",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "Replace with «Διαπέρασε τα σύννεφα της νύχτας της φύσης·» to retain the source’s cloud image without adding rays.",
+      "translation_quote": "διαπέρασε τη νύχτα της φύσης με τις ακτίνες σου·"
+    },
+    {
+      "location": "First stanza, line 4",
+      "severity": "major",
+      "source_quote": "Breathe Your life and spread Your light.",
+      "suggested_fix": "Replace «δώσε μας τη ζωή σου» with «Εμφύσησε τη ζωή σου μέσα μας», preserving the image of breathing life.",
+      "translation_quote": "δώσε μας τη ζωή σου και άπλωσε το φως σου."
+    },
+    {
+      "location": "Second stanza, final two lines",
+      "severity": "major",
+      "source_quote": "Rest upon this congregation, / With the fullness of Your grace.",
+      "suggested_fix": "Replace «Ανάπαυσε πάνω σε αυτή τη σύναξη» with «Αναπαύσου πάνω σε αυτή τη σύναξη», so the Spirit is asked to rest upon the congregation.",
+      "translation_quote": "Ανάπαυσε πάνω σε αυτή τη σύναξη, / με την πληρότητα της χάρης σου."
+    }
+  ],
   "id": "8563ad2d36de67f833c985c8f36c14ff",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ell",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3b9d83d5a720180517e49d6e15454cfa3883c05a4d8eacdc13bf5ddbe0bbe354.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.085934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6aa1b9b7d41950ccdbc0226e58bab7bc619f5520924ba46580d31332823262e3",
   "translation_model_actual": "gpt-6-luna"

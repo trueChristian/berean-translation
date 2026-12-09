@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Der Schatz der Charakterbildung bei den Kindern”\",\"severity\":\"minor\",\"source_quote\":\"“a by-product of homeschooling is that the children know each other so well”\",\"suggested_fix\":\"„eine Folge des Hausunterrichts ist, dass die Kinder einander so gut kennen“\",\"translation_quote\":\"„eine Nebenwirkung des Hausunterrichts ist, dass die Kinder einander sehr gut kennen“\"},{\"location\":\"Editor’s closing comment in the first blockquote\",\"severity\":\"minor\",\"source_quote\":\"“Others may be dealing with areas of disease in their bodies”\",\"suggested_fix\":\"„Andere mögen mit Krankheiten in ihrem Körper zu kämpfen haben“\",\"translation_quote\":\"„Andere mögen mit Krankheitsbereichen in ihrem Körper zu kämpfen haben“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 835,
+    "content_evidence_truncated": false,
+    "content_sha256": "c9f6278ec9af4a612cd24e6a4eabeb9b85be0f6dd84b4ea8c53d2a1c03f87859",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9743
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

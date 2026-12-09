@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "source.title; opening welcome paragraph",
+      "severity": "major",
+      "source_quote": "“Sharpened Words for Little Ones”; “Welcome to Sharpened Words.”",
+      "suggested_fix": "Translate the title and the publication name with wording that conveys “sharpened” rather than “married,” for example: “Maneno Makali kwa Watoto Wadogo” and “Karibuni kwenye Maneno Makali.”",
+      "translation_quote": "“Maneno Yaliyonoolewa kwa Watoto Wadogo”; “Karibuni kwenye Maneno Yaliyonoolewa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

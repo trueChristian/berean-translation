@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under «والداه»",
+      "severity": "minor",
+      "source_quote": "He was the ninth of ten children in the family.",
+      "suggested_fix": "وكان التاسعَ من بين عشرة أبناء في الأسرة.",
+      "translation_quote": "وكان تاسع عشرة أطفال في الأسرة."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cb9e0c5-9be7-4ee3-9943-c4af514aa23d",
+    "response_id": "chatcmpl-EtEddcPCtjp6FPMJ4easxcIVQUQ9W",
+    "usage": {
+      "completion_tokens": 348,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 270,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2329
+    }
+  },
+  "received_at": "2026-12-09T18:43:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "“It is a dreadful fact”",
+        "suggested_fix": "“É um fato terrível”",
+        "translation_quote": "“É um fato lamentável”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

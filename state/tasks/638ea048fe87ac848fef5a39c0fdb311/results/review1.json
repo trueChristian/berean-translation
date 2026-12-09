@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "90c55e0f-9e31-4dba-8a4a-9b345823254e",
+    "response_id": "chatcmpl-EtEdq5JSdaDUtQpkAz7II9nZDKK83",
+    "usage": {
+      "completion_tokens": 1060,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 868,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2435,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1332,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3495
+    }
+  },
+  "received_at": "2026-12-09T18:43:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML poem, stanza 8, lines 3–4",
+        "severity": "major",
+        "source_quote": "The same whose will was sacrificed / Today requires as much from you.",
+        "suggested_fix": "والمسيح نفسه، الذي ضُحِّيَ بمشيئته، يطلب منك اليوم القدر نفسه.",
+        "translation_quote": "وما زال يطلب منك اليوم القدر نفسه / ممن ضحّى بإرادته."
+      },
+      {
+        "location": "HTML poem, stanza 5, line 2",
+        "severity": "minor",
+        "source_quote": "Such retribution fitting, just,",
+        "suggested_fix": "يا له من جزاءٍ ملائمٍ وعادل؛",
+        "translation_quote": "ويا له من قصاصٍ ملائمٍ وعادل؛"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

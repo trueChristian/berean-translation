@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Imagen 3, texto alternativo\",\"severity\":\"minor\",\"source_quote\":\"Six people standing together in a room lined with cassette boxes\",\"suggested_fix\":\"Seis personas de pie en una habitación cuyas paredes están cubiertas de cajas de casetes\",\"translation_quote\":\"Seis personas juntas en una habitación con estantes de cajas de casetes\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "b368fa964fcc7e1703663b3105a1df6181a47a4d041169a82f9a1e29561b92ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 501,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7075
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

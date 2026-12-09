@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4416
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 553,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 418,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4770,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3667,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5323
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, section after Hamlin, NY, first paragraph",
+      "severity": "major",
+      "source_quote": "“It is godly and hard-hitting in self-denial and unworldliness.”",
+      "suggested_fix": "“Het is godvruchtig en stelt hoge eisen op het gebied van zelfverloochening en wereldmijding.”",
+      "translation_quote": "“Ze zijn godvruchtig en trekken krachtig ten strijde tegen zelfverloochening en wereldsgezindheid.”"
+    }
+  ],
   "id": "9cf166d804d3f520c4d7d5dcc9a49e29",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "nld",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/850ac7c90ddc250ab7f611ee75b23170626d36f7cbb8299606c076a23fe78445.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087604,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "bab8430a933dfd9e5359795c8bbfa8b12e68e738c14b69d58ee9e9faf8c59431",
   "translation_model_actual": "gpt-6-luna"

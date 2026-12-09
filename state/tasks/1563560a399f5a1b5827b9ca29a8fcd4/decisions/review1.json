@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf pembuka, kalimat tentang Generasi X",
+      "severity": "major",
+      "source_quote": "“They stand for nothing.”",
+      "suggested_fix": "Ganti “Mereka tidak memperjuangkan apa pun” dengan “Mereka tidak memiliki prinsip yang mereka pegang.”",
+      "translation_quote": "“Mereka tidak memperjuangkan apa pun.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

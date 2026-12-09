@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a69afe02-5953-483a-8dd3-c1cebacc0c98",
+    "response_id": "chatcmpl-EtEdWURwqaMW5orwiGqt3h2KKxjOm",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2692,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4394
+    }
+  },
+  "received_at": "2026-12-09T18:43:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "Men spend hours seeking after a fish or a deer",
+        "suggested_fix": "Mannen brengen uren door met vissen of met jagen op herten",
+        "translation_quote": "Mannen brengen uren door met jagen op vissen of herten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

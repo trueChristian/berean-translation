@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, premier paragraphe",
+      "severity": "major",
+      "source_quote": "He is the one, and the only one who WILLINGLY gave up everything he had, because of his UNWILLINGNESS for one thing. He was not willing that any should perish!",
+      "suggested_fix": "Il est celui qui, seul, a TOUT abandonné de son plein gré parce qu’il ne voulait qu’une chose : que personne ne périsse !",
+      "translation_quote": "Il est celui qui, seul, a TOUT abandonné de son plein gré parce qu’il ne voulait pas d’une chose : que quiconque périsse !"
+    },
+    {
+      "location": "HTML, paragraphe commençant « Dear ones »",
+      "severity": "major",
+      "source_quote": "These are actual words pled with me.",
+      "suggested_fix": "Chers amis, ce sont des paroles réelles qu’on m’a adressées avec insistance.",
+      "translation_quote": "Chers amis, ce sont les paroles exactes qu’on m’a dites avec insistance."
+    },
+    {
+      "location": "HTML, paragraphe commençant « What should we do »",
+      "severity": "major",
+      "source_quote": "It seems the ultimate shame to leave them sitting there hungry!",
+      "suggested_fix": "Il semble profondément honteux de les laisser là, affamés !",
+      "translation_quote": "Il serait vraiment honteux de les laisser là, affamés !"
+    },
+    {
+      "location": "HTML, dernier paragraphe avant la signature",
+      "severity": "major",
+      "source_quote": "for the sake of Christ’s name among the Gentiles",
+      "suggested_fix": "pour l’honneur du nom du Christ parmi les non-Juifs",
+      "translation_quote": "pour l’honneur du nom du Christ parmi les païens"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

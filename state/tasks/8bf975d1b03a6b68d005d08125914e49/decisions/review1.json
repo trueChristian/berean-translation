@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Under “En mild ande,” final sentence of paragraph",
+      "severity": "major",
+      "source_quote": "He knows what the real world is like.",
+      "suggested_fix": "Han vet hur den verkliga världen ser ut.",
+      "translation_quote": "Hon vet hur den verkliga världen ser ut."
+    },
+    {
+      "location": "Paragraph beginning “Låt oss gå ännu lite djupare,” sentence about clothing",
+      "severity": "minor",
+      "source_quote": "This is a right statement; I believe in modest and moderate attire for the Christian.",
+      "suggested_fix": "Det är ett riktigt påstående; jag tror på anständig och måttfull klädsel för den kristna.",
+      "translation_quote": "Det ligger något i det; jag tror på anständig och måttfull klädsel för den kristna."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

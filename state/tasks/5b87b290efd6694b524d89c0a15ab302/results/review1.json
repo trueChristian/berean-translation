@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c65977b2-53a3-4973-9f1a-b41a4777ad1e",
+    "response_id": "chatcmpl-EtEgTImrKda27CMikTIkWp0CKo8zc",
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9573,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8470,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10244
+    }
+  },
+  "received_at": "2026-12-09T18:43:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Betraktninger (av Finney), avsnittet som begynner «Samtidig ville kristne»",
+        "severity": "major",
+        "source_quote": "One holy church, that is really crucified to the world, and the world to them",
+        "suggested_fix": "Én hellig kirke, virkelig død for verden, og verden død for den, ville gjøre mer for å anbefale kristendommen …",
+        "translation_quote": "Én hellig kirke, virkelig korsfestet for verden, og med verden korsfestet for den, ville gjøre mer for å anbefale kristendommen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

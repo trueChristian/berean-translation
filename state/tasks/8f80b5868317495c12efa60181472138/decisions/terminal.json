@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 5, line 3",
+      "severity": "minor",
+      "source_quote": "Can only be explained sublime!",
+      "suggested_fix": "kan alleen door iets verhevens worden verklaard!",
+      "translation_quote": "kan alleen verheven worden verklaard!"
+    },
+    {
+      "location": "Poem, stanza 7, line 2",
+      "severity": "minor",
+      "source_quote": "And yet My words explain away?",
+      "suggested_fix": "en praten jullie mijn woorden toch goed?",
+      "translation_quote": "en leggen jullie toch mijn woorden uit hun verband?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

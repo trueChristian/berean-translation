@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11606
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 814,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 696,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11960,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10857,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12774
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Section 6, paragraph 1",
+      "severity": "major",
+      "source_quote": "“We are then joining with an intercession at the right hand of God”",
+      "suggested_fix": "אז אנו מצטרפים להפגעה שלימינו של אלוהים",
+      "translation_quote": "„אז אנו מצטרפים לתפילת התחנונים שבימינו הימנית של אלוהים”"
+    }
+  ],
   "id": "32a42b85d6c6a5c6644bc7d9dc9cc44a",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "heb",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/265737723e6e967e2333bf46d9a10cd86fd316b01e89c3509ede68b942b7c844.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.128251,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e16082cd5617daae2268b250fd23d6754243a47f94c4b4e1169db845689b0a0d",
   "translation_model_actual": "gpt-6-luna"

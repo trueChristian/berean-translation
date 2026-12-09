@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पाँचवाँ अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"Cultivate respect for your authorities and live within the bounds they set for you.\",\"suggested_fix\":\"अपने अधिकार-प्राप्त जनों के प्रति आदर विकसित करो और उनके द्वारा तुम्हारे लिए निर्धारित सीमाओं के भीतर रहो।\",\"translation_quote\":\"अपने अधिकारियों के प्रति आदर विकसित करो और उनके द्वारा तुम्हारे लिए निर्धारित सीमाओं के भीतर रहो।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 829,
+    "content_evidence_truncated": false,
+    "content_sha256": "504ee64a61de6f08a6e23966c74b7fcee954f6fb4ccf42fa01066118a436fee1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3739,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2636,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4363
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

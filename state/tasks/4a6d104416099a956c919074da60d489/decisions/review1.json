@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Первый куплет, строка 2",
+      "severity": "major",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "Пробейся сквозь тучи ночи природы;",
+      "translation_quote": "Пробейся сквозь ночную тьму;"
+    },
+    {
+      "location": "Первый куплет, строка 3",
+      "severity": "major",
+      "source_quote": "Come, great Source of joy and gladness,",
+      "suggested_fix": "Приди, великий Источник радости и счастья,",
+      "translation_quote": "Источник радости и счастья,"
+    },
+    {
+      "location": "Второй куплет, строка 7",
+      "severity": "major",
+      "source_quote": "Rest upon this congregation,",
+      "suggested_fix": "Почий на этом собрании,",
+      "translation_quote": "Пребудь в этом собрании,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HOW CAN WE BE SAVED? — Acts 16:31 quotation",
+      "severity": "major",
+      "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
+      "suggested_fix": "Replace “in die Here Jesus te glo” with “in die Here Jesus Christus te glo” to preserve the full name in the quotation.",
+      "translation_quote": "“in die Here Jesus te glo, en jy sal gered word.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

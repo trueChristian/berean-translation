@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "196f17de-b4bd-4b89-895f-0841fc68b474",
+    "response_id": "chatcmpl-EtEd1grHG5nkFtbD9MsKxka0QsTzQ",
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 564,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8847
+    }
+  },
+  "received_at": "2026-12-09T18:43:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under «والداه»",
+        "severity": "minor",
+        "source_quote": "He was the ninth of ten children in the family.",
+        "suggested_fix": "وكان التاسعَ من بين عشرة أبناء في الأسرة.",
+        "translation_quote": "وكان تاسع عشرة أطفال في الأسرة."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa8e9c5e-10e9-4249-96e8-f65e113d7678",
+    "response_id": "chatcmpl-EtEd4GAuBnPIwXER68qSAqksaQhH5",
+    "usage": {
+      "completion_tokens": 1129,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 934,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8096
+    }
+  },
+  "received_at": "2026-12-09T18:43:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Under “En mild ande,” final sentence of paragraph",
+        "severity": "major",
+        "source_quote": "He knows what the real world is like.",
+        "suggested_fix": "Han vet hur den verkliga världen ser ut.",
+        "translation_quote": "Hon vet hur den verkliga världen ser ut."
+      },
+      {
+        "location": "Paragraph beginning “Låt oss gå ännu lite djupare,” sentence about clothing",
+        "severity": "minor",
+        "source_quote": "This is a right statement; I believe in modest and moderate attire for the Christian.",
+        "suggested_fix": "Det är ett riktigt påstående; jag tror på anständig och måttfull klädsel för den kristna.",
+        "translation_quote": "Det ligger något i det; jag tror på anständig och måttfull klädsel för den kristna."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second poem, opening line\",\"severity\":\"minor\",\"source_quote\":\"O Master, grant that I may not so much seek\",\"suggested_fix\":\"Å Mester, la meg ikke så mye søke\",\"translation_quote\":\"Å Mester, gi at jeg ikke så mye søker\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 309,
+    "content_evidence_truncated": false,
+    "content_sha256": "331addd2becafa232bb97507f10c1de2db24a756ddd3d56df4b1a5f8744533b5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2231
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

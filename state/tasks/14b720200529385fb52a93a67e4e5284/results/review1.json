@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d5ce2af-9996-40ea-be8a-33aac768caad",
+    "response_id": "chatcmpl-EtEeBLBa58N7DCp1sSijm74EidCMp",
+    "usage": {
+      "completion_tokens": 567,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 485,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2825
+    }
+  },
+  "received_at": "2026-12-09T18:42:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम attribution/date पंक्ति",
+        "severity": "minor",
+        "source_quote": "November 21, 2000",
+        "suggested_fix": "21 नवंबर, 2000",
+        "translation_quote": "नवंबर 21, 2000"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

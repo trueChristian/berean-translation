@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "428de61d-dfff-4165-8da7-497031ae1fa4",
+    "response_id": "chatcmpl-EtEd0ryMAx7u1ATYr080WEyucPI8o",
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7250,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6147,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7953
+    }
+  },
+  "received_at": "2026-12-09T18:42:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "Seed Sower Award",
+        "suggested_fix": "Utmärkelsen för såningsmannen",
+        "translation_quote": "Såddens utmärkelse"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb269aa3-246b-48ea-932d-80176b78b66c",
+    "response_id": "chatcmpl-EtEdYfSV68pQQBwzfx91OTjBKizYh",
+    "usage": {
+      "completion_tokens": 647,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2011,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 908,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2658
+    }
+  },
+  "received_at": "2026-12-09T18:42:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“they did not have everything that their merits deserved”",
+        "suggested_fix": "“dat hulle nie alles gehad het wat hulle op grond van hul verdienste verdien het nie”",
+        "translation_quote": "“dat hulle nie alles gehad het wat hulle verdienste waardig was nie”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“none wears so well”",
+        "suggested_fix": "“geen een hou so goed nie”",
+        "translation_quote": "“geen een sit so goed nie”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

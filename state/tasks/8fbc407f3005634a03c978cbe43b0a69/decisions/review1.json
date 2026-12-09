@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Citation initiale, citation de 1 Pierre 3:3-4",
+      "severity": "minor",
+      "source_quote": "“Plaiting the hair, wearing of gold, or putting on of apparel”",
+      "suggested_fix": "Remplacer « vêtements élégants » par « vêtements » afin de ne pas ajouter l’idée d’élégance.",
+      "translation_quote": "« cheveux tressés, bijoux d’or ou vêtements élégants »"
+    },
+    {
+      "location": "Paragraphe sur l’être intérieur du cœur, citation d’Éphésiens 4:24",
+      "severity": "minor",
+      "source_quote": "“in righteousness and true holiness”",
+      "suggested_fix": "Remplacer « dans une justice et une sainteté que produit la vérité » par « dans la justice et la sainteté véritables ».",
+      "translation_quote": "« dans une justice et une sainteté que produit la vérité »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Стихотворение, строфы 1 и 4",
+      "severity": "minor",
+      "source_quote": "“I’ve none, I must confess”; “I would possess”",
+      "suggested_fix": "Согласовать формы с автором-женщиной: «должна признать» и «Я хотела бы обладать…».",
+      "translation_quote": "«его во мне нет, должен признать»; «Я хотел бы обладать…»"
+    },
+    {
+      "location": "Стихотворение, строфа 3, строка 1",
+      "severity": "minor",
+      "source_quote": "“This evil vice corrodes the soul within”",
+      "suggested_fix": "«Этот порок разъедает душу изнутри».",
+      "translation_quote": "«Этот порочный грех разъедает душу изнутри.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

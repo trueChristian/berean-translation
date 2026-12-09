@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Kommentarer (av Finney), första meningen i tredje stycket\",\"severity\":\"minor\",\"source_quote\":\"“Christians in this way would preserve their peace of conscience”\",\"suggested_fix\":\"“Samtidigt skulle kristna på detta sätt bevara sin samvetsfrid”\",\"translation_quote\":\"“Samtidigt skulle kristna på detta sätt bevara sitt samvetsfrid”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 425,
+    "content_evidence_truncated": false,
+    "content_sha256": "c14b61c5a5810b00e4d22dcf7d3f483726cf3d04cc56bfea4679a16a23ed8d42",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9651,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8548,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10522
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

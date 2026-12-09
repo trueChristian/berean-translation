@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo da resposta de Chris sobre as crianças em Lima",
+      "severity": "major",
+      "source_quote": "“The children don’t really have fathers, as they leave for work in Lima at about 6:00 in the morning and get home at 11:00 at night.”",
+      "suggested_fix": "“As crianças, na prática, não têm os pais presentes, pois os pais saem para trabalhar em Lima por volta das 6h da manhã e só voltam para casa às 23h.”",
+      "translation_quote": "“Na prática, as crianças não têm pais, porque eles saem para trabalhar em Lima por volta de 6:00 da manhã e só voltam para casa às 11:00 da noite.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

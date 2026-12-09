@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"paragraph 5, quotation of Romans 10:1-3\",\"severity\":\"major\",\"source_quote\":\"“For they being ignorant of God’s righteousness, and going about to establish their own righteousness”\",\"suggested_fix\":\"“Kwa maana kwa kuwa hawakujua haki ya Mungu, na wakijitahidi kuithibitisha haki yao wenyewe”\",\"translation_quote\":\"“kwa kuwa hawakujua haki ya Mungu, na wakijaribu kuisimamisha haki yao wenyewe”\"},{\"location\":\"paragraph 6, quotation attributed to A.W. Tozer\",\"severity\":\"major\",\"source_quote\":\"“The new cross lets Adam live without interfering in his life.”\",\"suggested_fix\":\"“Msalaba mpya humruhusu Adamu aendelee kuishi bila kuingilia utaratibu wa maisha yake.”\",\"translation_quote\":\"“Msalaba mpya humruhusu Adamu aendelee kuishi bila kuingilia maisha yake.”\"},{\"location\":\"paragraph 6, quotation attributed to A.W. Tozer\",\"severity\":\"major\",\"source_quote\":\"“The message of the new cross is slanted in a direction to make it acceptable to the public.”\",\"suggested_fix\":\"“Ujumbe wa msalaba mpya umeelekezwa kwa namna ya kuufanya ukubalike kwa umma.”\",\"translation_quote\":\"“Ujumbe wa msalaba mpya umeelekezwa kwa namna ya kuukubalia umma.”\"},{\"location\":\"paragraph 6, quotation attributed to A.W. Tozer\",\"severity\":\"major\",\"source_quote\":\"“The philosophy behind it may seem sincere, but its sincerity is deception.”\",\"suggested_fix\":\"“Falsafa iliyo nyuma yake huenda ikaonekana ya dhati, lakini udhati wake ni udanganyifu.”\",\"translation_quote\":\"“Falsafa iliyo nyuma yake huenda ikaonekana ya dhati, lakini ukweli ni kwamba uaminifu wake ni udanganyifu.”\"},{\"location\":\"paragraph 7, quotation of John 12:24\",\"severity\":\"major\",\"source_quote\":\"“Except a corn of wheat fall into the ground and die, it abideth alone”\",\"suggested_fix\":\"“Chembe ya ngano isipokuwa ianguke ardhini na kufa, hubaki peke yake”\",\"translation_quote\":\"“Chembe ya ngano isipokuwa ianguke katika ardhi, ikafa, hukaa hali iyo hiyo peke yake”\"},{\"location\":\"paragraph 14\",\"severity\":\"major\",\"source_quote\":\"“Right there he surrendered and crucified his will for the will of the father.”\",\"suggested_fix\":\"“Hapo hapo alijisalimisha na kuisulubisha nia yake ili ifuate mapenzi ya baba yake.”\",\"translation_quote\":\"“Hapo hapo alijisalimisha na kuisulubisha nia yake ili ifuate nia ya baba yake.”\"},{\"location\":\"paragraph 20\",\"severity\":\"major\",\"source_quote\":\"“If you swell in prosperity but shrink in adversity”\",\"suggested_fix\":\"“Ikiwa unajivuna unapofanikiwa lakini unajishusha unapopatwa na shida”\",\"translation_quote\":\"“Ikiwa unajivuna unapofanikiwa lakini unavunjika moyo unapopatwa na shida”\"},{\"location\":\"paragraph 21\",\"severity\":\"major\",\"source_quote\":\"“your good spoken evil of”\",\"suggested_fix\":\"“mema yako yakisemwa kuwa mabaya”\",\"translation_quote\":\"“mema uliyoyasema yanafasiriwa kuwa mabaya”\"},{\"location\":\"paragraph 21\",\"severity\":\"major\",\"source_quote\":\"“you have death to self and you have victory.”\",\"suggested_fix\":\"“umeifia nafsi na una ushindi.”\",\"translation_quote\":\"“umeifa nafsi na una ushindi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 3175,
+    "content_evidence_truncated": false,
+    "content_sha256": "58e12a88cf97ce62f910e155c42c7321b306f3ea6d2cbe86c1abee30cdbac441",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7531
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

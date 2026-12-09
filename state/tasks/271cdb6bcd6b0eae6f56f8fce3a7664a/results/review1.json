@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed818019-99e2-4a59-8a5d-44e3de14175e",
+    "response_id": "chatcmpl-EtEczXrzmjzEbvI7ie8OTkCqf0CC7",
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5659
+    }
+  },
+  "received_at": "2026-12-09T18:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4, quotation beginning «Μακάρια η κατάρρευση κάθε αυτοπεποίθησης»",
+        "severity": "major",
+        "source_quote": "“for I now have the all-sufficient One”",
+        "suggested_fix": "Αντικαταστήστε το «τον Παντοδύναμο» με «Εκείνον που μου αρκεί απόλυτα» (ή άλλη διατύπωση που αποδίδει την επάρκεια, όχι την παντοδυναμία).",
+        "translation_quote": "«γιατί τώρα έχω τον Παντοδύναμο»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

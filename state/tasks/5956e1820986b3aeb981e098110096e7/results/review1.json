@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03df0eb3-4d39-40ed-89e6-f48f4d675879",
+    "response_id": "chatcmpl-EtEeGDVrjIMddZmaoM83zCzbk6uI9",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6196
+    }
+  },
+  "received_at": "2026-12-09T18:43:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Constant in Prayer",
+        "suggested_fix": "Costante nella preghiera",
+        "translation_quote": "Costanti nella preghiera"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

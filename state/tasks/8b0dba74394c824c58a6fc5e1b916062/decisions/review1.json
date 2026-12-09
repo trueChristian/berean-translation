@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 5",
+      "severity": "major",
+      "source_quote": "Our relationship with our husband is one and the same with God.",
+      "suggested_fix": "স্বামীর সঙ্গে আমাদের সম্পর্ক ঈশ্বরের সঙ্গে আমাদের সম্পর্কের এক ও অভিন্ন।",
+      "translation_quote": "স্বামীর সঙ্গে আমাদের সম্পর্ক ঈশ্বরের সঙ্গে আমাদের সম্পর্কেরই সমতুল্য।"
+    },
+    {
+      "location": "Article, paragraph 8",
+      "severity": "major",
+      "source_quote": "One of the decisions we prayerfully made was Daniel going from riding a motorcycle to using his bicycle for transportation as much as he can in all of his village ministry.",
+      "suggested_fix": "প্রার্থনা করে নেওয়া সিদ্ধান্তগুলোর একটি ছিল, গ্রামের পরিচর্যার কাজে যাতায়াতের জন্য ড্যানিয়েল মোটরসাইকেলের বদলে যতটা সম্ভব সাইকেল ব্যবহার করবে।",
+      "translation_quote": "প্রার্থনা করে নেওয়া সিদ্ধান্তগুলোর একটি ছিল, ড্যানিয়েল যেন মোটরসাইকেলে যাতায়াত না করে, গ্রামের পরিচর্যার কাজে যতটা সম্ভব সাইকেল ব্যবহার করে।"
+    },
+    {
+      "location": "Title and final paragraph",
+      "severity": "minor",
+      "source_quote": "My Lord, and My lord; Deeply in love with my Lord and my lord,",
+      "suggested_fix": "দুটি সম্বোধনের পার্থক্য বাংলায় স্পষ্ট করতে, যেমন: শিরোনাম—“আমার প্রভু, আর আমার পার্থিব প্রভু”; সমাপ্তি—“আমার প্রভু ও আমার পার্থিব প্রভুর প্রতি গভীর প্রেমে,”",
+      "translation_quote": "আমার প্রভু, এবং আমার প্রভু; আমার প্রভু ও আমার প্রভুর প্রতি গভীর প্রেমে,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third paragraph (poem), first line",
+      "severity": "minor",
+      "source_quote": "He went before the face of the Lord",
+      "suggested_fix": "그는 주님보다 앞서 나아가",
+      "translation_quote": "그는 주님의 앞에 나아가"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

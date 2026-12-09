@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Εξακολουθούμε να λειτουργούμε»\",\"severity\":\"minor\",\"source_quote\":\"“exciting blessings”\",\"suggested_fix\":\"Αντικαταστήστε το «συναρπασμένες ευλογίες» με «συναρπαστικές ευλογίες».\",\"translation_quote\":\"«συναρπασμένες ευλογίες»\"},{\"location\":\"HTML, paragraph beginning «Ο νέος ιστότοπος»\",\"severity\":\"minor\",\"source_quote\":\"“three thousand solid visits per month”\",\"suggested_fix\":\"Αντικαταστήστε το «τρεις χιλιάδες ουσιαστικές επισκέψεις» με «τρεις χιλιάδες ποιοτικές επισκέψεις».\",\"translation_quote\":\"«τρεις χιλιάδες ουσιαστικές επισκέψεις τον μήνα»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 927,
+    "content_evidence_truncated": false,
+    "content_sha256": "d1a05ad49ea523b944de188b76b57f509e5943c3ee69e2263c2cf89565c61fce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8687
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b4ed341-6cd8-42a1-b435-20d1c201a3c7",
+    "response_id": "chatcmpl-EtEdOF8ifaVYfJ9Uv0cXGsrGfEYD2",
+    "usage": {
+      "completion_tokens": 483,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 355,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5349
+    }
+  },
+  "received_at": "2026-12-09T18:43:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Я не утверждаю…»",
+        "severity": "major",
+        "source_quote": "Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.",
+        "suggested_fix": "Христос задумал брак как отношения двух людей, ставших одним целым. Мы — одна плоть.",
+        "translation_quote": "Христос задумал брак как отношения ДВУХ ЛЮДЕЙ. Мы — одна плоть."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c31f1fb-51c9-4f9e-8a51-305046052f2f",
+    "response_id": "chatcmpl-EtEdLeU04oVU0vRSepKUNlYg521Md",
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 566,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2909
+    }
+  },
+  "received_at": "2026-12-09T18:43:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第一节第四行",
+        "severity": "minor",
+        "source_quote": "Not all, for I saw Christ and stalled—",
+        "suggested_fix": "并非全然如此，因为我看见基督，便迟疑了——",
+        "translation_quote": "并非全然如此，我看见基督，停下了脚步——"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

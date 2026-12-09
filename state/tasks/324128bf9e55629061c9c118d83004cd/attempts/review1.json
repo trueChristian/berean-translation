@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Non sto dicendo…” and paragraph beginning “Oh, care sorelle…”\",\"severity\":\"major\",\"source_quote\":\"“When Daniel speaks into my life…”; “whenever my dear husband speaks into my life.”\",\"suggested_fix\":\"In entrambe le occorrenze, rendere l’idea di una guida che incide sulla vita della narratrice, per esempio: «Quando Daniel interviene nella mia vita» e «ogni volta che il mio caro marito interviene nella mia vita»; non «mi parla della mia vita».\",\"translation_quote\":\"“Quando Daniel mi parla della mia vita…”; “ogni volta che il mio caro marito mi parla della mia vita.”\"},{\"location\":\"Article, paragraph beginning “Scrivo come una giovane donna…”\",\"severity\":\"minor\",\"source_quote\":\"“my husband as my spiritual head”\",\"suggested_fix\":\"«mio marito come mio capo spirituale»\",\"translation_quote\":\"“mio marito come mia guida spirituale”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1001,
+    "content_evidence_truncated": false,
+    "content_sha256": "4309c5564ba324188e3fd634b36c3b43afebcaf4c13bb1b0a6edca7588905284",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3755,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5589
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

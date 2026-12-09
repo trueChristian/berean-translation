@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f7a1829-9a88-4dbf-97c1-01f19987e7e7",
+    "response_id": "chatcmpl-EtEeZKIYceJp2gw0J1PNX0Yc5vfaf",
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10498
+    }
+  },
+  "received_at": "2026-12-09T18:42:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Answer to “Would you make us all into Methodists?”",
+        "severity": "major",
+        "source_quote": "“used to have power with God in prayer”",
+        "suggested_fix": "Remplacer « avaient le pouvoir de prier auprès de Dieu » par « avaient de l’efficacité auprès de Dieu dans la prière » pour rendre l’idée d’une prière puissante et efficace.",
+        "translation_quote": "« avaient le pouvoir de prier auprès de Dieu »"
+      },
+      {
+        "location": "Remarks (by Finney), final paragraph",
+        "severity": "minor",
+        "source_quote": "“They are so stumbled by old professors that many of them do more hurt than good.”",
+        "suggested_fix": "Remplacer « Les anciens croyants les font tant trébucher » par « Les chrétiens de longue date les font tant trébucher » afin de rendre le sens de « old professors ».",
+        "translation_quote": "« Les anciens croyants les font tant trébucher »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

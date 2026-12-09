@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "64c1f47a-aa5b-40dc-a983-d5e538844f5b",
+    "response_id": "chatcmpl-EtEe7XVgt1WycOa30mjkBgsFkZscB",
+    "usage": {
+      "completion_tokens": 391,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 307,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1668,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 565,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2059
+    }
+  },
+  "received_at": "2026-12-09T18:42:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, paragraph 3, line 2",
+        "severity": "minor",
+        "source_quote": "To turn the hearts of the Fathers.",
+        "suggested_fix": "Para converter os corações dos pais.",
+        "translation_quote": "Para converter o coração dos pais."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

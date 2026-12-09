@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50c25f17-6b33-48c1-91fe-e516cbddc9b4",
+    "response_id": "chatcmpl-EtEed7kydhOzvMJw1i3PXBZINHu8I",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7910,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6807,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8463
+    }
+  },
+  "received_at": "2026-12-09T18:42:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, opening paragraph",
+        "severity": "minor",
+        "source_quote": "“packing up our household items and renting our house to a local brother”",
+        "suggested_fix": "Replace «pakket vi sammen eiendelene våre og leide ut huset vårt» with «pakket vi ned innboet vårt og leide ut huset vårt» to retain the sense of household belongings.",
+        "translation_quote": "«pakket vi sammen eiendelene våre og leide ut huset vårt»"
+      },
+      {
+        "location": "Article body, paragraph beginning «Men av alle sidene»",
+        "severity": "minor",
+        "source_quote": "“It is quite a sobering sight to see.”",
+        "suggested_fix": "Replace «Det er et ganske nøkternt syn» with «Det er et ganske rystende syn» or «Det er et alvorstungt syn»; «nøkternt» does not convey the solemn, sobering impression.",
+        "translation_quote": "«Det er et ganske nøkternt syn.»"
+      },
+      {
+        "location": "Article body, paragraph beginning «De visste ikke da»",
+        "severity": "minor",
+        "source_quote": "“the terrible 30 Years’ War”",
+        "suggested_fix": "Use the conventional Norwegian name «trettiårskrigen» (lowercase, as a common historical name).",
+        "translation_quote": "«den forferdelige trettiårskrigen»"
+      },
+      {
+        "location": "Article body, quotation beginning «Mange i vår tid»",
+        "severity": "minor",
+        "source_quote": "“He rages and roars. He rants and he raves”",
+        "suggested_fix": "Replace «Den skriker og raser» with «Den skjenner og raser» or «Den fnyser og raser» to retain the distinct sense of ranting/raving after «raser og brøler».",
+        "translation_quote": "«Den raser og brøler. Den skriker og raser»"
+      },
+      {
+        "location": "Article body, caption beneath images 4–5",
+        "severity": "minor",
+        "source_quote": "“probably because they expected that later generations who would live godly in Christ Jesus would need to be added”",
+        "suggested_fix": "Clarify that it is the names of later generations’ martyrs that would be entered, e.g. «sannsynligvis fordi de ventet at martyrer fra senere generasjoner, som ville leve gudfryktig i Kristus Jesus, måtte føres inn».",
+        "translation_quote": "«sannsynligvis fordi de forventet at senere generasjoner som ville leve gudfryktig i Kristus Jesus, skulle føres inn»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

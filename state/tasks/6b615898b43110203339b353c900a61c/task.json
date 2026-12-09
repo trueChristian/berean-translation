@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5190
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 577,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 370,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5544,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4441,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6121
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “If you desire victory during the day”",
+      "severity": "minor",
+      "source_quote": "“until you feel particles of glory drop in richness into your soul”",
+      "suggested_fix": "«til du kjenner at herlighetens partikler faller rikt ned i sjelen din»",
+      "translation_quote": "“til du kjenner at glimt av herlighet faller rikt ned i sjelen din”"
+    },
+    {
+      "location": "Paragraph beginning “Look upon the character of Jesus”",
+      "severity": "minor",
+      "source_quote": "“through the process of assimilation food is transformed into an active, living being”",
+      "suggested_fix": "«gjennom assimileringsprosessen blir maten forvandlet til et aktivt, levende vesen»",
+      "translation_quote": "“gjennom fordøyelsesprosessen blir forvandlet til et aktivt, levende vesen”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:16+00:00",
   "id": "6b615898b43110203339b353c900a61c",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f3f8291ab93f840346f724979a6821fd3bf7dfcc9a115291f2fa89566e950a8c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088159,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6834ea2c38cfd67cd636f85527a49fc11987abe86837dd045ce903ccf27b107f",
   "translation_model_actual": "gpt-6-luna"

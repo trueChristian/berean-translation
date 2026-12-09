@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 7, line 2\",\"severity\":\"minor\",\"source_quote\":\"And yet My words explain away?\",\"suggested_fix\":\"Et pourtant, pourquoi trouvez-vous des explications pour écarter mes paroles ?\",\"translation_quote\":\"Et pourtant expliquez-vous mes paroles pour les écarter ?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "8cd053cd4ca95d809e92b22c4b510cdc39415e35ad0ba2280140e2e1d90163c4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3206
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

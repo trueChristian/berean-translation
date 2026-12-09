@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8449
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 646,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 422,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8748,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7645,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9394
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “The minister at Bon Homme”; paragraph beginning “There were many interesting things”",
+      "severity": "major",
+      "source_quote": "“The minister at Bon Homme entered carrying an old wooden box”; “one of the ministers drew [the comet] in the margins in 1585”",
+      "suggested_fix": "Replace “পরিচারক” with “উপাসনাসভার পরিচর্যাকারী” or another contextually accurate term for a church minister in both places; for example, “বন হোমের উপাসনাসভার পরিচর্যাকারী” and “একজন পরিচর্যাকারী” (or the same chosen term).",
+      "translation_quote": "“বন হোমের পরিচারক একটি পুরোনো কাঠের বাক্স হাতে নিয়ে ঢুকলেন”; “১৫৮৫ সালে একজন পরিচারক পাতার প্রান্তে যে ধূমকেতুটি এঁকেছিলেন”"
+    }
+  ],
   "id": "3690cfc6d779a0e190a183c95ef7fb6a",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/aa9616bb0f7c6a80438e665c7a0af0744b4cb5070d2561a567be01dd25c1f2d2.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089568,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9184927b7a4c294565a402290556b06c1e5e5ab034e88bf9c2f1bfa1747e4f57",
   "translation_model_actual": "gpt-6-luna"

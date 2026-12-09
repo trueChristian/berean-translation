@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b88f0302-6b14-43bb-9ea9-b00cf84e0d1c",
+    "response_id": "chatcmpl-EtEd02ufzmB2uumiCIqHWCN3Ed9YI",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 806,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8424
+    }
+  },
+  "received_at": "2026-12-09T18:42:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Let us consider the testimony…”",
+        "severity": "minor",
+        "source_quote": "“This better way will expose your own lack of commitment.”",
+        "suggested_fix": "یہ بہتر راستہ آپ کی اپنی کم وابستگی کو بھی ظاہر کرے گا۔",
+        "translation_quote": "“یہ بہتر راستہ آپ کی اپنی کم عہدی کو بھی ظاہر کرے گا۔”"
+      },
+      {
+        "location": "Heading “A Meek Spirit,” first sentence after the heading",
+        "severity": "minor",
+        "source_quote": "“Someone who is meek has given up. They have an attitude of submission.”",
+        "suggested_fix": "حلیم شخص نے اپنے آپ کو سپرد کر دیا ہوتا ہے۔ اس کا رویہ تابع داری کا ہوتا ہے۔",
+        "translation_quote": "“حلیم شخص نے اپنی ضد چھوڑ دی ہوتی ہے۔ اس کا رویہ تابع داری کا ہوتا ہے۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, “Att komma ut ur mörkret” paragraph\",\"severity\":\"major\",\"source_quote\":\"Here you will emphasize the principles of confession, godly sorrow (mourning) and repentance.\",\"suggested_fix\":\"Här betonar du principerna bekännelse, sorg efter Guds vilja (sorgsenhet) och omvändelse.\",\"translation_quote\":\"Här betonar du principerna bekännelse, gudomlig sorg (sorgsenhet) och omvändelse.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 475,
+    "content_evidence_truncated": false,
+    "content_sha256": "e3917980d85c45e6276b5f64f7bb4cbe79e50884b48b21574003e57c627a0aa2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5844
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

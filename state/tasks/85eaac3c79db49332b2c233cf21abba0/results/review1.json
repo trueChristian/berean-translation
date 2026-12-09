@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f9b7d5ee-b349-4dfe-9c65-80223a306fd6",
+    "response_id": "chatcmpl-EtEd23V3fcJsM7VS6eWS5H2BIIj8k",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9880
+    }
+  },
+  "received_at": "2026-12-09T18:43:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning «I tillegg til å bli mer ansvarsbevisste»",
+        "severity": "minor",
+        "source_quote": "“My six and four-year-olds often keep me company”",
+        "suggested_fix": "«Seks- og fireåringene mine holder meg ofte med selskap»",
+        "translation_quote": "«Seks- og fireåringen mine holder meg ofte med selskap»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, introductory paragraph 4, final sentence",
+      "severity": "major",
+      "source_quote": "Happy teaching. -The Editors",
+      "suggested_fix": "Viel Freude beim Unterrichten. – Die Herausgeber",
+      "translation_quote": "Viel Freude beim Unterrichten."
+    },
+    {
+      "location": "HTML, heading “The Dangers of Pride,” paragraph",
+      "severity": "minor",
+      "source_quote": "“he popped his bubble”",
+      "suggested_fix": "Erinnert die Kinder an die Redewendung „Seine Seifenblase ist geplatzt“ und erklärt, dass sie sich auf Stolz im Leben eines Menschen bezieht.",
+      "translation_quote": "„Er hat seine Blase zum Platzen gebracht“"
+    },
+    {
+      "location": "HTML, heading “The Lust for Flesh,” paragraph",
+      "severity": "minor",
+      "source_quote": "“raw flesh is often the end of a gluttonous spirit”",
+      "suggested_fix": "Erinnert sie daran, dass rohes Fleisch oft das Ende eines gefräßigen Geistes ist.",
+      "translation_quote": "„rohes Fleisch ist oft das Ende eines ausschweifenden Lebenswandels“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

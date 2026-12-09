@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Artículo, párrafo que comienza «Creo que algunos de estos pensamientos…»",
+      "severity": "major",
+      "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+      "suggested_fix": "«Señor, si tu presencia no sube con nosotros, no nos hagas subir de aquí».",
+      "translation_quote": "«Señor, si tu presencia no va con nosotros, no nos hagas partir de aquí»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

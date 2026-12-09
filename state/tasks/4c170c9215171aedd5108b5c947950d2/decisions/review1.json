@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Första strofen, rad 2",
+      "severity": "major",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "träng igenom naturens nattliga töcken;",
+      "translation_quote": "träng igenom naturens nattliga moln;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

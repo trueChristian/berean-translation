@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21fcc38d-749c-43d3-b6f2-591ad9bca887",
+    "response_id": "chatcmpl-EtEczB0C1iVMUkxOvAbBi5HJtW91q",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4847
+    }
+  },
+  "received_at": "2026-12-09T18:42:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 3",
+        "severity": "minor",
+        "source_quote": "Men spend hours seeking after a fish or a deer",
+        "suggested_fix": "גברים מבלים שעות בדיג או בציד צבאים",
+        "translation_quote": "גברים מבלים שעות בציד דגים או צבאים"
+      },
+      {
+        "location": "פסקאות 3, 4 ו-7",
+        "severity": "minor",
+        "source_quote": "won a soul to Christ; win a soul to Jesus Christ; win souls to Christ",
+        "suggested_fix": "החליפו את ״עבור המשיח״ / ״עבור ישוע המשיח״ ב״אל המשיח״ / ״אל ישוע המשיח״ במופעים האלה, כדי לשמר את המשמעות של הבאת אדם אל המשיח.",
+        "translation_quote": "זכיתם אי פעם בנפש עבור המשיח; אנחנו רוצים לזכות בנפש עבור ישוע המשיח; הזדמנות לזכות בנפשות עבור המשיח"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

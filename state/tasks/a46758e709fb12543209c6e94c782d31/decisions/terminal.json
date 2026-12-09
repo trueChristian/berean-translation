@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Ναι, θα είναι εγκαταλελειμμένα παιδιά»",
+      "severity": "minor",
+      "source_quote": "“basically making their own way”",
+      "suggested_fix": "Replace «ουσιαστικά τα βγάζοντας πέρα μόνα τους» with «ουσιαστικά βγάζοντας μόνα τους τα προς το ζην» or «ουσιαστικά τα βγάζουν πέρα μόνα τους».",
+      "translation_quote": "«ουσιαστικά τα βγάζοντας πέρα μόνα τους»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Αυτή τη στιγμή, υπάρχουν περίπου επτά άνθρωποι»",
+      "severity": "minor",
+      "source_quote": "“in our little community”",
+      "suggested_fix": "Change «στην μικρή μας κοινότητα» to «στη μικρή μας κοινότητα».",
+      "translation_quote": "«στην μικρή μας κοινότητα»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

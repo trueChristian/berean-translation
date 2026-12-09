@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01469e9c-6f67-4081-b82c-18296501226b",
+    "response_id": "chatcmpl-EtEdwZYJhj2kChTL8265p3SJDhqsG",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7708
+    }
+  },
+  "received_at": "2026-12-09T18:43:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Set 112 description",
+        "severity": "minor",
+        "source_quote": "“be radical disciples of Jesus”",
+        "suggested_fix": "“यीशु के क्रांतिकारी शिष्य बनें”",
+        "translation_quote": "“यीशु के निर्भीक शिष्य बनने”"
+      },
+      {
+        "location": "New Charity Ministries website paragraph",
+        "severity": "minor",
+        "source_quote": "“receiving three thousand solid visits per month”",
+        "suggested_fix": "“हर महीने तीन हज़ार वास्तविक/गुणवत्तापूर्ण विज़िट प्राप्त होती हैं”",
+        "translation_quote": "“हर महीने तीन हज़ार वास्तविक आगंतुक आते हैं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

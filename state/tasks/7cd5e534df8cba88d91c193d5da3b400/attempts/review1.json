@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph under “Uscire dalle tenebre”\",\"severity\":\"minor\",\"source_quote\":\"“godly sorrow (mourning)”\",\"suggested_fix\":\"Replace “del dolore secondo Dio (il lutto)” with “della tristezza secondo Dio (il cordoglio)” to avoid suggesting bereavement.\",\"translation_quote\":\"“del dolore secondo Dio (il lutto)”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 409,
+    "content_evidence_truncated": false,
+    "content_sha256": "54bccb1dbe55070f7e94db4fef48ab14735ed49a25b1f1e3e303e058f0a78bb0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 622,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5874
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

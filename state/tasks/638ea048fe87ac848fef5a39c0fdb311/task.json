@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2301
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1060,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 868,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2435,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1332,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3495
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML poem, stanza 8, lines 3–4",
+      "severity": "major",
+      "source_quote": "The same whose will was sacrificed / Today requires as much from you.",
+      "suggested_fix": "والمسيح نفسه، الذي ضُحِّيَ بمشيئته، يطلب منك اليوم القدر نفسه.",
+      "translation_quote": "وما زال يطلب منك اليوم القدر نفسه / ممن ضحّى بإرادته."
+    },
+    {
+      "location": "HTML poem, stanza 5, line 2",
+      "severity": "minor",
+      "source_quote": "Such retribution fitting, just,",
+      "suggested_fix": "يا له من جزاءٍ ملائمٍ وعادل؛",
+      "translation_quote": "ويا له من قصاصٍ ملائمٍ وعادل؛"
+    }
+  ],
   "id": "638ea048fe87ac848fef5a39c0fdb311",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ara",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8197d6c99f0c7e7867a8185b3637b0ec0ea7aabc9ec6540b462cdc42bc6c4407.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086199,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d34fd5148ea30913663a6f7e9726d942cbd54a0862a66f3a6851d18ee4d6a673",
   "translation_model_actual": "gpt-6-luna"

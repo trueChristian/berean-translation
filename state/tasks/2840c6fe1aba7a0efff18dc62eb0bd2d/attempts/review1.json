@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"major\",\"source_quote\":\"My Lord, and My lord\",\"suggested_fix\":\"我的主，和我的主人\",\"translation_quote\":\"我的主，我的主\"},{\"location\":\"Final paragraph, closing signature\",\"severity\":\"major\",\"source_quote\":\"Deeply in love with my Lord and my lord,\",\"suggested_fix\":\"深深地爱着我的主和我的主人，\",\"translation_quote\":\"深深地爱着我的主和我的主，\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "b2aa3f686e94a71ed3c80fcf977dc77c2fc79a63c384ea95627ff4a4c832c203",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5429
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

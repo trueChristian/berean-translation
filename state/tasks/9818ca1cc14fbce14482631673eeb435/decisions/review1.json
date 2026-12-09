@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "시 6연 4행",
+      "severity": "major",
+      "source_quote": "Our pageants nor our icons spare.",
+      "suggested_fix": "우리의 행렬이나 성상도 아끼지 않으실 테니.",
+      "translation_quote": "우리의 행렬이나 성상을 아끼지 않으실 일이 없기에."
+    },
+    {
+      "location": "시 7연 2행",
+      "severity": "major",
+      "source_quote": "And yet My words explain away?",
+      "suggested_fix": "그런데도 내 말을 얼버무려 무시하느냐?",
+      "translation_quote": "내 말은 제멋대로 해석해 버리느냐?"
+    },
+    {
+      "location": "시 7연 3행",
+      "severity": "minor",
+      "source_quote": "Make no mistake, religion’s sword / Would surely pierce His side today.",
+      "suggested_fix": "오해하지 말라, 종교의 칼은 오늘도 틀림없이 그분의 옆구리를 찌르리라.",
+      "translation_quote": "오해하지 말라, 오늘 그분이 계셨다면 / 종교의 칼이 틀림없이 그분의 옆구리를 찔렀으리라."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

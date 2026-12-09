@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Deuxième paragraphe d’introduction, attribution finale",
+      "severity": "major",
+      "source_quote": "“May God bless your times of teaching. --The Editor”",
+      "suggested_fix": "« Que Dieu bénisse vos moments d’enseignement. — Le rédacteur »",
+      "translation_quote": "« Que Dieu bénisse vos moments d’enseignement. --The Editor »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

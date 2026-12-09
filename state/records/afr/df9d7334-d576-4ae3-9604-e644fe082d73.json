@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "505bb1681610c05798404fe48d747501"
+    },
+    {
+      "at": "2026-12-09T18:43:01+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "505bb1681610c05798404fe48d747501"
     }
   ],
   "language": "afr",
   "latest_task": "505bb1681610c05798404fe48d747501",
-  "published": null
+  "published": {
+    "html_path": "content/afr/articles/df9d7334-d576-4ae3-9604-e644fe082d73.html",
+    "html_sha256": "ee54cebee19c5c1bab2dc578081b37052e87d8a18bd27143963e535a9d265d82",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
+    "metadata_path": "content/afr/articles/df9d7334-d576-4ae3-9604-e644fe082d73.json",
+    "metadata_sha256": "eb04e70fa9f3c220840873b4b5dee9bc42fc245e44ca525369bd311e900bc41a",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"af\" dir=\"ltr\" role=\"note\">\n  <p>Hierdie artikel is met kunsmatige intelligensie van OpenAI (model: gpt-6-luna) vertaal en is nog nie deur ’n mens nagegaan nie. Die Engelse oorspronklike is die gesaghebbende weergawe. Raadpleeg die Engelse oorspronklike indien daar onsekerheid oor die betekenis is. <a href=\"/en/articles/df9d7334-d576-4ae3-9604-e644fe082d73/\" data-source-article-id=\"df9d7334-d576-4ae3-9604-e644fe082d73\" hreflang=\"en\">Engelse oorspronklike</a></p>\n</aside>",
+    "published_at": "2026-12-09T18:43:01+00:00",
+    "quality_score": 97,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/375622b981b3387892dc8fb90f9ad8d63dc65462e59b792a70dd482b1d2f6f0f.json",
+    "task": "505bb1681610c05798404fe48d747501",
+    "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96"
+  }
 }

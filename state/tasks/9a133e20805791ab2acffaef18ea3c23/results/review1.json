@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "111b962a-524e-4cf6-a979-733b61debcf9",
+    "response_id": "chatcmpl-EtEdbZp7zBQp2PewRyk4Mi3ujwwlR",
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9651,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8548,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10522
+    }
+  },
+  "received_at": "2026-12-09T18:43:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Kommentarer (av Finney), första meningen i tredje stycket",
+        "severity": "minor",
+        "source_quote": "“Christians in this way would preserve their peace of conscience”",
+        "suggested_fix": "“Samtidigt skulle kristna på detta sätt bevara sin samvetsfrid”",
+        "translation_quote": "“Samtidigt skulle kristna på detta sätt bevara sitt samvetsfrid”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

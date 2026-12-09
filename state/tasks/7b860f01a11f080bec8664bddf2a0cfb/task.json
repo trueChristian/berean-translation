@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 10924
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 313,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11258,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10155,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11571
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "अनुच्छेद 2",
+      "severity": "major",
+      "source_quote": "Moses removed the tabernacle and pitched it without the camp because of the sin of the children of Israel.",
+      "suggested_fix": "इस्राएलियों के पाप के कारण मूसा ने तंबू को छावनी से बाहर हटाकर वहाँ खड़ा किया।",
+      "translation_quote": "इस्राएलियों के पाप के कारण मूसा ने तंबू को हटाकर छावनी के बाहर खड़ा किया।"
+    },
+    {
+      "location": "अनुच्छेद 16",
+      "severity": "major",
+      "source_quote": "Lord, in the light of these giants I’m just a grasshopper.",
+      "suggested_fix": "हे प्रभु, इन दानवों की तुलना में मैं तो बस एक टिड्डा हूँ।",
+      "translation_quote": "हे प्रभु, इन दानवों के प्रकाश में मैं तो बस एक टिड्डा हूँ।"
+    },
+    {
+      "location": "अनुच्छेद 26",
+      "severity": "major",
+      "source_quote": "“Depart not!” Joshua.",
+      "suggested_fix": "“बाहर मत निकलना, यहोशू!”",
+      "translation_quote": "“बाहर मत निकलना!” यहोशू।"
+    },
+    {
+      "location": "शीर्षक",
+      "severity": "minor",
+      "source_quote": "Joshua—A Young Man",
+      "suggested_fix": "यहोशू—एक जवान",
+      "translation_quote": "यहोशू—एक जवान"
+    }
+  ],
   "id": "7b860f01a11f080bec8664bddf2a0cfb",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "hin",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d8659b611f75f2518676b2b784218f1fb0f26b068832eb24a889976d410fc6f6.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.091054,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "a5e22f3a51578cdff72aff91a6f1874b1ab0e883f152fd8ecff6e0d2e8774c82",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f589f79-b94c-4c61-b263-1a9ad326dbeb",
+    "response_id": "chatcmpl-EtEd4aorJwCk7fSEIKTIoKfcNjhXa",
+    "usage": {
+      "completion_tokens": 346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 258,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2113
+    }
+  },
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second poem, line 3",
+        "severity": "major",
+        "source_quote": "To be understood...as to understand",
+        "suggested_fix": "বোঝা হতে...যতটা চাই বুঝতে",
+        "translation_quote": "বোঝা হতে...যতটা চাই বুঝতে"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

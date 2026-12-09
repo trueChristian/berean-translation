@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Certaines des décisions… »",
+      "severity": "major",
+      "source_quote": "“he is sometimes gone overnight because he is not able to make it back before dark on his bicycle.”",
+      "suggested_fix": "« Il lui arrive d’être absent toute la nuit, car il ne peut pas rentrer à vélo avant la tombée de la nuit. »",
+      "translation_quote": "« il lui arrive de passer la nuit dehors, car il ne peut pas rentrer à vélo avant la tombée de la nuit. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

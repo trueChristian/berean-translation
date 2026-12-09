@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a13591c6-b51f-45f6-9805-879c7a43a428",
+    "response_id": "chatcmpl-EtEdH6wrF4vsU0RetLcjvgf5xT7rw",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6276
+    }
+  },
+  "received_at": "2026-12-09T18:42:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأخيرة، «تعلّم أن تقدّر الوقت»",
+        "severity": "minor",
+        "source_quote": "Redeem it because these days are evil.",
+        "suggested_fix": "أحسن استغلاله، لأن هذه الأيام شريرة.",
+        "translation_quote": "استرده، لأن هذه الأيام شريرة."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

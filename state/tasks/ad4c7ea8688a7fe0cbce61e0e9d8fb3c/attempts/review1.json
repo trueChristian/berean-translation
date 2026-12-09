@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 4\",\"severity\":\"minor\",\"source_quote\":\"Self cannot be improved away.\",\"suggested_fix\":\"Diri sendiri tidak dapat disingkirkan dengan memperbaikinya.\",\"translation_quote\":\"Diri sendiri tidak dapat diperbaiki hingga lenyap.\"},{\"location\":\"Paragraf 15 dan 17\",\"severity\":\"minor\",\"source_quote\":\"It has its beginning with repentance and conversion. ... Death is not only an experience that stays at conversion.\",\"suggested_fix\":\"Gunakan ungkapan yang lebih idiomatis untuk “conversion”, misalnya “pertobatan dan perubahan hidup” pada paragraf 15 serta “pertobatan” pada paragraf 17.\",\"translation_quote\":\"Hal itu dimulai dengan pertobatan dan konversi. ... Kematian bukan hanya pengalaman yang berhenti pada saat konversi.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 817,
+    "content_evidence_truncated": false,
+    "content_sha256": "43fca443b83425a9e0e308f453e66d42c714a7bb3112eed88927a157113048dc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7387
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

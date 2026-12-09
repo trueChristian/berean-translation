@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "91dc7039-9240-4f17-8c4b-cb118baba7b6",
+    "response_id": "chatcmpl-EtEczXvOh5dznpfxinXZNlJnDH1Yn",
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5838
+    }
+  },
+  "received_at": "2026-12-09T18:42:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title and closing signature",
+        "severity": "major",
+        "source_quote": "Title: “My Lord, and My lord”; closing: “Deeply in love with my Lord and my lord,”",
+        "suggested_fix": "Preserve the distinction between Christ as “my Lord” and the husband as “my lord,” for example: title “אדוני ואדוני הארצי”; closing “אוהבת מעומק לבי את אדוני ואת אדוני הארצי,”",
+        "translation_quote": "Title: “אדוני, ואדוני”; closing: “אוהבת מעומק לבי את אדוני ואת אדוני,”"
+      },
+      {
+        "location": "Paragraph beginning “A few months ago…”",
+        "severity": "major",
+        "source_quote": "“If I have no conviction of any sin”",
+        "suggested_fix": "Replace “איני חשה אשמה על חטא כלשהו” with “אם איני משוכנעת שחטאתי” to convey lack of conviction about having sinned, rather than lack of guilt.",
+        "translation_quote": "“אם איני חשה אשמה על חטא כלשהו”"
+      },
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“It humbles me.”",
+        "suggested_fix": "Replace “הדבר משפיל אותי” with “הדבר מעורר בי ענווה.”",
+        "translation_quote": "“הדבר משפיל אותי.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

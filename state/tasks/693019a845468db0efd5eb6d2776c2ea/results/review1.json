@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ea77c6b9-316f-4c37-83d6-765bf429997d",
+    "response_id": "chatcmpl-EtEdZtoEc75rVSbrZvlEqYXIv2e91",
+    "usage": {
+      "completion_tokens": 455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 355,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1746,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 643,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2201
+    }
+  },
+  "received_at": "2026-12-09T18:43:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third poem stanza, first line",
+        "severity": "major",
+        "source_quote": "If Christ is my life, I'd be burdened with prayer",
+        "suggested_fix": "Se Cristo é a minha vida, sentiria o peso de orar",
+        "translation_quote": "Se Cristo é a minha vida, eu me dedicaria à oração"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

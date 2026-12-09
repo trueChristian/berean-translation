@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10dd7bb4-7bf2-40f4-ad18-1164dd1394ad",
+    "response_id": "chatcmpl-EtEd3n29RtlO0nBqOofggEV4Jw304",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2515,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1412,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3124
+    }
+  },
+  "received_at": "2026-12-09T18:43:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza",
+        "severity": "minor",
+        "source_quote": "“That always slants the wrong way”",
+        "suggested_fix": "Die immer schief stehen",
+        "translation_quote": "“Die immer in die falsche Richtung ziehen”"
+      },
+      {
+        "location": "Poem, third stanza",
+        "severity": "minor",
+        "source_quote": "“Wretchedly poor in heart”",
+        "suggested_fix": "“erbärmlich arm im Herzen”",
+        "translation_quote": "“elend arm im Herzen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30fe9489-cddb-42ec-a5a3-3a739acd7b54",
+    "response_id": "chatcmpl-EtEeq0v0oFfA7BsmycjSqtndVsE0e",
+    "usage": {
+      "completion_tokens": 553,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 418,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5323
+    }
+  },
+  "received_at": "2026-12-09T18:43:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section after Hamlin, NY, first paragraph",
+        "severity": "major",
+        "source_quote": "“It is godly and hard-hitting in self-denial and unworldliness.”",
+        "suggested_fix": "“Het is godvruchtig en stelt hoge eisen op het gebied van zelfverloochening en wereldmijding.”",
+        "translation_quote": "“Ze zijn godvruchtig en trekken krachtig ten strijde tegen zelfverloochening en wereldsgezindheid.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

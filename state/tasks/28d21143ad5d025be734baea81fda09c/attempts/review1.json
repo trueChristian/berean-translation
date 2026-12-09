@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 1, line 1\",\"severity\":\"minor\",\"source_quote\":\"Like the sweetest rose it came\",\"suggested_fix\":\"Seperti mawar yang paling manis ia datang\",\"translation_quote\":\"Seperti mawar paling semerbak ia datang\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 291,
+    "content_evidence_truncated": false,
+    "content_sha256": "2eb22cf482a14c09e795f49a00f5bc80143ef35043ba0fe4e2b92790c9db9558",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1068,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2868
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

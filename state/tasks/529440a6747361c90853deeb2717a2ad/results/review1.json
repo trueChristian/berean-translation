@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "666a371f-cd2f-48ef-a397-22aac1f17d36",
+    "response_id": "chatcmpl-EtEdBIKrfQa4YCetI6wcd9wJGSEmk",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10948
+    }
+  },
+  "received_at": "2026-12-09T18:43:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "اعتراض: لباس کا معیار کیا ہے؟",
+        "severity": "minor",
+        "source_quote": "I do not see the use of all your preaching, and laying down rules about plain dress, unless you give us a standard.",
+        "suggested_fix": "جب تک تم ہمیں کوئی معیار نہیں دیتے، مجھے سادہ لباس کے بارے میں تمہاری ساری منادی اور اصول وضع کرنے کا کوئی فائدہ دکھائی نہیں دیتا۔",
+        "translation_quote": "جب تک تم سادہ لباس کے بارے میں تبلیغ اور اصول وضع کرنے کا کوئی فائدہ نہیں، اگر تم ہمیں کوئی معیار نہیں دیتے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

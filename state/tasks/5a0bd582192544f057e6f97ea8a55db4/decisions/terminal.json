@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "Men spend hours seeking after a fish or a deer, and they come home carrying their trophy.",
+      "suggested_fix": "Οι άντρες περνούν ώρες ψαρεύοντας ή κυνηγώντας ένα ελάφι και επιστρέφουν στο σπίτι κρατώντας το τρόπαιό τους.",
+      "translation_quote": "Οι άντρες περνούν ώρες κυνηγώντας ένα ψάρι ή ένα ελάφι και επιστρέφουν στο σπίτι κρατώντας το τρόπαιό τους."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

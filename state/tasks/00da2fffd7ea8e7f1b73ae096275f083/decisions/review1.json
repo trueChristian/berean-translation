@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Love your children”",
+      "severity": "major",
+      "source_quote": "“a teacher of future ministers, homemakers, and parents”",
+      "suggested_fix": "“ভবিষ্যৎ ধর্মীয় পরিচারক, গৃহিণী এবং মা-বাবাদের শিক্ষক”",
+      "translation_quote": "“ভবিষ্যৎ পরিচারক, গৃহকর্ত্রী এবং ... মা-বাবাদের শিক্ষক”"
+    },
+    {
+      "location": "Paragraph beginning “And do you know what?”",
+      "severity": "minor",
+      "source_quote": "“mature sisters in the faith”",
+      "suggested_fix": "“বিশ্বাসে পরিপক্ব বোনদের”",
+      "translation_quote": "“বিশ্বাসে পরিণত বয়সী বোনদের”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

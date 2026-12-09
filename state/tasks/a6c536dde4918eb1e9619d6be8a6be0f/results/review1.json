@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1b0d8980-8d0c-424c-8b87-5e8ae26ad1d9",
+    "response_id": "chatcmpl-EtEdDZece1fxOppxNRgrGpOK1wgh9",
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7257
+    }
+  },
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning «Μια μέρα καθόμουν…»",
+        "severity": "minor",
+        "source_quote": "“I was interested.”",
+        "suggested_fix": "«Ενδιαφέρθηκα.»",
+        "translation_quote": "«Συγκινήθηκα.»"
+      },
+      {
+        "location": "Article paragraph beginning «Μια μέρα καθόμουν…»",
+        "severity": "minor",
+        "source_quote": "“from bereavement”",
+        "suggested_fix": "«εξαιτίας του πένθους για την απώλεια αγαπημένου προσώπου»",
+        "translation_quote": "«εξαιτίας μιας απώλειας»"
+      },
+      {
+        "location": "Article paragraph beginning «Αγαπητοί αδελφοί, σας καλώ…»",
+        "severity": "minor",
+        "source_quote": "“the only steadfast thing you can point to is Jehovah”",
+        "suggested_fix": "«το μόνο σταθερό στήριγμα στο οποίο μπορείτε να προσβλέπετε είναι ο Ιεχωβά»",
+        "translation_quote": "«το μόνο σταθερό πράγμα στο οποίο μπορείτε να δείξετε είναι ο Ιεχωβά»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

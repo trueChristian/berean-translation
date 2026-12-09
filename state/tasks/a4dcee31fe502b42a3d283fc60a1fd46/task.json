@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5235
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 794,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 588,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5589,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 5586
+        },
+        "total_tokens": 6383
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "“the poisoned missiles shot forth from the batteries of hell”",
+      "suggested_fix": "Ganti “baterai neraka” dengan “kubu-kubu neraka” agar metafora posisi artileri terdengar wajar dalam bahasa Indonesia.",
+      "translation_quote": "“anak panah beracun yang ditembakkan dari baterai neraka”"
+    },
+    {
+      "location": "Paragraf 9",
+      "severity": "minor",
+      "source_quote": "“This is an excuse that many allow Satan to make for them.”",
+      "suggested_fix": "Ubah menjadi “Inilah alasan yang banyak orang biarkan Iblis ajukan sebagai dalih bagi mereka.”",
+      "translation_quote": "“Inilah alasan yang dibiarkan Iblis kemukakan oleh banyak orang demi mereka.”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:47+00:00",
   "id": "a4dcee31fe502b42a3d283fc60a1fd46",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f3f8291ab93f840346f724979a6821fd3bf7dfcc9a115291f2fa89566e950a8c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "6834ea2c38cfd67cd636f85527a49fc11987abe86837dd045ce903ccf27b107f",
   "translation_model_actual": "gpt-6-luna"

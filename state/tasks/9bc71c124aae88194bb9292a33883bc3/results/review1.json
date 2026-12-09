@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a972a6e0-33d3-4af1-ad73-6ad96ebe78ae",
+    "response_id": "chatcmpl-EtEf9g0t0JpsNAqguiOdv7KhgZ5qg",
+    "usage": {
+      "completion_tokens": 160,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6241,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5138,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6401
+    }
+  },
+  "received_at": "2026-12-09T18:43:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang anak laki-laki",
+        "severity": "major",
+        "source_quote": "Teach them to be respectful of women and to honor their authority.",
+        "suggested_fix": "Ajari mereka untuk menghormati perempuan dan menghargai otoritas mereka.",
+        "translation_quote": "Ajari mereka menghormati perempuan dan menghargai kewenangan mereka."
+      },
+      {
+        "location": "Paragraf pembuka",
+        "severity": "minor",
+        "source_quote": "the joy of opening my home to the homeless child",
+        "suggested_fix": "sukacita membuka rumah saya bagi seorang anak yang tidak memiliki rumah",
+        "translation_quote": "sukacita membuka rumah saya bagi anak tunawisma"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

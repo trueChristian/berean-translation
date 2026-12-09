@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 4, ציטוט על קריסת הביטחון העצמי",
+      "severity": "major",
+      "source_quote": "Blessed collapse of all self-confidence",
+      "suggested_fix": "מבורכת קריסתו של כל ביטחון עצמי",
+      "translation_quote": "מבורסת קריסתו של כל ביטחון עצמי"
+    },
+    {
+      "location": "פסקה 6, ציטוט על מי שמקטין את עצמו",
+      "severity": "major",
+      "source_quote": "The belittler is chagrined that one as obviously superior as he should not have done better",
+      "suggested_fix": "מי שמקטין את עצמו מתמרמר על כך שהוא, הנעלה בעליל, לא הצליח יותר",
+      "translation_quote": "מי שמקטין את עצמו מתמרמר על כך שאדם נעלה ממנו בעליל לא הצליח יותר"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

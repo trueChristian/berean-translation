@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Стихотворение, первый абзац\",\"severity\":\"major\",\"source_quote\":\"Hungry, but not for food,\",\"suggested_fix\":\"Голодная, но не от нехватки еды,\",\"translation_quote\":\"Она голодна, но не до еды,\"},{\"location\":\"Стихотворение, первый абзац\",\"severity\":\"minor\",\"source_quote\":\"That always slants the wrong way, / Going crookedly,\",\"suggested_fix\":\"Которая всё время тянет не туда, / Которая движется криво,\",\"translation_quote\":\"Что всё время тянет не туда, / Она едет криво,\"},{\"location\":\"Стихотворение, заключительная строфа\",\"severity\":\"minor\",\"source_quote\":\"With His two-edged sword / Cuts open my heart\",\"suggested_fix\":\"Своим обоюдоострым мечом / Вскрывает моё сердце\",\"translation_quote\":\"Своим обоюдоострым мечом / Не пронзит моё сердце,\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1105,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f9277f08791451d918fb285872b8e80dee451c85a8b384a2902cc68082cab8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 975,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2564,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1461,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3539
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b09403c0-5623-406e-9a1d-7602055b09d0",
+    "response_id": "chatcmpl-EtEd28ucxFFTGNMBBJm1UoXLb9oKN",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1915,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 812,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2503
+    }
+  },
+  "received_at": "2026-12-09T18:43:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, line 7",
+        "severity": "minor",
+        "source_quote": "Bringing down the richest treasure",
+        "suggested_fix": "Bring den rikeste skatten",
+        "translation_quote": "Bring den rikeste skatt"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

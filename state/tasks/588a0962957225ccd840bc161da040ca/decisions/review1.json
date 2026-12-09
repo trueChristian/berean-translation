@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Men spend hours seeking after a fish or a deer",
+      "suggested_fix": "Mannen brengen uren door met vissen of met jagen op herten",
+      "translation_quote": "Mannen brengen uren door met jagen op vissen of herten"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

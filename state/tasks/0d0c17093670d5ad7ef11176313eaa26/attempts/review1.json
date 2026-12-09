@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 5, line 1\",\"severity\":\"minor\",\"source_quote\":\"A heart with not a thought for me or mine\",\"suggested_fix\":\"এমন হৃদয়, যাতে আমার বা আমার নিজের বলে যা কিছু আছে, সে বিষয়ে কোনো ভাবনা নেই\",\"translation_quote\":\"এমন হৃদয়, যাতে আমার বা আমার আপনজনদের কথা নেই\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 533,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae4b75a48a10935910d65293b7ec557eac3603b429896acca6900730e45f346e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 751,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 635,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3015
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

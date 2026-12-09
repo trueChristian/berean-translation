@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Letter from Pascagoula, paragraph beginning “What a blessing this last…”; also letter from Troy, paragraph beginning “I have read your magazine…”",
+      "severity": "major",
+      "source_quote": "“this last Remnant” / “Your last issue featured”",
+      "suggested_fix": "Use a Kiswahili expression meaning “the most recent issue” in both places, such as “toleo la hivi karibuni,” rather than “toleo la mwisho.”",
+      "translation_quote": "“Toleo hili la mwisho la The Remnant” / “Toleo lenu la mwisho lilikuwa na makala”"
+    },
+    {
+      "location": "Rubio family letter, long paragraph beginning “In the year 1995…”",
+      "severity": "major",
+      "source_quote": "“Our Papas are taking their place”",
+      "suggested_fix": "Clarify that the fathers/husbands in their families are taking their proper roles; for example, “Waume wetu, wakiwa baba, wanachukua nafasi zao.”",
+      "translation_quote": "“Baba zetu wanachukua nafasi zao”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

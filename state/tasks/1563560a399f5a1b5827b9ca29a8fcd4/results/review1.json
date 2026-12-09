@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6020c01a-1aef-4c09-9558-54132da6f299",
+    "response_id": "chatcmpl-EtEdICU0usO1kigldC0gK0sXEbs12",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 543,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5677
+    }
+  },
+  "received_at": "2026-12-09T18:42:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pembuka, kalimat tentang Generasi X",
+        "severity": "major",
+        "source_quote": "“They stand for nothing.”",
+        "suggested_fix": "Ganti “Mereka tidak memperjuangkan apa pun” dengan “Mereka tidak memiliki prinsip yang mereka pegang.”",
+        "translation_quote": "“Mereka tidak memperjuangkan apa pun.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

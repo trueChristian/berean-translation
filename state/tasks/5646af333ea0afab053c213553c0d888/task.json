@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 13586
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 905,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 657,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13940,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12837,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14845
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Dean Taylor section, quotation from Matthew 23:12",
+      "severity": "minor",
+      "source_quote": "“he that shall humble himself shall be exalted.”",
+      "suggested_fix": "“自卑的，必升为高。”",
+      "translation_quote": "“凡自高的，必降为卑；自卑的，必升为高。”"
+    },
+    {
+      "location": "David Janzen section, Hebrews 11:13 quotation",
+      "severity": "minor",
+      "source_quote": "“were persuaded of them, and embraced them”",
+      "suggested_fix": "“深信这些应许，并且欣然领受”",
+      "translation_quote": "“却从远处望见，且欢喜迎接”"
+    },
+    {
+      "location": "Dean Taylor section, pearl demonstration",
+      "severity": "minor",
+      "source_quote": "“We have to remember that we are in a different dispensation”",
+      "suggested_fix": "“我们必须记得，我们处于不同的时代安排中”",
+      "translation_quote": "“我们必须记得，我们处于不同的时代”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:03+00:00",
   "id": "5646af333ea0afab053c213553c0d888",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "cmn",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/022b89f15860110f4a294414633e81a469754b368602516c02dc81e7fe237927.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.129955,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c4eb6698e827e1d9719f1560e4b8296fdd26758e7655716392923848db736545",
   "translation_model_actual": "gpt-6-luna"

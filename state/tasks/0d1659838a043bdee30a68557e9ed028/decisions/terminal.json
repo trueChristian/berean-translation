@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Gedicht, strofe 3",
+      "severity": "minor",
+      "source_quote": "They are brothers and sisters, they are FAMILY.",
+      "suggested_fix": "Het zijn broers en zussen, ze zijn FAMILIE.",
+      "translation_quote": "Het zijn broers en zussen, het is FAMILIE."
+    },
+    {
+      "location": "Gedicht, strofe 4",
+      "severity": "minor",
+      "source_quote": "The filthy, the neat freak, the hoarder next door,",
+      "suggested_fix": "De viezerik, de overdreven nette persoon, de hamsteraar naast de deur,",
+      "translation_quote": "De viezerik, de smetvreesachtige, de hamsteraar naast de deur,"
+    },
+    {
+      "location": "Gedicht, strofe 2",
+      "severity": "minor",
+      "source_quote": "The guy with a Mohawk or a bad attitude;",
+      "suggested_fix": "De gast met een hanenkam of een slechte houding;",
+      "translation_quote": "De gast met een hanenkam of een slecht humeur;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

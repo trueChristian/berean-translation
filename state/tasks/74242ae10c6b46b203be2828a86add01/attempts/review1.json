@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, final stanza\",\"severity\":\"major\",\"source_quote\":\"With His two-edged sword / Cuts open my heart\",\"suggested_fix\":\"Replace «פותח את לבי» with «חותך את לבי ופותח אותו» to preserve the explicit image of the sword cutting the heart open.\",\"translation_quote\":\"בחרבו הפיפיות / פותח את לבי\"} ,{\"location\":\"Poem, first stanza\",\"severity\":\"minor\",\"source_quote\":\"Pushing one of those carts\",\"suggested_fix\":\"Change «אחד מאותם עגלות» to «אחת מאותן עגלות».\",\"translation_quote\":\"דוחפת אחד מאותם עגלות\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 676,
+    "content_evidence_truncated": false,
+    "content_sha256": "d0644368fd958fb804f32e206b4cef7a23ef85760278e4392196c6e5997a6292",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3462
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

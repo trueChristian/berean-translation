@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Een ander hoofdstuk laat…”; quotation",
+      "severity": "major",
+      "source_quote": "“Blessed bereavement which casts me for companionship upon Jesus.”",
+      "suggested_fix": "Vervang “Gezegend verlies dat mij ertoe brengt Jezus als metgezel te zoeken” door “Gezegend verlies van een dierbare, dat mij ertoe brengt bij Jezus gezelschap te zoeken.”",
+      "translation_quote": "“Gezegend verlies dat mij ertoe brengt Jezus als metgezel te zoeken.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Een ander hoofdstuk laat…”; quotation",
+      "severity": "major",
+      "source_quote": "“I now have the all-sufficient One”",
+      "suggested_fix": "Vervang “nu heb ik Hem die alles kan voorzien” door “nu heb ik de Algenoegzame.”",
+      "translation_quote": "“nu heb ik Hem die alles kan voorzien”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Kleine kinderen…”; children’s club rule",
+      "severity": "major",
+      "source_quote": "“Nobody act big, nobody act small, everybody act medium.”",
+      "suggested_fix": "Vervang “Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gewoon voordoen” door “Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gemiddeld gedragen.”",
+      "translation_quote": "“Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gewoon voordoen.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

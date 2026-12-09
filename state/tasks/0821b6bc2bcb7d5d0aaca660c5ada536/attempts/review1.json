@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening list, first bullet\",\"severity\":\"minor\",\"source_quote\":\"A meaningful lesson in family devotions\",\"suggested_fix\":\"Полезный урок из семейного богослужения\",\"translation_quote\":\"Полезный урок из семейного чтения\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 360,
+    "content_evidence_truncated": false,
+    "content_sha256": "05198cab33ecea46803e9e1c8bb87fe0d89502a17cca62b68cb41bc1d2f741af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4861,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3758,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5458
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

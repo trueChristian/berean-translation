@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Tempted\",\"suggested_fix\":\"Искушённый\",\"translation_quote\":\"Искушение\"},{\"location\":\"poem, stanza 1\",\"severity\":\"minor\",\"source_quote\":\"As dazzled there I sat.\",\"suggested_fix\":\"Пока я сидел там, ослеплённый.\",\"translation_quote\":\"Пока я сидел, ослеплённый её сиянием.\"},{\"location\":\"poem, stanza 2\",\"severity\":\"minor\",\"source_quote\":\"Grabbed all my passions\",\"suggested_fix\":\"Захватила все мои страсти\",\"translation_quote\":\"Захватила все мои чувства\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 688,
+    "content_evidence_truncated": false,
+    "content_sha256": "80aeac5f6e0e5756738b4dc8797fc1ece1ef343b103b418199e918a99d2d0c02",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3097
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

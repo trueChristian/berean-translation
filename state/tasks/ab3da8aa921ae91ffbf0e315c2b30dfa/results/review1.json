@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f5ceced-0c82-468a-9d2e-7138af6efdef",
+    "response_id": "chatcmpl-EtEdtm63iEygF9kNCcp7bot7Vqt1h",
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6871,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5768,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7442
+    }
+  },
+  "received_at": "2026-12-09T18:43:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Set 110 title",
+        "severity": "major",
+        "source_quote": "THE WORD MADE FLESH",
+        "suggested_fix": "<h3>Reeks 110<br>DIE WOORD HET VLEES GEWORD</h3>",
+        "translation_quote": "’N WOORD WAT VLEES GEWORD HET"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

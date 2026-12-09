@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first image alt text",
+      "severity": "minor",
+      "source_quote": "alt=\"Cluster of roses\"",
+      "suggested_fix": "alt=\"Grupo de rosas\"",
+      "translation_quote": "alt=\"Ramo de rosas\""
+    },
+    {
+      "location": "HTML, first poem stanza, line 1",
+      "severity": "minor",
+      "source_quote": "In a swirling velvet frame;",
+      "suggested_fix": "Num redemoinho emoldurado de veludo;",
+      "translation_quote": "Num redemoinho de veludo;"
+    },
+    {
+      "location": "HTML, first poem stanza, final line",
+      "severity": "minor",
+      "source_quote": "As dazzled there I sat.",
+      "suggested_fix": "Enquanto ali, deslumbrado, me sentava.",
+      "translation_quote": "Enquanto eu ali, deslumbrado, fiquei."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

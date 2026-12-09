@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Premier poème, deuxième vers",
+      "severity": "minor",
+      "source_quote": "In a swirling velvet frame;",
+      "suggested_fix": "Dans un cadre de velours tourbillonnant ;",
+      "translation_quote": "Dans un tourbillon de velours ;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

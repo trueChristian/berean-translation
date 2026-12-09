@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning «I tillegg til å bli mer ansvarsbevisste»\",\"severity\":\"minor\",\"source_quote\":\"“My six and four-year-olds often keep me company”\",\"suggested_fix\":\"«Seks- og fireåringene mine holder meg ofte med selskap»\",\"translation_quote\":\"«Seks- og fireåringen mine holder meg ofte med selskap»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ccd90aa00c52c1b80d1ce9dae2175acdb5f311b08f5f078b8cbe17785154940",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9880
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

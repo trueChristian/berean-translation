@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 3",
+      "severity": "major",
+      "source_quote": "....none greater, born of women.",
+      "suggested_fix": "....κανείς από όσους γεννήθηκαν από γυναίκα δεν ήταν μεγαλύτερος.",
+      "translation_quote": "....κανείς δεν ήταν μεγαλύτερος, από όσους γεννήθηκαν από γυναίκα."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

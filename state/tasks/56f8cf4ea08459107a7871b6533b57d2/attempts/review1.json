@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Laatste alinea van sectie 6\",\"severity\":\"minor\",\"source_quote\":\"unable to relish strains of devotion\",\"suggested_fix\":\"Wie merkt dat hij geen behagen kan scheppen in uitingen van toewijding, kan er dus zeker van zijn dat dit komt door de levenswijze die hij erop nahoudt.\",\"translation_quote\":\"geen behagen kan scheppen in gebedsvolle lofzangen\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 424,
+    "content_evidence_truncated": false,
+    "content_sha256": "557f18094eed409bf65cf7e1c5321284a60b24bfda03f4d0eafe7da2d1a47676",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12607
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

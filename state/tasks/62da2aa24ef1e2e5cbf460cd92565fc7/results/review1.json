@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1280bbf8-7b1a-4945-a341-0f7727dc3f5e",
+    "response_id": "chatcmpl-EtEdNIHVk8SxkP7f8j5vZWdOwNJcu",
+    "usage": {
+      "completion_tokens": 390,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 299,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2199,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1096,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2589
+    }
+  },
+  "received_at": "2026-12-09T18:43:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, último parágrafo",
+        "severity": "minor",
+        "source_quote": "Foundations make or break congregations!",
+        "suggested_fix": "Os fundamentos determinam o sucesso ou o fracasso das congregações!",
+        "translation_quote": "Os fundamentos fazem ou desfazem as congregações!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

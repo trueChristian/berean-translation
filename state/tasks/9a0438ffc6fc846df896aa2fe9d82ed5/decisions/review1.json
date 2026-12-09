@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HOW CAN WE BE SAVED? paragraph, Romans 10 quotation",
+      "severity": "major",
+      "source_quote": "“How then shall they call on Him in whom they have not believed? And how shall they believe in Him whom they have not heard?”",
+      "suggested_fix": "Replace the quoted passage with: “फिर वे उस पर कैसे पुकारें, जिस पर उन्होंने विश्वास नहीं किया? और वे उस पर कैसे विश्वास करें, जिसके विषय में उन्होंने नहीं सुना?”",
+      "translation_quote": "“फिर वे उस पर कैसे विश्वास करें, जिसका उन्होंने नहीं सुना? और बिना प्रचारक के कैसे सुनें?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

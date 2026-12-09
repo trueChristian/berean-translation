@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3062
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 735,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3416,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2313,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4151
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, alinea 5",
+      "severity": "minor",
+      "source_quote": "Tricky Tricki complex.",
+      "suggested_fix": "Vertaal ook ‘Tricky’, bijvoorbeeld: ‘Een lastig Tricki-complex.’",
+      "translation_quote": "Tricki-complex."
+    },
+    {
+      "location": "HTML, alinea 6",
+      "severity": "minor",
+      "source_quote": "“Mission” trips are not enhanced by being rich men’s playgrounds (rich men are already preoccupied with needle eyes).",
+      "suggested_fix": "Maak de beeldspraak natuurlijker en behoud de verwijzing naar het oog van de naald, bijvoorbeeld: ‘Zendingsreizen worden er niet beter op als ze speelplaatsen voor rijke mensen zijn (rijke mensen hebben al moeite om door het oog van de naald te gaan).’",
+      "translation_quote": "Zendingsreizen worden er niet beter op als ze speelplaatsen voor rijke mensen zijn (rijke mensen zijn al bezig met naaldenogen)."
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:04+00:00",
   "id": "5712eb0e337c04cb0ae0a25ba00b2d52",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "nld",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5706c62baedcb5c73e829ce12a3fec5c1aa5bea4aad0155a0ae79cb5e6318413.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086935,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0068f4cedd9e978b18f3888c837813036d63dc8d15b3174fafcc10697236f7ea",
   "translation_model_actual": "gpt-6-luna"

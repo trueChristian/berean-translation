@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"क्वेकरों पर उत्तर\",\"severity\":\"major\",\"source_quote\":\"“the clear views of the plan of salvation, which the gospel inoculates”\",\"suggested_fix\":\"“उद्धार की योजना की स्पष्ट समझ, जिसे सुसमाचार मन में दृढ़ता से बैठाता है”\",\"translation_quote\":\"“उद्धार की योजना की स्पष्ट समझ—जिससे सुसमाचार लोगों को प्रभावित करता है—”\"},{\"location\":\"मेथोडिस्टों पर उत्तर\",\"severity\":\"major\",\"source_quote\":\"“used to have power with God in prayer”\",\"suggested_fix\":\"“प्रार्थना में परमेश्वर के साथ उनका सामर्थ्य था”\",\"translation_quote\":\"“प्रार्थना में परमेश्वर के सामने उनका प्रभाव था”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1124,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b8770cabc72dbd9c2d6984fb3dfaa90dc9ab992ee91e9fafd51835c313a7bfd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 980,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11114
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

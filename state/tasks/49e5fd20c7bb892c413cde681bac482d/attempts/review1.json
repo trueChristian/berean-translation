@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Jibu la pingamizi la kwanza\",\"severity\":\"minor\",\"source_quote\":\"“if thine eye be single”\",\"suggested_fix\":\"“jicho lako likiwa moja”\",\"translation_quote\":\"‘jicho lako likiwa safi’—‘single’\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 285,
+    "content_evidence_truncated": false,
+    "content_sha256": "8525300c84703ceaa4bd570f031a8207b7a24f86866c6a9118e35780ea64a4eb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9847,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8744,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10603
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third image alt text",
+      "severity": "minor",
+      "source_quote": "“A robed, bearded man seated on a rock beneath rays of light”",
+      "suggested_fix": "“빛줄기 아래 바위 위에 앉아 있는, 옷을 입고 수염을 기른 남자”",
+      "translation_quote": "“빛줄기가 비치는 바위 아래 앉아 있는 수염 난 옷 입은 남자”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

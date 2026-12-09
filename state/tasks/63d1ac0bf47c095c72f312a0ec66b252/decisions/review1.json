@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "major",
+      "source_quote": "“Five hundred and fifty of us men gathered together”",
+      "suggested_fix": "“Lima ratus lima puluh orang pria berkumpul”",
+      "translation_quote": "“Lima ratus lima puluh orang dari kami berkumpul”"
+    },
+    {
+      "location": "Caption gambar kaset",
+      "severity": "major",
+      "source_quote": "“Charity Gospel Tape Ministry”",
+      "suggested_fix": "“Pelayanan Kaset Injil Charity”",
+      "translation_quote": "“Pelayanan Kaset Injil Amal”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

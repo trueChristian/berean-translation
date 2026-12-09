@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "major",
+      "source_quote": "Our relationship with our husband is one and the same with God.",
+      "suggested_fix": "اپنے شوہر کے ساتھ ہمارا رشتہ خدا کے ساتھ ہمارے رشتے کا عین وہی رشتہ ہے۔",
+      "translation_quote": "اپنے شوہر کے ساتھ ہمارا رشتہ خدا کے ساتھ ہمارے رشتے جیسا ہی ہے۔"
+    },
+    {
+      "location": "HTML paragraph 5",
+      "severity": "major",
+      "source_quote": "My dear husband IS Jesus speaking into my life!",
+      "suggested_fix": "میرا عزیز شوہر ہی یسوع ہے جو میری زندگی میں بات کر رہا ہے!",
+      "translation_quote": "میرا عزیز شوہر میری زندگی میں یسوع ہی کی بات پہنچاتا ہے!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

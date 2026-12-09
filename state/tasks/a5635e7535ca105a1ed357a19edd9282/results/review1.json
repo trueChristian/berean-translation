@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d11348b-8271-4d3c-8c09-9c2c40e7f63a",
+    "response_id": "chatcmpl-EtEhgIIonzLhrRfm6Ak07Y2jFqGcV",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5155,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4052,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6047
+    }
+  },
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 5",
+        "severity": "major",
+        "source_quote": "Our relationship with our husband is one and the same with God.",
+        "suggested_fix": "اپنے شوہر کے ساتھ ہمارا رشتہ خدا کے ساتھ ہمارے رشتے کا عین وہی رشتہ ہے۔",
+        "translation_quote": "اپنے شوہر کے ساتھ ہمارا رشتہ خدا کے ساتھ ہمارے رشتے جیسا ہی ہے۔"
+      },
+      {
+        "location": "HTML paragraph 5",
+        "severity": "major",
+        "source_quote": "My dear husband IS Jesus speaking into my life!",
+        "suggested_fix": "میرا عزیز شوہر ہی یسوع ہے جو میری زندگی میں بات کر رہا ہے!",
+        "translation_quote": "میرا عزیز شوہر میری زندگی میں یسوع ہی کی بات پہنچاتا ہے!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

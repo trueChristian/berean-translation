@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a9ce3c1-9e4c-4647-aa4d-4e3ef85de361",
+    "response_id": "chatcmpl-EtEdiabdBAhhLMa5DbZJqGpMSviTI",
+    "usage": {
+      "completion_tokens": 741,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3063,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1960,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3804
+    }
+  },
+  "received_at": "2026-12-09T18:42:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 2",
+        "severity": "minor",
+        "source_quote": "“Teeming masses abroad”",
+        "suggested_fix": "“Die wogenden Menschenmassen im Ausland”",
+        "translation_quote": "“Die Massen in der Ferne”"
+      },
+      {
+        "location": "Poem, stanza 3, line 4",
+        "severity": "minor",
+        "source_quote": "“The loser, the user, the old man who’s sad”",
+        "suggested_fix": "“Der Versager, der Drogenkonsument, der traurige alte Mann”",
+        "translation_quote": "“Der Versager, der Konsument, der traurige alte Mann”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 2, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“aims to raise a new, spiritual, and as yet invisible world”\",\"suggested_fix\":\"“syftar till att upprätta en ny, andlig och ännu osynlig värld”\",\"translation_quote\":\"“syftar till att höja ett nytt, andligt och ännu osynligt rike”\"},{\"location\":\"Section 6, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“his redemption as now carrying on by an intercession in heaven”\",\"suggested_fix\":\"“hur hans återlösning nu fortgår genom en förbön i himlen”\",\"translation_quote\":\"“hur hans återlösning nu fullbordas genom en förbön i himlen”\"},{\"location\":\"Section 6, fourth paragraph\",\"severity\":\"major\",\"source_quote\":\"“the vanity of the world and the littleness of everything but God”\",\"suggested_fix\":\"“världens fåfänglighet och obetydligheten i allt utom Gud”\",\"translation_quote\":\"“världens fåfänglighet och allt annat än Guds obetydlighet”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1038,
+    "content_evidence_truncated": false,
+    "content_sha256": "0c7024c450178317373d454ef259ef53ce27345d8afa00f10afeffeea90cc49e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13267
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

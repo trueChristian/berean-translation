@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poema, strofa 1\",\"severity\":\"minor\",\"source_quote\":\"“Teeming masses abroad”\",\"suggested_fix\":\"“Le folle brulicanti all’estero”\",\"translation_quote\":\"“Le folle brulicanti lontano”\"},{\"location\":\"Poema, strofa 3\",\"severity\":\"major\",\"source_quote\":\"“The loser, the user”\",\"suggested_fix\":\"“Il fallito, il tossicodipendente”\",\"translation_quote\":\"“Il fallito, il consumatore”\"},{\"location\":\"Poema, strofa 5\",\"severity\":\"major\",\"source_quote\":\"“The soldier, the veteran, the suicidal, depressed”\",\"suggested_fix\":\"“Il soldato, il veterano, chi ha tendenze suicide, il depresso”\",\"translation_quote\":\"“Il soldato, il veterano, il suicida, il depresso”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 764,
+    "content_evidence_truncated": false,
+    "content_sha256": "70b71acaa2b8d85909aa03ac4ec34c7cc6bb39c7108a44d178e3163bd34d8396",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3076,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1973,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3719
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a51b16c0-25d5-4ce9-a807-ed10673d01ff",
+    "response_id": "chatcmpl-EtEczLSlItZADqd0qUmPMA5sHoyPt",
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4137
+    }
+  },
+  "received_at": "2026-12-09T18:42:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 2",
+        "severity": "minor",
+        "source_quote": "Teeming masses abroad, the man at your door,",
+        "suggested_fix": "πλήθη που σφύζουν στο εξωτερικό, ο άνθρωπος στην πόρτα σου,",
+        "translation_quote": "πλήθη που σφύζουν παντού, ο άνθρωπος στην πόρτα σου,"
+      },
+      {
+        "location": "Poem, stanza 5, line 2",
+        "severity": "minor",
+        "source_quote": "The homeless, the prostitute, the sick and distressed;",
+        "suggested_fix": "ο άστεγος, η πόρνη, ο άρρωστος και ο ταλαιπωρημένος·",
+        "translation_quote": "ο άστεγος, η πόρνη, ο άρρωστος και ο κατατρεγμένος·"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

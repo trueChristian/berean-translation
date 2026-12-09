@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“the saving of God-conscious sinners during revival”",
+      "suggested_fix": "وفي وصفه خلاص الخطاة الواعين بالله أثناء النهضة، يقول المؤلف:",
+      "translation_quote": "“خلاص الخطاة الذين أيقظهم الله أثناء النهضة”"
+    },
+    {
+      "location": "Paragraph 7, Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion”",
+      "suggested_fix": "«سيرون عيانًا عيانًا حين يرجع الرب إلى صهيون»",
+      "translation_quote": "«يرون عينًا لعين حين يرجع الرب إلى صهيون»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

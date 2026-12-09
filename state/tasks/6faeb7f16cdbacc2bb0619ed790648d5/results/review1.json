@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bdf9e5d-da42-4125-bdb5-01e57c6809f3",
+    "response_id": "chatcmpl-EtEkeXNmBVrk2hK4950z0jDDnkmdZ",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3125,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2022,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3958
+    }
+  },
+  "received_at": "2026-12-09T18:43:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "minor",
+        "source_quote": "“the ultimate showdown with and triumph over Satan”",
+        "suggested_fix": "«η τελική αναμέτρηση με τον Σατανά, τον κοσμικό άρχοντα ή κυβερνήτη, και ο θρίαμβος πάνω του»",
+        "translation_quote": "«η τελική αναμέτρηση με τον Σατανά, τον κοσμικό άρχοντα ή κυβερνήτη, και ο θρίαμβος επί του»"
+      },
+      {
+        "location": "HTML paragraph 5",
+        "severity": "minor",
+        "source_quote": "“resisted unto blood”",
+        "suggested_fix": "«αντιστάθηκαν μέχρι σημείου να χυθεί το αίμα τους»",
+        "translation_quote": "«αντιστάθηκαν μέχρι αίματος»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

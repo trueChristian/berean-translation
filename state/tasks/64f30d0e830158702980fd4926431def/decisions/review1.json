@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद, प्रचार के तरीकों की सूची",
+      "severity": "major",
+      "source_quote": "“There is tract evangelism”",
+      "suggested_fix": "“पुस्तिकाएँ बाँटकर सुसमाचार प्रचार करना”",
+      "translation_quote": "“पत्रिकाएँ बाँटकर प्रचार करना”"
+    },
+    {
+      "location": "शीर्षक",
+      "severity": "minor",
+      "source_quote": "“Cold Door Evangelism”",
+      "suggested_fix": "“अनजान दरवाज़ों पर जाकर सुसमाचार प्रचार”",
+      "translation_quote": "“घर-घर जाकर सुसमाचार प्रचार”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“It is a dreadful fact”",
+      "suggested_fix": "“É um fato terrível”",
+      "translation_quote": "“É um fato lamentável”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

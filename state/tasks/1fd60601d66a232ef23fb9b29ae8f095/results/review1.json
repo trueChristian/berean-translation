@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e32ad18b-356e-4796-8473-ce17dc062e8f",
+    "response_id": "chatcmpl-EtEd9NCk2N8ERUwBNBY7ZxKY051aY",
+    "usage": {
+      "completion_tokens": 558,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1639,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3300
+    }
+  },
+  "received_at": "2026-12-09T18:42:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second figure caption",
+        "severity": "major",
+        "source_quote": "Charity<br>Gospel<br>Tape Ministry",
+        "suggested_fix": "Ministerio de cintas de Charity Gospel",
+        "translation_quote": "Ministerio de<br>cintas de<br>Caridad y Evangelio"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

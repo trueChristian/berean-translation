@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5780
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 757,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 601,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6134,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5031,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6891
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph under «والأهم من ذلك كله ...»",
+      "severity": "major",
+      "source_quote": "Learn to be “instant in season and out of season,” praying and singing and teaching as you go through the days.",
+      "suggested_fix": "تعلّمن أن تكنّ مستعدات في الوقت المناسب وغير المناسب، تصلّين وتنشدن وتعلّمن فيما تمضين أيامكن.",
+      "translation_quote": "تعلمن أن تكنّ «مواظبات في أوان وغير أوان»، تصلين وتنشدن وتعلمن فيما تمضين أيامكن."
+    }
+  ],
   "id": "913d9e307138a4ab9a0ac85d1fd3ca89",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ara",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/442153906acf68e7099acc56f3615568d05b2f7548d894a0b706ecd6544043e1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.088639,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e365998d90b58284d87f493fc8aef563761d33e3482efc7144879aa05a65c2d5",
   "translation_model_actual": "gpt-6-luna"

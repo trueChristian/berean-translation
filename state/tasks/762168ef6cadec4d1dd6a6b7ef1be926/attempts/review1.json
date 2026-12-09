@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7, quoted Scripture (Isa. 52:8)\",\"severity\":\"major\",\"source_quote\":\"“They shall see, eye to eye, when the Lord returneth to Zion”\",\"suggested_fix\":\"“Wataona jicho kwa jicho, Bwana atakaporudi Sayuni”\",\"translation_quote\":\"“Wataonana uso kwa uso, Bwana atakaporudi Sayuni”\"},{\"location\":\"HTML, paragraph 6, quotation in “The Dynamics of Prayer”\",\"severity\":\"major\",\"source_quote\":\"“When the improbable had become the impossible”\",\"suggested_fix\":\"“Jambo lililoonekana kuwa lisilowezekana lilipokuwa lisilowezekana kabisa”\",\"translation_quote\":\"“Jambo lisilowezekana lilipokuwa lisilowezekana kabisa”\"},{\"location\":\"HTML, paragraph 9, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a pure heart”\",\"suggested_fix\":\"“moyo safi”\",\"translation_quote\":\"“moyo mweupe”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 902,
+    "content_evidence_truncated": false,
+    "content_sha256": "01b1abc14df7700ed6613e834f6f13aaf4473945a0091bcbf93bfad880510ad9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4949
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

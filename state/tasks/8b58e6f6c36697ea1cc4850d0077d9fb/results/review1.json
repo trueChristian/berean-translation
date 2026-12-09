@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0d2ce1f-dfd2-4891-ac27-07117b2b688d",
+    "response_id": "chatcmpl-EtEdwlUgjkOIbAq9OXIl2cjumR5YW",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3256,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5295
+    }
+  },
+  "received_at": "2026-12-09T18:43:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "“the great contrast between the carnal mind and God’s mind”",
+        "suggested_fix": "“পাপপ্রবণ মন ও ঈশ্বরের মনের মধ্যে কী গভীর বৈপরীত্য”",
+        "translation_quote": "“জাগতিক মন ও ঈশ্বরের মনের মধ্যে কী গভীর বৈপরীত্য”"
+      },
+      {
+        "location": "Paragraph 4, quoted passage",
+        "severity": "minor",
+        "source_quote": "“Blessed bereavement which casts me for companionship upon Jesus.”",
+        "suggested_fix": "“ধন্য সেই প্রিয়জন-বিয়োগ, যা সঙ্গের জন্য আমাকে যিশুর ওপর নির্ভরশীল করে।”",
+        "translation_quote": "“ধন্য সেই শোক, যা সঙ্গের জন্য আমাকে যিশুর ওপর নির্ভরশীল করে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

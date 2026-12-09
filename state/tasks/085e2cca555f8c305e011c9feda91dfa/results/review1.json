@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "031abb3e-5736-4d2d-9926-c3aab414f6aa",
+    "response_id": "chatcmpl-EtEdwp2SdGstc6vuTDL5yABTASWv6",
+    "usage": {
+      "completion_tokens": 573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6149
+    }
+  },
+  "received_at": "2026-12-09T18:42:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Constant in Prayer",
+        "suggested_fix": "Var uthållig i bönen",
+        "translation_quote": "Ständig i bönen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

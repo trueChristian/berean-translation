@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 2, line 4\",\"severity\":\"minor\",\"source_quote\":\"To one for whom the world does pause.\",\"suggested_fix\":\"Anayepata yule ambaye ulimwengu husimama kwa heshima.\",\"translation_quote\":\"Anayopata yule ambaye ulimwengu humsujudia.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 314,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bf8d6cc3a578619c950e103cbf5ae5a6692fe920d0f3c75e075d44f6b387944",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2436,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1333,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3361
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

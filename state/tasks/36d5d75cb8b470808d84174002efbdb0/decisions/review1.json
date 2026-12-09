@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Erste Strophe, zweite Zeile",
+      "severity": "major",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "durchdring die Wolken der Nacht der Natur;",
+      "translation_quote": "durchbrich der Natur Nacht Wolken;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

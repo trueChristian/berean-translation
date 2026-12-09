@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "45f8c73a-9b2b-43f5-8649-2cf8421937e5",
+    "response_id": "chatcmpl-EtEd26DfMR0GKsOGau8DgTGc6VGxN",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13351
+    }
+  },
+  "received_at": "2026-12-09T18:43:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph under “ازدواجی محبت اور یگانگت”",
+        "severity": "major",
+        "source_quote": "their fellowship with the Father and His Son was so sweet",
+        "suggested_fix": "سب سے پہلے، میں نے دیکھا کہ آسمانی باپ اور اُس کے بیٹے کے ساتھ اُن کی رفاقت اتنی شیریں تھی کہ وہ شوہر اور بیوی ہونے کے باوجود ایک دوسرے کو خداوند میں بھائی اور بہن کہتے تھے۔",
+        "translation_quote": "باپ اور اس کے بیٹے کے ساتھ ان کی رفاقت اتنی شیریں تھی"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

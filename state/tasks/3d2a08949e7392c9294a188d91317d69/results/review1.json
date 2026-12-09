@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a70cac7c-8895-4b57-8aa5-03f303994d69",
+    "response_id": "chatcmpl-EtEdMEyUrCK6KcCQBvapxk5cY2X4A",
+    "usage": {
+      "completion_tokens": 998,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6773
+    }
+  },
+  "received_at": "2026-12-09T18:42:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letter from Pascagoula, paragraph beginning “What a blessing this last…”; also letter from Troy, paragraph beginning “I have read your magazine…”",
+        "severity": "major",
+        "source_quote": "“this last Remnant” / “Your last issue featured”",
+        "suggested_fix": "Use a Kiswahili expression meaning “the most recent issue” in both places, such as “toleo la hivi karibuni,” rather than “toleo la mwisho.”",
+        "translation_quote": "“Toleo hili la mwisho la The Remnant” / “Toleo lenu la mwisho lilikuwa na makala”"
+      },
+      {
+        "location": "Rubio family letter, long paragraph beginning “In the year 1995…”",
+        "severity": "major",
+        "source_quote": "“Our Papas are taking their place”",
+        "suggested_fix": "Clarify that the fathers/husbands in their families are taking their proper roles; for example, “Waume wetu, wakiwa baba, wanachukua nafasi zao.”",
+        "translation_quote": "“Baba zetu wanachukua nafasi zao”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

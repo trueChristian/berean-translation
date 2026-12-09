@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9aa0d1aa-392f-4465-8048-1278d9085951",
+    "response_id": "chatcmpl-EtEd0lS6JbQvWJHGtALAizVdI5uHY",
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7229
+    }
+  },
+  "received_at": "2026-12-09T18:42:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "बेटियों को सिखाने वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "Show them that He lives by letting Him change you from glory to glory, yielding your life to being conformed more and more into His image.",
+        "suggested_fix": "उन्हें दिखाएँ कि यीशु जीवित हैं—उन्हें आपको महिमा से महिमा में बदलने दें, और अपना जीवन उनके स्वरूप में अधिकाधिक ढलने के लिए समर्पित करें।",
+        "translation_quote": "उन्हें दिखाएँ कि वे जीवित हैं—उन्हें आपको महिमा से महिमा में बदलने दें, और अपना जीवन उनके स्वरूप में अधिकाधिक ढलने के लिए समर्पित करें।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

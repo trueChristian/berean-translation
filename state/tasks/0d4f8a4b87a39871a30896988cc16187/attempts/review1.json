@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"figcaption under the second image\",\"severity\":\"major\",\"source_quote\":\"Charity Gospel Tape Ministry\",\"suggested_fix\":\"Служение кассетного евангельского служения в Чарити\",\"translation_quote\":\"Благотворительное служение евангельских кассет\"},{\"location\":\"Paragraph beginning “Please remember us all”\",\"severity\":\"major\",\"source_quote\":\"“A great door and effectual is opened unto us, and there are many adversaries.”\",\"suggested_fix\":\"«Для нас открылась великая и действенная дверь, и противников много»\",\"translation_quote\":\"«для нас открылась великая и широкая дверь, но противников много»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 879,
+    "content_evidence_truncated": false,
+    "content_sha256": "0b028128a13f0d9c9b84131b4eee2773f5a84064d6df9a9756ec401a341a89a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1672,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3459
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

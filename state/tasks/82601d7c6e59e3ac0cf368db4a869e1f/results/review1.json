@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "920ad8b7-f4c0-47b9-832a-dd0c8d6ee3cf",
+    "response_id": "chatcmpl-EtEdCzJkkK8YajHlhyerrIc5Gh9s7",
+    "usage": {
+      "completion_tokens": 620,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4175
+    }
+  },
+  "received_at": "2026-12-09T18:43:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, author biography",
+        "severity": "minor",
+        "source_quote": "“The family of eleven attends Shalom Mennonite Fellowship”",
+        "suggested_fix": "“Familjen, som består av elva personer, går i Shalom Mennonite Fellowship”",
+        "translation_quote": "“Familjen, som består av elva personer, tillhör Shalom Mennonite Fellowship”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

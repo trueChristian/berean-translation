@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final stanza",
+      "severity": "major",
+      "source_quote": "“There but for the grace of God / Am I.”",
+      "suggested_fix": "Replace the final line with “Ningekuwa katika hali hiyo” to express that, but for God’s grace, the speaker could be in her situation.",
+      "translation_quote": "“Kama si neema ya Mungu / Ningekuwa mimi.”"
+    },
+    {
+      "location": "Poem, first stanza",
+      "severity": "minor",
+      "source_quote": "“Pale and pinched,”",
+      "suggested_fix": "Use “Mweupe na mwenye uso uliokonda” to convey a pale, drawn face rather than a wrinkled one.",
+      "translation_quote": "“Mweupe na wenye mikunjo,”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

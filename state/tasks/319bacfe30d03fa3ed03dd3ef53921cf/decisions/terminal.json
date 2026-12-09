@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 3",
+      "severity": "minor",
+      "source_quote": "Men spend hours seeking after a fish or a deer",
+      "suggested_fix": "גברים מבלים שעות בדיג או בציד צבאים",
+      "translation_quote": "גברים מבלים שעות בציד דגים או צבאים"
+    },
+    {
+      "location": "פסקאות 3, 4 ו-7",
+      "severity": "minor",
+      "source_quote": "won a soul to Christ; win a soul to Jesus Christ; win souls to Christ",
+      "suggested_fix": "החליפו את ״עבור המשיח״ / ״עבור ישוע המשיח״ ב״אל המשיח״ / ״אל ישוע המשיח״ במופעים האלה, כדי לשמר את המשמעות של הבאת אדם אל המשיח.",
+      "translation_quote": "זכיתם אי פעם בנפש עבור המשיח; אנחנו רוצים לזכות בנפש עבור ישוע המשיח; הזדמנות לזכות בנפשות עבור המשיח"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

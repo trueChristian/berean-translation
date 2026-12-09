@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "the carnal mind and God’s mind",
+      "suggested_fix": "देहधारी मन के बजाय “शारीरिक मन” या “सांसारिक मन” लिखें, ताकि carnal mind का आशय बना रहे।",
+      "translation_quote": "देहधारी मन और परमेश्वर के मन"
+    },
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "a doormat for people to walk on",
+      "suggested_fix": "“लोगों के पैरों तले आने वाली पायदान मात्र” के बजाय “लोगों के पैरों तले बिछी पायदान/चटाई जैसा” लिखें।",
+      "translation_quote": "लोगों के पैरों तले आने वाली पायदान मात्र"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

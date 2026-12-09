@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a85727c1-8dc8-464f-b5d3-773afe909ec3",
+    "response_id": "chatcmpl-EtEdrICRVvrkw6HL83XOfAVboGW2B",
+    "usage": {
+      "completion_tokens": 1091,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 900,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5559
+    }
+  },
+  "received_at": "2026-12-09T18:42:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文，第一组建议列表最后一项",
+        "severity": "major",
+        "source_quote": "The lost will be convicted and pointed to the cross.",
+        "suggested_fix": "将“失丧的人会受感动，转向十字架”改为“失丧的人会知罪，并被引向十字架”。",
+        "translation_quote": "失丧的人会受感动，转向十字架；"
+      },
+      {
+        "location": "正文末段",
+        "severity": "minor",
+        "source_quote": "Lord, open our eyes!",
+        "suggested_fix": "删除末尾多余的右引号，使句末为“主啊，求你开我们的眼睛！”",
+        "translation_quote": "主啊，求你开我们的眼睛！”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

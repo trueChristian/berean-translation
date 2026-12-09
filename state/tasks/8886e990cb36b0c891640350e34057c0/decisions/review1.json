@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “What can save us…” (Acts 16:31 quotation)",
+      "severity": "major",
+      "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
+      "suggested_fix": "״האמינו באדון ישוע המשיח ותיוושעו״",
+      "translation_quote": "״האמינו באדון ישוע ותיוושעו״"
+    },
+    {
+      "location": "HTML, paragraph beginning “How can you believe…” (Ezekiel 36 quotation)",
+      "severity": "major",
+      "source_quote": "“I will put My Spirit within you and cause you to walk in my statutes, and you will keep my judgments and do them.”",
+      "suggested_fix": "״את רוחי אתן בקרבכם, ואגרום לכם ללכת בחוקותיי; תשמרו את משפטיי ותעשו אותם״.",
+      "translation_quote": "״ואת רוחי אתן בקרבכם, ועשיתי את אשר בחוקיי תלכו ומשפטיי תשמרו ועשיתם״."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

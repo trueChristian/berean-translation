@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22ffc6c2-7785-4fed-9a9b-21f5f75cef8f",
+    "response_id": "chatcmpl-EtEd3BA2EiAmzjpSZwyWTSjmFmZVK",
+    "usage": {
+      "completion_tokens": 1295,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1013,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3812
+    }
+  },
+  "received_at": "2026-12-09T18:43:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시 6연 4행",
+        "severity": "major",
+        "source_quote": "Our pageants nor our icons spare.",
+        "suggested_fix": "우리의 행렬이나 성상도 아끼지 않으실 테니.",
+        "translation_quote": "우리의 행렬이나 성상을 아끼지 않으실 일이 없기에."
+      },
+      {
+        "location": "시 7연 2행",
+        "severity": "major",
+        "source_quote": "And yet My words explain away?",
+        "suggested_fix": "그런데도 내 말을 얼버무려 무시하느냐?",
+        "translation_quote": "내 말은 제멋대로 해석해 버리느냐?"
+      },
+      {
+        "location": "시 7연 3행",
+        "severity": "minor",
+        "source_quote": "Make no mistake, religion’s sword / Would surely pierce His side today.",
+        "suggested_fix": "오해하지 말라, 종교의 칼은 오늘도 틀림없이 그분의 옆구리를 찌르리라.",
+        "translation_quote": "오해하지 말라, 오늘 그분이 계셨다면 / 종교의 칼이 틀림없이 그분의 옆구리를 찔렀으리라."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

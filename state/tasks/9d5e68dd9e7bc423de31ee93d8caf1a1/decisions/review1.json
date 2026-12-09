@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 5, line 3",
+      "severity": "major",
+      "source_quote": "Can only be explained sublime!",
+      "suggested_fix": "Kan slegs op verhewe wyse verklaar word!",
+      "translation_quote": "Kan slegs verhewe verklaar word!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

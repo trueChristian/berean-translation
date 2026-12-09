@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3731
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 948,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 604,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3974,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2871,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4922
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Een ander hoofdstuk laat…”; quotation",
+      "severity": "major",
+      "source_quote": "“Blessed bereavement which casts me for companionship upon Jesus.”",
+      "suggested_fix": "Vervang “Gezegend verlies dat mij ertoe brengt Jezus als metgezel te zoeken” door “Gezegend verlies van een dierbare, dat mij ertoe brengt bij Jezus gezelschap te zoeken.”",
+      "translation_quote": "“Gezegend verlies dat mij ertoe brengt Jezus als metgezel te zoeken.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Een ander hoofdstuk laat…”; quotation",
+      "severity": "major",
+      "source_quote": "“I now have the all-sufficient One”",
+      "suggested_fix": "Vervang “nu heb ik Hem die alles kan voorzien” door “nu heb ik de Algenoegzame.”",
+      "translation_quote": "“nu heb ik Hem die alles kan voorzien”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Kleine kinderen…”; children’s club rule",
+      "severity": "major",
+      "source_quote": "“Nobody act big, nobody act small, everybody act medium.”",
+      "suggested_fix": "Vervang “Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gewoon voordoen” door “Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gemiddeld gedragen.”",
+      "translation_quote": "“Niemand moet zich groter voordoen, niemand moet zich kleiner voordoen, iedereen moet zich gewoon voordoen.”"
+    }
+  ],
   "id": "4660c5d4eb6fb547c63b832d23eba6bd",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "nld",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/375622b981b3387892dc8fb90f9ad8d63dc65462e59b792a70dd482b1d2f6f0f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087269,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

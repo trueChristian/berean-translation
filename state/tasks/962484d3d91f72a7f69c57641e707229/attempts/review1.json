@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"शीर्षक; उद्धरण; अनुच्छेद 6; अनुच्छेद 8\",\"severity\":\"major\",\"source_quote\":\"“A Solemn Assembly”; “call a solemn assembly”; “We were in a solemn assembly”; “The solemn assembly continued for hours.”\",\"suggested_fix\":\"इन सभी जगहों पर “solemn assembly” का अर्थ स्पष्ट करने के लिए “गंभीर/पवित्र सभा” जैसा पद इस्तेमाल करें; उदाहरण: शीर्षक “एक गंभीर सभा”, उद्धरण “एक पवित्र सभा बुलाओ”, अनुच्छेद 6 “हम एक गंभीर सभा में थे” और अनुच्छेद 8 “गंभीर सभा घंटों तक चलती रही।”\",\"translation_quote\":\"“एक महासभा”; “महासभा बुलाओ”; “हमारी सभा एक महासभा थी”; “महासभा घंटों तक चलती रही।”\"},{\"location\":\"अनुच्छेद 4\",\"severity\":\"major\",\"source_quote\":\"“we were sensing the need for a real breaking among us.”\",\"suggested_fix\":\"“हमें अपने बीच सच्चे मन से टूटने/दीन होने की ज़रूरत महसूस होने लगी।”\",\"translation_quote\":\"“हमें अपने बीच सच्चे मन-परिवर्तन की ज़रूरत महसूस होने लगी।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1723,
+    "content_evidence_truncated": false,
+    "content_sha256": "f22aa000df03b03ab4bb434c82d8e383c2c75ae518b2314fc12466c3bd50072b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4226
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

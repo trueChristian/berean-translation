@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“a commendable awakening of responsibility toward the Great Commission.”\",\"suggested_fix\":\"Replace “הציווי הגדול” with “השליחות הגדולה” to preserve the reference to the Great Commission.\",\"translation_quote\":\"“תחושת אחריות כלפי הציווי הגדול”\"},{\"location\":\"Final paragraph (author biography)\",\"severity\":\"major\",\"source_quote\":\"“Shalom Mennonite Fellowship”\",\"suggested_fix\":\"Render the group name as “קהילת שלום המנוניטית” (or another form that preserves “Mennonite Fellowship” without identifying it as Mennonite Brethren).\",\"translation_quote\":\"“קהילת האחים המנוניטים שלום”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 828,
+    "content_evidence_truncated": false,
+    "content_sha256": "279b3371eb80698110ab8d66509483aab4dc1977d95c24e3f4d5a0b2d8b1aa69",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 974,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3611,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2508,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

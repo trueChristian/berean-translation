@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third poem stanza, first line",
+      "severity": "major",
+      "source_quote": "If Christ is my life, I'd be burdened with prayer",
+      "suggested_fix": "Se Cristo é a minha vida, sentiria o peso de orar",
+      "translation_quote": "Se Cristo é a minha vida, eu me dedicaria à oração"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22222511-0cf3-4424-8ce0-49d4c1f5e21d",
+    "response_id": "chatcmpl-EtEdZqq845E6sfLnwTqCipTjtkqQW",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5430,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4327,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6251
+    }
+  },
+  "received_at": "2026-12-09T18:42:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“অহংকারের বিপদ” অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“they will breathe with you on every breath”",
+        "suggested_fix": "“তাই আপনি প্রতিবার শ্বাস নেওয়ার সময় তারাও আপনার সঙ্গে শ্বাস নেবে।”",
+        "translation_quote": "“তাই প্রতিবার আপনি শ্বাস ছাড়ার সঙ্গে সঙ্গে তারাও শ্বাস ছাড়বে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

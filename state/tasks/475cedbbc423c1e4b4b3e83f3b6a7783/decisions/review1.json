@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stanza 2, lines 3–4",
+      "severity": "minor",
+      "source_quote": "“But none does match the tribute strong / To one for whom the world does pause.”",
+      "suggested_fix": "Replace “המחווה העזה” with “המחווה הכבירה” or another phrase conveying a powerful tribute, rather than a bold gesture.",
+      "translation_quote": "“אך אין מחווה שמשתווה למחווה העזה”"
+    },
+    {
+      "location": "HTML, stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "“Each passing year poor maid and king”",
+      "suggested_fix": "Consider “אישה ענייה ומלך” or equivalent to retain the source’s contrast between a poor woman and a king.",
+      "translation_quote": "“בכל שנה שחולפת, פשוטת עם ומלך”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

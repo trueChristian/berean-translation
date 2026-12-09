@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “הכנסייה הקדומה הבינה…”\",\"severity\":\"major\",\"source_quote\":\"The early church experienced much martyrdom and persecution as a result.\",\"suggested_fix\":\"הכנסייה הקדומה חוותה בשל כך מות קדושים ורדיפות רבות.\",\"translation_quote\":\"הכנסייה הקדומה חוותה בשל כך עינויים ורדיפות רבים.\"},{\"location\":\"Poem, stanza beginning “אך אחדים יצאו…”\",\"severity\":\"major\",\"source_quote\":\"But some were away at the midnight bowl,\",\"suggested_fix\":\"אך אחדים היו בבאולינג בחצות,\",\"translation_quote\":\"אך אחדים יצאו לקערה של חצות,\"},{\"location\":\"Final reflective paragraph, attribution at the end\",\"severity\":\"major\",\"source_quote\":\"Are we rich and increased with goods, but in the end will find our name has been blotted from the book of life? ~Phil Haines\",\"suggested_fix\":\"האם אנחנו עשירים ורכושנו רב, אך בסופו של דבר נגלה ששמנו נמחק מספר החיים? ~פיל היינס\",\"translation_quote\":\"האם אנחנו עשירים ורכושנו רב, אך בסופו של דבר נגלה ששמנו נמחק מספר החיים?\"},{\"location\":\"Article paragraph beginning “הכנסייה הקדומה הבינה…”\",\"severity\":\"major\",\"source_quote\":\"However, today many reap the reward for not compromising their faith by being friends with the world.\",\"suggested_fix\":\"אולם כיום רבים קוצרים את הגמול על כך שלא התפשרו על אמונתם בכך שסירבו להתיידד עם העולם.\",\"translation_quote\":\"אולם כיום רבים קוצרים את הגמול על כך שלא התפשרו על אמונתם בכך שהתיידדו עם העולם.\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1900,
+    "content_evidence_truncated": false,
+    "content_sha256": "e29f56bcd1186d9b22ca764d3aa1480859e561b3ce092fa4f921aaed176b8fe5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1195,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13188
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

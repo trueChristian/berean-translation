@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הנקודה ברשימה על שיעור משפחתי; וכן המכתב שמתחיל ״מצאנו שהמגזינים ה׳חדשים׳ מצוינים״, בפסקה על הלימוד בנושא ענווה 101\",\"severity\":\"major\",\"source_quote\":\"“A meaningful lesson in family devotions” / “We used it for our family devotions.”\",\"suggested_fix\":\"החליפו את ״שיחות משפחתיות על אמונה״ בשני המקומות בניסוח שמציין זמן של התמסרות או עבודת אלוהים משפחתית, למשל: ״זמן משמעותי של עבודת אלוהים משפחתית״ ו״השתמשנו בו בזמן ההתמסרות המשפחתית שלנו״.\",\"translation_quote\":\"״לקח משמעותי משיחות משפחתיות על אמונה״ / ״השתמשנו בו בשיחות המשפחתיות שלנו על אמונה״\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 958,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f296c19945001e90edf1daee8f33109a7a40c4dc7e85b071493786583ff96a8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 887,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4964,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3861,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5851
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

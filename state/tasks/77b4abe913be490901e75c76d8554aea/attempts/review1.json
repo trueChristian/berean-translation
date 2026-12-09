@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"major\",\"source_quote\":\"the carnal mind and God’s mind\",\"suggested_fix\":\"देहधारी मन के बजाय “शारीरिक मन” या “सांसारिक मन” लिखें, ताकि carnal mind का आशय बना रहे।\",\"translation_quote\":\"देहधारी मन और परमेश्वर के मन\"},{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"a doormat for people to walk on\",\"suggested_fix\":\"“लोगों के पैरों तले आने वाली पायदान मात्र” के बजाय “लोगों के पैरों तले बिछी पायदान/चटाई जैसा” लिखें।\",\"translation_quote\":\"लोगों के पैरों तले आने वाली पायदान मात्र\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1006,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ef2414d47132cd8de86ccc295d3ab46f8e9c5229dc57718dc91810238ad7eef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5001
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

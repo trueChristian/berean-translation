@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "异议：关于是否与众不同",
+      "severity": "minor",
+      "source_quote": "“if thine eye be single”",
+      "suggested_fix": "将引文改为通顺表达，例如“眼睛若明亮”，并保留其引文形式。",
+      "translation_quote": "“眼睛若了亮”"
+    },
+    {
+      "location": "补充的话（芬尼），第三段",
+      "severity": "minor",
+      "source_quote": "“The more there are of them, the more occasion infidelity seems to find for her jeers and scoffs.”",
+      "suggested_fix": "将“不信主义似乎就越有把柄可以讥笑嘲弄”改为“不信者似乎就越有理由讥笑嘲弄”。",
+      "translation_quote": "“他们越多，不信主义似乎就越有把柄可以讥笑嘲弄。”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

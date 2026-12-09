@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Новый веб-сайт Charity Ministries»\",\"severity\":\"major\",\"source_quote\":\"The new Charity Ministries web site is receiving three thousand solid visits per month\",\"suggested_fix\":\"Новый веб-сайт Charity Ministries ежемесячно получает три тысячи реальных посещений со всего мира.\",\"translation_quote\":\"Новый веб-сайт Charity Ministries ежемесячно посещают три тысячи человек со всего мира.\"},{\"location\":\"HTML, заголовок набора 115\",\"severity\":\"minor\",\"source_quote\":\"THE MAKING OF A PRINCESS\",\"suggested_fix\":\"СТАНОВЛЕНИЕ ПРИНЦЕССЫ\",\"translation_quote\":\"КАК ВЫРАСТИТЬ ПРИНЦЕССУ\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 875,
+    "content_evidence_truncated": false,
+    "content_sha256": "0bec51b895b295cf9dfca21280e438de26dc89686b99f89d8c6dcadc299d73a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7631
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

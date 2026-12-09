@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "41eb8336-2fd4-4744-ba2d-f79496c91c83",
+    "response_id": "chatcmpl-EtEdhOeAbtTXYy9LzNpuLTjvdvnyU",
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 439,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7217
+    }
+  },
+  "received_at": "2026-12-09T18:42:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bagian “BAGAIMANA KITA DAPAT DISELAMATKAN?”, kutipan Kisah Para Rasul 16:31",
+        "severity": "major",
+        "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
+        "suggested_fix": "“percayalah kepada Tuhan Yesus Kristus, maka engkau akan diselamatkan.”",
+        "translation_quote": "“percayalah kepada Tuhan Yesus, maka engkau akan diselamatkan.”"
+      },
+      {
+        "location": "Bagian “BAGAIMANA SAYA TAHU BAHWA SAYA SUDAH DISELAMATKAN?”, kutipan Yehezkiel 36",
+        "severity": "major",
+        "source_quote": "“I will take the heart of stone out of your flesh and give you a heart of flesh.”",
+        "suggested_fix": "“Aku akan mengambil hati yang keras dari tubuhmu dan memberikan kepadamu hati yang lembut.”",
+        "translation_quote": "“Aku akan menjauhkan dari tubuhmu hati yang keras dan memberikan kepadamu hati yang taat.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

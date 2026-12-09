@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ca82b5b-bdaf-4ceb-8d59-fcbd09e1f7f3",
+    "response_id": "chatcmpl-EtEd3Xzlit6uTywKQOC2s1LCPBaYW",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2421,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1318,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3206
+    }
+  },
+  "received_at": "2026-12-09T18:43:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 7, line 2",
+        "severity": "minor",
+        "source_quote": "And yet My words explain away?",
+        "suggested_fix": "Et pourtant, pourquoi trouvez-vous des explications pour écarter mes paroles ?",
+        "translation_quote": "Et pourtant expliquez-vous mes paroles pour les écarter ?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

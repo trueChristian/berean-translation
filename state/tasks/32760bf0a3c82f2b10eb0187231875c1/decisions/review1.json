@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo 2",
+      "severity": "major",
+      "source_quote": "“I am every now and then missing friends, but I have a friend who calls me ‘My friend Abraham’”",
+      "suggested_fix": "«Di tanto in tanto mi mancano degli amici, ma ho un amico che mi chiama “Amico mio Abramo”»",
+      "translation_quote": "«Di tanto in tanto perdo degli amici, ma ho un amico che mi chiama “amico mio Abramo”»"
+    },
+    {
+      "location": "HTML, paragrafo 3",
+      "severity": "major",
+      "source_quote": "“the hope of the promised land deferred”",
+      "suggested_fix": "«con la speranza della terra promessa continuamente rimandata»",
+      "translation_quote": "«con la speranza della terra promessa rimandata»"
+    },
+    {
+      "location": "HTML, paragrafo 9",
+      "severity": "major",
+      "source_quote": "“and such foundation ‘whose builder and maker is God’”",
+      "suggested_fix": "«e le cui fondamenta “hanno Dio come architetto e costruttore”»",
+      "translation_quote": "«e tali fondamenta “il cui architetto e costruttore è Dio”»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

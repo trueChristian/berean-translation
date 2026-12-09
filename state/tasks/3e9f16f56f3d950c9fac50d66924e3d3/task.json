@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:58:59+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 1657
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 647,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 498,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2011,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 908,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2658
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“they did not have everything that their merits deserved”",
+      "suggested_fix": "“dat hulle nie alles gehad het wat hulle op grond van hul verdienste verdien het nie”",
+      "translation_quote": "“dat hulle nie alles gehad het wat hulle verdienste waardig was nie”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“none wears so well”",
+      "suggested_fix": "“geen een hou so goed nie”",
+      "translation_quote": "“geen een sit so goed nie”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:42:52+00:00",
   "id": "3e9f16f56f3d950c9fac50d66924e3d3",
   "issue_id": "be47161b-1ae5-4222-a7e3-09b140f57c22",
   "language": "afr",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5317c7738a529f259049e3108ed4c7d66df2c641adc35fd6236815b49b336dc0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.085983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8dabf878ea2d8f8ed9a18d99223719232932f430bf8fb913b2c8453b4b46efa5",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first stanza, line 4\",\"severity\":\"minor\",\"source_quote\":\"To live out His purpose, to fulfill His plan.\",\"suggested_fix\":\"তাঁর উদ্দেশ্য বাস্তবায়ন করে, পূর্ণ করব তাঁর পরিকল্পনা।\",\"translation_quote\":\"তাঁর উদ্দেশ্য বাঁচিয়ে, পূর্ণ করব তাঁর পরিকল্পনা।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 512,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4bca9b0da7e0e559e8c399121f0db7dd494604665c6b535cac50a19974d7a63",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 463,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1808,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 705,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2378
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Second poem, opening and first three lines of the emphasized stanza",
+      "severity": "minor",
+      "source_quote": "O Master, grant that I may not so much seek / To be consoled...as to console / To be understood...as to understand / To be loved...as to love",
+      "suggested_fix": "О Владыка, даруй мне стремиться не столько к утешению... сколько утешать; не столько к пониманию... сколько понимать; не столько к любви... сколько любить",
+      "translation_quote": "О Владыка, даруй мне не столько стремиться / Чтобы меня утешали... сколько утешать / Чтобы меня понимали... сколько понимать / Чтобы меня любили... сколько любить"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

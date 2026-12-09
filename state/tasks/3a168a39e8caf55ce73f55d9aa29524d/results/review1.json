@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13376f1c-ce7e-996a-b862-ad10f06d06e7",
+    "response_id": "chatcmpl-EtEd0cqKW0gSLYOHzskDT4D2xBqLn",
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2411,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1308,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2996
+    }
+  },
+  "received_at": "2026-12-09T18:42:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 3, line 1",
+        "severity": "minor",
+        "source_quote": "Each passing year poor maid and king",
+        "suggested_fix": "Setiap tahun, gadis miskin maupun raja",
+        "translation_quote": "Setiap tahun berlalu, rakyat jelata dan raja"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

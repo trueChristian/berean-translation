@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "the emotional effect on Hitler",
+      "suggested_fix": "히틀러의 심리에 미친 영향",
+      "translation_quote": "히틀러의 정서에 미친 영향"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

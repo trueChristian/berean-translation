@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац, начинающийся «Чего Библия требует от пробудившегося грешника?»\",\"severity\":\"major\",\"source_quote\":\"“The awakened sinner can count on God to enable him to do this.”\",\"suggested_fix\":\"«Пробудившийся грешник может рассчитывать на то, что Бог даст ему силы сделать это»\",\"translation_quote\":\"«Пробудившийся грешник может рассчитывать на то, что Бог даст ему возможность сделать это»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 677,
+    "content_evidence_truncated": false,
+    "content_sha256": "118419e0b3e41151b43dabdff8ca7cbf77420c0b008c78ed245d04c4b4c99330",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7271
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Citação do pai à filha, parágrafo sob “Odiamos o pecado e o mundo”",
+      "severity": "major",
+      "source_quote": "“follow Christ and beware of sin, that you do not commit it, for you will be saved through Him.”",
+      "suggested_fix": "“siga a Cristo e tenha cuidado com o pecado, para não cometê-lo, pois por meio dele [Cristo] você será salva.”",
+      "translation_quote": "“siga a Cristo e tenha cuidado com o pecado, para não cometê-lo, pois por meio dele você será salva.”"
+    },
+    {
+      "location": "“A verdadeira fé”, parágrafo antes da citação",
+      "severity": "major",
+      "source_quote": "“The torch has to be burning in the heart and hand of one generation if you want it to be burning in the next generation.”",
+      "suggested_fix": "“A tocha precisa arder no coração e na mão de uma geração para que arda na geração seguinte.”",
+      "translation_quote": "“A tocha precisa arder no coração e na mão de uma geração para que você queira vê-la arder na geração seguinte.”"
+    },
+    {
+      "location": "“Odiamos o pecado e o mundo”, primeiro parágrafo",
+      "severity": "minor",
+      "source_quote": "“Don’t go out into it more than you have to.”",
+      "suggested_fix": "“Não saia para o mundo mais do que o necessário.”",
+      "translation_quote": "“Não se envolva com ele mais do que o necessário.”"
+    },
+    {
+      "location": "Citação do filho à mãe, parágrafo sob “O amor que prevalece”",
+      "severity": "minor",
+      "source_quote": "“My dear mother, I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”",
+      "suggested_fix": "“Minha querida mãe, desejo-lhe o Pai gracioso, eterno e misericordioso, o amor de Deus e o consolo do Espírito Santo.”",
+      "translation_quote": "“Minha querida mãe, desejo-lhe a graça do Pai eterno e misericordioso, o amor de Deus e o consolo do Espírito Santo.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

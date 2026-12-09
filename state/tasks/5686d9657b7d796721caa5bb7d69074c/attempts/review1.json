@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citatet i avsnittet ”Kärlek och enhet i äktenskapet”\",\"severity\":\"minor\",\"source_quote\":\"I hope and trust that you are also well in soul and body.\",\"suggested_fix\":\"Ändra till: ”hoppas och tror jag att du också mår väl till själ och kropp.”\",\"translation_quote\":\"hoppas och tror jag också mår väl till själ och kropp.\"},{\"location\":\"Punktlista under ”Välsignad fattigdom”, första punkten\",\"severity\":\"minor\",\"source_quote\":\"They thought nothing of it.\",\"suggested_fix\":\"Ändra till exempelvis: ”De gjorde ingen sak av det.”\",\"translation_quote\":\"De tänkte inte mer på det.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 683,
+    "content_evidence_truncated": false,
+    "content_sha256": "f9b6c725e94f8f40d6d6e2cbda918d068ce03cc483820a4cf430a8913379f170",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 911,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12673
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

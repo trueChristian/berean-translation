@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a4c2ef2f-58c7-45e3-be8f-a564c6f386a8",
+    "response_id": "chatcmpl-EtEeQmtxyJz1MoYykMKNIt8lfFLNs",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26545
+    }
+  },
+  "received_at": "2026-12-09T18:42:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "How does it work? paragraph",
+        "severity": "major",
+        "source_quote": "“The occult uses the same method, but prays to a familiar spirit.”",
+        "suggested_fix": "“Die okkulte gebruik dieselfde metode, maar bid tot ’n gees wat aan die persoon bekend is.”",
+        "translation_quote": "“Die okkulte gebruik dieselfde metode, maar bid tot ’n bekende gees.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

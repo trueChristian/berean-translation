@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Οικογενειακή αγάπη, παράθεμα της επιστολής του γιου προς τη μητέρα",
+      "severity": "major",
+      "source_quote": "“I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”",
+      "suggested_fix": "«Εύχομαι να έχεις τη χάρη του αιώνιου και ελεήμονα Πατέρα, την αγάπη του Θεού και την παρηγοριά του Αγίου Πνεύματος.»",
+      "translation_quote": "«σου εύχομαι τον γεμάτο χάρη, αιώνιο και ελεήμονα Πατέρα, την αγάπη του Θεού και την παρηγοριά του Αγίου Πνεύματος.»"
+    },
+    {
+      "location": "Η αγάπη που υπερισχύει, πρώτη παράγραφος",
+      "severity": "minor",
+      "source_quote": "“These dear people had a double portion of agape love in their homes.”",
+      "suggested_fix": "«Αυτοί οι αγαπητοί άνθρωποι είχαν διπλή μερίδα αγάπης αγάπης στα σπίτια τους.» → «Αυτοί οι αγαπητοί άνθρωποι είχαν διπλή μερίδα αγάπης στα σπίτια τους.»",
+      "translation_quote": "«Αυτοί οι αγαπητοί άνθρωποι είχαν διπλή μερίδα αγάπης αγάπης στα σπίτια τους.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "“the ultimate showdown with and triumph over Satan”",
+      "suggested_fix": "«η τελική αναμέτρηση με τον Σατανά, τον κοσμικό άρχοντα ή κυβερνήτη, και ο θρίαμβος πάνω του»",
+      "translation_quote": "«η τελική αναμέτρηση με τον Σατανά, τον κοσμικό άρχοντα ή κυβερνήτη, και ο θρίαμβος επί του»"
+    },
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "“resisted unto blood”",
+      "suggested_fix": "«αντιστάθηκαν μέχρι σημείου να χυθεί το αίμα τους»",
+      "translation_quote": "«αντιστάθηκαν μέχρι αίματος»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

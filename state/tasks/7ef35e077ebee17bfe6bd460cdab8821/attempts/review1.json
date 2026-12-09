@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"David Janzen section, heading “Conformismo”\",\"severity\":\"minor\",\"source_quote\":\"Compromise\",\"suggested_fix\":\"<h3>Transigencia</h3>\",\"translation_quote\":\"<h3>Conformismo</h3>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 257,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4cfe23d03357625d85482fda5d5c101735101c7dc1ef054340200ac5d83f822",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13601,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12498,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14332
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

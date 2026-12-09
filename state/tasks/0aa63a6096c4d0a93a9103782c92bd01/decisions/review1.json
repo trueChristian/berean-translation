@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Πρώτη στροφή, τρίτος στίχος",
+      "severity": "major",
+      "source_quote": "All my mind could see was that—",
+      "suggested_fix": "Ό,τι έβλεπε ο νους μου ήταν αυτό—",
+      "translation_quote": "αυτό έβλεπε όλος μου ο νους—"
+    },
+    {
+      "location": "Τέταρτη στροφή, πρώτος στίχος",
+      "severity": "minor",
+      "source_quote": "A thorn whose blood will dry,",
+      "suggested_fix": "Ένα αγκάθι που το αίμα του θα ξεραθεί,",
+      "translation_quote": "Ένα αγκάθι που θα πάψει να ματώνει,"
+    },
+    {
+      "location": "Alt text πρώτης εικόνας",
+      "severity": "minor",
+      "source_quote": "Cluster of roses",
+      "suggested_fix": "Συστάδα από τριαντάφυλλα",
+      "translation_quote": "Μπουκέτο από τριαντάφυλλα"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

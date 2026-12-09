@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 4, second line",
+      "severity": "major",
+      "source_quote": "And scarce begrudged Him half His years",
+      "suggested_fix": "और उन्हें उनकी आधी उम्र भी देने में दुनिया ने मुश्किल से ही कंजूसी की",
+      "translation_quote": "और उन्हें आधे वर्ष भी देने में मुश्किल से राज़ी था"
+    },
+    {
+      "location": "Stanza 9, third and fourth lines",
+      "severity": "major",
+      "source_quote": "Obedience plain is better still / Than all religion’s vain display.",
+      "suggested_fix": "सीधी-सादी आज्ञाकारिता धर्म के सारे व्यर्थ दिखावे से भी उत्तम है।",
+      "translation_quote": "सीधी-सादी आज्ञाकारिता इससे भी उत्तम है / कि धर्म का सारा दिखावा व्यर्थ हो।"
+    },
+    {
+      "location": "Stanza 5, second line",
+      "severity": "minor",
+      "source_quote": "Such retribution fitting, just,",
+      "suggested_fix": "ऐसा प्रतिफल, उचित और न्यायसंगत,",
+      "translation_quote": "ऐसा प्रतिकार, उचित और न्यायसंगत,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

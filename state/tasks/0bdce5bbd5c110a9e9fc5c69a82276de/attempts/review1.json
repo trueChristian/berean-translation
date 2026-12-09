@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo sul sito web di Charity Ministries\",\"severity\":\"minor\",\"source_quote\":\"receiving three thousand solid visits per month\",\"suggested_fix\":\"riceve tremila visite effettive al mese\",\"translation_quote\":\"riceve tremila visite di qualità al mese\"},{\"location\":\"Descrizione della Raccolta 110\",\"severity\":\"minor\",\"source_quote\":\"you can glean a lofty overview of the vision that the apostle John had\",\"suggested_fix\":\"potrete ricavare un'ampia panoramica della visione che ebbe l'apostolo Giovanni\",\"translation_quote\":\"potrete ricavare una visione d'insieme elevata della visione che l'apostolo Giovanni ebbe\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 693,
+    "content_evidence_truncated": false,
+    "content_sha256": "29082bf24b432a2469431db98f8353d567b708e84b3e8995fee751c6f221c89c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 681,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 501,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7512
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

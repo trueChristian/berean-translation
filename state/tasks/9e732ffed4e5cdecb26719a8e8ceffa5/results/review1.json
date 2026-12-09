@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8cf300f7-3b18-4a76-b61f-b834ef990cd3",
+    "response_id": "chatcmpl-EtEgpuo8NmTPY8kHXqPgFD6AAm6It",
+    "usage": {
+      "completion_tokens": 372,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 279,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2024,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 921,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2396
+    }
+  },
+  "received_at": "2026-12-09T18:43:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 6",
+        "severity": "minor",
+        "source_quote": "Pride is a most soul-ruining sin.",
+        "suggested_fix": "Kesombongan adalah dosa yang sangat merusak jiwa.",
+        "translation_quote": "Kesombongan adalah dosa yang paling merusak jiwa."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1, opening quotation",
+      "severity": "major",
+      "source_quote": "And I, if I be lifted up from the earth, will draw all men unto me.",
+      "suggested_fix": "ואני, אם אנשא מן הארץ, אמשוך את כולם אליי.",
+      "translation_quote": "וכאשר אורם מן הארץ, אמשוך את כולם אליי."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

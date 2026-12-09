@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fbd98d65-ab50-428a-a96d-46cd893e63f5",
+    "response_id": "chatcmpl-EtEd7qk6idEAgLG4Gml7hfmAHWmYA",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3871,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2768,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4774
+    }
+  },
+  "received_at": "2026-12-09T18:43:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph, quotation beginning “It isn’t the big shot”",
+        "severity": "major",
+        "source_quote": "God uses the man whom he has crushed until he is nothing but a doormat",
+        "suggested_fix": "Deus usa o homem que ele esmagou até que não seja nada além de um capacho",
+        "translation_quote": "Deus usa o homem que esmagou até que ele não seja nada além de um capacho"
+      },
+      {
+        "location": "HTML, seventh paragraph, children’s club rule",
+        "severity": "major",
+        "source_quote": "Nobody act big, nobody act small, everybody act medium.",
+        "suggested_fix": "Ninguém aja como se fosse importante, ninguém aja como se fosse insignificante, todos ajam de modo mediano.",
+        "translation_quote": "Ninguém se faça de importante, ninguém se faça de insignificante, todos ajam com naturalidade."
+      },
+      {
+        "location": "Metadata, title",
+        "severity": "minor",
+        "source_quote": "Royal Insignia",
+        "suggested_fix": "Insígnia Real",
+        "translation_quote": "Royal Insignia"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

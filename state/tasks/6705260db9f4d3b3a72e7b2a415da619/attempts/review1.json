@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HOW CAN WE BE SAVED? — Actes 16:31 quotation\",\"severity\":\"minor\",\"source_quote\":\"“believe on the Lord Jesus Christ, and you will be saved.”\",\"suggested_fix\":\"« croire au Seigneur Jésus-Christ, et tu seras sauvé »\",\"translation_quote\":\"« croire au Seigneur Jésus, et tu seras sauvé »\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 376,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a63fa85e285a8b70beecc44ef2839fbadd6aa17d282d5f601cc861dcf5f1887",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6486,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5383,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7105
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

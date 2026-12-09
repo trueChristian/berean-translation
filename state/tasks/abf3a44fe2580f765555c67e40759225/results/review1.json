@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "959ab334-5dcb-4fde-af1d-65b1951c9ed9",
+    "response_id": "chatcmpl-EtEdhHHmAJm0soZWAL6ot4fndbPeT",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6724,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5621,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7435
+    }
+  },
+  "received_at": "2026-12-09T18:43:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section metadata",
+        "severity": "major",
+        "source_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant",
+        "suggested_fix": "Charity Gospel Tape Ministry & Hjertet i The Remnant",
+        "translation_quote": "Charity Gospel Tape Ministry & The Heartbeat of The Remnant"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

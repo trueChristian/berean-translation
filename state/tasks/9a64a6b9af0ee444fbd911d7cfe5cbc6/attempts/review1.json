@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “The last thing I want to share with you”\",\"severity\":\"major\",\"source_quote\":\"Learn to be “instant in season and out of season,” praying and singing and teaching as you go through the days.\",\"suggested_fix\":\"Lär er att vara ”beredda i tid och otid”, be, sjung och undervisa medan ni går igenom dagarna.\",\"translation_quote\":\"Lär er att vara ”ihärdiga i tid och otid”, be, sjung och undervisa medan ni går igenom dagarna.\"},{\"location\":\"Article, paragraph beginning “Love your children”\",\"severity\":\"minor\",\"source_quote\":\"Notice them when they talk to you.\",\"suggested_fix\":\"Lägg märke till dem när de talar med dig.\",\"translation_quote\":\"Se dem när de talar med dig.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 806,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac076b4a6dc447b32d7b16f9633e1a1519dd3fc69d8edbfbd0c1177aa20f069c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7062
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

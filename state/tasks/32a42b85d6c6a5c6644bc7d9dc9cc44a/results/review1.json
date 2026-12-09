@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3835534b-2efd-4b9b-b033-17b275e03cac",
+    "response_id": "chatcmpl-EtEd0VPmC5uKTXUD4g5ItEWeMb761",
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11960,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10857,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12774
+    }
+  },
+  "received_at": "2026-12-09T18:42:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 6, paragraph 1",
+        "severity": "major",
+        "source_quote": "“We are then joining with an intercession at the right hand of God”",
+        "suggested_fix": "אז אנו מצטרפים להפגעה שלימינו של אלוהים",
+        "translation_quote": "„אז אנו מצטרפים לתפילת התחנונים שבימינו הימנית של אלוהים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

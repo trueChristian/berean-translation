@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "561c2866-2fb2-4dfe-9aaf-d436026290d3",
+    "response_id": "chatcmpl-EtEd2Jo3pMGf2ozq1dVSMAW71SbeV",
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 385,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5323
+    }
+  },
+  "received_at": "2026-12-09T18:43:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang dimulai “Menurut kami, majalah-majalah ‘baru’ ini sangat bagus”",
+        "severity": "major",
+        "source_quote": "“we have never been taught this concept of godly brokenness.”",
+        "suggested_fix": "“kami belum pernah diajar tentang konsep hati yang remuk dan rendah hati di hadapan Allah ini.”",
+        "translation_quote": "“kami belum pernah diajar tentang konsep kehancuran diri yang saleh ini.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

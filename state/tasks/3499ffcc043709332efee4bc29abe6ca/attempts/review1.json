@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aya chini ya “Neno la Mungu”\",\"severity\":\"major\",\"source_quote\":\"“Whatsoever he doeth shall prosper.”\",\"suggested_fix\":\"«Atakalolitenda litafanikiwa.»\",\"translation_quote\":\"“Lolote alitendalo litafanikiwa.”\"},{\"location\":\"Aya ya pili chini ya “Neno la Mungu”\",\"severity\":\"major\",\"source_quote\":\"“Bible at breakfast, and Bible at supper.”\",\"suggested_fix\":\"«Biblia asubuhi, Biblia wakati wa kifungua kinywa, na Biblia wakati wa chakula cha jioni.»\",\"translation_quote\":\"“Biblia asubuhi, Biblia wakati wa kifungua kinywa, na Biblia wakati wa chakula cha jioni.”\"},{\"location\":\"Aya ya kwanza chini ya “Tunachukia Dhambi na Ulimwengu”\",\"severity\":\"major\",\"source_quote\":\"“The world is the place where suffering and persecution come. Don’t go out into it more than you have to.”\",\"suggested_fix\":\"«Ulimwengu ndio mahali ambako mateso na dhuluma hutokea. Usiingie huko zaidi ya inavyokubidi.»\",\"translation_quote\":\"“Ulimwengu ndio mahali ambako mateso na dhuluma hutokea. Usiingie huko zaidi ya inavyokubidi.”\"},{\"location\":\"Aya ya pili chini ya “Upendo Ushindao”\",\"severity\":\"major\",\"source_quote\":\"“It went from parents to children, children to parents, and even children to children.”\",\"suggested_fix\":\"Ulienea kutoka kwa wazazi kwenda kwa watoto, kutoka kwa watoto kwenda kwa wazazi, na hata kutoka kwa mtoto mmoja kwenda kwa watoto wengine.\",\"translation_quote\":\"“Ul t kutoka kwa wazazi kwenda kwa watoto, watoto kwenda kwa wazazi, na hata kutoka kwa watoto kwenda kwa watoto wenzao.”\"},{\"location\":\"Aya ya mwisho kabla ya dua\",\"severity\":\"major\",\"source_quote\":\"“There are more martyrs now in the last one hundred years than in all the years preceding it.”\",\"suggested_fix\":\"Katika miaka mia moja iliyopita kumekuwa na wafia imani wengi zaidi kuliko katika miaka yote iliyotangulia.\",\"translation_quote\":\"“Katika miaka mia moja iliyopita kumekuwa na wafia imani wengi zaidi kuliko katika miaka yote iliyotangulia kwa pamoja.”\"},{\"location\":\"Dua ya mwisho\",\"severity\":\"major\",\"source_quote\":\"“Dear Father, wake us up. Before it is too late, wake us up.”\",\"suggested_fix\":\"«Baba mpendwa, tuamshie. Kabla hatujachelewa, tuamshie.»\",\"translation_quote\":\"“Baba mpendwa, tuamshie. Kabla hatujachelewa, tuamshie.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2361,
+    "content_evidence_truncated": false,
+    "content_sha256": "cd4e83102baf783d5ae024de50c5c916e6c69c642976c9e8ea25f6e87b1f9660",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12602
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

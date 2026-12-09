@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc536c27-2b31-40a5-b7d8-20e4565e9b26",
+    "response_id": "chatcmpl-EtEd1vJXo6WDzPxd6eyyvdochTdj9",
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3360
+    }
+  },
+  "received_at": "2026-12-09T18:42:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, second stanza",
+        "severity": "minor",
+        "source_quote": "“To become / Unlost.”",
+        "suggested_fix": "“Agar ia bisa / Tidak lagi tersesat.”",
+        "translation_quote": "“Agar ia bisa / Menemukan jalan pulang.”"
+      },
+      {
+        "location": "Poem, second stanza",
+        "severity": "minor",
+        "source_quote": "“I know her because I always watch for her.”",
+        "suggested_fix": "“Aku mengenalnya karena aku selalu mengamatinya.”",
+        "translation_quote": "“Aku mengenalnya karena aku selalu mencarinya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

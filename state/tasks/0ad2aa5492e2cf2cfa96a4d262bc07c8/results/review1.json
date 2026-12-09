@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff9d7aef-b9e5-4b1e-bb43-a7411703e3b0",
+    "response_id": "chatcmpl-EtEdMgw94TQarV4p79BfJF2Yq3kU3",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8588
+    }
+  },
+  "received_at": "2026-12-09T18:42:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "major",
+        "source_quote": "Experiencing a challenging new level of brotherhood, we have already been stretched in many ways.",
+        "suggested_fix": "Wir erleben eine neue, herausfordernde Ebene der Bruderschaft und sind dadurch bereits in vielerlei Hinsicht herausgefordert worden.",
+        "translation_quote": "Wir erleben eine neue, herausfordernde Ebene der Bruderschaft und sind bereits in vielerlei Hinsicht über uns hinausgewachsen."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

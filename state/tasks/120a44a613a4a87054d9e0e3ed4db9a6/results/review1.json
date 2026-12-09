@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c18af502-e818-4a9a-b756-2e35e02f8edc",
+    "response_id": "chatcmpl-EtEcyhA3MRTVY0Fsh6EpbCh7jtYvr",
+    "usage": {
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2961
+    }
+  },
+  "received_at": "2026-12-09T18:42:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац",
+        "severity": "minor",
+        "source_quote": "“the basis upon which you and/or your congregation form a fellowship”",
+        "suggested_fix": "«На чём именно основано братство верующих, которое создаёте вы и/или ваша община?»",
+        "translation_quote": "«На чём именно основано общение, в которое вступаете вы и/или ваша община, образуя братство верующих?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

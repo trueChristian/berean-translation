@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "99c32f2d-bce6-4c1d-818c-2e6b34d923a3",
+    "response_id": "chatcmpl-EtEd2FKeUwbFO02BTHtHK0Xe2nTnS",
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5001
+    }
+  },
+  "received_at": "2026-12-09T18:43:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "the carnal mind and God’s mind",
+        "suggested_fix": "देहधारी मन के बजाय “शारीरिक मन” या “सांसारिक मन” लिखें, ताकि carnal mind का आशय बना रहे।",
+        "translation_quote": "देहधारी मन और परमेश्वर के मन"
+      },
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "a doormat for people to walk on",
+        "suggested_fix": "“लोगों के पैरों तले आने वाली पायदान मात्र” के बजाय “लोगों के पैरों तले बिछी पायदान/चटाई जैसा” लिखें।",
+        "translation_quote": "लोगों के पैरों तले आने वाली पायदान मात्र"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

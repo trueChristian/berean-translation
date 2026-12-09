@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Cold Door Evangelism\",\"suggested_fix\":\"التبشير بطرق أبواب لم يسبق طرقها\",\"translation_quote\":\"التبشير بطرق الأبواب الغريبة\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 296,
+    "content_evidence_truncated": false,
+    "content_sha256": "6f046241ba43e9a4a4a9063e2fe85d63a360e619399cac67031d224e76f88ede",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 538,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4413
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

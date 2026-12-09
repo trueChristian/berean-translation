@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শিক্ষার্থীদের সাক্ষ্য — বেথানি ইশ\",\"severity\":\"major\",\"source_quote\":\"He never gives up on me because He is living with expectation that He will see me face to face.\",\"suggested_fix\":\"তিনি কখনো আমাকে ত্যাগ করেন না, কারণ তিনি এই প্রত্যাশায় বেঁচে আছেন যে তিনি আমাকে সামনাসামনি দেখবেন।\",\"translation_quote\":\"তিনি কখনো আমার আশা ছেড়ে দেন না, কারণ তিনি এই প্রত্যাশায় বেঁচে আছেন যে তিনি আমাকে সামনাসামনি দেখবেন।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 876,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1e20d80b9e63d771dedec3e638c35e3d0be3f3acdc9847a0e88351d400bab71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 628,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15669,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14566,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16455
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

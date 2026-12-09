@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a53279f8-2e66-48c9-9c91-a9be45cf4d3f",
+    "response_id": "chatcmpl-EtEdlDy23O01fkJ88rEKG08rGIsEZ",
+    "usage": {
+      "completion_tokens": 521,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7515
+    }
+  },
+  "received_at": "2026-12-09T18:43:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ: “আমরা কীভাবে পরিত্রাণ পেতে পারি?”—রোমীয় ১০-এর উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "“How then shall they call on Him in whom they have not believed? And how shall they believe in Him whom they have not heard?”",
+        "suggested_fix": "উদ্ধৃতির দ্বিতীয় প্রশ্নটি মূলের অর্থে সংশোধন করুন: “তাঁর কথা না শুনলে তারা কীভাবে তাঁর ওপর বিশ্বাস করবে?”",
+        "translation_quote": "“তাহলে যাঁর ওপর তারা বিশ্বাস করেনি, তাঁকে কীভাবে ডাকবে? আর যাঁর কথা তারা শোনেনি, তাঁতে কীভাবে বিশ্বাস করবে?”"
+      },
+      {
+        "location": "অনুচ্ছেদ: “আমি পরিত্রাণ পেয়েছি কি না, কীভাবে জানব?”—যিহিষ্কেল ৩৬-এর উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "“I will give you a new heart and put a new spirit within you; I will take the heart of stone out of your flesh and give you a heart of flesh.”",
+        "suggested_fix": "উদ্ধৃতির প্রথম অংশটি উৎসের অর্থ অনুযায়ী সংশোধন করুন: “আমি তোমাদের একটি নতুন হৃদয় দেব এবং তোমাদের মধ্যে একটি নতুন আত্মা স্থাপন করব; তোমাদের দেহ থেকে পাথরের হৃদয় সরিয়ে তোমাদের মাংসের হৃদয় দেব।”",
+        "translation_quote": "“আমি তোমাদের একটি নতুন হৃদয় দেব এবং তোমাদের মধ্যে নতুন আত্মা রাখব; তোমাদের দেহ থেকে পাথরের হৃদয় সরিয়ে তোমাদের মাংসের হৃদয় দেব।”"
+      },
+      {
+        "location": "অনুচ্ছেদ: “আমি পরিত্রাণ পেয়েছি কি না, কীভাবে জানব?”—যিহিষ্কেল ৩৬-এর উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "“I will put My Spirit within you and cause you to walk in my statutes, and you will keep my judgments and do them.”",
+        "suggested_fix": "“আমার বিধিসমূহ অনুসারে চলতে তোমাদের পরিচালিত করব; তোমরা আমার বিধানগুলি পালন করবে ও সেগুলি কার্যকর করবে।”",
+        "translation_quote": "“আমি তোমাদের মধ্যে আমার আত্মা রাখব এবং তোমাদের আমার বিধি অনুসারে চলতে পরিচালিত করব; তোমরা আমার শাসনবিধি মেনে চলবে এবং তা পালন করবে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

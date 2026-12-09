@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ae4ed32-cf80-4afb-9fce-715ad6670139",
+    "response_id": "chatcmpl-EtEfslWYJRPSmxZer6jWUO88rrcgp",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 577,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5610
+    }
+  },
+  "received_at": "2026-12-09T18:43:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, letter beginning “Dear Remnant,” paragraph starting “The study on Meekness 101”",
+        "severity": "major",
+        "source_quote": "“The study on Meekness 101 (Nov/Dec 2000, pg. 29) was also helpful.”",
+        "suggested_fix": "“Studien om saktmodets grunder (november/december 2000, s. 29) var också till hjälp.”",
+        "translation_quote": "“Studien om ödmjukhetens grunder (november/december 2000, s. 29) var också till hjälp.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

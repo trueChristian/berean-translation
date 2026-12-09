@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe45e5b2-a3a0-4dee-8c07-58fe08b0cd9c",
+    "response_id": "chatcmpl-EtEdUhJdgvWi2C3Rq5M0iH5DjxGCo",
+    "usage": {
+      "completion_tokens": 711,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4902
+    }
+  },
+  "received_at": "2026-12-09T18:43:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, quotation from Isaiah 52:8",
+        "severity": "major",
+        "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion” (Isa. 52:8).",
+        "suggested_fix": "“Hulle sal oog in oog sien wanneer die Here na Sion terugkeer” (Jes. 52:8).",
+        "translation_quote": "“Hulle sal mekaar van aangesig tot aangesig sien wanneer die Here na Sion terugkeer” (Jes. 52:8)."
+      },
+      {
+        "location": "Paragraph 8",
+        "severity": "major",
+        "source_quote": "“he is stirred from desire to desperation.”",
+        "suggested_fix": "“word hy van verlange tot ’n dringende verlange gedryf”",
+        "translation_quote": "“word hy van verlange tot wanhoop gedryf”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

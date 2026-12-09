@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a8a4809-75dd-4810-bfcb-3fb482cade03",
+    "response_id": "chatcmpl-EtEd3cdoCWjojU0GhdBE6hbgPKxqx",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5921
+    }
+  },
+  "received_at": "2026-12-09T18:43:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Mas você precisa encontrar tempo”",
+        "severity": "minor",
+        "source_quote": "This is an excuse that many allow Satan to make for them.",
+        "suggested_fix": "Essa é uma desculpa que muitos permitem que Satanás invente em seu nome.",
+        "translation_quote": "Essa é uma desculpa que muitos permitem que Satanás use em seu favor."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

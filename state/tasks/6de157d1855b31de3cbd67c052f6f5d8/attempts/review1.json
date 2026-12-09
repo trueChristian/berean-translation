@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"subtitle\",\"severity\":\"major\",\"source_quote\":\"~Century 21~\",\"suggested_fix\":\"~2000-talet~\",\"translation_quote\":\"~1900-talet~\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 204,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1d43c87fad43ee58ac82b4c5b8d493cf9ec22bc2f21e6f990d8f57dd6298fc0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 825,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

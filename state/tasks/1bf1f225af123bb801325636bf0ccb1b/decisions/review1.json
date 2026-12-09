@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "القصيدة، الفقرة الثالثة",
+      "severity": "minor",
+      "source_quote": "“Her face washed out, / Pale and pinched”",
+      "suggested_fix": "استبدل «مصفرًّا ومنقبضًا» بـ«شاحبًا ومنقبضًا»؛ فالأصل يصفها بالشحوب لا بالاصفرار.",
+      "translation_quote": "«وجهها شاحب باهت، / مصفرًّا ومنقبضًا،»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

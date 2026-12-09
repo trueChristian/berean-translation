@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الاقتباس الكتابي، يوئيل 1:13",
+      "severity": "major",
+      "source_quote": "Gird yourselves and lament, ye priests",
+      "suggested_fix": "تمنطقوا وانتحبوا أيها الكهنة،",
+      "translation_quote": "تمنطقوا والطموا أيها الكهنة،"
+    },
+    {
+      "location": "الفقرة قبل الأخيرة",
+      "severity": "major",
+      "source_quote": "Mose dismissed the meeting for any who wanted to leave. Those who left slipped out in total silence.",
+      "suggested_fix": "وأذن موسى لمن أرادوا المغادرة بالانصراف. أما الذين غادروا، فقد انسحبوا في صمت تام.",
+      "translation_quote": "وأنهى موسى الاجتماع لمن أراد المغادرة. أما الذين غادروا، فقد انسحبوا في صمت تام."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

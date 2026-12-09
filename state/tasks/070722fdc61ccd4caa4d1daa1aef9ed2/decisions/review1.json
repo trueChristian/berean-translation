@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“he has seen the blight upon his nephew Lot—Lot, like a withered branch”",
+      "suggested_fix": "Replace “نحوست” with wording that conveys Lot’s decline or ruin, for example: “اس نے اپنے بھتیجے لوط پر آنے والی تباہی دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند—”",
+      "translation_quote": "“اس نے اپنے بھتیجے لوط پر پڑنے والی نحوست دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند—”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“‘The Lamb is the light thereof’—of that city”",
+      "suggested_fix": "Translate “light” as light, not lamp: “’برّہ اس کی روشنی ہے‘—اس شہر کی—”",
+      "translation_quote": "“’برّہ اس کا چراغ ہے‘—اس شہر کا—”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

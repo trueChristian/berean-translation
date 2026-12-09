@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "“resisted unto blood,”",
+      "suggested_fix": "“kufikia hatua ya kumwaga damu katika kupinga,”",
+      "translation_quote": "“kupinga hata kumwaga damu,”"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“in dying, have undone the powers of darkness.”",
+      "suggested_fix": "“kwa kufa, wamebatilisha nguvu za giza.”",
+      "translation_quote": "“kwa kufa, wamezishinda nguvu za giza.”"
+    },
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "minor",
+      "source_quote": "“And, by all means, die.”",
+      "suggested_fix": "“Na, kwa vyovyote vile, ufe.”",
+      "translation_quote": "“Na, kwa vyovyote vile, kufa.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

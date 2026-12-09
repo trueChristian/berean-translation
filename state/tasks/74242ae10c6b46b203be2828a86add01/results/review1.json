@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c74624df-3843-46d6-9d5a-71da0a4cd86c",
+    "response_id": "chatcmpl-EtEd2YRjF7b2VVG3Ms3xAEPGZRPi3",
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3462
+    }
+  },
+  "received_at": "2026-12-09T18:43:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, final stanza",
+        "severity": "major",
+        "source_quote": "With His two-edged sword / Cuts open my heart",
+        "suggested_fix": "Replace «פותח את לבי» with «חותך את לבי ופותח אותו» to preserve the explicit image of the sword cutting the heart open.",
+        "translation_quote": "בחרבו הפיפיות / פותח את לבי"
+      },
+      {
+        "location": "Poem, first stanza",
+        "severity": "minor",
+        "source_quote": "Pushing one of those carts",
+        "suggested_fix": "Change «אחד מאותם עגלות» to «אחת מאותן עגלות».",
+        "translation_quote": "דוחפת אחד מאותם עגלות"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

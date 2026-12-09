@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraphs on renewed groups and persecution; “جدول الشهداء” paragraph\",\"severity\":\"major\",\"source_quote\":\"“like all renewed Anabaptist groups”; “Anabaptists all over Europe suffered terrible persecution”; “Anabaptist martyrs”\",\"suggested_fix\":\"Replace “المعمدانية” / “المعمدانيين” in these references with conventional Arabic forms for Anabaptists, such as “الأنابابتية” / “الأنابابتست”، preserving the distinction from Baptists.\",\"translation_quote\":\"“مثل جميع الجماعات المعمدانية المتجددة”; “عانى المعمدانيون ... اضطهادًا رهيبًا”; “الشهداء المعمدانيين”\"},{\"location\":\"Quotation attributed to Jeronime Käls, second paragraph\",\"severity\":\"major\",\"source_quote\":\"“Satan comes upon us like a roaring lion or a wolf at nightfall.”\",\"suggested_fix\":\"Change “كأسد زائر” to “كأسد زائرٍ يزمجر” or another faithful rendering of “a roaring lion.”\",\"translation_quote\":\"“الشيطان يأتي علينا كأسد زائر أو ذئب عند حلول الظلام”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1267,
+    "content_evidence_truncated": false,
+    "content_sha256": "313d09bd24bb91acfaa240234225ca849eaf8a8ec8b63aea66e29149419b2e5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8733
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

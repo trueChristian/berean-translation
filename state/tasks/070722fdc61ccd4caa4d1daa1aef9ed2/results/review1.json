@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "750549c3-daca-4dc4-bc72-0a08ec59cff1",
+    "response_id": "chatcmpl-EtEdGmBuyDGiODswKdYfH7T9EO5Wl",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5814,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4711,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6722
+    }
+  },
+  "received_at": "2026-12-09T18:42:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "“he has seen the blight upon his nephew Lot—Lot, like a withered branch”",
+        "suggested_fix": "Replace “نحوست” with wording that conveys Lot’s decline or ruin, for example: “اس نے اپنے بھتیجے لوط پر آنے والی تباہی دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند—”",
+        "translation_quote": "“اس نے اپنے بھتیجے لوط پر پڑنے والی نحوست دیکھی ہے—لوط، ایک سوکھی ہوئی شاخ کی مانند—”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“‘The Lamb is the light thereof’—of that city”",
+        "suggested_fix": "Translate “light” as light, not lamp: “’برّہ اس کی روشنی ہے‘—اس شہر کی—”",
+        "translation_quote": "“’برّہ اس کا چراغ ہے‘—اس شہر کا—”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

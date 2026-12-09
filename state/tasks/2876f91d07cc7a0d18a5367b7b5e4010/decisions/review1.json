@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Answer to “Would you have us all to turn Quakers?”",
+      "severity": "major",
+      "source_quote": "“they would long since have converted the world.”",
+      "suggested_fix": "«لكانوا قد اهتدوا بالعالم منذ زمن بعيد» → «لكانوا قد حوّلوا العالم إلى المسيحية منذ زمن بعيد»",
+      "translation_quote": "«لكانوا قد اهتدوا بالعالم منذ زمن بعيد»"
+    },
+    {
+      "location": "Answer to “You will throw obstacles in the way…”",
+      "severity": "major",
+      "source_quote": "“to avoid disgusting the intemperate”",
+      "suggested_fix": "«كيلا ينفّر الممتنعين عن الاعتدال» → «كيلا ينفّر الذين لا يمتنعون عن المسكرات»",
+      "translation_quote": "«كيلا ينفّر الممتنعين عن الاعتدال»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

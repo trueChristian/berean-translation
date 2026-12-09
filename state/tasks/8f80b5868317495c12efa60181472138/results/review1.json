@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "51b0175e-56c9-49ee-9130-5cfdf7374dbc",
+    "response_id": "chatcmpl-EtEd38p0aHjMTFsyYibc63o5Tk4Od",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3195
+    }
+  },
+  "received_at": "2026-12-09T18:43:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 5, line 3",
+        "severity": "minor",
+        "source_quote": "Can only be explained sublime!",
+        "suggested_fix": "kan alleen door iets verhevens worden verklaard!",
+        "translation_quote": "kan alleen verheven worden verklaard!"
+      },
+      {
+        "location": "Poem, stanza 7, line 2",
+        "severity": "minor",
+        "source_quote": "And yet My words explain away?",
+        "suggested_fix": "en praten jullie mijn woorden toch goed?",
+        "translation_quote": "en leggen jullie toch mijn woorden uit hun verband?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

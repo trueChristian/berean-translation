@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"when I was working in the ghetto of Chicago\",\"suggested_fix\":\"quando lavoravo nel ghetto di Chicago\",\"translation_quote\":\"quando lavoravo nei quartieri poveri di Chicago\"},{\"location\":\"HTML, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"You and your partner can take turns knocking on the doors and meeting the people.\",\"suggested_fix\":\"Voi e il vostro compagno potete alternarvi nel bussare alle porte e incontrare le persone.\",\"translation_quote\":\"Tu e il tuo compagno potete alternarvi nel bussare alle porte e incontrare le persone.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 672,
+    "content_evidence_truncated": false,
+    "content_sha256": "722238f048d097e12d7ce1915f0b9cb417b990ef964f34737ba82e7c9e79281d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 777,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 601,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3881,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2778,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4658
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

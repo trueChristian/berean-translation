@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 5, line 1",
+      "severity": "minor",
+      "source_quote": "A heart with not a thought for me or mine",
+      "suggested_fix": "এমন হৃদয়, যাতে আমার বা আমার নিজের বলে যা কিছু আছে, সে বিষয়ে কোনো ভাবনা নেই",
+      "translation_quote": "এমন হৃদয়, যাতে আমার বা আমার আপনজনদের কথা নেই"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

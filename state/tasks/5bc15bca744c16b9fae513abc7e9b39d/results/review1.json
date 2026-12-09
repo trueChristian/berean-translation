@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6f97a936-ca93-4297-97a5-d77a1e11cb3f",
+    "response_id": "chatcmpl-EtEeTMbAmzZ8QsbuOMctoSFsKxfwd",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2255,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1152,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2864
+    }
+  },
+  "received_at": "2026-12-09T18:43:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "the foundation of our brotherhoods",
+        "suggested_fix": "Syftet med artikeln ovan är att få oss att överväga grunden för våra brödraskap.",
+        "translation_quote": "grunden för våra brödragemenskaper"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

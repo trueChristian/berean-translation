@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f28a6f5-1bbb-4b3e-8019-3a0a491a1046",
+    "response_id": "chatcmpl-EtEdYIdekiun9r7vDDiHnYCGGgQqk",
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1704,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 601,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2306
+    }
+  },
+  "received_at": "2026-12-09T18:42:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph (poem), first line",
+        "severity": "minor",
+        "source_quote": "He went before the face of the Lord",
+        "suggested_fix": "그는 주님보다 앞서 나아가",
+        "translation_quote": "그는 주님의 앞에 나아가"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

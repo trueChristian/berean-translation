@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML article, second paragraph",
+      "severity": "major",
+      "source_quote": "Brother David Mong informed me",
+      "suggested_fix": "بھائی ڈیوڈ مونگ نے مجھے بتایا",
+      "translation_quote": "بھائی ڈینیڈ مونگ نے مجھے بتایا"
+    },
+    {
+      "location": "HTML article, third paragraph",
+      "severity": "major",
+      "source_quote": "We acknowledge that they are the ministries; without them, there would be no ministry.",
+      "suggested_fix": "ہم تسلیم کرتے ہیں کہ یہی لوگ خدمت کی اصل بنیاد ہیں؛ اُن کے بغیر کوئی خدمت نہ ہوتی۔",
+      "translation_quote": "ہم تسلیم کرتے ہیں کہ یہی خدمتیں ہیں؛ اُن کے بغیر کوئی خدمت نہ ہوتی۔"
+    },
+    {
+      "location": "HTML article, second paragraph",
+      "severity": "minor",
+      "source_quote": "Have you ever experienced a multitude of fervent men worshipping God together?",
+      "suggested_fix": "کیا آپ نے کبھی پُرجوش مردوں کے ایک بڑے مجمع کو مل کر خدا کی عبادت کرتے ہوئے محسوس کیا ہے؟",
+      "translation_quote": "کیا آپ نے کبھی پُرجوش مردوں کے ایک بڑے مجمع کو مل کر خدا کی عبادت کرتے دیکھا ہے؟"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Let us consider the testimony…”\",\"severity\":\"minor\",\"source_quote\":\"“The hidden man of the heart is God living inside of you.”\",\"suggested_fix\":\"“हृदय का गुप्त मनुष्य आपके भीतर निवास करने वाला परमेश्वर है।”\",\"translation_quote\":\"“हृदय का गुप्त मनुष्य वह है जिसमें परमेश्वर आपके भीतर रहता है।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 609,
+    "content_evidence_truncated": false,
+    "content_sha256": "1301dc7ad824c04d32952abdb452b85792f681ef0793997c65d01a00ec17188b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1117,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 993,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8458
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

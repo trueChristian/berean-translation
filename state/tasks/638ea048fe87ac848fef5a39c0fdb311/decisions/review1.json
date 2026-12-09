@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, stanza 8, lines 3–4",
+      "severity": "major",
+      "source_quote": "The same whose will was sacrificed / Today requires as much from you.",
+      "suggested_fix": "والمسيح نفسه، الذي ضُحِّيَ بمشيئته، يطلب منك اليوم القدر نفسه.",
+      "translation_quote": "وما زال يطلب منك اليوم القدر نفسه / ممن ضحّى بإرادته."
+    },
+    {
+      "location": "HTML poem, stanza 5, line 2",
+      "severity": "minor",
+      "source_quote": "Such retribution fitting, just,",
+      "suggested_fix": "يا له من جزاءٍ ملائمٍ وعادل؛",
+      "translation_quote": "ويا له من قصاصٍ ملائمٍ وعادل؛"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

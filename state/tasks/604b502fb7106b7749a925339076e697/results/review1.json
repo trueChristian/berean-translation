@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7644300-2a68-4835-843b-76d67aad785c",
+    "response_id": "chatcmpl-EtEd9z0nLn6oxpZKoc2ROWkBchmXL",
+    "usage": {
+      "completion_tokens": 518,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 436,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3079
+    }
+  },
+  "received_at": "2026-12-09T18:43:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문 2문단",
+        "severity": "minor",
+        "source_quote": "the emotional effect on Hitler",
+        "suggested_fix": "히틀러의 심리에 미친 영향",
+        "translation_quote": "히틀러의 정서에 미친 영향"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3c36f5d3-3b2b-4085-8cfb-7f9e345bf8b2",
+    "response_id": "chatcmpl-EtEd0FoMP6pwxUrLEqlWzU4gvEGrg",
+    "usage": {
+      "completion_tokens": 957,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2831,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1728,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3788
+    }
+  },
+  "received_at": "2026-12-09T18:42:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "“resisted unto blood,”",
+        "suggested_fix": "“kufikia hatua ya kumwaga damu katika kupinga,”",
+        "translation_quote": "“kupinga hata kumwaga damu,”"
+      },
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“in dying, have undone the powers of darkness.”",
+        "suggested_fix": "“kwa kufa, wamebatilisha nguvu za giza.”",
+        "translation_quote": "“kwa kufa, wamezishinda nguvu za giza.”"
+      },
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "minor",
+        "source_quote": "“And, by all means, die.”",
+        "suggested_fix": "“Na, kwa vyovyote vile, ufe.”",
+        "translation_quote": "“Na, kwa vyovyote vile, kufa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

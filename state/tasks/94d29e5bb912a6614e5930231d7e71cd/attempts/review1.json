@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The quotation from the son to his mother\",\"severity\":\"minor\",\"source_quote\":\"“My dear mother, I wish you the gracious, eternal, merciful Father, and the love of God, and the comfort of the Holy Ghost.”\",\"suggested_fix\":\"Maak de zegenwens idiomatischer, bijvoorbeeld: “Mijn lieve moeder, moge de genadige, eeuwige, barmhartige Vader u zijn liefde en de troost van de Heilige Geest schenken.”\",\"translation_quote\":\"“Mijn lieve moeder, ik wens u de genadige, eeuwige, barmhartige Vader toe, evenals de liefde van God en de troost van de Heilige Geest.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 641,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0634596cffba85ed5613cdf5b44656ce8ccab88bb07db08a4730027997a6556",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1033,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12442
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

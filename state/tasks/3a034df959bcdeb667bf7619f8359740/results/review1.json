@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ab48595-f28e-44d2-ace2-3808e9e42ecf",
+    "response_id": "chatcmpl-EtEd0NYZ1IqpuPknHGYspupinLjw2",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 437,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2257,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1154,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2949
+    }
+  },
+  "received_at": "2026-12-09T18:42:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "“Just what is the basis upon which you and/or your congregation form a fellowship, a brotherhood of believers?”",
+        "suggested_fix": "„Worauf gründet sich die Gemeinschaft, die du und/oder deine Gemeinde bildet – eure Bruderschaft von Gläubigen?“",
+        "translation_quote": "„Worauf gründet sich deine Gemeinde – oder worauf gründen sich du und deine Gemeinde – wenn ihr eine Gemeinschaft, eine Bruderschaft von Gläubigen bildet?“"
+      },
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“(As in American revivalism.)”",
+        "suggested_fix": "„(Wie in der amerikanischen Erweckungsbewegung.)“",
+        "translation_quote": "„(Wie im amerikanischen Erweckungsglauben.)“"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "“The foundation of your fellowship is ...”",
+        "suggested_fix": "„Die Grundlage deiner Gemeinschaft ist …“",
+        "translation_quote": "„Die Grundlage eurer Gemeinschaft ist …“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

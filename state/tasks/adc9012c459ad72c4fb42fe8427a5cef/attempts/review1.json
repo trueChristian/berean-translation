@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"“গঠন, অনুপ্রেরণা ও আধ্যাত্মিক ভার—আমাদের কাছ থেকে আপনাদের কাছে এবং আপনাদের কাছ থেকে আমাদের কাছে”\",\"translation_quote\":\"“আমাদের কাছ থেকে আপনাদের কাছে এবং আপনাদের কাছ থেকে আমাদের কাছে গঠন, অনুপ্রেরণা ও বোঝার আদান-প্রদান”\"},{\"location\":\"Letter beginning “Dear Remnant,” about C.S. Lewis\",\"severity\":\"minor\",\"source_quote\":\"“letters between C.S. Lewis and J.R. Tolkien”\",\"suggested_fix\":\"“সি. এস. লুইস ও জে. আর. টলকিনের মধ্যে আদান-প্রদান করা চিঠিসংবলিত”\",\"translation_quote\":\"“সি. এস. লুইস ও জে. আর. আর. টলকিনের মধ্যে আদান-প্রদান করা চিঠিসংবলিত”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1303,
+    "content_evidence_truncated": false,
+    "content_sha256": "09b7e2cb108cfef91e3a714f1e2094765fe83309c03b4206f778a79ccb7fec4c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1100,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6382
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

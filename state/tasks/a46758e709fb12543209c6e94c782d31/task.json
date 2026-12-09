@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 7978
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 898,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 675,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8289,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7186,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9187
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Ναι, θα είναι εγκαταλελειμμένα παιδιά»",
+      "severity": "minor",
+      "source_quote": "“basically making their own way”",
+      "suggested_fix": "Replace «ουσιαστικά τα βγάζοντας πέρα μόνα τους» with «ουσιαστικά βγάζοντας μόνα τους τα προς το ζην» or «ουσιαστικά τα βγάζουν πέρα μόνα τους».",
+      "translation_quote": "«ουσιαστικά τα βγάζοντας πέρα μόνα τους»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Αυτή τη στιγμή, υπάρχουν περίπου επτά άνθρωποι»",
+      "severity": "minor",
+      "source_quote": "“in our little community”",
+      "suggested_fix": "Change «στην μικρή μας κοινότητα» to «στη μικρή μας κοινότητα».",
+      "translation_quote": "«στην μικρή μας κοινότητα»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:47+00:00",
   "id": "a46758e709fb12543209c6e94c782d31",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ell",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/edc0ea2cfe5ff631863f2514ef92ac1312edb566662fba29c4cc0880f4c267e9.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089089,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f6c013edb72926d2a660415f4f42f48215f6c8b068aa0bf66e6d4f2a01e508f6",
   "translation_model_actual": "gpt-6-luna"

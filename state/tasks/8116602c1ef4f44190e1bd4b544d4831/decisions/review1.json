@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 6, final line",
+      "severity": "major",
+      "source_quote": "Our pageants nor our icons spare.",
+      "suggested_fix": "Unsere Festspiele und Ikonen ebenfalls nicht verschonen.",
+      "translation_quote": "Unsere Festspiele und Ikonen zu verschonen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

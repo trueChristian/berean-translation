@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fe589f5d-7efe-4747-b771-fa603ec4bc57",
+    "response_id": "chatcmpl-EtEd1sfML7C7q7B5Mqh6tfOVMTcC8",
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 695,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4944,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3841,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5726
+    }
+  },
+  "received_at": "2026-12-09T18:43:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Sharpened Words for Little Ones",
+        "suggested_fix": "给孩子们的磨砺话语",
+        "translation_quote": "给小小读者的磨砺话语"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

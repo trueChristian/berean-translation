@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d4e70e1-ddfc-4342-91a7-07e13265c025",
+    "response_id": "chatcmpl-EtEgPdHTmoCSbvz7U3Cdkta3cxvak",
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8508
+    }
+  },
+  "received_at": "2026-12-09T18:43:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ: নদীর ধারের শিশুদের আঠা ব্যবহার",
+        "severity": "major",
+        "source_quote": "The children on the river inhale 65 bags daily of glue.",
+        "suggested_fix": "নদীর ধারের শিশুরা প্রতিদিন আঠার ৬৫টি প্যাকেটের বাষ্প শ্বাসের সঙ্গে টানে।",
+        "translation_quote": "নদীর ধারের শিশুরা প্রতিদিন 65টি আঠার প্যাকেটের গন্ধ শোঁকে।"
+      },
+      {
+        "location": "অনুচ্ছেদ: লিমার নদীর তীরের শিশুদের বর্ণনা",
+        "severity": "major",
+        "source_quote": "They have some pretty serious needs. Very immoral. They have no parents.",
+        "suggested_fix": "তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক। তাদের কোনো বাবা-মা নেই।",
+        "translation_quote": "তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক পরিবেশে থাকে। তাদের কোনো বাবা-মা নেই।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الرابعة",
+      "severity": "major",
+      "source_quote": "“A great door and effectual is opened unto us, and there are many adversaries.”",
+      "suggested_fix": "«قد انفتح لنا باب عظيم وفعّال، وهناك خصوم كثيرون.»",
+      "translation_quote": "«قد انفتح لنا باب عظيم وفعّال، ويوجد خصوم كثيرون.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

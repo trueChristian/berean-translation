@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "major",
+      "source_quote": "Experiencing a challenging new level of brotherhood, we have already been stretched in many ways.",
+      "suggested_fix": "Wir erleben eine neue, herausfordernde Ebene der Bruderschaft und sind dadurch bereits in vielerlei Hinsicht herausgefordert worden.",
+      "translation_quote": "Wir erleben eine neue, herausfordernde Ebene der Bruderschaft und sind bereits in vielerlei Hinsicht über uns hinausgewachsen."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

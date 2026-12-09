@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5796cf3b-7ed1-4018-a7eb-5af07cfd53b1",
+    "response_id": "chatcmpl-EtEdQz34DeZD2zEKtgb6rAZFTxncM",
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 537,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1058,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2851
+    }
+  },
+  "received_at": "2026-12-09T18:42:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, strophe 4",
+        "severity": "minor",
+        "source_quote": "A humble servant’s heart?",
+        "suggested_fix": "Cette prière : un cœur d’humble serviteur ?",
+        "translation_quote": "un cœur de humble serviteur ?"
+      },
+      {
+        "location": "Poème, strophe 2",
+        "severity": "minor",
+        "source_quote": "This wretched pride I fear possesses me",
+        "suggested_fix": "Je crains que ce misérable orgueil ne me possède",
+        "translation_quote": "Je crains que cette misérable fierté ne me possède"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

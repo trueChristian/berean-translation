@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "minor",
+      "source_quote": "“There is tract evangelism, open air evangelism, street evangelism”",
+      "suggested_fix": "“Ada penginjilan melalui traktat, penginjilan di ruang terbuka, penginjilan jalanan”",
+      "translation_quote": "“Ada penginjilan melalui traktat, penginjilan terbuka, penginjilan jalanan”"
+    },
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "“Men spend hours seeking after a fish or a deer”",
+      "suggested_fix": "“Para pria menghabiskan berjam-jam untuk memancing ikan atau berburu rusa”",
+      "translation_quote": "“Para pria menghabiskan berjam-jam untuk berburu ikan atau rusa”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "5c44e880719714936eb937669c0712ce"
+    },
+    {
+      "at": "2026-12-09T18:43:08+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "5c44e880719714936eb937669c0712ce"
     }
   ],
   "language": "ara",
   "latest_task": "5c44e880719714936eb937669c0712ce",
-  "published": null
+  "published": {
+    "html_path": "content/ara/articles/60d3e58e-1571-47a8-9360-c145f22d17b7.html",
+    "html_sha256": "50b9ed50f84cd1c75bb54eb54c5f24929c2f21a3859e063b31d5d4c727e60a57",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
+    "metadata_path": "content/ara/articles/60d3e58e-1571-47a8-9360-c145f22d17b7.json",
+    "metadata_sha256": "f39286cd4e78a17e26d7166b8dedc7fa105dab0e0f350e847d3d8220d99c73f6",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ar\" dir=\"rtl\" role=\"note\">\n  <p>تُرجم هذا المقال باستخدام الذكاء الاصطناعي من OpenAI (النموذج: gpt-6-luna)، ولم يخضع بعد لمراجعة بشرية. النص الإنجليزي الأصلي هو النسخة المرجعية المعتمدة. عند الشك في المعنى، يُرجى الرجوع إلى الأصل الإنجليزي. <a href=\"/en/articles/60d3e58e-1571-47a8-9360-c145f22d17b7/\" data-source-article-id=\"60d3e58e-1571-47a8-9360-c145f22d17b7\" hreflang=\"en\">الأصل الإنجليزي</a></p>\n</aside>",
+    "published_at": "2026-12-09T18:43:08+00:00",
+    "quality_score": 100,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/734842b1fd2f1fdf3af65e9642978b70793fa514572d943016007e662bb48d27.json",
+    "task": "5c44e880719714936eb937669c0712ce",
+    "translation_key": "e2b406ced806fd750c01f1de639c1f16dc7724e07391ddadba38f22b8c3a6365"
+  }
 }

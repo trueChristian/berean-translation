@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ecceab43-463c-49bd-adf3-6e9813d1d694",
+    "response_id": "chatcmpl-EtEdCIdPm5hZVaSdqrXF3ctjYH4Lx",
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3930
+    }
+  },
+  "received_at": "2026-12-09T18:42:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7",
+        "severity": "minor",
+        "source_quote": "Souls who needed to be saved began to break under the convicting power of the assembly.",
+        "suggested_fix": "جن جانوں کو نجات پانے کی ضرورت تھی، وہ اجتماع کی گناہ کا احساس دلانے والی قوت کے زیرِ اثر شکستہ ہونے لگیں۔",
+        "translation_quote": "جن جانوں کو نجات پانے کی ضرورت تھی، وہ اجتماع کی قائل کرنے والی قوت کے زیرِ اثر شکستہ ہونے لگیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

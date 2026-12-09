@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "766d280c-07db-471b-abc6-0adc942ba27a",
+    "response_id": "chatcmpl-EtEd9PRb2TTWkcnVZrXlELaycURXD",
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10954
+    }
+  },
+  "received_at": "2026-12-09T18:42:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artículo, párrafo que comienza «Creo que algunos de estos pensamientos…»",
+        "severity": "major",
+        "source_quote": "“Lord, if your presence go not up with us, carry me not up hence.”",
+        "suggested_fix": "«Señor, si tu presencia no sube con nosotros, no nos hagas subir de aquí».",
+        "translation_quote": "«Señor, si tu presencia no va con nosotros, no nos hagas partir de aquí»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

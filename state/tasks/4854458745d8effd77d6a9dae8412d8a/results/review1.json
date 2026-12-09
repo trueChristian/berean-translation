@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b03c1ab9-da6d-4906-954c-4b84482cd177",
+    "response_id": "chatcmpl-EtEd9V82nu1F8VH4GlFz8B5r5BcbO",
+    "usage": {
+      "completion_tokens": 380,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 309,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2378
+    }
+  },
+  "received_at": "2026-12-09T18:42:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Laatste alinea",
+        "severity": "minor",
+        "source_quote": "none wears so well",
+        "suggested_fix": "dat zo lang mooi blijft",
+        "translation_quote": "dat zo goed blijft dragen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

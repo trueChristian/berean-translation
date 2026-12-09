@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bagian “BAGAIMANA KITA DAPAT DISELAMATKAN?”, kutipan Kisah Para Rasul 16:31\",\"severity\":\"major\",\"source_quote\":\"“believe on the Lord Jesus Christ, and you will be saved.”\",\"suggested_fix\":\"“percayalah kepada Tuhan Yesus Kristus, maka engkau akan diselamatkan.”\",\"translation_quote\":\"“percayalah kepada Tuhan Yesus, maka engkau akan diselamatkan.”\"},{\"location\":\"Bagian “BAGAIMANA SAYA TAHU BAHWA SAYA SUDAH DISELAMATKAN?”, kutipan Yehezkiel 36\",\"severity\":\"major\",\"source_quote\":\"“I will take the heart of stone out of your flesh and give you a heart of flesh.”\",\"suggested_fix\":\"“Aku akan mengambil hati yang keras dari tubuhmu dan memberikan kepadamu hati yang lembut.”\",\"translation_quote\":\"“Aku akan menjauhkan dari tubuhmu hati yang keras dan memberikan kepadamu hati yang taat.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 897,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa00064161a54180f01e6ba4fd0e2b60136fdeb03352bc315e97a9c0cd93654d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 687,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 439,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7217
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первое стихотворение, последняя строка\",\"severity\":\"major\",\"source_quote\":\"Surely God doth send ten thousand blessings down.\",\"suggested_fix\":\"Бог, несомненно, ниспосылает десять тысяч благословений.\",\"translation_quote\":\"Бог, несомненно, ниспосылает в десять тысяч раз больше благословений.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 512,
+    "content_evidence_truncated": false,
+    "content_sha256": "27265ddaa2d20d2f26f80531e2c1900cc6abe48e3e4931f6e4d9e17473fef660",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6264
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, second stanza, final line",
+      "severity": "major",
+      "source_quote": "For the day imploring His kind care.",
+      "suggested_fix": "Ukiomba utunzaji wake wa upendo kwa siku hiyo.",
+      "translation_quote": "Uiombee siku yake itunze kwa wema."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

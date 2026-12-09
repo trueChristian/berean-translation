@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 8830
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 373,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9184,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8081,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9557
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, premier paragraphe",
+      "severity": "major",
+      "source_quote": "He is the one, and the only one who WILLINGLY gave up everything he had, because of his UNWILLINGNESS for one thing. He was not willing that any should perish!",
+      "suggested_fix": "Il est celui qui, seul, a TOUT abandonné de son plein gré parce qu’il ne voulait qu’une chose : que personne ne périsse !",
+      "translation_quote": "Il est celui qui, seul, a TOUT abandonné de son plein gré parce qu’il ne voulait pas d’une chose : que quiconque périsse !"
+    },
+    {
+      "location": "HTML, paragraphe commençant « Dear ones »",
+      "severity": "major",
+      "source_quote": "These are actual words pled with me.",
+      "suggested_fix": "Chers amis, ce sont des paroles réelles qu’on m’a adressées avec insistance.",
+      "translation_quote": "Chers amis, ce sont les paroles exactes qu’on m’a dites avec insistance."
+    },
+    {
+      "location": "HTML, paragraphe commençant « What should we do »",
+      "severity": "major",
+      "source_quote": "It seems the ultimate shame to leave them sitting there hungry!",
+      "suggested_fix": "Il semble profondément honteux de les laisser là, affamés !",
+      "translation_quote": "Il serait vraiment honteux de les laisser là, affamés !"
+    },
+    {
+      "location": "HTML, dernier paragraphe avant la signature",
+      "severity": "major",
+      "source_quote": "for the sake of Christ’s name among the Gentiles",
+      "suggested_fix": "pour l’honneur du nom du Christ parmi les non-Juifs",
+      "translation_quote": "pour l’honneur du nom du Christ parmi les païens"
+    }
+  ],
   "id": "8830dc9bea71811292a741b2f307386c",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "fra",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a8073e1640878814c9d8c1474e4db72760810fde82b4ba75e027dca21e13ad67.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.090643,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6-luna"

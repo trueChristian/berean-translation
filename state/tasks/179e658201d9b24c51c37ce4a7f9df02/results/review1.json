@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d8574087-5fab-4661-936c-0293bfa97d2a",
+    "response_id": "chatcmpl-EtEexf9h0ipQsnUrnYgPBYZzXTXOM",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4073,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2970,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4730
+    }
+  },
+  "received_at": "2026-12-09T18:42:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second paragraph, definition of revival",
+        "severity": "major",
+        "source_quote": "“the quickening of the saints”",
+        "suggested_fix": "«at de hellige blir åndelig levendegjort»",
+        "translation_quote": "«at de hellige blir styrket»"
+      },
+      {
+        "location": "Third paragraph, root-and-fruit description",
+        "severity": "major",
+        "source_quote": "“The quickening of the saints is the root”",
+        "suggested_fix": "«At de hellige blir åndelig levendegjort, er roten»",
+        "translation_quote": "«At de hellige blir styrket, er roten»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

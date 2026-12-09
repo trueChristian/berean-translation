@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title; paragraph beginning “남편이 죄를 용서할 수 있다는 말은 아닙니다”; paragraph beginning “사랑하는 자매 여러분”; closing signature\",\"severity\":\"major\",\"source_quote\":\"Title: “My Lord, and My lord”; body: “they ARE our earthly lord”; closing: “Deeply in love with my Lord and my lord”\",\"suggested_fix\":\"대소문자로 구별되는 원문의 ‘Lord’(하나님)와 ‘lord’(남편)의 대비를 한국어에서도 살려 주세요. 예: 제목 “나의 주님, 그리고 나의 주인”, 본문의 “남편은 우리의 지상의 주인입니다”, 서명 “저의 주님과 제 주인을 깊이 사랑하며,”\",\"translation_quote\":\"Title: “나의 주님, 그리고 나의 주님”; body: “남편은 우리의 지상에서의 주님입니다”; closing: “저의 주님과 제 주님을 깊이 사랑하며,”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 959,
+    "content_evidence_truncated": false,
+    "content_sha256": "f34ecfa1799df67404c73f31df8c31f6c769b01b46215bb701a93e45a107a5f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5015,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3912,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5970
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

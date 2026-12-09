@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Я не утверждаю…»",
+      "severity": "major",
+      "source_quote": "Christ has designed marriage to be a ONE PERSON relationship. We are one flesh.",
+      "suggested_fix": "Христос задумал брак как отношения двух людей, ставших одним целым. Мы — одна плоть.",
+      "translation_quote": "Христос задумал брак как отношения ДВУХ ЛЮДЕЙ. Мы — одна плоть."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

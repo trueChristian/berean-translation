@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "496db270-3401-4ecd-9606-30e949c3e944",
+    "response_id": "chatcmpl-EtEd1ciup2LSpMxEjsYxOOIsz5y9h",
+    "usage": {
+      "completion_tokens": 549,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8081,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6978,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8630
+    }
+  },
+  "received_at": "2026-12-09T18:43:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph quoting 2 Timothy 3:12",
+        "severity": "minor",
+        "source_quote": "“All that will live godly in Christ Jesus shall suffer persecution.”",
+        "suggested_fix": "“Almal wat godvrugtig in Christus Jesus lewe, sal vervolg word.”",
+        "translation_quote": "“Almal wat godvrugtig in Christus Jesus wil lewe, sal vervolg word.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

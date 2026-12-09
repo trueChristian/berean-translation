@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5293e838-1b1d-44a8-beaf-60264df41253",
+    "response_id": "chatcmpl-EtEdqklaBkfrScjJU621NutDXuSpB",
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4415
+    }
+  },
+  "received_at": "2026-12-09T18:43:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Unge menneske», sentence about the next tournament",
+        "severity": "minor",
+        "source_quote": "“to throw your offerings at the next tournament”",
+        "suggested_fix": "«for å slenge bidragene dine inn i den neste turneringen»",
+        "translation_quote": "«for å slenge tilbudene dine inn i den neste turneringen»"
+      },
+      {
+        "location": "HTML, paragraph beginning «Del rom med et søsken», sentence beginning «Gjør alt dette»",
+        "severity": "minor",
+        "source_quote": "“Tricky Tricki complex.”",
+        "suggested_fix": "«Tricki-komplekset er innfløkt.»",
+        "translation_quote": "«Tricki-komplekset er en felle.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

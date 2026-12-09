@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "887ea0b8-28fe-9e18-a239-a1aee5c8fc24",
+    "response_id": "chatcmpl-EtEcyiHGOUub4u9Fx9OTM1LRMCTzf",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 557,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4737
+    }
+  },
+  "received_at": "2026-12-09T18:42:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2, quoted definition",
+        "severity": "minor",
+        "source_quote": "“It is more than a great ingathering of souls.”",
+        "suggested_fix": "“Het is meer dan een grote oogst van zielen.”",
+        "translation_quote": "“Het is meer dan een grote inzameling van zielen.”"
+      },
+      {
+        "location": "HTML paragraph 8",
+        "severity": "minor",
+        "source_quote": "“he is stirred from desire to desperation.”",
+        "suggested_fix": "“wordt zijn verlangen aangewakkerd tot een dringend verlangen.”",
+        "translation_quote": "“wordt dat verlangen aangewakkerd tot wanhoop.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

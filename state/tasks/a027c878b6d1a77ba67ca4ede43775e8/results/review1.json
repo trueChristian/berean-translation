@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "04aa5342-100a-4734-8704-80fbb2463ba1",
+    "response_id": "chatcmpl-EtGsASbjcYWYhJyWSEbZzv1nJ8IUl",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 749,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7398,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6295,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8311
+    }
+  },
+  "received_at": "2026-12-09T18:43:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ek sou sê ’n onderwyser...”",
+        "severity": "minor",
+        "source_quote": "They would have to prove themselves a little before we would incorporate them from right off the street into the place in San Ramón.",
+        "suggested_fix": "Hulle sal eers ’n bietjie moet wys dat hulle gereed is voordat ons hulle reg van die straat af in die plek in San Ramón opneem.",
+        "translation_quote": "Hulle sal eers ’n bietjie moet bewys wat hulle werd is voordat ons hulle reg van die straat af in die plek in San Ramón opneem."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

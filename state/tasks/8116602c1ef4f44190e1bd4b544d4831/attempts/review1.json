@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 6, final line\",\"severity\":\"major\",\"source_quote\":\"Our pageants nor our icons spare.\",\"suggested_fix\":\"Unsere Festspiele und Ikonen ebenfalls nicht verschonen.\",\"translation_quote\":\"Unsere Festspiele und Ikonen zu verschonen.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 312,
+    "content_evidence_truncated": false,
+    "content_sha256": "afe8f4318dac8b14690d9d7e606bacaaab17ab7a3084a3eb55bb16beccd96d1c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2949
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

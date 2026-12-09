@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7543
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 803,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 638,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7897,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6794,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8700
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Légende de l’image, après la citation de Jeronime Käls",
+      "severity": "minor",
+      "source_quote": "“later generations who would live godly in Christ Jesus would need to be added”",
+      "suggested_fix": "Le manuscrit original des Chroniques huttérites a laissé des espaces et des pages blanches dans le Tableau des martyrs, probablement parce que ses auteurs s’attendaient à devoir y ajouter les martyrs des générations ultérieures qui vivraient pieusement en Jésus-Christ.",
+      "translation_quote": "« les noms de générations ultérieures qui vivraient pieusement en Jésus-Christ »"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:38+00:00",
   "id": "9322cef0d1b8fade4ec6e4e9fab9d730",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "fra",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/aa9616bb0f7c6a80438e665c7a0af0744b4cb5070d2561a567be01dd25c1f2d2.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9184927b7a4c294565a402290556b06c1e5e5ab034e88bf9c2f1bfa1747e4f57",
   "translation_model_actual": "gpt-6-luna"

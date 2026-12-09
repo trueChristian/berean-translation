@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6c2ce05-16d9-458c-b620-0e7df69b5fcb",
+    "response_id": "chatcmpl-EtEczXPR3zdfaPAynHEUnu7Kcg6J8",
+    "usage": {
+      "completion_tokens": 560,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1771,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 668,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2331
+    }
+  },
+  "received_at": "2026-12-09T18:42:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первое четверостишие, строка 2",
+        "severity": "minor",
+        "source_quote": "To follow His precepts, to heed and obey,",
+        "suggested_fix": "Чтобы следовать Его заповедям, внимать им и повиноваться,",
+        "translation_quote": "Чтобы следовать Его заповедям, внимать Ему и повиноваться,"
+      },
+      {
+        "location": "Третье четверостишие, строка 1",
+        "severity": "minor",
+        "source_quote": "If Christ is my life, I'd be burdened with prayer",
+        "suggested_fix": "Если Христос — моя жизнь, я чувствовал бы бремя молитвы",
+        "translation_quote": "Если Христос — моя жизнь, я с усердием молился бы"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

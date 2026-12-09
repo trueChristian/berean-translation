@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6534
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1005,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 604,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6888,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5785,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7893
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning ״הבה נעמיק מעט בעדותם״",
+      "severity": "major",
+      "source_quote": "“The Bible refers to this hidden man as a beautifying adornment. This holy adornment far surpasses pretty hair and make-up.”",
+      "suggested_fix": "Replace ״העד הקדוש הזה״ with ״העדי הקדוש הזה״ so the sentence refers to an adornment, not a witness.",
+      "translation_quote": "״התנ״ך מתאר את האדם הנסתר הזה כעדי יפה. העד הקדוש הזה עולה בהרבה על שיער יפה ואיפור.״"
+    },
+    {
+      "location": "Paragraph beginning ״הבה נעמיק מעט בעדותם״, quotation from Ephesians 4:24",
+      "severity": "major",
+      "source_quote": "“which after God is created in righteousness and true holiness.”",
+      "suggested_fix": "Replace ״אשר נברא בדמות אלוהים בצדקה ובקדושה של האמת״ with ״אשר נברא על פי אלוהים בצדקה ובקדושה אמיתית״ to preserve the printed meaning of “after God” and “true holiness.”",
+      "translation_quote": "״אשר נברא בדמות אלוהים בצדקה ובקדושה של האמת״"
+    },
+    {
+      "location": "Paragraph beginning ״אלוהים רוצה להשתמש בחייך הקדושים״",
+      "severity": "minor",
+      "source_quote": "“he will be convicted, challenged and drawn to the Lord.”",
+      "suggested_fix": "Replace ״הוא יורשע״ with ״הוא ייווכח״ or ״מצפונו ייסר אותו״ to convey spiritual conviction rather than legal condemnation.",
+      "translation_quote": "״הוא יורשע, יאותגר ויימשך אל האדון״"
+    }
+  ],
   "id": "8d45ab937aadda29e04003d95488bd74",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3429a488f5d1de67217220bffdcf072c238e1ead0d360ba1c617852d01824056.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.089013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6ff3de111ec3715f3fdb2988d75847429ccaaefc6dda558b9f7081aa3648e429",
   "translation_model_actual": "gpt-6-luna"

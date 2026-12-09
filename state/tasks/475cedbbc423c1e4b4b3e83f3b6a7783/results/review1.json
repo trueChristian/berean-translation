@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d72cacb0-5e22-41fb-9be0-35b839c99ce5",
+    "response_id": "chatcmpl-EtEdV7qi40OmsyCQC4aDdWlSJzlM3",
+    "usage": {
+      "completion_tokens": 1018,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 811,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3451
+    }
+  },
+  "received_at": "2026-12-09T18:42:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 2, lines 3–4",
+        "severity": "minor",
+        "source_quote": "“But none does match the tribute strong / To one for whom the world does pause.”",
+        "suggested_fix": "Replace “המחווה העזה” with “המחווה הכבירה” or another phrase conveying a powerful tribute, rather than a bold gesture.",
+        "translation_quote": "“אך אין מחווה שמשתווה למחווה העזה”"
+      },
+      {
+        "location": "HTML, stanza 3, line 1",
+        "severity": "minor",
+        "source_quote": "“Each passing year poor maid and king”",
+        "suggested_fix": "Consider “אישה ענייה ומלך” or equivalent to retain the source’s contrast between a poor woman and a king.",
+        "translation_quote": "“בכל שנה שחולפת, פשוטת עם ומלך”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

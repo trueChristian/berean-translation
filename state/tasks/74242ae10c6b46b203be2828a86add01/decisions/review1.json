@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, final stanza",
+      "severity": "major",
+      "source_quote": "With His two-edged sword / Cuts open my heart",
+      "suggested_fix": "Replace «פותח את לבי» with «חותך את לבי ופותח אותו» to preserve the explicit image of the sword cutting the heart open.",
+      "translation_quote": "בחרבו הפיפיות / פותח את לבי"
+    },
+    {
+      "location": "Poem, first stanza",
+      "severity": "minor",
+      "source_quote": "Pushing one of those carts",
+      "suggested_fix": "Change «אחד מאותם עגלות» to «אחת מאותן עגלות».",
+      "translation_quote": "דוחפת אחד מאותם עגלות"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

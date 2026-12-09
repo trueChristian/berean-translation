@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e68b8bf-0e0f-495a-bb17-812073c29e75",
+    "response_id": "chatcmpl-EtEcyYgwLw4V1qPBo1AqcvqpOhxF3",
+    "usage": {
+      "completion_tokens": 914,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2226,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1123,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3140
+    }
+  },
+  "received_at": "2026-12-09T18:42:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला पद, पंक्ति 2",
+        "severity": "minor",
+        "source_quote": "In a swirling velvet frame;",
+        "suggested_fix": "मखमली, घूमते हुए घेरे में;",
+        "translation_quote": "मखमली भँवर के घेरे में समाई;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

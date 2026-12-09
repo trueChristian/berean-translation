@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Section 2, first paragraph",
+      "severity": "major",
+      "source_quote": "“aims to raise a new, spiritual, and as yet invisible world”",
+      "suggested_fix": "“syftar till att upprätta en ny, andlig och ännu osynlig värld”",
+      "translation_quote": "“syftar till att höja ett nytt, andligt och ännu osynligt rike”"
+    },
+    {
+      "location": "Section 6, first paragraph",
+      "severity": "major",
+      "source_quote": "“his redemption as now carrying on by an intercession in heaven”",
+      "suggested_fix": "“hur hans återlösning nu fortgår genom en förbön i himlen”",
+      "translation_quote": "“hur hans återlösning nu fullbordas genom en förbön i himlen”"
+    },
+    {
+      "location": "Section 6, fourth paragraph",
+      "severity": "major",
+      "source_quote": "“the vanity of the world and the littleness of everything but God”",
+      "suggested_fix": "“världens fåfänglighet och obetydligheten i allt utom Gud”",
+      "translation_quote": "“världens fåfänglighet och allt annat än Guds obetydlighet”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

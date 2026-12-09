@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3e680c69-c4ea-49f5-ac01-10806b1363db",
+    "response_id": "chatcmpl-EtEd3VPLw5s19h7EWIVTq1B6Kz9E4",
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 820,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8197,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7094,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9300
+    }
+  },
+  "received_at": "2026-12-09T18:42:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Ας εξετάσουμε λίγο βαθύτερα…»",
+        "severity": "minor",
+        "source_quote": "“I would rather see a sermon, than hear one any day”",
+        "suggested_fix": "«Θα προτιμούσα να δω ένα κήρυγμα παρά να ακούσω ένα, οποιαδήποτε μέρα»",
+        "translation_quote": "«Θα προτιμούσα να δω ένα κήρυγμα παρά να ακούσω ένα οποιαδήποτε μέρα»"
+      },
+      {
+        "location": "Heading «Πράο πνεύμα», first sentence of paragraph",
+        "severity": "minor",
+        "source_quote": "“Someone who is meek has given up.”",
+        "suggested_fix": "«Ο πράος άνθρωπος έχει παραιτηθεί από τα δικαιώματά του»",
+        "translation_quote": "«Ο πράος άνθρωπος έχει παραιτηθεί.»"
+      },
+      {
+        "location": "Closing paragraph",
+        "severity": "minor",
+        "source_quote": "“the beggarly elements of the women of the world”",
+        "suggested_fix": "«τα ευτελή στοιχεία των γυναικών του κόσμου»",
+        "translation_quote": "«τα φτωχά στοιχεία των γυναικών του κόσμου»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

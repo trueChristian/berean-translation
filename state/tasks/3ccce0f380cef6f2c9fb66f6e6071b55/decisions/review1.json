@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 3",
+      "severity": "major",
+      "source_quote": "“The angry, the ugly, the frightened, confused;”",
+      "suggested_fix": "“Wenye hasira, wasio na mvuto, walioogopa, waliochanganyikiwa;”",
+      "translation_quote": "“Wenye hasira, wabaya, walioogopa, waliochanganyikiwa;”"
+    },
+    {
+      "location": "Poem, stanza 5, line 4",
+      "severity": "major",
+      "source_quote": "“The lesbian, the hippie just ‘tryin’ to be real,’”",
+      "suggested_fix": "“Msagaji, hippie anayejitahidi tu ‘kuwa halisi,’”",
+      "translation_quote": "“Msagaji, mhuni anayejitahidi tu ‘kuwa halisi,’”"
+    },
+    {
+      "location": "Poem, stanza 7, line 4",
+      "severity": "minor",
+      "source_quote": "“A toy, or a promise of some special gift.”",
+      "suggested_fix": "“Kifaa cha kuchezea, au ahadi ya zawadi ya pekee.”",
+      "translation_quote": "“Toyi, au ahadi ya zawadi ya pekee.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "major",
+      "source_quote": "Their only intention is to “be saved,” not to be smitten.",
+      "suggested_fix": "Их единственное намерение — «спастись», а не быть готовыми принять страдание.",
+      "translation_quote": "Их единственное намерение — «спастись», а не быть поражёнными."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

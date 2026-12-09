@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second paragraph, definition of revival",
+      "severity": "major",
+      "source_quote": "“the quickening of the saints”",
+      "suggested_fix": "«at de hellige blir åndelig levendegjort»",
+      "translation_quote": "«at de hellige blir styrket»"
+    },
+    {
+      "location": "Third paragraph, root-and-fruit description",
+      "severity": "major",
+      "source_quote": "“The quickening of the saints is the root”",
+      "suggested_fix": "«At de hellige blir åndelig levendegjort, er roten»",
+      "translation_quote": "«At de hellige blir styrket, er roten»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

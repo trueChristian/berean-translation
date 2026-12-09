@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"major\",\"source_quote\":\"“His position, rights, comforts, and very life were subservient to and were forfeited because of His desire that all would come to repentance.”\",\"suggested_fix\":\"كانت مكانته وحقوقه وراحته وحياته نفسها خاضعة لرغبته في أن يتوب الجميع، وقد تخلى عنها من أجل هذه الرغبة.\",\"translation_quote\":\"«فقد كانت مكانته وحقوقه وراحته وحياته نفسها خاضعة لرغبته في أن يتوب الجميع، ومن أجل هذه الرغبة تخلّى عنها.»\"},{\"location\":\"الفقرة الأولى، الصلاة المائلة\",\"severity\":\"major\",\"source_quote\":\"“when You gave Your life and by that gift totally purchased their redemption”\",\"suggested_fix\":\"«حين بذلتَ حياتك واشتريتَ بهذا البذل فداءهم كاملًا»\",\"translation_quote\":\"«فيما قد بذلتَ حياتك واشتريتَ بفدائها فداءهم كاملًا!»\"},{\"location\":\"الفقرة الخامسة، حديث أهل القرية\",\"severity\":\"major\",\"source_quote\":\"“we are starting to see what is the right path to follow to remove ourselves from the problems that we and our grandfathers have been facing.”\",\"suggested_fix\":\"«بدأنا الآن نرى الطريق الصحيح الذي ينبغي اتباعه لنتخلص من المشكلات التي واجهتنا وواجهت أجدادنا.»\",\"translation_quote\":\"«بدأنا الآن نرى الطريق الصحيح الذي ينبغي اتباعه للخروج من المشكلات التي واجهتنا وواجهت أجدادنا.»\"},{\"location\":\"الفقرة التي تبدأ «يا رفاقي في حمل العبء»\",\"severity\":\"major\",\"source_quote\":\"“It is this persuasion that makes us desire to move forward carefully, to maximize the initial influence to its highest potential.”\",\"suggested_fix\":\"«وهذا الاقتناع هو ما يجعلنا نرغب في التقدم بحذر، لتعظيم أثره الأول إلى أقصى حد ممكن.»\",\"translation_quote\":\"«وهذا الاقتناع هو ما يجعلنا نرغب في التقدم بحذر، لنعظم التأثير الأولي إلى أقصى إمكاناته.»\"},{\"location\":\"الفقرة التي تبدأ «يثقلني هذا العبء»\",\"severity\":\"major\",\"source_quote\":\"“I do not want this hunger that the Konkombas now feel to pass without a large portion of the tribe coming into contact with the Gospel.”\",\"suggested_fix\":\"«يثقلني هذا العبء لأنني لا أريد أن يزول هذا الجوع الذي يشعر به الكونكومبا الآن قبل أن يتعرف قسم كبير من القبيلة إلى الإنجيل.»\",\"translation_quote\":\"«يثقلني هذا العبء لأنني لا أريد أن يمر هذا الجوع الذي يشعر به الكونكومبا الآن من دون أن يتعرف قسم كبير من القبيلة إلى الإنجيل.»\"},{\"location\":\"الفقرة التي تبدأ «وأشعر بالحماسة أيضًا»\",\"severity\":\"major\",\"source_quote\":\"“Though for centuries the Konkombas have undoubtedly not been God’s people”\",\"suggested_fix\":\"«فعلى الرغم من أن الكونكومبا لم يكونوا بلا شك شعب الله طوال قرون»\",\"translation_quote\":\"«فعلى الرغم من أن الكونكومبا لم يكونوا بلا شك شعب الله طوال قرون»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 3652,
+    "content_evidence_truncated": false,
+    "content_sha256": "34c7de20e75bf1b89fc82c2d1adc284ecf39dba820684e5ed34c82d429e43303",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9070,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9067
+      },
+      "total_tokens": 9788
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

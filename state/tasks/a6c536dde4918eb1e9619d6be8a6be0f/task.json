@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 5954
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 949,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 680,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6308,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5205,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7257
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraph beginning «Μια μέρα καθόμουν…»",
+      "severity": "minor",
+      "source_quote": "“I was interested.”",
+      "suggested_fix": "«Ενδιαφέρθηκα.»",
+      "translation_quote": "«Συγκινήθηκα.»"
+    },
+    {
+      "location": "Article paragraph beginning «Μια μέρα καθόμουν…»",
+      "severity": "minor",
+      "source_quote": "“from bereavement”",
+      "suggested_fix": "«εξαιτίας του πένθους για την απώλεια αγαπημένου προσώπου»",
+      "translation_quote": "«εξαιτίας μιας απώλειας»"
+    },
+    {
+      "location": "Article paragraph beginning «Αγαπητοί αδελφοί, σας καλώ…»",
+      "severity": "minor",
+      "source_quote": "“the only steadfast thing you can point to is Jehovah”",
+      "suggested_fix": "«το μόνο σταθερό στήριγμα στο οποίο μπορείτε να προσβλέπετε είναι ο Ιεχωβά»",
+      "translation_quote": "«το μόνο σταθερό πράγμα στο οποίο μπορείτε να δείξετε είναι ο Ιεχωβά»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:48+00:00",
   "id": "a6c536dde4918eb1e9619d6be8a6be0f",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "ell",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c7e0db488077be6dd6d3591464ae6a43790646457fcac7a31a87751b350b4199.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.088118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a1dc83e1e4826949926a16d560e2f78bd1171624ba7b9d4cac5848a1612a953a",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Abschnitt über C. S. Lewis, Satz zu den Séancen",
+      "severity": "major",
+      "source_quote": "“he was holding local seances in his own home”",
+      "suggested_fix": "Ändern zu: „hielt er in seinem eigenen Haus örtliche Séancen ab“",
+      "translation_quote": "„hielt er in seinem eigenen Haus öffentliche Séancen ab“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

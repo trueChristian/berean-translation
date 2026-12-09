@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primo paragrafo introduttivo\",\"severity\":\"major\",\"source_quote\":\"“Generation X has very little purpose. They stand for nothing.”\",\"suggested_fix\":\"«La Generazione X ha ben poco scopo. Non sostiene alcun principio.»\",\"translation_quote\":\"«La Generazione X ha ben poco scopo. Non si batte per nulla.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "ccabc38966f09778ef2c84faa6a90698e36a14ab8cd52b9cb77af18791480494",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5104,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4001,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5725
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

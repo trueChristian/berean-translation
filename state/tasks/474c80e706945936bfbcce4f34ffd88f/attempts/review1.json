@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, Absatz 1\",\"severity\":\"minor\",\"source_quote\":\"On the verge of His crucifixion\",\"suggested_fix\":\"Kurz vor seiner Kreuzigung\",\"translation_quote\":\"Am Vorabend seiner Kreuzigung\"},{\"location\":\"HTML, Absatz 6\",\"severity\":\"minor\",\"source_quote\":\"useful in the economy of the kingdom\",\"suggested_fix\":\"im Gefüge des Königreichs nützlich\",\"translation_quote\":\"im Haushalt des Königreichs ... nützlich\"},{\"location\":\"HTML, Absatz 7\",\"severity\":\"minor\",\"source_quote\":\"utterly human methodologies\",\"suggested_fix\":\"durch und durch menschliche Methoden\",\"translation_quote\":\"zutiefst menschliche Methoden\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 684,
+    "content_evidence_truncated": false,
+    "content_sha256": "75ec587dc3a606524f5d036f89c1457033a448dcc2cdcb04b3632d236f5f44d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3580
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

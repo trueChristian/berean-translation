@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "441f8df8-d1b2-4bc1-8c8f-7b765c0f278b",
+    "response_id": "chatcmpl-EtEdJuYx8sm8lBHoTeezsX9c7JMky",
+    "usage": {
+      "completion_tokens": 788,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7130,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6027,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7918
+    }
+  },
+  "received_at": "2026-12-09T18:43:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Set 113 title",
+        "severity": "minor",
+        "source_quote": "YOUNG MEN WHO PLEASED GOD",
+        "suggested_fix": "خدا کو پسند آنے والے نوجوان مرد",
+        "translation_quote": "خدا کو پسند آنے والے نوجوان"
+      },
+      {
+        "location": "Set 111 description",
+        "severity": "minor",
+        "source_quote": "courtship",
+        "suggested_fix": "موسیقی، انسانی اختیار، لڑکا لڑکی کے تعلقات، اخلاقی پاکیزگی اور موت",
+        "translation_quote": "موسیقی، انسانی اختیار، رشتۂ ازدواج کے لیے انتخاب، اخلاقی پاکیزگی اور موت"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second poem, line 3\",\"severity\":\"major\",\"source_quote\":\"To be understood...as to understand\",\"suggested_fix\":\"বোঝা হতে...যতটা চাই বুঝতে\",\"translation_quote\":\"বোঝা হতে...যতটা চাই বুঝতে\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 340,
+    "content_evidence_truncated": false,
+    "content_sha256": "79b5e11da2b745d9c376f505c532501f9994854957900e8abc262bf6e36ec5ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 258,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2113
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

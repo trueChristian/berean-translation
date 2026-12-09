@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a2e31205-12a0-4a7f-8d2d-5d2933e05f22",
+    "response_id": "chatcmpl-EtEdFHCMbesnmwHEpbPklwFhd3nml",
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3239
+    }
+  },
+  "received_at": "2026-12-09T18:42:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ 2 और 4",
+        "severity": "major",
+        "source_quote": "“give up his earlier nonresistant stand” / “nonresistance debates”",
+        "suggested_fix": "दोनों जगह “अहिंसक प्रतिरोध” को “अप्रतिरोध” या “अप्रतिरोधी रुख” से बदलें। उदाहरण: “अपने पहले के अप्रतिरोधी रुख को छोड़ दिया” और “अप्रतिरोध पर होने वाली बहसों”।",
+        "translation_quote": "“अहिंसक प्रतिरोध के अपने पहले के रुख को छोड़ दिया” / “अहिंसक प्रतिरोध पर होने वाली बहसों”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

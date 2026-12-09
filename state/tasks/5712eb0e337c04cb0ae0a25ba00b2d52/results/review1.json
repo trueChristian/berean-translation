@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0dbfdfd-4139-4dd3-ac54-fde3c120c25f",
+    "response_id": "chatcmpl-EtEdKvwwFGT0bjJ2S8msDS9e77i6U",
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2313,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4151
+    }
+  },
+  "received_at": "2026-12-09T18:43:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, alinea 5",
+        "severity": "minor",
+        "source_quote": "Tricky Tricki complex.",
+        "suggested_fix": "Vertaal ook ‘Tricky’, bijvoorbeeld: ‘Een lastig Tricki-complex.’",
+        "translation_quote": "Tricki-complex."
+      },
+      {
+        "location": "HTML, alinea 6",
+        "severity": "minor",
+        "source_quote": "“Mission” trips are not enhanced by being rich men’s playgrounds (rich men are already preoccupied with needle eyes).",
+        "suggested_fix": "Maak de beeldspraak natuurlijker en behoud de verwijzing naar het oog van de naald, bijvoorbeeld: ‘Zendingsreizen worden er niet beter op als ze speelplaatsen voor rijke mensen zijn (rijke mensen hebben al moeite om door het oog van de naald te gaan).’",
+        "translation_quote": "Zendingsreizen worden er niet beter op als ze speelplaatsen voor rijke mensen zijn (rijke mensen zijn al bezig met naaldenogen)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

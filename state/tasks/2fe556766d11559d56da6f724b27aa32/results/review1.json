@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9c72e21-0a80-41de-9b75-ae16d670d961",
+    "response_id": "chatcmpl-EtEdB8Zue3l8KScNGIAh7SYxkWRd6",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12232
+    }
+  },
+  "received_at": "2026-12-09T18:42:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt „Wir hassen die Sünde und die Welt“, Zitat des Vaters",
+        "severity": "major",
+        "source_quote": "“The world is the place where suffering and persecution come. Don’t go out into it more than you have to.”",
+        "suggested_fix": "„Die Welt ist der Ort, an dem Leiden und Verfolgung aufkommen. Begib dich nicht mehr in sie hinein, als nötig.“",
+        "translation_quote": "„Die Welt ist der Ort, an dem Leiden und Verfolgung aufkommen. Geh nicht öfter hinaus, als du musst.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

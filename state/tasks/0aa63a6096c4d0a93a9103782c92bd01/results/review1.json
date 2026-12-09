@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff85c1a2-88d6-42c8-96f5-b9a0b8536c6d",
+    "response_id": "chatcmpl-EtEczwtcReQoLH2XlJCRVEM6ErcjK",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2308,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1205,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3139
+    }
+  },
+  "received_at": "2026-12-09T18:42:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Πρώτη στροφή, τρίτος στίχος",
+        "severity": "major",
+        "source_quote": "All my mind could see was that—",
+        "suggested_fix": "Ό,τι έβλεπε ο νους μου ήταν αυτό—",
+        "translation_quote": "αυτό έβλεπε όλος μου ο νους—"
+      },
+      {
+        "location": "Τέταρτη στροφή, πρώτος στίχος",
+        "severity": "minor",
+        "source_quote": "A thorn whose blood will dry,",
+        "suggested_fix": "Ένα αγκάθι που το αίμα του θα ξεραθεί,",
+        "translation_quote": "Ένα αγκάθι που θα πάψει να ματώνει,"
+      },
+      {
+        "location": "Alt text πρώτης εικόνας",
+        "severity": "minor",
+        "source_quote": "Cluster of roses",
+        "suggested_fix": "Συστάδα από τριαντάφυλλα",
+        "translation_quote": "Μπουκέτο από τριαντάφυλλα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

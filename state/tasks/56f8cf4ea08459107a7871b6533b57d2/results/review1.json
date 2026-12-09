@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e1bd4090-adc2-4239-a8d1-e5bbfa11672b",
+    "response_id": "chatcmpl-EtEdXdLi25Iaf7IiwIRi1RnP6GfdE",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12607
+    }
+  },
+  "received_at": "2026-12-09T18:43:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Laatste alinea van sectie 6",
+        "severity": "minor",
+        "source_quote": "unable to relish strains of devotion",
+        "suggested_fix": "Wie merkt dat hij geen behagen kan scheppen in uitingen van toewijding, kan er dus zeker van zijn dat dit komt door de levenswijze die hij erop nahoudt.",
+        "translation_quote": "geen behagen kan scheppen in gebedsvolle lofzangen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

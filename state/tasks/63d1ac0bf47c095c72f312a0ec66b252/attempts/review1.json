@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"major\",\"source_quote\":\"“Five hundred and fifty of us men gathered together”\",\"suggested_fix\":\"“Lima ratus lima puluh orang pria berkumpul”\",\"translation_quote\":\"“Lima ratus lima puluh orang dari kami berkumpul”\"},{\"location\":\"Caption gambar kaset\",\"severity\":\"major\",\"source_quote\":\"“Charity Gospel Tape Ministry”\",\"suggested_fix\":\"“Pelayanan Kaset Injil Charity”\",\"translation_quote\":\"“Pelayanan Kaset Injil Amal”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 543,
+    "content_evidence_truncated": false,
+    "content_sha256": "6e60b58f9a3399c8cff51d94e3ceb9fbd802bcbac6da45da287ec045aa2d36e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 489,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 342,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3241
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

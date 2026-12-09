@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c4e0412-f2f9-4571-99b8-20994a812521",
+    "response_id": "chatcmpl-EtF8hXTKn7x66PnYxx7yuJO2m0fdj",
+    "usage": {
+      "completion_tokens": 1163,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 973,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13138
+    }
+  },
+  "received_at": "2026-12-09T18:42:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Стихотворение, строфа «Half shyly the Church approached the World»",
+        "severity": "minor",
+        "source_quote": "“Half shyly the Church approached the World”",
+        "suggested_fix": "«Немного робея, Церковь приблизилась к Миру»",
+        "translation_quote": "«Полустесняясь, Церковь приблизилась к Миру»"
+      },
+      {
+        "location": "Основной текст, абзац о том, что христианин не подражает миру",
+        "severity": "minor",
+        "source_quote": "“We do not follow the world’s sports.”",
+        "suggested_fix": "«Мы не увлекаемся мирским спортом»",
+        "translation_quote": "«Мы не следуем за мирским спортом»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

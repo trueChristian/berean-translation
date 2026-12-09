@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "232a9009-50b6-40e5-832c-944099dafdea",
+    "response_id": "chatcmpl-EtEd7Mq5Qk0tYa0qZkmXwiLQDYLtr",
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 360,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5370
+    }
+  },
+  "received_at": "2026-12-09T18:42:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 5",
+        "severity": "major",
+        "source_quote": "Christ has designed marriage to be a ONE PERSON relationship.",
+        "suggested_fix": "Christus hat die Ehe als EINE Beziehung zwischen zwei Menschen entworfen.",
+        "translation_quote": "Christus hat die Ehe als EINE Beziehung zwischen zwei Menschen entworfen."
+      },
+      {
+        "location": "Titel; Schlusssatz",
+        "severity": "major",
+        "source_quote": "My Lord, and My lord; Deeply in love with my Lord and my lord,",
+        "suggested_fix": "Den Bedeutungsunterschied zwischen Christus als „Lord“ und dem Ehemann als „lord“ in Titel und Schlussformel kenntlich machen, zum Beispiel: „Mein Herr und mein Gebieter“ und „In tiefer Liebe zu meinem Herrn und meinem Gebieter“.",
+        "translation_quote": "Mein Herr und mein Herr; In tiefer Liebe zu meinem Herrn und meinem Herrn,"
+      },
+      {
+        "location": "Absatz 4",
+        "severity": "minor",
+        "source_quote": "he looked at me in love and began to share into my life.",
+        "suggested_fix": "„sah er mich liebevoll an und begann, in mein Leben hineinzusprechen.“",
+        "translation_quote": "sah er mich liebevoll an und begann, mir Anteil an seinem Leben zu geben."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

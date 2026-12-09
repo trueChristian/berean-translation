@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b7918edf-0e56-4792-8881-deb122bb2f6f",
+    "response_id": "chatcmpl-EtEeFPRxJ8yupVGJDcHY6jJj44PK9",
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3483
+    }
+  },
+  "received_at": "2026-12-09T18:42:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "두 번째 본문 문단",
+        "severity": "minor",
+        "source_quote": "Have you ever experienced a multitude of fervent men worshipping God together?",
+        "suggested_fix": "열정적으로 하나님을 함께 예배하는 수많은 남성의 모습을 경험해 보신 적이 있습니까?",
+        "translation_quote": "열정적으로 하나님을 함께 예배하는 수많은 사람을 경험해 보신 적이 있습니까?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

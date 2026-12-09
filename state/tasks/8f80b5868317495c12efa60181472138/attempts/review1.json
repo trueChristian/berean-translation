@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 5, line 3\",\"severity\":\"minor\",\"source_quote\":\"Can only be explained sublime!\",\"suggested_fix\":\"kan alleen door iets verhevens worden verklaard!\",\"translation_quote\":\"kan alleen verheven worden verklaard!\"},{\"location\":\"Poem, stanza 7, line 2\",\"severity\":\"minor\",\"source_quote\":\"And yet My words explain away?\",\"suggested_fix\":\"en praten jullie mijn woorden toch goed?\",\"translation_quote\":\"en leggen jullie toch mijn woorden uit hun verband?\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 534,
+    "content_evidence_truncated": false,
+    "content_sha256": "4dd8bd7b93bb47dc8a3df98626b11096d9a2e60b2086014bdf1198209698521d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3195
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

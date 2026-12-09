@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primo paragrafo introduttivo",
+      "severity": "major",
+      "source_quote": "“Generation X has very little purpose. They stand for nothing.”",
+      "suggested_fix": "«La Generazione X ha ben poco scopo. Non sostiene alcun principio.»",
+      "translation_quote": "«La Generazione X ha ben poco scopo. Non si batte per nulla.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

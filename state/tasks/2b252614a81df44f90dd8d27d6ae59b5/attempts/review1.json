@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Cita del padre a su hija, al final de «Aborrecemos el pecado y el mundo»\",\"severity\":\"major\",\"source_quote\":\"“for you will be saved through Him.”\",\"suggested_fix\":\"«pues por medio de Cristo serás salva.»\",\"translation_quote\":\"«pues por medio de él serás salva.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 355,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5a9b958e64d4e78f2680ef967dd078fd78e1a9feabdc40e5660d5c6b77e9340",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11148,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10045,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11766
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

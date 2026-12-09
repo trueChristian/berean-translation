@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Tovuti mpya…”\",\"severity\":\"major\",\"source_quote\":\"“The new Charity Ministries web site is receiving three thousand solid visits per month”\",\"suggested_fix\":\"Replace “wageni wa kweli elfu tatu” with “ziara halisi elfu tatu” or “ziara zenye maana elfu tatu” so “solid visits” describes substantial/quality visits, not truthful visitors.\",\"translation_quote\":\"“Tovuti mpya ya Charity Ministries inapokea wageni wa kweli elfu tatu kwa mwezi”\"},{\"location\":\"HTML, Set 115 title\",\"severity\":\"major\",\"source_quote\":\"“THE MAKING OF A PRINCESS”\",\"suggested_fix\":\"Change “JINSI YA KUMKUZA BINTI WA KIFALME” to “KUMFANYA/ KUMUUMBA BINTI WA KIFALME” or another rendering that does not add the meaning of raising a daughter.\",\"translation_quote\":\"“JINSI YA KUMKUZA BINTI WA KIFALME”\"},{\"location\":\"HTML, Set 114 description\",\"severity\":\"minor\",\"source_quote\":\"“covers a three-fold purpose in its presentation”\",\"suggested_fix\":\"“ina madhumuni matatu katika uwasilishaji wake” is understandable, but use “ina vipengele vitatu vya kusudi katika uwasilishaji wake” if distinguishing the three stated uses more clearly.\",\"translation_quote\":\"“ina madhumuni matatu katika uwasilishaji wake”\"},{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“The ministry had been growing and expanding, presenting us with several blessed challenges”\",\"suggested_fix\":\"Consider “...jambo lililotuletea changamoto kadhaa zilizokuwa baraka” for more idiomatic Kiswahili.\",\"translation_quote\":\"“jambo lililotuletea changamoto kadhaa zilizobarikiwa”\"},{\"location\":\"HTML, table, Computer/Equipment/Supplies row\",\"severity\":\"minor\",\"source_quote\":\"“Computer/Equipment/Supplies”\",\"suggested_fix\":\"Use distinct Kiswahili terms, e.g. “Kompyuta/Vifaa/Vifaa vya matumizi” only if the source’s separate equipment and supplies categories are intended; the current repeated “Vifaa” is unclear.\",\"translation_quote\":\"“Kompyuta/Vifaa/Vifaa vya Matumizi”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 2125,
+    "content_evidence_truncated": false,
+    "content_sha256": "69d89ba7f917aaaca68982dad01e48976d422f95d4bdf965a666d523af079631",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 520,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7000,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5897,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7520
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10b3076c-b938-48f4-8856-e8f9487d3b1a",
+    "response_id": "chatcmpl-EtF8vGFeTF0K8J1P6nCX6ns9KeSyt",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3437
+    }
+  },
+  "received_at": "2026-12-09T18:43:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "minor",
+        "source_quote": "Five hundred and fifty of us men gathered together",
+        "suggested_fix": "Noi, cinquecentocinquanta uomini, ci siamo riuniti",
+        "translation_quote": "Cinquecentocinquanta uomini ci siamo riuniti"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

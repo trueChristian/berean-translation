@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"القصيدة، المقطع الأول، السطر السادس\",\"severity\":\"minor\",\"source_quote\":\"As a gracious shower descend,\",\"suggested_fix\":\"انحدر كزخّةٍ كريمة،\",\"translation_quote\":\"انحدر كالمطر الغزير برحمة،\"},{\"location\":\"القصيدة، المقطع الثاني، السطر الخامس\",\"severity\":\"minor\",\"source_quote\":\"Hear, O hear our supplication,\",\"suggested_fix\":\"اسمع، نعم اسمع تضرعنا،\",\"translation_quote\":\"اسمع، آه اسمع تضرعنا،\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 612,
+    "content_evidence_truncated": false,
+    "content_sha256": "003ea2b375af52b3b8e5d415cbafa6deac616d8d4c63b38493fe9cb4bfa55ff0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1931,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 828,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2573
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"末段，第2句\",\"severity\":\"minor\",\"source_quote\":\"You will find that you spend more and more time in prayer as you prepare to go.\",\"suggested_fix\":\"你会发现，在准备出发时，自己花在祷告上的时间越来越多。\",\"translation_quote\":\"你会发现，随着出发的准备越来越充分，你花在祷告上的时间也越来越多。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 434,
+    "content_evidence_truncated": false,
+    "content_sha256": "75c9536d909911b8f95a481b476c9b83714be7fa0c3cd507717cb30122a9c481",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 419,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4319
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

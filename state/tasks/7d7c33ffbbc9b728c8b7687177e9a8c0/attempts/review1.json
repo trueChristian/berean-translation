@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Τίτλος, υπότιτλος και σε όλο το άρθρο (συμπεριλαμβανομένου του παραθέματος της Εξόδου 33:11, των επικεφαλίδων και των παραπομπών)\",\"severity\":\"critical\",\"source_quote\":\"“Joshua—A Young Man”; “the servant Joshua, the son of Nun”; “Joshua became a mighty leader of God’s people and a beautiful type of Jesus Christ.”\",\"suggested_fix\":\"Αποδώστε συστηματικά το Joshua ως «Ιησούς του Ναυή» ή «Ιησούς, ο γιος του Ναυή», ώστε να διακρίνεται από τον Ιησού Χριστό. Ενδεικτικά: τίτλος «Ο Ιησούς του Ναυή—ένας νέος», υπότιτλος «Μην φύγεις από τη σκηνή» και στο παράθεμα «ο υπηρέτης του, ο Ιησούς του Ναυή, ο γιος του Ναυή». Εφαρμόστε την ίδια διάκριση σε όλες τις αναφορές στο πρόσωπο του Ιησού του Ναυή, διατηρώντας τις αναφορές στον Ιησού Χριστό όπου το πρωτότυπο μιλά γι’ αυτόν.\",\"translation_quote\":\"«Ο Ιησούς—ένας νέος»· «ο υπηρέτης του, ο Ιησούς, ο γιος του Ναυή»· «ο Ιησούς έγινε ισχυρός ηγέτης του λαού του Θεού και όμορφος τύπος του Ιησού Χριστού»\"}],\"findings_complete\":true,\"passed\":false,\"score\":45}",
+    "content_bytes": 1620,
+    "content_evidence_truncated": false,
+    "content_sha256": "95d7c9a3031548c0ea58274e7fdcd167f8177d1000f7bba500f1e84c1e44a0e4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12658,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11555,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13563
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

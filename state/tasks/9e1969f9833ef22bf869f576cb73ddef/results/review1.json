@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "708435dc-49f2-4051-846d-f210c4e7373e",
+    "response_id": "chatcmpl-EtEd30WowAmy29HRcM0rBJkW7jX8m",
+    "usage": {
+      "completion_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3352
+    }
+  },
+  "received_at": "2026-12-09T18:43:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "According to the Greek",
+        "suggested_fix": "Ifølge den greske teksten",
+        "translation_quote": "Ifølge gresk"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

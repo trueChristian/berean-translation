@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Baris 3 puisi pertama",
+      "severity": "minor",
+      "source_quote": "“To seek His approval in all that I am”",
+      "suggested_fix": "“Mencari perkenan-Nya dalam seluruh keberadaanku”",
+      "translation_quote": "“Mencari perkenan-Nya dalam segala yang kulakukan”"
+    },
+    {
+      "location": "Baris 2 puisi ketiga",
+      "severity": "minor",
+      "source_quote": "“will meet Him ‘up there’.”",
+      "suggested_fix": "“akan bertemu dengan-Nya ‘di surga’.”",
+      "translation_quote": "“akan bertemu dengan-Nya ‘di sana’.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

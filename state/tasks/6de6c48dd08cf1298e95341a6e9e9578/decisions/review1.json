@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, eighth poem stanza, third line",
+      "severity": "major",
+      "source_quote": "The same whose will was sacrificed",
+      "suggested_fix": "den samme hvis vilje ble ofret",
+      "translation_quote": "den samme som ofret sin vilje"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

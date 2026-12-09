@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Welcome to Sharpened Words”\",\"severity\":\"major\",\"source_quote\":\"“They stand for nothing.”\",\"suggested_fix\":\"Replace «فهم لا يؤمنون بشيء» with «فهم لا يدافعون عن أي مبدأ» to preserve the source’s meaning that they have no convictions or principles.\",\"translation_quote\":\"«فهم لا يؤمنون بشيء.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 459,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1af45e3b52a14b50b040725cd7daa1239433c3e60a99a693c0c33fdf5aee223",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3946,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5767
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

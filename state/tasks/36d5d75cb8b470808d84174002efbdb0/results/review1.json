@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b6c0f8f2-c48f-41fc-bcdb-e452bce339fc",
+    "response_id": "chatcmpl-EtEevFvHjGSBmDFXa12Yu7eWdi0lO",
+    "usage": {
+      "completion_tokens": 536,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 446,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1890,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 787,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2426
+    }
+  },
+  "received_at": "2026-12-09T18:42:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Erste Strophe, zweite Zeile",
+        "severity": "major",
+        "source_quote": "Pierce the clouds of nature’s night;",
+        "suggested_fix": "durchdring die Wolken der Nacht der Natur;",
+        "translation_quote": "durchbrich der Natur Nacht Wolken;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

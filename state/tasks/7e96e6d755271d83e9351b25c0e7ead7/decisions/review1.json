@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stycket om Martyrernas förteckning",
+      "severity": "major",
+      "source_quote": "“Behold I send you out like sheep among wolves (Mt. 10:16)”",
+      "suggested_fix": "Ändra citatet till exempelvis ”Se, jag sänder er som får bland vargar (Matt. 10:16)”.",
+      "translation_quote": "”Se, jag sänder er som får in bland vargar (Matt. 10:16)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

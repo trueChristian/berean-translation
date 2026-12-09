@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Dean Taylor section, quotation from Matthew 23:12",
+      "severity": "minor",
+      "source_quote": "“he that shall humble himself shall be exalted.”",
+      "suggested_fix": "“自卑的，必升为高。”",
+      "translation_quote": "“凡自高的，必降为卑；自卑的，必升为高。”"
+    },
+    {
+      "location": "David Janzen section, Hebrews 11:13 quotation",
+      "severity": "minor",
+      "source_quote": "“were persuaded of them, and embraced them”",
+      "suggested_fix": "“深信这些应许，并且欣然领受”",
+      "translation_quote": "“却从远处望见，且欢喜迎接”"
+    },
+    {
+      "location": "Dean Taylor section, pearl demonstration",
+      "severity": "minor",
+      "source_quote": "“We have to remember that we are in a different dispensation”",
+      "suggested_fix": "“我们必须记得，我们处于不同的时代安排中”",
+      "translation_quote": "“我们必须记得，我们处于不同的时代”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

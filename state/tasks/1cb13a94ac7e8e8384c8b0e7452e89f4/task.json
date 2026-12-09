@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:58:59+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 12882
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1047,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 807,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13202,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12099,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14249
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "যাকোব ৪:৪ উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "Ye adulterers and adulteresses",
+      "suggested_fix": "হে ব্যভিচারীরা ও ব্যভিচারিণীরা",
+      "translation_quote": "হে ব্যভিচারিণীরা"
+    },
+    {
+      "location": "কবিতার অনুচ্ছেদ: দূরদেশের লোকদের নিয়ে পঙ্‌ক্তি",
+      "severity": "minor",
+      "source_quote": "And afar to the heathen in foreign lands",
+      "suggested_fix": "আর দূরদেশের অখ্রিস্টানদের জন্য",
+      "translation_quote": "আর দূরদেশের অমুসলিমদের জন্য"
+    },
+    {
+      "location": "কবিতার অনুচ্ছেদ: মূল্যবান আত্মাদের নিয়ে পঙ্‌ক্তি",
+      "severity": "minor",
+      "source_quote": "While countless millions of precious souls",
+      "suggested_fix": "এদিকে অগণিত লক্ষ লক্ষ মূল্যবান আত্মা",
+      "translation_quote": "এদিকে অগণিত কোটি মূল্যবান আত্মা"
+    }
+  ],
   "id": "1cb13a94ac7e8e8384c8b0e7452e89f4",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ben",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b3a7797d4ddc35aa6fc3aa90595f757143481437e286fc2e2831ad7c4f14c5a1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.091591,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "74bc8e1a33593dcef1c650ec3f06c2af8e48c8f2e2cc115cb316a57f6972855b",
   "translation_model_actual": "gpt-6-luna"

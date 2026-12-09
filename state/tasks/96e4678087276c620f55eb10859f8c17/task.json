@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 4637
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 862,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 652,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4991,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3888,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5853
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Oh, my dear sisters…”",
+      "severity": "minor",
+      "source_quote": "“not allowing Daniel to guide me?”",
+      "suggested_fix": "Replace “na nis kumruhusu Daniel aniongoze” with “na nisipomruhusu Daniel aniongoze”.",
+      "translation_quote": "“na nis kumruhusu Daniel aniongoze?”"
+    },
+    {
+      "location": "Paragraph beginning “A few months ago…”",
+      "severity": "minor",
+      "source_quote": "“I felt my outlook on life becoming discouraged”",
+      "suggested_fix": "Replace “Nilihisi mtazamo wangu kuhusu maisha ukizidi kukatisha tamaa” with “Nilihisi mtazamo wangu kuhusu maisha ukizidi kuwa wa kukata tamaa”.",
+      "translation_quote": "“Nilihisi mtazamo wangu kuhusu maisha ukizidi kukatisha tamaa”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:40+00:00",
   "id": "96e4678087276c620f55eb10859f8c17",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6f0343dcdc0695ab718c0f105ad98cc77e6618ae5e06f5f5a7af66fa414933c0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08781,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd5ac08fcaba1533b5492691ba67b2f4438b519452511bee3bca2b2518f2d40a",
   "translation_model_actual": "gpt-6-luna"

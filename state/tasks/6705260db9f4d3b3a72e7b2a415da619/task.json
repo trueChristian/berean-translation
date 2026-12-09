@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6132
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 619,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6486,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5383,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7105
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HOW CAN WE BE SAVED? — Actes 16:31 quotation",
+      "severity": "minor",
+      "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
+      "suggested_fix": "« croire au Seigneur Jésus-Christ, et tu seras sauvé »",
+      "translation_quote": "« croire au Seigneur Jésus, et tu seras sauvé »"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:14+00:00",
   "id": "6705260db9f4d3b3a72e7b2a415da619",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "fra",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/91ea944eed401a4c973d8399af6120c4d10cae2c026a5281aae67b674d7092ee.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088738,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "9758af7100223c5c3bec547da78ad616c7ad21b722b0cacb8f044ed094e2dee1",
   "translation_model_actual": "gpt-6-luna"

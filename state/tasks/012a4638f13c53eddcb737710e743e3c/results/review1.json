@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1aceb0b2-7645-4a0c-883c-13f94a7d3e5b",
+    "response_id": "chatcmpl-EtEdFUEeAo0oML7cIeIK4WYDWBkmC",
+    "usage": {
+      "completion_tokens": 915,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3097
+    }
+  },
+  "received_at": "2026-12-09T18:42:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Tempted",
+        "suggested_fix": "Искушённый",
+        "translation_quote": "Искушение"
+      },
+      {
+        "location": "poem, stanza 1",
+        "severity": "minor",
+        "source_quote": "As dazzled there I sat.",
+        "suggested_fix": "Пока я сидел там, ослеплённый.",
+        "translation_quote": "Пока я сидел, ослеплённый её сиянием."
+      },
+      {
+        "location": "poem, stanza 2",
+        "severity": "minor",
+        "source_quote": "Grabbed all my passions",
+        "suggested_fix": "Захватила все мои страсти",
+        "translation_quote": "Захватила все мои чувства"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

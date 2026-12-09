@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang anak laki-laki",
+      "severity": "major",
+      "source_quote": "Teach them to be respectful of women and to honor their authority.",
+      "suggested_fix": "Ajari mereka untuk menghormati perempuan dan menghargai otoritas mereka.",
+      "translation_quote": "Ajari mereka menghormati perempuan dan menghargai kewenangan mereka."
+    },
+    {
+      "location": "Paragraf pembuka",
+      "severity": "minor",
+      "source_quote": "the joy of opening my home to the homeless child",
+      "suggested_fix": "sukacita membuka rumah saya bagi seorang anak yang tidak memiliki rumah",
+      "translation_quote": "sukacita membuka rumah saya bagi anak tunawisma"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

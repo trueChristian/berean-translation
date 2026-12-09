@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시 5연 2행\",\"severity\":\"minor\",\"source_quote\":\"The homeless, the prostitute, the sick and distressed;\",\"suggested_fix\":\"노숙인, 성매매 종사자, 병들고 괴로운 이,\",\"translation_quote\":\"노숙인, 성매매 여성, 병들고 괴로운 이,\"},{\"location\":\"시 7연 3행\",\"severity\":\"minor\",\"source_quote\":\"We can give them an hour, a meal, or a lift,\",\"suggested_fix\":\"한 시간을 내어 주거나, 식사 한 끼를 대접하거나, 차편을 내어 줄 수 있습니다.\",\"translation_quote\":\"한 시간의 시간이나 식사 한 끼, 차편을 내어 줄 수 있습니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 673,
+    "content_evidence_truncated": false,
+    "content_sha256": "b62f23ca3ce32bb6a119c35ceeaf2bc9a919c7f75412e77484013959adb42c90",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2065,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3952
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

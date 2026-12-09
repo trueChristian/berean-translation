@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"Five hundred and fifty of us men gathered together\",\"suggested_fix\":\"Noi, cinquecentocinquanta uomini, ci siamo riuniti\",\"translation_quote\":\"Cinquecentocinquanta uomini ci siamo riuniti\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 325,
+    "content_evidence_truncated": false,
+    "content_sha256": "b1c19819adf61fc1a9ead7003bae11d7f193420e12723e6cf553d60ed9542831",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3437
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

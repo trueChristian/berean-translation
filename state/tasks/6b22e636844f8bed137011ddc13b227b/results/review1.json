@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d7499f0d-66f5-46a2-aa8e-413fa9f44bfc",
+    "response_id": "chatcmpl-EtEfc5VLb7gy8OKNJeOgdORFqa7mi",
+    "usage": {
+      "completion_tokens": 550,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 439,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5319
+    }
+  },
+  "received_at": "2026-12-09T18:43:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt über C. S. Lewis, Satz zu den Séancen",
+        "severity": "major",
+        "source_quote": "“he was holding local seances in his own home”",
+        "suggested_fix": "Ändern zu: „hielt er in seinem eigenen Haus örtliche Séancen ab“",
+        "translation_quote": "„hielt er in seinem eigenen Haus öffentliche Séancen ab“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83864531-7519-4c3b-9104-1d0233212f24",
+    "response_id": "chatcmpl-EtFD122IRJzyG7DSGi1IAIqJ4Fk3G",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5522
+    }
+  },
+  "received_at": "2026-12-09T18:43:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading: “La lascivia de la carne”",
+        "severity": "major",
+        "source_quote": "The Lust for Flesh",
+        "suggested_fix": "<h2>El apetito desmedido</h2>",
+        "translation_quote": "La lascivia de la carne"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Cita del padre a su hija, al final de «Aborrecemos el pecado y el mundo»",
+      "severity": "major",
+      "source_quote": "“for you will be saved through Him.”",
+      "suggested_fix": "«pues por medio de Cristo serás salva.»",
+      "translation_quote": "«pues por medio de él serás salva.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

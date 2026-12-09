@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 3, Zitat über die Rettung der Sünder",
+      "severity": "major",
+      "source_quote": "“Can my God His wrath forbear?”",
+      "suggested_fix": "„Kann mein Gott seinen Zorn zurückhalten?“",
+      "translation_quote": "„Kann mein Gott seinen Zorn verzeihn?“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

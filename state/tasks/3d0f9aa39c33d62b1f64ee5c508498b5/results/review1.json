@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9b629fc-a2ab-4069-979b-ef24705eb1b8",
+    "response_id": "chatcmpl-EtEdIHVmKNOzWcrx3elOurmPJEhR3",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6408,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5305,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7169
+    }
+  },
+  "received_at": "2026-12-09T18:42:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 문단",
+        "severity": "minor",
+        "source_quote": "the joy of opening my home to the homeless child",
+        "suggested_fix": "집 없는 아이에게 우리 집을 열어 주는 기쁨",
+        "translation_quote": "집을 떠도는 아이에게 우리 집을 열어 주는 기쁨"
+      },
+      {
+        "location": "첫 문단",
+        "severity": "minor",
+        "source_quote": "the scholars with their eager (and sometimes not-so-eager) faces",
+        "suggested_fix": "열의에 찬 (때로는 그렇지 않은) 얼굴을 한 학생들",
+        "translation_quote": "열의에 찬 (때로는 그렇지 않은) 얼굴을 한 학자들"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

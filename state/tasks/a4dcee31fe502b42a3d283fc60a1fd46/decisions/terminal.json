@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "“the poisoned missiles shot forth from the batteries of hell”",
+      "suggested_fix": "Ganti “baterai neraka” dengan “kubu-kubu neraka” agar metafora posisi artileri terdengar wajar dalam bahasa Indonesia.",
+      "translation_quote": "“anak panah beracun yang ditembakkan dari baterai neraka”"
+    },
+    {
+      "location": "Paragraf 9",
+      "severity": "minor",
+      "source_quote": "“This is an excuse that many allow Satan to make for them.”",
+      "suggested_fix": "Ubah menjadi “Inilah alasan yang banyak orang biarkan Iblis ajukan sebagai dalih bagi mereka.”",
+      "translation_quote": "“Inilah alasan yang dibiarkan Iblis kemukakan oleh banyak orang demi mereka.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

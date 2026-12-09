@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ccd67a9b-a680-459f-b074-504f8b45f37e",
+    "response_id": "chatcmpl-EtEh0TL2OfIA7JAxV5HZ30tUstivs",
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 799,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6493,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5390,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7544
+    }
+  },
+  "received_at": "2026-12-09T18:43:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “What can save us…” (Acts 16:31 quotation)",
+        "severity": "major",
+        "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
+        "suggested_fix": "״האמינו באדון ישוע המשיח ותיוושעו״",
+        "translation_quote": "״האמינו באדון ישוע ותיוושעו״"
+      },
+      {
+        "location": "HTML, paragraph beginning “How can you believe…” (Ezekiel 36 quotation)",
+        "severity": "major",
+        "source_quote": "“I will put My Spirit within you and cause you to walk in my statutes, and you will keep my judgments and do them.”",
+        "suggested_fix": "״את רוחי אתן בקרבכם, ואגרום לכם ללכת בחוקותיי; תשמרו את משפטיי ותעשו אותם״.",
+        "translation_quote": "״ואת רוחי אתן בקרבכם, ועשיתי את אשר בחוקיי תלכו ומשפטיי תשמרו ועשיתם״."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

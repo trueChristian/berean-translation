@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3, quoted passage",
+      "severity": "major",
+      "source_quote": "God uses the man whom he has crushed until he is nothing but a doormat for people to walk on in order that they might come to Jesus.",
+      "suggested_fix": "Dio si serve dell’uomo che ha schiacciato finché non è altro che uno zerbino su cui la gente cammina, affinché quelle persone possano venire a Gesù.",
+      "translation_quote": "Dio si serve dell’uomo che ha schiacciato finché non è altro che uno zerbino su cui la gente cammina, affinché possa venire a Gesù."
+    },
+    {
+      "location": "HTML paragraph 7, children’s club rule",
+      "severity": "major",
+      "source_quote": "Nobody act big, nobody act small, everybody act medium.",
+      "suggested_fix": "Nessuno faccia il gradasso, nessuno faccia il piccolo, tutti si comportino a metà.",
+      "translation_quote": "Nessuno faccia il gradasso, nessuno si sminuisca, tutti si comportino normalmente."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

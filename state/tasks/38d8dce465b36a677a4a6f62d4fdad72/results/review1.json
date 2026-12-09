@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f860ce04-03d7-4f84-a616-ae391525c01e",
+    "response_id": "chatcmpl-EtEgxhtzsxXLURk6kSqg4U1FjHGpw",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6514,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5411,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7112
+    }
+  },
+  "received_at": "2026-12-09T18:42:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 13, Zitat des verlorenen Sohnes",
+        "severity": "minor",
+        "source_quote": "“I am not worthy of anything.”",
+        "suggested_fix": "„Ich bin nichts würdig.“",
+        "translation_quote": "„Ich bin nichts wert.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

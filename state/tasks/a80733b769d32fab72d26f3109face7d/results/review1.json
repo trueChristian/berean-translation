@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "345ad0de-9f8f-45c2-bf5e-0b0399e1d73d",
+    "response_id": "chatcmpl-EtEdfEO3A1Ms0lq6mTNEs46LZ5bey",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7631
+    }
+  },
+  "received_at": "2026-12-09T18:43:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Новый веб-сайт Charity Ministries»",
+        "severity": "major",
+        "source_quote": "The new Charity Ministries web site is receiving three thousand solid visits per month",
+        "suggested_fix": "Новый веб-сайт Charity Ministries ежемесячно получает три тысячи реальных посещений со всего мира.",
+        "translation_quote": "Новый веб-сайт Charity Ministries ежемесячно посещают три тысячи человек со всего мира."
+      },
+      {
+        "location": "HTML, заголовок набора 115",
+        "severity": "minor",
+        "source_quote": "THE MAKING OF A PRINCESS",
+        "suggested_fix": "СТАНОВЛЕНИЕ ПРИНЦЕССЫ",
+        "translation_quote": "КАК ВЫРАСТИТЬ ПРИНЦЕССУ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Christmas traditions paragraph\",\"severity\":\"major\",\"source_quote\":\"“the past few years my husband and I learned had pagan roots”\",\"suggested_fix\":\"ان روایات کی بت پرستانہ جڑوں کا علم گزشتہ چند برسوں میں مجھے اور میرے شوہر کو ہوا۔\",\"translation_quote\":\"“جن کی غیر مسیحی جڑوں کا علم گزشتہ چند برسوں میں مجھے اور میرے شوہر کو ہوا”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 538,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f84d7ef41b31d497d5bc5a302bfe3d6285433444eb181e0be9f823731abd983",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 738,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9651,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8548,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10517
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

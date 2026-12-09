@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "285a814a-f1db-4d4f-9916-eb05a5df738f",
+    "response_id": "chatcmpl-EtEdJt3Wyztodtl56SeMTT3rLpNlU",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7535
+    }
+  },
+  "received_at": "2026-12-09T18:43:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HOW CAN WE BE SAVED? paragraph, Romans 10 quotation",
+        "severity": "major",
+        "source_quote": "“How then shall they call on Him in whom they have not believed? And how shall they believe in Him whom they have not heard?”",
+        "suggested_fix": "Replace the quoted passage with: “फिर वे उस पर कैसे पुकारें, जिस पर उन्होंने विश्वास नहीं किया? और वे उस पर कैसे विश्वास करें, जिसके विषय में उन्होंने नहीं सुना?”",
+        "translation_quote": "“फिर वे उस पर कैसे विश्वास करें, जिसका उन्होंने नहीं सुना? और बिना प्रचारक के कैसे सुनें?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

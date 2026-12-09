@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 7\",\"severity\":\"minor\",\"source_quote\":\"Their only intention is to “be saved,” not to be smitten.\",\"suggested_fix\":\"Niat mereka satu-satunya adalah “diselamatkan,” bukan untuk ditimpa penderitaan.\",\"translation_quote\":\"Niat mereka satu-satunya adalah “diselamatkan,” bukan untuk dipukul.\"},{\"location\":\"Paragraf 10\",\"severity\":\"minor\",\"source_quote\":\"your Christian toil is futile\",\"suggested_fix\":\"jerih payah Kristenanmu sia-sia\",\"translation_quote\":\"jerih payah Kristennmu sia-sia\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 582,
+    "content_evidence_truncated": false,
+    "content_sha256": "afcc9508aa3bce6a2a23af2830256db5aa5fbb6ccedc4e543c4e653466813cd6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 392,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2747,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1644,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3301
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

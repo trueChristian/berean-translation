@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"দ্বিতীয় স্তবক, দ্বিতীয় পঙ্‌ক্তি\",\"severity\":\"minor\",\"source_quote\":\"When it was there, but from\",\"suggested_fix\":\"“যখন তা সেখানে ছিল, তখন প্রায় বুঝতেই পারিনি; কিন্তু”\",\"translation_quote\":\"কাছে এলে প্রায় বুঝতেই পারিনি; কিন্তু\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 515,
+    "content_evidence_truncated": false,
+    "content_sha256": "39d102b56b71c6ec23d88b1d6366d7edef527dc66b0310e57ec88c3a7e8d697f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2827
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

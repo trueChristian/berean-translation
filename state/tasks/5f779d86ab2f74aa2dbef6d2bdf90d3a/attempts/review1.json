@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Eerste alinea\",\"severity\":\"minor\",\"source_quote\":\"“because of his UNWILLINGNESS for one thing. He was not willing that any should perish!”\",\"suggested_fix\":\"“omdat Hij één ding NIET WILDE: dat iemand verloren zou gaan. Hij wilde niet dat iemand verloren ging!”\",\"translation_quote\":\"“omdat Hij NIET WILDE dat ook maar één ding verloren zou gaan. Hij wilde niet dat iemand verloren ging!”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 483,
+    "content_evidence_truncated": false,
+    "content_sha256": "96fff63cb8b516fcb3c99a13c82e886fbf40bbcf405e195bbbdbccee5f2cea92",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9650
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

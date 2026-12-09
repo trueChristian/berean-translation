@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "이미지 대체 텍스트",
+      "severity": "minor",
+      "source_quote": "Engraving of a crowd receiving food outdoors",
+      "suggested_fix": "야외에서 음식을 받는 군중을 새긴 그림",
+      "translation_quote": "야외에서 군중에게 음식을 나누어 주는 장면을 새긴 그림"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

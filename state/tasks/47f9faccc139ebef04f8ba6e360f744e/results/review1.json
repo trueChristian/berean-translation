@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8e580fcf-200d-4a2e-aaf3-098b0e8f3f5a",
+    "response_id": "chatcmpl-EtEdqfu1wMvA2ymXw9C9YH1wbT7ph",
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2513,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1410,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3069
+    }
+  },
+  "received_at": "2026-12-09T18:42:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem, second stanza",
+        "severity": "major",
+        "source_quote": "Or just too busy to point the way / To become / Unlost.",
+        "suggested_fix": "Of het gewoon te druk hebben om haar de weg te wijzen / Zodat ze / De weg terug kan vinden.",
+        "translation_quote": "Of het gewoon te druk hebben om de weg te wijzen / Om zelf / De weg terug te vinden."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2500
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 554,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 392,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2747,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1644,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3301
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 7",
+      "severity": "minor",
+      "source_quote": "Their only intention is to “be saved,” not to be smitten.",
+      "suggested_fix": "Niat mereka satu-satunya adalah “diselamatkan,” bukan untuk ditimpa penderitaan.",
+      "translation_quote": "Niat mereka satu-satunya adalah “diselamatkan,” bukan untuk dipukul."
+    },
+    {
+      "location": "Paragraf 10",
+      "severity": "minor",
+      "source_quote": "your Christian toil is futile",
+      "suggested_fix": "jerih payah Kristenanmu sia-sia",
+      "translation_quote": "jerih payah Kristennmu sia-sia"
+    }
+  ],
+  "finished_at": "2026-12-09T18:43:46+00:00",
   "id": "a2702d24b409087ca392630a12da25eb",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ind",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/734842b1fd2f1fdf3af65e9642978b70793fa514572d943016007e662bb48d27.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086479,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "e2b406ced806fd750c01f1de639c1f16dc7724e07391ddadba38f22b8c3a6365",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, eerste strofe, regel 1\",\"severity\":\"minor\",\"source_quote\":\"If Christ is my life, I would value each day\",\"suggested_fix\":\"Als Christus mijn leven is, zou ik elke dag waarderen\",\"translation_quote\":\"Als Christus mijn leven is, waardeer ik elke dag\"},{\"location\":\"HTML, eerste strofe, regel 2\",\"severity\":\"minor\",\"source_quote\":\"To follow His precepts, to heed and obey,\",\"suggested_fix\":\"Om Zijn voorschriften te volgen, ze ter harte te nemen en te gehoorzamen,\",\"translation_quote\":\"Om Zijn voorschriften te volgen, te horen en te gehoorzamen,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "2b61bad7b68843777b0fc4ee143c65f32d96a6a5aebab5a3abf6ecc08bacf970",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1742,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 639,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2391
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

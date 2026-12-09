@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c163f38a-8d64-4e79-a2f0-59833571ef0a",
+    "response_id": "chatcmpl-EtEdRVFOiT8OFnTUGJSaAOOhDdir0",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 810,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7089
+    }
+  },
+  "received_at": "2026-12-09T18:42:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 2; Absatz 15",
+        "severity": "major",
+        "source_quote": "“my Daddy God” / “my Father God”",
+        "suggested_fix": "Ersetze die Formulierungen durch „meines Vaters im Himmel“ (oder eine andere Formulierung, die eindeutig Gott als Vater bezeichnet), nicht durch „meines Vaters und Gottes“ bzw. „meines Vaters, Gott“.",
+        "translation_quote": "„an der Schulter meines Vaters und Gottes“; „durch die treue Antwort meines Vaters, Gott“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

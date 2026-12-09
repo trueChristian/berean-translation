@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88f95ac6-f8c3-4f82-bebe-f3b0808f2a44",
+    "response_id": "chatcmpl-EtEescNlqwKXqbzlK0vq9KcyzlcPz",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1785,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 682,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2384
+    }
+  },
+  "received_at": "2026-12-09T18:43:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第三节，第一行",
+        "severity": "minor",
+        "source_quote": "I'd be burdened with prayer",
+        "suggested_fix": "我便会为此心怀负担地祷告，",
+        "translation_quote": "我便会切切祷告，"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, premier paragraphe\",\"severity\":\"major\",\"source_quote\":\"He is the one, and the only one who WILLINGLY gave up everything he had, because of his UNWILLINGNESS for one thing. He was not willing that any should perish!\",\"suggested_fix\":\"Il est celui qui, seul, a TOUT abandonné de son plein gré parce qu’il ne voulait qu’une chose : que personne ne périsse !\",\"translation_quote\":\"Il est celui qui, seul, a TOUT abandonné de son plein gré parce qu’il ne voulait pas d’une chose : que quiconque périsse !\"},{\"location\":\"HTML, paragraphe commençant « Dear ones »\",\"severity\":\"major\",\"source_quote\":\"These are actual words pled with me.\",\"suggested_fix\":\"Chers amis, ce sont des paroles réelles qu’on m’a adressées avec insistance.\",\"translation_quote\":\"Chers amis, ce sont les paroles exactes qu’on m’a dites avec insistance.\"},{\"location\":\"HTML, paragraphe commençant « What should we do »\",\"severity\":\"major\",\"source_quote\":\"It seems the ultimate shame to leave them sitting there hungry!\",\"suggested_fix\":\"Il semble profondément honteux de les laisser là, affamés !\",\"translation_quote\":\"Il serait vraiment honteux de les laisser là, affamés !\"},{\"location\":\"HTML, dernier paragraphe avant la signature\",\"severity\":\"major\",\"source_quote\":\"for the sake of Christ’s name among the Gentiles\",\"suggested_fix\":\"pour l’honneur du nom du Christ parmi les non-Juifs\",\"translation_quote\":\"pour l’honneur du nom du Christ parmi les païens\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1554,
+    "content_evidence_truncated": false,
+    "content_sha256": "e4506f0c8d9418be7ffb07dcb920b9ed573dc4f3114edc32f5c2f6b475d77200",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 373,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9557
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

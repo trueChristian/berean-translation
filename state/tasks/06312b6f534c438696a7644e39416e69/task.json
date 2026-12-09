@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 1857
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 772,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2211,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1108,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3193
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Стихотворение, строфы 1 и 4",
+      "severity": "minor",
+      "source_quote": "“I’ve none, I must confess”; “I would possess”",
+      "suggested_fix": "Согласовать формы с автором-женщиной: «должна признать» и «Я хотела бы обладать…».",
+      "translation_quote": "«его во мне нет, должен признать»; «Я хотел бы обладать…»"
+    },
+    {
+      "location": "Стихотворение, строфа 3, строка 1",
+      "severity": "minor",
+      "source_quote": "“This evil vice corrodes the soul within”",
+      "suggested_fix": "«Этот порок разъедает душу изнутри».",
+      "translation_quote": "«Этот порочный грех разъедает душу изнутри.»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:42:24+00:00",
   "id": "06312b6f534c438696a7644e39416e69",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "rus",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/76d2436eb5abf10c3e90aa0e592c91674b8f4f03ddbf878281df87ff080ce9db.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086069,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "119ca99707640a3708508e498c47718f7cca4486211233b0bb6934b14bd68eed",
   "translation_model_actual": "gpt-6-luna"

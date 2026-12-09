@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c338273-9295-423b-a646-3adc4f5d78fd",
+    "response_id": "chatcmpl-EtEdLsn0ODyI5JH0C4HK2CfMhOhge",
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2158,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1055,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3018
+    }
+  },
+  "received_at": "2026-12-09T18:42:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 3, line 1",
+        "severity": "major",
+        "source_quote": "Surrounded now, I reached and took",
+        "suggested_fix": "Nun von allen Seiten umgeben, griff ich danach und nahm sie,",
+        "translation_quote": "Nun ringsumher, griff ich danach und nahm sie,"
+      },
+      {
+        "location": "Stanza 3, line 3",
+        "severity": "minor",
+        "source_quote": "The feel, the smell was sweet to me.",
+        "suggested_fix": "Ihre Beschaffenheit, ihr Duft waren süß für mich.",
+        "translation_quote": "ihr Gefühl, ihr Duft waren süß für mich."
+      },
+      {
+        "location": "Stanza 4, line 2",
+        "severity": "minor",
+        "source_quote": "A mark whose tears will cease to cry …",
+        "suggested_fix": "Ein Mal, dessen Tränen versiegen werden …",
+        "translation_quote": "eine Wunde, deren Tränen versiegen werden …"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

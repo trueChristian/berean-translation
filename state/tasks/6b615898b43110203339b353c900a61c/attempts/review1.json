@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “If you desire victory during the day”\",\"severity\":\"minor\",\"source_quote\":\"“until you feel particles of glory drop in richness into your soul”\",\"suggested_fix\":\"«til du kjenner at herlighetens partikler faller rikt ned i sjelen din»\",\"translation_quote\":\"“til du kjenner at glimt av herlighet faller rikt ned i sjelen din”\"},{\"location\":\"Paragraph beginning “Look upon the character of Jesus”\",\"severity\":\"minor\",\"source_quote\":\"“through the process of assimilation food is transformed into an active, living being”\",\"suggested_fix\":\"«gjennom assimileringsprosessen blir maten forvandlet til et aktivt, levende vesen»\",\"translation_quote\":\"“gjennom fordøyelsesprosessen blir forvandlet til et aktivt, levende vesen”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 844,
+    "content_evidence_truncated": false,
+    "content_sha256": "3b6e97c220098f3a234900fa4d4de218dcf320b17368b1fde1bf25a7b94b06cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 370,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5544,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4441,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6121
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

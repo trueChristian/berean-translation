@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "501e528d-11b1-43b3-a3c5-782f74fa7b50",
+    "response_id": "chatcmpl-EtEdbtQyFL8oa6v73RzwZlcMqeH8k",
+    "usage": {
+      "completion_tokens": 275,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5638
+    }
+  },
+  "received_at": "2026-12-09T18:42:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo 2",
+        "severity": "major",
+        "source_quote": "“I am every now and then missing friends, but I have a friend who calls me ‘My friend Abraham’”",
+        "suggested_fix": "«Di tanto in tanto mi mancano degli amici, ma ho un amico che mi chiama “Amico mio Abramo”»",
+        "translation_quote": "«Di tanto in tanto perdo degli amici, ma ho un amico che mi chiama “amico mio Abramo”»"
+      },
+      {
+        "location": "HTML, paragrafo 3",
+        "severity": "major",
+        "source_quote": "“the hope of the promised land deferred”",
+        "suggested_fix": "«con la speranza della terra promessa continuamente rimandata»",
+        "translation_quote": "«con la speranza della terra promessa rimandata»"
+      },
+      {
+        "location": "HTML, paragrafo 9",
+        "severity": "major",
+        "source_quote": "“and such foundation ‘whose builder and maker is God’”",
+        "suggested_fix": "«e le cui fondamenta “hanno Dio come architetto e costruttore”»",
+        "translation_quote": "«e tali fondamenta “il cui architetto e costruttore è Dio”»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

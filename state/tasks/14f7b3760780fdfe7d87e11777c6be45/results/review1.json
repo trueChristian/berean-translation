@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94099a99-1433-4f9e-98d7-c47cf380024e",
+    "response_id": "chatcmpl-EtEcyiW16h0FxXyO11zcS6HQYfQhR",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4783,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3680,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5549
+    }
+  },
+  "received_at": "2026-12-09T18:42:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Closing signature",
+        "severity": "minor",
+        "source_quote": "Deeply in love with my Lord and my lord,",
+        "suggested_fix": "المغرمة جدًا بربي وسيدي،",
+        "translation_quote": "بكل الحب لربي وسيدي،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

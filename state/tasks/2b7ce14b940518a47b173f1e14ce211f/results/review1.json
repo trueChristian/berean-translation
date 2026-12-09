@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08acf14e-ea3d-400a-bf50-bac59d89a6b1",
+    "response_id": "chatcmpl-EtEdmRG0vToqzhO8XvcHcJXyF5xXr",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10479,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9376,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11216
+    }
+  },
+  "received_at": "2026-12-09T18:42:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2 kalimat 1",
+        "severity": "minor",
+        "source_quote": "his brokenness",
+        "suggested_fix": "keremukan hatinya",
+        "translation_quote": "kehancuran hatinya"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

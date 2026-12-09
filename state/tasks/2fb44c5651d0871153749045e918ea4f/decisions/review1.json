@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تقتبس فيلبي 2:3-4",
+      "severity": "minor",
+      "source_quote": "Let nothing be done through strife or vainglory",
+      "suggested_fix": "<em>«لا تفعلوا شيئًا بتحزّب أو بعُجب، بل بتواضع، حاسبين بعضكم البعض أفضل من أنفسكم. لا تنظروا كل واحد إلى ما هو لنفسه، بل كل واحد إلى ما هو لآخرين أيضًا».</em>",
+      "translation_quote": "«لا شيئًا بتحزب أو بعجب، بل بتواضع، حاسبين بعضكم البعض أفضل من أنفسهم."
+    },
+    {
+      "location": "العنوان الفرعي قبل صورة الكرسي",
+      "severity": "minor",
+      "source_quote": "Destroy the self life",
+      "suggested_fix": "دمّروا حياة الذات",
+      "translation_quote": "دمّروا حياة الذات"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

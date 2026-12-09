@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citation initiale, citation de 1 Pierre 3:3-4\",\"severity\":\"minor\",\"source_quote\":\"“Plaiting the hair, wearing of gold, or putting on of apparel”\",\"suggested_fix\":\"Remplacer « vêtements élégants » par « vêtements » afin de ne pas ajouter l’idée d’élégance.\",\"translation_quote\":\"« cheveux tressés, bijoux d’or ou vêtements élégants »\"},{\"location\":\"Paragraphe sur l’être intérieur du cœur, citation d’Éphésiens 4:24\",\"severity\":\"minor\",\"source_quote\":\"“in righteousness and true holiness”\",\"suggested_fix\":\"Remplacer « dans une justice et une sainteté que produit la vérité » par « dans la justice et la sainteté véritables ».\",\"translation_quote\":\"« dans une justice et une sainteté que produit la vérité »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 840,
+    "content_evidence_truncated": false,
+    "content_sha256": "2bcdbf859bf23a9b11fc97f51fd79eadb0d5e9693b3c12692769179ccf417ba5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7546
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

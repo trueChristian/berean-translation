@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f0037968-1a23-461d-aafe-b764c407fb65",
+    "response_id": "chatcmpl-EtEdLTuPrpbOttlLzP6AJECQEzp1M",
+    "usage": {
+      "completion_tokens": 697,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2171,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1068,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2868
+    }
+  },
+  "received_at": "2026-12-09T18:42:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 1, line 1",
+        "severity": "minor",
+        "source_quote": "Like the sweetest rose it came",
+        "suggested_fix": "Seperti mawar yang paling manis ia datang",
+        "translation_quote": "Seperti mawar paling semerbak ia datang"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

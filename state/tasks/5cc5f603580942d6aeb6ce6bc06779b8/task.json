@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "18a0dd5390254238aedb6df061e57b75",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 6645
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 520,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7000,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5897,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7520
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Tovuti mpya…”",
+      "severity": "major",
+      "source_quote": "“The new Charity Ministries web site is receiving three thousand solid visits per month”",
+      "suggested_fix": "Replace “wageni wa kweli elfu tatu” with “ziara halisi elfu tatu” or “ziara zenye maana elfu tatu” so “solid visits” describes substantial/quality visits, not truthful visitors.",
+      "translation_quote": "“Tovuti mpya ya Charity Ministries inapokea wageni wa kweli elfu tatu kwa mwezi”"
+    },
+    {
+      "location": "HTML, Set 115 title",
+      "severity": "major",
+      "source_quote": "“THE MAKING OF A PRINCESS”",
+      "suggested_fix": "Change “JINSI YA KUMKUZA BINTI WA KIFALME” to “KUMFANYA/ KUMUUMBA BINTI WA KIFALME” or another rendering that does not add the meaning of raising a daughter.",
+      "translation_quote": "“JINSI YA KUMKUZA BINTI WA KIFALME”"
+    },
+    {
+      "location": "HTML, Set 114 description",
+      "severity": "minor",
+      "source_quote": "“covers a three-fold purpose in its presentation”",
+      "suggested_fix": "“ina madhumuni matatu katika uwasilishaji wake” is understandable, but use “ina vipengele vitatu vya kusudi katika uwasilishaji wake” if distinguishing the three stated uses more clearly.",
+      "translation_quote": "“ina madhumuni matatu katika uwasilishaji wake”"
+    },
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "“The ministry had been growing and expanding, presenting us with several blessed challenges”",
+      "suggested_fix": "Consider “...jambo lililotuletea changamoto kadhaa zilizokuwa baraka” for more idiomatic Kiswahili.",
+      "translation_quote": "“jambo lililotuletea changamoto kadhaa zilizobarikiwa”"
+    },
+    {
+      "location": "HTML, table, Computer/Equipment/Supplies row",
+      "severity": "minor",
+      "source_quote": "“Computer/Equipment/Supplies”",
+      "suggested_fix": "Use distinct Kiswahili terms, e.g. “Kompyuta/Vifaa/Vifaa vya matumizi” only if the source’s separate equipment and supplies categories are intended; the current repeated “Vifaa” is unclear.",
+      "translation_quote": "“Kompyuta/Vifaa/Vifaa vya Matumizi”"
+    }
+  ],
   "id": "5cc5f603580942d6aeb6ce6bc06779b8",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swa",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/75f19960b234a9a466694e814299beac1b149f264a8dd48de39ec3d701889a5f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.088519,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "37321aa125878905bf81cf4d26026fdd101a4b837b46b95bab4eeff62dbd284c",
   "translation_model_actual": "gpt-6-luna"

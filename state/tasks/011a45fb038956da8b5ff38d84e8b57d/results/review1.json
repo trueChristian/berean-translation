@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0f0bbfd7-041d-4167-b8f5-95bf997f540f",
+    "response_id": "chatcmpl-EtEdaN83j0VzdWJEE7sHqYWiapMeh",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 746,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6902,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5799,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7742
+    }
+  },
+  "received_at": "2026-12-09T18:42:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "כותרת משנה לסדרה 113",
+        "severity": "minor",
+        "source_quote": "YOUNG MEN WHO PLEASED GOD",
+        "suggested_fix": "בחורים שמצאו חן בעיני אלוהים",
+        "translation_quote": "צעירים שריצו את אלוהים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

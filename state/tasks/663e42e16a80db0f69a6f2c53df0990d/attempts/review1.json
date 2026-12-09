@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"הערות (מאת פיני), הפסקה האחרונה\",\"severity\":\"minor\",\"source_quote\":\"“Yet after all, the great body of them is a disgrace to religion.”\",\"suggested_fix\":\"ובכל זאת, רובם מביישים את הדת.\",\"translation_quote\":\"ובכל זאת, הגוף הגדול שלהם הוא חרפה לדת.\"},{\"location\":\"התנגדות ותשובה: „לא משנה איך נתלבש...”, פסקת התשובה\",\"severity\":\"minor\",\"source_quote\":\"“Just as well might the profane swearer say...”\",\"suggested_fix\":\"באותה מידה יכול אדם המשתמש בלשון גסה לומר:\",\"translation_quote\":\"באותה מידה יכול המחלל את שם האלוהים לומר:\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 794,
+    "content_evidence_truncated": false,
+    "content_sha256": "8dfe37c47ea059b11c064fa2633fa3ea5cae0e7c93f9ec0b5df56e0ea763a1b5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1058,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8573,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10940
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da1a3d94-e089-4282-8e32-a9a5984b2631",
+    "response_id": "chatcmpl-EtEdgmdnLTsOI55U4slqpdIhwtCHb",
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4872,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3769,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5577
+    }
+  },
+  "received_at": "2026-12-09T18:43:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "إننا نرغب في تعزيز تدفّق حر للبنيان والإلهام والعبء الروحي من جانبنا إليكم، ومن جانبكم إلينا.",
+        "translation_quote": "“تدفق حر للتشجيع والبِنيان والإلهام والعبء من جانبنا إليكم، ومن جانبكم إلينا”"
+      },
+      {
+        "location": "Letter about C.S. Lewis",
+        "severity": "minor",
+        "source_quote": "“after a woman in our church asked my husband and I about his books”",
+        "suggested_fix": "بعد أن سألتني امرأة في كنيستنا أنا وزوجي عن كتبه.",
+        "translation_quote": "“بعد أن سألت امرأة في كنيستنا زوجي وأنا عن كتبه”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

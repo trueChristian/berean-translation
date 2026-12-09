@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Strofe 3, rad 1\",\"severity\":\"minor\",\"source_quote\":\"Each passing year poor maid and king\",\"suggested_fix\":\"Varje år visar fattig flicka och kung\",\"translation_quote\":\"Varje år visar fattig och kung\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 279,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a931d65adc9347c608820f8edef26670fb3611bc6dc27203c9cb424a62f59df",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 705,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 612,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2389,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1286,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3094
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

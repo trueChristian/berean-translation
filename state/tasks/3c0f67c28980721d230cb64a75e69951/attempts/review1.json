@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artículo, párrafo que comienza «Creo que algunos de estos pensamientos…»\",\"severity\":\"major\",\"source_quote\":\"“Lord, if your presence go not up with us, carry me not up hence.”\",\"suggested_fix\":\"«Señor, si tu presencia no sube con nosotros, no nos hagas subir de aquí».\",\"translation_quote\":\"«Señor, si tu presencia no va con nosotros, no nos hagas partir de aquí».\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 463,
+    "content_evidence_truncated": false,
+    "content_sha256": "362c430539ca4d36885e4b40b924af06bbb280a9e24557a51d20548ea99595b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10954
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07510e80-f6eb-490e-af70-1a8c38749a89",
+    "response_id": "chatcmpl-EtEdJVesRr25tRef6PfDuiyYcNDXJ",
+    "usage": {
+      "completion_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2738,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1635,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3286
+    }
+  },
+  "received_at": "2026-12-09T18:43:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Legenda da segunda imagem",
+        "severity": "minor",
+        "source_quote": "Charity Gospel Tape Ministry",
+        "suggested_fix": "Ministério Charity de Fitas Gospel",
+        "translation_quote": "Ministério de<br>Fitas Gospel<br>Beneficente"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

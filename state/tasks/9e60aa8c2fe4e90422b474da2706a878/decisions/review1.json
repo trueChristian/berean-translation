@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ: নদীর ধারের শিশুদের আঠা ব্যবহার",
+      "severity": "major",
+      "source_quote": "The children on the river inhale 65 bags daily of glue.",
+      "suggested_fix": "নদীর ধারের শিশুরা প্রতিদিন আঠার ৬৫টি প্যাকেটের বাষ্প শ্বাসের সঙ্গে টানে।",
+      "translation_quote": "নদীর ধারের শিশুরা প্রতিদিন 65টি আঠার প্যাকেটের গন্ধ শোঁকে।"
+    },
+    {
+      "location": "অনুচ্ছেদ: লিমার নদীর তীরের শিশুদের বর্ণনা",
+      "severity": "major",
+      "source_quote": "They have some pretty serious needs. Very immoral. They have no parents.",
+      "suggested_fix": "তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক। তাদের কোনো বাবা-মা নেই।",
+      "translation_quote": "তাদের বেশ গুরুতর চাহিদা রয়েছে। তারা অত্যন্ত অনৈতিক পরিবেশে থাকে। তাদের কোনো বাবা-মা নেই।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

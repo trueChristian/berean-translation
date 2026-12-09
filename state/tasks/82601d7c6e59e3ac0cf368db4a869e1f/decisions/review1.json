@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, author biography",
+      "severity": "minor",
+      "source_quote": "“The family of eleven attends Shalom Mennonite Fellowship”",
+      "suggested_fix": "“Familjen, som består av elva personer, går i Shalom Mennonite Fellowship”",
+      "translation_quote": "“Familjen, som består av elva personer, tillhör Shalom Mennonite Fellowship”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

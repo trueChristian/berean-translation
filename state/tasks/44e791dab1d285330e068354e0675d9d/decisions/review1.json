@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "“行在光明中”段落，关于演示逐渐遮住孩子眼睛的句子",
+      "severity": "minor",
+      "source_quote": "Soon he will be blind, seeing nothing.",
+      "suggested_fix": "很快，他就会什么也看不见了。",
+      "translation_quote": "很快，孩子就会什么也看不见，变成盲人。"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

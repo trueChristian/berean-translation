@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“Give a testimony”",
+      "suggested_fix": "Ändra till ”Berätta ditt vittnesbörd” för att tydligare återge det kristna vittnesbördet om tron.",
+      "translation_quote": "“Berätta om ditt eget liv”"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Men spend hours seeking after a fish or a deer”",
+      "suggested_fix": "Ändra till exempelvis ”Män tillbringar timmar med att fiska eller jaga hjort”.",
+      "translation_quote": "“Män tillbringar timmar med att jaga fisk eller hjort”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

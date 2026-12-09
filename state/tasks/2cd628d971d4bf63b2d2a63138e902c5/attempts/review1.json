@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पैराग्राफ 4\",\"severity\":\"minor\",\"source_quote\":\"This is why Tertullian could boldly say\",\"suggested_fix\":\"इसी कारण तर्तुलियन साहसपूर्वक कह सके\",\"translation_quote\":\"इसी कारण तertुल्लियन साहसपूर्वक कह सके\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 423,
+    "content_evidence_truncated": false,
+    "content_sha256": "95db600c5807f2fc4dc2ed0b308f69c08ad5436fdeeff5dfc6f242f92e0926bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3449
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

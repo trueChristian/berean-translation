@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, second stanza\",\"severity\":\"minor\",\"source_quote\":\"“To become / Unlost.”\",\"suggested_fix\":\"“Agar ia bisa / Tidak lagi tersesat.”\",\"translation_quote\":\"“Agar ia bisa / Menemukan jalan pulang.”\"},{\"location\":\"Poem, second stanza\",\"severity\":\"minor\",\"source_quote\":\"“I know her because I always watch for her.”\",\"suggested_fix\":\"“Aku mengenalnya karena aku selalu mengamatinya.”\",\"translation_quote\":\"“Aku mengenalnya karena aku selalu mencarinya.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 554,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d59947911a6fde205ca018de261089533b6ab6b14965d0021457be0e6618df5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 843,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2517,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1414,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

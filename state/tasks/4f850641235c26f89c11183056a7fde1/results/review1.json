@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10e308ec-367a-4f06-b653-f353a7003466",
+    "response_id": "chatcmpl-EtEd1zagzYTQiQnE3OD3d5T4LVRoh",
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12361,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11258,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13024
+    }
+  },
+  "received_at": "2026-12-09T18:43:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ৫",
+        "severity": "major",
+        "source_quote": "“The church of the Philippians was his first European church, founded on his second missionary journey.”",
+        "suggested_fix": "“ফিলিপীয়দের মণ্ডলী ছিল তাঁর প্রথম ইউরোপীয় মণ্ডলী, যা তাঁর দ্বিতীয় মিশনারি যাত্রায় প্রতিষ্ঠিত হয়েছিল।”",
+        "translation_quote": "“ফিলিপীয়দের মণ্ডলী ছিল তাঁর প্রথম ইউরোপীয় মণ্ডলী, যা তাঁর দ্বিতীয় মিশরীয় যাত্রায় প্রতিষ্ঠিত হয়েছিল।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third stanza, line 2\",\"severity\":\"major\",\"source_quote\":\"We cannot call it less than godless sin\",\"suggested_fix\":\"ولا يمكننا أن نعدّها أقل من خطيئة آثمة أمام الله\",\"translation_quote\":\"ولا يمكننا أن نعدّها أقل من خطيئة لا تعرف الله\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ba93e59817d91e14be9cf274f11a251e72fe20d7e55da069b0530f2b609e809",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3076
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

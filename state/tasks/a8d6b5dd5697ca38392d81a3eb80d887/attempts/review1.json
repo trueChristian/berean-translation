@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 6, paragraph beginning “Whenever we are in the spirit of prayer”\",\"severity\":\"major\",\"source_quote\":\"Our prayers are only acceptable to God through the merits of Jesus Christ\",\"suggested_fix\":\"ہماری دعائیں صرف یسوع مسیح کے استحقاق کے وسیلے ہی خدا کو قبول ہیں\",\"translation_quote\":\"ہماری دعائیں صرف یسوع مسیح کے فضل و merit کے ذریعے خدا کو قبول ہیں\"},{\"location\":\"Section 6, same paragraph\",\"severity\":\"major\",\"source_quote\":\"when we pray in the name of Christ and plead His merits in the highest manner we can\",\"suggested_fix\":\"جب ہم مسیح کے نام میں دعا کرتے اور جس حد تک ممکن ہو اس کے استحقاق کو پیش کرتے ہیں\",\"translation_quote\":\"جب ہم مسیح کے نام میں دعا کرتے اور جس حد تک ممکن ہو اس کے فضل و merit کی مناجات کرتے ہیں\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1034,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6125c6c8b06817f3608f4cb2e4adf546dd477b3f8edc0329de6e64e92acb9f6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13586
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

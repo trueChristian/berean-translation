@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первое четверостишие, строка 2",
+      "severity": "minor",
+      "source_quote": "To follow His precepts, to heed and obey,",
+      "suggested_fix": "Чтобы следовать Его заповедям, внимать им и повиноваться,",
+      "translation_quote": "Чтобы следовать Его заповедям, внимать Ему и повиноваться,"
+    },
+    {
+      "location": "Третье четверостишие, строка 1",
+      "severity": "minor",
+      "source_quote": "If Christ is my life, I'd be burdened with prayer",
+      "suggested_fix": "Если Христос — моя жизнь, я чувствовал бы бремя молитвы",
+      "translation_quote": "Если Христос — моя жизнь, я с усердием молился бы"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9549f560-82a3-4a3d-9e83-32aa15145e1d",
+    "response_id": "chatcmpl-EtEd3fK9DJyy1YXunlJROw4KgnIXd",
+    "usage": {
+      "completion_tokens": 884,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7803,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6700,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8687
+    }
+  },
+  "received_at": "2026-12-09T18:43:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Εξακολουθούμε να λειτουργούμε»",
+        "severity": "minor",
+        "source_quote": "“exciting blessings”",
+        "suggested_fix": "Αντικαταστήστε το «συναρπασμένες ευλογίες» με «συναρπαστικές ευλογίες».",
+        "translation_quote": "«συναρπασμένες ευλογίες»"
+      },
+      {
+        "location": "HTML, paragraph beginning «Ο νέος ιστότοπος»",
+        "severity": "minor",
+        "source_quote": "“three thousand solid visits per month”",
+        "suggested_fix": "Αντικαταστήστε το «τρεις χιλιάδες ουσιαστικές επισκέψεις» με «τρεις χιλιάδες ποιοτικές επισκέψεις».",
+        "translation_quote": "«τρεις χιλιάδες ουσιαστικές επισκέψεις τον μήνα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang anak laki-laki\",\"severity\":\"major\",\"source_quote\":\"Teach them to be respectful of women and to honor their authority.\",\"suggested_fix\":\"Ajari mereka untuk menghormati perempuan dan menghargai otoritas mereka.\",\"translation_quote\":\"Ajari mereka menghormati perempuan dan menghargai kewenangan mereka.\"},{\"location\":\"Paragraf pembuka\",\"severity\":\"minor\",\"source_quote\":\"the joy of opening my home to the homeless child\",\"suggested_fix\":\"sukacita membuka rumah saya bagi seorang anak yang tidak memiliki rumah\",\"translation_quote\":\"sukacita membuka rumah saya bagi anak tunawisma\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 674,
+    "content_evidence_truncated": false,
+    "content_sha256": "19f7193c0e479c56d0d88e65f0831a6dad201840db3a5ed2af5277afb9355982",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 160,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6241,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5138,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6401
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

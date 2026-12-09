@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Unge menneske», sentence about the next tournament\",\"severity\":\"minor\",\"source_quote\":\"“to throw your offerings at the next tournament”\",\"suggested_fix\":\"«for å slenge bidragene dine inn i den neste turneringen»\",\"translation_quote\":\"«for å slenge tilbudene dine inn i den neste turneringen»\"},{\"location\":\"HTML, paragraph beginning «Del rom med et søsken», sentence beginning «Gjør alt dette»\",\"severity\":\"minor\",\"source_quote\":\"“Tricky Tricki complex.”\",\"suggested_fix\":\"«Tricki-komplekset er innfløkt.»\",\"translation_quote\":\"«Tricki-komplekset er en felle.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 694,
+    "content_evidence_truncated": false,
+    "content_sha256": "15f7e2d7fa4b51b2a0ec6cadff0d245da1e4977345e647d7bceb3ffd0db13195",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4415
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

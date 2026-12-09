@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; opening paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Sharpened Words” is designed to aid you…",
+      "suggested_fix": "Use «Ακονισμένα λόγια για μικρά παιδιά» as the title, and «Τα “Ακονισμένα λόγια” έχουν σχεδιαστεί…» in the paragraph.",
+      "translation_quote": "«Λόγια που ακονίζουν» has been designed…; title: «Λόγια που ακονίζουν για μικρά παιδιά»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

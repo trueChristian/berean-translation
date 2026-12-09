@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Tempted",
+      "suggested_fix": "Искушённый",
+      "translation_quote": "Искушение"
+    },
+    {
+      "location": "poem, stanza 1",
+      "severity": "minor",
+      "source_quote": "As dazzled there I sat.",
+      "suggested_fix": "Пока я сидел там, ослеплённый.",
+      "translation_quote": "Пока я сидел, ослеплённый её сиянием."
+    },
+    {
+      "location": "poem, stanza 2",
+      "severity": "minor",
+      "source_quote": "Grabbed all my passions",
+      "suggested_fix": "Захватила все мои страсти",
+      "translation_quote": "Захватила все мои чувства"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

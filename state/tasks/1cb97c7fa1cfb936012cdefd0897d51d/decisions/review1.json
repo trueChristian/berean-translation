@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, “No one moved for twenty minutes” 단락",
+      "severity": "major",
+      "source_quote": "Mose dismissed the meeting for any who wanted to leave.",
+      "suggested_fix": "모세는 떠나고 싶은 사람은 가도 좋다고 알렸습니다.",
+      "translation_quote": "모세는 떠나고 싶은 사람들은 가도 좋다며 모임을 마쳤습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

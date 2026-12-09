@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Bagian “BAGAIMANA KITA DAPAT DISELAMATKAN?”, kutipan Kisah Para Rasul 16:31",
+      "severity": "major",
+      "source_quote": "“believe on the Lord Jesus Christ, and you will be saved.”",
+      "suggested_fix": "“percayalah kepada Tuhan Yesus Kristus, maka engkau akan diselamatkan.”",
+      "translation_quote": "“percayalah kepada Tuhan Yesus, maka engkau akan diselamatkan.”"
+    },
+    {
+      "location": "Bagian “BAGAIMANA SAYA TAHU BAHWA SAYA SUDAH DISELAMATKAN?”, kutipan Yehezkiel 36",
+      "severity": "major",
+      "source_quote": "“I will take the heart of stone out of your flesh and give you a heart of flesh.”",
+      "suggested_fix": "“Aku akan mengambil hati yang keras dari tubuhmu dan memberikan kepadamu hati yang lembut.”",
+      "translation_quote": "“Aku akan menjauhkan dari tubuhmu hati yang keras dan memberikan kepadamu hati yang taat.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

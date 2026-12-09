@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d285f451-3fad-48bd-9ad3-ddee8d43d060",
+    "response_id": "chatcmpl-EtEd2xZv3IWVBlWH2E0g8GFZh1MNG",
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 765,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7736
+    }
+  },
+  "received_at": "2026-12-09T18:43:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, John 3:6 quotation",
+        "severity": "major",
+        "source_quote": "“That which is born of the flesh is flesh.”",
+        "suggested_fix": "“Wat uit die vlees gebore is, is vlees.”",
+        "translation_quote": "“Wat uit die mens voortkom, is menslik.”"
+      },
+      {
+        "location": "Paragraph 10, Luke 14:26 quotation",
+        "severity": "major",
+        "source_quote": "“If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple.”",
+        "suggested_fix": "“As iemand na My toe kom en nie sy vader en moeder en vrou en kinders en broers en susters, ja, selfs sy eie lewe, haat nie, kan hy nie my dissipel wees nie.”",
+        "translation_quote": "“As iemand na My toe kom, kan hy nie my dissipel wees nie as hy nie afstand doen van sy eie vader en moeder en vrou en kinders en broers en susters, ja, selfs van sy eie lewe nie.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

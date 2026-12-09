@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:42:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"القصيدة، الفقرة الثالثة\",\"severity\":\"minor\",\"source_quote\":\"“Her face washed out, / Pale and pinched”\",\"suggested_fix\":\"استبدل «مصفرًّا ومنقبضًا» بـ«شاحبًا ومنقبضًا»؛ فالأصل يصفها بالشحوب لا بالاصفرار.\",\"translation_quote\":\"«وجهها شاحب باهت، / مصفرًّا ومنقبضًا،»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 470,
+    "content_evidence_truncated": false,
+    "content_sha256": "de7b8f58a1a9c1daf81d358327e4aab3b8bc6df8b5350e6127bb78e18774c6ea",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2545,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1442,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3187
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

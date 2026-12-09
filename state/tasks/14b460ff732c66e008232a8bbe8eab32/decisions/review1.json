@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Стихотворение, строфа «Half shyly the Church approached the World»",
+      "severity": "minor",
+      "source_quote": "“Half shyly the Church approached the World”",
+      "suggested_fix": "«Немного робея, Церковь приблизилась к Миру»",
+      "translation_quote": "«Полустесняясь, Церковь приблизилась к Миру»"
+    },
+    {
+      "location": "Основной текст, абзац о том, что христианин не подражает миру",
+      "severity": "minor",
+      "source_quote": "“We do not follow the world’s sports.”",
+      "suggested_fix": "«Мы не увлекаемся мирским спортом»",
+      "translation_quote": "«Мы не следуем за мирским спортом»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

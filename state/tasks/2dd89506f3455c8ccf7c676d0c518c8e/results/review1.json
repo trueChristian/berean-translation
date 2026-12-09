@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd5d733a-2c0f-42c2-8f65-36aacc0c9b9e",
+    "response_id": "chatcmpl-EtEcz9RtdINpuPMrmSbRehRllGBX3",
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 399,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3605
+    }
+  },
+  "received_at": "2026-12-09T18:42:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ ৩",
+        "severity": "minor",
+        "source_quote": "“When I first considered the size of the volunteer family, I thought we might have about twenty-five workers.”",
+        "suggested_fix": "“স্বেচ্ছাসেবকদের এই দলের আকার প্রথমে বিবেচনা করে ভেবেছিলাম, হয়তো প্রায় পঁচিশজন কর্মী আছেন।”",
+        "translation_quote": "“স্বেচ্ছাসেবকদের পরিবারের আকার প্রথমে বিবেচনা করে ভেবেছিলাম, হয়তো প্রায় পঁচিশজন কর্মী আছেন।”"
+      },
+      {
+        "location": "তৃতীয় ছবির alt text",
+        "severity": "minor",
+        "source_quote": "“Charity Christian Missions globe logo”",
+        "suggested_fix": "“‘দ্য ওয়ার্ল্ড ইজ ওয়েটিং’ কথাসহ চ্যারিটি ক্রিশ্চিয়ান মিশনসের গ্লোব লোগো।”",
+        "translation_quote": "“‘দ্য ওয়ার্ল্ড ইজ ওয়েটিং’ কথাসহ চ্যারিটি ক্রিশ্চিয়ান মিশনসের পৃথিবীর মানচিত্রের লোগো।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

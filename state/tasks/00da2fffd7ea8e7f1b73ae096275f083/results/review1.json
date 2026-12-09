@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "527e8b35-f241-4ee4-9a54-018b16945f12",
+    "response_id": "chatcmpl-EtEcyaYc5i8HCI9tZdbpSQJnSkTIQ",
+    "usage": {
+      "completion_tokens": 901,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6642,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5539,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7543
+    }
+  },
+  "received_at": "2026-12-09T18:42:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Love your children”",
+        "severity": "major",
+        "source_quote": "“a teacher of future ministers, homemakers, and parents”",
+        "suggested_fix": "“ভবিষ্যৎ ধর্মীয় পরিচারক, গৃহিণী এবং মা-বাবাদের শিক্ষক”",
+        "translation_quote": "“ভবিষ্যৎ পরিচারক, গৃহকর্ত্রী এবং ... মা-বাবাদের শিক্ষক”"
+      },
+      {
+        "location": "Paragraph beginning “And do you know what?”",
+        "severity": "minor",
+        "source_quote": "“mature sisters in the faith”",
+        "suggested_fix": "“বিশ্বাসে পরিপক্ব বোনদের”",
+        "translation_quote": "“বিশ্বাসে পরিণত বয়সী বোনদের”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

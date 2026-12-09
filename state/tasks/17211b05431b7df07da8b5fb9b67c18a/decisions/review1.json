@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Answer to “Would you make us all into Methodists?”",
+      "severity": "major",
+      "source_quote": "“used to have power with God in prayer”",
+      "suggested_fix": "Remplacer « avaient le pouvoir de prier auprès de Dieu » par « avaient de l’efficacité auprès de Dieu dans la prière » pour rendre l’idée d’une prière puissante et efficace.",
+      "translation_quote": "« avaient le pouvoir de prier auprès de Dieu »"
+    },
+    {
+      "location": "Remarks (by Finney), final paragraph",
+      "severity": "minor",
+      "source_quote": "“They are so stumbled by old professors that many of them do more hurt than good.”",
+      "suggested_fix": "Remplacer « Les anciens croyants les font tant trébucher » par « Les chrétiens de longue date les font tant trébucher » afin de rendre le sens de « old professors ».",
+      "translation_quote": "« Les anciens croyants les font tant trébucher »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

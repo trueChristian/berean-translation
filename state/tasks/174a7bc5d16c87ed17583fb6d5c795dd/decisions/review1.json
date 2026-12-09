@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“we were sensing the need for a real breaking among us.”",
+      "suggested_fix": "“kjente vi behovet for en virkelig sønderknuselse blant oss.”",
+      "translation_quote": "“kjente vi behovet for at noe virkelig skulle bryte løs blant oss.”"
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "“The youth began responding on Monday night.”",
+      "suggested_fix": "“Ungdommene begynte å gi respons mandag kveld.”",
+      "translation_quote": "“Ungdommene begynte å svare mandag kveld.”"
+    },
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "“Souls who needed to be saved began to break under the convicting power of the assembly.”",
+      "suggested_fix": "“Mennesker som trengte å bli frelst, begynte å bli sønderknust under forsamlingens overbevisende kraft.”",
+      "translation_quote": "“Sjeler som trengte å bli frelst, begynte å bryte sammen under forsamlingens overbevisende kraft.”"
+    },
+    {
+      "location": "HTML, opening Scripture quotation",
+      "severity": "minor",
+      "source_quote": "“Sanctify ye a fast”",
+      "suggested_fix": "“Lys ut en faste”",
+      "translation_quote": "“Hold en faste”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

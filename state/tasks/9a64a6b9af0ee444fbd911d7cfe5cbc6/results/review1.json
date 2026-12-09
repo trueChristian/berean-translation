@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "19913425-0772-4331-9ba9-19c95de5152c",
+    "response_id": "chatcmpl-EtEddTpP3Y9k4yyeIDV78kyXlPxMH",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7062
+    }
+  },
+  "received_at": "2026-12-09T18:43:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “The last thing I want to share with you”",
+        "severity": "major",
+        "source_quote": "Learn to be “instant in season and out of season,” praying and singing and teaching as you go through the days.",
+        "suggested_fix": "Lär er att vara ”beredda i tid och otid”, be, sjung och undervisa medan ni går igenom dagarna.",
+        "translation_quote": "Lär er att vara ”ihärdiga i tid och otid”, be, sjung och undervisa medan ni går igenom dagarna."
+      },
+      {
+        "location": "Article, paragraph beginning “Love your children”",
+        "severity": "minor",
+        "source_quote": "Notice them when they talk to you.",
+        "suggested_fix": "Lägg märke till dem när de talar med dig.",
+        "translation_quote": "Se dem när de talar med dig."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

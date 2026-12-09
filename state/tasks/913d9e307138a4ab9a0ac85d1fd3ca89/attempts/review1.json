@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under «والأهم من ذلك كله ...»\",\"severity\":\"major\",\"source_quote\":\"Learn to be “instant in season and out of season,” praying and singing and teaching as you go through the days.\",\"suggested_fix\":\"تعلّمن أن تكنّ مستعدات في الوقت المناسب وغير المناسب، تصلّين وتنشدن وتعلّمن فيما تمضين أيامكن.\",\"translation_quote\":\"تعلمن أن تكنّ «مواظبات في أوان وغير أوان»، تصلين وتنشدن وتعلمن فيما تمضين أيامكن.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 651,
+    "content_evidence_truncated": false,
+    "content_sha256": "75b8bbc8d2a1157207db8e05334f8ca2ad4bb6390b77fce5ace9f5a84397a45a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 601,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6891
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

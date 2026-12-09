@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Kuna maneno mengine…”; quoted phrase and following sentence\",\"severity\":\"major\",\"source_quote\":\"“They may, without the word, be won.” Your husband can be won without the word.\",\"suggested_fix\":\"Replace both instances of “kuongozwa” with wording that conveys being won over, such as “waweze kuvutwa pasipo neno” and “Mume wako anaweza kuvutwa pasipo neno.”\",\"translation_quote\":\"“waweze kuongozwa pasipo neno.” Mume wako anaweza kuongozwa pasipo neno.\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 578,
+    "content_evidence_truncated": false,
+    "content_sha256": "9178d3a0786816c37dc1dcfa2a7e7baa9ec476db6c62f38c61b79e08372f7f45",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7043,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5940,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7836
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

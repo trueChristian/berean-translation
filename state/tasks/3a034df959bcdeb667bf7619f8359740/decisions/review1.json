@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "“Just what is the basis upon which you and/or your congregation form a fellowship, a brotherhood of believers?”",
+      "suggested_fix": "„Worauf gründet sich die Gemeinschaft, die du und/oder deine Gemeinde bildet – eure Bruderschaft von Gläubigen?“",
+      "translation_quote": "„Worauf gründet sich deine Gemeinde – oder worauf gründen sich du und deine Gemeinde – wenn ihr eine Gemeinschaft, eine Bruderschaft von Gläubigen bildet?“"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“(As in American revivalism.)”",
+      "suggested_fix": "„(Wie in der amerikanischen Erweckungsbewegung.)“",
+      "translation_quote": "„(Wie im amerikanischen Erweckungsglauben.)“"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "“The foundation of your fellowship is ...”",
+      "suggested_fix": "„Die Grundlage deiner Gemeinschaft ist …“",
+      "translation_quote": "„Die Grundlage eurer Gemeinschaft ist …“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:43:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph under “HOE KUNNEN WE GERED WORDEN?”, Acts 16:31 quotation\",\"severity\":\"minor\",\"source_quote\":\"“believe on the Lord Jesus Christ, and you will be saved.”\",\"suggested_fix\":\"‘Geloof in de Heer Jezus Christus, en u zult gered worden.’\",\"translation_quote\":\"‘Geloof in de Heer Jezus, en u zult gered worden.’\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "8cbcaaad7868cdd7c3ef164a4a0d4e9910aabf37197930fe7f7e309d0cda2afa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7186
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
