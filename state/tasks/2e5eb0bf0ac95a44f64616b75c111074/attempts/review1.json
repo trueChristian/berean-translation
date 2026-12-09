@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:35:47+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"html, párrafo que comienza «Tito nos da» y cita de Tito 2:4 en el párrafo sobre el amor\",\n      \"severity\": \"major\",\n      \"source_quote\": \"The aged women likewise, that they be … teachers of good things; That they may teach the young women to be sober, <strong>to love their husbands,</strong> ... / That they may teach the young women to be sober, to love their husbands, to love their children\",\n      \"suggested_fix\": \"En Tito 2:3-5, sustituir el comienzo de la cita por «Asimismo las ancianas sean … maestras del bien; que enseñen a las jóvenes a ser sensatas, <strong>a amar a sus maridos,</strong>» y conservar el resto. En Tito 2:4, usar «Que enseñen a las jóvenes a ser sensatas, a amar a sus maridos, a amar a sus hijos».\",\n      \"translation_quote\": \"Asimismo las ancianas sean reverentes en su porte; no calumniadoras, no dadas a mucho vino, maestras del bien; que enseñen a las jóvenes a amar a sus maridos ... / Que enseñen a las jóvenes a amar a sus maridos, a amar a sus hijos\"\n    },\n    {\n      \"location\": \"html, cita de Génesis 2:18\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I will make him an help [helper, aid, supporter] meet [suitable, appropriate, complementary] for him\",\n      \"suggested_fix\": \"Restituir las explicaciones: «le haré una ayuda [ayudante, auxilio, apoyo] idónea [adecuada, apropiada, complementaria] para él».\",\n      \"translation_quote\": \"le haré ayuda idónea para él\"\n    },\n    {\n      \"location\": \"html, párrafo que comienza «Cuando somos tentadas»\",\n      \"severity\": \"major\",\n      \"source_quote\": \"Let us not rail on or nag our husbands when difficulties arise.\",\n      \"suggested_fix\": \"Sustituir esa oración por «No insultemos ni atosiguemos a nuestros maridos cuando surjan dificultades».\",\n      \"translation_quote\": \"No embravedezcamos ni molestemos a nuestros maridos cuando surjan dificultades.\"\n    },\n    {\n      \"location\": \"html, cita extensa de 1 Pedro 3:1-2 y 3:6-7\",\n      \"severity\": \"major\",\n      \"source_quote\": \"if any obey not the word ... conversation [conduct] ... chaste [modest, innocent, perfect, pure] conversation ... are not afraid with any amazement [terror]\",\n      \"suggested_fix\": \"Cambiar «los que no creen a la palabra» por «los que no obedecen la palabra». Restituir las glosas mediante «por la conducta [comportamiento] de las mujeres», «vuestra conducta casta [modesta, inocente, perfecta, pura]» y «sin dejaros dominar por ningún espanto [terror]».\",\n      \"translation_quote\": \"los que no creen a la palabra ... por la conducta de las mujeres ... vuestra conducta casta ... no teméis ninguna amenaza\"\n    },\n    {\n      \"location\": \"html, aside, cita de Romanos 5:12-14\",\n      \"severity\": \"major\",\n      \"source_quote\": \"even over them [Adam’s descendants—all of the human race] that had not sinned\",\n      \"suggested_fix\": \"Restituir la explicación: «aun sobre aquellos [los descendientes de Adán: toda la humanidad] que no habían pecado».\",\n      \"translation_quote\": \"aun sobre los que no pecaron\"\n    },\n    {\n      \"location\": \"html, párrafo del viaje con el hijo enfermo\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"I know not every situation turns out like this one did\",\n      \"suggested_fix\": \"Usar «Sé que no todas las situaciones terminan como esta».\",\n      \"translation_quote\": \"No sé que todas las situaciones terminen así\"\n    },\n    {\n      \"location\": \"html, párrafo que comienza «Cuando pensamos en la sumisión»\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"Do we think that if we submit, we will be taken advantage of?\",\n      \"suggested_fix\": \"Usar «¿Pensamos que si nos sometemos se aprovecharán de nosotras?».\",\n      \"translation_quote\": \"¿Pensamos que si nos sometemos seremos aprovechadas?\"\n    },\n    {\n      \"location\": \"html, primera lista, citas de 1 Pedro 3:1 y Efesios 5:22; cita extensa de 1 Pedro\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"ye wives / Wives, submit yourselves / Likewise, ye wives\",\n      \"suggested_fix\": \"Sustituir «maridas» por «esposas» en las tres citas, conservando las etiquetas existentes.\",\n      \"translation_quote\": \"vosotras, maridas / Maridas, estad sujetas / vosotras, maridas\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 88\n}",
+    "content_bytes": 4354,
+    "content_evidence_truncated": false,
+    "content_sha256": "d384a200b70f1cc87f7951a529d1106b5ee1fdd06c775acad3462a4ab7ff4ac9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1233,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 83,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9940,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8837,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11173
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}
