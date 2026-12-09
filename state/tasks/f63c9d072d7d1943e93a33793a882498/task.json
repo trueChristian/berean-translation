@@ -1,0 +1,184 @@
+{
+  "article_id": "e96c680d-c989-469f-abfb-0adc9d2c38e9",
+  "automatic_previous_task": "5a7c329445ea6834f6d007d938cc672b",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:24+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "ابتدائی منظر، ایڈنا کے کام کی تفصیل",
+      "severity": "major",
+      "source_quote": "“Washing and cooking for a dozen relief workers was strenuous work for Edna.”",
+      "suggested_fix": "»ایک درجن امدادی کارکنوں کے لیے کپڑے دھونا اور کھانا پکانا ایڈنا کے لیے مشقت طلب کام تھا۔«",
+      "translation_quote": "ایک درجن امدادی کارکنوں کے لیے کھانا پکانا اور کپڑے دھونا ایڈنا کے لیے مشقت طلب کام تھا۔"
+    },
+    {
+      "location": "پہلا صحیفہ حوالہ، یعقوب 5:16a",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another”",
+      "suggested_fix": "»ایک دوسرے کے سامنے اپنی خطاؤں کا اقرار کرو«",
+      "translation_quote": "آپس میں اپنے گناہوں کا اقرار کرو"
+    },
+    {
+      "location": "دشمن کی ڈھالوں والا پیراگراف",
+      "severity": "major",
+      "source_quote": "“He provides a faultless, impenetrable helmet”",
+      "suggested_fix": "»وہ ایک بے عیب، ناقابلِ نفوذ خود فراہم کرتا ہے۔«",
+      "translation_quote": "وہ ہمیں ایک بے عیب، ناقابلِ نفوذ خود فراہم کرتا ہے۔"
+    },
+    {
+      "location": "دوسرا صحیفہ حوالہ، 1 پطرس 3:8",
+      "severity": "major",
+      "source_quote": "“be pitiful, be courteous”",
+      "suggested_fix": "»رحم دل اور مہذب بنو«",
+      "translation_quote": "نرم دل اور فروتن بنو"
+    },
+    {
+      "location": "’’Be pitiful‘‘ کی وضاحت",
+      "severity": "major",
+      "source_quote": "“‘Be pitiful.’ My Spanish Bible says merciful.”",
+      "suggested_fix": "»’رحم دل بنو۔‘ میری ہسپانوی بائبل میں اس کا مطلب رحم دل ہونا ہے۔«",
+      "translation_quote": "’’نرم دل بنو۔‘‘ میری ہسپانوی بائبل میں اس کا مطلب رحم دل ہونا ہے۔"
+    },
+    {
+      "location": "’’Be courteous‘‘ کی وضاحت",
+      "severity": "major",
+      "source_quote": "“‘Be courteous.’ One definition of courteous is ‘marked by respect for, and consideration of, others.’”",
+      "suggested_fix": "»’مہذب بنو۔‘ مہذب ہونے کی ایک تعریف ہے: ’دوسروں کے لیے احترام اور لحاظ سے نمایاں ہونا۔‘«",
+      "translation_quote": "’’خوش اخلاق بنو۔‘‘ خوش اخلاقی کی ایک تعریف ہے: ’’دوسروں کے لیے احترام اور لحاظ سے نمایاں ہونا۔‘‘"
+    },
+    {
+      "location": "پڑوسن سو کے بارے میں پیراگراف",
+      "severity": "major",
+      "source_quote": "“The carnal response is to go by feelings”",
+      "suggested_fix": "»جسمانی/نفسانی ردِعمل یہ ہے کہ ہم اپنے احساسات کے مطابق چلیں اور خود سے وعدہ کریں…«",
+      "translation_quote": "جسمانی ردِعمل یہ ہے کہ ہم احساسات کے بہاؤ میں بہہ کر خود سے وعدہ کریں…"
+    },
+    {
+      "location": "ایلس کے بارے میں پیراگراف",
+      "severity": "major",
+      "source_quote": "“Alice does not know my besetting sins”",
+      "suggested_fix": "»ایلس میری بار بار غالب آنے والی گناہ آلود کمزوریوں کو نہیں جانتی…«",
+      "translation_quote": "ایلس میری اُن عادتوں کو نہیں جانتی جن پر میں قابو نہیں پا سکتی…"
+    },
+    {
+      "location": "شفافیت اور دانش مندی والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "“God’s Spirit can help us discern when keeping our mouth shut is prudence”",
+      "suggested_fix": "»خدا کا روح ہمیں سمجھنے میں مدد دے سکتا ہے کہ کب خاموش رہنا دانش مندی ہے…«",
+      "translation_quote": "خدا کا روح ہمیں سمجھا سکتا ہے کہ کب خاموش رہنا دانش مندی ہے…"
+    }
+  ],
+  "id": "f63c9d072d7d1943e93a33793a882498",
+  "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+  "language": "urd",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/24fea669c240870b395508111b6b7a79ad640c4de8578df09ef215b77d5b4679.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.221493,
+      "review2": 0.368665
+    },
+    "total_reserved_usd": 0.590158,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
+  "translation_model_actual": "gpt-6-luna"
+}

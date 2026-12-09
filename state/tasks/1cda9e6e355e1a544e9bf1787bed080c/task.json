@@ -1,0 +1,142 @@
+{
+  "article_id": "ccbccd6f-c51e-4e7e-a758-a9237aa8cc63",
+  "automatic_previous_task": "1f61443921eafcf75571128b0c22f37e",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:25+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Quoted letter, first paragraph",
+      "severity": "major",
+      "source_quote": "“Tonight my books and students’ report cards must wait, for I am going to have a good talk with you.”",
+      "suggested_fix": "Vanaand sal my boeke en my studente se rapportkaarte moet wag, want ek gaan ’n goeie gesprek met jou hê.",
+      "translation_quote": "“Vanaand sal my boeke en studente se rapportkaarte moet wag, want ek gaan ’n goeie gesprek met jou hê.”"
+    },
+    {
+      "location": "Quoted letter, paragraph beginning “I think you would consider me...”",
+      "severity": "major",
+      "source_quote": "“...if I thought the peas would pick themselves...”",
+      "suggested_fix": "...as ek gedink het die ertjies sou hulself pluk...",
+      "translation_quote": "...as ek gedink het die ertjies sou hulself pluk..."
+    },
+    {
+      "location": "Quoted letter, paragraph beginning “I would be deluded...”",
+      "severity": "major",
+      "source_quote": "“I would be deluded to think that fruits of love would hop into my lap without any effort, or to think that there will likely not be any fruit of love.”",
+      "suggested_fix": "Ek sou myself mislei as ek dink die vrugte van liefde sal sonder enige moeite in my skoot spring, of as ek dink dat daar waarskynlik geen vrugte van liefde sal wees nie.",
+      "translation_quote": "Ek sou myself mislei as ek dink die vrugte van liefde sal sonder enige moeite in my skoot spring, of as ek dink dat daar waarskynlik geen vrugte van liefde sal wees nie."
+    }
+  ],
+  "id": "1cda9e6e355e1a544e9bf1787bed080c",
+  "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
+  "language": "afr",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/5ef6081713f320dc80df2eda5a6f1e494592550ce3f767b01fbcb84c91958643.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.205543,
+      "review2": 0.367325
+    },
+    "total_reserved_usd": 0.572868,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "c29157c229fdb98afd005f62de9d6bbf85f6497471b7bd7e0104adda7f0174a3",
+  "translation_model_actual": "gpt-6-luna"
+}

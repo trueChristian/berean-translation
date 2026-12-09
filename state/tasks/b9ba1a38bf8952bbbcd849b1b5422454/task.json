@@ -1,0 +1,149 @@
+{
+  "article_id": "e9f9fe03-b21a-4ea2-b9a1-cad142d5d747",
+  "automatic_previous_task": "7cd19e2b2620deea573885d01993a0d4",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:23+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “The Apostle Paul bore…”",
+      "severity": "major",
+      "source_quote": "“in weariness …in watchings often”",
+      "suggested_fix": "Tafsiri maneno haya kama “katika kuchoka …katika kukesha mara nyingi” ili kuhifadhi tofauti kati ya uchovu na kukesha.",
+      "translation_quote": "“katika taabu na masumbufu …katika kukesha mara nyingi”"
+    },
+    {
+      "location": "Paragraph beginning “Though he were a Son…”",
+      "severity": "major",
+      "source_quote": "“Earth was not a punishment for His inadequate obedience”",
+      "suggested_fix": "Badili “kutotii kwake vya kutosha” kuwa “utii wake usiotosha” ili kuhifadhi maana ya kwamba hakupata adhabu kwa sababu utii wake haukutosha.",
+      "translation_quote": "“Dunia haikuwa adhabu kwa sababu ya kutotii kwake vya kutosha”"
+    },
+    {
+      "location": "Paragraph beginning “There is no doubt, stress steals our rest.”",
+      "severity": "major",
+      "source_quote": "“Christ never affords us a problem that we cannot handle.”",
+      "suggested_fix": "Tafsiri kama “Kristo hatupi kamwe tatizo ambalo hatuwezi kulikabili” badala ya kuashiria kuwa tatizo lenyewe halina uwezo wa kutushughulikia.",
+      "translation_quote": "“Kristo hatupi kamwe tatizo tusiloweza kukabiliana nalo.”"
+    },
+    {
+      "location": "Paragraph beginning “Though he were a Son…”",
+      "severity": "minor",
+      "source_quote": "“learned he obedience by the things which he suffered”",
+      "suggested_fix": "Fikiria “alijifunza kutii kwa mambo aliyoteseka” ili kuepuka kueleweka kana kwamba mateso yenyewe yalimpata kama jambo tofauti na aliyojifunza kupitia hayo.",
+      "translation_quote": "“alijifunza kutii kwa mateso hayo yaliyompata”"
+    }
+  ],
+  "id": "b9ba1a38bf8952bbbcd849b1b5422454",
+  "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+  "language": "swa",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/1f18496bc6a1d9ae8fd7509c2e30952e8dd2868601b3b12c9a3995bbf5e34fd7.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.218525,
+      "review2": 0.373739
+    },
+    "total_reserved_usd": 0.592264,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "d85ea06137c4a4881e4b6b0d0a29e73a663ab6747963be86b3bc092fc7912c2c",
+  "translation_model_actual": "gpt-6-luna"
+}

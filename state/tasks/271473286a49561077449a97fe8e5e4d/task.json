@@ -1,0 +1,177 @@
+{
+  "article_id": "94b26a7a-763b-4554-a25c-70739be3b84f",
+  "automatic_previous_task": "da17d5cb9b5cdc5672a76a4b93e83e91",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:27+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Innledende sitat, Ordspråkene 29:18",
+      "severity": "major",
+      "source_quote": "Where there is no vision, the people perish, but he that keepeth the Law, happy is he.",
+      "suggested_fix": "«Uten åpenbaring går folket til grunne, men lykkelig er den som holder Loven.»",
+      "translation_quote": "Uten åpenbaring går folket til grunne, men lykkelig er den som holder Loven."
+    },
+    {
+      "location": "Avsnitt 2",
+      "severity": "major",
+      "source_quote": "When I us the word vision, I am referring to a vision that is a mental image imprinted upon the heart by the Spirit of God.",
+      "suggested_fix": "«Når jeg bruker ordet visjon, sikter jeg til et mentalt bilde som Guds Ånd har preget inn i hjertet.»",
+      "translation_quote": "Når jeg bruker ordet åpenbaring, mener jeg et mentalt bilde som Guds Ånd har preget inn i hjertet."
+    },
+    {
+      "location": "Avsnitt 2",
+      "severity": "major",
+      "source_quote": "A vision is a spiritual revelation of the mind and will of God.",
+      "suggested_fix": "«En visjon er en åndelig åpenbaring av Guds sinn og vilje.»",
+      "translation_quote": "En åpenbaring er en åndelig innsikt i Guds sinn og vilje."
+    },
+    {
+      "location": "Avsnitt 3",
+      "severity": "major",
+      "source_quote": "This is what I mean, when I use the word vision.",
+      "suggested_fix": "«Det er dette jeg mener når jeg bruker ordet visjon.»",
+      "translation_quote": "Det er dette jeg mener når jeg bruker ordet åpenbaring."
+    },
+    {
+      "location": "Avsnitt 4–5 og videre i artikkelen",
+      "severity": "major",
+      "source_quote": "Where there is no vision, the people perish. The word “perish” ... means, “To cast off restraint.”",
+      "suggested_fix": "Bruk «visjon» konsekvent der kilden sier «vision», og behold «åpenbaring» der kilden sier «revelation»; for eksempel: «Uten visjon går folket til grunne.»",
+      "translation_quote": "«Uten åpenbaring går folket til grunne.» / «Ordet «går til grunne» er enda mer beskrivende.»"
+    },
+    {
+      "location": "Avsnitt 6",
+      "severity": "major",
+      "source_quote": "All these thoughts preface my burden for our homes.",
+      "suggested_fix": "«Alle disse tankene danner innledningen til det som ligger meg på hjertet når det gjelder hjemmene våre.»",
+      "translation_quote": "Alle disse tankene danner bakteppet for min omsorg for hjemmene våre."
+    },
+    {
+      "location": "Avsnitt 9",
+      "severity": "major",
+      "source_quote": "On that day, 3,120 people were filled with the promise of the Father.",
+      "suggested_fix": "«Den dagen ble 3 120 mennesker fylt av Faderens løfte.»",
+      "translation_quote": "Den dagen ble 3 120 mennesker fylt med Faderens løfte."
+    },
+    {
+      "location": "Avsnitt 12",
+      "severity": "major",
+      "source_quote": "He finished by pleading with them, speaking words of true reality.",
+      "suggested_fix": "«Han avsluttet med å bønnfalle dem, med ord som uttrykte den sanne virkeligheten.»",
+      "translation_quote": "Han avsluttet med å inntrengende be dem, med ord som uttrykker den virkelige virkeligheten."
+    }
+  ],
+  "id": "271473286a49561077449a97fe8e5e4d",
+  "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
+  "language": "nob",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/3f90709838ea0be7d8cbff20d7d5ba7d1ee0b6326466906107bf1e8ce9771366.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.211209,
+      "review2": 0.369818
+    },
+    "total_reserved_usd": 0.581027,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "246db57e67a22138b5773ddc91f9de249db6a2b4ea9d95f18340aaedd0092ed1",
+  "translation_model_actual": "gpt-6-luna"
+}

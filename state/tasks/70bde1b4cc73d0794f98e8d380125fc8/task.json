@@ -1,0 +1,135 @@
+{
+  "article_id": "2f9aa011-78bf-4423-9e05-2f629f9d5343",
+  "automatic_previous_task": "7d6453bc8af2e6b91d198b21d1bc8c7a",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:24+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "본문 7문단",
+      "severity": "major",
+      "source_quote": "First of all, it was old and, although we had taken good care of it, its brakes did not work as well as they should have, and they slipped easily.",
+      "suggested_fix": "우선, 트랙터는 오래되었고 우리가 잘 관리해 왔지만 브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다.",
+      "translation_quote": "우선, 트랙터는 오래되었고 우리가 잘 관리해 왔지만 브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다."
+    },
+    {
+      "location": "본문 11문단",
+      "severity": "major",
+      "source_quote": "If I didn’t do something quickly, the brakes wouldn’t hold, and the tractor would start rolling back down the hill.",
+      "suggested_fix": "제가 얼른 무언가를 하지 않으면 브레이크가 버티지 못해 트랙터가 언덕 아래로 굴러 내려가기 시작할 것이었습니다.",
+      "translation_quote": "제가 얼른 무언가를 하지 않으면 브레이크가 버티지 못해 트랙터가 언덕 아래로 굴러 내려가기 시작할 것이었습니다."
+    }
+  ],
+  "id": "70bde1b4cc73d0794f98e8d380125fc8",
+  "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+  "language": "kor",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/29855494e30f3d4ab4c2623be063eaaa99cdbcd6309d93e1c42b279603ef7a3f.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.190838,
+      "review2": 0.359954
+    },
+    "total_reserved_usd": 0.550792,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "2dda723cad38af75107d3d5ffda6914e22c4f87b6512c254b9dad3b4c9bd49a8",
+  "translation_model_actual": "gpt-6-luna"
+}

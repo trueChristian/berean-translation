@@ -1,0 +1,135 @@
+{
+  "article_id": "b563e897-4a90-4a37-a974-ec2967207a48",
+  "automatic_previous_task": "06b9ba0b62705880c5a312bb1d6950c9",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:30+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «يخفق قلبي بشدة»",
+      "severity": "major",
+      "source_quote": "“ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective ‘church programs’”",
+      "suggested_fix": "أعد صياغة هذا المقطع بحيث تكون المبادرات التبشيرية الحسنة النية التي ضلّت الطريق هي التي تُستوعَب في جماهير «برامج الكنيسة» التي لم تعد فعّالة؛ مثلاً: «الخدمات المادية، والكبيرة إلى حد لا تبقى معه نقية، التي تستوعب يوماً بعد يوم مبادراتٍ تبشيرية كثيرة حسنة النية لكنها ضلّت الطريق، فتندمج في جماهير «برامج الكنيسة» التي لم تعد فعّالة...»",
+      "translation_quote": "«الخدمات المادية، الكبيرة إلى حد لا تبقى معه نقية، تلك الخدمات التي تستوعبها يوماً بعد يوم حشود من المبادرات الحسنة النية، لكنها ضلّت الطريق، فتندمج في جماهير «برامج الكنيسة» التي لم تعد فعّالة»"
+    },
+    {
+      "location": "الفقرة التي تبدأ «تحية بالاسم العذب ليسوع»",
+      "severity": "minor",
+      "source_quote": "“I have been edified greatly by the messages.”",
+      "suggested_fix": "استبدل «لقد بنيتني الرسائل كثيراً» بـ«لقد انتفعت روحياً كثيراً من الرسائل» أو «لقد كانت الرسائل سبباً في بنياني الروحي كثيراً».",
+      "translation_quote": "«لقد بنيتني الرسائل كثيراً»"
+    }
+  ],
+  "id": "827b74c0f2a927fc42ec3839819e823c",
+  "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
+  "language": "ara",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/88d1513992952fbec0016597a26f2a093397b076848bcfd41b946eef898a7b2a.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.193047,
+      "review2": 0.36005
+    },
+    "total_reserved_usd": 0.553097,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "1d4247c27365d9188e4e9ef69a69db78677179ff6482597cb4cad18b4ca6a875",
+  "translation_model_actual": "gpt-6-luna"
+}

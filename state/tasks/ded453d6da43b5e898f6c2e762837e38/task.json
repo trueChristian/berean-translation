@@ -1,0 +1,163 @@
+{
+  "article_id": "0f79c28e-18c8-43ec-9116-a1aa95619354",
+  "automatic_previous_task": "38bd302a4674162d752c123b52a67a91",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:29+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Paragraf 3",
+      "severity": "major",
+      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
+      "suggested_fix": "“Didiklah anakmu (anak perempuanmu) selama masih ada harapan, dan jangan menginginkan kematiannya karena tangisnya.”",
+      "translation_quote": "“Hajarlah anakmu (anak perempuanmu) selama masih ada harapan, dan janganlah engkau menginginkan kematiannya karena tangisnya.”"
+    },
+    {
+      "location": "Paragraf tentang kesombongan dan Amsal 22:15",
+      "severity": "major",
+      "source_quote": "“Foolishness is bound in the heart of (Amanda) a child; but the rod of correction shall drive it far from him (her).”",
+      "suggested_fix": "“Kebodohan melekat pada hati (Amanda) seorang anak, tetapi tongkat didikan akan mengusirnya jauh dari dirinya.”",
+      "translation_quote": "“Kebodohan melekat pada hati (Amanda) orang muda, tetapi tongkat didikan akan mengusir itu daripadanya.”"
+    },
+    {
+      "location": "Paragraf tentang hari-hari, minggu-minggu, dan bulan-bulan yang menyedihkan",
+      "severity": "major",
+      "source_quote": "“In Feb. 2004, my Dad, Mom, Daniel, Joshua, & I went to the Men’s Seminar in PA.”",
+      "suggested_fix": "“Pada Februari 2004, Ayah, Ibu, Daniel, Joshua, dan aku pergi ke Seminar Pria di Pennsylvania.”",
+      "translation_quote": "“Pada Februari 2004, Ayah, Ibu, Daniel, Joshua, dan aku pergi ke Seminar Pria di PA.”"
+    },
+    {
+      "location": "Paragraf lagu yang diajarkan kepada anak-anak",
+      "severity": "major",
+      "source_quote": "“Without the way there is no going; Without the Truth there is no knowing; Without the Life there is no living”",
+      "suggested_fix": "“Tanpa jalan, tak ada perjalanan; tanpa Kebenaran, tak ada pengenalan; tanpa Hidup, tak ada kehidupan.”",
+      "translation_quote": "“Tanpa jalan, tak ada tujuan; tanpa Kebenaran, tak ada pengetahuan; tanpa Hidup, tak ada kehidupan.”"
+    },
+    {
+      "location": "Paragraf doa di ruang bawah tanah",
+      "severity": "major",
+      "source_quote": "“God took the key to the locks on my heart & gently, but slowly, unlatched the chains.”",
+      "suggested_fix": "“Tuhan mengambil kunci gembok-gembok di hatiku dan dengan lembut, tetapi perlahan-lahan, membuka kuncinya.”",
+      "translation_quote": "“Tuhan mengambil kunci untuk gembok-gembok di hatiku dan dengan lembut, tetapi perlahan-lahan, membuka rantai-rantainya.”"
+    },
+    {
+      "location": "Paragraf tentang Ephrata dan kata SEMINAR",
+      "severity": "major",
+      "source_quote": "“Here is something I wrote while in Ephrata. It applied a bit to me and to what I heard when my dad was there. It is the word SEMINAR.”",
+      "suggested_fix": "Pertahankan bentuk akrostik SEMINAR, tetapi terjemahkan setiap kata sehingga huruf awalnya tetap membentuk SEMINAR dan maknanya sesuai dengan kata-kata sumber: Singing, Encouraging, Memories, Inspiration, New Zeal, Arrangements, Resting.",
+      "translation_quote": "“Kata itu adalah SEMINAR.” Diikuti akrostik: “Bernyanyi / Menyemangati / Kenangan / Inspirasi / Semangat baru / Pengaturan / Beristirahat”"
+    }
+  ],
+  "id": "ded453d6da43b5e898f6c2e762837e38",
+  "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
+  "language": "ind",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/3d10522ca5f309ae55b4ed41382c040862f195dabf6018e25676a75316eaaba4.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.22031,
+      "review2": 0.372597
+    },
+    "total_reserved_usd": 0.592907,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "d895a2c641b0de32b34f7fd41b4ebbf94fdc0f49862561b1daf9ded78bfb9478",
+  "translation_model_actual": "gpt-6-luna"
+}

@@ -1,0 +1,142 @@
+{
+  "article_id": "e96c680d-c989-469f-abfb-0adc9d2c38e9",
+  "automatic_previous_task": "d6bfc7e198871f9926d0968d110a7a43",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-c03e2d5bc65f1ae1976a2e95286417bd4dd6d84c943b6198d823557186141dc5",
+  "created_at": "2026-12-09T19:56:24+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "正文，雅各书 5:16 经文标题及紧接段落",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another, and pray one for another, that ye may be healed.” / “Confess... Your... Faults...”",
+      "suggested_fix": "将引文及后文对应的“faults”译为“过犯”或“罪过”，例如：“所以你们要彼此认过犯，互相代求，使你们可以得医治。”后文改为“要认……你们的……过犯……”。",
+      "translation_quote": "“所以你们要彼此认罪，互相代求，使你们可以得医治。” / “要认……你们的……罪……”"
+    },
+    {
+      "location": "正文，“Be pitiful”段落",
+      "severity": "major",
+      "source_quote": "“Those who have been forgiven much, love much. -See Luke 7:37.”",
+      "suggested_fix": "将“蒙赦免越多，爱就越多”改为“那蒙赦免多的，爱的也多”，并保留原有的路加福音 7:37 参见标注。",
+      "translation_quote": "“蒙赦免越多，爱就越多。——参见路加福音 7:37。”"
+    },
+    {
+      "location": "正文，“Our enemy forms calloused hearts and sensitive skin”段落",
+      "severity": "major",
+      "source_quote": "“Our enemy forms calloused hearts and sensitive skin; God creates sensitive hearts, but sturdy skin.”",
+      "suggested_fix": "将前半句改为“我们的仇敌使人的心变得麻木、皮肤变得坚韧”，以保留与后句“上帝却造出敏锐的心和坚韧的皮肤”的对照。",
+      "translation_quote": "“我们的仇敌让人的心变得麻木、皮肤变得敏感；上帝却造出敏锐的心和坚韧的皮肤。”"
+    }
+  ],
+  "id": "e27c949081cf6cbf2db2b421a90c93ac",
+  "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
+  "language": "cmn",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/24fea669c240870b395508111b6b7a79ad640c4de8578df09ef215b77d5b4679.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.207432,
+      "review2": 0.3687
+    },
+    "total_reserved_usd": 0.576132,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
+  "translation_model_actual": "gpt-6-luna"
+}
