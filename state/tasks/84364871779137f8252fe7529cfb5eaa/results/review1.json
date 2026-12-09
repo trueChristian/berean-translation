@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "28183d59-7c17-445e-a277-bed2de64da7e",
+    "response_id": "chatcmpl-Et7CHCTAQq1yAdk2QN5n8WTVDxbvW",
+    "usage": {
+      "completion_tokens": 1947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 70,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5341,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8391
+    }
+  },
+  "received_at": "2026-12-09T08:29:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, parágrafo 13",
+        "severity": "major",
+        "source_quote": "instead of Latin as was required by the church leaders of their day. Yet here he is, some 500 years later ... Latin.",
+        "suggested_fix": "Substituir o parágrafo por: <p>Sua igreja local faz parte dos descendentes dos anabatistas que foram perseguidos por sua fé, incluindo seu desejo de entender e ler as Escrituras em sua língua nativa—suíço ou alemão—em vez do latim, como exigiam os líderes da igreja de sua época. No entanto, aqui está ele, cerca de 500 anos depois, na América, possivelmente enfrentando perseguição de sua própria igreja, que afirma fazer parte da igreja “correta” de Deus. Nisso, os líderes de sua igreja encontram-se do lado oposto da questão da liberdade de culto religioso pela qual seus antepassados sofreram, pois insistem que a única maneira de conhecer a vontade de Deus é por meio da língua oficial das Escrituras—o alemão. Isso NÃO é diferente da luta dos primeiros anabatistas, que foram perseguidos por não estudarem as Escrituras na língua oficial de sua época—o latim.</p>",
+        "translation_quote": "Sua igreja local faz parte dos descendentes dos anabatistas ... sua língua nativa—suiço ou alemão—instead of Latin as was required by the church leaders of their day. Yet here he is, some 500 years later ... Latin."
+      },
+      {
+        "location": "html, parágrafo 14",
+        "severity": "major",
+        "source_quote": "Let’s remember, IF church members do not understand the teachings of God’s Word ... Every person will receive personal judgment based on what the Bible teaches NOT according to a church’s detailed dogma.",
+        "suggested_fix": "Traduzir todo o parágrafo, preservando as marcações: <p>Lembremo-nos: SE os membros da igreja não entendem os ensinamentos da Palavra de Deus devido à insistência obstinada de seus líderes de que os membros NÃO podem ler ou ouvir as Escrituras na língua que entendem, então a ignorância do homem comum SERÁ atribuída à responsabilidade desses líderes no dia do juízo. <em>Obedecei aos que vos governam e submetei-vos a eles, pois velam por vossas almas como quem há de prestar contas… –Hebreus 13:17.</em> Obedecer, aqui, aplica-se apenas no contexto da Palavra de Deus, não simplesmente de acordo com as ideias ou os caprichos pessoais dos líderes da igreja. <em>Pois todos devemos comparecer perante o tribunal de Cristo, para que cada um receba segundo o que tiver feito por meio do corpo, quer seja bom, quer seja mau –2 Coríntios 5:10.</em> Cada pessoa receberá um julgamento individual com base no que a Bíblia ensina, NÃO segundo o dogma detalhado de uma igreja.</p>",
+        "translation_quote": "Let’s remember, IF church members do not understand the teachings of God’s Word ... <em>Obey them that have the rule over you ... –Hebreus 13:17.</em> ... <em>For we must all appear before the judgment seat of Christ ... –2 Coríntios 5:10.</em> Every person will receive personal judgment based on what the Bible teaches NOT according to a church’s detailed dogma."
+      },
+      {
+        "location": "html, parágrafo 15",
+        "severity": "major",
+        "source_quote": "When I think of the zealous efforts of this man I think of the verse of Scripture… ... all this because today’s Christian has become bored with that which seems old-fashioned.",
+        "suggested_fix": "Traduzir todo o parágrafo: <p>Quando penso nos esforços zelosos desse homem, lembro-me deste versículo das Escrituras… <em>Ao ouvir isso, Jesus admirou-se e disse aos que o seguiam: Em verdade vos digo que nem mesmo em Israel encontrei tamanha fé –Mateus 8:10.</em> Também observo as tendências atuais de algumas de nossas editoras de comunidades anabatistas de vida simples—elas adotaram a ideia do mundo (de maneira espiritual, é claro) de que, para vender livros e material de leitura, precisam publicar histórias empolgantes, daquelas que mantêm as pessoas em suspense—tudo isso porque o cristão de hoje se entediou com aquilo que parece antiquado.</p>",
+        "translation_quote": "When I think of the zealous efforts of this man I think of the verse of Scripture… <em>When Jesus heard it, he marvelled ... –Mateus 8:10.</em> I also observe the current trends of some of our plain publishing houses ... all this because today’s Christian has become bored with that which seems old-fashioned."
+      },
+      {
+        "location": "html, parágrafo 16",
+        "severity": "major",
+        "source_quote": "What a difference between this story and many of today’s Anabaptist descendants. Many of today’s conservative Anabaptist people have a difficult time getting excited about the Bible. They are too over-stimulated by the lack of rest and quiet in their normal daily lives.",
+        "suggested_fix": "Substituir por: <p>Que diferença entre esta história e muitos dos descendentes dos anabatistas de hoje. Muitos anabatistas conservadores de hoje têm dificuldade em se entusiasmar com a Bíblia. Estão excessivamente estimulados pela falta de descanso e tranquilidade em sua vida cotidiana.</p>",
+        "translation_quote": "What a difference between this story and many of today’s Anabaptist descendants. Many of today’s conservative Anabaptist people have a difficult time getting excited about the Bible. They are too over-stimulated by the lack of rest and quiet in their normal daily lives."
+      },
+      {
+        "location": "html, parágrafo 17",
+        "severity": "major",
+        "source_quote": "Usually, we hear of stories like this from the jungles of Central America ... We might be surprised how many people we rub shoulders with during our daily lives who would be just as hungry for the Truth as the man in our story.",
+        "suggested_fix": "Substituir por: <p>Geralmente, ouvimos histórias como esta vindas das selvas da América Central, dos desertos da África ou dos bairros de extrema pobreza da Índia. O que me espanta é que esta história acontece bem no meio de um dos nossos grupos de anabatistas conservadores de vida simples. Busquemos a Deus para encontrar oportunidades de compartilhar a verdade da mensagem do Evangelho com aqueles que estão na nossa esfera de influência. Talvez nos surpreendamos com quantas pessoas com quem convivemos no dia a dia têm tanta fome da Verdade quanto o homem da nossa história.</p>",
+        "translation_quote": "Usually, we hear of stories like this from the jungles of Central America ... right in the midst of one of our grupos plain de anabatistas conservadores. Let’s seek God for opportunities ... as the man in our story."
+      },
+      {
+        "location": "html, parágrafos 7 e 9",
+        "severity": "minor",
+        "source_quote": "a certain religious group within the plain people—those of Anabaptist heritage; an obvious problem among some of the plain people",
+        "suggested_fix": "No parágrafo 7, substituir “entre os povos plain—os de herança anabatista” por “entre as comunidades de vida simples de herança anabatista”. No parágrafo 9, substituir “entre alguns dos povos plain” por “entre algumas dessas comunidades de vida simples”.",
+        "translation_quote": "um certo grupo religioso entre os povos plain—os de herança anabatista; um problema óbvio entre alguns dos povos plain"
+      },
+      {
+        "location": "html, parágrafo 4, citação de Mateus 24:6",
+        "severity": "minor",
+        "source_quote": "see that ye be not troubled: for all these things must come to pass",
+        "suggested_fix": "Substituir “<strong>vejam que não vos assusteis</strong>: porque isso é necessário que tudo aconteça” por “<strong>vede que não vos assusteis</strong>: pois todas essas coisas precisam acontecer”.",
+        "translation_quote": "<strong>vejam que não vos assusteis</strong>: porque isso é necessário que tudo aconteça"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 65
+  }
+}
