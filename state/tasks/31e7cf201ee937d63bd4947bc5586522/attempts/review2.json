@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T10:11:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, הפסקה השנייה\",\"severity\":\"minor\",\"source_quote\":\"It is considered unkind to expect people to change.\",\"suggested_fix\":\"הציפייה מאנשים להשתנות נחשבת ליחס לא אדיב.\",\"translation_quote\":\"מצפים מאנשים להשתנות נחשב ליחס לא אדיב.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 399,
+    "content_evidence_truncated": false,
+    "content_sha256": "612ad3b6ab9a843952944fd57cbd9eab606c080832f4c3d1c1e50f23143af95d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 136,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 33,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8062,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6959,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8198
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

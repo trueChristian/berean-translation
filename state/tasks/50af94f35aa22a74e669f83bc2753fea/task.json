@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:50+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 9602
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 69,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 37,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6494,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5391,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6563
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph beginning “Dit is ’n verskriklike pad om te loop.”",
-      "severity": "major",
-      "source_quote": "“I fear lest I become a castaway in turning my heart away from Him”",
-      "suggested_fix": "Vervang “dat ek ’n verwerplike mag word” met “dat ek verwerp word” of “dat ek ’n verwerpeling word” om te verwys na die spreker as iemand wat verwerp word, nie na ’n mag nie.",
-      "translation_quote": "“ek vrees dat ek ’n verwerplike mag word as ek my hart van Hom afwend”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:09+00:00",
   "id": "50af94f35aa22a74e669f83bc2753fea",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "afr",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bde7d0e7310cd9825f803b5cad5f026736889080f79a794afc8a48480177c489.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.569064,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1136a65236173376b89db6f27d98cfcea9894ce975c248aeb13bcd0c8b730ca8",
   "translation_model_actual": "gpt-6.1-sol"

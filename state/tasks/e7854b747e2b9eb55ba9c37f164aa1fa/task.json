@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:51+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 16481
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 81,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 49,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10837,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9734,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10918
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "In the opening editorial note; quoted prophecy about swords and war",
-      "severity": "major",
-      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
-      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
-      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
-    },
-    {
-      "location": "Quoted passages after Isaiah 60:2-4; final quotation",
-      "severity": "major",
-      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
-      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
-      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
-    },
-    {
-      "location": "Section 2, paragraph beginning “Kortom”",
-      "severity": "minor",
-      "source_quote": "“the great apostasy occasioning it”",
-      "suggested_fix": "Herformuleer ‘De grote afval die daarop volgde’ zodat de causale relatie uit de bron behouden blijft, bijvoorbeeld ‘de grote afval die daartoe aanleiding gaf’.",
-      "translation_quote": "‘De grote afval die daarop volgde’"
-    },
-    {
-      "location": "Opening editorial note, paragraph about the early revivals",
-      "severity": "minor",
-      "source_quote": "“the progress in the early revivals of the 1900s”",
-      "suggested_fix": "Gebruik ‘de vooruitgang van de vroege opwekkingen in de twintigste eeuw’ als hier de vroege opwekkingen van de 20e eeuw worden bedoeld.",
-      "translation_quote": "‘de vooruitgang van de vroege opwekkingen in de jaren 1900’"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:11+00:00",
   "id": "e7854b747e2b9eb55ba9c37f164aa1fa",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "nld",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/50cc23f31d9dc35c2910fad031c34e021d681b3b56c9fd6943c656b001ff20e2.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.605812,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
   "translation_model_actual": "gpt-6.1-sol"

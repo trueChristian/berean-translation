@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T10:11:10+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — section 1, premier paragraphe\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"a chapter we never tire of reading\",\n      \"suggested_fix\": \"Remplacer « un chapitre dont nous ne nous lassons jamais de lire » par « un chapitre que nous ne nous lassons jamais de lire ».\",\n      \"translation_quote\": \"un chapitre dont nous ne nous lassons jamais de lire\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 496,
+    "content_evidence_truncated": false,
+    "content_sha256": "35b3a1d0af2cfad75aa3d7d7398f74866bfe51ff7096826c3d6d9be2cc4e2f0d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10875
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

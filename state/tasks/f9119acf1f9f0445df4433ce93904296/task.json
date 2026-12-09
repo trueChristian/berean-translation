@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:49+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 18921
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 93,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12481,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11378,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12574
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Our blessed Lord Himself...”",
-      "severity": "major",
-      "source_quote": "“If you are not thus out of—and contrary to—the world, you lack the distinguishing mark of Christianity; you do not belong to Christ, but by being out of the world just like He was out of it.”",
-      "suggested_fix": "”Om du inte på detta sätt står utanför världen – och i strid med den – saknar du kristendomens särskiljande kännetecken; du tillhör Kristus endast genom att stå utanför världen, precis som han stod utanför den.”",
-      "translation_quote": "”Om du inte på detta sätt står utanför världen – och i strid med den – saknar du kristendomens särskiljande kännetecken; du tillhör inte Kristus, eftersom du måste stå utanför världen, precis som han stod utanför den.”"
-    },
-    {
-      "location": "Paragraph beginning “This is the state of separation from the world...”",
-      "severity": "major",
-      "source_quote": "“This is the state of separation from the world, to which all orders of Christians are called.”",
-      "suggested_fix": "”Detta är den separation från världen som kristna i alla stånd och livssituationer kallas till.”",
-      "translation_quote": "”Detta är den separation från världen som alla kristna kallas till, oavsett samfund.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:11+00:00",
   "id": "f9119acf1f9f0445df4433ce93904296",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "swe",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ebd4dc0756843c81d899c0064f9f34b24f332b0553e8e0ede869d17b062a85a2.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.977249,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "00ff92fa655e2f353031ee6fdd201b16cdeeae45104f2aa3faa5aa1faef5b1fb",
   "translation_model_actual": "gpt-6.1-sol"

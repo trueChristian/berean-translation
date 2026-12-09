@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T10:11:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, avsnittet som begynner «Det har kommet en rekke påstander»\",\"severity\":\"major\",\"source_quote\":\"these vaccines cause birth defects when given to pregnant mothers\",\"suggested_fix\":\"Erstatt «forårsaker fødselsskader når de gis til gravide» med «forårsaker medfødte misdannelser når de gis til gravide».\",\"translation_quote\":\"disse vaksinene forårsaker fødselsskader når de gis til gravide\"},{\"location\":\"html, avsnittet som begynner «Vår (Curvin og Eileens) eldste datter»\",\"severity\":\"minor\",\"source_quote\":\"my year-long battle with Covid\",\"suggested_fix\":\"Erstatt «min årelange kamp mot covid» med «min ett år lange kamp mot covid». «Årelange» antyder flere år, mens kilden angir ett år.\",\"translation_quote\":\"min årelange kamp mot covid\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 854,
+    "content_evidence_truncated": false,
+    "content_sha256": "1be2c17b79086e79c02288d9150bcc9f4789eae8e154ab2bf659005f4d772a7e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 353,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 120,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6685
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

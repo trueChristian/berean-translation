@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:52+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 14800
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 83,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9700,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8597,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9783
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "راستبازی کے واعظ بنیں؛ رومیوں 10:13-15 کا اقتباس",
-      "severity": "major",
-      "source_quote": "“How then shall they call on him in whom they have not believed?”",
-      "suggested_fix": "«پس جس پر وہ ایمان نہیں لائے، اسے کیسے پکاریں گے؟»",
-      "translation_quote": "«پس جس پر وہ ایمان نہیں لائے اس سے کیوں کر دعا کریں گے؟»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "ac56cfd6dbeba48daa6eba1443404907",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "urd",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5bcc132c68c195087bb8e3c9313e61147e46bc67d08d9db5f07826b087656009.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.601706,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d39e0b58f9112e45828104172951789c43b849befe41045cab490948328bfb2f",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:51+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 21422
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 183,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 151,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13852,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12749,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14035
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "مشن کے میدان میں، 1 تیمتھیس 2:9 کا اقتباس؛ یہی عبارت دوبارہ «2. صحیفہ» میں بھی آتی ہے",
-      "severity": "major",
-      "source_quote": "“not with broidered hair, or gold, or pearls, or costly array.”",
-      "suggested_fix": "دونوں مقامات پر «گندھے ہوئے بالوں» کو «گندھی ہوئی چوٹیوں» یا «آراستہ بالوں» سے بدلیں، تاکہ عبارت کے معنی «broidered hair» کے مطابق ہوں۔",
-      "translation_quote": "«نہ کہ گندھے ہوئے بالوں، سونے، موتیوں یا قیمتی لباس سے۔»"
-    },
-    {
-      "location": "عنوان",
-      "severity": "minor",
-      "source_quote": "A DESPERATE APPEAL FOR MODESTY",
-      "suggested_fix": "«حیا کے لیے ایک پُر زور اپیل» کو «حیا کے لیے ایک بے تابانہ اپیل» یا اسی مفہوم کی عبارت سے بدلیں، تاکہ «desperate» کا مفہوم بھی آئے۔",
-      "translation_quote": "حیا کے لیے ایک پُر زور اپیل"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "d33c8eedb73a435f44c6443bd1f4643d",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "urd",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 1.000868,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6.1-sol"

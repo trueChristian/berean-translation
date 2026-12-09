@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:53+00:00",
   "events": [
@@ -28,32 +27,39 @@
         },
         "total_tokens": 16074
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 198,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 57,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10677,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9574,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10875
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Section 1, paragraph beginning « Les lâches »",
-      "severity": "major",
-      "source_quote": "“(NKJV, cowardly)”",
-      "suggested_fix": "Remplacer « (NKJV, “cowardly”) » par « (NKJV, « lâches ») ».",
-      "translation_quote": "« (NKJV, « cowardly ») »"
-    },
-    {
-      "location": "Section 1, paragraph beginning « Les débauchés »",
-      "severity": "major",
-      "source_quote": "“(NKJV, sexually immoral)”",
-      "suggested_fix": "Remplacer « (NKJV, “sexually immoral”) » par « (NKJV, « sexuellement immoraux ») ».",
-      "translation_quote": "« (NKJV, « sexually immoral ») »"
-    },
-    {
-      "location": "Section 1, paragraphe commençant par « Les êtres abominables »",
+      "location": "translation.html — section 1, premier paragraphe",
       "severity": "minor",
-      "source_quote": "“The abominable speaks of those who are polluted”",
-      "suggested_fix": "Corriger l’accord : « Les êtres abominables désignent ceux qui sont souillés »",
-      "translation_quote": "« Les êtres abominables désigne ceux qui sont souillés »"
+      "source_quote": "a chapter we never tire of reading",
+      "suggested_fix": "Remplacer « un chapitre dont nous ne nous lassons jamais de lire » par « un chapitre que nous ne nous lassons jamais de lire ».",
+      "translation_quote": "un chapitre dont nous ne nous lassons jamais de lire"
     }
   ],
+  "finished_at": "2026-12-09T10:11:11+00:00",
   "id": "d3c20c98fc1f2096d7b798a0bd5555b0",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "fra",
@@ -142,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9c9c3ea23dbad3cb4b0fed783a0f3bbefb6b6c4f6d080868413288696609237e.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +166,7 @@
     "total_reserved_usd": 0.603195,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a139052e8782656d8916215a6a8293794d2364503fb001ff022ff98efc8291ab",
   "translation_model_actual": "gpt-6.1-sol"

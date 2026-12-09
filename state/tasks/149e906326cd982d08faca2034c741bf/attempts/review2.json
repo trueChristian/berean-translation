@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T10:11:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html, aya inayoanza “Mfundishe binti yako mambo ya msingi”\",\"severity\":\"minor\",\"source_quote\":\"in simple words that she can grasp\",\"suggested_fix\":\"Badilisha “kwa maneno rahisi anayeweza kuelewa” kuwa “kwa maneno rahisi anayoweza kuelewa”.\",\"translation_quote\":\"kwa maneno rahisi anayeweza kuelewa\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 401,
+    "content_evidence_truncated": false,
+    "content_sha256": "74b1784612538d6fea63c637e789aefdb5b70b04da56e7e1015254eb92c89dc5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 162,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 46,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5869,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4766,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6031
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

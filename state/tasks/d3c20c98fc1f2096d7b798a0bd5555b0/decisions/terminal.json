@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — section 1, premier paragraphe",
+      "severity": "minor",
+      "source_quote": "a chapter we never tire of reading",
+      "suggested_fix": "Remplacer « un chapitre dont nous ne nous lassons jamais de lire » par « un chapitre que nous ne nous lassons jamais de lire ».",
+      "translation_quote": "un chapitre dont nous ne nous lassons jamais de lire"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

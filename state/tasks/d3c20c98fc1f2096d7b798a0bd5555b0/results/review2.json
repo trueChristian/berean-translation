@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3a046ff8-9109-4373-818b-eab2bc230fae",
+    "response_id": "chatcmpl-Et8szx9WrxIXaWxtuDlyuXrCdU20w",
+    "usage": {
+      "completion_tokens": 198,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10875
+    }
+  },
+  "received_at": "2026-12-09T10:11:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — section 1, premier paragraphe",
+        "severity": "minor",
+        "source_quote": "a chapter we never tire of reading",
+        "suggested_fix": "Remplacer « un chapitre dont nous ne nous lassons jamais de lire » par « un chapitre que nous ne nous lassons jamais de lire ».",
+        "translation_quote": "un chapitre dont nous ne nous lassons jamais de lire"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

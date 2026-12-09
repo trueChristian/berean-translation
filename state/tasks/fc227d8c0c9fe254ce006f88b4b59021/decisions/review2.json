@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, абзац под заголовком «Сострадание»",
+      "severity": "minor",
+      "source_quote": "Singing and shouting the praises of Zion",
+      "suggested_fix": "Заменить «петь и восклицать хвалу Сиону» на «петь и громко возглашать славословия Сиона»: здесь Сион обозначает источник славословий, а не того, кому воздают хвалу.",
+      "translation_quote": "петь и восклицать хвалу Сиону"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

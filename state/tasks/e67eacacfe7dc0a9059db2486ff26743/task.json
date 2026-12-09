@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:50+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 5180
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 136,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 104,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3512,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2409,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3648
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة 2",
-      "severity": "major",
-      "source_quote": "While the Great Avenger tarries, the great adversary besets the widowed Church.",
-      "suggested_fix": "وبينما يتريّث المنتقم العظيم، يطوّق الخصم العظيم الكنيسة الأرملة.",
-      "translation_quote": "وبينما يتريّث المنتقم العظيم، يضايق الخصم العظيم الكنيسة الأرملة."
-    },
-    {
-      "location": "الفقرة 4",
-      "severity": "major",
-      "source_quote": "We need to be “shipwrecked on God.”",
-      "suggested_fix": "نحن بحاجة إلى أن «نُحطَّم على صخرة الله».",
-      "translation_quote": "نحن بحاجة إلى أن «تتحطم سفينتنا على الله»."
-    },
-    {
-      "location": "الفقرة 6",
-      "severity": "major",
-      "source_quote": "...recovers the prayer, “Even so, come, Lord Jesus; avenge me of mine adversary.”",
-      "suggested_fix": "...تستعيد هذه الصلاة: «نعم، تعال أيها الرب يسوع؛ أنصفني من خصمي».",
-      "translation_quote": "...تستعيد هذه الصلاة: «نعم، تعال أيها الرب يسوع؛ انتقم لي من خصمي»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:11+00:00",
   "id": "e67eacacfe7dc0a9059db2486ff26743",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ara",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9178c9befad3724a79c888f052f8fdeb55e0a49bf32d36d65c1de5c8c06191d6.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.551883,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "877d8e837b153e930f330ee74d650fe2ce78c79898d4f15236077ca1a17ffb8e",
   "translation_model_actual": "gpt-6.1-sol"

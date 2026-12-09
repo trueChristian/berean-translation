@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "html, avsnittet som begynner «Det har kommet en rekke påstander»",
+      "severity": "major",
+      "source_quote": "these vaccines cause birth defects when given to pregnant mothers",
+      "suggested_fix": "Erstatt «forårsaker fødselsskader når de gis til gravide» med «forårsaker medfødte misdannelser når de gis til gravide».",
+      "translation_quote": "disse vaksinene forårsaker fødselsskader når de gis til gravide"
+    },
+    {
+      "location": "html, avsnittet som begynner «Vår (Curvin og Eileens) eldste datter»",
+      "severity": "minor",
+      "source_quote": "my year-long battle with Covid",
+      "suggested_fix": "Erstatt «min årelange kamp mot covid» med «min ett år lange kamp mot covid». «Årelange» antyder flere år, mens kilden angir ett år.",
+      "translation_quote": "min årelange kamp mot covid"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

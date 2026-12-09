@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:51+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 19850
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 115,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 83,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12980,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11877,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13095
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, section « Sur le champ de mission », paragraphe décrivant les Karenes",
-      "severity": "major",
-      "source_quote": "“fancifully constructed bags, enclosing the hair, and suspended from the back part of the head”",
-      "suggested_fix": "Remplacer « des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête » par « des sacs ouvragés contenant les cheveux et suspendus à l’arrière de la tête » afin de ne pas suggérer des sacs imaginaires.",
-      "translation_quote": "« des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête »"
-    },
-    {
-      "location": "HTML, « Décision », paragraphe commençant « Assurément, vous ne pouvez plus tenir »",
-      "severity": "major",
-      "source_quote": "“The ornaments you are removing, though useless, and worse than useless, in their present state”",
-      "suggested_fix": "Remplacer « bien qu’inutiles, et même nuisibles, dans leur état actuel » par « bien qu’inutiles, et même pires qu’inutiles, dans leur état actuel » : le texte source souligne qu’ils sont plus que simplement nuisibles.",
-      "translation_quote": "« Les ornements que vous enlevez, bien qu’inutiles, et même nuisibles, dans leur état actuel »"
-    },
-    {
-      "location": "HTML, « Fausse humilité », second paragraphe",
-      "severity": "major",
-      "source_quote": "“The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.”",
-      "suggested_fix": "Remplacer « Les personnes enjouées et à la mode » par « Les personnes mondaines et à la mode » ; ici, “gay” désigne les personnes attachées aux plaisirs mondains, non des personnes enjouées.",
-      "translation_quote": "« Les personnes enjouées et à la mode »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "8eeb1241d5b7f5ee64ea69fe167296ae",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "fra",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.988495,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6.1-sol"

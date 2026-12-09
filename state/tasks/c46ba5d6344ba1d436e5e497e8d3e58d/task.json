@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:49+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 8484
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 65,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5737,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4634,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5802
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Galatians 5:22–26 quotation",
-      "severity": "major",
-      "source_quote": "“the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness, faith, meekness, temperance”",
-      "suggested_fix": "Replace “uaminifu” with “imani” to render “faith” accurately.",
-      "translation_quote": "“tunda la Roho ni upendo, furaha, amani, uvumilivu, utu wema, wema, uaminifu, upole, kiasi”"
-    },
-    {
-      "location": "Isaiah 30:19 quotation",
-      "severity": "major",
-      "source_quote": "“He will be very gracious unto thee at the voice of thy cry; when he shall hear it he shall answer thee.”",
-      "suggested_fix": "Change the clause to “Atakufadhili sana unaposikia sauti ya kilio chako; atakapokisikia atakujibu,” preserving that God hears the cry and answers.",
-      "translation_quote": "“atakufadhili sana utakaposikia kilio chako; akisikia atakujibu.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "c46ba5d6344ba1d436e5e497e8d3e58d",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "swa",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ce96afe0c5a85981ef2aae5a0cc586382ce4cab54e5dfac5239ecd4d8d2e86f4.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.56238,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c94ff089afd6e587dff0fb6eac570867cd102d2e75dd88f41d74ce7bf40af4df",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:52+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 12165
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 115,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 83,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8008,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6905,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8123
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, lines 5–6",
-      "severity": "major",
-      "source_quote": "Concern for self, pleasure and toy. / Is replaced by peace, love and joy.",
-      "suggested_fix": "Omsorgen om jaget, njutning och leksaker / ersätts av frid, kärlek och glädje.",
-      "translation_quote": "Omsorgen om jaget, njutning och leksak / ersätts av frid, kärlek och glädje i vår sak."
-    },
-    {
-      "location": "Poem, lines 11–12",
-      "severity": "major",
-      "source_quote": "Can wisdom speak, and give its defense? / Forgetting our lives is all that makes sense!",
-      "suggested_fix": "Kan visheten tala och försvara sig? / Att glömma våra liv är det enda som är förnuftigt!",
-      "translation_quote": "Kan visheten tala och sitt försvar lägga fram? / Att glömma våra liv är det enda förnuftiga ibland!"
-    },
-    {
-      "location": "Poem, lines 15–16",
-      "severity": "minor",
-      "source_quote": "Come unto me, the great Master speaks. / And all will find rest, yes each who seeks!",
-      "suggested_fix": "Kom till mig, säger den store Mästaren. / Och alla ska finna vila, ja, var och en som söker!",
-      "translation_quote": "Kom till mig, säger den store Mästaren milt. / Och alla som söker ska finna vila till sist!"
-    },
-    {
-      "location": "Paragraph 1",
-      "severity": "minor",
-      "source_quote": "We are constantly being changed and perfected into the image of Jesus Christ.",
-      "suggested_fix": "Vi förändras ständigt och fullkomnas till Jesu Kristi avbild.",
-      "translation_quote": "Vi förändras ständigt och formas alltmer till Jesu Kristi avbild."
-    },
-    {
-      "location": "Heading 1; paragraph following the truck-driving story; final challenge",
-      "severity": "minor",
-      "source_quote": "Be slow to speak.",
-      "suggested_fix": "Var sen att tala.",
-      "translation_quote": "Var sen till att tala."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "5b9abe5d32d98433baaccd91249a870f",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swe",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08f1d7b006174de95c58b7cee4666b76df032c24fad3ef52c14d2b11a4505ea4.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 0.583242,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6.1-sol"

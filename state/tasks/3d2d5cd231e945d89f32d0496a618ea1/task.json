@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:53+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 17385
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11498,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10395,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11570
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Artikel, stycket om Rebecka, David och Abraham",
-      "severity": "major",
-      "source_quote": "Abraham’s son Ishmael mocked his other son Isaac; this was painful for him.",
-      "suggested_fix": "Abrahams son Ismael hånade hans andre son Isak; det var smärtsamt för Abraham.",
-      "translation_quote": "Abrahams son Ismael hånade hans andre son Isak; det var smärtsamt för honom."
-    },
-    {
-      "location": "Artikel, stycket om Jesu löfte om en paraklet",
-      "severity": "major",
-      "source_quote": "The paraclete is similar to a lawyer in a court in defense of the condemned, to make sure that help is available.",
-      "suggested_fix": "Parakleten liknar en advokat i en domstol som försvarar den dömde och ser till att hjälp finns tillgänglig.",
-      "translation_quote": "Parakleten liknar en advokat i en domstol som försvarar den dömde och ser till att hjälp finns tillgänglig."
-    },
-    {
-      "location": "Artikel, stycket om löftet i Malaki 4:6",
-      "severity": "major",
-      "source_quote": "lest I come and smite the earth with a curse",
-      "suggested_fix": "så att jag inte kommer och slår landet med en förbannelse",
-      "translation_quote": "så att jag inte kommer och slår landet med tillspillogivning"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:09+00:00",
   "id": "3d2d5cd231e945d89f32d0496a618ea1",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swe",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/0c2e9aeb120b636647ef27f4480a65cf3d0fe22266b274fefa9367fbabd0e302.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.607234,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1defad87cd59a363fb8563bd826aada862f9b39257e9bb8099910b6163d72843",
   "translation_model_actual": "gpt-6.1-sol"

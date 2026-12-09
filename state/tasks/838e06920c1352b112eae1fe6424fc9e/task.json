@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:50+00:00",
   "events": [
@@ -28,74 +27,31 @@
         },
         "total_tokens": 12445
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7578,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6475,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7640
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "مضمون کا پہلا پیراگراف",
-      "severity": "major",
-      "source_quote": "“The ‘want to’ has its source in the love of the Father, even though no other reward should follow, yea even if the Father should desire to destroy His child.”",
-      "suggested_fix": "آخر میں باپ کے اپنے بچے کو ہلاک کرنے کی خواہش کے امکان کو واضح طور پر برقرار رکھیں، مثلاً: ’’بلکہ اگر باپ اپنے بچے کو ہلاک کرنا چاہے تب بھی۔‘‘",
-      "translation_quote": "’’دل کی چاہت‘‘ کی بنیاد باپ کی محبت ہے، خواہ اس کے عوض کوئی اور اجر نہ ملے، بلکہ اگر باپ اپنے بچے کو ہلاک کرنا چاہے تب بھی۔"
-    },
-    {
-      "location": "مضمون کا دوسرا پیراگراف",
-      "severity": "minor",
-      "source_quote": "“The ‘want to’ rejoices in the chastisement of the Father”",
-      "suggested_fix": "’’تنبیہ‘‘ کی جگہ ’’تادیب‘‘ یا ’’سزا‘‘ استعمال کریں، تاکہ باپ کی اصلاحی سزا کا مفہوم واضح ہو۔",
-      "translation_quote": "’’دل کی چاہت‘‘ والا باپ کی تنبیہ سے خوش ہوتا ہے"
-    },
-    {
-      "location": "“‘Want to’ obedience” کی تعریف والا پیراگراف",
-      "severity": "minor",
-      "source_quote": "“‘Want to’ obedience always does as much as possible”",
-      "suggested_fix": "’’جہاں تک ممکن ہو، اتنا کرتی ہے‘‘ کو ’’زیادہ سے زیادہ کرتی ہے‘‘ سے بدلیں، تاکہ اصل کے ’’جتنا ممکن ہو اتنا‘‘ کا مفہوم فطری طور پر آئے۔",
-      "translation_quote": "’’دل کی چاہت‘‘ سے کی جانے والی اطاعت ہمیشہ جہاں تک ممکن ہو، اتنا کرتی ہے"
-    },
-    {
-      "location": "“‘Want to’ vs. ‘have to’” کے تحت پہلا پیراگراف",
-      "severity": "major",
-      "source_quote": "“only he who murdered was guilty of judgment; but in the New, he also who is angry with his brother.”",
-      "suggested_fix": "’’ناراض ہو‘‘ کو ’’غصہ کرے‘‘ سے بدلیں، تاکہ نئے عہد میں بھائی پر غضب ناک ہونے کا اصل مفہوم محفوظ رہے۔",
-      "translation_quote": "لیکن عہدِ جدید میں وہ بھی سزا کا مستحق ہے جو اپنے بھائی سے ناراض ہو۔"
-    },
-    {
-      "location": "اسی حصے کا دوسرا پیراگراف",
-      "severity": "major",
-      "source_quote": "“The Old permitted hatred for the enemy; the New loves him who hates, blesses him who curses, and prays for those who wish one evil.”",
-      "suggested_fix": "اسے یوں درست کریں: ’’عہدِ جدید اس سے محبت کرتا ہے جو اس سے نفرت کرتا ہے، اس کے لیے برکت مانگتا ہے جو اسے بددعا دیتا ہے، اور اس کے لیے دعا کرتا ہے جو اس کا برا چاہتا ہے۔‘‘",
-      "translation_quote": "عہدِ جدید اُس سے محبت کرتا ہے جو نفرت کرتا ہے، اُس کے لیے برکت مانگتا ہے جو لعنت کرتا ہے، اور اُن کے لیے دعا کرتا ہے جو اُس کا برا چاہتے ہیں۔"
-    },
-    {
-      "location": "اسی حصے کا تیسرا پیراگراف",
-      "severity": "major",
-      "source_quote": "“The New is like a light which is set on a candlestick and lightens everyone in the house.”",
-      "suggested_fix": "چراغ کے گھر میں ہر ایک کو روشن کرنے کا مفہوم یوں واضح کریں: ’’جو شمعدان پر رکھا جاتا ہے اور گھر کے سب لوگوں کو روشنی دیتا ہے۔‘‘",
-      "translation_quote": "عہدِ جدید اُس چراغ کی مانند ہے جو شمعدان پر رکھا جائے اور گھر کے سب لوگوں کو روشنی دے۔"
-    },
-    {
-      "location": "اسی حصے کا چوتھا پیراگراف",
-      "severity": "major",
-      "source_quote": "“It enters through the narrow way and the small gate, and guards himself from the Pharisees and scribes as from false prophets.”",
-      "suggested_fix": "فریسیوں اور فقیہوں سے جھوٹے نبیوں کی طرح خبردار رہنے کے بجائے، یہ واضح کریں کہ ان سے جھوٹے نبیوں سے بچنے کی طرح بچاؤ کیا جاتا ہے۔",
-      "translation_quote": "وہ تنگ راستے اور چھوٹے دروازے سے داخل ہوتا ہے، اور فریسیوں اور فقیہوں سے جھوٹے نبیوں کی طرح خبردار رہتا ہے۔"
-    },
-    {
-      "location": "آخری بڑے پیراگراف، مکاشفہ 21:3 کے اقتباس کے بعد",
-      "severity": "major",
-      "source_quote": "“But of the house of the Pharisees and scribes ... it shall be said, ‘Babylon the great is fallen, is fallen, and is become the habitation of devils’”",
-      "suggested_fix": "یہاں اصل کے مطابق ’’بابلِ عظیم‘‘ کے گرنے کا بیان رکھیں؛ موجودہ ’’گر پڑا‘‘ کی جگہ ’’گر گیا‘‘ یا ’’گر چکا‘‘ استعمال کریں۔",
-      "translation_quote": "’’بابلِ عظیم گر پڑا، گر پڑا، اور وہ شیاطین کا مسکن۔۔۔ بن گیا،‘‘"
-    },
-    {
-      "location": "ذیلی مضمون، پہلا پیراگراف",
-      "severity": "major",
-      "source_quote": "“if suddenly a law would be made that everyone must partake of biking”",
-      "suggested_fix": "اسے اس مفہوم سے درست کریں کہ قانون ہر شخص کو سائیکل چلانے میں حصہ لینے یا سائیکل چلانے کا پابند کرے؛ موجودہ سوال میں لازمی ہونے کا پہلو کمزور پڑتا ہے۔",
-      "translation_quote": "اگر اچانک ایک قانون بن جائے کہ ہر ایک کو سائیکل چلانی ہوگی؟"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "838e06920c1352b112eae1fe6424fc9e",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "urd",
@@ -184,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bc9a4b68e39468605ac0bf4d77557871f627ee8323ce18409b6b18ec9c5f2218.json",
   "stage": "review2",
   "stage_budget": {
@@ -200,7 +158,7 @@
     "total_reserved_usd": 0.589391,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3e558ba9c3900a013989d0740099a40d71caa9f26e27b8265f46c400a17a3321",
   "translation_model_actual": "gpt-6.1-sol"

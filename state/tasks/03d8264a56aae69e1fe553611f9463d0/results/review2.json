@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "0bbe7f78-4863-43e2-827b-8cb711de214f",
+    "response_id": "chatcmpl-Et8seom9pjUt99EDJunBkN8tDBvy3",
+    "usage": {
+      "completion_tokens": 353,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 120,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6685
+    }
+  },
+  "received_at": "2026-12-09T10:11:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, avsnittet som begynner «Det har kommet en rekke påstander»",
+        "severity": "major",
+        "source_quote": "these vaccines cause birth defects when given to pregnant mothers",
+        "suggested_fix": "Erstatt «forårsaker fødselsskader når de gis til gravide» med «forårsaker medfødte misdannelser når de gis til gravide».",
+        "translation_quote": "disse vaksinene forårsaker fødselsskader når de gis til gravide"
+      },
+      {
+        "location": "html, avsnittet som begynner «Vår (Curvin og Eileens) eldste datter»",
+        "severity": "minor",
+        "source_quote": "my year-long battle with Covid",
+        "suggested_fix": "Erstatt «min årelange kamp mot covid» med «min ett år lange kamp mot covid». «Årelange» antyder flere år, mens kilden angir ett år.",
+        "translation_quote": "min årelange kamp mot covid"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

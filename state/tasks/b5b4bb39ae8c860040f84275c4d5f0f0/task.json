@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:49+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 16569
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 107,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 75,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10772,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9669,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10879
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Avsnittet under «Jesu medfølelse» om kvinnen grepet i ekteskapsbrudd",
-      "severity": "major",
-      "source_quote": "We find Him telling an adulteress, caught in the very act, that he does not condemn her.",
-      "suggested_fix": "«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har hun all grunn til å bli fordømt.»",
-      "translation_quote": "«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har han all rett til å gjøre det.»"
-    },
-    {
-      "location": "Avsnittet om Stefanus",
-      "severity": "minor",
-      "source_quote": "He followed the example left by his Master, dying for no reason at the hands of jealous hypocrites.",
-      "suggested_fix": "«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hånden til sjalu hyklere.»",
-      "translation_quote": "«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hendene til sjalu hyklere.»"
-    },
-    {
-      "location": "Avsnittet «Hvordan sørge for at barna dine …», om bibelske kirkesamfunn",
-      "severity": "minor",
-      "source_quote": "“Boiled Baptist.” … “Mashed Methodist” and “Sliced Seventh–Day Adventist.” Supper can be filled in with “Chopped Church of Christ.”",
-      "suggested_fix": "Behold den satiriske matmetaforen, men oversett kirkesamfunnsnavnene: «kokt baptist», «most metodist», «skivet syvendedagsadventist» og «hakket Kristi kirke».",
-      "translation_quote": "«kokt baptist» … «most metodist» og «skivet syvendedags-adventist» … «hakket Kristi kirke»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "b5b4bb39ae8c860040f84275c4d5f0f0",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "nob",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/733c3c5e9fd6961c5eaee10d013d0bcec9b84317bc5dc0cae369d48a6a00d058.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.601669,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
   "translation_model_actual": "gpt-6.1-sol"

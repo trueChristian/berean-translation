@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:50+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 16426
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 78,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 46,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10793,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9690,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10871
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Strategies of the Enemy > He Uses Humans",
-      "severity": "major",
-      "source_quote": "“wear out the saints.”",
-      "suggested_fix": "“atawachosha watakatifu.”",
-      "translation_quote": "“atawatesa watakatifu.”"
-    },
-    {
-      "location": "Strategies in the War > The Power of Love",
-      "severity": "major",
-      "source_quote": "“He openeth not the house of his prisoners.”",
-      "suggested_fix": "“Hawaachi wafungwa wake huru.”",
-      "translation_quote": "“Hafungui nyumba ya wafungwa wake.”"
-    },
-    {
-      "location": "Strategies in the War > The Power of Love",
-      "severity": "major",
-      "source_quote": "“how many executors were converted because they looked into the face of a martyr”",
-      "suggested_fix": "“ni wauaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni”",
-      "translation_quote": "“ni watesaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:09+00:00",
   "id": "0dbd657d2f94d3db6154b848d2cc1af9",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "swa",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/5f23b8e0a79f4d55df69f5e36117cf8169a551abe3ebd42b39880e7498af0f33.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.598745,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f2c3bb40c54c8d70e8e8b73dbc3c21e9010ac1a36eec513f1b6da7966eb02513",
   "translation_model_actual": "gpt-6.1-sol"

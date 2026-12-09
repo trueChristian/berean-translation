@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T10:11:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — aya chini ya “1. Nia”\",\"severity\":\"major\",\"source_quote\":\"and of exciting the love and admiration of others?\",\"suggested_fix\":\"Badilisha “na kuwafanya wengine wampende na wamvutie?” kuwa “na kuwafanya wengine wampende na wamstaajabie?”\",\"translation_quote\":\"na kuwafanya wengine wampende na wamvutie?\"}],\"findings_complete\":true,\"passed\":false,\"score\":97}",
+    "content_bytes": 414,
+    "content_evidence_truncated": false,
+    "content_sha256": "45624e0f05332818269aaee5234179d893e5d20327e1654b6d64d63f613cf071",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 272,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 153,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13732,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12629,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14004
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

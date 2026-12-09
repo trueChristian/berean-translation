@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:52+00:00",
   "events": [
@@ -28,25 +27,39 @@
         },
         "total_tokens": 12211
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 136,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8062,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6959,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8198
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "James 3:5–6 quotation",
-      "severity": "major",
-      "source_quote": "“and setteth on fire the course of nature”",
-      "suggested_fix": "החליפו את „מַעְגַּל הַחַיִּים” ב„מַהֲלַךְ הַטֶּבַע” כדי לשמר את משמעות הביטוי „the course of nature”.",
-      "translation_quote": "„וּמַצִּיתָה אֶת מַעְגַּל הַחַיִּים”"
-    },
-    {
-      "location": "Poem, line 9",
-      "severity": "major",
-      "source_quote": "“For what is your life, the disciples say?”",
-      "suggested_fix": "החליפו את „אומר הכתוב” ב„אומרים התלמידים” כדי לשמר את הייחוס לתלמידים שבמקור.",
-      "translation_quote": "„״כי מה הם חייכם?״, אומר הכתוב.”"
+      "location": "translation.html, הפסקה השנייה",
+      "severity": "minor",
+      "source_quote": "It is considered unkind to expect people to change.",
+      "suggested_fix": "הציפייה מאנשים להשתנות נחשבת ליחס לא אדיב.",
+      "translation_quote": "מצפים מאנשים להשתנות נחשב ליחס לא אדיב."
     }
   ],
+  "finished_at": "2026-12-09T10:11:09+00:00",
   "id": "31e7cf201ee937d63bd4947bc5586522",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "heb",
@@ -135,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08f1d7b006174de95c58b7cee4666b76df032c24fad3ef52c14d2b11a4505ea4.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +166,7 @@
     "total_reserved_usd": 0.585982,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6.1-sol"

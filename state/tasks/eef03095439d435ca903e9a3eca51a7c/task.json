@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:50+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 10722
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 89,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 57,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7207
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "כותרת התיבה הצדדית ופסקאות 1, 3, 5 (כל מופעי “legalism”)",
-      "severity": "major",
-      "source_quote": "“How to Free Yourself from Legalism”; “complain of ‘legalism’”; “what is often called ‘legalism’ is really just a matter of affection.”",
-      "suggested_fix": "החליפו את „חוקיות” במונח שמבטא דתיות פורמליסטית או הקפדה על כללים דתיים, למשל „פורמליזם דתי”, בכותרת ובכל המופעים בתיבה.",
-      "translation_quote": "„איך להשתחרר מחוקיות”; „מתלונן על ‘חוקיות’”; „מה שמכונה לעיתים קרובות ‘חוקיות’ הוא למעשה עניין של חיבה.”"
-    },
-    {
-      "location": "הפסקה הראשונה והשנייה על ציות “מתוך חובה” ו“מרצון”",
-      "severity": "minor",
-      "source_quote": "“The ‘want to’ rejoices in the chastisement of the Father”; “The ‘have to’ wishes to be without chastisement”",
-      "suggested_fix": "שקלו לתרגם את “chastisement” כ„משמעת” או „ייסור” במקום „תוכחה”, כדי לשמר את משמעות ההטלה או הקבלה של עונש ומשמעת.",
-      "translation_quote": "„מי שמציית ‘מרצון’ שמח בתוכחת האב”; „מי שמציית ‘מתוך חובה’ מבקש שלא לקבל תוכחה”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:11+00:00",
   "id": "eef03095439d435ca903e9a3eca51a7c",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "heb",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/bc9a4b68e39468605ac0bf4d77557871f627ee8323ce18409b6b18ec9c5f2218.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.578165,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3e558ba9c3900a013989d0740099a40d71caa9f26e27b8265f46c400a17a3321",
   "translation_model_actual": "gpt-6.1-sol"

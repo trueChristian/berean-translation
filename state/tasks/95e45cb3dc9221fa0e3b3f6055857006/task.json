@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:50+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 6533
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 23,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4210,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3107,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4265
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "시 3연",
-      "severity": "major",
-      "source_quote": "But during the filter’s vital cleanse, / Our drinking water always tends / To lose the cool, refreshing temps; / For heat our tin-roofed shelter lends.",
-      "suggested_fix": "하지만 정수기가 꼭 필요한 정수 과정을 거치는 동안, / 우리가 마시는 물은 늘 / 시원하고 상쾌한 온기를 잃고 마네. / 양철 지붕 집이 열기를 더하니 말일세.",
-      "translation_quote": "하지만 정수기가 물을 깨끗이 거르는 동안, / 우리가 마시는 물은 늘 / 시원하고 상쾌한 기운을 잃고 마네. / 양철 지붕 집이 열기를 더하니 말일세."
-    },
-    {
-      "location": "시 4연",
-      "severity": "major",
-      "source_quote": "An old clay pot, filled, covered, left, / In record time the need is met.",
-      "suggested_fix": "낡은 흙항아리에 물을 채우고 덮어 두면, / 단시간에 필요한 시원함을 되찾네.",
-      "translation_quote": "낡은 흙항아리에 물을 채우고 덮어 두면, / 필요한 시원함이 이내 돌아왔네."
-    },
-    {
-      "location": "시 6연",
-      "severity": "major",
-      "source_quote": "It wasn’t long, till rendered thus, / That water’s flavor hindered us",
-      "suggested_fix": "얼마 지나지 않아 그 물맛이 / 우리가 마시는 데 방해가 되었네.",
-      "translation_quote": "그 맛이 오래 남자, / 물맛은 우리가 건강을 위해"
-    },
-    {
-      "location": "시 10연",
-      "severity": "major",
-      "source_quote": "No ancient, moldy, earthy trace.",
-      "suggested_fix": "오래되고 곰팡내 나는 흙내는 없었지.",
-      "translation_quote": "오래되고 곰팡내 나는 흙맛은 없었지."
-    },
-    {
-      "location": "시 14연",
-      "severity": "major",
-      "source_quote": "So let Me gently add some bleach / To strip away, but then I’ll reach / Inside your life with My Own hand / Take all away but what I planned.",
-      "suggested_fix": "그러니 내가 부드럽게 표백제를 조금 더해 / 불순한 것을 벗겨 내고, 그런 다음 / 내 손으로 네 삶의 안쪽에 닿아 / 내가 계획한 것만 남기고 모두 거두어 가마.",
-      "translation_quote": "그러니 내가 부드럽게 표백제를 조금 더해 / 불순한 것을 벗겨 내고, 그런 다음 / 내 손으로 네 삶의 안쪽에 닿아 / 내가 계획한 것만 남기고 모두 거두어 가마."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "95e45cb3dc9221fa0e3b3f6055857006",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "kor",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/42a5b2160f7ef75b5e58de67172a7d5b8060fe8e7db27a81d61a80758c73217c.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 0.552658,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "67a46ea2d67363be40593b004c2e5674091538fc6b5f1020ad5998d9b942399c",
   "translation_model_actual": "gpt-6.1-sol"

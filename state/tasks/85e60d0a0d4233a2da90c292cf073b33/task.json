@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6a760d60c73e4541974ed1d70e82479c",
   "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
   "created_at": "2026-12-09T02:41:50+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 5968
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 77,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 45,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3820,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2717,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3897
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "लेख का अनुच्छेद 3",
-      "severity": "major",
-      "source_quote": "“We have confused evangelism with revival and added numbers to churches already loaded down with members...”",
-      "suggested_fix": "“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और पहले से ही सदस्यों से भरी कलीसियाओं में और सदस्य जोड़ दिए हैं...”",
-      "translation_quote": "“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और उन कलीसियाओं की संख्या बढ़ाई है जो पहले ही ऐसे सदस्यों से भरी हैं...”"
-    },
-    {
-      "location": "लेख का अनुच्छेद 5",
-      "severity": "major",
-      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
-      "suggested_fix": "“ऐसा ही हो, प्रभु यीशु, आइए; मेरे विरोधी के विरुद्ध मुझे न्याय दिलाइए।”",
-      "translation_quote": "“हाँ, प्रभु यीशु, आइए; मेरे विरोधी से मेरा प्रतिशोध लीजिए।”"
-    },
-    {
-      "location": "लेख का अनुच्छेद 3; शीर्षक",
-      "severity": "minor",
-      "source_quote": "“We have not come experientially to holy desperation, the extremity which is God’s opportunity.”; “Desperation and Revival”",
-      "suggested_fix": "“हम अनुभव के स्तर पर उस पवित्र विकटता तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “विकटता और आध्यात्मिक जागृति”",
-      "translation_quote": "“हम अनुभव के स्तर पर उस पवित्र निराशा तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “निराशा और आध्यात्मिक जागृति”"
-    },
-    {
-      "location": "लेख का अनुच्छेद 7",
-      "severity": "minor",
-      "source_quote": "“When the saints become as desperate as the situation, something will happen!”",
-      "suggested_fix": "“जब संत परिस्थिति जितने ही विकट हालात में पहुँच जाएँगे, तब कुछ होगा!”",
-      "translation_quote": "“जब संत परिस्थिति जितने ही हताश हो जाएँगे, तब कुछ होगा!”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T10:11:10+00:00",
   "id": "85e60d0a0d4233a2da90c292cf073b33",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "hin",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9178c9befad3724a79c888f052f8fdeb55e0a49bf32d36d65c1de5c8c06191d6.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.561207,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "877d8e837b153e930f330ee74d650fe2ce78c79898d4f15236077ca1a17ffb8e",
   "translation_model_actual": "gpt-6.1-sol"
