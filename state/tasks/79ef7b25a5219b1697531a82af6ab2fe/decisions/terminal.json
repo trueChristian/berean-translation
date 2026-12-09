@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, seção “2. O BEM QUE A ORAÇÃO TRARÁ”, parágrafo iniciado por “Em suma”",
+      "severity": "major",
+      "source_quote": "“the promised restoration of the Church of God after the Babylonian captivity and the great apostasy occasioning it”",
+      "suggested_fix": "Reformule para deixar claro que a grande apostasia ocasionou o cativeiro, não a restauração: “buscar a prometida restauração da Igreja de Deus após o cativeiro babilônico, ocasionado pela grande apostasia”. Ajuste a continuação da frase para manter a ideia de que essa busca é chamada de “buscar a Deus e procurá-lo”.",
+      "translation_quote": "“buscar a prometida restauração da Igreja de Deus após o cativeiro babilônico; e a grande apostasia que a ocasionou é chamada de ‘buscar a Deus e procurá-lo’”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[2]: source /article[1]/figure[1]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/639e07b3-9b8a-4370-aa90-ac2def767907-1.jpg'))); translation /article[1]/figure[1]/img[1] ('start', 'img', (('alt', '<translated>'), ('src', '/images/articles/639e07b3-9b8a-4370-0aa90-ac2def767907-1.jpg')))",
+  "stage": "terminal"
+}

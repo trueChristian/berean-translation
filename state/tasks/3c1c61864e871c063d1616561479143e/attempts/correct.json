@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:26:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c5c62fa7-3024-4d4c-9aa9-de190736188c\\\">\\n  <p class=\\\"poem\\\"><strong><em>מוקף בענני מצוקה,<br>\\nונפתה לוותר על כל תקווה,<br>\\nאני נכסף לאור פניך,<br>\\nכדי שאזהר ביופייך.<br>\\nמיואש מהמתנה כה ארוכה,<br>\\nאני כורע לרגליך תחת משאי;<br>\\nבקול קינה אני שופך את שירי,<br>\\nומושיט את ידיי אל אלוהים.</em></strong></p>\\n  <p class=\\\"poem\\\"><strong><em>האר, אדון, ופחדי יחלוף;<br>\\nהחל עליי את דם הכפרה;<br>\\nוהובל אותי אל ישוע לשלום,<br>\\nהצור הגבוה ממני.<br>\\nדבר, מושיע, כי קולך ערב;<br>\\nנעים לחזות בנוכחותך;<br>\\nאני צמא לרוחך, בזעקות<br>\\nובאנחות שאין לתאר.</em></strong></p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"מוקף\"}",
+    "content_bytes": 948,
+    "content_evidence_truncated": false,
+    "content_sha256": "a580a9ee0a6d524e6e3738fd35c1baee4fd8df83b1090737b2c4d193be17edc7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 556,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 254,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1506,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2065
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

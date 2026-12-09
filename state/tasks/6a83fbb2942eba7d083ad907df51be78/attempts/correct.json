@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:26:58+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"c802cb5c-a80a-4f32-bd6b-5ec2d5be3670\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-1.png\\\" alt=\\\"Παρτιτούρα και στίχοι για το «Ζωντανό Νερό»\\\">\\n  </figure>\\n\\n  <p>Να μη κατοχυρωθεί με πνευματικά δικαιώματα.</p>\\n\\n  <h2>Σχετικά με το τραγούδι στην απέναντι σελίδα ...</h2>\\n  <figure>\\n    <img src=\\\"/images/articles/c802cb5c-a80a-4f32-bd6b-5ec2d5be3670-2.jpg\\\" alt=\\\"Η οικογένεια Χούβερ συγκεντρωμένη σε εξωτερικό χώρο\\\">\\n  </figure>\\n  <p>Ο Τίμοθι και η Τζόαν Χούβερ ζουν κοντά στο Μάιερσταουν της Πενσιλβάνια, όπου καλλιεργούν και πωλούν βιολογικά προϊόντα. Εκείνοι και τα δέκα παιδιά τους συμμετέχουν στη Χριστιανική Κοινότητα «Αρμονία», που βρίσκεται κοντά τους.</p>\\n  <p>Αυτό το τραγούδι γεννήθηκε ένα πρωί Κυριακής, όταν ο Τίμοθι πήγε να κάνει τις δουλειές του στον αχυρώνα, προσευχόμενος, στοχαζόμενος και ζητώντας κατεύθυνση για τη ζωή του. Όταν επέστρεψε στο σπίτι τραγουδώντας αυτό το τραγούδι, η γυναίκα του τον ρώτησε: «Ποιος σου έμαθε αυτό το τραγούδι;» «Ο Κύριος», της απάντησε.</p>\\n  <p>Ο αδελφός του Τίμοθι, ο Τζον Ντέιβιντ, και η αδελφή του, η Έντνα, βοήθησαν με τη μουσική σημειογραφία και την αρμονία.</p>\\n</article>\",\"section\":\"Ο λαός του Θεού συνεχίζει να τραγουδά\",\"subtitle\":null,\"title\":\"Ζωντανό Νερό\"}",
+    "content_bytes": 2048,
+    "content_evidence_truncated": false,
+    "content_sha256": "30083319eced7a80a149128518785b2f428364873c9d55f20bf0b191ceebca50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 118,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1820,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2502
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

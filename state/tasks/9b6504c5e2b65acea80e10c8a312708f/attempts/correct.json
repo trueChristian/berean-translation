@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:27:03+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b820707c-fd83-47f5-b3da-d1e0aac6db2e\\\">\\n  <p><strong>Dit zijn de 22 vragen die de leden van John Wesleys Holy Club meer dan 200 jaar geleden elke dag tijdens hun persoonlijke gebeden aan zichzelf stelden:</strong></p>\\n  <p>Wek ik bewust of onbewust de indruk dat ik beter ben dan ik werkelijk ben? Met andere woorden: ben ik een huichelaar?</p>\\n  <p>Ben ik eerlijk in al mijn daden en woorden, of overdrijf ik?</p>\\n  <p>Vertel ik vertrouwelijk aan iemand anders door wat mij in vertrouwen is verteld?</p>\\n  <p>Kan men mij vertrouwen?</p>\\n  <p>Ben ik slaaf van kleding, vrienden, werk of gewoonten?</p>\\n  <p>Ben ik me overdreven bewust van mezelf, heb ik zelfmedelijden of praat ik mijn eigen gedrag goed?</p>\\n  <p>Leefde de Bijbel vandaag in mij?</p>\\n  <p>Neem ik elke dag de tijd om de Bijbel tot mij te laten spreken?</p>\\n  <p>Beleef ik vreugde aan het gebed?</p>\\n  <p>Wanneer heb ik voor het laatst met iemand anders over mijn geloof gesproken?</p>\\n  <p>Bid ik over het geld dat ik uitgeef?</p>\\n  <p>Ga ik op tijd naar bed en sta ik op tijd op?</p>\\n  <p>Gehoorzaam ik God ergens niet in?</p>\\n  <p>Sta ik erop iets te doen waarover mijn geweten onrustig is?</p>\\n  <p>Ben ik op enig gebied van mijn leven verslagen?</p>\\n  <p>Ben ik jaloers, onzuiver, kritisch, prikkelbaar, lichtgeraakt of wantrouwig?</p>\\n  <p>Hoe besteed ik mijn vrije tijd?</p>\\n  <p>Ben ik trots?</p>\\n  <p>Dank ik God dat ik niet ben zoals andere mensen, vooral niet zoals de farizeeër die de tollenaar verachtte?</p>\\n  <p>Is er iemand voor wie ik bang ben, die ik niet mag, die ik verstoot, bekritiseer, jegens wie ik wrok koester of die ik negeer? Zo ja, wat doe ik daaraan?</p>\\n  <p>Mopper of klaag ik voortdurend?</p>\\n  <p>Is Christus voor mij een realiteit?</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Een test voor zelfonderzoek\"}",
+    "content_bytes": 1881,
+    "content_evidence_truncated": false,
+    "content_sha256": "9d9f56e17c0133c6e66418fd52cabfc36a06339f3fb6df4acc104a04e1a58bbe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 213,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2202,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3028
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}

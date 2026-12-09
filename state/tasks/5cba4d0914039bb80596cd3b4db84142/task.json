@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7b317306e9f3461283fa4bca9f3008b8",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -48,9 +47,30 @@
         },
         "total_tokens": 6814
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 2560,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6019,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6016,
+          "cached_tokens": 0
+        },
+        "total_tokens": 8579
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[46]: source /article[1]/p[15]/em[1] ('start', 'em', ()); translation /article[1]/p[15] ('end', 'p')",
+  "failure_kind": "invalid_result",
   "findings": [
     {
       "location": "Paragraph beginning “Vi claramente que estava...”",
@@ -67,6 +87,7 @@
       "translation_quote": "“Quero perder minha alma e meu Deus por uma vaidade vazia e maligna que em breve desaparecerá?”"
     }
   ],
+  "finished_at": "2026-12-09T00:26:57+00:00",
   "id": "5cba4d0914039bb80596cd3b4db84142",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "por",
@@ -175,7 +196,7 @@
     "total_reserved_usd": 0.0886,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1136a65236173376b89db6f27d98cfcea9894ce975c248aeb13bcd0c8b730ca8",
   "translation_model_actual": "gpt-6-luna"

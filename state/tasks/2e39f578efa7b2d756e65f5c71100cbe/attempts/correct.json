@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:26:52+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b820707c-fd83-47f5-b3da-d1e0aac6db2e\\\">\\n  <p><strong>Dies sind die 22 Fragen, die sich die Mitglieder von John Wesleys Holy Club vor über 200 Jahren bei ihren täglichen persönlichen Andachten stellten:</strong></p>\\n  <p>Erwecke ich bewusst oder unbewusst den Eindruck, besser zu sein, als ich wirklich bin? Mit anderen Worten: Bin ich ein Heuchler?</p>\\n  <p>Bin ich in all meinem Tun und Reden ehrlich, oder übertreibe ich?</p>\\n  <p>Gebe ich vertraulich weiter, was mir jemand im Vertrauen erzählt hat?</p>\\n  <p>Kann man mir vertrauen?</p>\\n  <p>Bin ich ein Sklave meiner Kleidung, meiner Freunde, meiner Arbeit oder meiner Gewohnheiten?</p>\\n  <p>Bin ich selbstbezogen, selbstmitleidig oder selbstgerecht?</p>\\n  <p>Hat die Bibel heute in mir gelebt?</p>\\n  <p>Nehme ich mir jeden Tag Zeit, damit sie zu mir sprechen kann?</p>\\n  <p>Freue ich mich am Gebet?</p>\\n  <p>Wann habe ich zuletzt mit jemand anderem über meinen Glauben gesprochen?</p>\\n  <p>Bete ich über das Geld, das ich ausgebe?</p>\\n  <p>Gehe ich rechtzeitig ins Bett und stehe ich rechtzeitig auf?</p>\\n  <p>Ungehorsam ich Gott in irgendeiner Sache?</p>\\n  <p>Bestehe ich darauf, etwas zu tun, wobei mein Gewissen unruhig ist?</p>\\n  <p>Bin ich in irgendeinem Bereich meines Lebens besiegt?</p>\\n  <p>Bin ich eifersüchtig, unrein, kritisch, reizbar, empfindlich oder misstrauisch?</p>\\n  <p>Wie verbringe ich meine freie Zeit?</p>\\n  <p>Bin ich stolz?</p>\\n  <p>Danke ich Gott dafür, dass ich nicht bin wie andere Menschen, besonders wie der Pharisäer, der den Zöllner verachtete?</p>\\n  <p>Gibt es jemanden, vor dem ich Angst habe, den ich nicht mag, verleugne, kritisiere, dem ich etwas nachtrage oder den ich missachte? Wenn ja, was tue ich dagegen?</p>\\n  <p>Jammere oder beklage ich mich ständig?</p>\\n  <p>Ist Christus für mich Wirklichkeit?</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Ein Test zur Selbstprüfung\"}",
+    "content_bytes": 1956,
+    "content_evidence_truncated": false,
+    "content_sha256": "c195efec470a18dc9b027e34462e511eaccfca8971bae0d2903ba1576d42ac28",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2169,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2773
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
