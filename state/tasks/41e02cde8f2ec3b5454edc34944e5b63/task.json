@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "1b70b00b28e34fd08c760e611564c3ac",
   "campaign": "auto-692f650b1f2d5b32816e0caea242158c103b2c35dda0791ae461552cf52b275c",
   "created_at": "2026-12-07T09:24:39+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 8470
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1042,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 909,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8824,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7721,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9866
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "First body paragraph; later paragraph beginning “Maintaining the attitude…”",
+      "severity": "minor",
+      "source_quote": "“calls His disciples to be first of all doers” / “as doers”",
+      "suggested_fix": "Replace “doers” with “doeners” in both places.",
+      "translation_quote": "“roep sy dissipels in die eerste plek daartoe om doers te wees” / “op ons regmatige plek as doeners te bly”"
+    }
+  ],
+  "finished_at": "2026-12-09T12:49:21+00:00",
   "id": "41e02cde8f2ec3b5454edc34944e5b63",
   "issue_id": "05538f8e-6560-5f96-b313-890e87c05daf",
   "language": "afr",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/32709e9e1ee997edaa9434162a212908742319d7ee3ae5bc20e75ad2766e917f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ebe7ecab4743984d98acf839285c9c41a9c35b253dfb10d6a7c258ac09968d3c",
   "translation_model_actual": "gpt-6-luna"

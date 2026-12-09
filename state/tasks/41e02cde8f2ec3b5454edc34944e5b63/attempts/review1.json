@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T12:49:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First body paragraph; later paragraph beginning “Maintaining the attitude…”\",\"severity\":\"minor\",\"source_quote\":\"“calls His disciples to be first of all doers” / “as doers”\",\"suggested_fix\":\"Replace “doers” with “doeners” in both places.\",\"translation_quote\":\"“roep sy dissipels in die eerste plek daartoe om doers te wees” / “op ons regmatige plek as doeners te bly”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 476,
+    "content_evidence_truncated": false,
+    "content_sha256": "aec8c59192335834497268e27fff3937014089689afcbfa0d6eb1cb72332893c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1042,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 909,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8824,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7721,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9866
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
