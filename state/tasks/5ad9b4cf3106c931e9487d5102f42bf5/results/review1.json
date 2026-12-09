@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "75bf7f18-58be-4a45-a894-d1691ee1e4e8",
+    "response_id": "chatcmpl-EtGYrAbCGq4JQGFqY6dGri4NwtjcG",
+    "usage": {
+      "completion_tokens": 811,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3310,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2207,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4121
+    }
+  },
+  "received_at": "2026-12-09T18:35:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف",
+        "severity": "minor",
+        "source_quote": "what it would have been like to have been part of the “we” of Michael Sattler’s congregation at Horb",
+        "suggested_fix": "’کبھی کبھی میں سوچتا ہوں کہ ہورب میں مائیکل سیٹلر کی جماعت کے ’ہم‘ کا حصہ بننا، یا زیورخ میں کونراڈ گریبل کے پیروکاروں کے ’ہم‘ کا حصہ بننا کیسا ہوتا۔‘",
+        "translation_quote": "ہورب میں مائیکل سیٹلر کی جماعت، یا زیورخ میں کونراڈ گریبل کے پیروکاروں کے گروہ کا حصہ بننا کیسا ہوتا۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

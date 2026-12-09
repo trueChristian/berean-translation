@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "846e5a92-1078-4437-a7b0-895d449d2dea",
+    "response_id": "chatcmpl-EtGYfWcu5dlAWc1DDNSsvKFkEjluy",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11248
+    }
+  },
+  "received_at": "2026-12-09T18:35:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Einleitung, Absatz 2",
+        "severity": "minor",
+        "source_quote": "because it was losing the true faith",
+        "suggested_fix": "weil dieser den wahren Glauben verlor",
+        "translation_quote": "weil dieser den wahren Glauben preisgab"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

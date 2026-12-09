@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7355a911-0d65-45aa-ad5f-9afe8ff904f0",
+    "response_id": "chatcmpl-EtGYNma73YHFLsnX0AhWPi7mCesId",
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11825,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10722,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12945
+    }
+  },
+  "received_at": "2026-12-09T18:35:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Origen quotation",
+        "severity": "major",
+        "source_quote": "“the man who seems to marry who has been divorced does not marry her, but… he commits adultery with her”",
+        "suggested_fix": "যেমন কোনো নারীর পূর্বতন স্বামী জীবিত থাকলে, সে একজন পুরুষের সঙ্গে বিবাহিত বলে মনে হলেও ব্যভিচারিণী; তেমনি যে পুরুষ তালাকপ্রাপ্তা নারীকে বিয়ে করছে বলে মনে হয়, সে তাকে বিয়ে করে না; বরং আমাদের ত্রাণকর্তার ঘোষণানুসারে, তার সঙ্গে ব্যভিচার করে (মথি-বিষয়ক ভাষ্য, ১৪)।",
+        "translation_quote": "“যেমন কোনো নারীর পূর্বতন স্বামী জীবিত থাকলে, সে একজন পুরুষের সঙ্গে বিবাহিত বলে মনে হলেও ব্যভিচারিণী; তেমনি যে পুরুষকে তালাক দেওয়া হয়েছে, তাকে বিয়ে করছে বলে মনে হয় এমন পুরুষও তাকে বিয়ে করে না; বরং আমাদের ত্রাণকর্তার ঘোষণানুসারে, তার সঙ্গে ব্যভিচার করে (মথি-বিষয়ক ভাষ্য, ১৪)।”"
+      },
+      {
+        "location": "শেষ অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“shouting from a crumbling facade”",
+        "suggested_fix": "“ধসে পড়া সম্মুখভাগ থেকে চিৎকার করতে”",
+        "translation_quote": "“ধসে পড়া মুখোশের ওপর দাঁড়িয়ে চিৎকার করতে হবে”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

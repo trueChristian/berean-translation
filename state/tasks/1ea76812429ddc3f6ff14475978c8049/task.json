@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4761
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 379,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5115,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4012,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5494
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, প্রথম তালিকার ২য় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“where you are chained to those calamities, which in a free condition you might overrun.”",
+      "suggested_fix": "“যেখানে এমন দুর্দশার শৃঙ্খলে বাঁধা থাকবেন, যা স্বাধীন অবস্থায় পেছনে ফেলে এগিয়ে যেতে পারতেন।”",
+      "translation_quote": "“যেখানে এমন দুর্দশার শৃঙ্খলে বাঁধা থাকবেন, যা স্বাধীন অবস্থায় এড়িয়ে যেতে পারতেন।”"
+    },
+    {
+      "location": "HTML, প্রথম তালিকার ৫ম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“Your children and domestic helpers will take example by you; or think they are at liberty to do what they list, when they find you taken up with such work between yourselves”",
+      "suggested_fix": "“আপনাদের সন্তান ও গৃহকর্মীরা আপনাদের দেখে শিখবে; অথবা আপনাদের নিজেদের মধ্যে এমন কাজে ব্যস্ত দেখে ভাববে, তাদের যা ইচ্ছা তা করার স্বাধীনতা আছে।”",
+      "translation_quote": "“আপনাদের সন্তান ও গৃহকর্মীরা আপনাদের দেখে শিখবে; অথবা আপনাদের নিজেদের মধ্যে এমন কাজে মগ্ন দেখে ভাববে, যা খুশি করার স্বাধীনতা তাদের আছে।”"
+    },
+    {
+      "location": "HTML, দ্বিতীয় তালিকার ২য় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“you must resolve to bear and use them accordingly.”",
+      "suggested_fix": "“তাকে সেই অনুযায়ী সহ্য করা ও তার সঙ্গে আচরণ করার সংকল্প করতে হবে।”",
+      "translation_quote": "“তাকে সেই অনুযায়ী সহ্য করা ও ব্যবহার করার সংকল্প করতে হবে।”"
+    }
+  ],
   "id": "1ea76812429ddc3f6ff14475978c8049",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ben",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a599515bb013911da14d23ac4bf081873589379b3b7c2107c179a47e01181745.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087778,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "d56d59ffd99a13e3a5c093d6b7918247935bced6b382c6794d0499c7d2048f60",
   "translation_model_actual": "gpt-6-luna"

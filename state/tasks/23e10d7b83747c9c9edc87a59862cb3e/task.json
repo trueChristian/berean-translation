@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5984
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1155,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 836,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6314,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5211,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7469
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article paragraph beginning «Пытаясь понять жизнь и историю автора гимнов»",
+      "severity": "major",
+      "source_quote": "Being single into his 40s, he had hopes of someday having a happy marriage.",
+      "suggested_fix": "«Оставаясь холостым и в свои сорок с лишним лет, он надеялся когда-нибудь обрести счастливый брак.»",
+      "translation_quote": "«Вплоть до сорока лет он оставался холост и надеялся когда-нибудь обрести счастливый брак.»"
+    },
+    {
+      "location": "Lyrics, stanza 13",
+      "severity": "minor",
+      "source_quote": "For, oh, eternity’s too short / To utter all Thy praise!",
+      "suggested_fix": "«Ибо, о, вечности слишком мало, / чтобы воздать Тебе всю хвалу!»",
+      "translation_quote": "«ибо, о, и вечности слишком мало, / чтобы изречь всю хвалу Тебе!»"
+    },
+    {
+      "location": "Final article paragraph, quotation describing Addison’s religion",
+      "severity": "minor",
+      "source_quote": "he appears neither weakly credulous nor wantonly skeptical",
+      "suggested_fix": "«он не кажется ни чрезмерно доверчивым, ни безрассудно скептичным»",
+      "translation_quote": "«он не кажется ни слабоверным, ни безрассудно скептичным»"
+    }
+  ],
   "id": "23e10d7b83747c9c9edc87a59862cb3e",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088399,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

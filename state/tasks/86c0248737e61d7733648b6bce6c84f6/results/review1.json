@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e2346c9-4fb0-4a2d-8579-fc79d44b25a2",
+    "response_id": "chatcmpl-EtGYeiiyEOfRImxwzP2cKUG4yOnzl",
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 557,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10472,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9369,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11433
+    }
+  },
+  "received_at": "2026-12-09T18:35:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Eerste citaat over het aanstellen van oudsten",
+        "severity": "major",
+        "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+        "suggested_fix": "Vervang de verwijzing door (Hand 14:23); de geciteerde passage gaat over het aanstellen van oudsten en staat in Handelingen 14:23, niet in Romeinen.",
+        "translation_quote": "“En nadat zij in elke gemeente oudsten hadden aangesteld...” (Ro 13:23)"
+      },
+      {
+        "location": "Citaat over Mozes, Num 12:1–10",
+        "severity": "major",
+        "source_quote": "“My servant Moses is not so”",
+        "suggested_fix": "Wijzig dit in: “Maar met Mijn dienaar Mozes is dat anders; hij is trouw in heel Mijn huis.”",
+        "translation_quote": "“Maar zo benadert Mijn dienaar Mozes zich niet; hij is trouw in heel Mijn huis.”"
+      },
+      {
+        "location": "Citaat bij ‘3. Steun’",
+        "severity": "minor",
+        "source_quote": "“that the word of the Lord may have free course”",
+        "suggested_fix": "Overweeg “opdat het Woord van de Heere ongehinderd voortgang vindt” om de nadruk op vrije, ongehinderde verspreiding weer te geven.",
+        "translation_quote": "“opdat het Woord van de Heere zich snel verspreidt”"
+      },
+      {
+        "location": "Alinea na ‘Vergelijk uw leven met de Schrift’",
+        "severity": "minor",
+        "source_quote": "“Be willing to try to understand his point of view.”",
+        "suggested_fix": "Maak dit idiomatischer als: “Probeer zijn standpunt te begrijpen.”",
+        "translation_quote": "“Wees bereid zijn standpunt te proberen begrijpen.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

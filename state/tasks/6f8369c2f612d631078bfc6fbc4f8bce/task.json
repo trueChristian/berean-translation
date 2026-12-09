@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2859
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 864,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 738,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3117,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2014,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3981
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Title; final poem stanza, last line",
+      "severity": "minor",
+      "source_quote": "Thine All in All / “I am thine All in All.”",
+      "suggested_fix": "Use a natural Arabic rendering meaning “I am everything to you,” for example: title «أنا كلُّ شيءٍ لك» and final line «أنا لك كلُّ شيء.»",
+      "translation_quote": "أنا لك كلُّ شيءٍ في الكل"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:48+00:00",
   "id": "6f8369c2f612d631078bfc6fbc4f8bce",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ara",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/27e4ada9ed37aaf5c98ea6023dd252a432cf5743cc9e06cf172ca8ad3f714939.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086579,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b14d825f1e0f8f55867ba75eebff747eedf2de151b23c913e112e811715db61d",
   "translation_model_actual": "gpt-6-luna"

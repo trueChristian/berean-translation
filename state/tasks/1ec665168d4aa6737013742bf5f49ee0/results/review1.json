@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5cd363aa-22c2-42f5-885d-89d895636c4f",
+    "response_id": "chatcmpl-EtGYlM1w30sX9lRZqtVol34HhVhfz",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2804,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1701,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3595
+    }
+  },
+  "received_at": "2026-12-09T18:35:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första stycket och stycket med Robes bekännelse",
+        "severity": "minor",
+        "source_quote": "“your people”; “my people”; “with my people”",
+        "suggested_fix": "Använd ett naturligare svenskt uttryck för församlingen eller dem han ansvarade för, till exempel ”din församling”, ”min församling” och ”min församling” i motsvarande sammanhang.",
+        "translation_quote": "“dina människor”; “mina människor”; “med mina människor”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

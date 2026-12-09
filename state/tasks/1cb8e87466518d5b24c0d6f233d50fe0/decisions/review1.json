@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 6, цитата из 2 Петра 3:18",
+      "severity": "major",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "Заменить цитату на: «возрастать в благодати и познании Господа Иисуса Христа»",
+      "translation_quote": "«возрастать в благодати и познании Господа нашего и Спасителя Иисуса Христа»"
+    },
+    {
+      "location": "Абзац 8, цитата из Осии 4:1",
+      "severity": "minor",
+      "source_quote": "“the LORD hath a controversy with the inhabitants of the land”",
+      "suggested_fix": "Для более точной передачи смысла: «Господь ведёт тяжбу с жителями этой земли»",
+      "translation_quote": "«суд у Господа с жителями этой земли»"
+    },
+    {
+      "location": "Абзац 9, цитата из 2 Петра 1:3",
+      "severity": "major",
+      "source_quote": "“everything that pertains to life and godliness comes through the true knowledge of him who has called us”",
+      "suggested_fix": "Заменить цитату на: «всё, относящееся к жизни и благочестию, приходит через истинное познание Того, Кто призвал нас»",
+      "translation_quote": "«всё потребное для жизни и благочестия дано нам Божественною силою Его, через познание Призвавшего нас»"
+    },
+    {
+      "location": "Абзац 11, цитата о знании Бога",
+      "severity": "major",
+      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+      "suggested_fix": "Заменить цитату на: «Хотя они знали Бога, они не желали держать Его в своих мыслях»",
+      "translation_quote": "«Хотя они знали Бога, они не прославили Его как Бога»"
+    },
+    {
+      "location": "Абзац 6",
+      "severity": "minor",
+      "source_quote": "“God summarizes all of eternal life with these words”",
+      "suggested_fix": "Исправить грамматическое согласование: «Бог подытоживает этими словами всю вечную жизнь»",
+      "translation_quote": "«Бог подытоживает этим словами всю вечную жизнь»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

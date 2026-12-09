@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Summary of Early Church Doctrine, paragraph beginning “The Church must charge…”\",\"severity\":\"minor\",\"source_quote\":\"“all persons who are in possession of another living person’s former husband or wife”\",\"suggested_fix\":\"Die Kerk moet almal wat ’n ander lewende persoon se voormalige man of vrou in hulle sorg het, van egbreuk aankla (Basilius).\",\"translation_quote\":\"“almal wat ’n ander lewende persoon se voormalige man of vrou aan hulle verbind het”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 551,
+    "content_evidence_truncated": false,
+    "content_sha256": "cb5dd938c3e516aea2e0fc1b492f58bc7b23ec6e445d5e69984c619e628d9d7e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11990
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Όλη αυτή την ώρα…»",
+      "severity": "minor",
+      "source_quote": "“Her bright-eyed little ones sat reverently beside her.”",
+      "suggested_fix": "«Τα μικρά της, με τα φωτεινά τους μάτια, κάθονταν ευλαβικά δίπλα της.»",
+      "translation_quote": "«Τα φωτεινά ματάκια των παιδιών της κάθονταν ευλαβικά δίπλα της.»"
+    },
+    {
+      "location": "HTML, paragraph beginning «Αυτή η μαμά είναι πραγματικό πρόσωπο.»",
+      "severity": "minor",
+      "source_quote": "“She is their best friend and that they are hers.”",
+      "suggested_fix": "«Ξέρουν πως είναι η καλύτερή τους φίλη και πως κι εκείνη είναι η δική τους.»",
+      "translation_quote": "«Ξέρουν πως είναι η καλύτερή τους φίλη και πως κι εκείνα είναι δικά της.»"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“With God all things are possible.”",
+      "suggested_fix": "«Μαζί με τον Θεό όλα είναι δυνατά.»",
+      "translation_quote": "«Για τον Θεό όλα είναι δυνατά»."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

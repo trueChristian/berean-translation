@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f69e43b4-c178-44bc-b863-3e7e782542fe",
+    "response_id": "chatcmpl-EtGYkJPbjsZmrlnYtrA9dLdP5RK1F",
+    "usage": {
+      "completion_tokens": 1268,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6556
+    }
+  },
+  "received_at": "2026-12-09T18:36:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 1",
+        "severity": "major",
+        "source_quote": "“After a busy day spent in your duties to others”",
+        "suggested_fix": "“Baada ya siku yenye shughuli nyingi katika kutimiza wajibu wenu kwa wengine”",
+        "translation_quote": "“Baada ya siku yenye shughuli nyingi za kuwahudumia wengine”"
+      },
+      {
+        "location": "Article, paragraph 2",
+        "severity": "major",
+        "source_quote": "“We take for granted that since we know this truth, we shall act on what we know. Yet, because we take it for granted, we are not watchful, and we therefore forget it.”",
+        "suggested_fix": "“Tunachukulia kuwa ni jambo la hakika kwamba kwa kuwa tunaujua ukweli huu, tutatenda kulingana na tunachojua. Hata hivyo, kwa kuwa tunauchukulia kuwa ni jambo la hakika, hatuko macho, na kwa hiyo tunauusahau.”",
+        "translation_quote": "“Tunajiaminisha kuwa kwa kuwa tunajua ukweli huu, tutatenda kulingana na tunachokijua. Lakini kwa sababu tunalichukulia kuwa jambo la kawaida, hatuko macho, na hivyo tunalisahau.”"
+      },
+      {
+        "location": "Article, paragraph 3",
+        "severity": "major",
+        "source_quote": "“Yet, how could anyone be said to really depend upon God who lies down to sleep each night with merely a formal prayer to God to protect him, yet all the while scarcely thinking but that He will protect him without any prayer at all?”",
+        "suggested_fix": "“Hata hivyo, mtu anayelala kila usiku baada tu ya kutoa sala ya mazoea ya kumwomba Mungu amlinde, huku akiamini karibu bila kufikiri kwamba Mungu atamlinda hata bila sala yoyote, anawezaje kusemwa kuwa anamtegemea Mungu kweli?”",
+        "translation_quote": "“Hata hivyo, mtu anawezaje kusemwa kuwa anamtegemea Mungu kweli ikiwa kila usiku analala baada tu ya kumwomba Mungu rasmi amlinde, huku wakati wote akifikiri kwa shida tu kwamba Yeye atamlinda bila maombi yoyote?”"
+      },
+      {
+        "location": "Article, paragraph 4",
+        "severity": "major",
+        "source_quote": "“they hoped that they should somehow do right almost through the very wish and intention of doing it.”",
+        "suggested_fix": "“walitumaini kwamba kwa namna fulani wangeweza kutenda lililo sawa karibu kwa kutaka na kukusudia tu kufanya hivyo.”",
+        "translation_quote": "“walitumaini kwamba kwa namna fulani wangeweza kutenda lililo sawa kwa kutaka na kukusudia tu kufanya hivyo.”"
+      },
+      {
+        "location": "Article, paragraph 5",
+        "severity": "major",
+        "source_quote": "“They are the deeds that a good heathen might have done, being done with perhaps as little thought of the grace of Christ as those of the very heathen.”",
+        "suggested_fix": "“Ni matendo ambayo mtu mwema wa kipagani angeweza kufanya; yanafanywa labda bila kufikiria neema ya Kristo hata kidogo kama matendo ya wapagani wenyewe.”",
+        "translation_quote": "“Ni matendo ambayo mtu mwema wa kipagani angeweza kufanya, yakifanywa labda bila kufikiria neema ya Kristo hata kidogo kuliko vile wapagani wenyewe wanavyofikiri.”"
+      },
+      {
+        "location": "Article, paragraph 6, first list item",
+        "severity": "major",
+        "source_quote": "“Pray without ceasing, in everything give thanks.”",
+        "suggested_fix": "“Ombeni bila kukoma, shukuruni katika kila jambo.”",
+        "translation_quote": "“Ombeni bila kukoma, shukuruni kwa kila jambo.”"
+      },
+      {
+        "location": "Article, paragraph 8",
+        "severity": "major",
+        "source_quote": "“The Apostle says that someone who does not sin with his mouth ‘is a perfect man.’”",
+        "suggested_fix": "“Mtume anasema kwamba mtu asiyetenda dhambi kwa kinywa chake ‘ni mtu mkamilifu.’”",
+        "translation_quote": "“Mtume anasema kwamba mtu asiyetenda dhambi kwa kinywa chake ‘ni mtu mkamilifu.’”"
+      },
+      {
+        "location": "Article, paragraph 8",
+        "severity": "major",
+        "source_quote": "“Who really thinks that he can speak on those subjects without displeasing God by pride, or unloving, or irreverent thoughts or words?”",
+        "suggested_fix": "“Ni nani kweli anayefikiri kwamba anaweza kuzungumza kuhusu mada hizo bila kumchukiza Mungu kwa kiburi, au kwa mawazo au maneno yasiyo na upendo au yasiyo na heshima?”",
+        "translation_quote": "“Ni nani kweli anayefikiri kwamba anaweza kuzungumza kuhusu mada hizo bila kumchukiza Mungu kwa kiburi, au kwa mawazo au maneno yasiyo na upendo au yasiyo na heshima?”"
+      },
+      {
+        "location": "Article, paragraph 9",
+        "severity": "major",
+        "source_quote": "“In this way, they can cast back their own faults upon God.”",
+        "suggested_fix": "“Kwa njia hii, wanaweza kuyarudishia Mungu lawama za makosa yao wenyewe.”",
+        "translation_quote": "“Kwa njia hii, wanaweza kuyarudisha makosa yao wenyewe kwa Mungu.”"
+      },
+      {
+        "location": "Article, paragraph 10",
+        "severity": "major",
+        "source_quote": "“The Reward to Whom we look for all things that were done through Him and unto Him.”",
+        "suggested_fix": "“Thawabu ambaye tunamtazamia kwa ajili ya mambo yote yaliyotendwa kupitia kwake na kwa ajili yake.”",
+        "translation_quote": "“Thawabu tunayoitegemea kwa mambo yote yaliyotendwa kupitia kwake na kwa ajili yake.”"
+      },
+      {
+        "location": "Article, paragraph 11",
+        "severity": "major",
+        "source_quote": "“The Redeemer in Whom is your strength.”",
+        "suggested_fix": "“Mkombozi ambaye ndani yake mna nguvu yako.”",
+        "translation_quote": "“Mkombozi ambaye ndani yake mna nguvu yako.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

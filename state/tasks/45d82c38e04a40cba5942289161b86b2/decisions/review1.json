@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Kesimpulan, kutipan Lukas 3:21–23",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+      "suggested_fix": "Ganti bagian akhir kutipan menjadi: “Yesus sendiri berumur kira-kira tiga puluh tahun . . . ”",
+      "translation_quote": "“Ketika memulai pelayanan-Nya, Yesus berumur kira-kira tiga puluh tahun . . . ”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

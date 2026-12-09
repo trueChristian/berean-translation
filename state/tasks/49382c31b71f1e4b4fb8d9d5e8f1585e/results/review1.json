@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7e63f2f3-2a1e-4045-899c-8d6c5fb3e27c",
+    "response_id": "chatcmpl-EtGYC8ngfNdbyiJ2rcJOsjXvqwNee",
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2807,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1704,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3574
+    }
+  },
+  "received_at": "2026-12-09T18:35:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "PASTOR, IF YOU ARE SHARING you are not caring for your people.",
+        "suggested_fix": "PREDIKANT, ALS U DEELT, ZORGT U NIET VOOR UW MENSEN.",
+        "translation_quote": "PREDIKANT, ALS U ALLEEN MAAR DEELT, ZORGT U NIET VOOR UW MENSEN."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

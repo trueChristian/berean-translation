@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First poem stanza, second line\",\"severity\":\"minor\",\"source_quote\":\"Home-keeping hearts are happiest;\",\"suggested_fix\":\"Wer daheim bleibt, ist am glücklichsten;\",\"translation_quote\":\"Wer daheim bleibt, ist am glücklichsten dazu;\"},{\"location\":\"Second poem stanza, third line\",\"severity\":\"minor\",\"source_quote\":\"And are baffled and beaten and blown about\",\"suggested_fix\":\"und werden verwirrt, geschlagen und umhergetrieben\",\"translation_quote\":\"und werden vereitelt, geschlagen und umhergetrieben\"},{\"location\":\"Third poem stanza, second line\",\"severity\":\"minor\",\"source_quote\":\"The bird is safest in its nest;\",\"suggested_fix\":\"Der Vogel ist am sichersten in seinem Nest;\",\"translation_quote\":\"Der Vogel ist sicherer in seinem Nest;\"}],\"findings_complete\":true,\"passed\":true,\"score\":95}",
+    "content_bytes": 814,
+    "content_evidence_truncated": false,
+    "content_sha256": "24725da3b5607728b858971f083f86ead82691c16ec36dc11aa936d77b38f75c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2856
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

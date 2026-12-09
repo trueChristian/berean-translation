@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5891
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 970,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 811,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6245,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5142,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7215
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "source.html opening paragraph; corresponding translation paragraph",
+      "severity": "minor",
+      "source_quote": "He needs power to get him going, and that right fast.",
+      "suggested_fix": "그에게는 출발할 힘이 필요했을 것이고, 그것도 아주 빨리 움직일 힘이 필요했을 것입니다.",
+      "translation_quote": "그는 출발하는 데 힘이 필요했고, 그것도 아주 빨리 움직일 힘이 필요했습니다."
+    },
+    {
+      "location": "section metadata",
+      "severity": "minor",
+      "source_quote": "COME SEE",
+      "suggested_fix": "와서 보라",
+      "translation_quote": "COME SEE"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:41+00:00",
   "id": "63549cc69de5b9d7f1fd1424e63be66b",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/efb346751c204f563394c9ecec925ec3f2adb3d33f1228c648d2bc251cc2fa2b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088214,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8284333926370de64cb36eeb7cc7d55f38026242019002da5f5d31a818981b4e",
   "translation_model_actual": "gpt-6-luna"

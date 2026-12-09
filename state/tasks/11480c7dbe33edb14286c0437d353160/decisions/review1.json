@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “These people do not see their need of a Saviour”",
+      "severity": "major",
+      "source_quote": "“he who believeth not shall he damned”",
+      "suggested_fix": "غيّر «وإن من لا يؤمن يُدان» إلى «وإن من لا يؤمن يُدان ويُعاقَب» أو «وإن من لا يؤمن يهلك» لتوضيح معنى الإدانة بالعقاب والهلاك.",
+      "translation_quote": "«وإن من لا يؤمن يُدان»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

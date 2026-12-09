@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Miz. Frazzle section, parenthetical description\",\"severity\":\"minor\",\"source_quote\":\"Often in her frustration she puts off discipline until her husband comes home.\",\"suggested_fix\":\"হতাশায় প্রায়ই তিনি স্বামী বাড়ি ফেরা পর্যন্ত সন্তানদের শাসন করা স্থগিত রাখেন।\",\"translation_quote\":\"হতাশায় প্রায়ই তিনি শাসন করা স্বামী বাড়ি ফেরা পর্যন্ত পিছিয়ে দেন।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 683,
+    "content_evidence_truncated": false,
+    "content_sha256": "e814e5d5f319d1da3eb062760e455f33ecfc630d3d8fdf0d69e10a7f9c118849",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1038,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 906,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14292,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13189,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15330
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

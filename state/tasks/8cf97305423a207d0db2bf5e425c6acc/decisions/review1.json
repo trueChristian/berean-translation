@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "פסקה המתחילה „אנשים אלה אינם רואים שהם זקוקים למושיע”",
+      "severity": "major",
+      "source_quote": "“he who believeth not shall he damned”",
+      "suggested_fix": "„ומי שאינו מאמין יידון לעונש נצחי.”",
+      "translation_quote": "„ומי שאינו מאמין יידון.”"
+    },
+    {
+      "location": "הפסקה האחרונה",
+      "severity": "minor",
+      "source_quote": "“Awake, thou that sleepest”",
+      "suggested_fix": "„הקץ, אתה הישן” (או „התעורר, הישן”).",
+      "translation_quote": "„הקץָ, אתה הישן”"
+    },
+    {
+      "location": "פסקה המתחילה „התפללו, אני מתחנן בפניכם”",
+      "severity": "minor",
+      "source_quote": "“he cannot get there without conversion”",
+      "suggested_fix": "„אך אינו יכול להגיע לשם בלי חזרה בתשובה.”",
+      "translation_quote": "„אך אינו יכול להגיע לשם בלי המרה.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

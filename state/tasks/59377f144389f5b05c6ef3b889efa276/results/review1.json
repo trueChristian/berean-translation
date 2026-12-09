@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1714f1b0-5da0-4560-ac83-8917d11a9de4",
+    "response_id": "chatcmpl-EtGYowVlNPIX3h0ahwtSrASfnBpKM",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4215
+    }
+  },
+  "received_at": "2026-12-09T18:35:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Die tydskrif bevat artikels…”",
+        "severity": "minor",
+        "source_quote": "“articles from revival preachers and histories”",
+        "suggested_fix": "Replace “geskiedskrywers” with “geskiedeniswerke” or another phrase meaning historical works/accounts.",
+        "translation_quote": "“artikels deur herlewingspredikers en geskiedskrywers”"
+      },
+      {
+        "location": "Alt text for the second image",
+        "severity": "minor",
+        "source_quote": "“Fellowship building with people and bicycles”",
+        "suggested_fix": "Consider “Gemeenskapsgebou vir samekomste met mense en fietse” to retain the sense of a fellowship building.",
+        "translation_quote": "“Gemeenskapsgebou met mense en fietse”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

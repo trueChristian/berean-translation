@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "35d784ad-463d-4092-96be-ecb56454911f",
+    "response_id": "chatcmpl-EtGZ15WFrtiw4rBGzNBGFSCPu2n8x",
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 762,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6017
+    }
+  },
+  "received_at": "2026-12-09T18:35:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, Hosea 4:1 quotation",
+        "severity": "major",
+        "source_quote": "“because there is no truth, nor mercy, nor knowledge of God in the land”",
+        "suggested_fix": "Revise the quotation to preserve the printed meaning: “för det finns ingen sanning, ingen barmhärtighet och ingen kunskap om Gud i landet”",
+        "translation_quote": "“för det finns ingen trofasthet, ingen kärlek och ingen kunskap om Gud i landet”"
+      },
+      {
+        "location": "Paragraph 8, 2 Peter 1:3 quotation",
+        "severity": "major",
+        "source_quote": "“everything that pertains to life and godliness comes through the true knowledge of him who has called us”",
+        "suggested_fix": "Revise the quotation to express that everything pertaining to life and godliness comes through true knowledge, for example: “allt som hör till liv och gudsfruktan kommer genom den sanna kunskapen om honom som har kallat oss”",
+        "translation_quote": "“allt som leder till liv och gudsfruktan” kommer “genom kunskapen om honom som har kallat oss”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

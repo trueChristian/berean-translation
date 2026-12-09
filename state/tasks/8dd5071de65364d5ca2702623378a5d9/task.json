@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 13439
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 744,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 598,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13793,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12690,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14537
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "요약, 누가복음 3:21–23 인용",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+      "suggested_fix": "“예수께서는 약 서른 살쯤 되셨다 . . . ”",
+      "translation_quote": "“예수께서 사역을 시작하셨을 때 나이는 약 서른 살이었다 . . . ”"
+    }
+  ],
   "id": "8dd5071de65364d5ca2702623378a5d9",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.128496,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

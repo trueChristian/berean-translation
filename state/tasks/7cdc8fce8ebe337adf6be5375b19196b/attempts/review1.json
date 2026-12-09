@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“This would soon dissolve and impregnate the water.”\",\"suggested_fix\":\"“Sabuni hiyo ingeyeyuka upesi na kuchanganyika na maji.”\",\"translation_quote\":\"“Sabuni hiyo ingevunjika na kuchanganyika na maji upesi.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 353,
+    "content_evidence_truncated": false,
+    "content_sha256": "57ed49cd01f9b223176f09bd7594f9b0c14acc3e3ec2e30eb22221e5cc20160c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 997,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2844
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

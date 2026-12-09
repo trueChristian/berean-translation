@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 5206
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 964,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 777,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5482,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4379,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6446
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "문단 ‘한 가지는 분명합니다’의 첫 번째 인용문",
+      "severity": "major",
+      "source_quote": "“Wherefore brethren, having these promises, let us cleanse ourselves from all filthiness of the flesh.”",
+      "suggested_fix": "“그러므로 형제들아, 우리가 이런 약속을 가졌으니 육체의 모든 더러움에서 우리 자신을 깨끗하게 하자.”처럼 원문에 없는 ‘영’을 덧붙이지 않도록 수정하십시오.",
+      "translation_quote": "“그러므로 사랑하는 자들아, 우리가 이런 약속을 가졌으니 육과 영의 온갖 더러운 것에서 우리 자신을 깨끗하게 하자.”"
+    }
+  ],
   "id": "30d2f11d5306f26f6a6a5e5ae47dd5d0",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "kor",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1dd35ac16ac260c9507a324c497acf41cc4e744ab293703e7efcc7746ec4971.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08797,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9b40fe7894c030fbb6b3bfd37ae92260436ee4eb813586220ecec3b3837af94c",
   "translation_model_actual": "gpt-6-luna"

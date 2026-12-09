@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Whose business was it whether he repented or not?”",
+      "suggested_fix": "«¿De quién era asunto si se arrepentía o no?»",
+      "translation_quote": "«¿A quién le importaba si se arrepentía o no?»"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“a missionary to America”",
+      "suggested_fix": "«un misionero enviado a América»",
+      "translation_quote": "«un misionero en América»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

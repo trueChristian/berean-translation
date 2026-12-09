@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph",
+      "severity": "major",
+      "source_quote": "“a church that has no seminary-trained ministers”",
+      "suggested_fix": "Replace “keine ausgebildeten Seminaristen als Prediger” with “keine Prediger, die an einem theologischen Seminar ausgebildet wurden” to convey that the church has no ministers trained at seminary, not no seminary students serving as preachers.",
+      "translation_quote": "“eine Gemeinde, in der es keine ausgebildeten Seminaristen als Prediger gibt”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

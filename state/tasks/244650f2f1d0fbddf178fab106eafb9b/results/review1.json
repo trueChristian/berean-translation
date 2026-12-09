@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "19cea59c-5d33-486f-946f-95f8fd9c0b0f",
+    "response_id": "chatcmpl-EtGYNvJcBxtbRo7e61xkXIqqeLeyV",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5108,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4005,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5944
+    }
+  },
+  "received_at": "2026-12-09T18:35:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Én ting er sikkert»",
+        "severity": "major",
+        "source_quote": "“Wherefore brethren, having these promises, let us cleanse ourselves from all filthiness of the flesh.”",
+        "suggested_fix": "«Mine kjære, når vi har disse løftene, så la oss rense oss for all urenhet i kjødet.»",
+        "translation_quote": "«Mine kjære, når vi har disse løftene, så la oss rense oss for all urenhet på kropp og sjel.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

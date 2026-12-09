@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9a2e869-1f9c-4b1b-876c-ff42b9920841",
+    "response_id": "chatcmpl-EtGYYyBHecu71iUJdRt5VNoACLsoF",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3467,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2364,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4199
+    }
+  },
+  "received_at": "2026-12-09T18:34:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“silent Christians, negative Christians, Christians whose belief means little to them”",
+        "suggested_fix": "Replace “Wakristo wasio na msimamo” with “Wakristo wenye mtazamo hasi” to better preserve “negative Christians” in this list.",
+        "translation_quote": "“Wakristo walio kimya, Wakristo wasio na msimamo, Wakristo ambao imani yao haina maana kubwa kwao”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

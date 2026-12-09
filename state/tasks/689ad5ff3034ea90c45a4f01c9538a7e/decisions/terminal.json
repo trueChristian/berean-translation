@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, sección «Quimioterapia», párrafo sobre biopsias y marcadores genéticos",
+      "severity": "minor",
+      "source_quote": "cancer doctors test the biopsied cancer cells for genetic markers",
+      "suggested_fix": "«los oncólogos analizan las células cancerosas obtenidas mediante biopsia para detectar marcadores genéticos» refleja el original; no requiere corrección.",
+      "translation_quote": "los oncólogos analizan las células cancerosas obtenidas mediante biopsia para detectar marcadores genéticos"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

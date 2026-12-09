@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final stanza, line 3",
+      "severity": "major",
+      "source_quote": "How can I love perpetual ease, / Till altars burn and fruits increase?",
+      "suggested_fix": "איך אוכל לאהוב נוחות שאין לה קץ, / עד שיבערו המזבחות והפירות יתרבו?",
+      "translation_quote": "איך אוכל לאהוב נוחות שאין לה קץ, / כל עוד המזבחות בוערים והפירות מתרבים?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

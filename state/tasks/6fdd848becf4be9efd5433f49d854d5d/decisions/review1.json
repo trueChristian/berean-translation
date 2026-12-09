@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“a missionary to America who lived from 1903 to 1976”",
+      "suggested_fix": "«миссионера, служившего в Америке и жившего с 1903 по 1976 год»",
+      "translation_quote": "«миссионера, трудившегося в Америке с 1903 по 1976 год»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

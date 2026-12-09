@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "“耶户——布道家”段",
+      "severity": "minor",
+      "source_quote": "wearing sandwich boards",
+      "suggested_fix": "将“身穿 sandwich board 招牌”改为“身挂双面广告牌”或其他自然的中文表达。",
+      "translation_quote": "身穿 sandwich board 招牌"
+    },
+    {
+      "location": "“我们能从中学到什么？”段末",
+      "severity": "minor",
+      "source_quote": "Paul was “constrained by love”, not zeal.",
+      "suggested_fix": "将“被爱激励”改为“受爱所催逼”，以保留“constrained”的意思。",
+      "translation_quote": "保罗是“被爱激励”，而不是被热心驱使。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

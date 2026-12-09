@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац 4, цитата Еф. 4:11–12",
+      "severity": "major",
+      "source_quote": "“...for the work of the ministry”",
+      "suggested_fix": "Заменить фрагмент после многоточия на «... для дела служения», не добавляя слова о совершении святых.",
+      "translation_quote": "«... для совершения святых на дело служения»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Scribes, paragraph beginning “Nor to the side of the scribes”",
+      "severity": "major",
+      "source_quote": "“take the poor obedient Christ who:” and “[These scribes] take Him as their satisfaction”",
+      "suggested_fix": "将两处“满足”改为能表达赎罪意义的“赎罪的满足”，例如：“他们把那位贫穷、顺服的基督当作他们赎罪的满足……”以及“［这些文士］把祂当作他们赎罪的满足”。",
+      "translation_quote": "“他们把那位贫穷、顺服的基督拿来当作满足”以及“［这些文士］把祂当作他们的满足”"
+    },
+    {
+      "location": "Paragraph beginning “Yes, the Father must also be a fanatic”",
+      "severity": "major",
+      "source_quote": "“They make of Christ, after His humanity, what the pope has made out of the saints, namely a golden calf.”",
+      "suggested_fix": "改为：“他们把基督（就其人性而言）变成教皇把圣徒变成的东西，也就是一只金牛犊。”",
+      "translation_quote": "“他们把基督按其人性所作的，变成教皇对圣徒所作的东西，也就是一只金牛犊。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

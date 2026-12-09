@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "দ্বিতীয় বিষয়, খ্রিস্টের দৃষ্টান্ত অনুসরণের অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Matt. 111 :29",
+      "suggested_fix": "মথি ১১:২৯",
+      "translation_quote": "মথি ১১১ :২৯"
+    },
+    {
+      "location": "তৃতীয় বিষয়, ঈশ্বরের আদেশের অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "11 Cor. 3:3, “Forasmuch as ye are manifestly declared to be the epistle of Christ…”",
+      "suggested_fix": "২ করিন্থীয় ৩:৩",
+      "translation_quote": "১১ করিন্থীয় ৩:৩, “তোমরা যে আমাদের দ্বারা পরিচর্যাকৃত খ্রিস্টের পত্র…”"
+    },
+    {
+      "location": "উপসংহার, উট ও সূচের ছিদ্রের বাক্য",
+      "severity": "major",
+      "source_quote": "“…but yet he left it absolutely possible with God that it might be”",
+      "suggested_fix": "“…তবুও তিনি তা ঈশ্বরের পক্ষে সম্পূর্ণভাবে সম্ভব বলে রেখেছিলেন”",
+      "translation_quote": "“তবুও ঈশ্বরের পক্ষে তা সম্ভব বলে তিনি সম্পূর্ণভাবে ছেড়ে দিয়েছিলেন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

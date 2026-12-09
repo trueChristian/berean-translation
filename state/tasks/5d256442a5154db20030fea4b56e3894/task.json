@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 7856
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 587,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 450,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8210,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7107,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8797
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Alinea onder ‘Disciplineer je kinderen’, citaat bij Spr. 19:18",
+      "severity": "major",
+      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
+      "suggested_fix": "‘Tuchtig uw zoon zolang er hoop is, en laat u niet weerhouden door zijn geween.’",
+      "translation_quote": "‘Tuchtig uw zoon, want er is hoop, maar laat uw ziel niet verlangen naar zijn dood’"
+    }
+  ],
   "id": "5d256442a5154db20030fea4b56e3894",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "nld",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/53502f2e08988598b6a5a30299020f2d88c7a4246cf92baded5c766207c9f105.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090126,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

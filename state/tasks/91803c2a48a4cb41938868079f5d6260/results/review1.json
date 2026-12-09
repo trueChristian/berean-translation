@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da909878-a14f-44b4-a563-f4acef72e319",
+    "response_id": "chatcmpl-EtGYkZq0byCBzc5jgdRyK5LYmrSBa",
+    "usage": {
+      "completion_tokens": 985,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13972
+    }
+  },
+  "received_at": "2026-12-09T18:36:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section « Prière », citation d’Hébreux 13:15",
+        "severity": "major",
+        "source_quote": "“the fruit of our lips giving thanks to his name”",
+        "suggested_fix": "Remplacer « le fruit de lèvres qui confessent son nom » par « le fruit de lèvres qui rendent grâce à son nom ».",
+        "translation_quote": "« le fruit de lèvres qui confessent son nom »"
+      },
+      {
+        "location": "HTML, section « Quand suis-je prêt pour le mariage ? », liste de questions, point 1",
+        "severity": "minor",
+        "source_quote": "“Or do I have major ups and downs?”",
+        "suggested_fix": "Remplacer « Ou est-ce que je connais de fortes hauts et bas ? » par « Ou est-ce que je connais de fortes hausses et de fortes baisses ? »",
+        "translation_quote": "« Ou est-ce que je connais de fortes hauts et bas ? »"
+      },
+      {
+        "location": "HTML, intertitre « Bible reading »",
+        "severity": "minor",
+        "source_quote": "“Bible reading”",
+        "suggested_fix": "Remplacer l’intertitre par « Lire la Bible » et supprimer les caractères invisibles présents dans « Lis​​ant la Bible ».",
+        "translation_quote": "« Lis​​ant la Bible »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

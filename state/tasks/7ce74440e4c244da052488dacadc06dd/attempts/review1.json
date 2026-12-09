@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"This is my work as He has pointed it out to me.\",\"suggested_fix\":\"Detta är det arbete som han har pekat ut för mig.\",\"translation_quote\":\"Detta är det arbete han har utvisat för mig.\"},{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"There is no question of creed or of dogma in this movement.\",\"suggested_fix\":\"Den här rörelsen handlar inte om trosbekännelser eller dogmer.\",\"translation_quote\":\"Det finns inga frågor om trosbekännelse eller dogmer i denna rörelse.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 626,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c526c1d6404b199a077537c4fe0d9e1defa6e47366caa635b447e9c66f6319b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3448,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2345,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4303
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

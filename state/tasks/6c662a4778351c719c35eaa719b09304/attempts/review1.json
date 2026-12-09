@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"दूसरा अनुच्छेद, उद्धरण\",\"severity\":\"minor\",\"source_quote\":\"“they know love languages; they know pop-psychology”\",\"suggested_fix\":\"बहुवचन कर्ता के साथ क्रिया का रूप एकसमान करें: “वे प्रेम की भाषाएँ जानती हैं; वे लोकप्रिय मनोविज्ञान जानती हैं” (और उद्धरण में इसी तरह के अन्य “जानती है” रूपों को “जानती हैं” करें)।\",\"translation_quote\":\"“वे प्रेम की भाषाएँ जानती है; वे लोकप्रिय मनोविज्ञान जानती है”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 908,
+    "content_evidence_truncated": false,
+    "content_sha256": "91ebe7d2eb160077cfe0fcaf9a5f204343f570414c5329ef21b92b22a094fecc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 670,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6023
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

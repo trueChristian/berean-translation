@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “And deep within myself I hear”",
+      "severity": "minor",
+      "source_quote": "“For one like me or of my kind.”",
+      "suggested_fix": "Replace «لمن هو مثلي أو من سلالتي» with «لمن هو مثلي أو من نوعي» to convey “of my kind” without narrowing it to lineage.",
+      "translation_quote": "«لمن هو مثلي أو من سلالتي.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

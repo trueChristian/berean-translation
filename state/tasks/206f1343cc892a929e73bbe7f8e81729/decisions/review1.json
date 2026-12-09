@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2, final sentence",
+      "severity": "minor",
+      "source_quote": "“swept sometimes right out of himself”",
+      "suggested_fix": "“자기 자신을 벗어날 정도로 휩쓸려”",
+      "translation_quote": "“휩쓸려 자기 자신을 완전히 잊지 않는다는 것을”"
+    },
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "“fooling in the realm of the emotions”",
+      "suggested_fix": "“감정의 영역에서의 현혹”",
+      "translation_quote": "“감정의 영역에서 사람을 희롱하는 일”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

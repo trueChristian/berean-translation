@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d5a8108-5486-46f2-9fd5-7f84ba178ec2",
+    "response_id": "chatcmpl-EtGYalMvs4w3yZ80mKMHM7eDL4GwD",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3423
+    }
+  },
+  "received_at": "2026-12-09T18:34:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primer párrafo",
+        "severity": "minor",
+        "source_quote": "If assured that a physician lived somewhere, who could heal them without fail—would I not send to the uttermost corner of the land?",
+        "suggested_fix": "Si tuviera la certeza de que en algún lugar vivía un médico capaz de curarlos sin falta, ¿no iría hasta el rincón más remoto del país para buscarlo?",
+        "translation_quote": "Si tuviera la certeza de que en algún lugar vivía un médico capaz de curarlos sin falta, ¿no lo enviaría hasta el rincón más remoto del país?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

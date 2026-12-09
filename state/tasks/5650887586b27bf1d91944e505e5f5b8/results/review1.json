@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7aa18019-682a-43e9-9cd3-791231aec579",
+    "response_id": "chatcmpl-EtGYduo8IpvnHVGUi4LxJnxtOOon8",
+    "usage": {
+      "completion_tokens": 1029,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 737,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11711
+    }
+  },
+  "received_at": "2026-12-09T18:35:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पुनरुत्थान मिशन के मेहमानों की याद वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“the guests from the rescue mission that stayed in our home one weekend during our revivals”",
+        "suggested_fix": "“बचाव मिशन से आए उन मेहमानों की ... जो हमारी जागृति सभाओं के दौरान एक सप्ताहांत हमारे घर में ठहरे थे”",
+        "translation_quote": "“वे मेहमानों ... जो हमारे पुनरुत्थान सभाओं के दौरान एक सप्ताहांत हमारे घर में ठहरे थे; वे एक पुनर्वास मिशन से आए थे।”"
+      },
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“Singles, families and elderly”",
+        "suggested_fix": "“अविवाहित लोग, परिवार और बुज़ुर्ग”",
+        "translation_quote": "“अकेले लोग, परिवार और बुज़ुर्ग”"
+      },
+      {
+        "location": "सरल भोजन की सूची",
+        "severity": "minor",
+        "source_quote": "“Stir fried vegetables and rice”",
+        "suggested_fix": "“तेज़ आँच पर चलाकर तली हुई सब्ज़ियाँ और चावल”",
+        "translation_quote": "“तली हुई सब्ज़ियाँ और चावल”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

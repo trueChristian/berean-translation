@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3889aea6-210f-4138-8c99-28aaa6683588",
+    "response_id": "chatcmpl-EtGYfWQDfjVYl7G7NgMMXSqyeiyur",
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9457
+    }
+  },
+  "received_at": "2026-12-09T18:36:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph quoting Psalm 95:10 and Psalm 119:158",
+        "severity": "major",
+        "source_quote": "“I was grieved with this generation” ... “I beheld the transgressors, and was grieved”",
+        "suggested_fix": "Replace «مقتُّ ذلك الجيل» with «حزنت على ذلك الجيل» and «رأيت الخائنين ومقتُّ» with «رأيت المتعدين وتألمت» to convey grief rather than hatred.",
+        "translation_quote": "«مقتُّ ذلك الجيل» ... «رأيت الخائنين ومقتُّ»"
+      },
+      {
+        "location": "Paragraph beginning «يريد الله لنا أن نكون شعبًا طاهرًا»",
+        "severity": "major",
+        "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+        "suggested_fix": "Correct the reference to «(رومية 3:10)»; the cited quotation is Romans 3:10, not Romans 33:10.",
+        "translation_quote": "«ليس بار ولا واحد!» (رومية 33:10)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

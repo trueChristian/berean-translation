@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 3, line 2",
+      "severity": "major",
+      "source_quote": "“Savior divine.”",
+      "suggested_fix": "Replace “Mwokozi wa mbinguni” with “Mwokozi wa kimungu” to convey “divine Savior.”",
+      "translation_quote": "“Mwokozi wa mbinguni.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

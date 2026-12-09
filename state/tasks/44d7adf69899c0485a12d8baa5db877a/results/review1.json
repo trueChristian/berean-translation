@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c53e0194-6d67-4895-b319-c5f36b0be52e",
+    "response_id": "chatcmpl-EtGYOJsNAVx0RV3fXzY8qLvirfytV",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3132,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2029,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3842
+    }
+  },
+  "received_at": "2026-12-09T18:35:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe 1",
+        "severity": "minor",
+        "source_quote": "what it would have been like to have been part of the “we”",
+        "suggested_fix": "« ce que cela aurait été de faire partie du “nous” »",
+        "translation_quote": "ce que cela aurait fait de faire partie du “nous”"
+      },
+      {
+        "location": "HTML, paragraphe 2",
+        "severity": "minor",
+        "source_quote": "You’d think he would have said part of the ‘church’ or something like that.",
+        "suggested_fix": "« On pourrait penser qu’il aurait parlé de faire partie de l’“Église” ou quelque chose de ce genre. »",
+        "translation_quote": "On pourrait penser qu’il aurait dit qu’il aurait aimé faire partie de l’« Église » ou quelque chose de ce genre."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

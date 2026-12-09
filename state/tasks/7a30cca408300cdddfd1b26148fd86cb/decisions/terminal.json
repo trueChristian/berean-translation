@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, description of Christians who will lead the movement",
+      "severity": "minor",
+      "source_quote": "“negative Christians”",
+      "suggested_fix": "„untätige Christen“",
+      "translation_quote": "„kraftlose Christen“"
+    },
+    {
+      "location": "Final paragraph, quoted message",
+      "severity": "minor",
+      "source_quote": "“peace, good-will toward men,”",
+      "suggested_fix": "„Frieden und Wohlwollen den Menschen gegenüber“",
+      "translation_quote": "„Frieden und Wohlwollen unter den Menschen“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

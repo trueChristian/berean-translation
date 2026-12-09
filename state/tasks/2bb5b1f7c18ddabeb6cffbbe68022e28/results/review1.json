@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e65782a4-55fa-4c24-a6d5-b7e349e55e66",
+    "response_id": "chatcmpl-EtGYkUv8nmL5mJf8NXnGKfOHEScAv",
+    "usage": {
+      "completion_tokens": 206,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3326,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2223,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3532
+    }
+  },
+  "received_at": "2026-12-09T18:35:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo 2",
+        "severity": "major",
+        "source_quote": "“milling about or driving around on little three-wheeled bikes”",
+        "suggested_fix": "“circulando por ali ou andando em pequenas bicicletas de três rodas”",
+        "translation_quote": "“circulando a pé ou andando em pequenas bicicletas de três rodas”"
+      },
+      {
+        "location": "HTML, parágrafo 3",
+        "severity": "major",
+        "source_quote": "“a local fellowship”",
+        "suggested_fix": "“uma congregação local”",
+        "translation_quote": "“numa comunhão local”"
+      },
+      {
+        "location": "HTML, parágrafo 5",
+        "severity": "major",
+        "source_quote": "“early Christian trials and martyrs”",
+        "suggested_fix": "“relatos dos sofrimentos dos primeiros cristãos e dos mártires”",
+        "translation_quote": "“histórias dos primeiros cristãos perseguidos e mártires”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

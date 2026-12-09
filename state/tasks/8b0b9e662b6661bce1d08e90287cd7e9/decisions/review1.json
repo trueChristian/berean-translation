@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza 9",
+      "severity": "major",
+      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "Replace the two lines with: ״ואף לא האחרונה בחשיבותה היא מתנה זו: לב שמח / הטועם את המתנות האלה בשמחה.״",
+      "translation_quote": "״והאחרונה שבהן אינה לב שמח / הטועם את המתנות האלה בשמחה.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

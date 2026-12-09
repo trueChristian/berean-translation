@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 2503
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 680,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 443,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2757,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1654,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3437
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 1 and paragraph 5",
+      "severity": "major",
+      "source_quote": "“furnish the peat and wood” / “Peat and wood, peat and wood!”",
+      "suggested_fix": "Replace “mboji” in both places with “peat” or an established Kiswahili equivalent for peat fuel; “mboji” means compost and changes the material being offered and cried out.",
+      "translation_quote": "“kutoa pesa zake mwenyewe za kununua mboji na kuni” / “Mboji na kuni, mboji na kuni!”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“As soon as the execution was over”",
+      "suggested_fix": "Change “baada ya kunyongwa” to “baada ya kuuawa” or “baada ya kumalizika kwa hukumu ya kifo”; the source says the execution was over but does not say he was hanged.",
+      "translation_quote": "“Mara tu baada ya kunyongwa”"
+    }
+  ],
   "id": "4b6c9cff260a40acb8b7e7c0eb1c49ed",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/7522cbefc10e268998945cae76e96966c1dec3864301526ba60fd03bbba38e3a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086496,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "aeff096a4bc987e0eb78d4be83591ebae58eb2abb045d6b32341136652148c52",
   "translation_model_actual": "gpt-6-luna"

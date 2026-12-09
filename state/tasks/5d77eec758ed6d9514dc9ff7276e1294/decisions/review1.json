@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“our good pastor and shepherd, Jesus Christ”",
+      "suggested_fix": "...σύμφωνα με το παράδειγμα του καλού μας ποιμένα και βοσκού, του Ιησού Χριστού.",
+      "translation_quote": "«...σύμφωνα με το παράδειγμα του καλού μας ποιμένα και shepherd, του Ιησού Χριστού»"
+    },
+    {
+      "location": "First paragraph; “The Book” section; final paragraph",
+      "severity": "minor",
+      "source_quote": "“The Reformed Pastor”",
+      "suggested_fix": "Use the title without the extra Greek article before it: «Ο αναμορφωμένος ποιμένας».",
+      "translation_quote": "«Το <em>Ο αναμορφωμένος ποιμένας</em>»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

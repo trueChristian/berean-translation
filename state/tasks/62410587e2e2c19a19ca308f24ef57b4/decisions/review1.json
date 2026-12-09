@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Citação de Isaías 61:3",
+      "severity": "major",
+      "source_quote": "“to give unto them beauty for ashes”",
+      "suggested_fix": "“para lhes dar beleza em vez de cinzas”",
+      "translation_quote": "“que se lhes dê uma coroa em vez de cinzas”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

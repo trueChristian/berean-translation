@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "第三节诗句；translation.html 第3个 poem 段落",
+      "severity": "major",
+      "source_quote": "Hast all security been uprooted, / From thy life, thy home, thy heart?",
+      "suggested_fix": "你所有的安全感是否都已被连根拔起，<br>从你的生活、家园和心中？",
+      "translation_quote": "你所有的安全感是否都已被 uproot，<br>从你的生活、家园和心中？"
+    },
+    {
+      "location": "第七节诗句；translation.html 第7个 poem 段落",
+      "severity": "minor",
+      "source_quote": "Disappointed by life’s trials?",
+      "suggested_fix": "因生活的试炼而失望？",
+      "translation_quote": "被生活的试炼所失望？"
+    },
+    {
+      "location": "标题",
+      "severity": "minor",
+      "source_quote": "Thine All in All",
+      "suggested_fix": "我就是你的一切",
+      "translation_quote": "你的一切"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

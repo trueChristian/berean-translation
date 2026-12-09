@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4249124c-2641-4cb2-bda0-9d658513c345",
+    "response_id": "chatcmpl-EtGYzOYHb48fy0zVkrhtXuC4qjsVu",
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3583
+    }
+  },
+  "received_at": "2026-12-09T18:35:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأولى",
+        "severity": "major",
+        "source_quote": "“what pains or expenses would I spare to procure them relief?”",
+        "suggested_fix": "«فأيَّ عناءٍ أو نفقةٍ لن أبذلها لتوفير الراحة لهم؟»",
+        "translation_quote": "«فأي عناء أو نفقة أوفّرها كي أهيئ لهم العلاج؟»"
+      },
+      {
+        "location": "الفقرة الأولى",
+        "severity": "major",
+        "source_quote": "“If assured that a physician lived somewhere, who could heal them without fail—would I not send to the uttermost corner of the land?”",
+        "suggested_fix": "«وإذا تأكدت أن طبيبًا يعيش في مكان ما يستطيع شفاءهم حتمًا، أفلا أرسل في طلبه إلى أقصى بقاع البلاد؟»",
+        "translation_quote": "«أفلا أرسله إلى أقصى بقعة في البلاد؟»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

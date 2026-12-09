@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "মূল অনুচ্ছেদ, উদাহরণ খোঁজার বাক্য",
+      "severity": "major",
+      "source_quote": "“find those examples of radical faith and pure worship around us”",
+      "suggested_fix": "“আমাদের চারপাশে আমূল বিশ্বাস ও বিশুদ্ধ উপাসনার উদাহরণ খুঁজে বের করা”",
+      "translation_quote": "“আমাদের চারপাশে উগ্র বিশ্বাস ও বিশুদ্ধ উপাসনার উদাহরণ খুঁজে বের করার”"
+    },
+    {
+      "location": "আর্থিক প্রতিবেদনের প্রাপ্তির তালিকা",
+      "severity": "major",
+      "source_quote": "“Tape Ministry Donations”",
+      "suggested_fix": "“টেপ বিতরণ কার্যক্রমে অনুদান”",
+      "translation_quote": "“টেপ মন্ত্রণালয়ের জন্য অনুদান”"
+    },
+    {
+      "location": "আর্থিক প্রতিবেদনের ব্যয়ের তালিকা",
+      "severity": "minor",
+      "source_quote": "“Mailing & Office Supplies”",
+      "suggested_fix": "“ডাক ও অফিসের ব্যবহার্য সামগ্রী”",
+      "translation_quote": "“ডাক ও অফিস সরঞ্জাম”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

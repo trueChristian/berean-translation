@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f773338-7f17-4ea8-bd87-fbb309a76dd7",
+    "response_id": "chatcmpl-EtGYwcezJqdlNlH4kvtBtIhQQ7tW2",
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3399,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2296,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4130
+    }
+  },
+  "received_at": "2026-12-09T18:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "major",
+        "source_quote": "“which cannot be without works of repentance—yea not without love”",
+        "suggested_fix": "«которая не может быть без дел покаяния — да, и без любви»",
+        "translation_quote": "«которая не может быть без дел покаяния — да, без любви»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

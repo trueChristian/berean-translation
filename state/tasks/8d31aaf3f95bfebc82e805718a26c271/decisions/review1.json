@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الاقتباس المنسوب إلى مزمور 126:2",
+      "severity": "major",
+      "source_quote": "“The LORD hath done great things for them.”",
+      "suggested_fix": "استبدل «إن الرب قد عظّم العمل مع هؤلاء» بـ«إن الرب قد صنع بهم عظائم» لت convey معنى أن الرب صنع لهم أمورًا عظيمة.",
+      "translation_quote": "«إن الرب قد عظّم العمل مع هؤلاء.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

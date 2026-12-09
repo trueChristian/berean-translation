@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Die tydskrif bevat artikels…”",
+      "severity": "minor",
+      "source_quote": "“articles from revival preachers and histories”",
+      "suggested_fix": "Replace “geskiedskrywers” with “geskiedeniswerke” or another phrase meaning historical works/accounts.",
+      "translation_quote": "“artikels deur herlewingspredikers en geskiedskrywers”"
+    },
+    {
+      "location": "Alt text for the second image",
+      "severity": "minor",
+      "source_quote": "“Fellowship building with people and bicycles”",
+      "suggested_fix": "Consider “Gemeenskapsgebou vir samekomste met mense en fietse” to retain the sense of a fellowship building.",
+      "translation_quote": "“Gemeenskapsgebou met mense en fietse”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

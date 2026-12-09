@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00376f14-bf2f-4c2f-b977-d861d1ea60e4",
+    "response_id": "chatcmpl-EtGYNAPxM4GJGTE9wCfOMCI2fTVLF",
+    "usage": {
+      "completion_tokens": 534,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 399,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1720,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3357
+    }
+  },
+  "received_at": "2026-12-09T18:35:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final paragraph",
+        "severity": "major",
+        "source_quote": "“let potsherds of the earth strive for such earthly vanities”",
+        "suggested_fix": "Vervang “laat de aarden pottenbakkers strijden om zulke aardse ijdelheden” door “laat de aarden potscherven strijden om zulke aardse ijdelheden”.",
+        "translation_quote": "“laat de aarden pottenbakkers strijden om zulke aardse ijdelheden”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

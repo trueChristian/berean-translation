@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“what pains or expenses would I spare to procure them relief?”",
+      "suggested_fix": "«فأيَّ عناءٍ أو نفقةٍ لن أبذلها لتوفير الراحة لهم؟»",
+      "translation_quote": "«فأي عناء أو نفقة أوفّرها كي أهيئ لهم العلاج؟»"
+    },
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“If assured that a physician lived somewhere, who could heal them without fail—would I not send to the uttermost corner of the land?”",
+      "suggested_fix": "«وإذا تأكدت أن طبيبًا يعيش في مكان ما يستطيع شفاءهم حتمًا، أفلا أرسل في طلبه إلى أقصى بقاع البلاد؟»",
+      "translation_quote": "«أفلا أرسله إلى أقصى بقعة في البلاد؟»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

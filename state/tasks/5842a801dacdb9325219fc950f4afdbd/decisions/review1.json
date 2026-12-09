@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, “오라”는 자비로운 초청의 말입니다 문단",
+      "severity": "major",
+      "source_quote": "“Judgment is my strange work—I delight in mercy.”",
+      "suggested_fix": "“심판은 내게 낯선 일이며, 나는 자비 베풀기를 기뻐한다.”",
+      "translation_quote": "“심판은 내가 마지못해 하는 일이며, 나는 자비 베풀기를 기뻐한다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

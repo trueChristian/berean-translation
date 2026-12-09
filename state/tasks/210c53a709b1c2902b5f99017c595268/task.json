@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 13034
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 802,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 696,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13388,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12285,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14190
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Fru Spänd, beskrivning av vad som kan göra henne missnöjd",
+      "severity": "minor",
+      "source_quote": "a husband that is not toeing the line",
+      "suggested_fix": "en man som inte rättar sig efter reglerna",
+      "translation_quote": "en man som inte håller sig i skinnet"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:06+00:00",
   "id": "210c53a709b1c2902b5f99017c595268",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swe",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f6599b510c646adc3e3ff8b23613df0ab5b0bbe00cab9755e9f64f42cf4bce15.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.129524,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

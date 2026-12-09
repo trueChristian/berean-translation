@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Main paragraph; explanation of the allergic reaction\",\"severity\":\"major\",\"source_quote\":\"“The actual culprit is probably dust mites”\",\"suggested_fix\":\"Replace “گرد کے ذرات” with “گرد کے کیڑے” or another Urdu term specifically denoting dust mites.\",\"translation_quote\":\"“حقیقت میں اصل سبب غالباً گرد کے ذرات ہیں”\"},{\"location\":\"Financial report; Remnant subscription donations row\",\"severity\":\"major\",\"source_quote\":\"“Remnant Subscription Donations”\",\"suggested_fix\":\"Translate as “Remnant کی سبسکرپشنز کے عطیات” or “Remnant کے چندہ دینے والے subscribers کے عطیات,” preserving the subscription meaning rather than membership.\",\"translation_quote\":\"“Remnant کی رکنیت کے عطیات”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 890,
+    "content_evidence_truncated": false,
+    "content_sha256": "936c8f18bc4f5bcf23396283d1ed31ef14f22507636c50a23dcc1ac7f2bc782b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4284
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

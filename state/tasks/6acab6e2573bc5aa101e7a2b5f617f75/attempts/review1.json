@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"minor\",\"source_quote\":\"If anything, it should be better.\",\"suggested_fix\":\"Bahkan, seharusnya lebih baik.\",\"translation_quote\":\"Jika ada, seharusnya malah lebih baik.\"},{\"location\":\"Paragraf tentang Yesus melatih para rasul\",\"severity\":\"minor\",\"source_quote\":\"and He received their feedback when they returned\",\"suggested_fix\":\"dan menerima tanggapan mereka saat mereka kembali\",\"translation_quote\":\"dan mendengarkan laporan mereka saat mereka kembali\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "eccfdf215c04c436f993dbd6256fa09baba726a6a177565dd24a1a61211af7d1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 476,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4086,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2983,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4704
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "601f4f6f-45a7-471a-8a71-3dee7e4256a6",
+    "response_id": "chatcmpl-EtGYkqSQaVH0Yko4U67C5loexmA5y",
+    "usage": {
+      "completion_tokens": 847,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3628,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2525,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4475
+    }
+  },
+  "received_at": "2026-12-09T18:35:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "عنوان",
+        "severity": "minor",
+        "source_quote": "Feeding Sheep or Amusing Goats?",
+        "suggested_fix": "بھیڑوں کو خوراک دینا یا بکریوں کی تفریح کرنا؟",
+        "translation_quote": "بھیڑوں کی پرورش یا بکریوں کی تفریح؟"
+      },
+      {
+        "location": "آخری پیراگراف",
+        "severity": "major",
+        "source_quote": "the dramatic entertainment has been God’s link in the chain of the conversion",
+        "suggested_fix": "وہ شرابی جس کے لیے ڈرامائی تفریح ایمان لانے کی زنجیر میں خدا کی کڑی بنی، اٹھ کھڑا ہو!",
+        "translation_quote": "وہ شرابی جس کے لیے ڈرامائی تفریح تبدیلیِ حال کی زنجیر میں خدا کی کڑی بنی، اٹھ کھڑا ہو!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fcd10047-2e7f-40a7-a57d-083a678c0f7e",
+    "response_id": "chatcmpl-EtGYlikeEHUjBX7gUKMjwzKOQdm3n",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 510,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3849
+    }
+  },
+  "received_at": "2026-12-09T18:35:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, final letter, sentence beginning «Hvorfor umodenhet?»",
+        "severity": "minor",
+        "source_quote": "«not spin our wheels at home»",
+        "suggested_fix": "«i stedet for å bruke kreftene på å gå i ring hjemme»",
+        "translation_quote": "«i stedet for å spinne hjulene hjemme»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

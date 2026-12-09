@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"If anything, it should be better.\",\"suggested_fix\":\"Ikiwa kuna tofauti yoyote, ubora wa mahubiri katika makanisa kama yetu unapaswa kuwa bora zaidi.\",\"translation_quote\":\"Ikiwa chochote, unapaswa kuwa bora zaidi.\"},{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"conventional churches with professionally trained ministers\",\"suggested_fix\":\"makanisa ya kimapokeo yenye wahudumu waliofunzwa kitaaluma\",\"translation_quote\":\"makanisa ya kawaida yenye wahudumu waliofunzwa kitaaluma\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 632,
+    "content_evidence_truncated": false,
+    "content_sha256": "159b58770571a4aba5a7bd0f05ff0fd64c64f0a3d40daf035700b0d28d96aeb3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4250,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3147,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5056
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

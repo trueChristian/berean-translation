@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “God is indeed more ready…”",
+      "severity": "major",
+      "source_quote": "“God is indeed more ready to hear us than we are to pray.”",
+      "suggested_fix": "«إن الله أَشدُّ استعدادًا لأن يسمعنا مما نحن مستعدون لأن نصلي.»",
+      "translation_quote": "«إن الله أحق بأن يسمعنا مما نحن أحق بأن نصلي.»"
+    },
+    {
+      "location": "Paragraph following the list of Scripture quotations",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+      "suggested_fix": "«وأما من يفعل الخير فيقبل إلى النور، لكي تظهر أعماله أنها بالله معمولة.»",
+      "translation_quote": "«وأما من يفعل الحق فيقبل إلى النور، لكي تظهر أعماله أنها بالله معمولة.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

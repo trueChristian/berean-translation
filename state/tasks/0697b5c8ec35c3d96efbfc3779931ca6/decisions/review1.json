@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Miz. Frazzle section, paragraph beginning «أولًا، عليها أن تدرك»",
+      "severity": "major",
+      "source_quote": "“the children that God has loaned to her for just a little while”",
+      "suggested_fix": "فهي لم تكن أمينة في تعليم أطفالها، الذين ائتمنها الله عليهم لفترة قصيرة فحسب، الطاعة الفورية.",
+      "translation_quote": "«أطفالها أعانها الله بهم لفترة قصيرة فحسب»"
+    },
+    {
+      "location": "Opening narrative, paragraph beginning «نظرت عبر غرفة الحضانة»",
+      "severity": "major",
+      "source_quote": "“That wasn’t the first time his ears were boxed!”",
+      "suggested_fix": "«لم تكن تلك أول مرة يُصفَع فيها على أذنيه!»",
+      "translation_quote": "«لم تكن تلك أول مرة يُلْوى فيها أذنه!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

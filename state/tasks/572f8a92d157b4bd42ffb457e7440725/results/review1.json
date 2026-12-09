@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d45da4e6-7ed9-491a-af75-84a5cd2ff1f9",
+    "response_id": "chatcmpl-EtGYbykJqFDvT8mWN3szzZuUkL0jN",
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4746
+    }
+  },
+  "received_at": "2026-12-09T18:35:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الثانية",
+        "severity": "minor",
+        "source_quote": "If anything, it should be better.",
+        "suggested_fix": "بل ينبغي أن يكون أفضل من ذلك.",
+        "translation_quote": "بل ينبغي أن يكون أفضل إن كان ثمة فرق."
+      },
+      {
+        "location": "القائمة، البند «Handling speaker’s fright»",
+        "severity": "minor",
+        "source_quote": "Handling speaker’s fright",
+        "suggested_fix": "التغلب على رهبة الوقوف أمام الجمهور",
+        "translation_quote": "التغلب على رهبة المتحدث"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

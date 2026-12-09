@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3395
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 936,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 664,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3749,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2646,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4685
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 8",
+      "severity": "major",
+      "source_quote": "“Lord grant unto thy servants that by a wise and discriminating use of innocent recreation we may show these people how happy we are.”",
+      "suggested_fix": "“প্রভু, তোমার দাসদের এমন সামর্থ্য দাও, যেন নির্দোষ বিনোদনকে বিচক্ষণ ও বিবেচনাপূর্ণভাবে ব্যবহার করে আমরা এই লোকদের দেখাতে পারি যে আমরা কত সুখী।”",
+      "translation_quote": "“প্রভু, তোমার দাসদের এই অধিকার দাও, যেন নির্দোষ বিনোদনকে বিচক্ষণ ও বিবেচনাপূর্ণভাবে ব্যবহার করে আমরা এই লোকদের দেখাতে পারি যে আমরা কত সুখী।”"
+    },
+    {
+      "location": "HTML paragraph 1",
+      "severity": "minor",
+      "source_quote": "“It has worked like leaven until the whole lump ferments.”",
+      "suggested_fix": "“খামিরের মতো কাজ করে এটি গোটা মণ্ডটাকেই গাঁজিয়ে তুলেছে।”",
+      "translation_quote": "“খামিরের মতো কাজ করে এটি গোটা তালটাকেই গাঁজিয়ে তুলেছে।”"
+    }
+  ],
   "id": "827f270f02c5c31b9111608f57421509",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ben",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/162ef4143c152b1ccbedbf5437c0bb1b7836283038e91330f0b022f4425a49fb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086929,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

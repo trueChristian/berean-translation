@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "242bd30b-5538-4689-85e4-ec003e93f7a6",
+    "response_id": "chatcmpl-EtGYcLyk4vUcJaU5muPWWHcd2xYxo",
+    "usage": {
+      "completion_tokens": 716,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2616
+    }
+  },
+  "received_at": "2026-12-09T18:35:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 3, line 2",
+        "severity": "major",
+        "source_quote": "“Savior divine.”",
+        "suggested_fix": "Replace “Mwokozi wa mbinguni” with “Mwokozi wa kimungu” to convey “divine Savior.”",
+        "translation_quote": "“Mwokozi wa mbinguni.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

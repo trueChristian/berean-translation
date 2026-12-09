@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, biographical note, line 2\",\"severity\":\"minor\",\"source_quote\":\"A famous preacher in England used of God to write many books\",\"suggested_fix\":\"En berömd predikant i England som Gud använde till att skriva många böcker\",\"translation_quote\":\"En berömd predikant i England, använd av Gud till att skriva många böcker\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 405,
+    "content_evidence_truncated": false,
+    "content_sha256": "86ff24c5166117f25fe7af4bc3bb56303fcc14fc5ae0834cb214063daadc1ef3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2580,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1477,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3254
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

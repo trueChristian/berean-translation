@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 2606
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1181,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 611,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2960,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1857,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4141
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ, প্রথম বাক্য",
+      "severity": "major",
+      "source_quote": "“PASTOR, IF YOU ARE SHARING you are not caring for your people. If you are simply talking…”",
+      "suggested_fix": "প্রথম বাক্যে “sharing”-এর ভাবটি আলাদা করে রাখুন, যেমন: “পাস্টর, আপনি যদি কেবল আপনার বক্তব্য ভাগ করে বলেন, তবে আপনি আপনার লোকদের যত্ন নিচ্ছেন না।” পরের বাক্যে “কেবল কথা বলা”র ভাবটি বজায় রাখুন।",
+      "translation_quote": "“পাস্টর, আপনি যদি শুধু কথা বলেন, তবে আপনি আপনার লোকদের যত্ন নিচ্ছেন না। আপনি যদি কেবল কথা বলে যান…”"
+    },
+    {
+      "location": "দ্বিতীয় অনুচ্ছেদের প্রথম বাক্য",
+      "severity": "major",
+      "source_quote": "“Hear the confession of Mr. Robe, a minister used in the 1742 revival in Kilsyth, Scotland.”",
+      "suggested_fix": "“minister” বোঝাতে “পরিচারক” নয়, “যাজক” বা “ধর্মযাজক” ব্যবহার করুন।",
+      "translation_quote": "“স্কটল্যান্ডের কিলসিথে ১৭৪২ সালের পুনর্জাগরণে ব্যবহৃত এক পরিচারক মি. রোবের স্বীকারোক্তি শুনুন।”"
+    },
+    {
+      "location": "দ্বিতীয় অনুচ্ছেদ, মি. রোবের উদ্ধৃতির প্রথম অংশ",
+      "severity": "major",
+      "source_quote": "“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned.”",
+      "suggested_fix": "“দণ্ডিত হবে”র বদলে নরকে দণ্ডিত হওয়া বা চিরন্তন অভিশাপের অর্থ স্পষ্ট করুন, যেমন: “তারা নরকে দণ্ডিত হবে।”",
+      "translation_quote": "“আর শেষ পর্যন্ত যদি তারা সেই অবস্থায় থাকে, তবে আমাদের প্রভুর স্পষ্ট কথায় বলেছি, তারা দণ্ডিত হবে।”"
+    },
+    {
+      "location": "দ্বিতীয় অনুচ্ছেদ, মি. রোবের উদ্ধৃতির দ্বিতীয় অংশ",
+      "severity": "major",
+      "source_quote": "“my hearers must either be prevailed with or be damned”",
+      "suggested_fix": "এখানেও “be damned”কে শুধু দণ্ডিত হওয়া হিসেবে নয়, নরকে দণ্ডিত বা চিরন্তন অভিশপ্ত হওয়ার অর্থে অনুবাদ করুন।",
+      "translation_quote": "“তার শ্রোতাদের হয় তার কথায় রাজি হতে হবে, নয়তো দণ্ডিত হতে হবে”"
+    }
+  ],
   "id": "4b5270ac3c99b31c6669274424c3c326",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ben",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4aed371e0501ee8917be2fd94e8145c3f944cf5bb1c5eef3b69a7ef4b57b2e17.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.086546,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e788601bd8fc9c96f8ae17387f7dcea5e61b28de7e942ea2f9e9fefc228ff946",
   "translation_model_actual": "gpt-6-luna"

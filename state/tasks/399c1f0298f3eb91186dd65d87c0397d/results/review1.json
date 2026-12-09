@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f105c84a-1fae-4466-b615-7f98b0710f1c",
+    "response_id": "chatcmpl-EtGYw0HcjdquBRugAdxpncWtSmLat",
+    "usage": {
+      "completion_tokens": 1040,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 822,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10860,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9757,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11900
+    }
+  },
+  "received_at": "2026-12-09T18:35:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang diawali “Namun, pemaparan Alkitab tentang kemurnian…”; paragraf “Kemurnian pribadi dan kemurnian tubuh…”; paragraf “Doa yang tidak menuntun…”",
+        "severity": "major",
+        "source_quote": "“purity of the external body of believers”",
+        "suggested_fix": "Ganti “tubuh lahiriah orang-orang percaya” pada kemunculan-kemunculan ini dengan “komunitas orang percaya yang tampak” atau “gereja yang kelihatan”, sesuai konteks, agar jelas bahwa yang dimaksud adalah tubuh gereja yang terlihat, bukan tubuh fisik orang percaya.",
+        "translation_quote": "“kemurnian tubuh lahiriah orang-orang percaya”; “dikeluarkan dari tubuh lahiriah orang-orang percaya”; “kemurnian tubuh lahiriah orang-orang percaya”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

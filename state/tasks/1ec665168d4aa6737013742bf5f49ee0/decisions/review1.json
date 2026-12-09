@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Första stycket och stycket med Robes bekännelse",
+      "severity": "minor",
+      "source_quote": "“your people”; “my people”; “with my people”",
+      "suggested_fix": "Använd ett naturligare svenskt uttryck för församlingen eller dem han ansvarade för, till exempel ”din församling”, ”min församling” och ”min församling” i motsvarande sammanhang.",
+      "translation_quote": "“dina människor”; “mina människor”; “med mina människor”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

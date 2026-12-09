@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "“...adopt some of the conservative values of their champion, Abraham.”",
+      "suggested_fix": "Replace the untranslated word with Bengali, for example: “তাদের নায়ক আব্রাহামের কিছু রক্ষণশীল মূল্যবোধ গ্রহণ করবে।”",
+      "translation_quote": "“...তাদের champion আব্রাহামের কিছু রক্ষণশীল মূল্যবোধ গ্রহণ করবে।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

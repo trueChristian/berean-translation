@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “God wants us to be a pure and holy people”\",\"severity\":\"major\",\"source_quote\":\"“There is none righteous, no, not one!” (Romans 33:10)\",\"suggested_fix\":\"“Daar is niemand regverdig nie, selfs nie een nie!” (Romeine 33:10)\",\"translation_quote\":\"“Daar is niemand regverdig nie, selfs nie een nie!” (Romeine 3:10)\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 426,
+    "content_evidence_truncated": false,
+    "content_sha256": "24a2baa6604b84753e012704f7d11f6a629fec87876aba341126c25bbbcb183c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8910,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7807,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9654
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

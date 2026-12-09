@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d3318c9e-260e-4589-aaf3-a11faad0cd64",
+    "response_id": "chatcmpl-EtGYtIIGa20cdMMJoCgdrhHKg8Hu9",
+    "usage": {
+      "completion_tokens": 511,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2527
+    }
+  },
+  "received_at": "2026-12-09T18:35:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম স্তবক, দ্বিতীয় পঙ্‌ক্তি",
+        "severity": "minor",
+        "source_quote": "Home-keeping hearts are happiest;",
+        "suggested_fix": "ঘরে থাকা মনই সবচেয়ে সুখী;",
+        "translation_quote": "ঘরকুনো মনই সবচেয়ে সুখী;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

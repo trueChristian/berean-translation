@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Chemotherapy, paragraph 1",
+      "severity": "major",
+      "source_quote": "“a derivative of nitrogen mustard”",
+      "suggested_fix": "Replace «sennepsgass» with «nitrogenmustard», for example: «et derivat av nitrogenmustard».",
+      "translation_quote": "“et derivat av sennepsgass”"
+    },
+    {
+      "location": "Lifestyle Changes to Prevent Cancers, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“head cancer, neck cancers”",
+      "suggested_fix": "Keep the two categories distinct: «kreft i hodet, kreft i halsen, spiserørskreft …».",
+      "translation_quote": "“kreft i hodet og halsen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

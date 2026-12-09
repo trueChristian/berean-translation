@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 9284
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 689,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 587,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9638,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8535,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10327
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Citação de Isaías 61:3",
+      "severity": "major",
+      "source_quote": "“to give unto them beauty for ashes”",
+      "suggested_fix": "“para lhes dar beleza em vez de cinzas”",
+      "translation_quote": "“que se lhes dê uma coroa em vez de cinzas”"
+    }
+  ],
   "id": "62410587e2e2c19a19ca308f24ef57b4",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "por",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/2ad049b6c81cd8aea8799a019e45535ca61a15153bb209bac9b93748bd0f0761.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.090864,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "cca3ef2199c89897618ac8ec50c5662eb64ef109ae4fd83c893764c56dc695a3",
   "translation_model_actual": "gpt-6-luna"

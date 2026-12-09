@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quotation and following paragraph, “wrought in God”\",\"severity\":\"major\",\"source_quote\":\"“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.” ... “Deeds wrought in God”\",\"suggested_fix\":\"«Όποιος κάνει το καλό έρχεται στο φως, για να φανερωθεί ότι τα έργα του έχουν γίνει εν Θεώ.» ... «Έργα που γίνονται εν Θεώ»\",\"translation_quote\":\"«Όποιος κάνει το καλό έρχεται στο φως, για να φανερωθεί ότι τα έργα του έχουν γίνει με τη δύναμη του Θεού.» ... «Έργα που γίνονται με τη δύναμη του Θεού»\"},{\"location\":\"Final paragraph, closing sentence\",\"severity\":\"major\",\"source_quote\":\"“Rivet yourself unto Himself to steady your soul and to guide you.”\",\"suggested_fix\":\"«Προσκολληθείτε σφιχτά στον ίδιο, ώστε Εκείνος να στηρίζει την ψυχή σας και να σας καθοδηγεί.»\",\"translation_quote\":\"«Προσκολληθείτε σφιχτά στον ίδιο, για να στηρίξετε την ψυχή σας και να την καθοδηγήσετε.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1381,
+    "content_evidence_truncated": false,
+    "content_sha256": "318ab32208a90d86173b0ae2e7ceb261b16a1687956aca003e1e6406fb7e2810",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6837
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

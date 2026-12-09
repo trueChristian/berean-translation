@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“What would he not do if he could get hold of the person who had put it up?”\",\"suggested_fix\":\"“Ni jambo gani ambalo hangefanya kama angeweza kumpata mtu aliyekuwa ameweka ishara hiyo?”\",\"translation_quote\":\"“Angeweza kufanya nini ikiwa angeweza kumpata mtu aliyeiweka hapo?”\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“Some thousands of years ago”\",\"suggested_fix\":\"“Maelfu kadhaa ya miaka iliyopita”\",\"translation_quote\":\"“Mamia kadhaa ya miaka iliyopita”\"},{\"location\":\"Paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“It was the Holy Spirit driving home upon his conscience those hammer blows”\",\"suggested_fix\":\"“Roho Mtakatifu alikuwa akizipigilia dhamirini mwake pigo hizo za nyundo”\",\"translation_quote\":\"“Roho Mtakatifu alikuwa akisisitiza makofi hayo ya nyundo kwenye dhamiri yake”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 975,
+    "content_evidence_truncated": false,
+    "content_sha256": "820413050e0077635640f5a32d6b6f6e482681d3d19a8d6be18262088bd022f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 690,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 438,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3651
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

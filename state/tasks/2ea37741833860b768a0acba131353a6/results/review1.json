@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3a66d47-09d2-4ad9-aa9c-2f3c9a21c8cd",
+    "response_id": "chatcmpl-EtGYc4elB1rgKsLhUufXY2Mig3QHL",
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3110,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2007,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3911
+    }
+  },
+  "received_at": "2026-12-09T18:35:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem 1, line 2",
+        "severity": "minor",
+        "source_quote": "I ate and slept in summer’s breeze.",
+        "suggested_fix": "Ek het geëet en geslaap in die somerbries.",
+        "translation_quote": "Ek het geëet en geslaap in die somer se koeltebos."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

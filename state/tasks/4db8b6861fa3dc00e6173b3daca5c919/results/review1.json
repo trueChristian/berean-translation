@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b02f99d0-660a-4151-a389-8b24d3b1a2c2",
+    "response_id": "chatcmpl-EtGYNulwuqZ7L5dCx2I6lRK8RQN3N",
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2200,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1097,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3039
+    }
+  },
+  "received_at": "2026-12-09T18:35:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, final sentence",
+        "severity": "minor",
+        "source_quote": "“It can be the privilege of every child of God to believe and then know that you have got it.”",
+        "suggested_fix": "לכל ילד של אלוהים יכולה להיות הזכות להאמין, ואז לדעת שיש לו חיי עולם.",
+        "translation_quote": "לכל ילד של אלוהים יכולה להיות הזכות להאמין, ואז לדעת שיש לו אותם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "bb8f33544201a6b7eeeaa3adc8986cc1981f97e4d5a2a237ef7c7c268984bf11",
   "base_metadata_sha256": "9ea84b572df6016f7d805172c2524c6fa66d31407b2872596804e6546c1ed3d8",
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 11070
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 989,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 655,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11424,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10321,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12413
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "याकूब 5:16 के बाद वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“how we can best lift them up to the throne”",
+      "suggested_fix": "“और हम उन्हें प्रार्थना में परमेश्वर के सिंहासन के सामने कैसे उठा सकते हैं।”",
+      "translation_quote": "“और हम उसे सिंहासन तक कैसे पहुँचा सकते हैं।”"
+    },
+    {
+      "location": "‘कैंसर से ऊर्जा छीन लेता है’ अनुभाग, दूसरा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“A ten- or fifteen-minute visit may be all that they can handle.”",
+      "suggested_fix": "“दस या पंद्रह मिनट की मुलाकात ही उनके लिए संभव हो सकती है।”",
+      "translation_quote": "“दस या पंद्रह मिनट की मुलाकात ही उसकी सहनशक्ति की सीमा हो सकती है।”"
+    },
+    {
+      "location": "‘कैंसर से बचाव के लिए जीवनशैली में बदलाव’ अनुभाग, फल और सब्ज़ियों वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“at least two servings of fruit and five servings of vegetables per day”",
+      "suggested_fix": "“रोज़ाना कम से कम फल की दो सर्विंग और सब्ज़ियों की पाँच सर्विंग खाने की सलाह दी जाती है।”",
+      "translation_quote": "“रोज़ाना कम से कम दो बार फल और पाँच बार सब्ज़ियाँ खाने की सलाह दी जाती है।”"
+    }
+  ],
   "id": "33e2e0f43c1408adbc67a300e758030e",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "hin",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/99945c50594a39f7ca6f42aac7364e430a1e85f9be234f8b1f1c29570535043c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09136,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1cb3112fc6d1b492550fdf4a40c76572ed826e73d75209f1eacd0cc15b1cbc0b",
   "translation_model_actual": "gpt-6-luna"

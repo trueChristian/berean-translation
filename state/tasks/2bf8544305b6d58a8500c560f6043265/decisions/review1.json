@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "본문, ‘어린이집’이 언급된 문단",
+      "severity": "major",
+      "source_quote": "We also working with a children’s home in Windhoek",
+      "suggested_fix": "빈트후크의 아동 보호 시설과도 협력하고 있는데",
+      "translation_quote": "빈트후크의 어린이집과도 협력하고 있는데"
+    },
+    {
+      "location": "그림 6 캡션",
+      "severity": "major",
+      "source_quote": "Children’s home in Windhoek",
+      "suggested_fix": "빈트후크의 아동 보호 시설",
+      "translation_quote": "빈트후크의 어린이집"
+    },
+    {
+      "location": "본문, 마지막에서 두 번째 문단",
+      "severity": "major",
+      "source_quote": "We lack the numbers, experience and finances to really attempt frontier missions.",
+      "suggested_fix": "우리는 개척 선교에 실제로 나설 인원과 경험과 재정이 부족합니다.",
+      "translation_quote": "우리는 변경 지역 선교에 실제로 나설 인원과 경험과 재정이 부족합니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

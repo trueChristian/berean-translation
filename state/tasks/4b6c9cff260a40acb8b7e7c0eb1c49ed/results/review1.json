@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4c5c5fd9-69c0-4677-b0c9-89704c78d2b9",
+    "response_id": "chatcmpl-EtGYClwrxwd31C8Fosmz4k7hl3VKl",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2757,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1654,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3437
+    }
+  },
+  "received_at": "2026-12-09T18:35:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1 and paragraph 5",
+        "severity": "major",
+        "source_quote": "“furnish the peat and wood” / “Peat and wood, peat and wood!”",
+        "suggested_fix": "Replace “mboji” in both places with “peat” or an established Kiswahili equivalent for peat fuel; “mboji” means compost and changes the material being offered and cried out.",
+        "translation_quote": "“kutoa pesa zake mwenyewe za kununua mboji na kuni” / “Mboji na kuni, mboji na kuni!”"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“As soon as the execution was over”",
+        "suggested_fix": "Change “baada ya kunyongwa” to “baada ya kuuawa” or “baada ya kumalizika kwa hukumu ya kifo”; the source says the execution was over but does not say he was hanged.",
+        "translation_quote": "“Mara tu baada ya kunyongwa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

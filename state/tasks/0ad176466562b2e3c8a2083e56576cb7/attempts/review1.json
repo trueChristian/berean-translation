@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"찬송가 가사, 9절\",\"severity\":\"minor\",\"source_quote\":\"Nor is the last a cheerful heart / That tastes those gifts with joy.\",\"suggested_fix\":\"그 선물들을 기쁘게 누리는 즐거운 마음도 결코 작은 선물이 아니나이다.\",\"translation_quote\":\"그 선물을 기쁘게 누리는 / 즐거운 마음 또한 마지막 선물이 아니나이다.\"},{\"location\":\"1717~1718년 건강 악화에 관한 인용문\",\"severity\":\"minor\",\"source_quote\":\"His deathbed was placid and resigned\",\"suggested_fix\":\"임종 때 그는 평온한 모습으로 자신의 처지를 담담히 받아들였으며\",\"translation_quote\":\"임종 때 그는 평온하고 순종적인 모습을 보였으며\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 774,
+    "content_evidence_truncated": false,
+    "content_sha256": "158225196303584fa1e2fa99a7f2b7c0b55d7c569101435d7c5970638c709b0e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7622
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

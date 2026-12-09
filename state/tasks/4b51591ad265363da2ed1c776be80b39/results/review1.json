@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f23173e-edbf-466c-a22e-872299aaf923",
+    "response_id": "chatcmpl-EtGYCH0llPPFBQVsd4YQ2purAVTA9",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4117
+    }
+  },
+  "received_at": "2026-12-09T18:35:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "minor",
+        "source_quote": "Pressing toward the same goals of a relationship with God, an evangelized world and a holy eternity.",
+        "suggested_fix": "ঈশ্বরের সঙ্গে সম্পর্ক, সুসমাচার-প্রচারিত বিশ্ব এবং পবিত্র অনন্তজীবনের একই লক্ষ্যের দিকে এগিয়ে চলা।",
+        "translation_quote": "ঈশ্বরের সঙ্গে সম্পর্ক, সুসমাচারে আলোকিত বিশ্ব এবং পবিত্র অনন্তজীবনের একই লক্ষ্যের দিকে এগিয়ে চলা।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

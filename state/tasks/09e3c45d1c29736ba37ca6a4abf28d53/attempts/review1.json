@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ubeti wa pili, mstari wa kwanza\",\"severity\":\"major\",\"source_quote\":\"Weary and homesick and distressed,\",\"suggested_fix\":\"Wakiwa wamechoka, wakitamani nyumbani na kufadhaika,\",\"translation_quote\":\"Wakiwa wamechoka, wameikumbuka nyumbani na kufadhaika,\"},{\"location\":\"Ubeti wa tatu, mstari wa nne\",\"severity\":\"major\",\"source_quote\":\"A hawk is hovering in the sky;\",\"suggested_fix\":\"Mwewe anazunguka angani;\",\"translation_quote\":\"Tai anazunguka angani;\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 530,
+    "content_evidence_truncated": false,
+    "content_sha256": "61ae731f7f112f04669e29989f4e9e70851044a75a8f6ac2e0baf79f21652cdb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2556
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 1",
+      "severity": "minor",
+      "source_quote": "what it would have been like to have been part of the “we”",
+      "suggested_fix": "« ce que cela aurait été de faire partie du “nous” »",
+      "translation_quote": "ce que cela aurait fait de faire partie du “nous”"
+    },
+    {
+      "location": "HTML, paragraphe 2",
+      "severity": "minor",
+      "source_quote": "You’d think he would have said part of the ‘church’ or something like that.",
+      "suggested_fix": "« On pourrait penser qu’il aurait parlé de faire partie de l’“Église” ou quelque chose de ce genre. »",
+      "translation_quote": "On pourrait penser qu’il aurait dit qu’il aurait aimé faire partie de l’« Église » ou quelque chose de ce genre."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

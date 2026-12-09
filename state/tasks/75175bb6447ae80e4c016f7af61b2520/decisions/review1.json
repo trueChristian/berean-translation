@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, Robe quotation",
+      "severity": "minor",
+      "source_quote": "“I feared to daub or deal slightly with my people”",
+      "suggested_fix": "„חששתי לטייח את הדברים או לנהוג בקלות ראש כלפי בני קהילתי“",
+      "translation_quote": "„חששתי למרוח דברים או לנהוג בקלות ראש כלפי בני קהילתי“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

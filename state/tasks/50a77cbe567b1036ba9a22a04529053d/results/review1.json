@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "743b7daa-d5c3-4418-9eb3-52c8345868c0",
+    "response_id": "chatcmpl-EtGYSnEITZ3rYzs4jzQ3hH504ccCE",
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5006
+    }
+  },
+  "received_at": "2026-12-09T18:35:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Hebräer 12,28, Schlusszitat",
+        "severity": "major",
+        "source_quote": "“let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
+        "suggested_fix": "„Darum lasst uns an der Gnade festhalten, durch die wir Gott wohlgefällig dienen können, mit Ehrfurcht und Gottesfurcht.“",
+        "translation_quote": "„da wir ein unerschütterliches Reich empfangen, dankbar sein und Gott so dienen, wie es ihm gefällt, mit Ehrfurcht und Gottesfurcht“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

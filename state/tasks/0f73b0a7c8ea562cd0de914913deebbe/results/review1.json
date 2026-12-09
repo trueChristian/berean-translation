@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dad29b72-357a-4605-b876-5316c9d1ee47",
+    "response_id": "chatcmpl-EtGYzYExuonwhAkPIyLVZuPyDsLNW",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11990
+    }
+  },
+  "received_at": "2026-12-09T18:34:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Summary of Early Church Doctrine, paragraph beginning “The Church must charge…”",
+        "severity": "minor",
+        "source_quote": "“all persons who are in possession of another living person’s former husband or wife”",
+        "suggested_fix": "Die Kerk moet almal wat ’n ander lewende persoon se voormalige man of vrou in hulle sorg het, van egbreuk aankla (Basilius).",
+        "translation_quote": "“almal wat ’n ander lewende persoon se voormalige man of vrou aan hulle verbind het”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

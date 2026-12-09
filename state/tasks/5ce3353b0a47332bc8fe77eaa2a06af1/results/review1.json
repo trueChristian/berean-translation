@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7e7d39a-91c3-4b85-9557-b694b4e4ebd5",
+    "response_id": "chatcmpl-EtGZ2HQ68BBLOagL00XWXETO6RyDA",
+    "usage": {
+      "completion_tokens": 1189,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 953,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11700,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10597,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12889
+    }
+  },
+  "received_at": "2026-12-09T18:35:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Het boek Jakobus stelt de vraag”",
+        "severity": "major",
+        "source_quote": "“Ye lust, and have not: ye kill, and desire to have, and cannot obtain”",
+        "suggested_fix": "Vervang “u doodt en bent jaloers” door “u doodt en begeert te hebben” om de bronbetekenis van “desire to have” weer te geven.",
+        "translation_quote": "“U verlangt, maar u hebt niet; u doodt en bent jaloers, maar u kunt niets verkrijgen”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Toen ik tot bekering kwam”",
+        "severity": "minor",
+        "source_quote": "“we decided to seek legal release from the Army”",
+        "suggested_fix": "Wijzig “onze wettelijke ontslag” in “ons wettelijk ontslag”.",
+        "translation_quote": "“besloten we als gewetensbezwaarden om onze wettelijke ontslag uit het leger aan te vragen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

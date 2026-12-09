@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Missionary section, paragraph beginning “I am reminded”\",\"severity\":\"major\",\"source_quote\":\"“a group of unevangelized primitive people”\",\"suggested_fix\":\"Replace “ursprünglich lebender Menschen” with “als primitiv bezeichneter Menschen” to preserve the source’s description without changing it to a claim about how they live.\",\"translation_quote\":\"“eine Gruppe nicht evangelisierter, ursprünglich lebender Menschen”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "70497f9a4877f512da7e4f23776ea77cd68ea22d656647cfc60ada0fe2a17fb5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

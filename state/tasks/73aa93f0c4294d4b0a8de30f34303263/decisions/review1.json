@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "العنوان الفرعي، «ياهو - المُرسَل التبشيري»",
+      "severity": "major",
+      "source_quote": "Jehu - The Missionary",
+      "suggested_fix": "ياهو - المُرسَل",
+      "translation_quote": "ياهو - المُرسَل التبشيري"
+    },
+    {
+      "location": "الفقرة تحت عنوان «ياهو - المبشّر»",
+      "severity": "major",
+      "source_quote": "wearing sandwich boards",
+      "suggested_fix": "يرتدون لافتات إعلانية محمولة على أجسادهم",
+      "translation_quote": "مرتدين لافتات معلقة على صدورهم"
+    },
+    {
+      "location": "الفقرة الأخيرة قبل عنوان ««غير أن»»",
+      "severity": "major",
+      "source_quote": "riding “furiously” along in Jehu’s chariot",
+      "suggested_fix": "الركوب «بسرعة جنونية» في مركبة ياهو",
+      "translation_quote": "الركوب «بغضب» في مركبة ياهو"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

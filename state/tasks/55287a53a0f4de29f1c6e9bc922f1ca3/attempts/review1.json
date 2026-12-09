@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, first sentence\",\"severity\":\"major\",\"source_quote\":\"“if you are sharing you are not caring for your people”\",\"suggested_fix\":\"“AS JY DEEL, SORG JY NIE VIR JOU MENSE NIE.”\",\"translation_quote\":\"“AS JY NET INLIGTING OORDRA, SORG JY NIE VIR JOU MENSE NIE.”\"},{\"location\":\"Second paragraph, introduction to Robe’s quotation\",\"severity\":\"major\",\"source_quote\":\"“which God’s Holy Spirit honored so much in his day”\",\"suggested_fix\":\"“wat God se Heilige Gees in sy tyd so ryklik geseën het”\",\"translation_quote\":\"“wat God se Heilige Gees in sy tyd so hoog geag het”\"},{\"location\":\"Second paragraph, Robe quotation, opening sentence\",\"severity\":\"minor\",\"source_quote\":\"“I feared to daub or deal slightly with my people”\",\"suggested_fix\":\"“Ek was bang om my mense te witkalk of oppervlakkig met hulle om te gaan”\",\"translation_quote\":\"“Ek was bang om my mense met ’n dun lagie te bedek of ligsinnig met hulle om te gaan”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1053,
+    "content_evidence_truncated": false,
+    "content_sha256": "d11959da659f5715f81713f5c16f21e6c85dd87548de0c52bbfdfea32934d09e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1782,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3817
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

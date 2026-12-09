@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“silent Christians, negative Christians”\",\"suggested_fix\":\"«cristianos que guardan silencio, cristianos negativos»\",\"translation_quote\":\"«cristianos que ahora guardan silencio, cristianos pasivos»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 342,
+    "content_evidence_truncated": false,
+    "content_sha256": "f692d18bb55528403f85b204f9ee30f93a1606604476f0f41872fe41eee0b5f5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3339,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2236,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4000
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

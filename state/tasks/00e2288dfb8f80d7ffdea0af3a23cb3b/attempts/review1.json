@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"h2: SALA YA HARAKA\",\"severity\":\"minor\",\"source_quote\":\"URGENT PRAYER\",\"suggested_fix\":\"SALA YA DHARURA\",\"translation_quote\":\"SALA YA HARAKA\"},{\"location\":\"Paragraph beginning “Tunapaswa kusali tukiamini kwamba sala ina matokeo,” sentence beginning “Mungu halijaacha...”\",\"severity\":\"minor\",\"source_quote\":\"God has not left the church to work on its own\",\"suggested_fix\":\"Mungu hajaliacha Kanisa lifanye kazi lenyewe\",\"translation_quote\":\"Mungu halijaacha Kanisa lifanye kazi lenyewe\"},{\"location\":\"Paragraph beginning “Tunapaswa kusali kwa kudumu,” sentence about Singh\",\"severity\":\"minor\",\"source_quote\":\"declared many years ago to a sleepy church\",\"suggested_fix\":\"aliwaambia, miaka mingi iliyopita, washiriki wa kanisa lililokuwa limelala\",\"translation_quote\":\"aliwaambia kanisa lililokuwa limelala miaka mingi iliyopita\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 915,
+    "content_evidence_truncated": false,
+    "content_sha256": "906ed4605e5c7b69252dca58f15f75c0f352c1a54ea9929f6ecb15769d13979e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 971,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8480
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

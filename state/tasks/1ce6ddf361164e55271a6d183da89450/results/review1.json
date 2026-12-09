@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0850e54c-22c0-4f7b-aaf2-e784dff0188a",
+    "response_id": "chatcmpl-EtGYqphz9Fy8Sc3j56zQKzj0oU36l",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3342
+    }
+  },
+  "received_at": "2026-12-09T18:35:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 2",
+        "severity": "major",
+        "source_quote": "“Given the preacher with a message from the whole Bible”",
+        "suggested_fix": "כשמטיף נושא מסר מכל כתבי הקודש ורואה כיצד הוא נוגע בחיים בכל תחום",
+        "translation_quote": "“כשמטיף נושא מסר מן התנ״ך כולו”"
+      },
+      {
+        "location": "הכיתוב הביוגרפי",
+        "severity": "minor",
+        "source_quote": "“Known for his mastery of expositional preaching.”",
+        "suggested_fix": "נודע בשל שליטתו בהטפה הסברית.",
+        "translation_quote": "“נודע בשל שליטתו בהטפה פרשנית.”"
+      },
+      {
+        "location": "פסקה 2",
+        "severity": "minor",
+        "source_quote": "“an imitated enthusiasm”",
+        "suggested_fix": "“התלהבות מזויפת”",
+        "translation_quote": "“התלהבות מחוקה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "abe519aa-db92-4218-bdeb-464b73eb4550",
+    "response_id": "chatcmpl-EtGYosbVlgGhokZ3dLvWm83hehUaV",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5888
+    }
+  },
+  "received_at": "2026-12-09T18:34:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "God Uses Clean Vessels",
+        "suggested_fix": "God gebruik rein vate",
+        "translation_quote": "God gebruik rein werktuie"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

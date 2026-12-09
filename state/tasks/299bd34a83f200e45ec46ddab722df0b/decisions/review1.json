@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“his special sins were profanity, Sabbath-breaking, and atheism”",
+      "suggested_fix": "Replace “גסות רוח” with “ניבולי פה” or “קללות” to convey profanity rather than rudeness.",
+      "translation_quote": "“חטאיו המיוחדים היו גסות רוח, חילול השבת ואתאיזם”"
+    },
+    {
+      "location": "First quoted description of Bunyan in his youth",
+      "severity": "major",
+      "source_quote": "“You have only to remember that it is Sabbath evening”",
+      "suggested_fix": "Use “ערב יום ראשון” to preserve the Sunday-evening timing meant by the Christian Sabbath in context.",
+      "translation_quote": "“די לזכור שערב שבת הוא”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

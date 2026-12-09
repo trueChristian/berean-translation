@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanzas 1 and 3",
+      "severity": "minor",
+      "source_quote": "“Stay, stay at home, my heart, and rest” / “Then stay at home, my heart, and rest”",
+      "suggested_fix": "استبدل صيغ التأنيث في النداء والأمر بصيغ التذكير لتوافق «قلبي»: «امكث، امكث في البيت يا قلبي واسترح» و«إذًا امكث في البيت يا قلبي واسترح».",
+      "translation_quote": "«امكثي، امكثي في البيت يا قلبي واستريحي» / «إذًا امكثي في البيت يا قلبي واستريحي»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Feeding Sheep or Amusing Goats?",
+      "suggested_fix": "بھیڑوں کو خوراک دینا یا بکریوں کی تفریح کرنا؟",
+      "translation_quote": "بھیڑوں کی پرورش یا بکریوں کی تفریح؟"
+    },
+    {
+      "location": "آخری پیراگراف",
+      "severity": "major",
+      "source_quote": "the dramatic entertainment has been God’s link in the chain of the conversion",
+      "suggested_fix": "وہ شرابی جس کے لیے ڈرامائی تفریح ایمان لانے کی زنجیر میں خدا کی کڑی بنی، اٹھ کھڑا ہو!",
+      "translation_quote": "وہ شرابی جس کے لیے ڈرامائی تفریح تبدیلیِ حال کی زنجیر میں خدا کی کڑی بنی، اٹھ کھڑا ہو!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

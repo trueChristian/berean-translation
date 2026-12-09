@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8634e3f-bbac-4b38-91a7-5238f11583da",
+    "response_id": "chatcmpl-EtGYeYt2AHITDUF6LBR99zgrrTFXw",
+    "usage": {
+      "completion_tokens": 675,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 493,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2880,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1777,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3555
+    }
+  },
+  "received_at": "2026-12-09T18:35:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "to frolic on the brink of a rapid torrent",
+        "suggested_fix": "резвиться у края стремительного потока",
+        "translation_quote": "резвиться на берегу стремительного потока"
+      },
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "Will we not bring them in our prayers, to the Physician of souls, to the Savior of sinners?",
+        "suggested_fix": "Разве мы не вознесём молитвы о них к Врачу душ, к Спасителю грешников?",
+        "translation_quote": "Разве мы не принесём их в молитвах к Врачу душ, к Спасителю грешников?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

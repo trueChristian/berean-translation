@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26c3bc47-3c91-4c97-ac3a-8576d740df94",
+    "response_id": "chatcmpl-EtGYcswSuTmyPM83Djt3TcCH2OZe9",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5308
+    }
+  },
+  "received_at": "2026-12-09T18:35:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 5",
+        "severity": "minor",
+        "source_quote": "“...adopt some of the conservative values of their champion, Abraham.”",
+        "suggested_fix": "Replace the untranslated word with Bengali, for example: “তাদের নায়ক আব্রাহামের কিছু রক্ষণশীল মূল্যবোধ গ্রহণ করবে।”",
+        "translation_quote": "“...তাদের champion আব্রাহামের কিছু রক্ষণশীল মূল্যবোধ গ্রহণ করবে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

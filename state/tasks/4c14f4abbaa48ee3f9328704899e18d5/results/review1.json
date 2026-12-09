@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8bf4d9d-9a0b-4605-88a0-825d18c661b9",
+    "response_id": "chatcmpl-EtGYBm5GdlFjwDgi1iiWn4atUC0Ps",
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7042,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5939,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7762
+    }
+  },
+  "received_at": "2026-12-09T18:35:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo tra parentesi",
+        "severity": "minor",
+        "source_quote": "the many verses of Scripture",
+        "suggested_fix": "«i molti versetti della Scrittura»",
+        "translation_quote": "«le molte versetti della Scrittura»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

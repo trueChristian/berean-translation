@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c91ae4dc-7bf3-4849-a538-46aa87dd1cd7",
+    "response_id": "chatcmpl-EtGYsR5QTtOibTUgMlEsfLUNcqd0K",
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 346,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4512
+    }
+  },
+  "received_at": "2026-12-09T18:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 2",
+        "severity": "minor",
+        "source_quote": "If anything, it should be better.",
+        "suggested_fix": "Mieux encore, elle devrait être meilleure.",
+        "translation_quote": "Si quelque chose, elle devrait être meilleure."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Não pense em dizer que foi batizado”",
+      "severity": "minor",
+      "source_quote": "“the root of the matter in you”",
+      "suggested_fix": "Replace “a raiz do assunto” with “a raiz da questão” for a more natural idiomatic rendering.",
+      "translation_quote": "“a raiz do assunto”"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“Arise, O sleeper and call upon God.”",
+      "suggested_fix": "Replace “Levanta-te, ó que dormes” with “Levanta-te, ó tu que dormes” to make the address more natural and clear.",
+      "translation_quote": "“Levanta-te, ó que dormes, e clama a Deus.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

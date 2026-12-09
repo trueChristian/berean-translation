@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81bbc95b-0001-43fc-af34-61000d10164e",
+    "response_id": "chatcmpl-EtGYrVNBKcE3evZF7f4vH8BE6DrNQ",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9112,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10860
+    }
+  },
+  "received_at": "2026-12-09T18:35:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Θεέ μου»",
+        "severity": "major",
+        "source_quote": "“take the responsibility of the called out ones in Windhoek, who will stand for the truth of God’s Word.”",
+        "suggested_fix": "«θα αναλάβετε την ευθύνη για τους κλητούς στο Βίντχουκ, που θα σταθούν υπέρ της αλήθειας του Λόγου του Θεού»",
+        "translation_quote": "«θα αναλάβετε την ευθύνη για τους καλεσμένους στο Βίντχουκ, που θα σταθούν υπέρ της αλήθειας του Λόγου του Θεού»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

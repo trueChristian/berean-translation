@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Før du har gått gjennom dødsskyggens dal»\",\"severity\":\"minor\",\"source_quote\":\"“I have marvelled, watching some Christians go through trials, and I have seen them get sweeter and sweeter.”\",\"suggested_fix\":\"«Jeg har undret meg over å se noen kristne gå gjennom prøvelser og sett dem bli stadig mer kjærlige.»\",\"translation_quote\":\"«Jeg har undret meg over å se noen kristne gå gjennom prøvelser, og sett dem bli stadig mildere.»\"},{\"location\":\"Paragraph beginning «Før du har gått gjennom dødsskyggens dal»\",\"severity\":\"minor\",\"source_quote\":\"“seen their souls shrivel up in bitterness and distress.”\",\"suggested_fix\":\"«sett sjelene deres skrumpe inn i bitterhet og nød.»\",\"translation_quote\":\"«sett sjelene deres skrumpe inn i bitterhet og fortvilelse.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 888,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6e3df2b302455caaebda8ef24a047253ccbc7105089b69a0c9a0a141d314903",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7251
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph, sentence beginning «Ένιωσα ότι ίσως…»",
+      "severity": "major",
+      "source_quote": "“...taking more effort to find those examples of radical faith and pure worship around us, and tell how it is lived out today practically in real lives.”",
+      "suggested_fix": "Replace «και να περιγράφω πώς αυτή βιώνεται πρακτικά σήμερα, στην αληθινή ζωή» with «και να δείχνω πώς βιώνεται έμπρακτα σήμερα στην καθημερινή ζωή» to retain the source’s meaning of explaining how these examples are lived out in real lives.",
+      "translation_quote": "«...παραδείγματα ριζοσπαστικής πίστης και καθαρής λατρείας και να περιγράφω πώς αυτή βιώνεται πρακτικά σήμερα, στην αληθινή ζωή.»"
+    },
+    {
+      "location": "HTML, first paragraph, final sentence",
+      "severity": "major",
+      "source_quote": "“...I’ll just have to wear something like a surgical mask and gown!”",
+      "suggested_fix": "Replace «χειρουργική μάσκα και ποδιά» with «χειρουργική μάσκα και ιατρική ρόμπα»; the source refers to a medical gown, not an apron.",
+      "translation_quote": "«...κάτι σαν χειρουργική μάσκα και ποδιά!»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1787d81d-c3a7-4e5f-8772-5ca3698bdba3",
+    "response_id": "chatcmpl-EtGYjyeRS72LeBpJt2bV37x8mibg7",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 914,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12885,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11782,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13902
+    }
+  },
+  "received_at": "2026-12-09T18:36:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“shouting from a crumbling facade”",
+        "suggested_fix": "«φωνάζουμε από μια ετοιμόρροπη πρόσοψη…»",
+        "translation_quote": "«φωνάζουμε από ένα ετοιμόρροπο προσωπείο…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph 3; paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“the growing trend of books aimed at gathering up the house church and radical Christian movement into its folds”; “a genuine heart-cry for revival and radical Christian living”\",\"suggested_fix\":\"Replace “بنیاد پرست” in both places with wording that conveys “radical” without suggesting fundamentalism, such as “انقلابی مسیحی تحریک” and “مسیحی زندگی کے پرجوش اور غیر معمولی طرزِ عمل” respectively.\",\"translation_quote\":\"“گھریلو کلیسیا اور بنیاد پرست مسیحی تحریک کو اپنے دائرے میں سمیٹنا”; “احیا اور بنیاد پرست مسیحی طرزِ زندگی کی سچی آرزو”\"},{\"location\":\"Article body, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“revival preachers and histories”\",\"suggested_fix\":\"Use “احیا کے مبلغین اور احیا کی تاریخوں” to avoid implying that these are the preachers’ personal histories.\",\"translation_quote\":\"“احیا کے مبلغین اور ان کی تاریخوں”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1245,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba9b4a011cb454882801de72c5744833514a0f8732d1a42b9ae6dfe07e88065d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1061,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3666,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2563,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4727
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

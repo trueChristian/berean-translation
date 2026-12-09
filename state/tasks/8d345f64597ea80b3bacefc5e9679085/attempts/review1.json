@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph after the Scripture quotation list\",\"severity\":\"major\",\"source_quote\":\"“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”\",\"suggested_fix\":\"«Den som gjør godt, kommer til lyset, så det skal bli klart at hans gjerninger er gjort i Gud.»\",\"translation_quote\":\"«Den som gjør sannheten, kommer til lyset, så det skal bli klart at hans gjerninger er gjort i Gud.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 523,
+    "content_evidence_truncated": false,
+    "content_sha256": "5881cee24fe6471ffc907ebaec40f0137efcab975d43da5f463a6f045274e25d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5765
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70876b44-5d22-450b-887e-ddd0f2afcf74",
+    "response_id": "chatcmpl-EtGYcaU8tnwQl7e7ZiVONosbJnDHb",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 677,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6211,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5108,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6975
+    }
+  },
+  "received_at": "2026-12-09T18:35:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الخاتمة، الفقرة الثانية",
+        "severity": "minor",
+        "source_quote": "whatever profession they may make",
+        "suggested_fix": "مهما كان إقرارهم الديني",
+        "translation_quote": "مهما كانت مهنتهم الدينية"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

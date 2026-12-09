@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Dear Brethren”\",\"severity\":\"minor\",\"source_quote\":\"I am receiving a lot of correspondence all over the world\",\"suggested_fix\":\"مجھے دنیا بھر سے بہت سی خط و کتابت موصول ہوتی ہے\",\"translation_quote\":\"مجھے دنیا بھر سے بہت سا خط و کتابت موصول ہوتا ہے\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 431,
+    "content_evidence_truncated": false,
+    "content_sha256": "470c482e76c62d2581d6379c50e2dbb92094c34adfb7057975cd279cc865d255",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2330,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4187
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f2668c83-dc1c-4b9f-a90e-49f43fbea5f8",
+    "response_id": "chatcmpl-EtGYZJXC4O6KOMcP7QMRYB3o2KLzp",
+    "usage": {
+      "completion_tokens": 595,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3122
+    }
+  },
+  "received_at": "2026-12-09T18:35:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "major",
+        "source_quote": "Our Lord’s testimony concerning John, His forerunner, was this:",
+        "suggested_fix": "وكانت هذه شهادة ربنا عن يوحنا، سابقه:",
+        "translation_quote": "وكان هذا ما قاله ربنا عن شهادة يوحنا، سابقه: الذي يوحي بأن المقصود هو شهادة يوحنا، لا شهادة الرب عن يوحنا."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Em outro fim de semana...”",
+      "severity": "major",
+      "source_quote": "“...they proved to be angels unawares.”",
+      "suggested_fix": "“...e eles se revelaram anjos sem que nós soubéssemos.”",
+      "translation_quote": "“...e eles se revelaram anjos sem o saberem.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Missionary section, paragraph beginning “I am reminded”",
+      "severity": "major",
+      "source_quote": "“a group of unevangelized primitive people”",
+      "suggested_fix": "Replace “ursprünglich lebender Menschen” with “als primitiv bezeichneter Menschen” to preserve the source’s description without changing it to a claim about how they live.",
+      "translation_quote": "“eine Gruppe nicht evangelisierter, ursprünglich lebender Menschen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

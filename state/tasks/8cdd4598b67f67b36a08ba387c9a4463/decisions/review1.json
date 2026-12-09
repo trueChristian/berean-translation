@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first list item under “Fariseërs”",
+      "severity": "minor",
+      "source_quote": "“Promised blessedness or the forgiveness of sins”",
+      "suggested_fix": "Replace “Geluk” with “seën” or “saligheid” to convey “blessedness” more precisely.",
+      "translation_quote": "“Geluk of die vergifnis van sondes beloof”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "بیکسٹر کا الٰہیات، پیراگراف 1",
+      "severity": "major",
+      "source_quote": "The Calvinists called him an Armenian in disguise",
+      "suggested_fix": "کیلونسٹوں نے انہیں بھیس بدلے ہوئے آرمینین نظریات کا حامل کہا",
+      "translation_quote": "کیلونسٹوں نے انہیں بھیس بدلے ہوئے آرمینیائی نظریات کا حامل کہا"
+    },
+    {
+      "location": "کتاب کے دوسرے حصے میں، پیراگراف 1",
+      "severity": "major",
+      "source_quote": "Is it not better to live in reduced economic circumstances than that your parishioners are damned?",
+      "suggested_fix": "کیا یہ اس سے بہتر نہیں کہ آپ کے پیرش کے لوگ ہلاک ہوں، بجائے اس کے کہ آپ کی معاشی حالت تنگ ہو؟",
+      "translation_quote": "کیا اس سے بہتر نہیں کہ آپ کے پیرش کے لوگ ہلاک ہوں، بجائے اس کے کہ آپ کی معاشی حالت تنگ ہو؟"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

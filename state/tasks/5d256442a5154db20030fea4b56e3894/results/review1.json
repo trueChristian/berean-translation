@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "032d7857-2d97-4a37-b218-5cb21f279560",
+    "response_id": "chatcmpl-EtGZ8Am7o24lbDPHTFOFx15xiyEsm",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8797
+    }
+  },
+  "received_at": "2026-12-09T18:35:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea onder ‘Disciplineer je kinderen’, citaat bij Spr. 19:18",
+        "severity": "major",
+        "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
+        "suggested_fix": "‘Tuchtig uw zoon zolang er hoop is, en laat u niet weerhouden door zijn geween.’",
+        "translation_quote": "‘Tuchtig uw zoon, want er is hoop, maar laat uw ziel niet verlangen naar zijn dood’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4, quotation from Ephesians 4:11–12",
+      "severity": "major",
+      "source_quote": "“...for the work of the ministry”",
+      "suggested_fix": "Rimuovere «per il perfezionamento dei santi», che non compare nella citazione inglese, lasciando «... per l’opera del ministero».",
+      "translation_quote": "«... per il perfezionamento dei santi, per l’opera del ministero»"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“He would have been more popular when they went back”",
+      "suggested_fix": "Sostituire «quando se ne andarono» con una resa di «quando tornarono indietro»; per esempio: «sarebbe stato più popolare quando tornarono indietro».",
+      "translation_quote": "«sarebbe stato più popolare quando se ne andarono»"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“The need of the hour for today’s ministry is believing scholarship joined with earnest spirituality”",
+      "suggested_fix": "Rendere «believing scholarship» come studio erudito animato dalla fede, per esempio: «Ciò di cui il ministero odierno ha bisogno è una cultura erudita e credente, unita a un’ardente spiritualità».",
+      "translation_quote": "«Ciò di cui il ministero odierno ha bisogno è una cultura dottrinale illuminata, unita a un’ardente spiritualità»"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“not the sugar candy”",
+      "suggested_fix": "Sostituire «zucchero filato» con una resa più generale di «caramelle/zucchero», senza introdurre il riferimento specifico allo zucchero filato.",
+      "translation_quote": "«non zucchero filato»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

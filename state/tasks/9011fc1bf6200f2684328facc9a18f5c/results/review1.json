@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "be63a361-075f-460c-a08b-b3b4e1fa90c1",
+    "response_id": "chatcmpl-EtGYfFqpTb9IJGnR5gvKiUV9HFoKn",
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 811,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4509,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6596
+    }
+  },
+  "received_at": "2026-12-09T18:36:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “একটি বিষয় নিশ্চিত” (quotation from 2 Corinthians 7:1)",
+        "severity": "minor",
+        "source_quote": "“Wherefore brethren, having these promises, let us cleanse ourselves from all filthiness of the flesh.”",
+        "suggested_fix": "“অতএব, ভাইয়েরা, এই প্রতিজ্ঞাগুলো আমাদের আছে বলে, এসো আমরা দেহের সমস্ত অশুচিতা থেকে নিজেদের শুচি করি।”",
+        "translation_quote": "“অতএব, ভাইয়েরা, এই প্রতিজ্ঞাগুলো পেয়ে এসো, আমরা দেহের সমস্ত অশুচিতা থেকে নিজেদের শুচি করি।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Justin Martyr section: pull quote, quoted passage, and following commentary",
+      "severity": "major",
+      "source_quote": "“twice married” ... literally translate “double marriage,” or rather—bigamy.",
+      "suggested_fix": "Translate “twice married” consistently as “gift två gånger” in the pull quote, quoted passage, and commentary, so the wording preserves the source’s explicit emphasis and supports the explanation of “double marriage” and bigamy.",
+      "translation_quote": "“omgifta” ... betyder ordagrant ”dubbeläktenskap”, eller snarare bigami."
+    },
+    {
+      "location": "Summary of Early Church Doctrine, final quotation",
+      "severity": "major",
+      "source_quote": "“to worship and adopt the adulterous superstitions of a different God than the one to which we have to do”",
+      "suggested_fix": "Ändra till exempel till: ”Att säga och göra något annat är att tillbe och anamma en annan Guds äktenskapsbrytande vidskepelser i stället för den Guds som vi har att göra med.”",
+      "translation_quote": "”Att säga eller göra något annat är att tillbe och anta en annan Guds äktenskapsbrytande vidskepelser än den Gud vi har att göra med”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

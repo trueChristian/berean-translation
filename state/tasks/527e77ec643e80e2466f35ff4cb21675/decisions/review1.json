@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Origen quotation",
+      "severity": "major",
+      "source_quote": "“the man who seems to marry who has been divorced does not marry her, but… he commits adultery with her”",
+      "suggested_fix": "যেমন কোনো নারীর পূর্বতন স্বামী জীবিত থাকলে, সে একজন পুরুষের সঙ্গে বিবাহিত বলে মনে হলেও ব্যভিচারিণী; তেমনি যে পুরুষ তালাকপ্রাপ্তা নারীকে বিয়ে করছে বলে মনে হয়, সে তাকে বিয়ে করে না; বরং আমাদের ত্রাণকর্তার ঘোষণানুসারে, তার সঙ্গে ব্যভিচার করে (মথি-বিষয়ক ভাষ্য, ১৪)।",
+      "translation_quote": "“যেমন কোনো নারীর পূর্বতন স্বামী জীবিত থাকলে, সে একজন পুরুষের সঙ্গে বিবাহিত বলে মনে হলেও ব্যভিচারিণী; তেমনি যে পুরুষকে তালাক দেওয়া হয়েছে, তাকে বিয়ে করছে বলে মনে হয় এমন পুরুষও তাকে বিয়ে করে না; বরং আমাদের ত্রাণকর্তার ঘোষণানুসারে, তার সঙ্গে ব্যভিচার করে (মথি-বিষয়ক ভাষ্য, ১৪)।”"
+    },
+    {
+      "location": "শেষ অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“shouting from a crumbling facade”",
+      "suggested_fix": "“ধসে পড়া সম্মুখভাগ থেকে চিৎকার করতে”",
+      "translation_quote": "“ধসে পড়া মুখোশের ওপর দাঁড়িয়ে চিৎকার করতে হবে”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

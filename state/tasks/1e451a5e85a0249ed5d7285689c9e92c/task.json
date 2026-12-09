@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6685
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1035,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 738,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7039,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5936,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8074
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "দ্বিতীয় বিষয়, খ্রিস্টের দৃষ্টান্ত অনুসরণের অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Matt. 111 :29",
+      "suggested_fix": "মথি ১১:২৯",
+      "translation_quote": "মথি ১১১ :২৯"
+    },
+    {
+      "location": "তৃতীয় বিষয়, ঈশ্বরের আদেশের অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "11 Cor. 3:3, “Forasmuch as ye are manifestly declared to be the epistle of Christ…”",
+      "suggested_fix": "২ করিন্থীয় ৩:৩",
+      "translation_quote": "১১ করিন্থীয় ৩:৩, “তোমরা যে আমাদের দ্বারা পরিচর্যাকৃত খ্রিস্টের পত্র…”"
+    },
+    {
+      "location": "উপসংহার, উট ও সূচের ছিদ্রের বাক্য",
+      "severity": "major",
+      "source_quote": "“…but yet he left it absolutely possible with God that it might be”",
+      "suggested_fix": "“…তবুও তিনি তা ঈশ্বরের পক্ষে সম্পূর্ণভাবে সম্ভব বলে রেখেছিলেন”",
+      "translation_quote": "“তবুও ঈশ্বরের পক্ষে তা সম্ভব বলে তিনি সম্পূর্ণভাবে ছেড়ে দিয়েছিলেন।”"
+    }
+  ],
   "id": "1e451a5e85a0249ed5d7285689c9e92c",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ben",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/986885eede7cd36fa6bc9c5efc9ba4ffb6926b6e5e0795d117a8deb3ead60668.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088825,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "6e74a7e40819e11ee31085726ddd92e47ee1cf4fd8e9e98951a32c363e06a522",
   "base_metadata_sha256": "83a5d63c4c6b072085d8a70293d483689bb4c1572eb53e438322aa820cbd3532",
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 12422
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1205,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 855,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12776,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11673,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13981
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "article-note; title; section heading “أي نوع من الشريك أحتاج؟” and related article text",
+      "severity": "minor",
+      "source_quote": "“A Christ-centered Courtship” / “courtship”",
+      "suggested_fix": "استخدموا تعبيرًا يوضح التعارف بقصد الزواج، مثل «التعارف بقصد الزواج» أو «الخطبة» بحسب السياق، بدل «المواعدة» حيث توحي الأخيرة بالمواعدة العاطفية العامة.",
+      "translation_quote": "«المواعدة التي تتمحور حول المسيح»؛ «سلسلة المواعدة التي تتمحور حول المسيح»؛ «أي نوع من الشريك أحتاج؟»"
+    },
+    {
+      "location": "قائمة الأهداف، البندان 3 و4",
+      "severity": "minor",
+      "source_quote": "“That parents would get a burden to lead their children…”; “That young people would get a burden to seek God…”",
+      "suggested_fix": "استبدلوا «يحمل ... عبئًا يقوده...» بتعبير يفيد تنامي الحرص أو الشعور بالمسؤولية، مثل: «أن يشعر الوالدان بمسؤولية عميقة تدفعهما إلى إرشاد أبنائهما...»؛ و«أن يشعر الشباب بمسؤولية عميقة تدفعهم إلى طلب الله...»",
+      "translation_quote": "«أن يحمل الوالدان عبئًا يقودهما إلى إرشاد أبنائهما...»؛ «أن يحمل الشباب عبئًا يدفعهم إلى طلب الله...»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:43+00:00",
   "id": "6664b234bb207b757ba9f4002a7052b8",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "ara",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.128489,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

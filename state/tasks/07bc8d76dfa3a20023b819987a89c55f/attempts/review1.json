@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Πρώτον, ο ζήλος είναι καλός”\",\"severity\":\"major\",\"source_quote\":\"“Had Jehu loved God as much as he was zealous for him”\",\"suggested_fix\":\"Αν ο Ιηού αγαπούσε τον Θεό όσο ζήλο είχε για Εκείνον, οι μεταρρυθμίσεις του θα ήταν ευρύτερες.\",\"translation_quote\":\"“Αν ο Ιηού αγαπούσε τον Θεό τόσο όσο ζήλευε γι’ Αυτόν”\"},{\"location\":\"Paragraph beginning “Μου έρχεται στον νου ένα περιστατικό”\",\"severity\":\"major\",\"source_quote\":\"“a group of unevangelized primitive people”\",\"suggested_fix\":\"μια ομάδα πρωτόγονων ανθρώπων που δεν είχαν ευαγγελιστεί\",\"translation_quote\":\"“μια ομάδα ανεξερεύνητων πρωτόγονων ανθρώπων”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 992,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7c20db4b68dc90b783d3eb85b6614fa8b62efec8007c514641f41fef425c744",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 526,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7637
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

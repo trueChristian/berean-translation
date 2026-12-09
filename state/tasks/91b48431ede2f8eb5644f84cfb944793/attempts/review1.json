@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Scribes, paragraph beginning “Nor to the side of the scribes”\",\"severity\":\"major\",\"source_quote\":\"“take the poor obedient Christ who:” and “[These scribes] take Him as their satisfaction”\",\"suggested_fix\":\"将两处“满足”改为能表达赎罪意义的“赎罪的满足”，例如：“他们把那位贫穷、顺服的基督当作他们赎罪的满足……”以及“［这些文士］把祂当作他们赎罪的满足”。\",\"translation_quote\":\"“他们把那位贫穷、顺服的基督拿来当作满足”以及“［这些文士］把祂当作他们的满足”\"},{\"location\":\"Paragraph beginning “Yes, the Father must also be a fanatic”\",\"severity\":\"major\",\"source_quote\":\"“They make of Christ, after His humanity, what the pope has made out of the saints, namely a golden calf.”\",\"suggested_fix\":\"改为：“他们把基督（就其人性而言）变成教皇把圣徒变成的东西，也就是一只金牛犊。”\",\"translation_quote\":\"“他们把基督按其人性所作的，变成教皇对圣徒所作的东西，也就是一只金牛犊。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1170,
+    "content_evidence_truncated": false,
+    "content_sha256": "154286e0e728220eea99de9ed77a7fcc6fd70de9ef9a9c241de9d4fc50f0e9f4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1090,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3394,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2291,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4484
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

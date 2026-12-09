@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2e8b798c-a9cd-457c-8448-d78666ca6e0e",
+    "response_id": "chatcmpl-EtGYfvN5unxubpQcXx21UXIUKRrk3",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7865
+    }
+  },
+  "received_at": "2026-12-09T18:35:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац под заголовком «НЕОТСТУПНАЯ МОЛИТВА», цитата Сэмюэла Брэнгла",
+        "severity": "major",
+        "source_quote": "“All great soul-winners have been men of much and mighty prayer”",
+        "suggested_fix": "«Все великие благовестники были людьми, много и усердно молившимися»",
+        "translation_quote": "«Все великие душепопечители были людьми, много и усердно молившимися»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

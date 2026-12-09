@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0c53ebc2-f5b7-4772-a65f-b3199a96a82b",
+    "response_id": "chatcmpl-EtGYylErPpiAKRAOYArQA3MV2jPs6",
+    "usage": {
+      "completion_tokens": 1046,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 895,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7394,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9543
+    }
+  },
+  "received_at": "2026-12-09T18:35:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo que cita Romanos 1:32",
+        "severity": "minor",
+        "source_quote": "“Who knowing the judgment of God, that they which commit such things are worthy of death.”",
+        "suggested_fix": "«Aunque conocen el juicio de Dios: que quienes practican tales cosas son dignos de muerte» (Romanos 1:32).",
+        "translation_quote": "«Quienes, habiendo conocido el juicio de Dios, que los que practican tales cosas son dignos de muerte» (Romanos 1:32)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

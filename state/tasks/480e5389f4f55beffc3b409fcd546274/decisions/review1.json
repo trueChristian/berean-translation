@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First poem stanza, second line",
+      "severity": "minor",
+      "source_quote": "Home-keeping hearts are happiest;",
+      "suggested_fix": "Wer daheim bleibt, ist am glücklichsten;",
+      "translation_quote": "Wer daheim bleibt, ist am glücklichsten dazu;"
+    },
+    {
+      "location": "Second poem stanza, third line",
+      "severity": "minor",
+      "source_quote": "And are baffled and beaten and blown about",
+      "suggested_fix": "und werden verwirrt, geschlagen und umhergetrieben",
+      "translation_quote": "und werden vereitelt, geschlagen und umhergetrieben"
+    },
+    {
+      "location": "Third poem stanza, second line",
+      "severity": "minor",
+      "source_quote": "The bird is safest in its nest;",
+      "suggested_fix": "Der Vogel ist am sichersten in seinem Nest;",
+      "translation_quote": "Der Vogel ist sicherer in seinem Nest;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

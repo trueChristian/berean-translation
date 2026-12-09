@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph\",\"severity\":\"major\",\"source_quote\":\"“our good pastor and shepherd, Jesus Christ”\",\"suggested_fix\":\"...σύμφωνα με το παράδειγμα του καλού μας ποιμένα και βοσκού, του Ιησού Χριστού.\",\"translation_quote\":\"«...σύμφωνα με το παράδειγμα του καλού μας ποιμένα και shepherd, του Ιησού Χριστού»\"},{\"location\":\"First paragraph; “The Book” section; final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“The Reformed Pastor”\",\"suggested_fix\":\"Use the title without the extra Greek article before it: «Ο αναμορφωμένος ποιμένας».\",\"translation_quote\":\"«Το <em>Ο αναμορφωμένος ποιμένας</em>»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 856,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7d3217a615eec4a7bcc778da65e44c3c4da9aab37a9f634a26893307ceb9215",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8968
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "966e4d5a-aa6f-4742-b2f5-55b2fcb909af",
+    "response_id": "chatcmpl-EtGYoUfrfPsw9Vk1q07n1oxZb9Epa",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 575,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3479
+    }
+  },
+  "received_at": "2026-12-09T18:35:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "PASTOR, IF YOU ARE SHARING you are not caring for your people.",
+        "suggested_fix": "PASTOR, SE VOCÊ ESTÁ COMPARTILHANDO, NÃO ESTÁ CUIDANDO DO SEU POVO.",
+        "translation_quote": "PASTOR, SE VOCÊ ESTÁ APENAS COMPARTILHANDO, NÃO ESTÁ CUIDANDO DO SEU POVO."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

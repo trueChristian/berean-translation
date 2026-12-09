@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Luke 4:18 quotation",
+      "severity": "major",
+      "source_quote": "“...he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised....”",
+      "suggested_fix": "Translate the full quotation, including preaching the gospel to the poor, healing the brokenhearted, proclaiming deliverance to captives, restoring sight to the blind, and freeing the bruised.",
+      "translation_quote": "״רוח אדני עליי, יען משח אותי לבשר ענווים; שלחני לקרוא לשבויים דרור ולעיוורים פקוח עיניים, לשלח רצוצים חופשי...״"
+    },
+    {
+      "location": "Paragraph beginning “Another aspect of this sharing”",
+      "severity": "major",
+      "source_quote": "“I apologetically declined to serve them”",
+      "suggested_fix": "Replace סירבתי להתארח אצלם with סירבתי לארח אותם, בהתנצלות.",
+      "translation_quote": "״סירבתי להתארח אצלם, בהתנצלות״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

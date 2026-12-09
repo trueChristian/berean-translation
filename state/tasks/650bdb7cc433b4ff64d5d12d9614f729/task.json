@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2616
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 795,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 642,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2887,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1784,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3682
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Whose business was it whether he repented or not?”",
+      "suggested_fix": "«¿De quién era asunto si se arrepentía o no?»",
+      "translation_quote": "«¿A quién le importaba si se arrepentía o no?»"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“a missionary to America”",
+      "suggested_fix": "«un misionero enviado a América»",
+      "translation_quote": "«un misionero en América»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:42+00:00",
   "id": "650bdb7cc433b4ff64d5d12d9614f729",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "spa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d6fcc4e0227c934f908fd351b3895be8ec098d4835d431e736ac57cfc30e021.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086571,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3bfca92a655227235f9252e7363558553805b01a8f33cc075af756e87681c264",
   "translation_model_actual": "gpt-6-luna"

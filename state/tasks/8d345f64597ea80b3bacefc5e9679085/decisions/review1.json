@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph after the Scripture quotation list",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+      "suggested_fix": "«Den som gjør godt, kommer til lyset, så det skal bli klart at hans gjerninger er gjort i Gud.»",
+      "translation_quote": "«Den som gjør sannheten, kommer til lyset, så det skal bli klart at hans gjerninger er gjort i Gud.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

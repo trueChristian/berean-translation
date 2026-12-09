@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"Joost, prompted by his good opinion of him, replied in a friendly manner\",\"suggested_fix\":\"Joost, die veel waardering voor hem had, antwoordde vriendelijk\",\"translation_quote\":\"Joost, aangespoord door zijn goede dunk van hem, antwoordde vriendelijk\"},{\"location\":\"HTML, paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"continually cried with a guilty conscience\",\"suggested_fix\":\"riep voortdurend met een bezwaard geweten\",\"translation_quote\":\"Met een schuldige consciëntie riep hij voortdurend\"},{\"location\":\"HTML, paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"come to a bad end\",\"suggested_fix\":\"slecht aan hun einde komen\",\"translation_quote\":\"aan hun einde komen\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 802,
+    "content_evidence_truncated": false,
+    "content_sha256": "a419e3201d2c00f59a9d7515abcfbfe233aeb472507ac6bc0ed7aa062b0ae670",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3449
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

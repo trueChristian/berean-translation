@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4343821d-351e-41f4-a4a7-e93adf80e060",
+    "response_id": "chatcmpl-EtGZCt4PLLuf4ahvLjvHsD8u6wl3G",
+    "usage": {
+      "completion_tokens": 676,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 546,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12161,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11058,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12837
+    }
+  },
+  "received_at": "2026-12-09T18:35:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Ένα άλλο Σαββατοκύριακο»",
+        "severity": "major",
+        "source_quote": "“...they proved to be angels unawares.”",
+        "suggested_fix": "«...και αποδείχθηκαν άγγελοι που φιλοξενήσαμε χωρίς να το γνωρίζουμε.»",
+        "translation_quote": "«...και αποδείχθηκαν άγγελοι χωρίς να το ξέρουν.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

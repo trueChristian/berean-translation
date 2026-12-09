@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Under «Fariseere», introductory sentence before the list\",\"severity\":\"major\",\"source_quote\":\"“Who turns aside neither to the works righteous who:”\",\"suggested_fix\":\"«Han vender seg verken til de verkrettferdige, som:»\",\"translation_quote\":\"«Han vender seg verken mot de verkrettferdige, som:»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 383,
+    "content_evidence_truncated": false,
+    "content_sha256": "da4d3508d0e0e1e05109705dc082600c737362db8c082b768e954907446f4d2a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4175
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

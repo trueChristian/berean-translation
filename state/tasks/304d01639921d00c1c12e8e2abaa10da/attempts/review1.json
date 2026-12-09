@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, section heading before John Mott paragraph\",\"severity\":\"minor\",\"source_quote\":\"THE SACRIFICE OF TIME\",\"suggested_fix\":\"DIE OFFER VAN TYD\",\"translation_quote\":\"DIE OPoffering VAN TYD\"},{\"location\":\"Final paragraph, David Wilkerson quotation\",\"severity\":\"major\",\"source_quote\":\"“Go back, young man. Go back for a month and pray two hours a day, every day for 30 days.”\",\"suggested_fix\":\"“Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, elke dag vir 30 dae.” could be corrected to “Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, vir 30 dae.”\",\"translation_quote\":\"“Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, elke dag vir 30 dae.”\"},{\"location\":\"Final paragraph, transition after David Wilkerson quotation\",\"severity\":\"major\",\"source_quote\":\"And herein is where the reading stops and we “go forward on our knees.”\",\"suggested_fix\":\"En hier eindig die leeswerk, en ons “gaan op ons knieë vorentoe.”\",\"translation_quote\":\"En hier eindig die leeswerk, en “gaan ons op ons knieë vorentoe.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1200,
+    "content_evidence_truncated": false,
+    "content_sha256": "9652c9c66ebbd70fe3f07829091e0e22132ea7efef31d50c3759a39c994e95c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 309,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7549
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

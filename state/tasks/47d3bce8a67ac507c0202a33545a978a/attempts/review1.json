@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, primeiro parágrafo\",\"severity\":\"minor\",\"source_quote\":\"we must not only lay aside every “sin”, but every “weight”\",\"suggested_fix\":\"devemos deixar de lado não só todo «pecado», mas também todo «peso»\",\"translation_quote\":\"não devemos deixar de lado apenas todo «pecado», mas também todo «peso»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 401,
+    "content_evidence_truncated": false,
+    "content_sha256": "c56d2068a47190338fc0e2357fefadd04a00e98d921a4c324e0cdf6cdfb96557",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2040,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 937,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2610
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

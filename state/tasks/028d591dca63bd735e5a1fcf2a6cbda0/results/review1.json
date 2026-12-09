@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a5cf0364-1cd7-4733-8ff2-c6ff47c4e91b",
+    "response_id": "chatcmpl-EtGYsgPXqoz00fxGmOlqNDneebvhc",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 421,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3838
+    }
+  },
+  "received_at": "2026-12-09T18:34:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "“the testimony ... one that we would all like to have”",
+        "suggested_fix": "“क्या ... उनके उत्पीड़कों की गवाही ऐसी नहीं थी, जिसे हम सभी अपने बारे में सुनना चाहेंगे?”",
+        "translation_quote": "“उत्पीड़कों की गवाही ऐसी नहीं थी, जिसे हम सभी देना चाहेंगे?”"
+      },
+      {
+        "location": "HTML paragraph 5",
+        "severity": "minor",
+        "source_quote": "“if you were the one facing the stake or river or gun”",
+        "suggested_fix": "“यदि आपको ही जलाए जाने के खूँटे, नदी में डुबोए जाने या गोली का सामना करना पड़े”",
+        "translation_quote": "“यदि आपको ही सूली पर चढ़ाए जाने, नदी में डुबोए जाने या गोली मारे जाने का सामना करना पड़े”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

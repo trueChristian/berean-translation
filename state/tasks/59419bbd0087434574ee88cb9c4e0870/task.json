@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 5024
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 811,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 646,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5378,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4275,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6189
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문 3문단",
+      "severity": "minor",
+      "source_quote": "Similarly, they take for granted that their food will nourish them, because it has always nourished them heretofore.",
+      "suggested_fix": "“마찬가지로, 지금까지 늘 음식이 자신에게 영양을 공급해 왔으므로 앞으로도 그러리라고 당연하게 여깁니다.”",
+      "translation_quote": "“지금까지 늘 음식이 자신을 살찌우고 기운 나게 해 주었으므로 앞으로도 음식이 자신에게 영양을 줄 것이라고 당연하게 여깁니다.”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:36+00:00",
   "id": "59419bbd0087434574ee88cb9c4e0870",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8fb1640da528f05fb26e2b9dee8a3c4b48e850d93b3d577dee6a3cac08acb672.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087935,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

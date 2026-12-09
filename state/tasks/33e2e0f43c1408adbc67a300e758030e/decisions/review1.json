@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "याकूब 5:16 के बाद वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“how we can best lift them up to the throne”",
+      "suggested_fix": "“और हम उन्हें प्रार्थना में परमेश्वर के सिंहासन के सामने कैसे उठा सकते हैं।”",
+      "translation_quote": "“और हम उसे सिंहासन तक कैसे पहुँचा सकते हैं।”"
+    },
+    {
+      "location": "‘कैंसर से ऊर्जा छीन लेता है’ अनुभाग, दूसरा अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“A ten- or fifteen-minute visit may be all that they can handle.”",
+      "suggested_fix": "“दस या पंद्रह मिनट की मुलाकात ही उनके लिए संभव हो सकती है।”",
+      "translation_quote": "“दस या पंद्रह मिनट की मुलाकात ही उसकी सहनशक्ति की सीमा हो सकती है।”"
+    },
+    {
+      "location": "‘कैंसर से बचाव के लिए जीवनशैली में बदलाव’ अनुभाग, फल और सब्ज़ियों वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“at least two servings of fruit and five servings of vegetables per day”",
+      "suggested_fix": "“रोज़ाना कम से कम फल की दो सर्विंग और सब्ज़ियों की पाँच सर्विंग खाने की सलाह दी जाती है।”",
+      "translation_quote": "“रोज़ाना कम से कम दो बार फल और पाँच बार सब्ज़ियाँ खाने की सलाह दी जाती है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

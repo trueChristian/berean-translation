@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c9c8c84-9821-437d-abdb-0910bfc916a3",
+    "response_id": "chatcmpl-EtGZB2Jo19gRIUrHlCu0p472jj8B5",
+    "usage": {
+      "completion_tokens": 226,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6075
+    }
+  },
+  "received_at": "2026-12-09T18:35:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "العنوان الفرعي، «ياهو - المُرسَل التبشيري»",
+        "severity": "major",
+        "source_quote": "Jehu - The Missionary",
+        "suggested_fix": "ياهو - المُرسَل",
+        "translation_quote": "ياهو - المُرسَل التبشيري"
+      },
+      {
+        "location": "الفقرة تحت عنوان «ياهو - المبشّر»",
+        "severity": "major",
+        "source_quote": "wearing sandwich boards",
+        "suggested_fix": "يرتدون لافتات إعلانية محمولة على أجسادهم",
+        "translation_quote": "مرتدين لافتات معلقة على صدورهم"
+      },
+      {
+        "location": "الفقرة الأخيرة قبل عنوان ««غير أن»»",
+        "severity": "major",
+        "source_quote": "riding “furiously” along in Jehu’s chariot",
+        "suggested_fix": "الركوب «بسرعة جنونية» في مركبة ياهو",
+        "translation_quote": "الركوب «بغضب» في مركبة ياهو"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

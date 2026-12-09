@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5fb8f333-7ab0-4c36-ba5b-14117039f946",
+    "response_id": "chatcmpl-EtGYcZtNuMFc0J68hS1yThinIDtIB",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2879
+    }
+  },
+  "received_at": "2026-12-09T18:35:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 3, sentence 1",
+        "severity": "major",
+        "source_quote": "He took the Emperor at his word.",
+        "suggested_fix": "فقد أخذ الجندي بكلام الإمبراطور.",
+        "translation_quote": "فقد أخذ الإمبراطور عند كلمته."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

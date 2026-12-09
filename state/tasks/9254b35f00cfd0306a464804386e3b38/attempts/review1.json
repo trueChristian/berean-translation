@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Justin Martyr section: pull quote and paragraph discussing the Greek phrase\",\"severity\":\"minor\",\"source_quote\":\"“double marriage,” or rather—bigamy.\",\"suggested_fix\":\"Replace “ndoa ya wake wengi” with “ndoa ya pili” or another Kiswahili rendering that specifically conveys bigamy, in both occurrences.\",\"translation_quote\":\"“ndoa mbili,” au tuseme—ndoa ya wake wengi.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 467,
+    "content_evidence_truncated": false,
+    "content_sha256": "813f1d8feeade0789118a9611109ac59eca07494cf8429bb4791b0f90f4c90d3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1058,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 931,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12071
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

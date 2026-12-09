@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Θεέ μου»",
+      "severity": "major",
+      "source_quote": "“take the responsibility of the called out ones in Windhoek, who will stand for the truth of God’s Word.”",
+      "suggested_fix": "«θα αναλάβετε την ευθύνη για τους κλητούς στο Βίντχουκ, που θα σταθούν υπέρ της αλήθειας του Λόγου του Θεού»",
+      "translation_quote": "«θα αναλάβετε την ευθύνη για τους καλεσμένους στο Βίντχουκ, που θα σταθούν υπέρ της αλήθειας του Λόγου του Θεού»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

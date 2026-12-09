@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “... it is appointed unto men once to die...”\",\"severity\":\"major\",\"source_quote\":\"“For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.” (2 Corinthians 5:10)\",\"suggested_fix\":\"Efter meningen om att var och en får igen för vad han har gjort, lägg till: ”Gud ska föra varje verk till dom, också allt som är dolt, vare sig det är gott eller ont.”\",\"translation_quote\":\"”Vi måste alla träda fram inför Kristi domstol, så att var och en får igen för vad han har gjort i sitt jordiska liv, gott eller ont.” (Andra Korinthierbrevet 5:10)\"},{\"location\":\"Paragraph beginning “Gud vill att vi ska vara ett rent och heligt folk.”\",\"severity\":\"major\",\"source_quote\":\"“There is none righteous, no, not one!” (Romans 33:10)\",\"suggested_fix\":\"Ändra hänvisningen till ”(Romarbrevet 3:10)”; citatet identifierar Romarbrevet 3:10, medan kapitel 33 inte finns i Romarbrevet.\",\"translation_quote\":\"”Det finns ingen rättfärdig, inte en enda!” (Romarbrevet 33:10)\"},{\"location\":\"Paragraph beginning “Vad sägs om det här budet?”\",\"severity\":\"minor\",\"source_quote\":\"“he that hateth his brother is a murderer.” (1 (John 3:15)\",\"suggested_fix\":\"Rätta parentesen i hänvisningen: ”(Första Johannesbrevet 3:15)”.\",\"translation_quote\":\"”Den som hatar sin broder är en mördare.” (1 (Johannesbrevet 3:15)\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1680,
+    "content_evidence_truncated": false,
+    "content_sha256": "39a0aab689f17e95ef79ea09fe3044d80b470309c25683a2f421be22158c5c1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1207,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8868,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7765,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10075
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "acc77abb81ad41ed32d81c9a0770b16a548a9734585acedcd2c0f82ece4851c7",
   "base_metadata_sha256": "3727c099567fa50d0067cca42e9739569c84fd671eb8f99f38e145c396952cf3",
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,73 @@
         },
         "total_tokens": 11111
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 784,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11430,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10327,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12214
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "ابتدائی پیراگراف",
+      "severity": "major",
+      "source_quote": "Some cancers are aggressive, and some are much slower growing.",
+      "suggested_fix": "کچھ سرطان جارحانہ ہوتے ہیں، جبکہ کچھ بہت آہستہ بڑھتے ہیں۔",
+      "translation_quote": "کچھ سرطان تیزی سے پھیلتے ہیں، جبکہ بعض بہت آہستہ بڑھتے ہیں۔"
+    },
+    {
+      "location": "سرجری، آکسیجن سے متعلق پیراگراف",
+      "severity": "major",
+      "source_quote": "Also, any surgery will be stressful for any person’s body, which will only increase the wearing down of a person’s already taxed strength and vitality—their ability to stay on top of a debilitating illness.",
+      "suggested_fix": "نیز، ہر سرجری کسی بھی شخص کے جسم کے لیے دباؤ کا باعث ہوتی ہے، جو پہلے ہی دباؤ میں آئی ہوئی قوت اور توانائی کو مزید گھٹاتی ہے—یعنی کمزور کر دینے والی بیماری سے نبردآزما رہنے کی اس کی صلاحیت کو۔",
+      "translation_quote": "نیز، ہر سرجری کسی بھی شخص کے جسم کے لیے دباؤ کا باعث ہوتی ہے، جو پہلے ہی کمزور پڑ چکی قوت اور توانائی کو مزید گھٹاتی ہے—یعنی کمزور کر دینے والی بیماری کا مقابلہ کرنے کی صلاحیت کو۔"
+    },
+    {
+      "location": "چھوٹے موٹے کام کریں، پولس کا حوالہ",
+      "severity": "major",
+      "source_quote": "Whenever there is a need, the rest of the local church body has an obligation and should have a deep desire to help in whatever way they can.",
+      "suggested_fix": "جب بھی کوئی ضرورت پیش آئے، مقامی کلیسیا کے باقی افراد پر مدد کرنے کی ذمہ داری عائد ہوتی ہے، اور ان کے دل میں ہر ممکن طریقے سے مدد کرنے کی گہری خواہش بھی ہونی چاہیے۔",
+      "translation_quote": "جب بھی کوئی ضرورت پیش آئے، مقامی کلیسیا کے باقی افراد پر مدد کرنے کی ذمہ داری عائد ہوتی ہے، اور ان کے دل میں ہر ممکن طریقے سے مدد کرنے کی گہری خواہش بھی ہونی چاہیے۔"
+    },
+    {
+      "location": "دعا کریں، دوسرا پیراگراف",
+      "severity": "major",
+      "source_quote": "It lets us know what their particular struggle is on a given day and how we can best lift them up to the throne.",
+      "suggested_fix": "اس سے ہمیں پتا چلتا ہے کہ کسی خاص دن اس کی جدوجہد کیا ہے اور ہم اسے دعا میں خدا کے حضور کیسے بہترین طور پر پیش کر سکتے ہیں۔",
+      "translation_quote": "اس سے ہمیں پتا چلتا ہے کہ کسی خاص دن اس کی جدوجہد کیا ہے اور ہم اسے تخت تک کیسے بہترین طور پر پہنچا سکتے ہیں۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Cancer",
+      "suggested_fix": "کینسر",
+      "translation_quote": "سرطان"
+    },
+    {
+      "location": "سفید خلیوں کی تعداد والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "A normal white cell count is between 4,000 and 10,000. but during cancer treatments I have seen patient’s white cell count drop down to 200.",
+      "suggested_fix": "سفید خلیوں کی معمول کی تعداد 4,000 سے 10,000 کے درمیان ہوتی ہے، لیکن سرطان کے علاج کے دوران میں نے مریضوں کے سفید خلیوں کی تعداد 200 تک گرتے دیکھی ہے۔",
+      "translation_quote": "سفید خلیوں کی معمول کی تعداد 4,000 سے 10,000 کے درمیان ہوتی ہے، لیکن سرطان کے علاج کے دوران میں نے مریضوں کے سفید خلیوں کی تعداد 200 تک گرتے دیکھی ہے۔"
+    }
+  ],
   "id": "261b124db950e891a9ca9ffb8544978b",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "urd",
@@ -120,11 +182,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/99945c50594a39f7ca6f42aac7364e430a1e85f9be234f8b1f1c29570535043c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +202,7 @@
     "total_reserved_usd": 0.091363,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1cb3112fc6d1b492550fdf4a40c76572ed826e73d75209f1eacd0cc15b1cbc0b",
   "translation_model_actual": "gpt-6-luna"

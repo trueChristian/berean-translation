@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Quotation and following paragraph, “wrought in God”",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.” ... “Deeds wrought in God”",
+      "suggested_fix": "«Όποιος κάνει το καλό έρχεται στο φως, για να φανερωθεί ότι τα έργα του έχουν γίνει εν Θεώ.» ... «Έργα που γίνονται εν Θεώ»",
+      "translation_quote": "«Όποιος κάνει το καλό έρχεται στο φως, για να φανερωθεί ότι τα έργα του έχουν γίνει με τη δύναμη του Θεού.» ... «Έργα που γίνονται με τη δύναμη του Θεού»"
+    },
+    {
+      "location": "Final paragraph, closing sentence",
+      "severity": "major",
+      "source_quote": "“Rivet yourself unto Himself to steady your soul and to guide you.”",
+      "suggested_fix": "«Προσκολληθείτε σφιχτά στον ίδιο, ώστε Εκείνος να στηρίζει την ψυχή σας και να σας καθοδηγεί.»",
+      "translation_quote": "«Προσκολληθείτε σφιχτά στον ίδιο, για να στηρίξετε την ψυχή σας και να την καθοδηγήσετε.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

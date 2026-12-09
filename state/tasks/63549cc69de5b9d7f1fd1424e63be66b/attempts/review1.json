@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"source.html opening paragraph; corresponding translation paragraph\",\"severity\":\"minor\",\"source_quote\":\"He needs power to get him going, and that right fast.\",\"suggested_fix\":\"그에게는 출발할 힘이 필요했을 것이고, 그것도 아주 빨리 움직일 힘이 필요했을 것입니다.\",\"translation_quote\":\"그는 출발하는 데 힘이 필요했고, 그것도 아주 빨리 움직일 힘이 필요했습니다.\"},{\"location\":\"section metadata\",\"severity\":\"minor\",\"source_quote\":\"COME SEE\",\"suggested_fix\":\"와서 보라\",\"translation_quote\":\"COME SEE\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 644,
+    "content_evidence_truncated": false,
+    "content_sha256": "8eef504f0623d5f94b6d358c2c5f1ca9af026a994116eabeb48c48f184805182",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 811,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7215
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

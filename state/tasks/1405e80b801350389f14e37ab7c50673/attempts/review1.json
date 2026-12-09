@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о Божьем творении человека (Бытие 1:26)\",\"severity\":\"major\",\"source_quote\":\"“God created man in his own image, and his own likeness,”\",\"suggested_fix\":\"«И сотворил Бог человека по образу Своему и по подобию Своему»\",\"translation_quote\":\"«И сотворил Бог человека по образу Своему, по образу Божию сотворил его»\"},{\"location\":\"Абзац о праведности и Божьем стандарте\",\"severity\":\"major\",\"source_quote\":\"“There is none righteous, no, not one!” (Romans 33:10)\",\"suggested_fix\":\"«Нет праведного ни одного!» (Римлянам 33:10)\",\"translation_quote\":\"«Нет праведного ни одного!» (Римлянам 3:10)\"},{\"location\":\"Абзац о Божьем отношении ко греху\",\"severity\":\"major\",\"source_quote\":\"(Psalm 95:10) ... (Psalm 119:158)\",\"suggested_fix\":\"Сохранить номера ссылок источника: (Псалом 95:10) и (Псалом 119:158).\",\"translation_quote\":\"(Псалом 94:10) ... (Псалом 118:158)\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1266,
+    "content_evidence_truncated": false,
+    "content_sha256": "9622a11db0b3b177041a9020e889a0ed0fd307257154a78af760d56e60599ac2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8950,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7847,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10004
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

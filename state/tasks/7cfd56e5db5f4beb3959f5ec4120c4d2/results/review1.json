@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ddb8ce8-d904-4447-b85d-c3547f52a657",
+    "response_id": "chatcmpl-EtGYeHwmGA1PmcqZN1Cb3T1lgMGt5",
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7082
+    }
+  },
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: paragraph beginning “God is not a lazy being”",
+        "severity": "major",
+        "source_quote": "“He promised Jehu four generations of kings”",
+        "suggested_fix": "Replace “उन्होंने येहू से चार पीढ़ियों तक राजा होने का वादा किया” with “उन्होंने वादा किया कि येहू के वंशज चार पीढ़ियों तक राजा होंगे।”",
+        "translation_quote": "“उन्होंने येहू से चार पीढ़ियों तक राजा होने का वादा किया”"
+      },
+      {
+        "location": "HTML: paragraph beginning “Zeal can get us a long way”",
+        "severity": "major",
+        "source_quote": "“It may put you behind the pulpit.”",
+        "suggested_fix": "Replace “वह आपको मंच के पीछे पहुँचा सकता है” with “वह आपको मंच पर, पुलपिट के पीछे पहुँचा सकता है।”",
+        "translation_quote": "“वह आपको मंच के पीछे पहुँचा सकता है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

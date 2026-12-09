@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo 4, citação sobre Ivan Moiseyev",
+      "severity": "minor",
+      "source_quote": "“He fought with death; he died hard; but he died a Christian.”",
+      "suggested_fix": "«Lutou contra a morte; resistiu até o fim; mas morreu cristão.»",
+      "translation_quote": "«Ele lutou contra a morte; morreu com dificuldade; mas morreu cristão.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Third paragraph, quotation about Addison’s birth",
+      "severity": "minor",
+      "source_quote": "“he was laid out for dead as soon as he was born.”",
+      "suggested_fix": "«han ble lagt frem som død straks han var født»",
+      "translation_quote": "«han ble lagt til side som død straks han var født»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

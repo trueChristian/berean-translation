@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b906c5b2-b4a4-4e25-b768-a48ec7bced1c",
+    "response_id": "chatcmpl-EtGYW56MjPmKFtCdI7WPN4gp0CeEg",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3375,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2272,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4238
+    }
+  },
+  "received_at": "2026-12-09T18:35:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الخامسة",
+        "severity": "major",
+        "source_quote": "“five months later I was baptized with the Spirit.”",
+        "suggested_fix": "وبعد خمسة أشهر اعتمدت بالروح.",
+        "translation_quote": "«وبعد خمسة أشهر امتلأت بالروح.»"
+      },
+      {
+        "location": "الفقرة الأخيرة",
+        "severity": "major",
+        "source_quote": "“peace, good-will toward men,”",
+        "suggested_fix": "«السلام، وحسن النية تجاه الناس»،",
+        "translation_quote": "«السلام، والرضا للناس»،"
+      },
+      {
+        "location": "العنوان الفرعي",
+        "severity": "minor",
+        "source_quote": "(Fresh from the Welch Revival of 1904)",
+        "suggested_fix": "(حديث العهد بالنهضة الويلزية لعام 1904)",
+        "translation_quote": "(من قلب النهضة الويلزية لعام 1904)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

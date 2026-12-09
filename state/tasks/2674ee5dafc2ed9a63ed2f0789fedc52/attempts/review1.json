@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 5문단\",\"severity\":\"minor\",\"source_quote\":\"the burgomaster was instantly smitten with a raging sickness\",\"suggested_fix\":\"시장은 곧바로 심한 병에 걸렸고\",\"translation_quote\":\"시장은 맹렬한 병에 걸렸고\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 312,
+    "content_evidence_truncated": false,
+    "content_sha256": "ae6e38d6c0c78638e617f37773c617c443043588582b465bdf118f894f845e29",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 490,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 396,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2865,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1762,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3355
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

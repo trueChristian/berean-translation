@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Main paragraph; explanation of the allergic reaction",
+      "severity": "major",
+      "source_quote": "“The actual culprit is probably dust mites”",
+      "suggested_fix": "Replace “گرد کے ذرات” with “گرد کے کیڑے” or another Urdu term specifically denoting dust mites.",
+      "translation_quote": "“حقیقت میں اصل سبب غالباً گرد کے ذرات ہیں”"
+    },
+    {
+      "location": "Financial report; Remnant subscription donations row",
+      "severity": "major",
+      "source_quote": "“Remnant Subscription Donations”",
+      "suggested_fix": "Translate as “Remnant کی سبسکرپشنز کے عطیات” or “Remnant کے چندہ دینے والے subscribers کے عطیات,” preserving the subscription meaning rather than membership.",
+      "translation_quote": "“Remnant کی رکنیت کے عطیات”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

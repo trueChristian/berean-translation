@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Πρώτον, ο ζήλος είναι καλός”",
+      "severity": "major",
+      "source_quote": "“Had Jehu loved God as much as he was zealous for him”",
+      "suggested_fix": "Αν ο Ιηού αγαπούσε τον Θεό όσο ζήλο είχε για Εκείνον, οι μεταρρυθμίσεις του θα ήταν ευρύτερες.",
+      "translation_quote": "“Αν ο Ιηού αγαπούσε τον Θεό τόσο όσο ζήλευε γι’ Αυτόν”"
+    },
+    {
+      "location": "Paragraph beginning “Μου έρχεται στον νου ένα περιστατικό”",
+      "severity": "major",
+      "source_quote": "“a group of unevangelized primitive people”",
+      "suggested_fix": "μια ομάδα πρωτόγονων ανθρώπων που δεν είχαν ευαγγελιστεί",
+      "translation_quote": "“μια ομάδα ανεξερεύνητων πρωτόγονων ανθρώπων”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأخيرة\",\"severity\":\"major\",\"source_quote\":\"It works havoc among young converts.\",\"suggested_fix\":\"إنها تلحق الخراب بالمؤمنين حديثًا.\",\"translation_quote\":\"إنها تلحق الخراب بالمؤمنين الجدد من الشباب.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "30363356ffe22dbd8596ac53be75f94d8c5f9d9b69b33a7cc023f4a7fb069077",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3394,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2291,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4238
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

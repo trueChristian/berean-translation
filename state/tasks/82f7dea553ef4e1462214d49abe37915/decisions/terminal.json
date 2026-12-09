@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, from “However, the biblical presentation of purity…” through the paragraph on maintaining purity",
+      "severity": "minor",
+      "source_quote": "“purity of the external body of believers”",
+      "suggested_fix": "Use “zuiverheid van de zichtbare geloofsgemeenschap” (or another clear Dutch equivalent for the visible body of believers) consistently in these passages.",
+      "translation_quote": "“het uitwendige lichaam van gelovigen”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“the dear Lamb of God, slain for us”",
+      "suggested_fix": "“het dierbare Lam van God, dat voor ons geslacht is”",
+      "translation_quote": "“het dierbare Lam van God is, voor ons geslacht”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

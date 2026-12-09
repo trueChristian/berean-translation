@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"minor\",\"source_quote\":\"“on the public address system”\",\"suggested_fix\":\"“বিমানের ঘোষণাব্যবস্থায়”\",\"translation_quote\":\"“জন-সম্বোধন ব্যবস্থায়”\"},{\"location\":\"শেষের ফোন-যোগাযোগ নোট\",\"severity\":\"minor\",\"source_quote\":\"“our tape ministry”\",\"suggested_fix\":\"“আমাদের টেপ-প্রচার সেবার”\",\"translation_quote\":\"“আমাদের টেপ মন্ত্রণালয়ের”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 689,
+    "content_evidence_truncated": false,
+    "content_sha256": "955c9aae98041580d8cb0e7b087b4a9038e76c998353eb2e69513da2b5d96f56",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 782,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8576,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10611
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

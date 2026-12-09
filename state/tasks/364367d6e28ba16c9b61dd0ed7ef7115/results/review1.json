@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52651099-4394-4c2a-b849-802699ddecf2",
+    "response_id": "chatcmpl-EtGYqCkSNX7k88tmBJJt7OTMJtpun",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3969
+    }
+  },
+  "received_at": "2026-12-09T18:35:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML poem paragraph 11, third line",
+        "severity": "minor",
+        "source_quote": "I want thee to be My child.",
+        "suggested_fix": "Я хочу, чтобы ты был Моим ребёнком.",
+        "translation_quote": "Я хочу, чтобы ты был Моим дитя."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

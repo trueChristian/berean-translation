@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "거룩함의 기준을 설명하는 문단, 의에 관한 인용",
+      "severity": "major",
+      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+      "suggested_fix": "원문에 인쇄된 장·절 번호를 보존해 “의인은 없나니, 단 한 사람도 없도다!”(로마서 33:10)로 수정하십시오.",
+      "translation_quote": "“의인은 없나니, 단 한 사람도 없도다!”(로마서 3:10)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

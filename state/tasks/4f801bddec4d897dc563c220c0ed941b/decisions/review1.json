@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "使徒式祷告，第二段",
+      "severity": "major",
+      "source_quote": "There was prayer with unity: “these all continued with one accord.”",
+      "suggested_fix": "在“他们同心祷告”前补上原文“有合一的祷告”这一层意思，例如：“他们以合一的心祷告：‘众人都同心合意地恒切祷告。’”",
+      "translation_quote": "他们同心祷告：“众人都同心合意地恒切祷告。”"
+    },
+    {
+      "location": "有功效的祷告，第二段",
+      "severity": "major",
+      "source_quote": "not the prayers of the backslidden Christian or the unbeliever.",
+      "suggested_fix": "将“退后不前的基督徒”改为“背道的基督徒”，例如：“不是背道的基督徒或不信者的祷告。”",
+      "translation_quote": "不是退后不前的基督徒或不信者的祷告。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

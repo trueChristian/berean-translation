@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4, quotation from Ephesians 4:11–12\",\"severity\":\"major\",\"source_quote\":\"“...for the work of the ministry”\",\"suggested_fix\":\"Rimuovere «per il perfezionamento dei santi», che non compare nella citazione inglese, lasciando «... per l’opera del ministero».\",\"translation_quote\":\"«... per il perfezionamento dei santi, per l’opera del ministero»\"},{\"location\":\"Paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“He would have been more popular when they went back”\",\"suggested_fix\":\"Sostituire «quando se ne andarono» con una resa di «quando tornarono indietro»; per esempio: «sarebbe stato più popolare quando tornarono indietro».\",\"translation_quote\":\"«sarebbe stato più popolare quando se ne andarono»\"},{\"location\":\"Paragraph 9\",\"severity\":\"major\",\"source_quote\":\"“The need of the hour for today’s ministry is believing scholarship joined with earnest spirituality”\",\"suggested_fix\":\"Rendere «believing scholarship» come studio erudito animato dalla fede, per esempio: «Ciò di cui il ministero odierno ha bisogno è una cultura erudita e credente, unita a un’ardente spiritualità».\",\"translation_quote\":\"«Ciò di cui il ministero odierno ha bisogno è una cultura dottrinale illuminata, unita a un’ardente spiritualità»\"},{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“not the sugar candy”\",\"suggested_fix\":\"Sostituire «zucchero filato» con una resa più generale di «caramelle/zucchero», senza introdurre il riferimento specifico allo zucchero filato.\",\"translation_quote\":\"«non zucchero filato»\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1659,
+    "content_evidence_truncated": false,
+    "content_sha256": "61474b0f03ddc624b60ab8ac7bbf55c92820c44dd336a99fb9511b948fbcce21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1067,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4509
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

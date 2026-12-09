@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 9664
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1298,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1020,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9972,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8869,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11270
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Заключительный абзац, предложение о пословице",
+      "severity": "major",
+      "source_quote": "Like the statement “Charity begins at home,” so does hospitality.",
+      "suggested_fix": "Как говорится: «Любовь начинается дома», так и гостеприимство начинается дома.",
+      "translation_quote": "Как говорится: «Благотворительность начинается дома», так и гостеприимство начинается дома."
+    },
+    {
+      "location": "Первый абзац, слова о свидетельстве женщины",
+      "severity": "minor",
+      "source_quote": "The sweetness of that testimony lasted more than forty years!",
+      "suggested_fix": "Сладость этого свидетельства оставалась со мной более сорока лет!",
+      "translation_quote": "Эта трогательная история сохранилась в памяти более сорока лет!"
+    },
+    {
+      "location": "Абзац о приезде взрослых детей",
+      "severity": "minor",
+      "source_quote": "our married children were due to arrive with their families that weekend",
+      "suggested_fix": "в те выходные должны были приехать наши дети, уже состоящие в браке, со своими семьями",
+      "translation_quote": "в те выходные должны были приехать наши взрослые женатые дети со своими семьями"
+    }
+  ],
   "id": "8a9c0fa464d7d034139b20327ca88442",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ee8c645c82a258104d91ef426d06afb4be8837d44fffff774e23ed1f9e8f3742.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.091004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7197d5660f51e785062e98bd34ae43d588521127c8617f6aee9e741fda3fdb84",
   "translation_model_actual": "gpt-6-luna"

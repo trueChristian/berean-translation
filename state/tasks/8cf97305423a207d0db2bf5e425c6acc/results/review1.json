@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b8923162-4b78-4e58-9fe2-937b2374fb60",
+    "response_id": "chatcmpl-EtGYp9EVRgasWazraaRALTGJDS2Vl",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8423,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7320,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9344
+    }
+  },
+  "received_at": "2026-12-09T18:36:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה המתחילה „אנשים אלה אינם רואים שהם זקוקים למושיע”",
+        "severity": "major",
+        "source_quote": "“he who believeth not shall he damned”",
+        "suggested_fix": "„ומי שאינו מאמין יידון לעונש נצחי.”",
+        "translation_quote": "„ומי שאינו מאמין יידון.”"
+      },
+      {
+        "location": "הפסקה האחרונה",
+        "severity": "minor",
+        "source_quote": "“Awake, thou that sleepest”",
+        "suggested_fix": "„הקץ, אתה הישן” (או „התעורר, הישן”).",
+        "translation_quote": "„הקץָ, אתה הישן”"
+      },
+      {
+        "location": "פסקה המתחילה „התפללו, אני מתחנן בפניכם”",
+        "severity": "minor",
+        "source_quote": "“he cannot get there without conversion”",
+        "suggested_fix": "„אך אינו יכול להגיע לשם בלי חזרה בתשובה.”",
+        "translation_quote": "„אך אינו יכול להגיע לשם בלי המרה.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

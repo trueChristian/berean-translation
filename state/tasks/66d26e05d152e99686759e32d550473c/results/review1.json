@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84398747-9318-42f2-a9f2-846cf32204d1",
+    "response_id": "chatcmpl-EtGYRU88IjCzwDSxFLbom3Vp8iNSA",
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8438,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7335,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9397
+    }
+  },
+  "received_at": "2026-12-09T18:35:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Non pensate di poter dire che siete stati battezzati»",
+        "severity": "minor",
+        "source_quote": "“the root of the matter in you”",
+        "suggested_fix": "«che la fede autentica sia radicata in voi»",
+        "translation_quote": "«la radice della questione sia in voi»"
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“Forsake not thy mercies.”",
+        "suggested_fix": "«Non abbandonare le misericordie che ti sono state concesse.»",
+        "translation_quote": "«Non rinunciare alla tua misericordia.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

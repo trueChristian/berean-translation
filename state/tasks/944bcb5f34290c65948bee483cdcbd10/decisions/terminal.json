@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Baxter som människa, stycket om hembesöken",
+      "severity": "minor",
+      "source_quote": "“Twice a week, he and an assistant started at one end of town…”",
+      "suggested_fix": "Ändra till ”Två gånger i veckan gav han och en medhjälpare sig av från ena änden av staden …”",
+      "translation_quote": "“Två gånger i veckan gav sig han och en medhjälpare av från ena änden av staden …”"
+    },
+    {
+      "location": "Baxters teologi, stycket om hans teologi",
+      "severity": "minor",
+      "source_quote": "“To describe himself and his teaching he coined the phrase ‘Mere Christianity.’”",
+      "suggested_fix": "Överväg ”allmän kristendom” eller ”enkel kristendom” för att återge ”Mere Christianity” idiomatiskt och tydligare.",
+      "translation_quote": "“För att beskriva sig själv och sin undervisning myntade han uttrycket ’ren kristendom’.”"
+    },
+    {
+      "location": "Stycket som börjar ”Av citaten ovan”",
+      "severity": "minor",
+      "source_quote": "“He clearly saw himself as being a co-laborer with God.”",
+      "suggested_fix": "Ändra till ”Han såg klart och tydligt sig själv som en medarbetare åt Gud.”",
+      "translation_quote": "“Han såg klart och tydligt sig själv som en medarbetare med Gud.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

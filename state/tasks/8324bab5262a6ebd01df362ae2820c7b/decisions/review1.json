@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац под заголовком «НЕОТСТУПНАЯ МОЛИТВА», цитата Сэмюэла Брэнгла",
+      "severity": "major",
+      "source_quote": "“All great soul-winners have been men of much and mighty prayer”",
+      "suggested_fix": "«Все великие благовестники были людьми, много и усердно молившимися»",
+      "translation_quote": "«Все великие душепопечители были людьми, много и усердно молившимися»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

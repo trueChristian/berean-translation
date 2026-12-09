@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c648746b-7140-4482-84e3-cd097cb2e5ba",
+    "response_id": "chatcmpl-EtGYfgHXjnvabOb2YKlUiNFVHpMK0",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8864
+    }
+  },
+  "received_at": "2026-12-09T18:34:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “These people do not see their need of a Saviour”",
+        "severity": "major",
+        "source_quote": "“he who believeth not shall he damned”",
+        "suggested_fix": "غيّر «وإن من لا يؤمن يُدان» إلى «وإن من لا يؤمن يُدان ويُعاقَب» أو «وإن من لا يؤمن يهلك» لتوضيح معنى الإدانة بالعقاب والهلاك.",
+        "translation_quote": "«وإن من لا يؤمن يُدان»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

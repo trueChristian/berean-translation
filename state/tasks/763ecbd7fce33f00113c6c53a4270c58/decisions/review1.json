@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“on the public address system”",
+      "suggested_fix": "“বিমানের ঘোষণাব্যবস্থায়”",
+      "translation_quote": "“জন-সম্বোধন ব্যবস্থায়”"
+    },
+    {
+      "location": "শেষের ফোন-যোগাযোগ নোট",
+      "severity": "minor",
+      "source_quote": "“our tape ministry”",
+      "suggested_fix": "“আমাদের টেপ-প্রচার সেবার”",
+      "translation_quote": "“আমাদের টেপ মন্ত্রণালয়ের”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

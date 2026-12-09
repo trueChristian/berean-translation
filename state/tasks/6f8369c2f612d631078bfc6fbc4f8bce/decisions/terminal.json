@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; final poem stanza, last line",
+      "severity": "minor",
+      "source_quote": "Thine All in All / “I am thine All in All.”",
+      "suggested_fix": "Use a natural Arabic rendering meaning “I am everything to you,” for example: title «أنا كلُّ شيءٍ لك» and final line «أنا لك كلُّ شيء.»",
+      "translation_quote": "أنا لك كلُّ شيءٍ في الكل"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

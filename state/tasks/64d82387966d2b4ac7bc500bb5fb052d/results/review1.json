@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "699280ac-14fb-4a79-b902-a8833a4dbe70",
+    "response_id": "chatcmpl-EtGYeSDbrDns7JsNTyzlTefZehOYF",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7192,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6089,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7936
+    }
+  },
+  "received_at": "2026-12-09T18:35:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "“A revitalized pastor, renewed in heart and spirit, to serve God fully”",
+        "suggested_fix": "“하나님을 온전히 섬기도록 마음과 영이 새로워진 목회자”",
+        "translation_quote": "“하나님을 온전히 섬기도록 마음과 영이 새로워진 목회자”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

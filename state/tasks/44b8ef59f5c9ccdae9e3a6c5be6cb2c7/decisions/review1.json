@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Even after the age of Constantine”",
+      "severity": "minor",
+      "source_quote": "“I think the consistency and force of the later writers bears witness to the uniformity of this doctrine.”",
+      "suggested_fix": "«Jeg mener imidlertid at de senere forfatternes konsekvens og styrke vitner om at denne læren var enhetlig.»",
+      "translation_quote": "«Jeg mener imidlertid at de senere forfatternes konsekvens og styrke vitner om denne læren enhetlighet.»"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“Brethren, the road on which marriage, divorce, and remarriage has traveled has moved considerably throughout the ages.”",
+      "suggested_fix": "«Brødre, veien som ekteskap, skilsmisse og gjengifte har fulgt, har endret seg betraktelig gjennom tidene.»",
+      "translation_quote": "«Brødre, veien ekteskap, skilsmisse og gjengifte har fulgt, har flyttet seg betraktelig gjennom tidene.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

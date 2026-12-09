@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ca870ec-65fe-4ba5-a42b-b72324145da6",
+    "response_id": "chatcmpl-EtGYV1ueWV6FIPTiTfKiHLjmn6AOd",
+    "usage": {
+      "completion_tokens": 205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8450,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7347,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8655
+    }
+  },
+  "received_at": "2026-12-09T18:35:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang kewajiban orang tua, kalimat penutup",
+        "severity": "major",
+        "source_quote": "“the effectual fervent prayer of a righteous man availeth much.”",
+        "suggested_fix": "Ganti menjadi: “doa yang sungguh-sungguh dari orang benar besar kuasanya.”",
+        "translation_quote": "“doa orang benar yang sungguh-sungguh sangat besar kuasanya.”"
+      },
+      {
+        "location": "Paragraf tentang disiplin dan teguran; kutipan Amsal 19:18",
+        "severity": "major",
+        "source_quote": "“let not thy soul spare for his crying”",
+        "suggested_fix": "Ganti bagian akhir kutipan menjadi: “dan janganlah hatimu menahan hajaran karena tangisnya.”",
+        "translation_quote": "“tetapi janganlah hatimu menginginkan kematiannya karena tangisnya”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

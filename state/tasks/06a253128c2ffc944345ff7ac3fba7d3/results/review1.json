@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ca23a9c6-42ac-4e60-9b41-fea2cc12d714",
+    "response_id": "chatcmpl-EtGYbkJhjpmeGi3h6nhY0TFHguWD0",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7486
+    }
+  },
+  "received_at": "2026-12-09T18:34:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe",
+        "severity": "minor",
+        "source_quote": "the Lord placed this book upon my heart",
+        "suggested_fix": "le Seigneur m’a mis ce livre à cœur",
+        "translation_quote": "le Seigneur a mis ce livre à cœur"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3be44eb-11fa-43aa-acac-737dcf0d2431",
+    "response_id": "chatcmpl-EtGYMA2IIq8awFE61LOqz1Ex4MvyB",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5151,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4048,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6007
+    }
+  },
+  "received_at": "2026-12-09T18:34:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang dimulai “He that doeth good cometh to the light”",
+        "severity": "major",
+        "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+        "suggested_fix": "“Orang yang melakukan kebaikan datang kepada terang, supaya menjadi nyata bahwa perbuatan-perbuatannya dilakukan di dalam Allah.”",
+        "translation_quote": "“Orang yang melakukan kebenaran datang kepada terang, supaya menjadi nyata bahwa perbuatan-perbuatannya dilakukan di dalam Allah.”"
+      },
+      {
+        "location": "Paragraf tentang percakapan sehari-hari, daftar pokok percakapan",
+        "severity": "minor",
+        "source_quote": "“Public evils.”",
+        "suggested_fix": "“Kejahatan-kejahatan di tengah masyarakat.”",
+        "translation_quote": "“keburukan-keburukan umum.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

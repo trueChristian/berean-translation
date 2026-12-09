@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الخامسة\",\"severity\":\"major\",\"source_quote\":\"“five months later I was baptized with the Spirit.”\",\"suggested_fix\":\"وبعد خمسة أشهر اعتمدت بالروح.\",\"translation_quote\":\"«وبعد خمسة أشهر امتلأت بالروح.»\"},{\"location\":\"الفقرة الأخيرة\",\"severity\":\"major\",\"source_quote\":\"“peace, good-will toward men,”\",\"suggested_fix\":\"«السلام، وحسن النية تجاه الناس»،\",\"translation_quote\":\"«السلام، والرضا للناس»،\"},{\"location\":\"العنوان الفرعي\",\"severity\":\"minor\",\"source_quote\":\"(Fresh from the Welch Revival of 1904)\",\"suggested_fix\":\"(حديث العهد بالنهضة الويلزية لعام 1904)\",\"translation_quote\":\"(من قلب النهضة الويلزية لعام 1904)\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 896,
+    "content_evidence_truncated": false,
+    "content_sha256": "a73f5427ac453e05b3eca86eef04ee5cfa8b29cee4b4d7f0fa9349ac9e7cc855",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3375,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2272,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4238
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

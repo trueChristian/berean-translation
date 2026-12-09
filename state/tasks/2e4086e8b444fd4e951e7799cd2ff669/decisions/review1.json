@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “These people do not see their need of a Saviour”",
+      "severity": "major",
+      "source_quote": "“he who believeth not shall he damned”",
+      "suggested_fix": "“जो विश्वास नहीं करता, वह नाश होगा”",
+      "translation_quote": "“जो विश्वास नहीं करता, वह दंडित होगा”"
+    },
+    {
+      "location": "HTML, paragraph beginning “How indeed shall you escape if you neglect so great salvation?”",
+      "severity": "major",
+      "source_quote": "“when men fall from under the Gospel”",
+      "suggested_fix": "“जब लोग सुसमाचार की पहुँच में रहते हुए उससे गिरते हैं”",
+      "translation_quote": "“जब लोग सुसमाचार के संरक्षण से बाहर गिरते हैं”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

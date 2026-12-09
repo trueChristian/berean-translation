@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed571dae-a11a-47a3-a414-0ae191de9d73",
+    "response_id": "chatcmpl-EtGYTVIOS7G8HTpteThIBFK3M0Zy5",
+    "usage": {
+      "completion_tokens": 460,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 328,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2544
+    }
+  },
+  "received_at": "2026-12-09T18:35:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "첫 번째 이미지 대체 텍스트",
+        "severity": "minor",
+        "source_quote": "A man and his reflection in a mirror",
+        "suggested_fix": "거울에 비친 자신의 모습과 그 곁에 앉아 있는 다른 인물 → 한 남성과 거울에 비친 그의 모습, 그리고 그 곁에 앉아 있는 다른 인물",
+        "translation_quote": "거울 속에 비친 자신의 모습과 그 곁에 앉아 있는 다른 인물"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

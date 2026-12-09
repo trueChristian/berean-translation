@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 2, line 2",
+      "severity": "minor",
+      "source_quote": "Whiter than snow, Lord, wash me just now",
+      "suggested_fix": "עשה אותי לבן יותר משלג, אדוני, רחץ אותי כעת",
+      "translation_quote": "הלבן אותי משלג, אדוני, רחץ אותי כעת"
+    },
+    {
+      "location": "Stanza 4, line 1",
+      "severity": "minor",
+      "source_quote": "Hold o’er my being absolute sway!",
+      "suggested_fix": "משול באופן מוחלט על כל הווייתי!",
+      "translation_quote": "משל באופן מוחלט על כל הווייתי!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

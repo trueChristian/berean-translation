@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 1959
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 671,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 527,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2313,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1210,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2984
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, final paragraph",
+      "severity": "minor",
+      "source_quote": "It can be the privilege of every child of God to believe and then know that you have got it.",
+      "suggested_fix": "ঈশ্বরের প্রতিটি সন্তানের জন্য বিশ্বাস করা এবং তারপর জানা—যে সে তা পেয়েছে—এটি এক বিশেষ সৌভাগ্য হতে পারে।",
+      "translation_quote": "ঈশ্বরের প্রতিটি সন্তানেরই বিশ্বাস করার এবং তারপর জানার অধিকার আছে যে সে তা পেয়েছে।"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:33+00:00",
   "id": "56b8774ff4fe057a1e5770b12166987a",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ben",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a9e08e150d9d6504d4d877148084e0d1b294e6df149393489fdcf3097bcf239d.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.08615,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3e8125c2b4bb427ab860a97cbc58db2a4861bd1741af76e33c40992b44d8b401",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe 2\",\"severity\":\"minor\",\"source_quote\":\"If anything, it should be better.\",\"suggested_fix\":\"Mieux encore, elle devrait être meilleure.\",\"translation_quote\":\"Si quelque chose, elle devrait être meilleure.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 294,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1b994ab7bd68acd51dc21038e715e087dc8911133b14c93daaafcfe13484ec0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 346,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4512
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

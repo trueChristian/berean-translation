@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"दूसरे अनुच्छेद, रोब के उद्धरण में—‘यदि वे अंत तक…’\",\"severity\":\"major\",\"source_quote\":\"“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned.”\",\"suggested_fix\":\"“यदि वे अंत तक इसी अवस्था में बने रहे, तो मैंने उन्हें हमारे प्रभु के स्पष्ट शब्दों में बताया कि वे नरक में दंडित होंगे।”\",\"translation_quote\":\"“यदि वे अंत तक इसी अवस्था में बने रहे, तो मैंने उन्हें हमारे प्रभु के स्पष्ट शब्दों में बताया कि वे दंडित होंगे।”\"},{\"location\":\"दूसरे अनुच्छेद, रोब के उद्धरण में—‘मेरे सुनने वालों को…’\",\"severity\":\"major\",\"source_quote\":\"“my hearers must either be prevailed with or be damned”\",\"suggested_fix\":\"“मेरे सुनने वालों को या तो समझाकर मना लिया जाए, या वे नरक में दंडित हों”\",\"translation_quote\":\"“मेरे सुनने वालों को या तो मनाना होगा या वे दंडित होंगे”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1634,
+    "content_evidence_truncated": false,
+    "content_sha256": "73db9c754d4b8d0d781efaa9ae993c83b4f0f366cf3907e2830b0a071e4c2968",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 760,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2960,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1857,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3720
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

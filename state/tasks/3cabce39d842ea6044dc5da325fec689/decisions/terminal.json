@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "Joost, prompted by his good opinion of him, replied in a friendly manner",
+      "suggested_fix": "Joost, die veel waardering voor hem had, antwoordde vriendelijk",
+      "translation_quote": "Joost, aangespoord door zijn goede dunk van hem, antwoordde vriendelijk"
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "continually cried with a guilty conscience",
+      "suggested_fix": "riep voortdurend met een bezwaard geweten",
+      "translation_quote": "Met een schuldige consciëntie riep hij voortdurend"
+    },
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "come to a bad end",
+      "suggested_fix": "slecht aan hun einde komen",
+      "translation_quote": "aan hun einde komen"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

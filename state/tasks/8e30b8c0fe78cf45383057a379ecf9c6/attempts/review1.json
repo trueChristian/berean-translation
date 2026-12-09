@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Laatste alinea, zin over het gebruik van het boek\",\"severity\":\"minor\",\"source_quote\":\"ideal to use in a church school or home school setting\",\"suggested_fix\":\"waardoor het boek ideaal is voor gebruik op een kerkelijke school of bij thuisonderwijs\",\"translation_quote\":\"waardoor het boek ideaal is voor gebruik op een zondagsschool of bij thuisonderwijs\"},{\"location\":\"Lijst met onderwerpen, laatste opsomming\",\"severity\":\"minor\",\"source_quote\":\"Listeners’ pet peeves\",\"suggested_fix\":\"Dingen waaraan toehoorders zich ergeren\",\"translation_quote\":\"Ergernissen van toehoorders\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 656,
+    "content_evidence_truncated": false,
+    "content_sha256": "498e1fe97f92f590af3669c688810522a3d70c60f7e18ed4e88c3243f00c37ca",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 539,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 376,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4052,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2949,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4591
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

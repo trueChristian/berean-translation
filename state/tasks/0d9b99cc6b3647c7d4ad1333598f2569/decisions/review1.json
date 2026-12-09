@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “En sak är säker”",
+      "severity": "major",
+      "source_quote": "“let us cleanse ourselves from all filthiness of the flesh.”",
+      "suggested_fix": "Translate the quoted phrase as “låt oss rena oss från all orenhet i köttet” or another Swedish rendering that preserves “the flesh” without adding “soul.”",
+      "translation_quote": "“låt oss rena oss från all orenhet som låder vid kropp och själ.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

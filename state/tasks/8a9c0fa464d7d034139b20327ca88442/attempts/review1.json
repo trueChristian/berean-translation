@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Заключительный абзац, предложение о пословице\",\"severity\":\"major\",\"source_quote\":\"Like the statement “Charity begins at home,” so does hospitality.\",\"suggested_fix\":\"Как говорится: «Любовь начинается дома», так и гостеприимство начинается дома.\",\"translation_quote\":\"Как говорится: «Благотворительность начинается дома», так и гостеприимство начинается дома.\"},{\"location\":\"Первый абзац, слова о свидетельстве женщины\",\"severity\":\"minor\",\"source_quote\":\"The sweetness of that testimony lasted more than forty years!\",\"suggested_fix\":\"Сладость этого свидетельства оставалась со мной более сорока лет!\",\"translation_quote\":\"Эта трогательная история сохранилась в памяти более сорока лет!\"},{\"location\":\"Абзац о приезде взрослых детей\",\"severity\":\"minor\",\"source_quote\":\"our married children were due to arrive with their families that weekend\",\"suggested_fix\":\"в те выходные должны были приехать наши дети, уже состоящие в браке, со своими семьями\",\"translation_quote\":\"в те выходные должны были приехать наши взрослые женатые дети со своими семьями\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1627,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f2edc36e32c5a29ba24622ae991756cdbbd5f6a3a3d6cf659f9d2e4c8532e84",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1020,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9972,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8869,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11270
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

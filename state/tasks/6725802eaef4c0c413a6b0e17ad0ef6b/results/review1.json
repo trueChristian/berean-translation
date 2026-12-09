@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa4fab9b-74fa-4576-9054-41544cebfbe6",
+    "response_id": "chatcmpl-EtGYj2RcAAwAjejb0dKuOr0GobUoq",
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5980
+    }
+  },
+  "received_at": "2026-12-09T18:35:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “God is indeed more ready…”",
+        "severity": "major",
+        "source_quote": "“God is indeed more ready to hear us than we are to pray.”",
+        "suggested_fix": "«إن الله أَشدُّ استعدادًا لأن يسمعنا مما نحن مستعدون لأن نصلي.»",
+        "translation_quote": "«إن الله أحق بأن يسمعنا مما نحن أحق بأن نصلي.»"
+      },
+      {
+        "location": "Paragraph following the list of Scripture quotations",
+        "severity": "major",
+        "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+        "suggested_fix": "«وأما من يفعل الخير فيقبل إلى النور، لكي تظهر أعماله أنها بالله معمولة.»",
+        "translation_quote": "«وأما من يفعل الحق فيقبل إلى النور، لكي تظهر أعماله أنها بالله معمولة.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "第2段，乔治·怀特腓德引语",
+      "severity": "major",
+      "source_quote": "“I am greatly refreshed to find what a sweet savor of good Mr. Baxter’s doctrine, works, and discipline remain unto this day.”",
+      "suggested_fix": "将引语修为：“我深感欣慰，巴克斯特先生的教义、著作和纪律至今仍留下如此美好的馨香。”",
+      "translation_quote": "“我非常欣慰地发现，直到今天，巴克斯特先生教义、著作和纪律所留下的美好馨香仍然存在。”"
+    },
+    {
+      "location": "第4段，巴克斯特神学名称",
+      "severity": "major",
+      "source_quote": "“To describe himself and his teaching he coined the phrase ‘Mere Christianity.’”",
+      "suggested_fix": "改为“他用‘纯粹基督教’这个说法来描述自己及其教导。”",
+      "translation_quote": "“他用‘纯粹的基督教’这个说法来描述自己及其教导。”"
+    },
+    {
+      "location": "第4段，序言引语",
+      "severity": "major",
+      "source_quote": "“By ‘Reformed,’ Baxter did not mean Protestant or even Calvinist; he meant a revitalized pastor, renewed in heart and spirit to serve God fully.”",
+      "suggested_fix": "将引语修为：“巴克斯特所说的‘改革宗’，并不是指新教徒，甚至也不是指加尔文主义者；他的意思是一位重新得力的牧者，心灵和灵性都更新，好全心服事上帝。”",
+      "translation_quote": "“巴克斯特所说的‘改革宗’，并不是指新教徒，甚至也不是指加尔文主义者；他的意思是一位重新得力的牧者，心灵更新，能够全然服事上帝。”"
+    },
+    {
+      "location": "第16段，纪律松弛的后果",
+      "severity": "major",
+      "source_quote": "“We also make good men separate themselves from our churches by our laxity of discipline when we permit the worst of men to remain uncensored.”",
+      "suggested_fix": "改为“我们放任纪律松弛，容许最恶劣的人留在教会中而不加以谴责，也因此使好人离开我们的教会。”",
+      "translation_quote": "“我们放任纪律松弛，让最恶劣的人不受责备地留在教会中，也使得好人离开我们的教会。”"
+    },
+    {
+      "location": "第17段，基督的引语",
+      "severity": "major",
+      "source_quote": "“Did I die for them and you will not look after them?”",
+      "suggested_fix": "改为“我为他们死了，你们却不照看他们吗？”",
+      "translation_quote": "“我为他们死了，你们却不照看他们吗？”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "24c59ff9-5404-4a59-a0bb-7442bb9076d2",
+    "response_id": "chatcmpl-EtGZ2AELttEQqMmAkz6gALTJxywiE",
+    "usage": {
+      "completion_tokens": 210,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9337,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10650
+    }
+  },
+  "received_at": "2026-12-09T18:35:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Marejeo ya aya katika kisanduku cha nukuu",
+        "severity": "major",
+        "source_quote": "“A bishop then must be blameless, the husband of one wife, vigilant, sober, of good behaviour, given to hospitality...” Titus 3:2; “...But a lover of hospitality, a lover of good men....” Titus 1:8",
+        "suggested_fix": "Badilisha marejeo ya aya hizo kuwa Tito 1:8 kwa nukuu ya askofu, na Tito 3:2 kwa nukuu ya “mpenda ukarimu,” ili kuendana na utambulisho wa aya chanzo.",
+        "translation_quote": "“Basi imempasa askofu ... mkaribishaji...” Tito 3:2; “...Bali awe mpenda ukarimu, mpenda watu wema....” Tito 1:8"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

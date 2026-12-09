@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d8b14bd-e19b-4ad0-8c14-eea01fa335d4",
+    "response_id": "chatcmpl-EtGYUTmzcccwQzcfSd3y7RrhGVfdY",
+    "usage": {
+      "completion_tokens": 543,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2061,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 958,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2604
+    }
+  },
+  "received_at": "2026-12-09T18:35:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "an engineer in America",
+        "suggested_fix": "en lokförare i Amerika",
+        "translation_quote": "en ingenjör i Amerika"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

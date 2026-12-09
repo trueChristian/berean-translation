@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8194
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 849,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 500,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8548,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7445,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9397
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "“Have you ever hated anyone?” paragraph",
+      "severity": "major",
+      "source_quote": "“he that hateth his brother is a murderer.” (1 (John 3:15)",
+      "suggested_fix": "将引用标注改为“（约翰一书3:15）”，保留该经文原意。",
+      "translation_quote": "“恨他弟兄的，就是杀人的。”（约翰一书1:15）"
+    },
+    {
+      "location": "Paragraph beginning “The scriptures are clear that all will face the judgment of God.”",
+      "severity": "major",
+      "source_quote": "“For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.” (2 Corinthians 5:10)",
+      "suggested_fix": "将第二句改译为对应原文：“因为上帝要审问一切作为，连一切隐藏的事，无论是善是恶。”并保留原文标注的哥林多后书5:10。",
+      "translation_quote": "“因为我们众人必要在基督台前显露出来，叫各人按着本身所行的，或善或恶受报。”上帝也“要照出暗中的隐情，显明人心的意念。”（哥林多后书5:10）"
+    }
+  ],
   "id": "45e9abb649d0e23d1f2c5a9bc7beff19",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "cmn",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/650a91bca195ef6128a27747c6c656bfe6f85e695918bcee2584f0cce9370707.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089915,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

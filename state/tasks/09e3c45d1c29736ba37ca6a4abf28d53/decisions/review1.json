@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ubeti wa pili, mstari wa kwanza",
+      "severity": "major",
+      "source_quote": "Weary and homesick and distressed,",
+      "suggested_fix": "Wakiwa wamechoka, wakitamani nyumbani na kufadhaika,",
+      "translation_quote": "Wakiwa wamechoka, wameikumbuka nyumbani na kufadhaika,"
+    },
+    {
+      "location": "Ubeti wa tatu, mstari wa nne",
+      "severity": "major",
+      "source_quote": "A hawk is hovering in the sky;",
+      "suggested_fix": "Mwewe anazunguka angani;",
+      "translation_quote": "Tai anazunguka angani;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, letter beginning «Дорогие братья»\",\"severity\":\"major\",\"source_quote\":\"“I told my children that the TV is having faults”\",\"suggested_fix\":\"Заменить на: «поэтому я сказал детям, что у телевизора есть недостатки»\",\"translation_quote\":\"«поэтому сказал детям, что телевизор — это зло»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 484,
+    "content_evidence_truncated": false,
+    "content_sha256": "29a9d23c23f592c8e6d359d1815ddc3184f93cc9a4b5857ce0d6ba602b2a2183",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

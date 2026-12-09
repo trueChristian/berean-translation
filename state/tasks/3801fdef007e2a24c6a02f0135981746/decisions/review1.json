@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant « Ne dites pas que vous avez été baptisé »",
+      "severity": "major",
+      "source_quote": "“I do not see you confessing that Jesus is the Christ, overcoming the world—not committing sin—loving your brother—doing righteousness—keeping yourself from the wicked one.”",
+      "suggested_fix": "Je ne vous vois pas confesser que Jésus est le Christ, vaincre le monde, ne pas pécher, aimer votre frère, pratiquer la justice et vous garder du malin.",
+      "translation_quote": "« Je ne vous vois pas confesser que Jésus est le Christ, vaincre le monde, ne pas commettre de péché, aimer votre frère, pratiquer la justice et vous garder du malin. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

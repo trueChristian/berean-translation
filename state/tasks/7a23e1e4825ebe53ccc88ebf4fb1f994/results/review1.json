@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3910e972-dadb-4ec2-81a8-d28dc5340c6b",
+    "response_id": "chatcmpl-EtGYarqMNkFfSwyOSh7iUmVWan7xj",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6016,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4913,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6837
+    }
+  },
+  "received_at": "2026-12-09T18:35:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quotation and following paragraph, “wrought in God”",
+        "severity": "major",
+        "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.” ... “Deeds wrought in God”",
+        "suggested_fix": "«Όποιος κάνει το καλό έρχεται στο φως, για να φανερωθεί ότι τα έργα του έχουν γίνει εν Θεώ.» ... «Έργα που γίνονται εν Θεώ»",
+        "translation_quote": "«Όποιος κάνει το καλό έρχεται στο φως, για να φανερωθεί ότι τα έργα του έχουν γίνει με τη δύναμη του Θεού.» ... «Έργα που γίνονται με τη δύναμη του Θεού»"
+      },
+      {
+        "location": "Final paragraph, closing sentence",
+        "severity": "major",
+        "source_quote": "“Rivet yourself unto Himself to steady your soul and to guide you.”",
+        "suggested_fix": "«Προσκολληθείτε σφιχτά στον ίδιο, ώστε Εκείνος να στηρίζει την ψυχή σας και να σας καθοδηγεί.»",
+        "translation_quote": "«Προσκολληθείτε σφιχτά στον ίδιο, για να στηρίξετε την ψυχή σας και να την καθοδηγήσετε.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

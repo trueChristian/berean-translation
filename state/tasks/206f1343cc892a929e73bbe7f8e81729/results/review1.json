@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43315ad3-736e-4da0-8055-8de68fbc1fc2",
+    "response_id": "chatcmpl-EtGYk1nK6Yh4wGlBr3wHOeqnjXkh9",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3449
+    }
+  },
+  "received_at": "2026-12-09T18:35:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2, final sentence",
+        "severity": "minor",
+        "source_quote": "“swept sometimes right out of himself”",
+        "suggested_fix": "“자기 자신을 벗어날 정도로 휩쓸려”",
+        "translation_quote": "“휩쓸려 자기 자신을 완전히 잊지 않는다는 것을”"
+      },
+      {
+        "location": "HTML paragraph 3",
+        "severity": "minor",
+        "source_quote": "“fooling in the realm of the emotions”",
+        "suggested_fix": "“감정의 영역에서의 현혹”",
+        "translation_quote": "“감정의 영역에서 사람을 희롱하는 일”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

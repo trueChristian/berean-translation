@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "497f227f-b93f-4210-8349-5f06df079852",
+    "response_id": "chatcmpl-EtGYg8RvHy4gs5Lcy1Dy297H17Wsc",
+    "usage": {
+      "completion_tokens": 932,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11894
+    }
+  },
+  "received_at": "2026-12-09T18:34:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদ: “যিশু জানতেন...”",
+        "severity": "major",
+        "source_quote": "“Our homes are uniquely us, and they should be a warm, comfortable place where hearts can open and be free.”",
+        "suggested_fix": "“আমাদের বাড়িগুলো আমাদের স্বকীয়তার প্রকাশ, এবং সেগুলো হওয়া উচিত উষ্ণ, আরামদায়ক জায়গা, যেখানে হৃদয় খুলে স্বাধীন হতে পারে।”",
+        "translation_quote": "“আমাদের বাড়িগুলো আমাদের স্বকীয়তার প্রকাশ, এবং সেগুলো হওয়া উচিত উষ্ণ, আরামদায়ক জায়গা, যেখানে মানুষ মন খুলে স্বাধীনভাবে থাকতে পারে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

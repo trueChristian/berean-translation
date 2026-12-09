@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "When He speaks to us of anguish",
+      "suggested_fix": "جب وہ ہم سے اپنی شدید کرب کی کیفیت کے بارے میں بات کرتا ہے",
+      "translation_quote": "جب وہ ہم سے اپنی anguish کے بارے میں بات کرتا ہے"
+    },
+    {
+      "location": "پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "He must speak to us in anthropomorphic terms.",
+      "suggested_fix": "ضروری ہے کہ وہ ہم سے انسانی صفات کے حوالے سے بات کرے۔",
+      "translation_quote": "ضروری ہے کہ وہ ہم سے انسانوں کے سے الفاظ میں بات کرے۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

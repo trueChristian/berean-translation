@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3a410f65-41d3-4af7-81d5-04374f44c752",
+    "response_id": "chatcmpl-EtGYnZJvuoShYQ9a824AMzQdnFBQ7",
+    "usage": {
+      "completion_tokens": 1180,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9639
+    }
+  },
+  "received_at": "2026-12-09T18:35:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, Romans reference",
+        "severity": "major",
+        "source_quote": "“Thou therefore which teachest another, teachest thou not thyself?” (Rom. 2:20).",
+        "suggested_fix": "Ändra referensen till (Rom. 2:20).",
+        "translation_quote": "”Du som undervisar andra, undervisar du inte dig själv?” (Rom. 2:21)."
+      },
+      {
+        "location": "Paragraph 3, 1 Timothy reference",
+        "severity": "major",
+        "source_quote": "“one that ruleth well his own house, having his children in subjection with all gravity. For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
+        "suggested_fix": "Ändra referensen till (1 Tim. 3:5, 6).",
+        "translation_quote": "”en sådan som förestår sitt eget hus väl och håller sina barn i lydnad med all värdighet. För om någon inte förstår att förestå sitt eget hus, hur ska han då kunna ta hand om Guds församling?” (1 Tim. 3:4, 5)."
+      },
+      {
+        "location": "Paragraph 8, Genesis 18:19 quotation",
+        "severity": "major",
+        "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the Lord to do justice and judgment; that the Lord may bring upon Abraham that which He hath spoken of him” (Gen. 18:19).",
+        "suggested_fix": "Ersätt den citerade texten med: ”Jag vet att han ska befalla sina barn och sitt husfolk efter sig att hålla sig till Herrens väg och göra det som är rätt och rättfärdigt, så att Herren kan låta det ske med Abraham som han har talat om honom” (1 Mos. 18:19).",
+        "translation_quote": "”Jag har utvalt honom för att han ska befalla sina barn och sitt husfolk efter sig att hålla sig till Herrens väg och göra det som är rätt och rättfärdigt, så att Herren kan uppfylla sina löften till Abraham” (1 Mos. 18:19)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

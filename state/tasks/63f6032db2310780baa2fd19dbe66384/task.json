@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 5583
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 950,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 573,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5937,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4834,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6887
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Gud är ingen lat varelse”",
+      "severity": "minor",
+      "source_quote": "“He promised Jehu four generations of kings for executing judgment against the wickedness of Ahab.”",
+      "suggested_fix": "Replace “som belöning för att ha verkställt domen över Ahabs ondska” with “för att han hade verkställt domen över Ahabs ondska” to avoid adding an explicit reward.",
+      "translation_quote": "“han lovade Jehu fyra generationer av kungar som belöning för att ha verkställt domen över Ahabs ondska.”"
+    },
+    {
+      "location": "Paragraph beginning “Det händer saker omkring dem”",
+      "severity": "minor",
+      "source_quote": "“So Jehu fires up the 4x4 and peels away.”",
+      "suggested_fix": "Replace “startar fyrhjulsdriften” with “startar fyrhjulingen” or “startar bilen med fyrhjulsdrift” so it is the vehicle, not the four-wheel drive, that Jehu starts.",
+      "translation_quote": "“Så Jehu startar fyrhjulsdriften och rivstartar.”"
+    },
+    {
+      "location": "Paragraph beginning “Många människor nitälskar för Gud”",
+      "severity": "minor",
+      "source_quote": "“They practice self-denial to ready themselves for the arduous demands of frontier life.”",
+      "suggested_fix": "Replace “gränslivets hårda krav” with “det hårda livet i pionjärmiljö” or another clear rendering of frontier life.",
+      "translation_quote": "“De övar sig i självförsakelse för att förbereda sig på gränslivets hårda krav.”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:41+00:00",
   "id": "63f6032db2310780baa2fd19dbe66384",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swe",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/efb346751c204f563394c9ecec925ec3f2adb3d33f1228c648d2bc251cc2fa2b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.088205,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8284333926370de64cb36eeb7cc7d55f38026242019002da5f5d31a818981b4e",
   "translation_model_actual": "gpt-6-luna"

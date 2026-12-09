@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Under «Fariseere», introductory sentence before the list",
+      "severity": "major",
+      "source_quote": "“Who turns aside neither to the works righteous who:”",
+      "suggested_fix": "«Han vender seg verken til de verkrettferdige, som:»",
+      "translation_quote": "«Han vender seg verken mot de verkrettferdige, som:»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

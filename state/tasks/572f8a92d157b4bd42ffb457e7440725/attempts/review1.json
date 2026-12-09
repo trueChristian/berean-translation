@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الثانية\",\"severity\":\"minor\",\"source_quote\":\"If anything, it should be better.\",\"suggested_fix\":\"بل ينبغي أن يكون أفضل من ذلك.\",\"translation_quote\":\"بل ينبغي أن يكون أفضل إن كان ثمة فرق.\"},{\"location\":\"القائمة، البند «Handling speaker’s fright»\",\"severity\":\"minor\",\"source_quote\":\"Handling speaker’s fright\",\"suggested_fix\":\"التغلب على رهبة الوقوف أمام الجمهور\",\"translation_quote\":\"التغلب على رهبة المتحدث\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 624,
+    "content_evidence_truncated": false,
+    "content_sha256": "5534d3af8386c40056511329db10f8642965d4ed28b34d7f1965f39090db2075",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4746
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

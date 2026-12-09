@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph, sentence beginning «Ένιωσα ότι ίσως…»\",\"severity\":\"major\",\"source_quote\":\"“...taking more effort to find those examples of radical faith and pure worship around us, and tell how it is lived out today practically in real lives.”\",\"suggested_fix\":\"Replace «και να περιγράφω πώς αυτή βιώνεται πρακτικά σήμερα, στην αληθινή ζωή» with «και να δείχνω πώς βιώνεται έμπρακτα σήμερα στην καθημερινή ζωή» to retain the source’s meaning of explaining how these examples are lived out in real lives.\",\"translation_quote\":\"«...παραδείγματα ριζοσπαστικής πίστης και καθαρής λατρείας και να περιγράφω πώς αυτή βιώνεται πρακτικά σήμερα, στην αληθινή ζωή.»\"},{\"location\":\"HTML, first paragraph, final sentence\",\"severity\":\"major\",\"source_quote\":\"“...I’ll just have to wear something like a surgical mask and gown!”\",\"suggested_fix\":\"Replace «χειρουργική μάσκα και ποδιά» with «χειρουργική μάσκα και ιατρική ρόμπα»; the source refers to a medical gown, not an apron.\",\"translation_quote\":\"«...κάτι σαν χειρουργική μάσκα και ποδιά!»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1460,
+    "content_evidence_truncated": false,
+    "content_sha256": "6438c8fe65d2d97776afa0466341aa1edd71fff2473738435ed8481dd8758d59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 314,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4226
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

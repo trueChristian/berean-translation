@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Заключительный абзац, предложение о пословице",
+      "severity": "major",
+      "source_quote": "Like the statement “Charity begins at home,” so does hospitality.",
+      "suggested_fix": "Как говорится: «Любовь начинается дома», так и гостеприимство начинается дома.",
+      "translation_quote": "Как говорится: «Благотворительность начинается дома», так и гостеприимство начинается дома."
+    },
+    {
+      "location": "Первый абзац, слова о свидетельстве женщины",
+      "severity": "minor",
+      "source_quote": "The sweetness of that testimony lasted more than forty years!",
+      "suggested_fix": "Сладость этого свидетельства оставалась со мной более сорока лет!",
+      "translation_quote": "Эта трогательная история сохранилась в памяти более сорока лет!"
+    },
+    {
+      "location": "Абзац о приезде взрослых детей",
+      "severity": "minor",
+      "source_quote": "our married children were due to arrive with their families that weekend",
+      "suggested_fix": "в те выходные должны были приехать наши дети, уже состоящие в браке, со своими семьями",
+      "translation_quote": "в те выходные должны были приехать наши взрослые женатые дети со своими семьями"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

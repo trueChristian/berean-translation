@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1acb4a27-99e4-4d97-915e-242c562b82e9",
+    "response_id": "chatcmpl-EtGYP9woFjXToHgaGXxGKnt04GTcW",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7244
+    }
+  },
+  "received_at": "2026-12-09T18:35:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Gesanglirieke, strofe 9",
+        "severity": "major",
+        "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+        "suggested_fix": "“en ’n vrolike hart wat dié gawes met vreugde geniet, is ook nie die minste daarvan nie.”",
+        "translation_quote": "“en laaste onder hulle is nie ’n vrolike hart / wat dié gawes met vreugde geniet nie.”"
+      },
+      {
+        "location": "Paragraaf oor Addison se huwelik, aangehaalde sin",
+        "severity": "major",
+        "source_quote": "“if uncontradicted report can be credited”",
+        "suggested_fix": "“as berigte wat nie weerspreek is nie, geglo kan word”",
+        "translation_quote": "“as ongeëwenaarde berigte geglo kan word”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

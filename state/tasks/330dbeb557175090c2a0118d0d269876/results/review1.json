@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee946317-c2aa-4abf-946a-e65fc3e391c7",
+    "response_id": "chatcmpl-EtGZ2F8eTRTJt3f7mkF0F0UcfVrJZ",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11031,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9928,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11775
+    }
+  },
+  "received_at": "2026-12-09T18:35:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Athenagoras quotation",
+        "severity": "major",
+        "source_quote": "“Should either remain as he was born, or be content with one marriage”",
+        "suggested_fix": "״צריך להישאר כפי שנולד, או להסתפק בנישואים אחד בלבד; שכן נישואים שניים הם רק ניאוף הנראה ראוי.״",
+        "translation_quote": "״צריך להישאר כפי שנולד, או להסתפק בנישואים אחדים בלבד; שכן נישואים שניים הם רק ניאוף הנראה ראוי.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

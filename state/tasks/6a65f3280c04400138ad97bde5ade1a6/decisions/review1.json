@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Gesanglirieke, strofe 9",
+      "severity": "major",
+      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "“en ’n vrolike hart wat dié gawes met vreugde geniet, is ook nie die minste daarvan nie.”",
+      "translation_quote": "“en laaste onder hulle is nie ’n vrolike hart / wat dié gawes met vreugde geniet nie.”"
+    },
+    {
+      "location": "Paragraaf oor Addison se huwelik, aangehaalde sin",
+      "severity": "major",
+      "source_quote": "“if uncontradicted report can be credited”",
+      "suggested_fix": "“as berigte wat nie weerspreek is nie, geglo kan word”",
+      "translation_quote": "“as ongeëwenaarde berigte geglo kan word”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

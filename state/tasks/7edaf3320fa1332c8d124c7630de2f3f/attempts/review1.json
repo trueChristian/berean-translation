@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lukas 4:18-sitatet, tredje avsnitt\",\"severity\":\"major\",\"source_quote\":\"“...he hath sent me to heal the brokenhearted, to preach deliverance to the captives...”\",\"suggested_fix\":\"Ta med det utelatte leddet, for eksempel: «Han har sendt meg for å lege dem som har knust hjerte, forkynne frihet for fangene og gi de blinde synet tilbake …»\",\"translation_quote\":\"«Han har sendt meg for å forkynne at fanger skal få frihet og blinde få synet igjen …»\"},{\"location\":\"Alternativ tekst for bilde 4\",\"severity\":\"minor\",\"source_quote\":\"“A basin”\",\"suggested_fix\":\"Endre «et fat» til «et vaskevannsfat» eller «en balje» hvis bildet viser en beholder, ikke et serveringsfat.\",\"translation_quote\":\"«et fat»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 802,
+    "content_evidence_truncated": false,
+    "content_sha256": "b23242a95b61ab3c1f1a8fc4a8b7b7e42689cc6f9c7bbb3c92aaad63b7674962",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8929,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10774
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“his ultimate citadel is the citadel of the human will”\",\"suggested_fix\":\"«su último bastión es el de la voluntad humana»\",\"translation_quote\":\"“su objetivo último es la ciudadela de la voluntad humana”\"},{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“Half the sermons today … are failing”\",\"suggested_fix\":\"«La mitad de los sermones de hoy … fracasan»\",\"translation_quote\":\"“La mitad de los sermones de hoy … fracasa”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 602,
+    "content_evidence_truncated": false,
+    "content_sha256": "dec7c3aec1457734fac80576cf55a2c59ffacf29f7ed79074235d5768400b71c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3289
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98bf0a58-22da-4401-a3b2-c11e78066702",
+    "response_id": "chatcmpl-EtGYiQLFwqjHIMrhLHJoPBVRJkS4p",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10804,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9701,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11431
+    }
+  },
+  "received_at": "2026-12-09T18:35:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "향후 치료법, 첫 문단",
+        "severity": "minor",
+        "source_quote": "There will probably be more treatments in the future, targeting specific types of cancers.",
+        "suggested_fix": "앞으로 특정 암 종류를 겨냥하는 치료법이 더 많이 나올 가능성이 큽니다.",
+        "translation_quote": "앞으로 특정 암 종류를 겨냥하는 치료법이 더 많이 나올 것입니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

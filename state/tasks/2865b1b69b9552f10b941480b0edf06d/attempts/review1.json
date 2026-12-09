@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Baxter’s Theology paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Mere Christianity.”\",\"suggested_fix\":\"«enkel kristendom»\",\"translation_quote\":\"«ren kristendom»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 250,
+    "content_evidence_truncated": false,
+    "content_sha256": "9937fc4e7ee0348c570d324d9400d4019ab8099906bb349d7c825f122a6bc331",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6832,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5729,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7557
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

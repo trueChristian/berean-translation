@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "요약, 누가복음 3:21–23 인용",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+      "suggested_fix": "“예수께서는 약 서른 살쯤 되셨다 . . . ”",
+      "translation_quote": "“예수께서 사역을 시작하셨을 때 나이는 약 서른 살이었다 . . . ”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

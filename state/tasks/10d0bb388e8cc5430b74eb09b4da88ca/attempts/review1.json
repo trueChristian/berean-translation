@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第5段\",\"severity\":\"minor\",\"source_quote\":\"I know that the work which has been done through me is not due to any human ability that I possess.\",\"suggested_fix\":\"我知道，藉着我成就的工作，并非出于我有什么属人的能力；这是祂的工作，荣耀也归于祂。\",\"translation_quote\":\"我知道，藉着我成就的工作，并非出于我拥有任何人的能力；这是祂的工作，荣耀也归于祂。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 517,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a34f80b9406d16d2bbc28c8c3a60615314f3f4c09fbe2305af7e5ba53399ddd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3381,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2278,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4082
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “O Apóstolo oferece o remédio”",
+      "severity": "major",
+      "source_quote": "“The Reward to Whom we look for all things that were done through Him and unto Him.”",
+      "suggested_fix": "Replace “A recompensa de quem esperamos receber tudo o que foi feito por meio dele e para ele” with “Aquele que é a recompensa e a quem buscamos, por tudo o que foi feito por meio dele e para ele.”",
+      "translation_quote": "“A recompensa de quem esperamos receber tudo o que foi feito por meio dele e para ele.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

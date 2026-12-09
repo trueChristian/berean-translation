@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“where the chief body-guard stood”",
+      "suggested_fix": "Replace “platsen där livgardets huvudstyrka stod” with “platsen där livgardets chef stod”.",
+      "translation_quote": "“platsen där livgardets huvudstyrka stod”"
+    },
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“believe and then know that you have got it”",
+      "suggested_fix": "Replace “veta att du har fått det” with “veta att man har fått det” to keep the sentence grammatically consistent with “Varje Guds barn”.",
+      "translation_quote": "“Varje Guds barn kan få förmånen att tro och sedan veta att du har fått det.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

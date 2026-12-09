@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, section heading before John Mott paragraph",
+      "severity": "minor",
+      "source_quote": "THE SACRIFICE OF TIME",
+      "suggested_fix": "DIE OFFER VAN TYD",
+      "translation_quote": "DIE OPoffering VAN TYD"
+    },
+    {
+      "location": "Final paragraph, David Wilkerson quotation",
+      "severity": "major",
+      "source_quote": "“Go back, young man. Go back for a month and pray two hours a day, every day for 30 days.”",
+      "suggested_fix": "“Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, elke dag vir 30 dae.” could be corrected to “Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, vir 30 dae.”",
+      "translation_quote": "“Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, elke dag vir 30 dae.”"
+    },
+    {
+      "location": "Final paragraph, transition after David Wilkerson quotation",
+      "severity": "major",
+      "source_quote": "And herein is where the reading stops and we “go forward on our knees.”",
+      "suggested_fix": "En hier eindig die leeswerk, en ons “gaan op ons knieë vorentoe.”",
+      "translation_quote": "En hier eindig die leeswerk, en “gaan ons op ons knieë vorentoe.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

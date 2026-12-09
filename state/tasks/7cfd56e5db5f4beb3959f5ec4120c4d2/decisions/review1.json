@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML: paragraph beginning “God is not a lazy being”",
+      "severity": "major",
+      "source_quote": "“He promised Jehu four generations of kings”",
+      "suggested_fix": "Replace “उन्होंने येहू से चार पीढ़ियों तक राजा होने का वादा किया” with “उन्होंने वादा किया कि येहू के वंशज चार पीढ़ियों तक राजा होंगे।”",
+      "translation_quote": "“उन्होंने येहू से चार पीढ़ियों तक राजा होने का वादा किया”"
+    },
+    {
+      "location": "HTML: paragraph beginning “Zeal can get us a long way”",
+      "severity": "major",
+      "source_quote": "“It may put you behind the pulpit.”",
+      "suggested_fix": "Replace “वह आपको मंच के पीछे पहुँचा सकता है” with “वह आपको मंच पर, पुलपिट के पीछे पहुँचा सकता है।”",
+      "translation_quote": "“वह आपको मंच के पीछे पहुँचा सकता है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

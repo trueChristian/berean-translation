@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e767524f-e8ae-49cc-a28d-c4e02db2726c",
+    "response_id": "chatcmpl-EtGYzkofGIaDJe97SYxJS3bRVbgxZ",
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7128
+    }
+  },
+  "received_at": "2026-12-09T18:35:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First numbered section, paragraph citing James 1",
+        "severity": "major",
+        "source_quote": "Jas. 1: 2627",
+        "suggested_fix": "Jak. 1:26-27",
+        "translation_quote": "Jak. 1: 2627"
+      },
+      {
+        "location": "Second numbered section, paragraph citing Matthew",
+        "severity": "major",
+        "source_quote": "Matt. 111 :29",
+        "suggested_fix": "Matt. 11:29",
+        "translation_quote": "Matt. 111 :29"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

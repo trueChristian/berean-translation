@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 2684
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 793,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 674,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3038,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1935,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3831
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "آخری پیراگراف، جملہ «انہیں اپنے لباس کے لیے…»",
+      "severity": "minor",
+      "source_quote": "Let them toil and spin for their apparel",
+      "suggested_fix": "انہیں اپنے لباس کے لیے محنت مزدوری اور سوت کاتنا پڑے",
+      "translation_quote": "انہیں اپنے لباس کے لیے محنت اور کاتنا پڑے"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:26+00:00",
   "id": "48d413a46280f33c748eb4f00d6f1302",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e4179edef116142fbb8c6f6392c8879fdbaef6029f80b40eb4ac3701e995e81e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.086575,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0e0df64a9e78355270620ac622fc1397cd2363c157cd6648f778d1a9283ed098",
   "translation_model_actual": "gpt-6-luna"

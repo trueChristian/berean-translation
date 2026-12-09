@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "99fe81cf-0b4a-4ca0-ac0f-6040f6899340",
+    "response_id": "chatcmpl-EtGYk5m5Og5nNCjQYt1L0aTbCPF4m",
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3588
+    }
+  },
+  "received_at": "2026-12-09T18:35:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 1",
+        "severity": "minor",
+        "source_quote": "bestow every truly good thing",
+        "suggested_fix": "„ihnen alles wirklich Gute geben“",
+        "translation_quote": "ihnen nicht jedes wirklich gute Ding geben"
+      },
+      {
+        "location": "Absatz 4",
+        "severity": "minor",
+        "source_quote": "enjoy him forever",
+        "suggested_fix": "„sich für immer an ihm erfreuen mögen“",
+        "translation_quote": "ihn für immer genießen mögen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

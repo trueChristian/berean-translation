@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bc2e6ca-f845-43cc-be6c-ac2816cac8fd",
+    "response_id": "chatcmpl-EtGYZnPHioakBYVX4R4cpgiEP7JI3",
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3159,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2056,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3887
+    }
+  },
+  "received_at": "2026-12-09T18:35:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第三节诗句；translation.html 第3个 poem 段落",
+        "severity": "major",
+        "source_quote": "Hast all security been uprooted, / From thy life, thy home, thy heart?",
+        "suggested_fix": "你所有的安全感是否都已被连根拔起，<br>从你的生活、家园和心中？",
+        "translation_quote": "你所有的安全感是否都已被 uproot，<br>从你的生活、家园和心中？"
+      },
+      {
+        "location": "第七节诗句；translation.html 第7个 poem 段落",
+        "severity": "minor",
+        "source_quote": "Disappointed by life’s trials?",
+        "suggested_fix": "因生活的试炼而失望？",
+        "translation_quote": "被生活的试炼所失望？"
+      },
+      {
+        "location": "标题",
+        "severity": "minor",
+        "source_quote": "Thine All in All",
+        "suggested_fix": "我就是你的一切",
+        "translation_quote": "你的一切"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

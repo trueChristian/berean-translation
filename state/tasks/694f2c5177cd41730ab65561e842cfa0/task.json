@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 3088
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1067,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 642,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3442,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2339,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4509
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 4, quotation from Ephesians 4:11–12",
+      "severity": "major",
+      "source_quote": "“...for the work of the ministry”",
+      "suggested_fix": "Rimuovere «per il perfezionamento dei santi», che non compare nella citazione inglese, lasciando «... per l’opera del ministero».",
+      "translation_quote": "«... per il perfezionamento dei santi, per l’opera del ministero»"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“He would have been more popular when they went back”",
+      "suggested_fix": "Sostituire «quando se ne andarono» con una resa di «quando tornarono indietro»; per esempio: «sarebbe stato più popolare quando tornarono indietro».",
+      "translation_quote": "«sarebbe stato più popolare quando se ne andarono»"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“The need of the hour for today’s ministry is believing scholarship joined with earnest spirituality”",
+      "suggested_fix": "Rendere «believing scholarship» come studio erudito animato dalla fede, per esempio: «Ciò di cui il ministero odierno ha bisogno è una cultura erudita e credente, unita a un’ardente spiritualità».",
+      "translation_quote": "«Ciò di cui il ministero odierno ha bisogno è una cultura dottrinale illuminata, unita a un’ardente spiritualità»"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“not the sugar candy”",
+      "suggested_fix": "Sostituire «zucchero filato» con una resa più generale di «caramelle/zucchero», senza introdurre il riferimento specifico allo zucchero filato.",
+      "translation_quote": "«non zucchero filato»"
+    }
+  ],
   "id": "694f2c5177cd41730ab65561e842cfa0",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ita",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/162ef4143c152b1ccbedbf5437c0bb1b7836283038e91330f0b022f4425a49fb.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.086924,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “He boldly preached against moral corruption”\",\"severity\":\"major\",\"source_quote\":\"“asserted that unbaptised children were not damned”\",\"suggested_fix\":\"Replace “बपतिस्मा न पाए बच्चे दंडित नहीं होते” with “बपतिस्मा न पाए बच्चे नरक-दंड के भागी नहीं होते” to preserve the claim about damnation.\",\"translation_quote\":\"“बपतिस्मा न पाए बच्चे दंडित नहीं होते”\"},{\"location\":\"Paragraph beginning “Yet Zwingli found it quite difficult”\",\"severity\":\"minor\",\"source_quote\":\"“it was considered normal and even unavoidable for priests to behave promiscuously”\",\"suggested_fix\":\"Replace “पुरोहितों का व्यभिचारी व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था” with “पुरोहितों का स्वच्छंद यौन व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था” to retain the broader meaning of “promiscuously.”\",\"translation_quote\":\"“पुरोहितों का व्यभिचारी व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था”\"},{\"location\":\"Paragraph beginning “He began his censure of this little group”\",\"severity\":\"minor\",\"source_quote\":\"“The Radicals retorted back with accusations equally severe.”\",\"suggested_fix\":\"Correct the agreement to “उग्रवादियों ने भी उतने ही कठोर आरोप लगाकर जवाब दिया।”\",\"translation_quote\":\"“उग्रवादियों ने भी उतनी ही कठोर आरोपों से जवाब दिया।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 2144,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d92e2aad5eaf27b35dc9efe2ba623588e79e98d819a9d92f24b4c951bfc6ccc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1244,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 887,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7375,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6272,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8619
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

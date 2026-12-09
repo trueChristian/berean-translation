@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "226e2d86-00cf-43a7-914a-a5b48fdcd85f",
+    "response_id": "chatcmpl-EtGYfGvYGQAmQmpLhFI31PSSEAnyh",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6726
+    }
+  },
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Missionary section, paragraph beginning “I am reminded”",
+        "severity": "major",
+        "source_quote": "“a group of unevangelized primitive people”",
+        "suggested_fix": "Replace “ursprünglich lebender Menschen” with “als primitiv bezeichneter Menschen” to preserve the source’s description without changing it to a claim about how they live.",
+        "translation_quote": "“eine Gruppe nicht evangelisierter, ursprünglich lebender Menschen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

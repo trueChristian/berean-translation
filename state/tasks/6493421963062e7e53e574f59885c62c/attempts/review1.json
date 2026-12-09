@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Η ακαθαρσία στη ζωή…»\",\"severity\":\"minor\",\"source_quote\":\"“That he might sanctify it, having cleansed it by the washing of water with the word”\",\"suggested_fix\":\"«Για να την αγιάσει, αφού την καθάρισε με το λουτρό του νερού μέσω του λόγου»\",\"translation_quote\":\"«Για να την αγιάσει, αφού την καθάρισε με το λούσιμο του νερού με τον λόγο»\"},{\"location\":\"Final paragraph beginning «Επίσκοποι…»\",\"severity\":\"minor\",\"source_quote\":\"“Sunday-school superintendents, Sunday-school teachers”\",\"suggested_fix\":\"«διευθυντές και δάσκαλοι των Κυριακών σχολείων»\",\"translation_quote\":\"«διευθυντές και δάσκαλοι Κυριακών σχολείων»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 960,
+    "content_evidence_truncated": false,
+    "content_sha256": "842a979efb0ec4020ca9656a910aabd35fddb4f8d2092567eb4bc36b35b46d7c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7041
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

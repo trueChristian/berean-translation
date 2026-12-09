@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"使徒式祷告，第二段\",\"severity\":\"major\",\"source_quote\":\"There was prayer with unity: “these all continued with one accord.”\",\"suggested_fix\":\"在“他们同心祷告”前补上原文“有合一的祷告”这一层意思，例如：“他们以合一的心祷告：‘众人都同心合意地恒切祷告。’”\",\"translation_quote\":\"他们同心祷告：“众人都同心合意地恒切祷告。”\"},{\"location\":\"有功效的祷告，第二段\",\"severity\":\"major\",\"source_quote\":\"not the prayers of the backslidden Christian or the unbeliever.\",\"suggested_fix\":\"将“退后不前的基督徒”改为“背道的基督徒”，例如：“不是背道的基督徒或不信者的祷告。”\",\"translation_quote\":\"不是退后不前的基督徒或不信者的祷告。\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 869,
+    "content_evidence_truncated": false,
+    "content_sha256": "60836745a38daaee7d0ff5daf3e476266988a53ab62b2f0145e9aabace325d7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 246,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7342
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

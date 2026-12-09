@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «“Творящий истину…»",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+      "suggested_fix": "«Творящий добро приходит к свету, дабы явны были дела его, потому что они в Боге соделаны»",
+      "translation_quote": "«Творящий истину идёт к свету, дабы явны были дела его, потому что они в Боге соделаны»"
+    },
+    {
+      "location": "HTML, список цитат, пункт 6",
+      "severity": "major",
+      "source_quote": "“We live in the Spirit.”",
+      "suggested_fix": "«Мы живём в Духе»",
+      "translation_quote": "«Мы живём духом»"
+    },
+    {
+      "location": "HTML, список цитат, пункт 9",
+      "severity": "major",
+      "source_quote": "“Thou hast wrought all our deeds in us.”",
+      "suggested_fix": "«Ты совершил все дела наши в нас»",
+      "translation_quote": "«Ты совершил все дела наши»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

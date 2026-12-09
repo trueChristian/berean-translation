@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац с цитатой из Псалма, ссылка в конце цитаты",
+      "severity": "major",
+      "source_quote": "—Psalm 103:2-3.",
+      "suggested_fix": "Заменить «Псалом 102:2–3» на «Псалом 103:2–3», сохранив номера главы и стихов источника.",
+      "translation_quote": "— Псалом 102:2–3."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

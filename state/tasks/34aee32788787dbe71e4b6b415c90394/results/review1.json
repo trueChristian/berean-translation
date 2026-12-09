@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f754f771-0f8c-41f4-8e0b-de313de3fb3d",
+    "response_id": "chatcmpl-EtGYkZIDjuggXT3pXrgdgcyX5VQwz",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3720
+    }
+  },
+  "received_at": "2026-12-09T18:35:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 2; außerdem alle Wiederholungen des Schildtextes",
+        "severity": "minor",
+        "source_quote": "“a small sign with only three words” / “Repent or Perish!”",
+        "suggested_fix": "Die Aussage „nur drei Worte“ an die deutsche Fassung anpassen oder einen dreiteiligen Schildtext verwenden, zum Beispiel: „Buße oder Verderben!“",
+        "translation_quote": "„ein kleines Schild mit nur drei Worten“ / „Kehr um oder geh zugrunde!“"
+      },
+      {
+        "location": "Letzter Absatz",
+        "severity": "minor",
+        "source_quote": "“a missionary to America”",
+        "suggested_fix": "„einem Missionar für Amerika“",
+        "translation_quote": "„einem Missionar in Amerika“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

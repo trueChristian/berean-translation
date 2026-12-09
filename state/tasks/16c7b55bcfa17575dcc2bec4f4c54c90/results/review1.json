@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "65da47aa-9f1f-4e3a-99d5-e46480c59610",
+    "response_id": "chatcmpl-EtGYTw1m2AR8a3CO9UKzwp0DWnUUI",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2777,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1674,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3589
+    }
+  },
+  "received_at": "2026-12-09T18:34:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "PASTOR, IF YOU ARE SHARING you are not caring for your people.",
+        "suggested_fix": "PASTOR, SI COMPARTES, no estás cuidando de tu pueblo.",
+        "translation_quote": "PASTOR, SI SOLO COMPARTES, no estás cuidando de tu pueblo."
+      },
+      {
+        "location": "HTML, second paragraph, Robe quotation",
+        "severity": "minor",
+        "source_quote": "the greater part of every public audience is secure, unconcerned, and fearless",
+        "suggested_fix": "la mayor parte de quienes asisten a cualquier reunión pública se siente segura, despreocupada y sin temor",
+        "translation_quote": "la mayor parte de todo público reunido para un culto está segura de sí misma, despreocupada y sin temor"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

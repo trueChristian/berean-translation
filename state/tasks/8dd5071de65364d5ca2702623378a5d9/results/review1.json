@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b0caa25-0b40-44f8-b43b-14b67eefba77",
+    "response_id": "chatcmpl-EtGYen80sRvV72IXIkxARezO2Zrs0",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14537
+    }
+  },
+  "received_at": "2026-12-09T18:36:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "요약, 누가복음 3:21–23 인용",
+        "severity": "major",
+        "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+        "suggested_fix": "“예수께서는 약 서른 살쯤 되셨다 . . . ”",
+        "translation_quote": "“예수께서 사역을 시작하셨을 때 나이는 약 서른 살이었다 . . . ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

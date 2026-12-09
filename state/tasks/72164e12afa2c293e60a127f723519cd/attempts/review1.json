@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening bold paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"“aliran penguatan, inspirasi, dan beban yang bebas dari kami kepada Anda, dan dari Anda kepada kami”\",\"translation_quote\":\"“aliran penguatan, inspirasi, dan beban pelayanan yang bebas dari kami kepada Anda, dan dari Anda kepada kami”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 491,
+    "content_evidence_truncated": false,
+    "content_sha256": "a800dfbfb32ce4ffa36c04d786f92d89a0be1efe2c4e1a9b977fda64bcf5bfa7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 540,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 410,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3777
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

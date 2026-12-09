@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 6886
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 309,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7240,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6137,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7549
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, section heading before John Mott paragraph",
+      "severity": "minor",
+      "source_quote": "THE SACRIFICE OF TIME",
+      "suggested_fix": "DIE OFFER VAN TYD",
+      "translation_quote": "DIE OPoffering VAN TYD"
+    },
+    {
+      "location": "Final paragraph, David Wilkerson quotation",
+      "severity": "major",
+      "source_quote": "“Go back, young man. Go back for a month and pray two hours a day, every day for 30 days.”",
+      "suggested_fix": "“Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, elke dag vir 30 dae.” could be corrected to “Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, vir 30 dae.”",
+      "translation_quote": "“Gaan terug, jong man. Gaan vir ’n maand terug en bid elke dag twee uur lank, elke dag vir 30 dae.”"
+    },
+    {
+      "location": "Final paragraph, transition after David Wilkerson quotation",
+      "severity": "major",
+      "source_quote": "And herein is where the reading stops and we “go forward on our knees.”",
+      "suggested_fix": "En hier eindig die leeswerk, en ons “gaan op ons knieë vorentoe.”",
+      "translation_quote": "En hier eindig die leeswerk, en “gaan ons op ons knieë vorentoe.”"
+    }
+  ],
   "id": "304d01639921d00c1c12e8e2abaa10da",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "afr",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/87ae4df4fbf2ff7ee4529416d7ed7ddfc11edcbe56d028bd5f03be2a644ca606.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.08915,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
   "translation_model_actual": "gpt-6-luna"

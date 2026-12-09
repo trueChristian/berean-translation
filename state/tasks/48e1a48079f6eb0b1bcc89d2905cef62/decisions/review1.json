@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Premier paragraphe",
+      "severity": "major",
+      "source_quote": "A very rich young man went to see a rabbi",
+      "suggested_fix": "Un jeune homme très riche alla consulter un rabbin",
+      "translation_quote": "Un très jeune homme riche alla consulter un rabbin"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

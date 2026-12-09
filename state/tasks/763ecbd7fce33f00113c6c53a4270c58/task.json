@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9325
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 932,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 782,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9679,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8576,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10611
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“on the public address system”",
+      "suggested_fix": "“বিমানের ঘোষণাব্যবস্থায়”",
+      "translation_quote": "“জন-সম্বোধন ব্যবস্থায়”"
+    },
+    {
+      "location": "শেষের ফোন-যোগাযোগ নোট",
+      "severity": "minor",
+      "source_quote": "“our tape ministry”",
+      "suggested_fix": "“আমাদের টেপ-প্রচার সেবার”",
+      "translation_quote": "“আমাদের টেপ মন্ত্রণালয়ের”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:52+00:00",
   "id": "763ecbd7fce33f00113c6c53a4270c58",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ben",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/650a91bca195ef6128a27747c6c656bfe6f85e695918bcee2584f0cce9370707.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.089908,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

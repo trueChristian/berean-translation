@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “He that doeth good…”",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+      "suggested_fix": "Replace ״העושה את האמת בא אל האור״ with ״העושה טוב בא אל האור״, preserving the source’s meaning “does good.”",
+      "translation_quote": "״העושה את האמת בא אל האור, למען ייגלו מעשיו, כי נעשו באלוהים.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec78e084-1cdc-46da-bd79-0d6ecfdd0e59",
+    "response_id": "chatcmpl-EtGYjGUkjwqVKPukgPhyoMSWDnC2s",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3743
+    }
+  },
+  "received_at": "2026-12-09T18:35:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “And deep within myself I hear”",
+        "severity": "minor",
+        "source_quote": "“For one like me or of my kind.”",
+        "suggested_fix": "Replace «لمن هو مثلي أو من سلالتي» with «لمن هو مثلي أو من نوعي» to convey “of my kind” without narrowing it to lineage.",
+        "translation_quote": "«لمن هو مثلي أو من سلالتي.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

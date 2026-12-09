@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“What would he not do if he could get hold of the person who had put it up?”",
+      "suggested_fix": "“Ni jambo gani ambalo hangefanya kama angeweza kumpata mtu aliyekuwa ameweka ishara hiyo?”",
+      "translation_quote": "“Angeweza kufanya nini ikiwa angeweza kumpata mtu aliyeiweka hapo?”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "“Some thousands of years ago”",
+      "suggested_fix": "“Maelfu kadhaa ya miaka iliyopita”",
+      "translation_quote": "“Mamia kadhaa ya miaka iliyopita”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“It was the Holy Spirit driving home upon his conscience those hammer blows”",
+      "suggested_fix": "“Roho Mtakatifu alikuwa akizipigilia dhamirini mwake pigo hizo za nyundo”",
+      "translation_quote": "“Roho Mtakatifu alikuwa akisisitiza makofi hayo ya nyundo kwenye dhamiri yake”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

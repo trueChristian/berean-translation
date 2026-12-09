@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4a11d9d0-3f83-4900-ace0-5f34c3442344",
+    "response_id": "chatcmpl-EtGYft6onJ6QSxaGJUUdyPqlEiSyy",
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6899,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5796,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7478
+    }
+  },
+  "received_at": "2026-12-09T18:35:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "लेख, क्रमांकित सूची का पहला बिंदु, पहली अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“Amaziah did that which was right in the sight of the Lord, but not with a perfect heart all that he did was not acceptable to God, who searcheth the hearts and trieth the reins of the children of men”",
+        "suggested_fix": "अमस्याह ने प्रभु की दृष्टि में उचित काम किया, लेकिन पूरे मन से नहीं। वह सब जो उसने किया, परमेश्वर को स्वीकार्य नहीं था; परमेश्वर मनुष्यों की संतानों के हृदयों को खोजता और उनके अंतर्मन को परखता है।",
+        "translation_quote": "“अमस्याह ने वह किया जो प्रभु की दृष्टि में उचित था, लेकिन पूरे मन से नहीं; उसने जो कुछ किया, वह परमेश्वर को स्वीकार्य नहीं था। वह मनुष्यों के बच्चों के हृदयों को जाँचता और उनकी अंतरतम भावनाओं को परखता है”"
+      },
+      {
+        "location": "लेख, क्रमांकित सूची का दूसरा बिंदु, दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“he that copies after Jesus Christ, after that copy which he has set us and which is delivered to us by the evangelists, is holy”",
+        "suggested_fix": "जो यीशु मसीह के उस उदाहरण का अनुसरण करता है जिसे उन्होंने हमारे लिए रखा और जिसे सुसमाचार-लेखकों ने हमें दिया, वह पवित्र है।",
+        "translation_quote": "“जो यीशु मसीह के बनाए हुए और सुसमाचार लेखकों द्वारा हमें दिए गए प्रतिरूप के अनुसार चलता है, वह पवित्र है।”"
+      },
+      {
+        "location": "लेख, क्रमांकित सूची का दूसरा बिंदु, तीसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“wonderful instances of condescension, humility, meekness, lowliness, love to men”",
+        "suggested_fix": "“दूसरों के प्रति कृपालुता, विनम्रता, नम्रता, दीनता और मनुष्यों से प्रेम के आश्चर्यजनक उदाहरण”",
+        "translation_quote": "“दूसरों के प्रति विनम्रता, नम्रता, दीनता, मनुष्यों से प्रेम”"
+      },
+      {
+        "location": "लेख, क्रमांकित सूची का तीसरा बिंदु, तीसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“11 Cor. 3:3”",
+        "suggested_fix": "“2 कुरिन्थियों 3:3”",
+        "translation_quote": "“11 कुरिन्थियों 3:3”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

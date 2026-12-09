@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Kifungu cha 3",
+      "severity": "major",
+      "source_quote": "“Church of England” serving as youth workers",
+      "suggested_fix": "Kanisa la Anglikana” tukihudumu kama wafanyakazi wa vijana",
+      "translation_quote": "“Kanisa la Uingereza” tukihudumu kama wafanyakazi wa vijana"
+    },
+    {
+      "location": "Vifungu vya 3 na 6",
+      "severity": "major",
+      "source_quote": "“charismatic confusion” (kifungu cha 3); “the charismatic world has taken over the DRC” (kifungu cha 6)",
+      "suggested_fix": "Tumia “machafuko ya karismatiki” katika kifungu cha 3 na “ulimwengu wa karismatiki umetawala DRC” katika kifungu cha 6; “charismatic” haimaanishi moja kwa moja “Pentecostal.”",
+      "translation_quote": "“machafuko mengi ya kipentekoste” (kifungu cha 3); “ulimwengu wa kipentekoste umetawala DRC” (kifungu cha 6)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

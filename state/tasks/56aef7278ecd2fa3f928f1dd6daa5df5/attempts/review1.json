@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph quoting Hosea 4:1 and the following paragraph\",\"severity\":\"major\",\"source_quote\":\"“because there is no truth, nor mercy, nor knowledge of God in the land” / “There is no truth, and there is no mercy in the land.”\",\"suggested_fix\":\"Translate “truth” as “waarheid” and “mercy” as “barmhartigheid” in both places; for example: “omdat er geen waarheid, geen barmhartigheid en geen kennis van God in het land is” and “Er is geen waarheid en er is geen barmhartigheid in het land.”\",\"translation_quote\":\"“omdat er geen trouw, geen liefde en geen kennis van God in het land is” / “Er is geen trouw en er is geen liefde in het land.”\"},{\"location\":\"Paragraph quoting 2 Peter 3:18\",\"severity\":\"major\",\"source_quote\":\"“grow in the grace and knowledge of the Lord Jesus Christ”\",\"suggested_fix\":\"Change “onze Heer en Redder Jezus Christus” to “onze Heer Jezus Christus.”\",\"translation_quote\":\"“te groeien in de genade en kennis van onze Heer en Redder Jezus Christus”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1103,
+    "content_evidence_truncated": false,
+    "content_sha256": "d164454880eb2e4264792ed4578ee9f62e50b06916c9b867eb8db320b90d784e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4812,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3709,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5549
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

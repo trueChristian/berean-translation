@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "55aee13f-7085-4931-b4d5-5906dfb0ffb1",
+    "response_id": "chatcmpl-EtGZ6nNFsOMvF1H857i81ykrG75R9",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 471,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8336,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7233,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9157
+    }
+  },
+  "received_at": "2026-12-09T18:35:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Troisièmement…”; quotation of Genèse 18:19",
+        "severity": "major",
+        "source_quote": "“For I know him, that he will command his children and his household after him”",
+        "suggested_fix": "Replace « Car je l’ai choisi » with « Car je le connais » so the quotation preserves the source’s meaning.",
+        "translation_quote": "« Car je l’ai choisi, afin qu’il ordonne à ses fils et à sa maison après lui »"
+      },
+      {
+        "location": "Article, paragraph beginning “L’enseignement des Écritures…”; quotation of Proverbes 19:18",
+        "severity": "major",
+        "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
+        "suggested_fix": "Replace « mais ne désire pas le faire mourir » with wording that conveys not sparing correction because of the child’s crying, for example « et ne ménage pas la correction à cause de ses pleurs ».",
+        "translation_quote": "« Corrige ton fils, car il y a encore de l’espérance ; mais ne désire pas le faire mourir »"
+      },
+      {
+        "location": "Article, paragraph beginning “Et vous, pères…”",
+        "severity": "minor",
+        "source_quote": "“This should be followed by catechizing them.”",
+        "suggested_fix": "Use « Il convient ensuite de les catéchiser » to convey instructing them in the catechism, rather than merely questioning them about it.",
+        "translation_quote": "« Il convient ensuite de les questionner sur le catéchisme. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

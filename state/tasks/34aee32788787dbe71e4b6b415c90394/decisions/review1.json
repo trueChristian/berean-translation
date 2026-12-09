@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 2; außerdem alle Wiederholungen des Schildtextes",
+      "severity": "minor",
+      "source_quote": "“a small sign with only three words” / “Repent or Perish!”",
+      "suggested_fix": "Die Aussage „nur drei Worte“ an die deutsche Fassung anpassen oder einen dreiteiligen Schildtext verwenden, zum Beispiel: „Buße oder Verderben!“",
+      "translation_quote": "„ein kleines Schild mit nur drei Worten“ / „Kehr um oder geh zugrunde!“"
+    },
+    {
+      "location": "Letzter Absatz",
+      "severity": "minor",
+      "source_quote": "“a missionary to America”",
+      "suggested_fix": "„einem Missionar für Amerika“",
+      "translation_quote": "„einem Missionar in Amerika“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

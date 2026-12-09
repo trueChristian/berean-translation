@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Én ting er sikkert»",
+      "severity": "major",
+      "source_quote": "“Wherefore brethren, having these promises, let us cleanse ourselves from all filthiness of the flesh.”",
+      "suggested_fix": "«Mine kjære, når vi har disse løftene, så la oss rense oss for all urenhet i kjødet.»",
+      "translation_quote": "«Mine kjære, når vi har disse løftene, så la oss rense oss for all urenhet på kropp og sjel.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

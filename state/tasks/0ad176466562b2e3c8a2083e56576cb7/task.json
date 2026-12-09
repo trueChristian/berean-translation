@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6342
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 926,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 726,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6696,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5593,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7622
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "찬송가 가사, 9절",
+      "severity": "minor",
+      "source_quote": "Nor is the last a cheerful heart / That tastes those gifts with joy.",
+      "suggested_fix": "그 선물들을 기쁘게 누리는 즐거운 마음도 결코 작은 선물이 아니나이다.",
+      "translation_quote": "그 선물을 기쁘게 누리는 / 즐거운 마음 또한 마지막 선물이 아니나이다."
+    },
+    {
+      "location": "1717~1718년 건강 악화에 관한 인용문",
+      "severity": "minor",
+      "source_quote": "His deathbed was placid and resigned",
+      "suggested_fix": "임종 때 그는 평온한 모습으로 자신의 처지를 담담히 받아들였으며",
+      "translation_quote": "임종 때 그는 평온하고 순종적인 모습을 보였으며"
+    }
+  ],
+  "finished_at": "2026-12-09T18:34:54+00:00",
   "id": "0ad176466562b2e3c8a2083e56576cb7",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ffdffdf63fe0a733158b626487634eba307f12d7306d203177baa183769cdddb.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088409,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

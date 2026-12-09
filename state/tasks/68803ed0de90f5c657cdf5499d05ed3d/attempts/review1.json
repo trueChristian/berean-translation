@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"If anything, it should be better.\",\"suggested_fix\":\"Eintlik behoort dit beter te wees.\",\"translation_quote\":\"Indien enigiets, behoort dit beter te wees.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 286,
+    "content_evidence_truncated": false,
+    "content_sha256": "688a0ba6e64f7ee973a774fa6f7e8db65980777f441e8bb25bfeb75d1db6557e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4833
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

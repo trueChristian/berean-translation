@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d611e4e-7182-4f98-a074-2eebf0957b73",
+    "response_id": "chatcmpl-EtGYol60QLpvOSZSL4CMDZBkCofhh",
+    "usage": {
+      "completion_tokens": 587,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 401,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5555
+    }
+  },
+  "received_at": "2026-12-09T18:35:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs 7–8: Hosea 4:1 quotation and its explanation",
+        "severity": "major",
+        "source_quote": "“because there is no truth, nor mercy, nor knowledge of God in the land” / “There is no truth, and there is no mercy in the land.”",
+        "suggested_fix": "Replace «ikke kjærlighet» with «ikke barmhjertighet» in the Hosea quotation, and replace «kjærlighet» with «barmhjertighet» in both explanatory sentences that repeat this contrast.",
+        "translation_quote": "«fordi det ikke finnes sannhet, ikke kjærlighet og ikke kunnskap om Gud i landet» / «Det finnes ingen sannhet, og det finnes ingen kjærlighet i landet.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

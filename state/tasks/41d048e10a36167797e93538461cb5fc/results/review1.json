@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b69e170f-1141-4666-927c-91d2f58ee721",
+    "response_id": "chatcmpl-EtGYZnfQueScTesBtcwZigyyz8GdD",
+    "usage": {
+      "completion_tokens": 836,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5251,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4148,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6087
+    }
+  },
+  "received_at": "2026-12-09T18:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف",
+        "severity": "minor",
+        "source_quote": "When He speaks to us of anguish",
+        "suggested_fix": "جب وہ ہم سے اپنی شدید کرب کی کیفیت کے بارے میں بات کرتا ہے",
+        "translation_quote": "جب وہ ہم سے اپنی anguish کے بارے میں بات کرتا ہے"
+      },
+      {
+        "location": "پہلا پیراگراف",
+        "severity": "minor",
+        "source_quote": "He must speak to us in anthropomorphic terms.",
+        "suggested_fix": "ضروری ہے کہ وہ ہم سے انسانی صفات کے حوالے سے بات کرے۔",
+        "translation_quote": "ضروری ہے کہ وہ ہم سے انسانوں کے سے الفاظ میں بات کرے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

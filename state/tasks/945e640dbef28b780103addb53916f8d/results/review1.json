@@ -1,0 +1,108 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3b8638d-d64b-423e-921c-faef64be8d04",
+    "response_id": "chatcmpl-EtGYhoe3SEbs61dXe8IfwEkgpXnvm",
+    "usage": {
+      "completion_tokens": 1279,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13036,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15418
+    }
+  },
+  "received_at": "2026-12-09T18:36:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Mrs. Tension और Mommy Cheerful के वर्णन वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“Some seemed busy and troubled and some were obviously weary.”",
+        "suggested_fix": "“कुछ व्यस्त और परेशान लगते थे और कुछ साफ़ तौर पर थके हुए थे।”",
+        "translation_quote": "“कुछ व्यस्त और चिंतित लगते थे और कुछ साफ़ तौर पर थके हुए।”"
+      },
+      {
+        "location": "Mistress Perfection का परिचय",
+        "severity": "major",
+        "source_quote": "“Mistress Perfection with her little ‘statues’ all in order, sitting primly at her side.”",
+        "suggested_fix": "“मिस्ट्रेस परफेक्शन अपने छोटे-छोटे ‘बुतों’ को करीने से अपने पास बैठाए थीं।” के बजाय “...अपने छोटे-छोटे ‘बुतों’ को करीने से, सीधे-सलीके से अपने पास बैठाए थीं।”",
+        "translation_quote": "“मिस्ट्रेस परफेक्शन अपने छोटे-छोटे ‘बुतों’ को करीने से अपने पास बैठाए थीं।”"
+      },
+      {
+        "location": "Mistress Perfection खंड, दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“My babies are gone. All I have now are children that are eight and older.”",
+        "suggested_fix": "“मेरे नन्हे बच्चे अब बड़े हो चुके हैं। अब मेरे पास केवल आठ साल और उससे अधिक उम्र के बच्चे हैं।”",
+        "translation_quote": "“मेरे बच्चे अब बड़े हो गए हैं। अब मेरे बच्चे आठ साल या उससे बड़े हैं।”"
+      },
+      {
+        "location": "माँ हो-हम की पहचान का अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“There is not much to say for this type of mothering except that it results in disaster.”",
+        "suggested_fix": "“इस तरह की मातृत्व शैली के पक्ष में कहने को बहुत कुछ नहीं—सिवाय इसके कि इसका परिणाम विनाशकारी होता है।”",
+        "translation_quote": "“इस तरह की मातृत्व शैली के बारे में कहने को बहुत कुछ नहीं—बस इतना कि इसका परिणाम विनाशकारी होता है।”"
+      },
+      {
+        "location": "माँ हो-हम की पहचान का अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“She may be sitting at Jesus feet and taking lots of time to meet God but if she is not putting it into shoe leather, it availeth her nothing”",
+        "suggested_fix": "“वह यीशु के चरणों में बैठी हों और परमेश्वर के साथ बहुत समय बिताती हों, लेकिन यदि वह उस सीख को अपने आचरण में नहीं उतारतीं, तो उससे उन्हें कोई लाभ नहीं।”",
+        "translation_quote": "“वह यीशु के चरणों में बैठी हों और परमेश्वर के साथ समय बिताती हों, लेकिन यदि वह उस सीख को व्यवहार में नहीं उतारतीं, तो उससे उन्हें कोई लाभ नहीं।”"
+      },
+      {
+        "location": "माँ हो-हम की पहचान का अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“We want to raise boys like the three Hebrew boys, and girls like Naaman’s captive maid.”",
+        "suggested_fix": "“हम उन तीन इब्री युवकों जैसे लड़कों और नामान की बंदी दासी जैसी लड़कियों को बड़ा करना चाहते हैं।”",
+        "translation_quote": "“हम ऐसे लड़कों को बड़ा करना चाहते हैं जैसे वे तीन इब्री लड़के थे, और ऐसी लड़कियों को जैसे नामान की बंदी दासी थी।”"
+      },
+      {
+        "location": "माँ हो-हम की पहचान का अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“A ho-hum attitude will result in the ultimate loss of your children.”",
+        "suggested_fix": "“उदासीन रवैये का अंत आपके बच्चों को आखिरकार खो देने में होगा।”",
+        "translation_quote": "“उदासीन रवैये का अंत आपके बच्चों को पूरी तरह खो देने में होगा।”"
+      },
+      {
+        "location": "माँ खुशमिज़ाज खंड, पहला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“depends on her Saviour to help her direct her children in the right way.”",
+        "suggested_fix": "“अपने उद्धारकर्ता पर निर्भर रहती हैं कि वह उनके बच्चों को सही मार्ग पर चलाने में उनकी मदद करें।”",
+        "translation_quote": "“अपने उद्धारकर्ता पर निर्भर रहती हैं कि वह अपने बच्चों को सही मार्ग पर चलने में मदद करें।”"
+      },
+      {
+        "location": "माँ खुशमिज़ाज खंड, दूसरा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“When Mommy Cheerful fails, she know how to get back on track. She repents to her Heavenly Father, then she repents humbly to her family.”",
+        "suggested_fix": "“जब माँ खुशमिज़ाज चूक करती हैं, तो वह जानती हैं कि सही राह पर कैसे लौटना है। वह अपने स्वर्गीय पिता के सामने पश्चात्ताप करती हैं और फिर विनम्रता से अपने परिवार के सामने भी अपनी गलती मानती हैं।”",
+        "translation_quote": "“जब माँ खुशमिज़ाज से चूक होती है, तो वह जानती हैं कि सही राह पर कैसे लौटना है। वह अपने स्वर्गीय पिता के सामने पश्चात्ताप करती हैं और फिर विनम्रता से अपने परिवार से भी क्षमा माँगती हैं।”"
+      },
+      {
+        "location": "समापन अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“Singing lifts your heart and the hearts of your children.”",
+        "suggested_fix": "“गाना आपके और आपके बच्चों के हृदय को ऊँचा उठाता है।”",
+        "translation_quote": "“गाना आपके और आपके बच्चों के दिलों को ऊँचा उठाता है।”"
+      },
+      {
+        "location": "समापन अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“It changes your attitudes! That, in turn helps to change your children.”",
+        "suggested_fix": "“यह आपके रवैये बदलती है! इससे, बदले में, आपके बच्चे बदलते हैं।”",
+        "translation_quote": "“यह आपके रवैये बदलती है! इससे, बदले में, आपके बच्चे बदलने में मदद पाते हैं।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

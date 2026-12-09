@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “סופרים”",
+      "severity": "minor",
+      "source_quote": "“the poor obedient Christ”",
+      "suggested_fix": "Replace “המשיח העניו והצייתן” with “המשיח העני והצייתן” to preserve “poor” as printed.",
+      "translation_quote": "“המשיח העניו והצייתן”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

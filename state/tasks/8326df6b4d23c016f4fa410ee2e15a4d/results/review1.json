@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4c897de-a16d-44c7-bff1-1c9ec57d83bc",
+    "response_id": "chatcmpl-EtGYi08sKEgB3ykxKDAJJ1YCjMTRn",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8375
+    }
+  },
+  "received_at": "2026-12-09T18:35:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Book, paragraph beginning “He divides this topic…”",
+        "severity": "major",
+        "source_quote": "“Perspiration is no substitute for inspiration.”",
+        "suggested_fix": "“পরিশ্রম অনুপ্রেরণার বিকল্প নয়।”",
+        "translation_quote": "“ঘাম ঝরানো অনুপ্রেরণার বিকল্প নয়।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

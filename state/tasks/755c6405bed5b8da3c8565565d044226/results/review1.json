@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b30b03c3-89b5-4cef-8c0f-c7fd3a8bfe0f",
+    "response_id": "chatcmpl-EtGYnMCRcrq7FJGjlApV3fdw4JL18",
+    "usage": {
+      "completion_tokens": 513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3024,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1921,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3537
+    }
+  },
+  "received_at": "2026-12-09T18:35:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 8",
+        "severity": "minor",
+        "source_quote": "Everyday sacrifice is not glamorous.",
+        "suggested_fix": "Die alltägliche Selbstaufopferung ist nicht glamourös.",
+        "translation_quote": "Alltägliche Opfer sind nicht glamourös."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Πόσα εξαρτώνται από αυτό το είδος προσευχής…»; Samuel Brengle quotation\",\"severity\":\"major\",\"source_quote\":\"“...by persevering, prevailing knee-work in the closet.”\",\"suggested_fix\":\"Replace «μέσα στο ταμείο» with «στο ιδιαίτερο δωμάτιο προσευχής» to convey the private place of prayer meant by “the closet.”\",\"translation_quote\":\"«...με επίμονη, νικηφόρα προσευχή στα γόνατα, μέσα στο ταμείο».\"},{\"location\":\"Paragraph beginning «Προσεύχονταν με ενότητα…»\",\"severity\":\"minor\",\"source_quote\":\"“They prayed with godly fear: ‘fear came upon every soul.’”\",\"suggested_fix\":\"Replace «με ευσέβεια» with «με ευλαβή φόβο» to retain the source’s emphasis on fear.\",\"translation_quote\":\"«Προσεύχονταν με ευσέβεια: “φόβος κατέλαβε κάθε ψυχή”».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1088,
+    "content_evidence_truncated": false,
+    "content_sha256": "75e0dd40e76fa753ba8ea57484beb9833c8f3a213be37750d8c01aaca92090fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1099,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9603
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

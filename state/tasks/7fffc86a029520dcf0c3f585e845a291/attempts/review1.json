@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第2段\",\"severity\":\"minor\",\"source_quote\":\"it could get up but little steam\",\"suggested_fix\":\"将“蒸汽几乎烧不起来”改为“几乎产生不了多少蒸汽”。\",\"translation_quote\":\"蒸汽几乎烧不起来\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 306,
+    "content_evidence_truncated": false,
+    "content_sha256": "a8c871100f00afc9dd499e2889f680c97dae3f815e13645d36f98a7faced7cce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 337,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2063,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 960,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2495
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

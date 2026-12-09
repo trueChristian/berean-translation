@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "80e532e5-4472-4850-97a7-74cc0b308cff",
+    "response_id": "chatcmpl-EtGZIpqCUEEU9gWebqpNhaQidJk9Y",
+    "usage": {
+      "completion_tokens": 971,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2918,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1815,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3889
+    }
+  },
+  "received_at": "2026-12-09T18:35:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, Robe quotation",
+        "severity": "minor",
+        "source_quote": "“I feared to daub or deal slightly with my people”",
+        "suggested_fix": "„חששתי לטייח את הדברים או לנהוג בקלות ראש כלפי בני קהילתי“",
+        "translation_quote": "„חששתי למרוח דברים או לנהוג בקלות ראש כלפי בני קהילתי“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

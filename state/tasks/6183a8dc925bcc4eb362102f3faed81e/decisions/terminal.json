@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Før du har gått gjennom dødsskyggens dal»",
+      "severity": "minor",
+      "source_quote": "“I have marvelled, watching some Christians go through trials, and I have seen them get sweeter and sweeter.”",
+      "suggested_fix": "«Jeg har undret meg over å se noen kristne gå gjennom prøvelser og sett dem bli stadig mer kjærlige.»",
+      "translation_quote": "«Jeg har undret meg over å se noen kristne gå gjennom prøvelser, og sett dem bli stadig mildere.»"
+    },
+    {
+      "location": "Paragraph beginning «Før du har gått gjennom dødsskyggens dal»",
+      "severity": "minor",
+      "source_quote": "“seen their souls shrivel up in bitterness and distress.”",
+      "suggested_fix": "«sett sjelene deres skrumpe inn i bitterhet og nød.»",
+      "translation_quote": "«sett sjelene deres skrumpe inn i bitterhet og fortvilelse.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

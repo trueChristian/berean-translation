@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5fb130c-4c17-47d6-86ec-2e14813d3c03",
+    "response_id": "chatcmpl-EtGYn4FtxKFXnsMVskTpjXqBhQPzL",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5926
+    }
+  },
+  "received_at": "2026-12-09T18:34:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “En sak är säker”",
+        "severity": "major",
+        "source_quote": "“let us cleanse ourselves from all filthiness of the flesh.”",
+        "suggested_fix": "Translate the quoted phrase as “låt oss rena oss från all orenhet i köttet” or another Swedish rendering that preserves “the flesh” without adding “soul.”",
+        "translation_quote": "“låt oss rena oss från all orenhet som låder vid kropp och själ.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

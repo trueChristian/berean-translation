@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Throughout; heading “The Preparation Sleep” and subsequent references to “preparation sleep”",
+      "severity": "major",
+      "source_quote": "“The Preparation Sleep”; “Preparation sleep is a sleep that is willing to die to self”; “We may not understand it all, but let’s prepare, germinate, grow, and increase”",
+      "suggested_fix": "Use a Hebrew phrase that clearly means sleep, not a year—for example, change “שנת ההכנה” to “תרדמת ההכנה” throughout, including the heading and references in the body.",
+      "translation_quote": "“שנת ההכנה”; heading: “שנת ההכנה.”"
+    },
+    {
+      "location": "Bible reading subsection; 2 Timothy reference",
+      "severity": "major",
+      "source_quote": "“2 Timothy 2:15 says”",
+      "suggested_fix": "Correct the reference to “טימותיאוס ב׳ ב׳:15” (or the conventional Hebrew form for 2 Timothy 2:15), keeping the quotation attached to that reference.",
+      "translation_quote": "“בטימותיאוס ב׳ ג׳:15 נאמר”"
+    },
+    {
+      "location": "Summary; Luke 3:22 quotation and following paragraph",
+      "severity": "major",
+      "source_quote": "“Thou art my beloved Son; in thee I am well pleased”; “Thou art My beloved Son, in whom I am well-pleased!”",
+      "suggested_fix": "Render the statement of divine approval as well-pleased, for example “אתה בני אהובי; בך אני שבע רצון,” and use the same wording in the following paragraph.",
+      "translation_quote": "“אַתָּה בְּנִי אֲהוּבִי, בְּךָ רָצִיתִי”; “אתה בני אהובי, בך רציתי!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

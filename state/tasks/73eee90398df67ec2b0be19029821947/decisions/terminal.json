@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 이미지 대체 텍스트",
+      "severity": "minor",
+      "source_quote": "A man and his reflection in a mirror",
+      "suggested_fix": "거울에 비친 자신의 모습과 그 곁에 앉아 있는 다른 인물 → 한 남성과 거울에 비친 그의 모습, 그리고 그 곁에 앉아 있는 다른 인물",
+      "translation_quote": "거울 속에 비친 자신의 모습과 그 곁에 앉아 있는 다른 인물"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

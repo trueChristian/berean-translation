@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "312b627d-9869-4039-bd02-900bca1bd21b",
+    "response_id": "chatcmpl-EtGYf8wklV1DdeLKw9UC0o8Vx82qM",
+    "usage": {
+      "completion_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 914,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8679,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7576,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9701
+    }
+  },
+  "received_at": "2026-12-09T18:36:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “Ons het saam met ’n ander lid...”",
+        "severity": "minor",
+        "source_quote": "My coworker’s wife was completely out of place",
+        "suggested_fix": "My medewerker se vrou het heeltemal uit haar plek opgetree",
+        "translation_quote": "My medewerker se vrou het haar heeltemal misplaas"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

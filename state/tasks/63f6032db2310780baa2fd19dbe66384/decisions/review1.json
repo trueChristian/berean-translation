@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Gud är ingen lat varelse”",
+      "severity": "minor",
+      "source_quote": "“He promised Jehu four generations of kings for executing judgment against the wickedness of Ahab.”",
+      "suggested_fix": "Replace “som belöning för att ha verkställt domen över Ahabs ondska” with “för att han hade verkställt domen över Ahabs ondska” to avoid adding an explicit reward.",
+      "translation_quote": "“han lovade Jehu fyra generationer av kungar som belöning för att ha verkställt domen över Ahabs ondska.”"
+    },
+    {
+      "location": "Paragraph beginning “Det händer saker omkring dem”",
+      "severity": "minor",
+      "source_quote": "“So Jehu fires up the 4x4 and peels away.”",
+      "suggested_fix": "Replace “startar fyrhjulsdriften” with “startar fyrhjulingen” or “startar bilen med fyrhjulsdrift” so it is the vehicle, not the four-wheel drive, that Jehu starts.",
+      "translation_quote": "“Så Jehu startar fyrhjulsdriften och rivstartar.”"
+    },
+    {
+      "location": "Paragraph beginning “Många människor nitälskar för Gud”",
+      "severity": "minor",
+      "source_quote": "“They practice self-denial to ready themselves for the arduous demands of frontier life.”",
+      "suggested_fix": "Replace “gränslivets hårda krav” with “det hårda livet i pionjärmiljö” or another clear rendering of frontier life.",
+      "translation_quote": "“De övar sig i självförsakelse för att förbereda sig på gränslivets hårda krav.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

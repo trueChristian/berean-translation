@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4135f809-4c63-4e2b-a1e4-435d94a1572a",
+    "response_id": "chatcmpl-EtGYxuiVwfe32YM4k2rfaj2RA68W8",
+    "usage": {
+      "completion_tokens": 499,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 395,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2269,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1166,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2768
+    }
+  },
+  "received_at": "2026-12-09T18:35:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "Mounted soldiers and troops passing a house",
+        "suggested_fix": "घुड़सवार सैनिक और सैनिकों की टुकड़ी एक घर के पास से गुज़रते हुए",
+        "translation_quote": "घुड़सवार सैनिक और पैदल सेना एक घर के पास से गुज़रते हुए"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

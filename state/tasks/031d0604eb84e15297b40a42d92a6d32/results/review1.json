@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9276254-9ec6-4047-80b8-c2eb8d8c84ea",
+    "response_id": "chatcmpl-EtGYRaqSNQhNfSq2whH4sWlOFK3LU",
+    "usage": {
+      "completion_tokens": 415,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 335,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3611,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2508,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4026
+    }
+  },
+  "received_at": "2026-12-09T18:34:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph, sentence beginning «Som alltid»",
+        "severity": "major",
+        "source_quote": "pictures of family worship",
+        "suggested_fix": "«familieandakt»",
+        "translation_quote": "bilder av familiegudstjeneste"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

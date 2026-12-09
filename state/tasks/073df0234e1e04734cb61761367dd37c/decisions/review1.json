@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “... it is appointed unto men once to die...”",
+      "severity": "major",
+      "source_quote": "“For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.” (2 Corinthians 5:10)",
+      "suggested_fix": "Efter meningen om att var och en får igen för vad han har gjort, lägg till: ”Gud ska föra varje verk till dom, också allt som är dolt, vare sig det är gott eller ont.”",
+      "translation_quote": "”Vi måste alla träda fram inför Kristi domstol, så att var och en får igen för vad han har gjort i sitt jordiska liv, gott eller ont.” (Andra Korinthierbrevet 5:10)"
+    },
+    {
+      "location": "Paragraph beginning “Gud vill att vi ska vara ett rent och heligt folk.”",
+      "severity": "major",
+      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+      "suggested_fix": "Ändra hänvisningen till ”(Romarbrevet 3:10)”; citatet identifierar Romarbrevet 3:10, medan kapitel 33 inte finns i Romarbrevet.",
+      "translation_quote": "”Det finns ingen rättfärdig, inte en enda!” (Romarbrevet 33:10)"
+    },
+    {
+      "location": "Paragraph beginning “Vad sägs om det här budet?”",
+      "severity": "minor",
+      "source_quote": "“he that hateth his brother is a murderer.” (1 (John 3:15)",
+      "suggested_fix": "Rätta parentesen i hänvisningen: ”(Första Johannesbrevet 3:15)”.",
+      "translation_quote": "”Den som hatar sin broder är en mördare.” (1 (Johannesbrevet 3:15)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "086a99c3-2479-42a6-86ec-939dac3e012f",
+    "response_id": "chatcmpl-EtGa5u47RS8UQClJKNQdEZ4jgQp6d",
+    "usage": {
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 738,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6129,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5026,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7113
+    }
+  },
+  "received_at": "2026-12-09T18:35:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final article paragraph before “¡Qué fruto!”",
+        "severity": "major",
+        "source_quote": "“You can always count on God to make the ‘afterward’ of difficulty, if rightly overcome, a thousand times richer than the ‘forward.’”",
+        "suggested_fix": "«Siempre puedes contar con que Dios hará que el “después” de la dificultad, si se supera de la manera correcta, sea mil veces más rico que lo que queda por delante»",
+        "translation_quote": "«Siempre puedes contar con que Dios hará que el “después” de la dificultad, si se supera de la manera correcta, sea mil veces más rico que el “antes”»"
+      },
+      {
+        "location": "Paragraph beginning «Un día, de camino a la iglesia»",
+        "severity": "minor",
+        "source_quote": "“I calmed the storm and raised the dead”",
+        "suggested_fix": "«Calmé la tempestad y resucité a los muertos»",
+        "translation_quote": "«Calm é la tempestad y resucité a los muertos»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang kewajiban orang tua, kalimat penutup",
+      "severity": "major",
+      "source_quote": "“the effectual fervent prayer of a righteous man availeth much.”",
+      "suggested_fix": "Ganti menjadi: “doa yang sungguh-sungguh dari orang benar besar kuasanya.”",
+      "translation_quote": "“doa orang benar yang sungguh-sungguh sangat besar kuasanya.”"
+    },
+    {
+      "location": "Paragraf tentang disiplin dan teguran; kutipan Amsal 19:18",
+      "severity": "major",
+      "source_quote": "“let not thy soul spare for his crying”",
+      "suggested_fix": "Ganti bagian akhir kutipan menjadi: “dan janganlah hatimu menahan hajaran karena tangisnya.”",
+      "translation_quote": "“tetapi janganlah hatimu menginginkan kematiannya karena tangisnya”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

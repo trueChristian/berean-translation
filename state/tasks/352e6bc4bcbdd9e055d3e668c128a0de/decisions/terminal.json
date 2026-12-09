@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Justin Martyr pull quote and paragraph following the quotation",
+      "severity": "minor",
+      "source_quote": "“These are some challenging views for our modern times.”",
+      "suggested_fix": "Use a more idiomatic Urdu expression, such as «یہ نظریات ہمارے زمانے کے لیے خاصے دشوار ہیں۔»",
+      "translation_quote": "«یہ ہمارے جدید زمانے کے لیے چند چیلنج کرنے والے نظریات ہیں۔»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

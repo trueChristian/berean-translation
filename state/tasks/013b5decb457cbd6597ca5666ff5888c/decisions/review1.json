@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 4",
+      "severity": "major",
+      "source_quote": "“And wasn’t the testimony of the young Moldovan martyr Ivan Moiseyev’s persecutors one that we would all like to have?”",
+      "suggested_fix": "Change to: „והאם לא הייתה עדותם של רודפיו של המרטיר הצעיר ממולדובה, איוואן מויסייב, עדות שכולנו היינו רוצים שתיאמר עלינו?“",
+      "translation_quote": "„והאם לא הייתה עדותם של רודפיו של המרטיר הצעיר ממולדובה, איוואן מויסייב, עדות שכולנו היינו רוצים להשמיע?“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

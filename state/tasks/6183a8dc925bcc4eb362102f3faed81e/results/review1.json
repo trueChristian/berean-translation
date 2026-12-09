@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3dc5dcb1-6255-46a5-a98a-c2826de60337",
+    "response_id": "chatcmpl-EtGYZHj6jaNyGsX17bnJZoZkWTRpV",
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7251
+    }
+  },
+  "received_at": "2026-12-09T18:35:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Før du har gått gjennom dødsskyggens dal»",
+        "severity": "minor",
+        "source_quote": "“I have marvelled, watching some Christians go through trials, and I have seen them get sweeter and sweeter.”",
+        "suggested_fix": "«Jeg har undret meg over å se noen kristne gå gjennom prøvelser og sett dem bli stadig mer kjærlige.»",
+        "translation_quote": "«Jeg har undret meg over å se noen kristne gå gjennom prøvelser, og sett dem bli stadig mildere.»"
+      },
+      {
+        "location": "Paragraph beginning «Før du har gått gjennom dødsskyggens dal»",
+        "severity": "minor",
+        "source_quote": "“seen their souls shrivel up in bitterness and distress.”",
+        "suggested_fix": "«sett sjelene deres skrumpe inn i bitterhet og nød.»",
+        "translation_quote": "«sett sjelene deres skrumpe inn i bitterhet og fortvilelse.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

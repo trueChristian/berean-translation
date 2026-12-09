@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c6a9eb1-c4bf-47a9-8f5b-46f02e0a5c67",
+    "response_id": "chatcmpl-EtGYieXk4CWiWuYFo5PNM1VWheAMA",
+    "usage": {
+      "completion_tokens": 429,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6535
+    }
+  },
+  "received_at": "2026-12-09T18:34:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, estrofe 5",
+        "severity": "major",
+        "source_quote": "“God meant it unto good,” no “second causes,” / Mingled their discord with his song of praise.",
+        "suggested_fix": "“‘Deus o destinou para o bem’; nenhuma ‘causa secundária’ / Misturou sua discórdia à sua canção de louvor.”",
+        "translation_quote": "“Deus o destinou para o bem”; nenhuma “causa secundária” / Misturou sua discórdia à sua canção de louvor."
+      },
+      {
+        "location": "Parágrafo final do poema e parágrafo seguinte",
+        "severity": "major",
+        "source_quote": "Thine eyes shall see the hand which, now, thou trusteth, / And magnify His love through endless days. ... remember that God means it unto good.",
+        "suggested_fix": "No poema: “Teus olhos verão a mão em que agora confias, / E engrandecerão Seu amor por dias sem fim.” No parágrafo seguinte: “lembre-se de que Deus faz com que tudo resulte em bem.”",
+        "translation_quote": "Teus olhos verão a mão em que agora confias, / E engrandecerão Seu amor por dias sem fim. ... lembre-se de que Deus o destina para o bem."
+      },
+      {
+        "location": "Parágrafo sobre Hebreus 12:11",
+        "severity": "major",
+        "source_quote": "You can always count on God to make the “afterward” of difficulty, if rightly overcome, a thousand times richer than the “forward.”",
+        "suggested_fix": "“Você sempre pode contar com Deus para fazer com que o ‘depois’ da dificuldade, se vencida da maneira certa, seja mil vezes mais rico do que o ‘antes’.”",
+        "translation_quote": "Você sempre pode contar com Deus para fazer com que o “depois” da dificuldade, se enfrentada da maneira certa, seja mil vezes mais rico do que o “antes”."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

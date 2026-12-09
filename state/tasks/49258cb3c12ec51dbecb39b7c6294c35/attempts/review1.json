@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second image alt text; heading “Scribes”; the paragraph beginning “Nor to the side…”; and the paragraph beginning “[These scribes]”\",\"severity\":\"major\",\"source_quote\":\"“Scribes”; “a group of scribes standing together”; “the side of the scribes”; “[These scribes]”\",\"suggested_fix\":\"Replace “অধ্যাপক/অধ্যাপকেরা” with “শাস্ত্রজ্ঞ/শাস্ত্রজ্ঞরা” in the image alt text, heading, and both paragraphs, preserving the existing HTML structure.\",\"translation_quote\":\"“একদল অধ্যাপক একসঙ্গে দাঁড়িয়ে আছেন”; “অধ্যাপকেরা”; “তারা অধ্যাপকদের দিকেও ঝোঁকে না”; “[এই অধ্যাপকেরা]”\"},{\"location\":\"Subtitle\",\"severity\":\"minor\",\"source_quote\":\"“early Anabaptist martyr, Michael Sattler”\",\"suggested_fix\":\"For a more direct rendering, use “প্রারম্ভিক আনাব্যাপ্টিস্ট শহিদ মাইকেল স্যাটলারের দৃষ্টিতে”.\",\"translation_quote\":\"“প্রারম্ভিক আনাব্যাপ্টিস্ট শহিদ মাইকেল স্যাটলারের চোখে”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1437,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f5cddedfea66310a59912e47337e7e63beacf1b131f3ace0e90d0a0b4832eac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4415
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, প্রথম তালিকার ২য় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“where you are chained to those calamities, which in a free condition you might overrun.”",
+      "suggested_fix": "“যেখানে এমন দুর্দশার শৃঙ্খলে বাঁধা থাকবেন, যা স্বাধীন অবস্থায় পেছনে ফেলে এগিয়ে যেতে পারতেন।”",
+      "translation_quote": "“যেখানে এমন দুর্দশার শৃঙ্খলে বাঁধা থাকবেন, যা স্বাধীন অবস্থায় এড়িয়ে যেতে পারতেন।”"
+    },
+    {
+      "location": "HTML, প্রথম তালিকার ৫ম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“Your children and domestic helpers will take example by you; or think they are at liberty to do what they list, when they find you taken up with such work between yourselves”",
+      "suggested_fix": "“আপনাদের সন্তান ও গৃহকর্মীরা আপনাদের দেখে শিখবে; অথবা আপনাদের নিজেদের মধ্যে এমন কাজে ব্যস্ত দেখে ভাববে, তাদের যা ইচ্ছা তা করার স্বাধীনতা আছে।”",
+      "translation_quote": "“আপনাদের সন্তান ও গৃহকর্মীরা আপনাদের দেখে শিখবে; অথবা আপনাদের নিজেদের মধ্যে এমন কাজে মগ্ন দেখে ভাববে, যা খুশি করার স্বাধীনতা তাদের আছে।”"
+    },
+    {
+      "location": "HTML, দ্বিতীয় তালিকার ২য় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“you must resolve to bear and use them accordingly.”",
+      "suggested_fix": "“তাকে সেই অনুযায়ী সহ্য করা ও তার সঙ্গে আচরণ করার সংকল্প করতে হবে।”",
+      "translation_quote": "“তাকে সেই অনুযায়ী সহ্য করা ও ব্যবহার করার সংকল্প করতে হবে।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

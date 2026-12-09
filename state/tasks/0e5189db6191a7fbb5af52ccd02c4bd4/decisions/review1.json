@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Artikel, punkt 1, tredje stycket",
+      "severity": "major",
+      "source_quote": "These are God’s inimitable and incommunicable attributes",
+      "suggested_fix": "Dessa är Guds ojämförliga och icke överförbara egenskaper",
+      "translation_quote": "Dessa är Guds ojämförliga och överförbara egenskaper"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

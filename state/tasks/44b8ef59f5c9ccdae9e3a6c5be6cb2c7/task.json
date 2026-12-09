@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 10466
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1090,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 831,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10794,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9691,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11884
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Even after the age of Constantine”",
+      "severity": "minor",
+      "source_quote": "“I think the consistency and force of the later writers bears witness to the uniformity of this doctrine.”",
+      "suggested_fix": "«Jeg mener imidlertid at de senere forfatternes konsekvens og styrke vitner om at denne læren var enhetlig.»",
+      "translation_quote": "«Jeg mener imidlertid at de senere forfatternes konsekvens og styrke vitner om denne læren enhetlighet.»"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“Brethren, the road on which marriage, divorce, and remarriage has traveled has moved considerably throughout the ages.”",
+      "suggested_fix": "«Brødre, veien som ekteskap, skilsmisse og gjengifte har fulgt, har endret seg betraktelig gjennom tidene.»",
+      "translation_quote": "«Brødre, veien ekteskap, skilsmisse og gjengifte har fulgt, har flyttet seg betraktelig gjennom tidene.»"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:25+00:00",
   "id": "44b8ef59f5c9ccdae9e3a6c5be6cb2c7",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "nob",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3cf45fabfc089a0825e4e6eeb30f9895bc44936914255607ede0366b2e69bc40.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.091104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "26601ae5a4141fcc1c88a808920d44463f90c328d13abd7c65647c13200c2fe3",
   "translation_model_actual": "gpt-6-luna"

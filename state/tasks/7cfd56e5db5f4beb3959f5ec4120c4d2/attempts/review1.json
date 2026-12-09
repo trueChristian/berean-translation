@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML: paragraph beginning “God is not a lazy being”\",\"severity\":\"major\",\"source_quote\":\"“He promised Jehu four generations of kings”\",\"suggested_fix\":\"Replace “उन्होंने येहू से चार पीढ़ियों तक राजा होने का वादा किया” with “उन्होंने वादा किया कि येहू के वंशज चार पीढ़ियों तक राजा होंगे।”\",\"translation_quote\":\"“उन्होंने येहू से चार पीढ़ियों तक राजा होने का वादा किया”\"},{\"location\":\"HTML: paragraph beginning “Zeal can get us a long way”\",\"severity\":\"major\",\"source_quote\":\"“It may put you behind the pulpit.”\",\"suggested_fix\":\"Replace “वह आपको मंच के पीछे पहुँचा सकता है” with “वह आपको मंच पर, पुलपिट के पीछे पहुँचा सकता है।”\",\"translation_quote\":\"“वह आपको मंच के पीछे पहुँचा सकता है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1270,
+    "content_evidence_truncated": false,
+    "content_sha256": "9711366f878ab4f0dbd5ad74e602acab5cddd91bd4713ac781d45e82d14abb15",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7082
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

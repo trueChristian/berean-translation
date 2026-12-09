@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 3; quoted article title\",\"severity\":\"major\",\"source_quote\":\"“Will the Real <em>Pagan</em> Please Stand Up?”\",\"suggested_fix\":\"Replace the title with “Vänligen, låt den verkliga <em>hedningen</em> träda fram!”\",\"translation_quote\":\"”Kan den verkliga <em>hedningen</em> vara vänlig och träda fram?”\"},{\"location\":\"Article paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"“revival preachers and histories”\",\"suggested_fix\":\"Change “historiker” to “historiska skildringar” to refer to historical accounts rather than historians.\",\"translation_quote\":\"“väckelsepredikanter och historiker”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 715,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b2a492a781eea346141982b23b1b7d178e2ad9914d2050351f0388dfb892504",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4307
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

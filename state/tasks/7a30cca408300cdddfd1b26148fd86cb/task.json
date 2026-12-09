@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3121
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 635,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 500,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3402,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2299,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4037
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Final paragraph, description of Christians who will lead the movement",
+      "severity": "minor",
+      "source_quote": "“negative Christians”",
+      "suggested_fix": "„untätige Christen“",
+      "translation_quote": "„kraftlose Christen“"
+    },
+    {
+      "location": "Final paragraph, quoted message",
+      "severity": "minor",
+      "source_quote": "“peace, good-will toward men,”",
+      "suggested_fix": "„Frieden und Wohlwollen den Menschen gegenüber“",
+      "translation_quote": "„Frieden und Wohlwollen unter den Menschen“"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:53+00:00",
   "id": "7a30cca408300cdddfd1b26148fd86cb",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "deu",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f4237cbdcfa63f64eeb02bd3965df39daa648d24a8a7de1a02e9ef6494d90266.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8506eb0ca7ad01c7b554c7a84da857753c722b907bdacad610074e7ed125ac22",
   "translation_model_actual": "gpt-6-luna"

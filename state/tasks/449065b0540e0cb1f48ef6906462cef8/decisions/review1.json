@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "This would soon dissolve and impregnate the water.",
+      "suggested_fix": "הסבון היה נמס במהרה ומעשיר את המים בסבון.",
+      "translation_quote": "הסבון היה נמס במהרה ומחדיר את עצמו למים."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

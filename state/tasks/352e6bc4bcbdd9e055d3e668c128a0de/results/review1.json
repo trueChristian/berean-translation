@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a4440f4-3869-4cdf-aaac-866501b658bb",
+    "response_id": "chatcmpl-EtGYroizmae0YN31ZMJcXwy0rzr35",
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12093
+    }
+  },
+  "received_at": "2026-12-09T18:35:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Justin Martyr pull quote and paragraph following the quotation",
+        "severity": "minor",
+        "source_quote": "“These are some challenging views for our modern times.”",
+        "suggested_fix": "Use a more idiomatic Urdu expression, such as «یہ نظریات ہمارے زمانے کے لیے خاصے دشوار ہیں۔»",
+        "translation_quote": "«یہ ہمارے جدید زمانے کے لیے چند چیلنج کرنے والے نظریات ہیں۔»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a5ec11de-f0aa-46fc-b806-564c4ed7cf0d",
+    "response_id": "chatcmpl-EtGZA485ryFBXIKI91LpfWb5r8vql",
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8436,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7333,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9318
+    }
+  },
+  "received_at": "2026-12-09T18:35:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sotto «Disciplinate i vostri figli», citazione di Genesi 18:19",
+        "severity": "major",
+        "source_quote": "“For I know him, that he will command his children and his household after him”",
+        "suggested_fix": "«So che egli ordinerà ai suoi figli e alla sua casa dopo di lui»",
+        "translation_quote": "«Io l’ho scelto perché comandi ai suoi figli e alla sua casa dopo di lui»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

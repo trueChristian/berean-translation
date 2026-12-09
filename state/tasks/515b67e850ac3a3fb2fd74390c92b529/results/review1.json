@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6d4db882-d86b-94f3-a71c-c766ef40cd3a",
+    "response_id": "chatcmpl-EtGYgmCIWw2H317xPTXCMuA392z7S",
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5062,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3959,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5688
+    }
+  },
+  "received_at": "2026-12-09T18:35:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “The Hebrew there…”",
+        "severity": "major",
+        "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+        "suggested_fix": "“Ingawa walimjua Mungu, hawakutaka kuwa na Mungu katika mawazo yao.”",
+        "translation_quote": "“Ingawa walimjua Mungu, hawakumtukuza kama ndiye Mungu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "75fcec7e-6ff1-4172-8c76-d6659f799e08",
+    "response_id": "chatcmpl-EtGYOendcby8v4XPf0xRmURXUleVL",
+    "usage": {
+      "completion_tokens": 1214,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 971,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8480
+    }
+  },
+  "received_at": "2026-12-09T18:34:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "h2: SALA YA HARAKA",
+        "severity": "minor",
+        "source_quote": "URGENT PRAYER",
+        "suggested_fix": "SALA YA DHARURA",
+        "translation_quote": "SALA YA HARAKA"
+      },
+      {
+        "location": "Paragraph beginning “Tunapaswa kusali tukiamini kwamba sala ina matokeo,” sentence beginning “Mungu halijaacha...”",
+        "severity": "minor",
+        "source_quote": "God has not left the church to work on its own",
+        "suggested_fix": "Mungu hajaliacha Kanisa lifanye kazi lenyewe",
+        "translation_quote": "Mungu halijaacha Kanisa lifanye kazi lenyewe"
+      },
+      {
+        "location": "Paragraph beginning “Tunapaswa kusali kwa kudumu,” sentence about Singh",
+        "severity": "minor",
+        "source_quote": "declared many years ago to a sleepy church",
+        "suggested_fix": "aliwaambia, miaka mingi iliyopita, washiriki wa kanisa lililokuwa limelala",
+        "translation_quote": "aliwaambia kanisa lililokuwa limelala miaka mingi iliyopita"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

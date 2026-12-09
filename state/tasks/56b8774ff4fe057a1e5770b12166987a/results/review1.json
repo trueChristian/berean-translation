@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c82d3f8-f5d0-44f5-8974-140048d05758",
+    "response_id": "chatcmpl-EtGYkqby1sGYRJ8pIReHMHNxNHyKX",
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 527,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2313,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1210,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2984
+    }
+  },
+  "received_at": "2026-12-09T18:35:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, final paragraph",
+        "severity": "minor",
+        "source_quote": "It can be the privilege of every child of God to believe and then know that you have got it.",
+        "suggested_fix": "ঈশ্বরের প্রতিটি সন্তানের জন্য বিশ্বাস করা এবং তারপর জানা—যে সে তা পেয়েছে—এটি এক বিশেষ সৌভাগ্য হতে পারে।",
+        "translation_quote": "ঈশ্বরের প্রতিটি সন্তানেরই বিশ্বাস করার এবং তারপর জানার অধিকার আছে যে সে তা পেয়েছে।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

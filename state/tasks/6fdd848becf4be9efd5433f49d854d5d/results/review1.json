@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "78e7f77b-5aa3-43a4-8029-9ccdbbb44835",
+    "response_id": "chatcmpl-EtGYWEbyppCUvLSATSBBui4PSETch",
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2949,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1846,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3692
+    }
+  },
+  "received_at": "2026-12-09T18:35:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“a missionary to America who lived from 1903 to 1976”",
+        "suggested_fix": "«миссионера, служившего в Америке и жившего с 1903 по 1976 год»",
+        "translation_quote": "«миссионера, трудившегося в Америке с 1903 по 1976 год»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

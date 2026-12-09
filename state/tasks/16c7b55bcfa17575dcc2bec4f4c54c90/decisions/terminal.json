@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "PASTOR, IF YOU ARE SHARING you are not caring for your people.",
+      "suggested_fix": "PASTOR, SI COMPARTES, no estás cuidando de tu pueblo.",
+      "translation_quote": "PASTOR, SI SOLO COMPARTES, no estás cuidando de tu pueblo."
+    },
+    {
+      "location": "HTML, second paragraph, Robe quotation",
+      "severity": "minor",
+      "source_quote": "the greater part of every public audience is secure, unconcerned, and fearless",
+      "suggested_fix": "la mayor parte de quienes asisten a cualquier reunión pública se siente segura, despreocupada y sin temor",
+      "translation_quote": "la mayor parte de todo público reunido para un culto está segura de sí misma, despreocupada y sin temor"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

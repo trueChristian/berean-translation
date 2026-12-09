@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Un jour, en allant à l’église »",
+      "severity": "major",
+      "source_quote": "“I began to trust and rest and believe in miracles again. That was all!! But that was everything.”",
+      "suggested_fix": "Remplacer « J’ai recommencé à faire confiance, à me reposer et à croire aux miracles. C’était tout !! Mais c’était tout. » par « J’ai recommencé à faire confiance, à me reposer et à croire aux miracles. C’était tout !! Mais c’était tout ce qu’il fallait. »",
+      "translation_quote": "« J’ai recommencé à faire confiance, à me reposer et à croire aux miracles. C’était tout !! Mais c’était tout. »"
+    },
+    {
+      "location": "Poème, deuxième strophe",
+      "severity": "minor",
+      "source_quote": "“Sold Joseph captive to a foreign land;”",
+      "suggested_fix": "Corriger « Vendìrent Joseph » en « Vendirent Joseph ».",
+      "translation_quote": "« Vendìrent Joseph comme captif dans un pays étranger ; »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

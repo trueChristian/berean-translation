@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 1, fotografías de la vida de la iglesia",
+      "severity": "minor",
+      "source_quote": "pictures of real church life",
+      "suggested_fix": "Serían especialmente útiles las fotografías de la vida cotidiana de la iglesia, es decir, hermanos predicando, bautismos, momentos de convivencia, jornadas de trabajo en la iglesia, etc.",
+      "translation_quote": "fotografías de la vida real de la iglesia"
+    },
+    {
+      "location": "Párrafo 1, ejemplos de vida comunitaria",
+      "severity": "minor",
+      "source_quote": "fellowship times",
+      "suggested_fix": "momentos de convivencia",
+      "translation_quote": "momentos de comunión"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

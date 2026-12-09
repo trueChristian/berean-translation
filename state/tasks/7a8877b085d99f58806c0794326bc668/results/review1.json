@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd93e46b-c336-4d41-9bf8-32eb56971266",
+    "response_id": "chatcmpl-EtGYaw2uCKRzkZV9jOZTpzblb9Tsc",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7516,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6413,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8250
+    }
+  },
+  "received_at": "2026-12-09T18:35:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Μια μέρα, καθώς πήγαινα στην εκκλησία…»",
+        "severity": "minor",
+        "source_quote": "“There is no room for bitterness, despair, unforgiveness or hurt feelings.”",
+        "suggested_fix": "«Δεν υπάρχει χώρος για πικρία, απόγνωση, έλλειψη συγχώρησης ή πληγωμένα αισθήματα.»",
+        "translation_quote": "«Δεν υπάρχει χώρος για πικρία, απόγνωση, ασυγχώρητο ή πληγωμένα αισθήματα.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

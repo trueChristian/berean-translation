@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0beb5bc0-40f1-4d78-8316-5c4b2e95e68a",
+    "response_id": "chatcmpl-EtGYtWu1JNGJ7BP0EAO7nDqAZq9S1",
+    "usage": {
+      "completion_tokens": 924,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 761,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13723,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12620,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14647
+    }
+  },
+  "received_at": "2026-12-09T18:35:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Alitazama upande mwingine...”",
+        "severity": "minor",
+        "source_quote": "“She has them all sitting quietly.”",
+        "suggested_fix": "“Amewafanya wote wakae kimya.”",
+        "translation_quote": "“Amewakalia wote kimya.”"
+      },
+      {
+        "location": "Paragraph beginning “Anza na watoto wako wadogo kabisa.”",
+        "severity": "minor",
+        "source_quote": "“Then expect your little one to obey you.”",
+        "suggested_fix": "“Kisha tarajia mtoto wako mdogo akutii.”",
+        "translation_quote": "“Kisha tarajia mtoto wako mdogo ak kutii.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

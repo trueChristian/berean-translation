@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Het boek Jakobus stelt de vraag”",
+      "severity": "major",
+      "source_quote": "“Ye lust, and have not: ye kill, and desire to have, and cannot obtain”",
+      "suggested_fix": "Vervang “u doodt en bent jaloers” door “u doodt en begeert te hebben” om de bronbetekenis van “desire to have” weer te geven.",
+      "translation_quote": "“U verlangt, maar u hebt niet; u doodt en bent jaloers, maar u kunt niets verkrijgen”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Toen ik tot bekering kwam”",
+      "severity": "minor",
+      "source_quote": "“we decided to seek legal release from the Army”",
+      "suggested_fix": "Wijzig “onze wettelijke ontslag” in “ons wettelijk ontslag”.",
+      "translation_quote": "“besloten we als gewetensbezwaarden om onze wettelijke ontslag uit het leger aan te vragen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph quoting Hosea 4:1 and the following paragraph",
+      "severity": "major",
+      "source_quote": "“because there is no truth, nor mercy, nor knowledge of God in the land” / “There is no truth, and there is no mercy in the land.”",
+      "suggested_fix": "Translate “truth” as “waarheid” and “mercy” as “barmhartigheid” in both places; for example: “omdat er geen waarheid, geen barmhartigheid en geen kennis van God in het land is” and “Er is geen waarheid en er is geen barmhartigheid in het land.”",
+      "translation_quote": "“omdat er geen trouw, geen liefde en geen kennis van God in het land is” / “Er is geen trouw en er is geen liefde in het land.”"
+    },
+    {
+      "location": "Paragraph quoting 2 Peter 3:18",
+      "severity": "major",
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ”",
+      "suggested_fix": "Change “onze Heer en Redder Jezus Christus” to “onze Heer Jezus Christus.”",
+      "translation_quote": "“te groeien in de genade en kennis van onze Heer en Redder Jezus Christus”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

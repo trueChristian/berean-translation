@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第2段",
+      "severity": "minor",
+      "source_quote": "it could get up but little steam",
+      "suggested_fix": "将“蒸汽几乎烧不起来”改为“几乎产生不了多少蒸汽”。",
+      "translation_quote": "蒸汽几乎烧不起来"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "and been baptized upon his faith",
+      "suggested_fix": "وقد اعتمد بناءً على إيمانه",
+      "translation_quote": "واعتمد على إيمانه"
+    },
+    {
+      "location": "الفقرة الأخيرة",
+      "severity": "minor",
+      "source_quote": "May the Lord enlighten those who are in such blindness!",
+      "suggested_fix": "لينر الرب عيون الذين يعيشون في مثل هذا العمى!",
+      "translation_quote": "لعل الرب ينير عيون الذين يعيشون في مثل هذا العمى!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

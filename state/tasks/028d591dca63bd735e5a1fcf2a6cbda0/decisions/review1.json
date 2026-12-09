@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "minor",
+      "source_quote": "“the testimony ... one that we would all like to have”",
+      "suggested_fix": "“क्या ... उनके उत्पीड़कों की गवाही ऐसी नहीं थी, जिसे हम सभी अपने बारे में सुनना चाहेंगे?”",
+      "translation_quote": "“उत्पीड़कों की गवाही ऐसी नहीं थी, जिसे हम सभी देना चाहेंगे?”"
+    },
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "“if you were the one facing the stake or river or gun”",
+      "suggested_fix": "“यदि आपको ही जलाए जाने के खूँटे, नदी में डुबोए जाने या गोली का सामना करना पड़े”",
+      "translation_quote": "“यदि आपको ही सूली पर चढ़ाए जाने, नदी में डुबोए जाने या गोली मारे जाने का सामना करना पड़े”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

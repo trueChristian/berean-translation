@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 1, fotografías de la vida de la iglesia\",\"severity\":\"minor\",\"source_quote\":\"pictures of real church life\",\"suggested_fix\":\"Serían especialmente útiles las fotografías de la vida cotidiana de la iglesia, es decir, hermanos predicando, bautismos, momentos de convivencia, jornadas de trabajo en la iglesia, etc.\",\"translation_quote\":\"fotografías de la vida real de la iglesia\"},{\"location\":\"Párrafo 1, ejemplos de vida comunitaria\",\"severity\":\"minor\",\"source_quote\":\"fellowship times\",\"suggested_fix\":\"momentos de convivencia\",\"translation_quote\":\"momentos de comunión\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 662,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0d0313189d789b9848726d069e0a964ff3d92b63c8020107730191eca2bb57c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4099
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

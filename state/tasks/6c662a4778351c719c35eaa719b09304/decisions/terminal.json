@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "दूसरा अनुच्छेद, उद्धरण",
+      "severity": "minor",
+      "source_quote": "“they know love languages; they know pop-psychology”",
+      "suggested_fix": "बहुवचन कर्ता के साथ क्रिया का रूप एकसमान करें: “वे प्रेम की भाषाएँ जानती हैं; वे लोकप्रिय मनोविज्ञान जानती हैं” (और उद्धरण में इसी तरह के अन्य “जानती है” रूपों को “जानती हैं” करें)।",
+      "translation_quote": "“वे प्रेम की भाषाएँ जानती है; वे लोकप्रिय मनोविज्ञान जानती है”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

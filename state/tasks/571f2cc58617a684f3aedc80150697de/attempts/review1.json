@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الاقتباس الكتابي الأخير، العبرانيين 12:28\",\"severity\":\"minor\",\"source_quote\":\"“let us have grace, whereby we may serve God acceptably”\",\"suggested_fix\":\"استبدل «فلنتمسك بالنعمة التي بها نخدم الله خدمة مرضية» بـ«فلنحظَ بالنعمة التي بها نخدم الله خدمة مرضية» لتوضيح معنى نيل النعمة وتمكينها لنا من الخدمة.\",\"translation_quote\":\"«فلنتمسك بالنعمة التي بها نخدم الله خدمة مرضية»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 654,
+    "content_evidence_truncated": false,
+    "content_sha256": "a809bfac92864e8d19a56cba4036dd14d6bf0348a53c8074ca99c2c57a5daeb6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4345,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3242,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5150
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

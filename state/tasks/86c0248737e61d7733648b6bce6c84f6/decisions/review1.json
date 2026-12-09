@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Eerste citaat over het aanstellen van oudsten",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+      "suggested_fix": "Vervang de verwijzing door (Hand 14:23); de geciteerde passage gaat over het aanstellen van oudsten en staat in Handelingen 14:23, niet in Romeinen.",
+      "translation_quote": "“En nadat zij in elke gemeente oudsten hadden aangesteld...” (Ro 13:23)"
+    },
+    {
+      "location": "Citaat over Mozes, Num 12:1–10",
+      "severity": "major",
+      "source_quote": "“My servant Moses is not so”",
+      "suggested_fix": "Wijzig dit in: “Maar met Mijn dienaar Mozes is dat anders; hij is trouw in heel Mijn huis.”",
+      "translation_quote": "“Maar zo benadert Mijn dienaar Mozes zich niet; hij is trouw in heel Mijn huis.”"
+    },
+    {
+      "location": "Citaat bij ‘3. Steun’",
+      "severity": "minor",
+      "source_quote": "“that the word of the Lord may have free course”",
+      "suggested_fix": "Overweeg “opdat het Woord van de Heere ongehinderd voortgang vindt” om de nadruk op vrije, ongehinderde verspreiding weer te geven.",
+      "translation_quote": "“opdat het Woord van de Heere zich snel verspreidt”"
+    },
+    {
+      "location": "Alinea na ‘Vergelijk uw leven met de Schrift’",
+      "severity": "minor",
+      "source_quote": "“Be willing to try to understand his point of view.”",
+      "suggested_fix": "Maak dit idiomatischer als: “Probeer zijn standpunt te begrijpen.”",
+      "translation_quote": "“Wees bereid zijn standpunt te proberen begrijpen.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

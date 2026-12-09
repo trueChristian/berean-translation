@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0737411-c54a-419d-b915-cb341cba8e31",
+    "response_id": "chatcmpl-EtGYvThfEVnyFscKSnHXA388cUYuT",
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3435,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2332,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3998
+    }
+  },
+  "received_at": "2026-12-09T18:36:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first list item under “Fariseërs”",
+        "severity": "minor",
+        "source_quote": "“Promised blessedness or the forgiveness of sins”",
+        "suggested_fix": "Replace “Geluk” with “seën” or “saligheid” to convey “blessedness” more precisely.",
+        "translation_quote": "“Geluk of die vergifnis van sondes beloof”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

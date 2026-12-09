@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e3e4122-6abe-426a-b1f6-41d5e846b1de",
+    "response_id": "chatcmpl-EtGYhtkiOC0EKpi86EadzlaOplhyL",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2222,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1119,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2843
+    }
+  },
+  "received_at": "2026-12-09T18:35:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“Power belongeth unto God”, and He manifests it according to His sovereign will.",
+        "suggested_fix": "“O poder pertence a Deus”, e Ele o manifesta segundo Sua vontade soberana.",
+        "translation_quote": "“O poder pertence a Deus”, e Ele o manifesta segundo Sua vontade soberana."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

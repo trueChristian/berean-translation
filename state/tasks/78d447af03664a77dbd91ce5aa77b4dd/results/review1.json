@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cbb02e9f-6d7e-4168-93d2-2d2a573b739b",
+    "response_id": "chatcmpl-EtGYz0rIQuYrj7r07fwdJ4We3fnwy",
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8666
+    }
+  },
+  "received_at": "2026-12-09T18:35:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Não pense em dizer que foi batizado”",
+        "severity": "minor",
+        "source_quote": "“the root of the matter in you”",
+        "suggested_fix": "Replace “a raiz do assunto” with “a raiz da questão” for a more natural idiomatic rendering.",
+        "translation_quote": "“a raiz do assunto”"
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“Arise, O sleeper and call upon God.”",
+        "suggested_fix": "Replace “Levanta-te, ó que dormes” with “Levanta-te, ó tu que dormes” to make the address more natural and clear.",
+        "translation_quote": "“Levanta-te, ó que dormes, e clama a Deus.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

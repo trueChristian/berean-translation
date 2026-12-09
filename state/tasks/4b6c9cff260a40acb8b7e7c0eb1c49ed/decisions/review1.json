@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1 and paragraph 5",
+      "severity": "major",
+      "source_quote": "“furnish the peat and wood” / “Peat and wood, peat and wood!”",
+      "suggested_fix": "Replace “mboji” in both places with “peat” or an established Kiswahili equivalent for peat fuel; “mboji” means compost and changes the material being offered and cried out.",
+      "translation_quote": "“kutoa pesa zake mwenyewe za kununua mboji na kuni” / “Mboji na kuni, mboji na kuni!”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“As soon as the execution was over”",
+      "suggested_fix": "Change “baada ya kunyongwa” to “baada ya kuuawa” or “baada ya kumalizika kwa hukumu ya kifo”; the source says the execution was over but does not say he was hanged.",
+      "translation_quote": "“Mara tu baada ya kunyongwa”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

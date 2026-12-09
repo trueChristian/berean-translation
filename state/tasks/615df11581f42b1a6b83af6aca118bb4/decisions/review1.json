@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "“Another World,” paragraph quoting Matthew 24:38",
+      "severity": "major",
+      "source_quote": "“For as in the days that were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noah entered into the ark”",
+      "suggested_fix": "Ta bort den tillagda meningen om Människosonens ankomst så att citatet endast återger innehållet i källans vers: ”De åt och drack, gifte sig och blev bortgifta, ända till den dag då Noa gick in i arken.”",
+      "translation_quote": "”Ty liksom det var i Noas dagar, så ska det vara vid Människosonens ankomst. De åt och drack, gifte sig och blev bortgifta, ända till den dag då Noa gick in i arken”"
+    },
+    {
+      "location": "“What God Has Put Together,” det citerade stycket från Malaki 2:14–16",
+      "severity": "major",
+      "source_quote": "“And did not he make one? Yet had he the residue of the spirit. And wherefore one? That he might seek a godly seed.”",
+      "suggested_fix": "Översätt även dessa led troget, utan att lägga till ”med kött och ande”; exempelvis: ”Gjorde han dem inte till ett? Han hade ju kvar Anden. Och varför ett? För att söka en gudfruktig avkomma.”",
+      "translation_quote": "”Gjorde inte han dem till ett, med kött och ande? Och vad söker den ende? En avkomma från Gud.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

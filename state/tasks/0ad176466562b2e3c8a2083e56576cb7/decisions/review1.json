@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "찬송가 가사, 9절",
+      "severity": "minor",
+      "source_quote": "Nor is the last a cheerful heart / That tastes those gifts with joy.",
+      "suggested_fix": "그 선물들을 기쁘게 누리는 즐거운 마음도 결코 작은 선물이 아니나이다.",
+      "translation_quote": "그 선물을 기쁘게 누리는 / 즐거운 마음 또한 마지막 선물이 아니나이다."
+    },
+    {
+      "location": "1717~1718년 건강 악화에 관한 인용문",
+      "severity": "minor",
+      "source_quote": "His deathbed was placid and resigned",
+      "suggested_fix": "임종 때 그는 평온한 모습으로 자신의 처지를 담담히 받아들였으며",
+      "translation_quote": "임종 때 그는 평온하고 순종적인 모습을 보였으며"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e090359-baa4-42fa-ac8f-100d845bfc59",
+    "response_id": "chatcmpl-EtGYld0xcN4oUq7sXPFQLczIoK0Uv",
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 753,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3544,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2441,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4481
+    }
+  },
+  "received_at": "2026-12-09T18:35:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“which is given to one from the resurrection of the dead”",
+        "suggested_fix": "“जो मृतकों में से पुनरुत्थान से किसी को दिया जाता है”",
+        "translation_quote": "“जो मृतकों में से पुनरुत्थान के द्वारा किसी को दिया जाता है”"
+      },
+      {
+        "location": "शास्त्रियों वाला पहला सूची-बिंदु",
+        "severity": "minor",
+        "source_quote": "“Who speaks without complaint or self defense”",
+        "suggested_fix": "“जो बिना शिकायत या आत्म-पक्षसमर्थन के बोलता है”",
+        "translation_quote": "“बिना शिकायत या आत्म-पक्षसमर्थन के बात की”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

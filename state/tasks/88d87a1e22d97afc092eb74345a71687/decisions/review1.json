@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম উদ্ধৃতির পরের দ্বিতীয় শাস্ত্র-উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church... (Ro 13:23)”",
+      "suggested_fix": "উদ্ধৃতির শেষে “(প্রেরিত 14:23)” লিখুন। উদ্ধৃতিটি প্রেরিত 14:23-এর; রোমীয় 13:23 নয়।",
+      "translation_quote": "“আর প্রত্যেক মণ্ডলীতে তাঁদের প্রাচীন নিযুক্ত করে... (রো 13:23)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

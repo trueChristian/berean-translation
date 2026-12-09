@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Non pensate di poter dire che siete stati battezzati»\",\"severity\":\"minor\",\"source_quote\":\"“the root of the matter in you”\",\"suggested_fix\":\"«che la fede autentica sia radicata in voi»\",\"translation_quote\":\"«la radice della questione sia in voi»\"},{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Forsake not thy mercies.”\",\"suggested_fix\":\"«Non abbandonare le misericordie che ti sono state concesse.»\",\"translation_quote\":\"«Non rinunciare alla tua misericordia.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 611,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b245233ca95d33a7c088d1b51255c1e2410e98287e8604c889d60b200e58435",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 959,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 788,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8438,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7335,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9397
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

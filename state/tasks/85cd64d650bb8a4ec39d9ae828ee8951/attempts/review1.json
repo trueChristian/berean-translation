@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The Book, paragraph beginning “In the second part of the book”\",\"severity\":\"major\",\"source_quote\":\"“Your bread is not more important than their eternal salvation, is it?”\",\"suggested_fix\":\"“Jou brood is tog nie belangriker as hulle ewige redding nie, of hoe?”\",\"translation_quote\":\"“Is jou brood belangriker as hulle ewige redding?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 429,
+    "content_evidence_truncated": false,
+    "content_sha256": "e178a7639d69d08a421c20c49adecf4dfe3d04b8c7b8ec839ffec123e3006545",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7008,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5905,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7709
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

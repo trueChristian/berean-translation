@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "538bfd93-d327-4859-8eec-a390882c2b1e",
+    "response_id": "chatcmpl-EtGYqaZ1avob00izOggZJIFru2J7Z",
+    "usage": {
+      "completion_tokens": 773,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4625,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6501
+    }
+  },
+  "received_at": "2026-12-09T18:36:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «Recuerdo un caso en un país extranjero»",
+        "severity": "minor",
+        "source_quote": "“about two ridges over from the home base”",
+        "suggested_fix": "«a unas dos lomas de la base»",
+        "translation_quote": "«a unas dos crestas de distancia de la base»"
+      },
+      {
+        "location": "Párrafo que comienza «El celo no es caridad»",
+        "severity": "minor",
+        "source_quote": "“the fuel that thrusts us into foreign mission fields”",
+        "suggested_fix": "«el combustible que nos impulse a los campos misioneros en el extranjero»",
+        "translation_quote": "«el combustible que nos impulse a los campos misioneros extranjeros»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

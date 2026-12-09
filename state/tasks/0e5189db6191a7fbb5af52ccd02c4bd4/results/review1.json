@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d0bc2575-89fe-47eb-8a42-f1cf4986748c",
+    "response_id": "chatcmpl-EtGYV5RT2TZrvTj8zCXFxFTFsPGb9",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7132
+    }
+  },
+  "received_at": "2026-12-09T18:34:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikel, punkt 1, tredje stycket",
+        "severity": "major",
+        "source_quote": "These are God’s inimitable and incommunicable attributes",
+        "suggested_fix": "Dessa är Guds ojämförliga och icke överförbara egenskaper",
+        "translation_quote": "Dessa är Guds ojämförliga och överförbara egenskaper"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

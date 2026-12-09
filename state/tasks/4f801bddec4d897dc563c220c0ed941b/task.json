@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 6742
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 246,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7096,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5993,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7342
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "使徒式祷告，第二段",
+      "severity": "major",
+      "source_quote": "There was prayer with unity: “these all continued with one accord.”",
+      "suggested_fix": "在“他们同心祷告”前补上原文“有合一的祷告”这一层意思，例如：“他们以合一的心祷告：‘众人都同心合意地恒切祷告。’”",
+      "translation_quote": "他们同心祷告：“众人都同心合意地恒切祷告。”"
+    },
+    {
+      "location": "有功效的祷告，第二段",
+      "severity": "major",
+      "source_quote": "not the prayers of the backslidden Christian or the unbeliever.",
+      "suggested_fix": "将“退后不前的基督徒”改为“背道的基督徒”，例如：“不是背道的基督徒或不信者的祷告。”",
+      "translation_quote": "不是退后不前的基督徒或不信者的祷告。"
+    }
+  ],
   "id": "4f801bddec4d897dc563c220c0ed941b",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "cmn",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/87ae4df4fbf2ff7ee4529416d7ed7ddfc11edcbe56d028bd5f03be2a644ca606.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089164,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
   "translation_model_actual": "gpt-6-luna"

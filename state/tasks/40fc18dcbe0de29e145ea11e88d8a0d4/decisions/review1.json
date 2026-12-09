@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First numbered section, paragraph quoting James 1:26–27",
+      "severity": "major",
+      "source_quote": "Jas. 1: 2627",
+      "suggested_fix": "Tg. 1:26–27",
+      "translation_quote": "Tg. 1: 2627"
+    },
+    {
+      "location": "Second numbered section, paragraph quoting Matthew 11:29",
+      "severity": "major",
+      "source_quote": "Matt. 111 :29",
+      "suggested_fix": "Mt. 11:29",
+      "translation_quote": "Mt. 111 :29"
+    },
+    {
+      "location": "Third numbered section, paragraph quoting 2 Corinthians 3:3",
+      "severity": "major",
+      "source_quote": "11 Cor. 3:3",
+      "suggested_fix": "2 Co. 3:3",
+      "translation_quote": "11 Co. 3:3"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

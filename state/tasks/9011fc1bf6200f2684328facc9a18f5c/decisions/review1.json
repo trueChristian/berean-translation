@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “একটি বিষয় নিশ্চিত” (quotation from 2 Corinthians 7:1)",
+      "severity": "minor",
+      "source_quote": "“Wherefore brethren, having these promises, let us cleanse ourselves from all filthiness of the flesh.”",
+      "suggested_fix": "“অতএব, ভাইয়েরা, এই প্রতিজ্ঞাগুলো আমাদের আছে বলে, এসো আমরা দেহের সমস্ত অশুচিতা থেকে নিজেদের শুচি করি।”",
+      "translation_quote": "“অতএব, ভাইয়েরা, এই প্রতিজ্ঞাগুলো পেয়ে এসো, আমরা দেহের সমস্ত অশুচিতা থেকে নিজেদের শুচি করি।”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

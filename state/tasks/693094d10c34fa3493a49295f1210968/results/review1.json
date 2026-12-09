@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ac8c0d9b-4734-499c-be02-dd2b2ef777a0",
+    "response_id": "chatcmpl-EtGYTlieqDIlpyuWV1bU8n6ZaVc9I",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10291,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9188,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11001
+    }
+  },
+  "received_at": "2026-12-09T18:35:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ek was bevoorreg…”",
+        "severity": "minor",
+        "source_quote": "I discovered that not nearly every family was a singing family.",
+        "suggested_fix": "Ek het ontdek dat lank nie elke gesin ’n sanggesin was nie.",
+        "translation_quote": "het ek ontdek dat lang nie elke gesin ’n sanggesin was nie."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

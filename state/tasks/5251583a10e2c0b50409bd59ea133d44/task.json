@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 2961
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 728,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 494,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3159,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2056,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3887
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "第三节诗句；translation.html 第3个 poem 段落",
+      "severity": "major",
+      "source_quote": "Hast all security been uprooted, / From thy life, thy home, thy heart?",
+      "suggested_fix": "你所有的安全感是否都已被连根拔起，<br>从你的生活、家园和心中？",
+      "translation_quote": "你所有的安全感是否都已被 uproot，<br>从你的生活、家园和心中？"
+    },
+    {
+      "location": "第七节诗句；translation.html 第7个 poem 段落",
+      "severity": "minor",
+      "source_quote": "Disappointed by life’s trials?",
+      "suggested_fix": "因生活的试炼而失望？",
+      "translation_quote": "被生活的试炼所失望？"
+    },
+    {
+      "location": "标题",
+      "severity": "minor",
+      "source_quote": "Thine All in All",
+      "suggested_fix": "我就是你的一切",
+      "translation_quote": "你的一切"
+    }
+  ],
   "id": "5251583a10e2c0b50409bd59ea133d44",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "cmn",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/27e4ada9ed37aaf5c98ea6023dd252a432cf5743cc9e06cf172ca8ad3f714939.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.086588,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b14d825f1e0f8f55867ba75eebff747eedf2de151b23c913e112e811715db61d",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Die tydskrif bevat artikels…”\",\"severity\":\"minor\",\"source_quote\":\"“articles from revival preachers and histories”\",\"suggested_fix\":\"Replace “geskiedskrywers” with “geskiedeniswerke” or another phrase meaning historical works/accounts.\",\"translation_quote\":\"“artikels deur herlewingspredikers en geskiedskrywers”\"},{\"location\":\"Alt text for the second image\",\"severity\":\"minor\",\"source_quote\":\"“Fellowship building with people and bicycles”\",\"suggested_fix\":\"Consider “Gemeenskapsgebou vir samekomste met mense en fietse” to retain the sense of a fellowship building.\",\"translation_quote\":\"“Gemeenskapsgebou met mense en fietse”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 770,
+    "content_evidence_truncated": false,
+    "content_sha256": "513a1daf79f313b381de342a619e18dd05e356f2b87059242ef828b90dadf3cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4215
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

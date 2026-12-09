@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "source.html opening paragraph; corresponding translation paragraph",
+      "severity": "minor",
+      "source_quote": "He needs power to get him going, and that right fast.",
+      "suggested_fix": "그에게는 출발할 힘이 필요했을 것이고, 그것도 아주 빨리 움직일 힘이 필요했을 것입니다.",
+      "translation_quote": "그는 출발하는 데 힘이 필요했고, 그것도 아주 빨리 움직일 힘이 필요했습니다."
+    },
+    {
+      "location": "section metadata",
+      "severity": "minor",
+      "source_quote": "COME SEE",
+      "suggested_fix": "와서 보라",
+      "translation_quote": "COME SEE"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

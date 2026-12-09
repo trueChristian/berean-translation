@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "425c5fd3-e735-90e8-88e1-c1304b795c50",
+    "response_id": "chatcmpl-EtGYj6WnemjLtVrlCaassiQ8y9QAK",
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4056,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2953,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4690
+    }
+  },
+  "received_at": "2026-12-09T18:36:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph",
+        "severity": "major",
+        "source_quote": "“a church that has no seminary-trained ministers”",
+        "suggested_fix": "Replace “keine ausgebildeten Seminaristen als Prediger” with “keine Prediger, die an einem theologischen Seminar ausgebildet wurden” to convey that the church has no ministers trained at seminary, not no seminary students serving as preachers.",
+        "translation_quote": "“eine Gemeinde, in der es keine ausgebildeten Seminaristen als Prediger gibt”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4f9daee5-3f02-4d69-990b-804173d58c24",
+    "response_id": "chatcmpl-EtGYlW1DavtVcuscBXPwTlcaaVhdr",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6437,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5334,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7237
+    }
+  },
+  "received_at": "2026-12-09T18:35:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening body paragraph",
+        "severity": "minor",
+        "source_quote": "“yea, devils incarnate, as Judas was”",
+        "suggested_fix": "«ja, inkarnere djevler, slik Judas var»",
+        "translation_quote": "«ja, djevelske mennesker, slik Judas var»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

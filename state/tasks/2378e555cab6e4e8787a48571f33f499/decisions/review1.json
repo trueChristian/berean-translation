@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, allergy symptoms",
+      "severity": "minor",
+      "source_quote": "“break out in hives”",
+      "suggested_fix": "Vervang “uitslag” door “netelroos” om de genoemde huidreactie specifieker weer te geven.",
+      "translation_quote": "“krijg ik zelfs op verschillende plekken uitslag”"
+    },
+    {
+      "location": "Opening paragraph, closing sentence",
+      "severity": "minor",
+      "source_quote": "“a surgical mask and gown”",
+      "suggested_fix": "Vervang “schort” door “jas” of “beschermende jas” om gown weer te geven.",
+      "translation_quote": "“een chirurgisch masker en schort”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "93ee1ac5-877d-43d9-951e-60d0ae9a9eb7",
+    "response_id": "chatcmpl-EtGYvi2gKcx8pE0tJJAenLBnNlgQp",
+    "usage": {
+      "completion_tokens": 585,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 457,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4653,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3550,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5238
+    }
+  },
+  "received_at": "2026-12-09T18:35:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری بڑے پیراگراف",
+        "severity": "major",
+        "source_quote": "“Let the sodomites have Sodom to themselves”",
+        "suggested_fix": "اس فقرے میں ’’سدوم کے لوگ‘‘ کے بجائے ’’ہم جنس پرستوں‘‘ لکھیں، مثلاً: ’’سدوم ہم جنس پرستوں ہی کے پاس رہنے دیں‘‘۔",
+        "translation_quote": "’’سدوم کے لوگ سدوم اپنے پاس رکھیں‘‘"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

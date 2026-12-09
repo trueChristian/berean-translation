@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "669798d9bf4fc2b185e0e4443fd26f996fad63a2fd52fef7c10637b1c8d4cbfb",
   "base_metadata_sha256": "2c0e668a004bfe59c0ffdc91fc5cc3913cb024616c85fd10c7810daec1e3caf0",
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 10482
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 627,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10804,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9701,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11431
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "향후 치료법, 첫 문단",
+      "severity": "minor",
+      "source_quote": "There will probably be more treatments in the future, targeting specific types of cancers.",
+      "suggested_fix": "앞으로 특정 암 종류를 겨냥하는 치료법이 더 많이 나올 가능성이 큽니다.",
+      "translation_quote": "앞으로 특정 암 종류를 겨냥하는 치료법이 더 많이 나올 것입니다."
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:34+00:00",
   "id": "57eefc35af85351c6638256abd1bb027",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "kor",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/99945c50594a39f7ca6f42aac7364e430a1e85f9be234f8b1f1c29570535043c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.091365,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1cb3112fc6d1b492550fdf4a40c76572ed826e73d75209f1eacd0cc15b1cbc0b",
   "translation_model_actual": "gpt-6-luna"

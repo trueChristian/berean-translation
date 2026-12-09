@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Premier paragraphe\",\"severity\":\"minor\",\"source_quote\":\"the Lord placed this book upon my heart\",\"suggested_fix\":\"le Seigneur m’a mis ce livre à cœur\",\"translation_quote\":\"le Seigneur a mis ce livre à cœur\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 290,
+    "content_evidence_truncated": false,
+    "content_sha256": "1dfd79a17284498dc7f97e4f770edbbb7eb2a1bb9e1b047537828e7cb44169e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7486
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Quote citing Genesis 6:5-6",
+      "severity": "major",
+      "source_quote": "“and it grieved him at his heart.”",
+      "suggested_fix": "Remove the added sentence “Und es reute den HERRN, dass er den Menschen auf Erden gemacht hatte,” so the quotation conveys only the prose printed in the source.",
+      "translation_quote": "„… Und es reute den HERRN, dass er den Menschen auf Erden gemacht hatte, und es bekümmerte ihn in seinem Herzen.“"
+    },
+    {
+      "location": "Quote citing Romans 33:10",
+      "severity": "major",
+      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+      "suggested_fix": "Keep the printed reference number as „Römer 33,10“; do not change it to Römer 3,10.",
+      "translation_quote": "„Da ist keiner gerecht, auch nicht einer!“ (Römer 3,10)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

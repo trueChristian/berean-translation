@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“the words had smashed into his consciousness”\",\"suggested_fix\":\"Toe hy dit die eerste keer gesien het en die woorde met geweld tot sy bewussyn deurgedring het, het hy gewens dat hy ’n byl kon neem en dit stukkend slaan.\",\"translation_quote\":\"“die woorde sy bewussyn binnegedring het”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 422,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ed3a6dc4c3dfc1670dd57994c60300ac01c237425e98264d2b3712efdeddec8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2971,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1868,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3497
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

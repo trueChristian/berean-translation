@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, refrain in all four stanzas",
+      "severity": "major",
+      "source_quote": "“Have Thine own way, Lord! Have Thine own way!”",
+      "suggested_fix": "Replace each refrain with “La din vilje skje, Herre! La din vilje skje!”",
+      "translation_quote": "“Skje ikke min vilje, Herre! Skje ikke min vilje!”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Justin Martyr section: pull quote, quoted passage, and following commentary\",\"severity\":\"major\",\"source_quote\":\"“twice married” ... literally translate “double marriage,” or rather—bigamy.\",\"suggested_fix\":\"Translate “twice married” consistently as “gift två gånger” in the pull quote, quoted passage, and commentary, so the wording preserves the source’s explicit emphasis and supports the explanation of “double marriage” and bigamy.\",\"translation_quote\":\"“omgifta” ... betyder ordagrant ”dubbeläktenskap”, eller snarare bigami.\"},{\"location\":\"Summary of Early Church Doctrine, final quotation\",\"severity\":\"major\",\"source_quote\":\"“to worship and adopt the adulterous superstitions of a different God than the one to which we have to do”\",\"suggested_fix\":\"Ändra till exempel till: ”Att säga och göra något annat är att tillbe och anamma en annan Guds äktenskapsbrytande vidskepelser i stället för den Guds som vi har att göra med.”\",\"translation_quote\":\"”Att säga eller göra något annat är att tillbe och anta en annan Guds äktenskapsbrytande vidskepelser än den Gud vi har att göra med”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1232,
+    "content_evidence_truncated": false,
+    "content_sha256": "016a22c90323c38b604e29db0c404c8dc99ee249a62e6f3a8ab28c8b3a3c79c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11707
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

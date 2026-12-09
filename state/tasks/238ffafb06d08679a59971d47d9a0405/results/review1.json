@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5e92d75-f843-45c1-92bb-1d14e0a8677b",
+    "response_id": "chatcmpl-EtGYbE82yr4CRYgYqTJdntGtOE6xg",
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8449,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7346,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9087
+    }
+  },
+  "received_at": "2026-12-09T18:35:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “God wants us to be a pure and holy people”",
+        "severity": "major",
+        "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+        "suggested_fix": "Preserve the printed reference number: “Não há justo, nem sequer um!” (Romanos 33:10).",
+        "translation_quote": "“Não há justo, nem sequer um!” (Romanos 3:10)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

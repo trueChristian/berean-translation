@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "359703ea-4c00-4a58-afdf-2170e10adc98",
+    "response_id": "chatcmpl-EtGYGu45C8fUWZ5sINt2uZk409AXY",
+    "usage": {
+      "completion_tokens": 1109,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 905,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16742
+    }
+  },
+  "received_at": "2026-12-09T18:35:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, «Παραδώστε τη ζωή σας στην υπηρεσία του Θεού», quotation from 1 Corinthians 7",
+        "severity": "major",
+        "source_quote": "“Nevertheless such shall have trouble in the flesh: but I spare you.”",
+        "suggested_fix": "Replace «Ωστόσο, τέτοιοι άνθρωποι θα έχουν θλίψεις στη σάρκα· εγώ όμως σας λυπάμαι» with «Ωστόσο, τέτοιοι άνθρωποι θα έχουν θλίψεις στη σάρκα· εγώ όμως σας απαλλάσσω από αυτό» to convey that Paul is sparing them, not expressing pity.",
+        "translation_quote": "«Ωστόσο, τέτοιοι άνθρωποι θα έχουν θλίψεις στη σάρκα· εγώ όμως σας λυπάμαι.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

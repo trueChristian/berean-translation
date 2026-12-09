@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "afc09b84-18fe-4211-a15d-c4338ec56f29",
+    "response_id": "chatcmpl-EtGYVZZfD3VW5HDjfXYMJSt2dZSw9",
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5487
+    }
+  },
+  "received_at": "2026-12-09T18:35:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first numbered list, item 4",
+        "severity": "minor",
+        "source_quote": "“Wrath and bitterness will not allow you so much exercise of love and holy composedness of mind”",
+        "suggested_fix": "“Hasira na uchungu havitawaacha mweze kudhihirisha upendo na utulivu mtakatifu wa moyo...”",
+        "translation_quote": "“Hasira na uchungu havitawaacha na upendo na utulivu wa moyo...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

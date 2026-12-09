@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 3문단",
+      "severity": "minor",
+      "source_quote": "Similarly, they take for granted that their food will nourish them, because it has always nourished them heretofore.",
+      "suggested_fix": "“마찬가지로, 지금까지 늘 음식이 자신에게 영양을 공급해 왔으므로 앞으로도 그러리라고 당연하게 여깁니다.”",
+      "translation_quote": "“지금까지 늘 음식이 자신을 살찌우고 기운 나게 해 주었으므로 앞으로도 음식이 자신에게 영양을 줄 것이라고 당연하게 여깁니다.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

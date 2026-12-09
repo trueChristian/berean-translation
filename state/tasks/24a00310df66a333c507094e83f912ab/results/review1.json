@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bb31bb32-6011-4b11-82e2-23475652d3aa",
+    "response_id": "chatcmpl-EtGYhK1NApW88a7l6C1tQmPOfvuM2",
+    "usage": {
+      "completion_tokens": 304,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3688
+    }
+  },
+  "received_at": "2026-12-09T18:35:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo che inizia «Ancora, quando si parla di opere»",
+        "severity": "major",
+        "source_quote": "«through faith in Christ the crucified one»",
+        "suggested_fix": "Sostituire «per mezzo della fede in Cristo crocifisso» con «per mezzo della fede in Cristo crocifisso» è già presente; per chiarire il nesso con «allontanarsi», rendere «allontanarsi ... per mezzo della fede» come «un distacco ... che avviene per mezzo della fede in Cristo crocifisso»",
+        "translation_quote": "«Ciò significa allontanarsi dalle opere, dalle creature e da se stessi, per mezzo della fede in Cristo crocifisso.»"
+      },
+      {
+        "location": "HTML, paragrafo dopo l’elenco delle citazioni di Luca e Marco",
+        "severity": "major",
+        "source_quote": "«All who would believe in Him should not perish in their death, but be delivered from death.»",
+        "suggested_fix": "Rendere «non perissero nella morte» con «non perissero, ma fossero liberati dalla morte», mantenendo il contrasto espresso dall’originale.",
+        "translation_quote": "«affinché tutti coloro che avrebbero creduto in lui non perissero nella morte, ma fossero liberati dalla morte.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

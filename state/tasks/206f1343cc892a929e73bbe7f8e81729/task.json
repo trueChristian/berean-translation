@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 2365
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 812,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 641,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2637,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1534,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3449
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 2, final sentence",
+      "severity": "minor",
+      "source_quote": "“swept sometimes right out of himself”",
+      "suggested_fix": "“자기 자신을 벗어날 정도로 휩쓸려”",
+      "translation_quote": "“휩쓸려 자기 자신을 완전히 잊지 않는다는 것을”"
+    },
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "“fooling in the realm of the emotions”",
+      "suggested_fix": "“감정의 영역에서의 현혹”",
+      "translation_quote": "“감정의 영역에서 사람을 희롱하는 일”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:35:05+00:00",
   "id": "206f1343cc892a929e73bbe7f8e81729",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c09dd590079031ad7a1ccd8dc01af1fd578eb79da786fa7d6579f495e2dd811c.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.086374,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "adca015425e7f55d12c5580a016f2c525bd16e46dc9deffa24a75bf7442977cb",
   "translation_model_actual": "gpt-6-luna"

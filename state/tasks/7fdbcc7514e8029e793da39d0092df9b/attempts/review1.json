@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“耶户——布道家”段\",\"severity\":\"minor\",\"source_quote\":\"wearing sandwich boards\",\"suggested_fix\":\"将“身穿 sandwich board 招牌”改为“身挂双面广告牌”或其他自然的中文表达。\",\"translation_quote\":\"身穿 sandwich board 招牌\"},{\"location\":\"“我们能从中学到什么？”段末\",\"severity\":\"minor\",\"source_quote\":\"Paul was “constrained by love”, not zeal.\",\"suggested_fix\":\"将“被爱激励”改为“受爱所催逼”，以保留“constrained”的意思。\",\"translation_quote\":\"保罗是“被爱激励”，而不是被热心驱使。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 671,
+    "content_evidence_truncated": false,
+    "content_sha256": "4bc0c841635eaf9a09852bb54b99f8e2dfa7a35e666b132d67c1f95415f6de3c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6539
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац «Книга», цитата Деяния 20:28",
+      "severity": "major",
+      "source_quote": "“to feed the church of God, which he hath purchased with his own blood.”",
+      "suggested_fix": "Заменить в цитате «Церковь Господа и Бога» на «Церковь Бога», сохранив остальной текст цитаты.",
+      "translation_quote": "«…пасти Церковь Господа и Бога, которую Он приобрел Себе Кровию Своею»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

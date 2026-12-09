@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88932a80-0428-48cf-900f-e9047b2346d6",
+    "response_id": "chatcmpl-EtGYdc7gC1mSKek2D9xgcziXGgp9Q",
+    "usage": {
+      "completion_tokens": 473,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1810,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3386
+    }
+  },
+  "received_at": "2026-12-09T18:35:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "major",
+        "source_quote": "“affection of a parent”",
+        "suggested_fix": "Change “liefde van ’n ouer” to “ouerlike liefde” or “teerheid van ’n ouer” to retain the source’s affectionate tenderness.",
+        "translation_quote": "“liefde van ’n ouer”"
+      },
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "major",
+        "source_quote": "“Would I allow the dear little creatures—to play with sharp pointed knives—to frolic on the brink of a rapid torrent—or dance around a pit’s mouth?”",
+        "suggested_fix": "Correct the hazardous-activity images, for example: “Sou ek die dierbare kleintjies toelaat om met skerp messe te speel—op die rand van ’n vinnig vloeiende stroom rond te baljaar—of om rondom die opening van ’n put te dans?”",
+        "translation_quote": "“om die opening van ’n put te dans”"
+      },
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "major",
+        "source_quote": "“Would we pluck them from fire and water—and yet permit them to plunge into the fire of hell, and lie under the billows of Jehovah’s wrath?”",
+        "suggested_fix": "Make clear that parents rescue them from fire and water, while allowing them to plunge into hellfire: “Sou ons hulle uit vuur en water red—en hulle tog toelaat om in die vuur van die hel in te stort en onder die golwe van Jehovah se toorn te lê?”",
+        "translation_quote": "“Sou ons hulle uit vuur en water red—en hulle tog toelaat om hulle in die vuur van die hel te stort”"
+      },
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "major",
+        "source_quote": "“let potsherds of the earth strive for such earthly vanities”",
+        "suggested_fix": "Render “potsherds” as “erdewerkskerwe,” not “skerwe van die aarde”; for example: “(laat erdewerkskerwe oor sulke aardse nietighede worstel)”",
+        "translation_quote": "“(laat die skerwe van die aarde om sulke aardse nietighede worstel)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

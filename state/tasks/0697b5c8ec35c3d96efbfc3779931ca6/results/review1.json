@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e14ab3a-7050-4271-97a4-45cf47bbf004",
+    "response_id": "chatcmpl-EtGYWg1kHAFaOvksStMUHBm28LZ2B",
+    "usage": {
+      "completion_tokens": 1097,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 883,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13303,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12200,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14400
+    }
+  },
+  "received_at": "2026-12-09T18:34:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Miz. Frazzle section, paragraph beginning «أولًا، عليها أن تدرك»",
+        "severity": "major",
+        "source_quote": "“the children that God has loaned to her for just a little while”",
+        "suggested_fix": "فهي لم تكن أمينة في تعليم أطفالها، الذين ائتمنها الله عليهم لفترة قصيرة فحسب، الطاعة الفورية.",
+        "translation_quote": "«أطفالها أعانها الله بهم لفترة قصيرة فحسب»"
+      },
+      {
+        "location": "Opening narrative, paragraph beginning «نظرت عبر غرفة الحضانة»",
+        "severity": "major",
+        "source_quote": "“That wasn’t the first time his ears were boxed!”",
+        "suggested_fix": "«لم تكن تلك أول مرة يُصفَع فيها على أذنيه!»",
+        "translation_quote": "«لم تكن تلك أول مرة يُلْوى فيها أذنه!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

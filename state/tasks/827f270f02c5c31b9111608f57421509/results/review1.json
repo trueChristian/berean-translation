@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84d882c9-c9f0-4fb4-9521-1f9cd44b000c",
+    "response_id": "chatcmpl-EtGYfUM1JrqlbYJZVm7rHgQhEYZuN",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3749,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2646,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4685
+    }
+  },
+  "received_at": "2026-12-09T18:35:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 8",
+        "severity": "major",
+        "source_quote": "“Lord grant unto thy servants that by a wise and discriminating use of innocent recreation we may show these people how happy we are.”",
+        "suggested_fix": "“প্রভু, তোমার দাসদের এমন সামর্থ্য দাও, যেন নির্দোষ বিনোদনকে বিচক্ষণ ও বিবেচনাপূর্ণভাবে ব্যবহার করে আমরা এই লোকদের দেখাতে পারি যে আমরা কত সুখী।”",
+        "translation_quote": "“প্রভু, তোমার দাসদের এই অধিকার দাও, যেন নির্দোষ বিনোদনকে বিচক্ষণ ও বিবেচনাপূর্ণভাবে ব্যবহার করে আমরা এই লোকদের দেখাতে পারি যে আমরা কত সুখী।”"
+      },
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "“It has worked like leaven until the whole lump ferments.”",
+        "suggested_fix": "“খামিরের মতো কাজ করে এটি গোটা মণ্ডটাকেই গাঁজিয়ে তুলেছে।”",
+        "translation_quote": "“খামিরের মতো কাজ করে এটি গোটা তালটাকেই গাঁজিয়ে তুলেছে।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

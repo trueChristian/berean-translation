@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first stanza, line 2",
+      "severity": "minor",
+      "source_quote": "I ate and slept in summer’s breeze.",
+      "suggested_fix": "ik at en sliep in de zomerbries.",
+      "translation_quote": "ik at en sliep in zomerloof."
+    },
+    {
+      "location": "HTML, first stanza, line 3",
+      "severity": "minor",
+      "source_quote": "My parents, too, and other kin",
+      "suggested_fix": "Mijn ouders, en ook mijn andere verwanten,",
+      "translation_quote": "Mijn ouders, al mijn naaste kring,"
+    },
+    {
+      "location": "HTML, eighth stanza, line 4",
+      "severity": "minor",
+      "source_quote": "Of service true for which He yearns.",
+      "suggested_fix": "van ware dienst waarnaar Hij verlangt.",
+      "translation_quote": "van ware dienst waaraan Hij verlangt."
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "...Ready for either or both!",
+      "suggested_fix": "...Klaar voor een van beide of allebei!",
+      "translation_quote": "...Klaar voor het een of allebei!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

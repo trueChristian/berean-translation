@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, “오라”는 자비로운 초청의 말입니다 문단\",\"severity\":\"major\",\"source_quote\":\"“Judgment is my strange work—I delight in mercy.”\",\"suggested_fix\":\"“심판은 내게 낯선 일이며, 나는 자비 베풀기를 기뻐한다.”\",\"translation_quote\":\"“심판은 내가 마지못해 하는 일이며, 나는 자비 베풀기를 기뻐한다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 456,
+    "content_evidence_truncated": false,
+    "content_sha256": "e21c8aae2ee495ba5e59733176552d065369ddace4429397f3aad5f464bd053c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8966,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7863,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9609
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

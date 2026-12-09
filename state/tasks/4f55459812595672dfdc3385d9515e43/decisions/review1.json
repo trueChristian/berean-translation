@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning „Es gibt kein Vertrauen …“",
+      "severity": "major",
+      "source_quote": "“There is no truth, and there is no mercy in the land. Why not?”",
+      "suggested_fix": "Ändere den Satzanfang zu „Es gibt keine Wahrheit und keine Güte im Land.“",
+      "translation_quote": "„Es gibt kein Vertrauen und keine Güte im Land. Warum nicht?“"
+    },
+    {
+      "location": "Erster Absatz",
+      "severity": "minor",
+      "source_quote": "“When He speaks to us of anguish”",
+      "suggested_fix": "Ersetze „Angst“ durch „seelischen Schmerz“ oder „Qual“, damit der Ausdruck nicht vorrangig Furcht bezeichnet.",
+      "translation_quote": "„Wenn er zu uns von Angst spricht“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

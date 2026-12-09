@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "779f38b1-51a3-4ccc-be86-a26a6f1499bf",
+    "response_id": "chatcmpl-EtGYf7woL08rfxd151ue8HEGcGcri",
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11210,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10107,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11873
+    }
+  },
+  "received_at": "2026-12-09T18:36:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3 and heading “Saratani Hutumia Nguvu,” first paragraph",
+        "severity": "major",
+        "source_quote": "“thoughts about us as Christians relating to someone who is dealing with cancer”; “Relating to someone with cancer is not much different from relating to a person with any other chronic illness.”",
+        "suggested_fix": "Replace “kumhusudu” in both locations with “kuhusiana na” (or “kumsaidia”) so the text conveys relating to or supporting someone, not envying them.",
+        "translation_quote": "“jinsi sisi Wakristo tunavyoweza kumhusudu mtu anayekabiliana na saratani”; “Kumhusudu mtu mwenye saratani hakutofautiani sana na kumhusudu mtu mwenye ugonjwa mwingine wowote wa muda mrefu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

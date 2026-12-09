@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 3, sentence 1",
+      "severity": "major",
+      "source_quote": "He took the Emperor at his word.",
+      "suggested_fix": "فقد أخذ الجندي بكلام الإمبراطور.",
+      "translation_quote": "فقد أخذ الإمبراطور عند كلمته."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

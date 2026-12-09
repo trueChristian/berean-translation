@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"2항\",\"severity\":\"major\",\"source_quote\":\"It will not be by denying God’s existence, as in the Soviet Union.\",\"suggested_fix\":\"소련에서처럼 하나님의 존재를 부인하는 방식은 아닐 것입니다.\",\"translation_quote\":\"소련에서 그랬던 것처럼 하나님의 존재를 부인하라고 강요하는 방식은 아닐 것입니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e8e77a0ca749dfd049bdfb90bd97faddaaf0d788526e65472da8f33804f1b38",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3957
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

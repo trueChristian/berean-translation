@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה המתחילה „וגם אם יעמידו פנים...”, הפניה ליעקב\",\"severity\":\"major\",\"source_quote\":\"Jas. 1: 2627\",\"suggested_fix\":\"תקנו את ההפניה ל„יעקב א׳:26–27” כדי לציין את הפסוקים הנכונים.\",\"translation_quote\":\"יעקב א׳: 2627\"},{\"location\":\"פסקה המתחילה „קדושה היא התאמה להעתק הזה”, הפניה למתי\",\"severity\":\"major\",\"source_quote\":\"Matt. 111 :29\",\"suggested_fix\":\"תקנו את ההפניה ל„מתי י״א:29”; ההקשר הוא דברי ישוע על היותו עניו ונמוך רוח.\",\"translation_quote\":\"מתי 111 :29\"},{\"location\":\"הפריט השלישי ברשימה, הפסקה המתחילה „המצוות והחוקים שאלוהים נתן לנו...”, הפניה לקורינתים\",\"severity\":\"major\",\"source_quote\":\"11 Cor. 3:3\",\"suggested_fix\":\"תקנו ל„קור״ב ג׳:3” — מדובר בקורינתים ב׳, פרק ג׳, פסוק 3.\",\"translation_quote\":\"קור״ב 11:3\"},{\"location\":\"הפריט השני ברשימה, הפסקה המתחילה „האם קראתם אי פעם...”, תיאור מידותיו של המשיח\",\"severity\":\"major\",\"source_quote\":\"astonishing instances of condescension, humility, meekness\",\"suggested_fix\":\"החליפו את „התנשאות” ב„הצטנעות” או „שפלות רוח”, בהתאם למשמעות של condescension כאן.\",\"translation_quote\":\"מופתים מדהימים של התנשאות, ענווה, רכות, נמיכות רוח\"},{\"location\":\"הפריט השלישי ברשימה, הפסקה המתחילה „הברית החדשה כתובה...”, ציטוט ירמיהו\",\"severity\":\"major\",\"source_quote\":\"I will make a new covenant with the house of Israel, and with the house of Judah.\",\"suggested_fix\":\"נסחו „אכרות ברית חדשה עם בית ישראל ועם בית יהודה” במקום הניסוח המשתמע כאילו נכרתים הבתים עצמם.\",\"translation_quote\":\"וכרתּי את בית ישראל ואת בית יהודה ברית חדשה.\"}],\"findings_complete\":true,\"passed\":false,\"score\":87}",
+    "content_bytes": 2207,
+    "content_evidence_truncated": false,
+    "content_sha256": "35ba6e24e21da0942e235bc1f37b9a7963118848030cf7619fba4e9463a03727",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 941,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7994
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

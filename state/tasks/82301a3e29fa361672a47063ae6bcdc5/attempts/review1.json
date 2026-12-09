@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Первый абзац; цитата биографа; абзац о богослужении; абзац о проповеди\",\"severity\":\"major\",\"source_quote\":\"“Sabbath-breaking”; “it is Sabbath evening”; “spend his Sabbaths in the same riot”; “a sermon on the sin of Sabbath-breaking”\",\"suggested_fix\":\"В этих контекстах замените «нарушение субботы» на «нарушение воскресного дня» (или «дня Господня»), «субботний вечер» на «вечер воскресенья», а «субботы проводить» на «воскресенья проводить».\",\"translation_quote\":\"«нарушение субботы»; «сейчас субботний вечер»; «субботы проводить в прежнем разгуле»; «проповедь о грехе нарушения субботы»\"},{\"location\":\"Первый абзац\",\"severity\":\"major\",\"source_quote\":\"“John Bunyan was brought up by his father in the craft of a brass worker.”\",\"suggested_fix\":\"«Отец обучил Джона Беньяна ремеслу медника» или «мастера по латуни».\",\"translation_quote\":\"«Отец обучил Джона Беньяна ремеслу лудильщика»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1421,
+    "content_evidence_truncated": false,
+    "content_sha256": "eacf31ff5c0ec601e2d044290aec7b6a88fb990ee95d125f2f024b851c41c258",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 801,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6696
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

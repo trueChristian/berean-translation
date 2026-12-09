@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5",
+      "severity": "minor",
+      "source_quote": "This is my work as He has pointed it out to me.",
+      "suggested_fix": "Detta är det arbete som han har pekat ut för mig.",
+      "translation_quote": "Detta är det arbete han har utvisat för mig."
+    },
+    {
+      "location": "HTML paragraph 2",
+      "severity": "minor",
+      "source_quote": "There is no question of creed or of dogma in this movement.",
+      "suggested_fix": "Den här rörelsen handlar inte om trosbekännelser eller dogmer.",
+      "translation_quote": "Det finns inga frågor om trosbekännelse eller dogmer i denna rörelse."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

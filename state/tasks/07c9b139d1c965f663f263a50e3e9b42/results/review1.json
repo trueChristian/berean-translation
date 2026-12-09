@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d9fdadb-db07-45cb-a133-206e406679f0",
+    "response_id": "chatcmpl-EtGYF6rgJorh28ODiBSOIVniYfhHk",
+    "usage": {
+      "completion_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3804
+    }
+  },
+  "received_at": "2026-12-09T18:34:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, letter beginning «Дорогие братья»",
+        "severity": "major",
+        "source_quote": "“I told my children that the TV is having faults”",
+        "suggested_fix": "Заменить на: «поэтому я сказал детям, что у телевизора есть недостатки»",
+        "translation_quote": "«поэтому сказал детям, что телевизор — это зло»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Premier paragraphe; titre du magazine dans la première phrase\",\"severity\":\"minor\",\"source_quote\":\"“this issue of The Heartbeat of the Remnant”\",\"suggested_fix\":\"Remplacer « à la réception de ce numéro du Battement de cœur du reste » par « en recevant ce numéro du Battement de cœur du reste » pour une tournure plus naturelle.\",\"translation_quote\":\"« à la réception de ce numéro du Battement de cœur du reste »\"},{\"location\":\"Premier paragraphe; titre du magazine dans la deuxième phrase\",\"severity\":\"minor\",\"source_quote\":\"“as you read through this issue”\",\"suggested_fix\":\"Remplacer « tandis que vous lirez ce numéro » par « pendant que vous lirez ce numéro » ou « à mesure que vous lirez ce numéro ».\",\"translation_quote\":\"« tandis que vous lirez ce numéro »\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 880,
+    "content_evidence_truncated": false,
+    "content_sha256": "29b1c9ea3b25acaa730c18cd878d6050b1a0ee5b979fb1de9f219ec9a0729303",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 388,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4159
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

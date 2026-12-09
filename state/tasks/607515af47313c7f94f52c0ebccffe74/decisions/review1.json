@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph 3; quoted article title",
+      "severity": "major",
+      "source_quote": "“Will the Real <em>Pagan</em> Please Stand Up?”",
+      "suggested_fix": "Replace the title with “Vänligen, låt den verkliga <em>hedningen</em> träda fram!”",
+      "translation_quote": "”Kan den verkliga <em>hedningen</em> vara vänlig och träda fram?”"
+    },
+    {
+      "location": "Article paragraph 5",
+      "severity": "minor",
+      "source_quote": "“revival preachers and histories”",
+      "suggested_fix": "Change “historiker” to “historiska skildringar” to refer to historical accounts rather than historians.",
+      "translation_quote": "“väckelsepredikanter och historiker”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

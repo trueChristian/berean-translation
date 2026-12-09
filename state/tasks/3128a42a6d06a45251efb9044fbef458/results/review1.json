@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ce26170-dbac-493a-975d-779b2202bcd1",
+    "response_id": "chatcmpl-EtGYUdcyKkwsHw4gKvd8oKxJImPd2",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9304
+    }
+  },
+  "received_at": "2026-12-09T18:35:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning ״הוראת הכתובים בעניין זה״; quotation of Proverbs 19:18",
+        "severity": "major",
+        "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
+        "suggested_fix": "Replace the quotation with: ״יסר את בנך בעוד יש תקווה, ואל תחוס עליו מפני בכיו״.",
+        "translation_quote": "״יסר בנך כי יש תקווה, ואל המיתו אל תשא נפשך״"
+      },
+      {
+        "location": "Paragraph beginning ״בבית נוצרי״",
+        "severity": "minor",
+        "source_quote": "“the exhortation of Ephesians 6:4 is preceded by instruction to ‘be filled with the Spirit’”",
+        "suggested_fix": "Replace ״הה exhortation באפסים ו׳:4״ with ״ההנחיה באפסים ו׳:4״.",
+        "translation_quote": "״הה exhortation באפסים ו׳:4 קודמת להוראה״"
+      },
+      {
+        "location": "Final paragraph, sentence beginning ״על איוב הקדוש״",
+        "severity": "major",
+        "source_quote": "“the effectual fervent prayer of a righteous man availeth much”",
+        "suggested_fix": "Replace ״תפילת צדיק, כשהיא נישאת בהתמדה, יש בה כוח רב״ with ״לתפילתו הנלהבת והיעילה של צדיק יש כוח רב״.",
+        "translation_quote": "״תפילת צדיק, כשהיא נישאת בהתמדה, יש בה כוח רב״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

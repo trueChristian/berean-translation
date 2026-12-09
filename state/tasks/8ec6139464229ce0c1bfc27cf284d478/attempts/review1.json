@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph quoting Psalm 95:10 and Psalm 119:158\",\"severity\":\"major\",\"source_quote\":\"“I was grieved with this generation” ... “I beheld the transgressors, and was grieved”\",\"suggested_fix\":\"Replace «مقتُّ ذلك الجيل» with «حزنت على ذلك الجيل» and «رأيت الخائنين ومقتُّ» with «رأيت المتعدين وتألمت» to convey grief rather than hatred.\",\"translation_quote\":\"«مقتُّ ذلك الجيل» ... «رأيت الخائنين ومقتُّ»\"},{\"location\":\"Paragraph beginning «يريد الله لنا أن نكون شعبًا طاهرًا»\",\"severity\":\"major\",\"source_quote\":\"“There is none righteous, no, not one!” (Romans 33:10)\",\"suggested_fix\":\"Correct the reference to «(رومية 3:10)»; the cited quotation is Romans 3:10, not Romans 33:10.\",\"translation_quote\":\"«ليس بار ولا واحد!» (رومية 33:10)\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 987,
+    "content_evidence_truncated": false,
+    "content_sha256": "66f75fef8d073dcd21c298b65bae923fb65f21252ea3e30a936fa7091dfea80a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9457
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

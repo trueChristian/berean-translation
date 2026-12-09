@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af972ed2-0687-4e70-8615-f2facae9a393",
+    "response_id": "chatcmpl-EtGZ3XZ53vJsRyazVuXclItnUE1Jk",
+    "usage": {
+      "completion_tokens": 346,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 255,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2301
+    }
+  },
+  "received_at": "2026-12-09T18:35:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Troisième strophe, deuxième vers",
+        "severity": "minor",
+        "source_quote": "The bird is safest in its nest;",
+        "suggested_fix": "L’oiseau est le plus en sécurité dans son nid ;",
+        "translation_quote": "L’oiseau est plus en sécurité dans son nid ;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

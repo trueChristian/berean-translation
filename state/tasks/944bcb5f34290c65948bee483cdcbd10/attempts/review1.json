@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Baxter som människa, stycket om hembesöken\",\"severity\":\"minor\",\"source_quote\":\"“Twice a week, he and an assistant started at one end of town…”\",\"suggested_fix\":\"Ändra till ”Två gånger i veckan gav han och en medhjälpare sig av från ena änden av staden …”\",\"translation_quote\":\"“Två gånger i veckan gav sig han och en medhjälpare av från ena änden av staden …”\"},{\"location\":\"Baxters teologi, stycket om hans teologi\",\"severity\":\"minor\",\"source_quote\":\"“To describe himself and his teaching he coined the phrase ‘Mere Christianity.’”\",\"suggested_fix\":\"Överväg ”allmän kristendom” eller ”enkel kristendom” för att återge ”Mere Christianity” idiomatiskt och tydligare.\",\"translation_quote\":\"“För att beskriva sig själv och sin undervisning myntade han uttrycket ’ren kristendom’.”\"},{\"location\":\"Stycket som börjar ”Av citaten ovan”\",\"severity\":\"minor\",\"source_quote\":\"“He clearly saw himself as being a co-laborer with God.”\",\"suggested_fix\":\"Ändra till ”Han såg klart och tydligt sig själv som en medarbetare åt Gud.”\",\"translation_quote\":\"“Han såg klart och tydligt sig själv som en medarbetare med Gud.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1273,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7d379bd9fa337ccdb1d783dcf917af9b70cdbf280425217ce3f7d3958964aa6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1070,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 734,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6898,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5795,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7968
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

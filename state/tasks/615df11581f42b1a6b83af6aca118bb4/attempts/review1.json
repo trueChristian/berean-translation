@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“Another World,” paragraph quoting Matthew 24:38\",\"severity\":\"major\",\"source_quote\":\"“For as in the days that were before the flood they were eating and drinking, marrying and giving in marriage, until the day that Noah entered into the ark”\",\"suggested_fix\":\"Ta bort den tillagda meningen om Människosonens ankomst så att citatet endast återger innehållet i källans vers: ”De åt och drack, gifte sig och blev bortgifta, ända till den dag då Noa gick in i arken.”\",\"translation_quote\":\"”Ty liksom det var i Noas dagar, så ska det vara vid Människosonens ankomst. De åt och drack, gifte sig och blev bortgifta, ända till den dag då Noa gick in i arken”\"},{\"location\":\"“What God Has Put Together,” det citerade stycket från Malaki 2:14–16\",\"severity\":\"major\",\"source_quote\":\"“And did not he make one? Yet had he the residue of the spirit. And wherefore one? That he might seek a godly seed.”\",\"suggested_fix\":\"Översätt även dessa led troget, utan att lägga till ”med kött och ande”; exempelvis: ”Gjorde han dem inte till ett? Han hade ju kvar Anden. Och varför ett? För att söka en gudfruktig avkomma.”\",\"translation_quote\":\"”Gjorde inte han dem till ett, med kött och ande? Och vad söker den ende? En avkomma från Gud.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1362,
+    "content_evidence_truncated": false,
+    "content_sha256": "d4ee8bc6871d7883d77240dd2713bc547eb36e0e6dddce280bd7af2d709905ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15743
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

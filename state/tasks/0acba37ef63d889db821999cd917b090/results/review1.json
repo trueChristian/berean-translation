@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a299f4f-c85a-4942-85d3-16b306c8c03c",
+    "response_id": "chatcmpl-EtGZ2ZGMcuFLWnAKL516HiULXq7iN",
+    "usage": {
+      "completion_tokens": 498,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 403,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7344
+    }
+  },
+  "received_at": "2026-12-09T18:34:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "두 번째 항목, 그리스도의 본을 따르라는 인용의 성경 참조",
+        "severity": "major",
+        "source_quote": "Matt. 111 :29",
+        "suggested_fix": "마태복음 11:29",
+        "translation_quote": "마태복음 111:29"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

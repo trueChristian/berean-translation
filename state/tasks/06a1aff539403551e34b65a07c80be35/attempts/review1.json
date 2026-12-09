@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang penghakiman dosa, kutipan Kejadian 6:5-6\",\"severity\":\"major\",\"source_quote\":\"“And GOD saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.., and it grieved him at his heart.”\",\"suggested_fix\":\"Terjemahkan kutipan sesuai isi sumber, misalnya: “TUHAN melihat, bahwa kejahatan manusia besar di bumi dan bahwa segala kecenderungan pikiran hatinya selalu jahat semata-mata, dan hal itu menyedihkan hati-Nya.” Jangan menambahkan pernyataan bahwa TUHAN menyesal telah menjadikan manusia.\",\"translation_quote\":\"“TUHAN melihat, bahwa kejahatan manusia besar di bumi dan bahwa segala kecenderungan hatinya selalu membuahkan kejahatan belaka... maka menyesallah TUHAN, bahwa Ia telah menjadikan manusia di bumi, dan hal itu memilukan hati-Nya.”\"},{\"location\":\"Paragraf tentang standar kekudusan Allah, kutipan Roma 33:10\",\"severity\":\"major\",\"source_quote\":\"“There is none righteous, no, not one!” (Romans 33:10)\",\"suggested_fix\":\"Pertahankan nomor referensi yang tercetak dalam sumber: ubah “(Roma 3:10)” menjadi “(Roma 33:10)”.\",\"translation_quote\":\"“Tidak ada yang benar, seorang pun tidak!” (Roma 3:10)\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1305,
+    "content_evidence_truncated": false,
+    "content_sha256": "d27a3d054e4a17d52bd5f949fe7ef3a3cdbe4a729ad8b15de61098a189d06ac8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9863
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“silent Christians, negative Christians”",
+      "suggested_fix": "«cristianos que guardan silencio, cristianos negativos»",
+      "translation_quote": "«cristianos que ahora guardan silencio, cristianos pasivos»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "634707e3-fdd3-4693-a02a-e18680da8241",
+    "response_id": "chatcmpl-EtGYeu289qxHpiIfWAs0Li3ZRST9S",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 997,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2844
+    }
+  },
+  "received_at": "2026-12-09T18:35:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "“This would soon dissolve and impregnate the water.”",
+        "suggested_fix": "“Sabuni hiyo ingeyeyuka upesi na kuchanganyika na maji.”",
+        "translation_quote": "“Sabuni hiyo ingevunjika na kuchanganyika na maji upesi.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

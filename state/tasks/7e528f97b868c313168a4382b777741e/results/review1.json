@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37c1a904-7911-4eaa-9272-f308463230a1",
+    "response_id": "chatcmpl-EtGYfG6Z4MORvijGcedYAITs0soX3",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 750,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5801
+    }
+  },
+  "received_at": "2026-12-09T18:35:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “O Apóstolo oferece o remédio”",
+        "severity": "major",
+        "source_quote": "“The Reward to Whom we look for all things that were done through Him and unto Him.”",
+        "suggested_fix": "Replace “A recompensa de quem esperamos receber tudo o que foi feito por meio dele e para ele” with “Aquele que é a recompensa e a quem buscamos, por tudo o que foi feito por meio dele e para ele.”",
+        "translation_quote": "“A recompensa de quem esperamos receber tudo o que foi feito por meio dele e para ele.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

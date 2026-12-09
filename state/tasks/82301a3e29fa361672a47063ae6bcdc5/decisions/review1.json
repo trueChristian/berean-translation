@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац; цитата биографа; абзац о богослужении; абзац о проповеди",
+      "severity": "major",
+      "source_quote": "“Sabbath-breaking”; “it is Sabbath evening”; “spend his Sabbaths in the same riot”; “a sermon on the sin of Sabbath-breaking”",
+      "suggested_fix": "В этих контекстах замените «нарушение субботы» на «нарушение воскресного дня» (или «дня Господня»), «субботний вечер» на «вечер воскресенья», а «субботы проводить» на «воскресенья проводить».",
+      "translation_quote": "«нарушение субботы»; «сейчас субботний вечер»; «субботы проводить в прежнем разгуле»; «проповедь о грехе нарушения субботы»"
+    },
+    {
+      "location": "Первый абзац",
+      "severity": "major",
+      "source_quote": "“John Bunyan was brought up by his father in the craft of a brass worker.”",
+      "suggested_fix": "«Отец обучил Джона Беньяна ремеслу медника» или «мастера по латуни».",
+      "translation_quote": "«Отец обучил Джона Беньяна ремеслу лудильщика»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

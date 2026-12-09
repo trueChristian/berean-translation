@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“bring the articles and art work more to date a little bit”",
+      "suggested_fix": "Replace “meer byderwets te maak” with “’n bietjie meer op datum te bring” to convey updating the articles and artwork, rather than making them fashionable.",
+      "translation_quote": "“die artikels en kunswerke ’n bietjie meer byderwets te maak”"
+    },
+    {
+      "location": "Financial table, Building Improvements row",
+      "severity": "minor",
+      "source_quote": "“Building Improvements”",
+      "suggested_fix": "Correct “Geb verbeterings” to “Gebouverbeterings”.",
+      "translation_quote": "“Geb verbeterings”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"if the church is persecuted\",\"suggested_fix\":\"ikiwa kanisa litateswa\",\"translation_quote\":\"ikiwa kanisa litaadhibiwa\"},{\"location\":\"Paragraph 8\",\"severity\":\"minor\",\"source_quote\":\"Everyday sacrifice is not glamorous.\",\"suggested_fix\":\"Kujitoa mhanga kila siku si jambo la kuvutia.\",\"translation_quote\":\"Kujitoa mhanga kila siku si jambo la kuvutia.\"},{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"your answer will be instinctive\",\"suggested_fix\":\"jibu lako litakuwa la kisilika\",\"translation_quote\":\"jibu lako litakuwa la moja kwa moja\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 679,
+    "content_evidence_truncated": false,
+    "content_sha256": "1bf3958eed423b20bff58c159dc322e6cac2ddadd259fe7ee8401d21cdb78226",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 547,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3875
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

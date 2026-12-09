@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Unakufa, lakini hujajiandaa kuondoka”\",\"severity\":\"minor\",\"source_quote\":\"“Heaven itself would be no happiness to you if you got there”\",\"suggested_fix\":\"Hata mbinguni yenyewe isingekuwa furaha kwako kama ungefikika huko\",\"translation_quote\":\"“Hata mbinguni yenyewe isingekuwa furaha kwako kama ungefik allí”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 422,
+    "content_evidence_truncated": false,
+    "content_sha256": "0dc8e6e1b499948f4bfe800190b62c064ee0f0c7a0e893eac8bf6a11f91e7845",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9434
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Não pense em dizer que foi batizado”\",\"severity\":\"minor\",\"source_quote\":\"“the root of the matter in you”\",\"suggested_fix\":\"Replace “a raiz do assunto” with “a raiz da questão” for a more natural idiomatic rendering.\",\"translation_quote\":\"“a raiz do assunto”\"},{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Arise, O sleeper and call upon God.”\",\"suggested_fix\":\"Replace “Levanta-te, ó que dormes” with “Levanta-te, ó tu que dormes” to make the address more natural and clear.\",\"translation_quote\":\"“Levanta-te, ó que dormes, e clama a Deus.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 714,
+    "content_evidence_truncated": false,
+    "content_sha256": "6af83b01b50b28015f3a9afc7fd781568c415b0cf6b1b4467f7c44ca3c9e6502",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 649,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 464,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8666
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

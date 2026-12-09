@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "المواضع التي تذكر انتهاك حرمة الـSabbath: الفقرة الافتتاحية، وصف هاملتون، الفقرة عن السبتات، وفقرة العظة",
+      "severity": "major",
+      "source_quote": "“his special sins were profanity, Sabbath-breaking”؛ “it is Sabbath evening”؛ “spend his Sabbaths in the same riot as before”؛ “a sermon on the sin of Sabbath-breaking”",
+      "suggested_fix": "استبدل «يوم السبت» و«مساء السبت» في هذه المواضع بما يدل على يوم الأحد/يوم الرب، مثل «انتهاك حرمة يوم الرب» و«مساء الأحد»، مع الحفاظ على المعنى نفسه في جميع المواضع.",
+      "translation_quote": "«انتهاك حرمة يوم السبت»؛ «مساء السبت»؛ «يقضي أيام السبت في المجون نفسه»؛ «عظة عن خطيئة انتهاك حرمة يوم السبت»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

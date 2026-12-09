@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening body paragraph\",\"severity\":\"minor\",\"source_quote\":\"“yea, devils incarnate, as Judas was”\",\"suggested_fix\":\"«ja, inkarnere djevler, slik Judas var»\",\"translation_quote\":\"«ja, djevelske mennesker, slik Judas var»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 312,
+    "content_evidence_truncated": false,
+    "content_sha256": "fff15af198674bbd5ebf5dc161a656ee65aa6547f0ca299dc9cb645478b03b4b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6437,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5334,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7237
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

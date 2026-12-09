@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang dimulai “He that doeth good cometh to the light”",
+      "severity": "major",
+      "source_quote": "“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”",
+      "suggested_fix": "“Orang yang melakukan kebaikan datang kepada terang, supaya menjadi nyata bahwa perbuatan-perbuatannya dilakukan di dalam Allah.”",
+      "translation_quote": "“Orang yang melakukan kebenaran datang kepada terang, supaya menjadi nyata bahwa perbuatan-perbuatannya dilakukan di dalam Allah.”"
+    },
+    {
+      "location": "Paragraf tentang percakapan sehari-hari, daftar pokok percakapan",
+      "severity": "minor",
+      "source_quote": "“Public evils.”",
+      "suggested_fix": "“Kejahatan-kejahatan di tengah masyarakat.”",
+      "translation_quote": "“keburukan-keburukan umum.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

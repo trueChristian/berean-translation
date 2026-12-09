@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que comienza «Una cosa es cierta»\",\"severity\":\"minor\",\"source_quote\":\"“Wherefore brethren, having these promises, let us cleanse ourselves from all filthiness of the flesh.”\",\"suggested_fix\":\"«Por tanto, hermanos, teniendo estas promesas, limpiémonos de toda contaminación de la carne».\",\"translation_quote\":\"«Por tanto, amados, teniendo estas promesas, limpiémonos de toda contaminación de carne».\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 501,
+    "content_evidence_truncated": false,
+    "content_sha256": "59a37f828fcc86a9b9da3a583a2bff2b4b97cd7ef568354e6b1980830d963dc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3827,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5794
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

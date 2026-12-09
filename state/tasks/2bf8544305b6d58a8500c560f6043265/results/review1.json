@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d3e9b72-9f51-4c08-a210-9a236741b76d",
+    "response_id": "chatcmpl-EtGYnlFfDDUCqboiNosE2vBwHjudS",
+    "usage": {
+      "completion_tokens": 1106,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 859,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9033,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7930,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10139
+    }
+  },
+  "received_at": "2026-12-09T18:35:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, ‘어린이집’이 언급된 문단",
+        "severity": "major",
+        "source_quote": "We also working with a children’s home in Windhoek",
+        "suggested_fix": "빈트후크의 아동 보호 시설과도 협력하고 있는데",
+        "translation_quote": "빈트후크의 어린이집과도 협력하고 있는데"
+      },
+      {
+        "location": "그림 6 캡션",
+        "severity": "major",
+        "source_quote": "Children’s home in Windhoek",
+        "suggested_fix": "빈트후크의 아동 보호 시설",
+        "translation_quote": "빈트후크의 어린이집"
+      },
+      {
+        "location": "본문, 마지막에서 두 번째 문단",
+        "severity": "major",
+        "source_quote": "We lack the numbers, experience and finances to really attempt frontier missions.",
+        "suggested_fix": "우리는 개척 선교에 실제로 나설 인원과 경험과 재정이 부족합니다.",
+        "translation_quote": "우리는 변경 지역 선교에 실제로 나설 인원과 경험과 재정이 부족합니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

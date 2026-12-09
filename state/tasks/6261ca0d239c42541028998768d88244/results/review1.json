@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3fc5e90a-628e-41d8-8a4c-ed5544346041",
+    "response_id": "chatcmpl-EtGYjxGeohbqCSuEe1HlmoEbzPAl7",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8746,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7643,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9666
+    }
+  },
+  "received_at": "2026-12-09T18:35:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quote citing Genesis 6:5-6",
+        "severity": "major",
+        "source_quote": "“and it grieved him at his heart.”",
+        "suggested_fix": "Remove the added sentence “Und es reute den HERRN, dass er den Menschen auf Erden gemacht hatte,” so the quotation conveys only the prose printed in the source.",
+        "translation_quote": "„… Und es reute den HERRN, dass er den Menschen auf Erden gemacht hatte, und es bekümmerte ihn in seinem Herzen.“"
+      },
+      {
+        "location": "Quote citing Romans 33:10",
+        "severity": "major",
+        "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
+        "suggested_fix": "Keep the printed reference number as „Römer 33,10“; do not change it to Römer 3,10.",
+        "translation_quote": "„Da ist keiner gerecht, auch nicht einer!“ (Römer 3,10)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

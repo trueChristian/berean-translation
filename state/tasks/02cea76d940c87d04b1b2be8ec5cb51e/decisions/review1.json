@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poema, estrofe 5",
+      "severity": "major",
+      "source_quote": "“God meant it unto good,” no “second causes,” / Mingled their discord with his song of praise.",
+      "suggested_fix": "“‘Deus o destinou para o bem’; nenhuma ‘causa secundária’ / Misturou sua discórdia à sua canção de louvor.”",
+      "translation_quote": "“Deus o destinou para o bem”; nenhuma “causa secundária” / Misturou sua discórdia à sua canção de louvor."
+    },
+    {
+      "location": "Parágrafo final do poema e parágrafo seguinte",
+      "severity": "major",
+      "source_quote": "Thine eyes shall see the hand which, now, thou trusteth, / And magnify His love through endless days. ... remember that God means it unto good.",
+      "suggested_fix": "No poema: “Teus olhos verão a mão em que agora confias, / E engrandecerão Seu amor por dias sem fim.” No parágrafo seguinte: “lembre-se de que Deus faz com que tudo resulte em bem.”",
+      "translation_quote": "Teus olhos verão a mão em que agora confias, / E engrandecerão Seu amor por dias sem fim. ... lembre-se de que Deus o destina para o bem."
+    },
+    {
+      "location": "Parágrafo sobre Hebreus 12:11",
+      "severity": "major",
+      "source_quote": "You can always count on God to make the “afterward” of difficulty, if rightly overcome, a thousand times richer than the “forward.”",
+      "suggested_fix": "“Você sempre pode contar com Deus para fazer com que o ‘depois’ da dificuldade, se vencida da maneira certa, seja mil vezes mais rico do que o ‘antes’.”",
+      "translation_quote": "Você sempre pode contar com Deus para fazer com que o “depois” da dificuldade, se enfrentada da maneira certa, seja mil vezes mais rico do que o “antes”."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

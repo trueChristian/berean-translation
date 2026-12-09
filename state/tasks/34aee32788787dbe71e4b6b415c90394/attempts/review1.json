@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 2; außerdem alle Wiederholungen des Schildtextes\",\"severity\":\"minor\",\"source_quote\":\"“a small sign with only three words” / “Repent or Perish!”\",\"suggested_fix\":\"Die Aussage „nur drei Worte“ an die deutsche Fassung anpassen oder einen dreiteiligen Schildtext verwenden, zum Beispiel: „Buße oder Verderben!“\",\"translation_quote\":\"„ein kleines Schild mit nur drei Worten“ / „Kehr um oder geh zugrunde!“\"},{\"location\":\"Letzter Absatz\",\"severity\":\"minor\",\"source_quote\":\"“a missionary to America”\",\"suggested_fix\":\"„einem Missionar für Amerika“\",\"translation_quote\":\"„einem Missionar in Amerika“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 717,
+    "content_evidence_truncated": false,
+    "content_sha256": "50c547bbf15debd42ee15b5a05f2566ee3b5ec3d75a601f6c64f22b5f083c42f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3720
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

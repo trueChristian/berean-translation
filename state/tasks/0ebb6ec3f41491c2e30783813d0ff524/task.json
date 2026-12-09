@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 6228
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1493,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 941,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6501,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5398,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7994
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "פסקה המתחילה „וגם אם יעמידו פנים...”, הפניה ליעקב",
+      "severity": "major",
+      "source_quote": "Jas. 1: 2627",
+      "suggested_fix": "תקנו את ההפניה ל„יעקב א׳:26–27” כדי לציין את הפסוקים הנכונים.",
+      "translation_quote": "יעקב א׳: 2627"
+    },
+    {
+      "location": "פסקה המתחילה „קדושה היא התאמה להעתק הזה”, הפניה למתי",
+      "severity": "major",
+      "source_quote": "Matt. 111 :29",
+      "suggested_fix": "תקנו את ההפניה ל„מתי י״א:29”; ההקשר הוא דברי ישוע על היותו עניו ונמוך רוח.",
+      "translation_quote": "מתי 111 :29"
+    },
+    {
+      "location": "הפריט השלישי ברשימה, הפסקה המתחילה „המצוות והחוקים שאלוהים נתן לנו...”, הפניה לקורינתים",
+      "severity": "major",
+      "source_quote": "11 Cor. 3:3",
+      "suggested_fix": "תקנו ל„קור״ב ג׳:3” — מדובר בקורינתים ב׳, פרק ג׳, פסוק 3.",
+      "translation_quote": "קור״ב 11:3"
+    },
+    {
+      "location": "הפריט השני ברשימה, הפסקה המתחילה „האם קראתם אי פעם...”, תיאור מידותיו של המשיח",
+      "severity": "major",
+      "source_quote": "astonishing instances of condescension, humility, meekness",
+      "suggested_fix": "החליפו את „התנשאות” ב„הצטנעות” או „שפלות רוח”, בהתאם למשמעות של condescension כאן.",
+      "translation_quote": "מופתים מדהימים של התנשאות, ענווה, רכות, נמיכות רוח"
+    },
+    {
+      "location": "הפריט השלישי ברשימה, הפסקה המתחילה „הברית החדשה כתובה...”, ציטוט ירמיהו",
+      "severity": "major",
+      "source_quote": "I will make a new covenant with the house of Israel, and with the house of Judah.",
+      "suggested_fix": "נסחו „אכרות ברית חדשה עם בית ישראל ועם בית יהודה” במקום הניסוח המשתמע כאילו נכרתים הבתים עצמם.",
+      "translation_quote": "וכרתּי את בית ישראל ואת בית יהודה ברית חדשה."
+    }
+  ],
   "id": "0ebb6ec3f41491c2e30783813d0ff524",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "heb",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 87,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/986885eede7cd36fa6bc9c5efc9ba4ffb6926b6e5e0795d117a8deb3ead60668.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.08883,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

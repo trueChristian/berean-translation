@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Zusammenfassung, Zitat aus Lukas 3,21–23",
+      "severity": "major",
+      "source_quote": "“And Jesus himself began to be about thirty years of age . . . ”",
+      "suggested_fix": "Replace „Und Jesus war etwa dreißig Jahre alt, als er seinen Dienst begann …“ with „Und Jesus war etwa dreißig Jahre alt …“",
+      "translation_quote": "„Und Jesus war etwa dreißig Jahre alt, als er seinen Dienst begann …“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

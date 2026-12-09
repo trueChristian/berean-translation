@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Malachi quotation, paragraph beginning “Die profeet Maleagi getuig”\",\"severity\":\"major\",\"source_quote\":\"“Yet had he the residue of the spirit.”\",\"suggested_fix\":\"“En tog het Hy die oorblyfsel van die Gees gehad.”\",\"translation_quote\":\"“En tog het Hy ’n oorvloed van Gees gehad.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 377,
+    "content_evidence_truncated": false,
+    "content_sha256": "7faf6345f014bd76b363c858da633bd79cec90c370018703cd8f4f99b2f61437",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 875,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15879
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

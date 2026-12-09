@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e4458bf9-f841-45ee-8e6d-9cfd4dcceb48",
+    "response_id": "chatcmpl-EtGYuUvNg85ItUGiETjZdmAe6cT7i",
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3458,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2355,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4292
+    }
+  },
+  "received_at": "2026-12-09T18:34:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 4",
+        "severity": "minor",
+        "source_quote": "I am only one agent in what is growing to be a multitude.",
+        "suggested_fix": "Saya hanyalah salah satu alat dalam gerakan yang kian berkembang menjadi gerakan banyak orang.",
+        "translation_quote": "Saya hanyalah salah satu alat dalam sesuatu yang berkembang menjadi suatu kerumunan besar."
+      },
+      {
+        "location": "Subtitle",
+        "severity": "minor",
+        "source_quote": "(Fresh from the Welch Revival of 1904)",
+        "suggested_fix": "(Baru saja mengalami Kebangunan Rohani Wales tahun 1904)",
+        "translation_quote": "(Langsung dari Kebangunan Rohani Wales tahun 1904)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

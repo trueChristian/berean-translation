@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lukas 4:18-sitatet, tredje avsnitt",
+      "severity": "major",
+      "source_quote": "“...he hath sent me to heal the brokenhearted, to preach deliverance to the captives...”",
+      "suggested_fix": "Ta med det utelatte leddet, for eksempel: «Han har sendt meg for å lege dem som har knust hjerte, forkynne frihet for fangene og gi de blinde synet tilbake …»",
+      "translation_quote": "«Han har sendt meg for å forkynne at fanger skal få frihet og blinde få synet igjen …»"
+    },
+    {
+      "location": "Alternativ tekst for bilde 4",
+      "severity": "minor",
+      "source_quote": "“A basin”",
+      "suggested_fix": "Endre «et fat» til «et vaskevannsfat» eller «en balje» hvis bildet viser en beholder, ikke et serveringsfat.",
+      "translation_quote": "«et fat»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

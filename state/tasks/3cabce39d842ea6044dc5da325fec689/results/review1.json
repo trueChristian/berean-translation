@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f467185-5b94-4653-9d4b-451f18624c84",
+    "response_id": "chatcmpl-EtGYrjL1EUYzzesfdOlNQ9HuCM1Rz",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3449
+    }
+  },
+  "received_at": "2026-12-09T18:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "Joost, prompted by his good opinion of him, replied in a friendly manner",
+        "suggested_fix": "Joost, die veel waardering voor hem had, antwoordde vriendelijk",
+        "translation_quote": "Joost, aangespoord door zijn goede dunk van hem, antwoordde vriendelijk"
+      },
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "continually cried with a guilty conscience",
+        "suggested_fix": "riep voortdurend met een bezwaard geweten",
+        "translation_quote": "Met een schuldige consciëntie riep hij voortdurend"
+      },
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "minor",
+        "source_quote": "come to a bad end",
+        "suggested_fix": "slecht aan hun einde komen",
+        "translation_quote": "aan hun einde komen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

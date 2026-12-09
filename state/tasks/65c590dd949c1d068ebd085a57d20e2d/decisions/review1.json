@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 문단",
+      "severity": "major",
+      "source_quote": "“part of the ‘we’ of Michael Sattler’s congregation at Horb”",
+      "suggested_fix": "“마이클 새틀러의 호르브 회중에서 ‘우리’의 일부”",
+      "translation_quote": "“마이클 새틀러가 호르브에서 이끌던 회중의 ‘우리’ 가운데 한 사람”"
+    },
+    {
+      "location": "아홉 번째 문단",
+      "severity": "minor",
+      "source_quote": "“all those early believers individually while they were waiting in their houses”",
+      "suggested_fix": "“집에서 기다리던 초기 신자들 각자에게 따로”",
+      "translation_quote": "“기다리던 초기 신자들을 집집마다 따로”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ded8af92-6398-4a53-a586-6c0a3bcb7c88",
+    "response_id": "chatcmpl-EtGYrWMQHjmPtyTP4zidtnhgjXFSV",
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3318,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2215,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4021
+    }
+  },
+  "received_at": "2026-12-09T18:35:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; final poem stanza, line 3",
+        "severity": "minor",
+        "source_quote": "Thine All in All; “I am thine All in All.”",
+        "suggested_fix": "Use «Τα πάντα σου» for the title and «είμαι τα πάντα σου» in the final line, preserving the sense of being the speaker’s all-in-all.",
+        "translation_quote": "Τα πάντα για σένα; «είμαι τα πάντα για σένα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed7afd02-63ac-4462-b5cd-4716eda30080",
+    "response_id": "chatcmpl-EtGYvb9XmNf7KHEGhFdRPu0B6pph6",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 811,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7215
+    }
+  },
+  "received_at": "2026-12-09T18:35:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "source.html opening paragraph; corresponding translation paragraph",
+        "severity": "minor",
+        "source_quote": "He needs power to get him going, and that right fast.",
+        "suggested_fix": "그에게는 출발할 힘이 필요했을 것이고, 그것도 아주 빨리 움직일 힘이 필요했을 것입니다.",
+        "translation_quote": "그는 출발하는 데 힘이 필요했고, 그것도 아주 빨리 움직일 힘이 필요했습니다."
+      },
+      {
+        "location": "section metadata",
+        "severity": "minor",
+        "source_quote": "COME SEE",
+        "suggested_fix": "와서 보라",
+        "translation_quote": "COME SEE"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

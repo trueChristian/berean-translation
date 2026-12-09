@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e09b89b4-6d34-47b0-bab8-63231980625e",
+    "response_id": "chatcmpl-EtGYX2n1pktJmEDkQFwPypiOjFamI",
+    "usage": {
+      "completion_tokens": 1120,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 932,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7851,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10074
+    }
+  },
+  "received_at": "2026-12-09T18:35:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “These people do not see their need of a Saviour”",
+        "severity": "major",
+        "source_quote": "“he who believeth not shall he damned”",
+        "suggested_fix": "“जो विश्वास नहीं करता, वह नाश होगा”",
+        "translation_quote": "“जो विश्वास नहीं करता, वह दंडित होगा”"
+      },
+      {
+        "location": "HTML, paragraph beginning “How indeed shall you escape if you neglect so great salvation?”",
+        "severity": "major",
+        "source_quote": "“when men fall from under the Gospel”",
+        "suggested_fix": "“जब लोग सुसमाचार की पहुँच में रहते हुए उससे गिरते हैं”",
+        "translation_quote": "“जब लोग सुसमाचार के संरक्षण से बाहर गिरते हैं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

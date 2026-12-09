@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 8027
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 178,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8381,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7278,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8559
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraphe commençant « Ne dites pas que vous avez été baptisé »",
+      "severity": "major",
+      "source_quote": "“I do not see you confessing that Jesus is the Christ, overcoming the world—not committing sin—loving your brother—doing righteousness—keeping yourself from the wicked one.”",
+      "suggested_fix": "Je ne vous vois pas confesser que Jésus est le Christ, vaincre le monde, ne pas pécher, aimer votre frère, pratiquer la justice et vous garder du malin.",
+      "translation_quote": "« Je ne vous vois pas confesser que Jésus est le Christ, vaincre le monde, ne pas commettre de péché, aimer votre frère, pratiquer la justice et vous garder du malin. »"
+    }
+  ],
   "id": "3801fdef007e2a24c6a02f0135981746",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "fra",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/faf49506a7da7581fdaf65de27cca26233304fe4f652eb4f0bf5f70747dc42d7.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.089765,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6034e88578b801bcf99fab28c0e7f99e855a7ebd084ebc0ba2f64af0ddeebfbd",
   "translation_model_actual": "gpt-6-luna"

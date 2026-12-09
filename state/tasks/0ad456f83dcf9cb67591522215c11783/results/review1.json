@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b5187477-de33-4c63-a547-0002fb0e754a",
+    "response_id": "chatcmpl-EtGYWUxWIlCd093QELBLWvx9gJ9uI",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5042
+    }
+  },
+  "received_at": "2026-12-09T18:34:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, sista blockcitatet (Kolosserbrevet 1:12–13)",
+        "severity": "major",
+        "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light”",
+        "suggested_fix": "Ändra ”gjort er värdiga” till ”gjort oss värdiga”.",
+        "translation_quote": "“Tacka Fadern, som har gjort er värdiga att få del i arvet bland de heliga i ljuset.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

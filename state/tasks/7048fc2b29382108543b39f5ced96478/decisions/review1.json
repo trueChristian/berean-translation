@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 6",
+      "severity": "major",
+      "source_quote": "the same goals of a relationship with God, an evangelized world and a holy eternity.",
+      "suggested_fix": "Replace “ulimwengu uliohubiriwa injili” with “ulimwengu ambao injili imehubiriwa kote” to express a world that has been evangelized.",
+      "translation_quote": "malengo yale yale ya kuwa na uhusiano na Mungu, ulimwengu uliohubiriwa injili na umilele mtakatifu."
+    },
+    {
+      "location": "Paragraphs 5, 8, and 9",
+      "severity": "minor",
+      "source_quote": "making a difference",
+      "suggested_fix": "For a more idiomatic rendering, replace “kufanya tofauti” with “kuleta mabadiliko” in the corresponding instances.",
+      "translation_quote": "kufanya tofauti; wanapofanya tofauti; sababu ya kufanya tofauti"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

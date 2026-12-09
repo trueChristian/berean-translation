@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, letter beginning «Дорогие братья»",
+      "severity": "major",
+      "source_quote": "“I told my children that the TV is having faults”",
+      "suggested_fix": "Заменить на: «поэтому я сказал детям, что у телевизора есть недостатки»",
+      "translation_quote": "«поэтому сказал детям, что телевизор — это зло»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

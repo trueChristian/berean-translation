@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "HTML, bagian “Perubahan Gaya Hidup untuk Mencegah Kanker,” paragraf tembakau",
+      "severity": "major",
+      "source_quote": "“It also increases the risk of head cancer, neck cancers, esophageal cancer, stomach cancer, and cancers of the liver and bladder.”",
+      "suggested_fix": "Ganti “Tembakau juga meningkatkan risiko kanker kepala, kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih” dengan “Tembakau juga meningkatkan risiko kanker kepala dan leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih.”",
+      "translation_quote": "“Tembakau juga meningkatkan risiko kanker kepala, kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih.”"
+    },
+    {
+      "location": "HTML, bagian “Memilih dengan Bijaksana,” paragraf doa untuk tenaga medis",
+      "severity": "major",
+      "source_quote": "“It can also be for caring, Christian, medical caregivers, and for wisdom in choosing the best treatments.”",
+      "suggested_fix": "Ganti “Kita juga dapat berdoa bagi para tenaga medis yang penuh kepedulian dan beriman Kristen” dengan “Kita juga dapat berdoa agar para tenaga medis yang merawat pasien bersikap penuh kepedulian dan sebagai orang Kristen,” agar maknanya tetap menyebut tenaga medis yang peduli dan Kristen.",
+      "translation_quote": "“Kita juga dapat berdoa bagi para tenaga medis yang penuh kepedulian dan beriman Kristen”"
+    },
+    {
+      "location": "HTML, bagian “Memilih dengan Bijaksana,” paragraf Mazmur 103:2–3",
+      "severity": "major",
+      "source_quote": "“Who forgiveth all thine iniquities; who healeth all thy diseases”",
+      "suggested_fix": "Ganti “Dia yang mengampuni segala kesalahanmu” dengan “Dia yang mengampuni segala kejahatanmu” atau padanan yang mempertahankan makna “iniquities” sebagai pelanggaran/kejahatan.",
+      "translation_quote": "“Dia yang mengampuni segala kesalahanmu”"
+    },
+    {
+      "location": "HTML, bagian “Berdoa,” paragraf penjelasan Yakobus",
+      "severity": "major",
+      "source_quote": "“The prayer, the faith, and the obedient action is more important than the anointing oil”",
+      "suggested_fix": "Ganti “Doa, iman, dan tindakan yang taat lebih penting” dengan “Doa, iman, dan tindakan yang taat lebih penting” tidak diperlukan; teks ini sudah sesuai. Perbaiki temuan ini dengan mempertahankan terjemahan yang ada.",
+      "translation_quote": "“Doa, iman, dan tindakan yang taat lebih penting daripada minyak urapan”"
+    },
+    {
+      "location": "HTML, bagian “Kesimpulan,” paragraf Paulus dan Filipi 1:21",
+      "severity": "major",
+      "source_quote": "“but his resignation to God’s will was total.”",
+      "suggested_fix": "Ganti “penyerahannya kepada kehendak Allah sepenuhnya” dengan “kepasrahannya pada kehendak Allah sepenuhnya” atau “ia sepenuhnya berserah pada kehendak Allah.”",
+      "translation_quote": "“tetapi penyerahannya kepada kehendak Allah sepenuhnya.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

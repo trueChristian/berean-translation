@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "दूसरे अनुच्छेद, रोब के उद्धरण में—‘यदि वे अंत तक…’",
+      "severity": "major",
+      "source_quote": "“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned.”",
+      "suggested_fix": "“यदि वे अंत तक इसी अवस्था में बने रहे, तो मैंने उन्हें हमारे प्रभु के स्पष्ट शब्दों में बताया कि वे नरक में दंडित होंगे।”",
+      "translation_quote": "“यदि वे अंत तक इसी अवस्था में बने रहे, तो मैंने उन्हें हमारे प्रभु के स्पष्ट शब्दों में बताया कि वे दंडित होंगे।”"
+    },
+    {
+      "location": "दूसरे अनुच्छेद, रोब के उद्धरण में—‘मेरे सुनने वालों को…’",
+      "severity": "major",
+      "source_quote": "“my hearers must either be prevailed with or be damned”",
+      "suggested_fix": "“मेरे सुनने वालों को या तो समझाकर मना लिया जाए, या वे नरक में दंडित हों”",
+      "translation_quote": "“मेरे सुनने वालों को या तो मनाना होगा या वे दंडित होंगे”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph before the Scripture quotations",
+      "severity": "major",
+      "source_quote": "“Let the sodomites have Sodom to themselves”",
+      "suggested_fix": "תנו להומוסקסואלים להחזיק בסדום לעצמם",
+      "translation_quote": "״תנו לסדומאים להחזיק בסדום לעצמם״"
+    },
+    {
+      "location": "Hebrews 12:28 quotation",
+      "severity": "major",
+      "source_quote": "“let us have grace, whereby we may serve God acceptably”",
+      "suggested_fix": "״הבה נקבל חסד, שבאמצעותו נוכל לעבוד את אלוהים כרצוי לו״",
+      "translation_quote": "״הבה נהיה אסירי תודה ונעבוד את אלוהים כרצוי לו״"
+    },
+    {
+      "location": "Colossians 1:12–13 quotation",
+      "severity": "minor",
+      "source_quote": "“Giving thanks unto the Father”",
+      "suggested_fix": "״בהודיה לאב, אשר הכשיר אתכם להיות שותפים לנחלת הקדושים באור; הוא חילץ אותנו משלטון החושך והעביר אותנו אל מלכות בנו האהוב.״",
+      "translation_quote": "״והודו לאב, אשר הכשיר אתכם להיות שותפים לנחלת הקדושים באור; הוא חילץ אותנו משלטון החושך והעביר אותנו אל מלכות בנו האהוב.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

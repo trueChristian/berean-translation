@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, description of Christians who will lead the movement\",\"severity\":\"minor\",\"source_quote\":\"“negative Christians”\",\"suggested_fix\":\"„untätige Christen“\",\"translation_quote\":\"„kraftlose Christen“\"},{\"location\":\"Final paragraph, quoted message\",\"severity\":\"minor\",\"source_quote\":\"“peace, good-will toward men,”\",\"suggested_fix\":\"„Frieden und Wohlwollen den Menschen gegenüber“\",\"translation_quote\":\"„Frieden und Wohlwollen unter den Menschen“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 560,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a2b9bdc6b362f2ffe1c57b23d46c3e0391d2f92d741ff712f9eb05f8f8796c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 635,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4037
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

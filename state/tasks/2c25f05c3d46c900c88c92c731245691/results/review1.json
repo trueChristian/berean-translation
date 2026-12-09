@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "73597dad-c302-42ef-b86d-6aed26d45bef",
+    "response_id": "chatcmpl-EtGYqaNppoSHpvx8UvOhjWqFrtBEA",
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6747
+    }
+  },
+  "received_at": "2026-12-09T18:35:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац «Маленькая красная лампочка»",
+        "severity": "major",
+        "source_quote": "We find that word in 2 Kings 10:29: “Howbeit”.",
+        "suggested_fix": "Заменить ссылку на «4-й книге Царств 10:29» (или «4 Цар. 10:29»), сохранив точное место стиха.",
+        "translation_quote": "Это слово мы находим во 2-й книге Царств 10:29: «Однако»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 12633
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 985,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 696,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12987,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11884,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13972
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, section « Prière », citation d’Hébreux 13:15",
+      "severity": "major",
+      "source_quote": "“the fruit of our lips giving thanks to his name”",
+      "suggested_fix": "Remplacer « le fruit de lèvres qui confessent son nom » par « le fruit de lèvres qui rendent grâce à son nom ».",
+      "translation_quote": "« le fruit de lèvres qui confessent son nom »"
+    },
+    {
+      "location": "HTML, section « Quand suis-je prêt pour le mariage ? », liste de questions, point 1",
+      "severity": "minor",
+      "source_quote": "“Or do I have major ups and downs?”",
+      "suggested_fix": "Remplacer « Ou est-ce que je connais de fortes hauts et bas ? » par « Ou est-ce que je connais de fortes hausses et de fortes baisses ? »",
+      "translation_quote": "« Ou est-ce que je connais de fortes hauts et bas ? »"
+    },
+    {
+      "location": "HTML, intertitre « Bible reading »",
+      "severity": "minor",
+      "source_quote": "“Bible reading”",
+      "suggested_fix": "Remplacer l’intertitre par « Lire la Bible » et supprimer les caractères invisibles présents dans « Lis​​ant la Bible ».",
+      "translation_quote": "« Lis​​ant la Bible »"
+    }
+  ],
   "id": "91803c2a48a4cb41938868079f5d6260",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "fra",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.128489,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

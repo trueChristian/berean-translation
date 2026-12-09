@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац, цитата из Иоанна 5:35",
+      "severity": "minor",
+      "source_quote": "“He was a burning and a shining light”",
+      "suggested_fix": "«Он был светильником горящим и светящим»",
+      "translation_quote": "«Он был горящим и светильником светящим»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

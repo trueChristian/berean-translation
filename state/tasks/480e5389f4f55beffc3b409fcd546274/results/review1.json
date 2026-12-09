@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd2d0324-3366-4500-b0b6-cb2d8025c836",
+    "response_id": "chatcmpl-EtGYBl1Zzd8oPT7ZveinPijXFKeVa",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1953,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 850,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2856
+    }
+  },
+  "received_at": "2026-12-09T18:35:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First poem stanza, second line",
+        "severity": "minor",
+        "source_quote": "Home-keeping hearts are happiest;",
+        "suggested_fix": "Wer daheim bleibt, ist am glücklichsten;",
+        "translation_quote": "Wer daheim bleibt, ist am glücklichsten dazu;"
+      },
+      {
+        "location": "Second poem stanza, third line",
+        "severity": "minor",
+        "source_quote": "And are baffled and beaten and blown about",
+        "suggested_fix": "und werden verwirrt, geschlagen und umhergetrieben",
+        "translation_quote": "und werden vereitelt, geschlagen und umhergetrieben"
+      },
+      {
+        "location": "Third poem stanza, second line",
+        "severity": "minor",
+        "source_quote": "The bird is safest in its nest;",
+        "suggested_fix": "Der Vogel ist am sichersten in seinem Nest;",
+        "translation_quote": "Der Vogel ist sicherer in seinem Nest;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 95
+  }
+}

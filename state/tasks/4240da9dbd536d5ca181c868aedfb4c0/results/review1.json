@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "beaa2cb5-15ba-4ca6-a710-d4f0441566ee",
+    "response_id": "chatcmpl-EtGYb7egzK0XnYpVQFZnhTH2JLMwO",
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3045,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1942,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3997
+    }
+  },
+  "received_at": "2026-12-09T18:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first stanza, line 2",
+        "severity": "minor",
+        "source_quote": "I ate and slept in summer’s breeze.",
+        "suggested_fix": "ik at en sliep in de zomerbries.",
+        "translation_quote": "ik at en sliep in zomerloof."
+      },
+      {
+        "location": "HTML, first stanza, line 3",
+        "severity": "minor",
+        "source_quote": "My parents, too, and other kin",
+        "suggested_fix": "Mijn ouders, en ook mijn andere verwanten,",
+        "translation_quote": "Mijn ouders, al mijn naaste kring,"
+      },
+      {
+        "location": "HTML, eighth stanza, line 4",
+        "severity": "minor",
+        "source_quote": "Of service true for which He yearns.",
+        "suggested_fix": "van ware dienst waarnaar Hij verlangt.",
+        "translation_quote": "van ware dienst waaraan Hij verlangt."
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "...Ready for either or both!",
+        "suggested_fix": "...Klaar voor een van beide of allebei!",
+        "translation_quote": "...Klaar voor het een of allebei!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

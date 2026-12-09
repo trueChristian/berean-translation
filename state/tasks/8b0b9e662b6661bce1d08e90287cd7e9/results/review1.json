@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58bea4da-7a61-4078-9e64-aaa3871d2fbc",
+    "response_id": "chatcmpl-EtGYfgfFwyBH7yTBi6EKoUTJey4HM",
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7165
+    }
+  },
+  "received_at": "2026-12-09T18:36:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, stanza 9",
+        "severity": "major",
+        "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+        "suggested_fix": "Replace the two lines with: ״ואף לא האחרונה בחשיבותה היא מתנה זו: לב שמח / הטועם את המתנות האלה בשמחה.״",
+        "translation_quote": "״והאחרונה שבהן אינה לב שמח / הטועם את המתנות האלה בשמחה.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

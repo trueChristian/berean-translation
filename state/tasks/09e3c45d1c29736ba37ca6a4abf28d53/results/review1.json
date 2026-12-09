@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eac32676-c7dc-4748-b996-069ab16f3e82",
+    "response_id": "chatcmpl-EtGYHvntsrLu3GmDqp3ZlHQWvT3N8",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1975,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 872,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2556
+    }
+  },
+  "received_at": "2026-12-09T18:34:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ubeti wa pili, mstari wa kwanza",
+        "severity": "major",
+        "source_quote": "Weary and homesick and distressed,",
+        "suggested_fix": "Wakiwa wamechoka, wakitamani nyumbani na kufadhaika,",
+        "translation_quote": "Wakiwa wamechoka, wameikumbuka nyumbani na kufadhaika,"
+      },
+      {
+        "location": "Ubeti wa tatu, mstari wa nne",
+        "severity": "major",
+        "source_quote": "A hawk is hovering in the sky;",
+        "suggested_fix": "Mwewe anazunguka angani;",
+        "translation_quote": "Tai anazunguka angani;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

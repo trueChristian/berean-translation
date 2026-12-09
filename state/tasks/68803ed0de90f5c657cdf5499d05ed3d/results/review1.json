@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60cc7bd5-46b1-4ca1-848a-e05fdd2280f0",
+    "response_id": "chatcmpl-EtGYuDJqIPZPYkmzPU2L8PmdWpjTr",
+    "usage": {
+      "completion_tokens": 588,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4245,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3142,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4833
+    }
+  },
+  "received_at": "2026-12-09T18:35:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "If anything, it should be better.",
+        "suggested_fix": "Eintlik behoort dit beter te wees.",
+        "translation_quote": "Indien enigiets, behoort dit beter te wees."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

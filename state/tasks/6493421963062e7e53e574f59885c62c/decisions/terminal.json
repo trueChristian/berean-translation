@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Η ακαθαρσία στη ζωή…»",
+      "severity": "minor",
+      "source_quote": "“That he might sanctify it, having cleansed it by the washing of water with the word”",
+      "suggested_fix": "«Για να την αγιάσει, αφού την καθάρισε με το λουτρό του νερού μέσω του λόγου»",
+      "translation_quote": "«Για να την αγιάσει, αφού την καθάρισε με το λούσιμο του νερού με τον λόγο»"
+    },
+    {
+      "location": "Final paragraph beginning «Επίσκοποι…»",
+      "severity": "minor",
+      "source_quote": "“Sunday-school superintendents, Sunday-school teachers”",
+      "suggested_fix": "«διευθυντές και δάσκαλοι των Κυριακών σχολείων»",
+      "translation_quote": "«διευθυντές και δάσκαλοι Κυριακών σχολείων»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

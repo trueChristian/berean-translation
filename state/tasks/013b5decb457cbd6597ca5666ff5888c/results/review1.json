@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "614b0e54-f996-440c-bb08-003b0434dc0d",
+    "response_id": "chatcmpl-EtGYBZ8yAhrSmnERVR1EUY9wztShw",
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3087,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1984,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3720
+    }
+  },
+  "received_at": "2026-12-09T18:34:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "“And wasn’t the testimony of the young Moldovan martyr Ivan Moiseyev’s persecutors one that we would all like to have?”",
+        "suggested_fix": "Change to: „והאם לא הייתה עדותם של רודפיו של המרטיר הצעיר ממולדובה, איוואן מויסייב, עדות שכולנו היינו רוצים שתיאמר עלינו?“",
+        "translation_quote": "„והאם לא הייתה עדותם של רודפיו של המרטיר הצעיר ממולדובה, איוואן מויסייב, עדות שכולנו היינו רוצים להשמיע?“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

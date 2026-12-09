@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01dd1842-3df5-44e8-b08e-538a1f43ca08",
+    "response_id": "chatcmpl-EtGYY1RNi3plO8tNW2fE5mBXfZF0C",
+    "usage": {
+      "completion_tokens": 612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4609,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3506,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5221
+    }
+  },
+  "received_at": "2026-12-09T18:35:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 본문 문단",
+        "severity": "major",
+        "source_quote": "Let the sodomites have Sodom to themselves",
+        "suggested_fix": "소돔을 동성애자들에게만 맡겨 둡시다",
+        "translation_quote": "소돔의 시민들이 소돔을 차지하게 내버려 두거나"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem 1, line 2",
+      "severity": "minor",
+      "source_quote": "I ate and slept in summer’s breeze.",
+      "suggested_fix": "Ek het geëet en geslaap in die somerbries.",
+      "translation_quote": "Ek het geëet en geslaap in die somer se koeltebos."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "34a7ecfb-6cb0-4f67-b312-ab288256f752",
+    "response_id": "chatcmpl-EtGYWu2KUCKpxeMmjNF8Y6ZlHftdb",
+    "usage": {
+      "completion_tokens": 128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10240,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9137,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10368
+    }
+  },
+  "received_at": "2026-12-09T18:35:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, sección «Quimioterapia», párrafo sobre biopsias y marcadores genéticos",
+        "severity": "minor",
+        "source_quote": "cancer doctors test the biopsied cancer cells for genetic markers",
+        "suggested_fix": "«los oncólogos analizan las células cancerosas obtenidas mediante biopsia para detectar marcadores genéticos» refleja el original; no requiere corrección.",
+        "translation_quote": "los oncólogos analizan las células cancerosas obtenidas mediante biopsia para detectar marcadores genéticos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

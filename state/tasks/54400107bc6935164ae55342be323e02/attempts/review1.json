@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph before the Scripture quotations\",\"severity\":\"major\",\"source_quote\":\"“Let the sodomites have Sodom to themselves”\",\"suggested_fix\":\"תנו להומוסקסואלים להחזיק בסדום לעצמם\",\"translation_quote\":\"״תנו לסדומאים להחזיק בסדום לעצמם״\"},{\"location\":\"Hebrews 12:28 quotation\",\"severity\":\"major\",\"source_quote\":\"“let us have grace, whereby we may serve God acceptably”\",\"suggested_fix\":\"״הבה נקבל חסד, שבאמצעותו נוכל לעבוד את אלוהים כרצוי לו״\",\"translation_quote\":\"״הבה נהיה אסירי תודה ונעבוד את אלוהים כרצוי לו״\"},{\"location\":\"Colossians 1:12–13 quotation\",\"severity\":\"minor\",\"source_quote\":\"“Giving thanks unto the Father”\",\"suggested_fix\":\"״בהודיה לאב, אשר הכשיר אתכם להיות שותפים לנחלת הקדושים באור; הוא חילץ אותנו משלטון החושך והעביר אותנו אל מלכות בנו האהוב.״\",\"translation_quote\":\"״והודו לאב, אשר הכשיר אתכם להיות שותפים לנחלת הקדושים באור; הוא חילץ אותנו משלטון החושך והעביר אותנו אל מלכות בנו האהוב.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1349,
+    "content_evidence_truncated": false,
+    "content_sha256": "74a106b1c20b8306eb320cc43a12b344cc447914b8e481ec5e4f3005d8133aba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1217,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 887,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4461,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3358,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5678
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

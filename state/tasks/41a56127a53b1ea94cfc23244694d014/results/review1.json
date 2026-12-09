@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f123403-8031-4183-874e-dbd631765961",
+    "response_id": "chatcmpl-EtGYVa4sJy0eY6YBGnQWX4ctVMdxh",
+    "usage": {
+      "completion_tokens": 551,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 422,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5457
+    }
+  },
+  "received_at": "2026-12-09T18:35:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo 10, citazione sulla scelta consapevole di ignorare Dio",
+        "severity": "major",
+        "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
+        "suggested_fix": "«Pur avendo conosciuto Dio, non vollero tenerlo nei loro pensieri»",
+        "translation_quote": "«Pur avendo conosciuto Dio, non lo hanno glorificato come Dio, né lo hanno ringraziato»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

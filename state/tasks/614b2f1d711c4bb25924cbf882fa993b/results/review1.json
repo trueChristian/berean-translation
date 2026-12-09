@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26e0b413-b42b-4991-967c-c43a8ebb3d50",
+    "response_id": "chatcmpl-EtGZ68JY6tdaa4tlER0zRFEuvNiAx",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 474,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4027
+    }
+  },
+  "received_at": "2026-12-09T18:35:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“I am only one agent in what is growing to be a multitude.”",
+        "suggested_fix": "“Ik ben slechts één van de vele werkers in een beweging die steeds groter wordt.”",
+        "translation_quote": "“Ik ben slechts één instrument in wat uitgroeit tot een menigte.”"
+      },
+      {
+        "location": "HTML, paragraph 10",
+        "severity": "minor",
+        "source_quote": "“Many who are now silent Christians, negative Christians”",
+        "suggested_fix": "“Velen die nu stille, passieve christenen zijn”",
+        "translation_quote": "“Velen die nu stille christenen zijn, lauwe christenen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

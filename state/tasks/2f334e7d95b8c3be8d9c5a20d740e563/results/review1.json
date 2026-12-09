@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3c35f4d-6139-449f-8cf3-9a1629f32729",
+    "response_id": "chatcmpl-EtGYtzW39XpfRz4cvt9uvdLIviUbB",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1880,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 777,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2783
+    }
+  },
+  "received_at": "2026-12-09T18:35:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 2, line 2",
+        "severity": "minor",
+        "source_quote": "Whiter than snow, Lord, wash me just now",
+        "suggested_fix": "עשה אותי לבן יותר משלג, אדוני, רחץ אותי כעת",
+        "translation_quote": "הלבן אותי משלג, אדוני, רחץ אותי כעת"
+      },
+      {
+        "location": "Stanza 4, line 1",
+        "severity": "minor",
+        "source_quote": "Hold o’er my being absolute sway!",
+        "suggested_fix": "משול באופן מוחלט על כל הווייתי!",
+        "translation_quote": "משל באופן מוחלט על כל הווייתי!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

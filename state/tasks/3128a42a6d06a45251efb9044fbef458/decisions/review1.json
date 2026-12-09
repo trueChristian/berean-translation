@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning ״הוראת הכתובים בעניין זה״; quotation of Proverbs 19:18",
+      "severity": "major",
+      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
+      "suggested_fix": "Replace the quotation with: ״יסר את בנך בעוד יש תקווה, ואל תחוס עליו מפני בכיו״.",
+      "translation_quote": "״יסר בנך כי יש תקווה, ואל המיתו אל תשא נפשך״"
+    },
+    {
+      "location": "Paragraph beginning ״בבית נוצרי״",
+      "severity": "minor",
+      "source_quote": "“the exhortation of Ephesians 6:4 is preceded by instruction to ‘be filled with the Spirit’”",
+      "suggested_fix": "Replace ״הה exhortation באפסים ו׳:4״ with ״ההנחיה באפסים ו׳:4״.",
+      "translation_quote": "״הה exhortation באפסים ו׳:4 קודמת להוראה״"
+    },
+    {
+      "location": "Final paragraph, sentence beginning ״על איוב הקדוש״",
+      "severity": "major",
+      "source_quote": "“the effectual fervent prayer of a righteous man availeth much”",
+      "suggested_fix": "Replace ״תפילת צדיק, כשהיא נישאת בהתמדה, יש בה כוח רב״ with ״לתפילתו הנלהבת והיעילה של צדיק יש כוח רב״.",
+      "translation_quote": "״תפילת צדיק, כשהיא נישאת בהתמדה, יש בה כוח רב״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

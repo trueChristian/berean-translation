@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Laatste alinea, zin over het gebruik van het boek",
+      "severity": "minor",
+      "source_quote": "ideal to use in a church school or home school setting",
+      "suggested_fix": "waardoor het boek ideaal is voor gebruik op een kerkelijke school of bij thuisonderwijs",
+      "translation_quote": "waardoor het boek ideaal is voor gebruik op een zondagsschool of bij thuisonderwijs"
+    },
+    {
+      "location": "Lijst met onderwerpen, laatste opsomming",
+      "severity": "minor",
+      "source_quote": "Listeners’ pet peeves",
+      "suggested_fix": "Dingen waaraan toehoorders zich ergeren",
+      "translation_quote": "Ergernissen van toehoorders"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

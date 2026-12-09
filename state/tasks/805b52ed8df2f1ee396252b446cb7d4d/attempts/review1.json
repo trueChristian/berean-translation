@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"A.B. Simpson-citatet, sista stycket före Hebreerbrevet 12:11\",\"severity\":\"minor\",\"source_quote\":\"“who is willing to go with us all the way, and come into the minutest steppings of our life.”\",\"suggested_fix\":\"”som vill gå med oss hela vägen och följa oss in i livets minsta detaljer.”\",\"translation_quote\":\"”som vill gå med oss hela vägen och komma in i livets minsta steg.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 472,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a461553992df11f8c902ef3d0f66ed326d2b0bb83ec47880bd5294a8e7ecddb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7157
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

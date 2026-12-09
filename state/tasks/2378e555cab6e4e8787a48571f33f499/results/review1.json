@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f98a64a0-1961-457b-8416-5e7e875163c2",
+    "response_id": "chatcmpl-EtGYOTRjGxDp3w8nTvlO4DKbYeYIE",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3509,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2406,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4146
+    }
+  },
+  "received_at": "2026-12-09T18:35:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, allergy symptoms",
+        "severity": "minor",
+        "source_quote": "“break out in hives”",
+        "suggested_fix": "Vervang “uitslag” door “netelroos” om de genoemde huidreactie specifieker weer te geven.",
+        "translation_quote": "“krijg ik zelfs op verschillende plekken uitslag”"
+      },
+      {
+        "location": "Opening paragraph, closing sentence",
+        "severity": "minor",
+        "source_quote": "“a surgical mask and gown”",
+        "suggested_fix": "Vervang “schort” door “jas” of “beschermende jas” om gown weer te geven.",
+        "translation_quote": "“een chirurgisch masker en schort”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db7863b5-e7b9-4a56-b04b-8a00ddd74c7c",
+    "response_id": "chatcmpl-EtGYjLQ0YTjlz8ItIoW5FPwzwk83C",
+    "usage": {
+      "completion_tokens": 739,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3315
+    }
+  },
+  "received_at": "2026-12-09T18:36:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац, цитата из Иоанна 5:35",
+        "severity": "minor",
+        "source_quote": "“He was a burning and a shining light”",
+        "suggested_fix": "«Он был светильником горящим и светящим»",
+        "translation_quote": "«Он был горящим и светильником светящим»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

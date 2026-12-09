@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:36:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"Never has the most important work been left to so few.\",\"suggested_fix\":\"সবচেয়ে গুরুত্বপূর্ণ কাজটি এত অল্প কয়েকজনের ওপর ছেড়ে দেওয়ার ঘটনা আগে কখনো ঘটেনি—এমন নয়।\",\"translation_quote\":\"সবচেয়ে গুরুত্বপূর্ণ কাজটি এত অল্প কয়েকজনের ওপর কখনোই ছেড়ে দেওয়া হয়নি।\"},{\"location\":\"Paragraph under “EFFECTUAL PRAYER”\",\"severity\":\"minor\",\"source_quote\":\"God is waiting for His church to call upon Him with faith, believing that He will answer and effectually work on behalf of the prayers of the church.\",\"suggested_fix\":\"ঈশ্বর তাঁর মণ্ডলী তাঁর কাছে বিশ্বাসের সঙ্গে ডাকুক—এই অপেক্ষায় আছেন; মণ্ডলী বিশ্বাস করবে যে তিনি উত্তর দেবেন এবং মণ্ডলীর প্রার্থনার জবাবে কার্যকরভাবে কাজ করবেন।\",\"translation_quote\":\"ঈশ্বর তাঁর মণ্ডলী তাঁর কাছে বিশ্বাসের সঙ্গে ডাকুক—এই অপেক্ষায় আছেন; মণ্ডলী বিশ্বাস করবে যে তিনি উত্তর দেবেন এবং তার প্রার্থনার পক্ষে কার্যকরভাবে কাজ করবেন।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1808,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d05ccd837a8eac99b9cfa2e31cc0e51db3545e360acf8a0210b56468544b9b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6755,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8986
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

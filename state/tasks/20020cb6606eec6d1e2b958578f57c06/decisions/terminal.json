@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 1",
+      "severity": "minor",
+      "source_quote": "bestow every truly good thing",
+      "suggested_fix": "„ihnen alles wirklich Gute geben“",
+      "translation_quote": "ihnen nicht jedes wirklich gute Ding geben"
+    },
+    {
+      "location": "Absatz 4",
+      "severity": "minor",
+      "source_quote": "enjoy him forever",
+      "suggested_fix": "„sich für immer an ihm erfreuen mögen“",
+      "translation_quote": "ihn für immer genießen mögen"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "09b1abc8-a698-4e4f-8687-12e71ee3412d",
+    "response_id": "chatcmpl-EtGYpEhkrIK2Y0r2oxEBufsjr67Mn",
+    "usage": {
+      "completion_tokens": 500,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 381,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2551
+    }
+  },
+  "received_at": "2026-12-09T18:35:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3, kalimat terakhir",
+        "severity": "major",
+        "source_quote": "Only a small thing wrong in our inner life, and He cannot use it.",
+        "suggested_fix": "Hanya ada satu hal kecil yang salah dalam kehidupan batin kita, dan Dia tidak dapat memakai kita.",
+        "translation_quote": "Hanya ada satu hal kecil yang salah dalam kehidupan batin kita, dan Dia tidak dapat memakainya."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

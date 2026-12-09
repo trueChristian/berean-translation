@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الثانية",
+      "severity": "minor",
+      "source_quote": "If anything, it should be better.",
+      "suggested_fix": "بل ينبغي أن يكون أفضل من ذلك.",
+      "translation_quote": "بل ينبغي أن يكون أفضل إن كان ثمة فرق."
+    },
+    {
+      "location": "القائمة، البند «Handling speaker’s fright»",
+      "severity": "minor",
+      "source_quote": "Handling speaker’s fright",
+      "suggested_fix": "التغلب على رهبة الوقوف أمام الجمهور",
+      "translation_quote": "التغلب على رهبة المتحدث"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

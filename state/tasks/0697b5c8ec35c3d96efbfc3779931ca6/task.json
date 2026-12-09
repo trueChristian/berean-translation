@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 12949
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1097,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 883,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13303,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12200,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14400
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Miz. Frazzle section, paragraph beginning «أولًا، عليها أن تدرك»",
+      "severity": "major",
+      "source_quote": "“the children that God has loaned to her for just a little while”",
+      "suggested_fix": "فهي لم تكن أمينة في تعليم أطفالها، الذين ائتمنها الله عليهم لفترة قصيرة فحسب، الطاعة الفورية.",
+      "translation_quote": "«أطفالها أعانها الله بهم لفترة قصيرة فحسب»"
+    },
+    {
+      "location": "Opening narrative, paragraph beginning «نظرت عبر غرفة الحضانة»",
+      "severity": "major",
+      "source_quote": "“That wasn’t the first time his ears were boxed!”",
+      "suggested_fix": "«لم تكن تلك أول مرة يُصفَع فيها على أذنيه!»",
+      "translation_quote": "«لم تكن تلك أول مرة يُلْوى فيها أذنه!»"
+    }
+  ],
   "id": "0697b5c8ec35c3d96efbfc3779931ca6",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ara",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f6599b510c646adc3e3ff8b23613df0ab5b0bbe00cab9755e9f64f42cf4bce15.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.129531,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

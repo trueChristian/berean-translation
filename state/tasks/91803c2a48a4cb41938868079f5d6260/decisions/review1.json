@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section « Prière », citation d’Hébreux 13:15",
+      "severity": "major",
+      "source_quote": "“the fruit of our lips giving thanks to his name”",
+      "suggested_fix": "Remplacer « le fruit de lèvres qui confessent son nom » par « le fruit de lèvres qui rendent grâce à son nom ».",
+      "translation_quote": "« le fruit de lèvres qui confessent son nom »"
+    },
+    {
+      "location": "HTML, section « Quand suis-je prêt pour le mariage ? », liste de questions, point 1",
+      "severity": "minor",
+      "source_quote": "“Or do I have major ups and downs?”",
+      "suggested_fix": "Remplacer « Ou est-ce que je connais de fortes hauts et bas ? » par « Ou est-ce que je connais de fortes hausses et de fortes baisses ? »",
+      "translation_quote": "« Ou est-ce que je connais de fortes hauts et bas ? »"
+    },
+    {
+      "location": "HTML, intertitre « Bible reading »",
+      "severity": "minor",
+      "source_quote": "“Bible reading”",
+      "suggested_fix": "Remplacer l’intertitre par « Lire la Bible » et supprimer les caractères invisibles présents dans « Lis​​ant la Bible ».",
+      "translation_quote": "« Lis​​ant la Bible »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

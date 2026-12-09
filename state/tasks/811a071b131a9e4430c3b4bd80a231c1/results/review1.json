@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e2d554cc-ffee-4817-887b-e04d892fc5e2",
+    "response_id": "chatcmpl-EtGYfeP4C0vMA8VRRtPLBFdljjKQP",
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4284
+    }
+  },
+  "received_at": "2026-12-09T18:35:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Main paragraph; explanation of the allergic reaction",
+        "severity": "major",
+        "source_quote": "“The actual culprit is probably dust mites”",
+        "suggested_fix": "Replace “گرد کے ذرات” with “گرد کے کیڑے” or another Urdu term specifically denoting dust mites.",
+        "translation_quote": "“حقیقت میں اصل سبب غالباً گرد کے ذرات ہیں”"
+      },
+      {
+        "location": "Financial report; Remnant subscription donations row",
+        "severity": "major",
+        "source_quote": "“Remnant Subscription Donations”",
+        "suggested_fix": "Translate as “Remnant کی سبسکرپشنز کے عطیات” or “Remnant کے چندہ دینے والے subscribers کے عطیات,” preserving the subscription meaning rather than membership.",
+        "translation_quote": "“Remnant کی رکنیت کے عطیات”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Μια μέρα, καθώς πήγαινα στην εκκλησία…»",
+      "severity": "minor",
+      "source_quote": "“There is no room for bitterness, despair, unforgiveness or hurt feelings.”",
+      "suggested_fix": "«Δεν υπάρχει χώρος για πικρία, απόγνωση, έλλειψη συγχώρησης ή πληγωμένα αισθήματα.»",
+      "translation_quote": "«Δεν υπάρχει χώρος για πικρία, απόγνωση, ασυγχώρητο ή πληγωμένα αισθήματα.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

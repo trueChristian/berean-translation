@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "99e416c8-0fdb-4ea4-9fe9-270fa5d6435a",
+    "response_id": "chatcmpl-EtGZIz7baAOSlPX99qSMcbeSC5MdQ",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 500,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9397
+    }
+  },
+  "received_at": "2026-12-09T18:35:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“Have you ever hated anyone?” paragraph",
+        "severity": "major",
+        "source_quote": "“he that hateth his brother is a murderer.” (1 (John 3:15)",
+        "suggested_fix": "将引用标注改为“（约翰一书3:15）”，保留该经文原意。",
+        "translation_quote": "“恨他弟兄的，就是杀人的。”（约翰一书1:15）"
+      },
+      {
+        "location": "Paragraph beginning “The scriptures are clear that all will face the judgment of God.”",
+        "severity": "major",
+        "source_quote": "“For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.” (2 Corinthians 5:10)",
+        "suggested_fix": "将第二句改译为对应原文：“因为上帝要审问一切作为，连一切隐藏的事，无论是善是恶。”并保留原文标注的哥林多后书5:10。",
+        "translation_quote": "“因为我们众人必要在基督台前显露出来，叫各人按着本身所行的，或善或恶受报。”上帝也“要照出暗中的隐情，显明人心的意念。”（哥林多后书5:10）"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

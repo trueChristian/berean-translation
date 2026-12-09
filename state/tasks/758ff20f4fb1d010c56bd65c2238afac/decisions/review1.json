@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الخامسة",
+      "severity": "major",
+      "source_quote": "“five months later I was baptized with the Spirit.”",
+      "suggested_fix": "وبعد خمسة أشهر اعتمدت بالروح.",
+      "translation_quote": "«وبعد خمسة أشهر امتلأت بالروح.»"
+    },
+    {
+      "location": "الفقرة الأخيرة",
+      "severity": "major",
+      "source_quote": "“peace, good-will toward men,”",
+      "suggested_fix": "«السلام، وحسن النية تجاه الناس»،",
+      "translation_quote": "«السلام، والرضا للناس»،"
+    },
+    {
+      "location": "العنوان الفرعي",
+      "severity": "minor",
+      "source_quote": "(Fresh from the Welch Revival of 1904)",
+      "suggested_fix": "(حديث العهد بالنهضة الويلزية لعام 1904)",
+      "translation_quote": "(من قلب النهضة الويلزية لعام 1904)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

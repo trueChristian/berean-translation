@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "392caa00feccdb654357de26b32684e127fd31c3d091c9a379acf94f993ce151",
   "base_metadata_sha256": "b3775c5b6ed0b603004e4363e449da57e1d11ad3bc4f5356302f88c27ce2cd55",
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 11423
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 691,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 538,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11751,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10648,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12442
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "অস্ত্রোপচার, দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "Often, by the time that a person’s cancer is discovered, it is too late to completely remove it.",
+      "suggested_fix": "অনেক সময় কারও ক্যানসার ধরা পড়ার সময়ে তা পুরোপুরি অপসারণ করার জন্য অনেক দেরি হয়ে যায়।",
+      "translation_quote": "অনেক সময় কারও ক্যানসার ধরা পড়ার আগেই তা পুরোপুরি অপসারণ করার জন্য দেরি হয়ে যায়।"
+    }
+  ],
   "id": "3cebf8493aab3a637b238d39ba7e8a76",
   "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
   "language": "ben",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/99945c50594a39f7ca6f42aac7364e430a1e85f9be234f8b1f1c29570535043c.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.091364,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1cb3112fc6d1b492550fdf4a40c76572ed826e73d75209f1eacd0cc15b1cbc0b",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Luke 4:18 quotation\",\"severity\":\"major\",\"source_quote\":\"“...he hath anointed me to preach the gospel to the poor; he hath sent me to heal the brokenhearted, to preach deliverance to the captives, and recovering of sight to the blind, to set at liberty them that are bruised....”\",\"suggested_fix\":\"Translate the full quotation, including preaching the gospel to the poor, healing the brokenhearted, proclaiming deliverance to captives, restoring sight to the blind, and freeing the bruised.\",\"translation_quote\":\"״רוח אדני עליי, יען משח אותי לבשר ענווים; שלחני לקרוא לשבויים דרור ולעיוורים פקוח עיניים, לשלח רצוצים חופשי...״\"},{\"location\":\"Paragraph beginning “Another aspect of this sharing”\",\"severity\":\"major\",\"source_quote\":\"“I apologetically declined to serve them”\",\"suggested_fix\":\"Replace סירבתי להתארח אצלם with סירבתי לארח אותם, בהתנצלות.\",\"translation_quote\":\"״סירבתי להתארח אצלם, בהתנצלות״\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1145,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bb14c81876d24b04bad58deba04473dcbc7b222736f3f8d41d501ab6e4f0654",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1119,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11333
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

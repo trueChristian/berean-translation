@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc06b2ca-6642-4f8d-a546-96742ed09f83",
+    "response_id": "chatcmpl-EtGYmKRQ1OorPz258OQ0oaRJyjXCQ",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 608,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11797,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10694,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12656
+    }
+  },
+  "received_at": "2026-12-09T18:35:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 2",
+        "severity": "minor",
+        "source_quote": "18<sup>th</sup> Century",
+        "suggested_fix": "18. Jahrhundert",
+        "translation_quote": "18<sup>th</sup> Jahrhunderts"
+      },
+      {
+        "location": "Jakobus 4:1–3, Zitat",
+        "severity": "major",
+        "source_quote": "“ye kill, and desire to have”",
+        "suggested_fix": "„ihr tötet und begehrt, etwas zu haben“",
+        "translation_quote": "„ihr tötet und seid neidisch“"
+      },
+      {
+        "location": "Jesaja 9:5–7, Zitat",
+        "severity": "major",
+        "source_quote": "“For every battle of the warrior is with confused noise, and garments rolled in blood”",
+        "suggested_fix": "„Denn jeder Kampf des Kriegers ist von Getöse begleitet, und die Kleider sind in Blut gewälzt“",
+        "translation_quote": "„Denn jeder Stiefel, der mit Gedröhn einherstampft, und jeder Mantel, der durch Blut geschleift wird“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

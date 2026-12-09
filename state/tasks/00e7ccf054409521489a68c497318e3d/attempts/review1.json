@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 4, cita del testimonio\",\"severity\":\"minor\",\"source_quote\":\"“He fought with death; he died hard; but he died a Christian.”\",\"suggested_fix\":\"«Luchó contra la muerte; le costó morir, pero murió como cristiano».\",\"translation_quote\":\"«Luchó contra la muerte; murió con dificultad, pero murió como cristiano».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "3e7028f56f55dc5fd1964496ec89a740416d01443258ac87bb68051b3b89ebdc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 446,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3496
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

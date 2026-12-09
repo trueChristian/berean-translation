@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f73e6fe9-47f9-48d1-aeaa-73eaa1933132",
+    "response_id": "chatcmpl-EtGYBaYyKlVZfruSm2YviX25GbZSc",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 636,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4250,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3147,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5056
+    }
+  },
+  "received_at": "2026-12-09T18:35:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "major",
+        "source_quote": "If anything, it should be better.",
+        "suggested_fix": "Ikiwa kuna tofauti yoyote, ubora wa mahubiri katika makanisa kama yetu unapaswa kuwa bora zaidi.",
+        "translation_quote": "Ikiwa chochote, unapaswa kuwa bora zaidi."
+      },
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "conventional churches with professionally trained ministers",
+        "suggested_fix": "makanisa ya kimapokeo yenye wahudumu waliofunzwa kitaaluma",
+        "translation_quote": "makanisa ya kawaida yenye wahudumu waliofunzwa kitaaluma"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

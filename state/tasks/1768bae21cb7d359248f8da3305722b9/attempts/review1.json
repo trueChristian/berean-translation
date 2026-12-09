@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «“Творящий истину…»\",\"severity\":\"major\",\"source_quote\":\"“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”\",\"suggested_fix\":\"«Творящий добро приходит к свету, дабы явны были дела его, потому что они в Боге соделаны»\",\"translation_quote\":\"«Творящий истину идёт к свету, дабы явны были дела его, потому что они в Боге соделаны»\"},{\"location\":\"HTML, список цитат, пункт 6\",\"severity\":\"major\",\"source_quote\":\"“We live in the Spirit.”\",\"suggested_fix\":\"«Мы живём в Духе»\",\"translation_quote\":\"«Мы живём духом»\"},{\"location\":\"HTML, список цитат, пункт 9\",\"severity\":\"major\",\"source_quote\":\"“Thou hast wrought all our deeds in us.”\",\"suggested_fix\":\"«Ты совершил все дела наши в нас»\",\"translation_quote\":\"«Ты совершил все дела наши»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1175,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ad2745b7d544ab0ad0f9c8edffb20fb4686f6836af3abc93f07b7506e592072",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 527,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5909
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

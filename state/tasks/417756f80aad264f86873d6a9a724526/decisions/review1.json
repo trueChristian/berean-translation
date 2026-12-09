@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 7–8: Hosea 4:1 quotation and its explanation",
+      "severity": "major",
+      "source_quote": "“there is no truth, nor mercy, nor knowledge of God in the land” ... “There is no truth, and there is no mercy in the land.”",
+      "suggested_fix": "Replace “trou of liefde” in the Hosea quotation with “waarheid of barmhartigheid” and replace “liefde” with “barmhartigheid” in the following explanation, preserving the existing HTML structure.",
+      "translation_quote": "“daar is geen trou of liefde of kennis van God in die land nie” ... “Daar is geen waarheid en daar is geen liefde in die land nie.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

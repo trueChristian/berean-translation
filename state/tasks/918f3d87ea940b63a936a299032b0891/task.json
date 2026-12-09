@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8438
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 921,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 656,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8792,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7689,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9713
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Kifungu cha 3",
+      "severity": "major",
+      "source_quote": "“Church of England” serving as youth workers",
+      "suggested_fix": "Kanisa la Anglikana” tukihudumu kama wafanyakazi wa vijana",
+      "translation_quote": "“Kanisa la Uingereza” tukihudumu kama wafanyakazi wa vijana"
+    },
+    {
+      "location": "Vifungu vya 3 na 6",
+      "severity": "major",
+      "source_quote": "“charismatic confusion” (kifungu cha 3); “the charismatic world has taken over the DRC” (kifungu cha 6)",
+      "suggested_fix": "Tumia “machafuko ya karismatiki” katika kifungu cha 3 na “ulimwengu wa karismatiki umetawala DRC” katika kifungu cha 6; “charismatic” haimaanishi moja kwa moja “Pentecostal.”",
+      "translation_quote": "“machafuko mengi ya kipentekoste” (kifungu cha 3); “ulimwengu wa kipentekoste umetawala DRC” (kifungu cha 6)"
+    }
+  ],
   "id": "918f3d87ea940b63a936a299032b0891",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d422ead759352d452824af94b236e6b892c10f446cc6f87ea6d9fad7dbe061ef.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089875,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
   "translation_model_actual": "gpt-6-luna"

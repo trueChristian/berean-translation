@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“common swearers”",
+      "suggested_fix": "Consider «persone che bestemmiano abitualmente» or «persone che usano abitualmente un linguaggio volgare», according to the intended sense.",
+      "translation_quote": "«bestemmiatori abituali»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

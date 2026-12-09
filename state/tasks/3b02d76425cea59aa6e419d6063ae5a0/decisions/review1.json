@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Ένα άλλο Σαββατοκύριακο»",
+      "severity": "major",
+      "source_quote": "“...they proved to be angels unawares.”",
+      "suggested_fix": "«...και αποδείχθηκαν άγγελοι που φιλοξενήσαμε χωρίς να το γνωρίζουμε.»",
+      "translation_quote": "«...και αποδείχθηκαν άγγελοι χωρίς να το ξέρουν.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

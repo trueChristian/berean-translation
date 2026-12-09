@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "44b8bd8e-77dd-48eb-a294-375528f1c4b1",
+    "response_id": "chatcmpl-EtGZ7uVQcQwoXYiYwjoDjK4ZpPdMK",
+    "usage": {
+      "completion_tokens": 664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3594,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2491,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4258
+    }
+  },
+  "received_at": "2026-12-09T18:35:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“bring the articles and art work more to date a little bit”",
+        "suggested_fix": "Replace “meer byderwets te maak” with “’n bietjie meer op datum te bring” to convey updating the articles and artwork, rather than making them fashionable.",
+        "translation_quote": "“die artikels en kunswerke ’n bietjie meer byderwets te maak”"
+      },
+      {
+        "location": "Financial table, Building Improvements row",
+        "severity": "minor",
+        "source_quote": "“Building Improvements”",
+        "suggested_fix": "Correct “Geb verbeterings” to “Gebouverbeterings”.",
+        "translation_quote": "“Geb verbeterings”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

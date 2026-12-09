@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:34:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, párrafo que comienza «El Apóstol da el remedio»\",\"severity\":\"minor\",\"source_quote\":\"“The Reward to Whom we look for all things that were done through Him and unto Him.”\",\"suggested_fix\":\"«la Recompensa a quien acudimos por todo lo que se hizo por medio de él y para él»\",\"translation_quote\":\"«la Recompensa a quien esperamos por todo lo que se hizo por medio de él y para él»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 477,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a5a9d83b197b358b76fe372515fc360d45f6e52af955d47731168c73946e282",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4934,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3831,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5580
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

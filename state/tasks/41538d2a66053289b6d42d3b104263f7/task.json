@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8150
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1099,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 826,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8504,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7401,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9603
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «Πόσα εξαρτώνται από αυτό το είδος προσευχής…»; Samuel Brengle quotation",
+      "severity": "major",
+      "source_quote": "“...by persevering, prevailing knee-work in the closet.”",
+      "suggested_fix": "Replace «μέσα στο ταμείο» with «στο ιδιαίτερο δωμάτιο προσευχής» to convey the private place of prayer meant by “the closet.”",
+      "translation_quote": "«...με επίμονη, νικηφόρα προσευχή στα γόνατα, μέσα στο ταμείο»."
+    },
+    {
+      "location": "Paragraph beginning «Προσεύχονταν με ενότητα…»",
+      "severity": "minor",
+      "source_quote": "“They prayed with godly fear: ‘fear came upon every soul.’”",
+      "suggested_fix": "Replace «με ευσέβεια» with «με ευλαβή φόβο» to retain the source’s emphasis on fear.",
+      "translation_quote": "«Προσεύχονταν με ευσέβεια: “φόβος κατέλαβε κάθε ψυχή”»."
+    }
+  ],
   "id": "41538d2a66053289b6d42d3b104263f7",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ell",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/87ae4df4fbf2ff7ee4529416d7ed7ddfc11edcbe56d028bd5f03be2a644ca606.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
   "translation_model_actual": "gpt-6-luna"

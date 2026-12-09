@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 4",
+      "severity": "minor",
+      "source_quote": "I am only one agent in what is growing to be a multitude.",
+      "suggested_fix": "Saya hanyalah salah satu alat dalam gerakan yang kian berkembang menjadi gerakan banyak orang.",
+      "translation_quote": "Saya hanyalah salah satu alat dalam sesuatu yang berkembang menjadi suatu kerumunan besar."
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "(Fresh from the Welch Revival of 1904)",
+      "suggested_fix": "(Baru saja mengalami Kebangunan Rohani Wales tahun 1904)",
+      "translation_quote": "(Langsung dari Kebangunan Rohani Wales tahun 1904)"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ecb0af12-8c9a-4e28-9061-688844ba5f73",
+    "response_id": "chatcmpl-EtGYlrZFmvl3Ze1h03KK4ISKTznnC",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 452,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13245
+    }
+  },
+  "received_at": "2026-12-09T18:35:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prayer section, Hebrews 13:15 quotation",
+        "severity": "major",
+        "source_quote": "“the fruit of our lips giving thanks to his name”",
+        "suggested_fix": "«fruto de nuestros labios que dan gracias a su nombre»",
+        "translation_quote": "«fruto de labios que confiesan su nombre»"
+      },
+      {
+        "location": "In Summary, paragraph beginning “Jesús se preparó”",
+        "severity": "major",
+        "source_quote": "“Jesus prepared over eighteen years for His three years of ministry”",
+        "suggested_fix": "«Jesús se preparó durante dieciocho años para sus tres años de ministerio»",
+        "translation_quote": "«Jesús se preparó durante más de dieciocho años para sus tres años de ministerio»"
+      },
+      {
+        "location": "Final paragraph, sentence beginning “Gemanemos”",
+        "severity": "minor",
+        "source_quote": "“Let’s germinate”",
+        "suggested_fix": "«Germinemos: muramos a nosotros mismos y brotemos hacia una vida nueva.»",
+        "translation_quote": "«Gemanemos: muramos a nosotros mismos y brotemos hacia una vida nueva.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

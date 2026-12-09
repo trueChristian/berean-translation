@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «ذات يوم، وأنا في طريقي إلى الكنيسة»\",\"severity\":\"minor\",\"source_quote\":\"“With hurt feelings I look inward at me and my problems.”\",\"suggested_fix\":\"«حين أكون مجروح المشاعر، أنظر إلى الداخل، إلى نفسي ومشكلاتي.»\",\"translation_quote\":\"«فعندما تؤذيني المشاعر، أنظر إلى الداخل، إلى نفسي ومشكلاتي.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 529,
+    "content_evidence_truncated": false,
+    "content_sha256": "d079d06403fdf6644a631b1f6e05df6ae08e8f2ae7e3634db4d3c60d480de65e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7169
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

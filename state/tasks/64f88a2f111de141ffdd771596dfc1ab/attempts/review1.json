@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf yang mengutip Ibrani 12:11, kalimat setelah kutipan\",\"severity\":\"minor\",\"source_quote\":\"You can always count on God to make the “afterward” of difficulty, if rightly overcome, a thousand times richer than the “forward.”\",\"suggested_fix\":\"Kamu selalu dapat mengandalkan Allah untuk menjadikan “sesudahnya” dari kesukaran—jika diatasi dengan benar—seribu kali lebih kaya daripada “masa yang akan datang.”\",\"translation_quote\":\"Kamu selalu dapat mengandalkan Allah untuk menjadikan “sesudahnya” dari kesukaran—jika diatasi dengan benar—seribu kali lebih kaya daripada “sebelumnya”.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 699,
+    "content_evidence_truncated": false,
+    "content_sha256": "f7e9dc33552560d61d488200d438f44d684c1628f4445a7e29e1b0a27027a74d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6504,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5401,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7197
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

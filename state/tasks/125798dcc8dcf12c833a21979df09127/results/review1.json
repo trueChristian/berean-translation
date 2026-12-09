@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf39f48c-42d8-4c4f-b936-8faad5035591",
+    "response_id": "chatcmpl-EtGYT5kpFEp4NsSpvBtxA24YL0Yz7",
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 373,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4962,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3859,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5488
+    }
+  },
+  "received_at": "2026-12-09T18:34:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "두 번째 지침, 2번 항목",
+        "severity": "minor",
+        "source_quote": "A peevish, froward mind is like a sore and ulcerated member",
+        "suggested_fix": "성미가 까다롭고 고집스러운 마음은 만지기만 해도 아픈 종기가 나고 헐어 버린 신체 부위와 같습니다.",
+        "translation_quote": "성미가 까다롭고 고집스러운 마음은 만지기만 해도 아픈 종기 나고 헐어 버린 신체 부위와 같습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

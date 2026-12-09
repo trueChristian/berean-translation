@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "28826f43-ed62-41b7-a3b5-8938d7352f0a",
+    "response_id": "chatcmpl-EtGYlnlvY3qHbQrxdWDSnnShY6TSx",
+    "usage": {
+      "completion_tokens": 664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11606,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10503,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12270
+    }
+  },
+  "received_at": "2026-12-09T18:36:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম উদ্ধৃতির পরের দ্বিতীয় শাস্ত্র-উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "“And when they had ordained them elders in every church... (Ro 13:23)”",
+        "suggested_fix": "উদ্ধৃতির শেষে “(প্রেরিত 14:23)” লিখুন। উদ্ধৃতিটি প্রেরিত 14:23-এর; রোমীয় 13:23 নয়।",
+        "translation_quote": "“আর প্রত্যেক মণ্ডলীতে তাঁদের প্রাচীন নিযুক্ত করে... (রো 13:23)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

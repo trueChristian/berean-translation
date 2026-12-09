@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Erster Punkt, Absatz mit Jakobus-Zitat\",\"severity\":\"major\",\"source_quote\":\"Jas. 1: 2627\",\"suggested_fix\":\"Jak. 1,26–27\",\"translation_quote\":\"Jak. 1: 2627\"},{\"location\":\"Zweiter Punkt, Absatz mit Jesu Aufforderung\",\"severity\":\"major\",\"source_quote\":\"Matt. 111 :29\",\"suggested_fix\":\"Mt. 11,29\",\"translation_quote\":\"Mt. 111 :29\"},{\"location\":\"Dritter Punkt, Absatz mit dem Zitat aus dem Korintherbrief\",\"severity\":\"major\",\"source_quote\":\"11 Cor. 3:3\",\"suggested_fix\":\"2. Kor. 3,3\",\"translation_quote\":\"11 Kor. 3:3\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 593,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1cda9efcc9426490d9c11ba30298af3b9f485a92d1dd5dc3feb85fd2a1eea4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 924,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7297
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

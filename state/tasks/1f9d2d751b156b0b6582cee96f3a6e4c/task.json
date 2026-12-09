@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "7eefc07d06492414f145cf354a7cf5e0a36c625456e6e8cafec97bede77e11af",
   "base_metadata_sha256": "be9a181fab9b73eaa85ed121c2af2e4bc32d409e45f3817d90b2f8f95b353e8f",
-  "batch": "ba5dbef064f7437eaf52e64125a35702",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 12181
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 710,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 452,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12535,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11432,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13245
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Prayer section, Hebrews 13:15 quotation",
+      "severity": "major",
+      "source_quote": "“the fruit of our lips giving thanks to his name”",
+      "suggested_fix": "«fruto de nuestros labios que dan gracias a su nombre»",
+      "translation_quote": "«fruto de labios que confiesan su nombre»"
+    },
+    {
+      "location": "In Summary, paragraph beginning “Jesús se preparó”",
+      "severity": "major",
+      "source_quote": "“Jesus prepared over eighteen years for His three years of ministry”",
+      "suggested_fix": "«Jesús se preparó durante dieciocho años para sus tres años de ministerio»",
+      "translation_quote": "«Jesús se preparó durante más de dieciocho años para sus tres años de ministerio»"
+    },
+    {
+      "location": "Final paragraph, sentence beginning “Gemanemos”",
+      "severity": "minor",
+      "source_quote": "“Let’s germinate”",
+      "suggested_fix": "«Germinemos: muramos a nosotros mismos y brotemos hacia una vida nueva.»",
+      "translation_quote": "«Gemanemos: muramos a nosotros mismos y brotemos hacia una vida nueva.»"
+    }
+  ],
   "id": "1f9d2d751b156b0b6582cee96f3a6e4c",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "spa",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/6d8ebb1fc28905890c456493d0be2452d8dbd53cf000298b982d45f9fe0ed10a.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.128499,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

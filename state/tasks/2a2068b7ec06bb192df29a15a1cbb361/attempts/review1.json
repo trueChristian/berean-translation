@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"major\",\"source_quote\":\"and been baptized upon his faith\",\"suggested_fix\":\"وقد اعتمد بناءً على إيمانه\",\"translation_quote\":\"واعتمد على إيمانه\"},{\"location\":\"الفقرة الأخيرة\",\"severity\":\"minor\",\"source_quote\":\"May the Lord enlighten those who are in such blindness!\",\"suggested_fix\":\"لينر الرب عيون الذين يعيشون في مثل هذا العمى!\",\"translation_quote\":\"لعل الرب ينير عيون الذين يعيشون في مثل هذا العمى!\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "5381049a5c36625acc0623a43f146a8d80ccafe68752aec39afe2f23e85102cb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 439,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1602,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3288
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “He boldly preached against moral corruption”",
+      "severity": "major",
+      "source_quote": "“asserted that unbaptised children were not damned”",
+      "suggested_fix": "Replace “बपतिस्मा न पाए बच्चे दंडित नहीं होते” with “बपतिस्मा न पाए बच्चे नरक-दंड के भागी नहीं होते” to preserve the claim about damnation.",
+      "translation_quote": "“बपतिस्मा न पाए बच्चे दंडित नहीं होते”"
+    },
+    {
+      "location": "Paragraph beginning “Yet Zwingli found it quite difficult”",
+      "severity": "minor",
+      "source_quote": "“it was considered normal and even unavoidable for priests to behave promiscuously”",
+      "suggested_fix": "Replace “पुरोहितों का व्यभिचारी व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था” with “पुरोहितों का स्वच्छंद यौन व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था” to retain the broader meaning of “promiscuously.”",
+      "translation_quote": "“पुरोहितों का व्यभिचारी व्यवहार सामान्य और यहाँ तक कि अपरिहार्य माना जाता था”"
+    },
+    {
+      "location": "Paragraph beginning “He began his censure of this little group”",
+      "severity": "minor",
+      "source_quote": "“The Radicals retorted back with accusations equally severe.”",
+      "suggested_fix": "Correct the agreement to “उग्रवादियों ने भी उतने ही कठोर आरोप लगाकर जवाब दिया।”",
+      "translation_quote": "“उग्रवादियों ने भी उतनी ही कठोर आरोपों से जवाब दिया।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

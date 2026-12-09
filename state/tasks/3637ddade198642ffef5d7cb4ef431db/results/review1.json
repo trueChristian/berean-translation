@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d46b9fa-1970-4cdd-9faf-5abd2a387968",
+    "response_id": "chatcmpl-EtGYqacTEV7lnC6Ci0ibZX0JjuIE9",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 545,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7649
+    }
+  },
+  "received_at": "2026-12-09T18:35:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “The difference lies in completely trusting the Master,” in the sentence about wanting peace again",
+        "severity": "major",
+        "source_quote": "“I wanted an open heaven and a happy heart again.”",
+        "suggested_fix": "“আবার স্বর্গের দ্বার উন্মুক্ত হোক এবং আনন্দিত হৃদয় ফিরে আসুক—এটাই চেয়েছিলাম।”",
+        "translation_quote": "“আবার খোলা আকাশের নিচে থাকতে ও আনন্দিত হৃদয় ফিরে পেতে চাইলাম।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

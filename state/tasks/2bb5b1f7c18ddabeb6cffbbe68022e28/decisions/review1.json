@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo 2",
+      "severity": "major",
+      "source_quote": "“milling about or driving around on little three-wheeled bikes”",
+      "suggested_fix": "“circulando por ali ou andando em pequenas bicicletas de três rodas”",
+      "translation_quote": "“circulando a pé ou andando em pequenas bicicletas de três rodas”"
+    },
+    {
+      "location": "HTML, parágrafo 3",
+      "severity": "major",
+      "source_quote": "“a local fellowship”",
+      "suggested_fix": "“uma congregação local”",
+      "translation_quote": "“numa comunhão local”"
+    },
+    {
+      "location": "HTML, parágrafo 5",
+      "severity": "major",
+      "source_quote": "“early Christian trials and martyrs”",
+      "suggested_fix": "“relatos dos sofrimentos dos primeiros cristãos e dos mártires”",
+      "translation_quote": "“histórias dos primeiros cristãos perseguidos e mártires”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

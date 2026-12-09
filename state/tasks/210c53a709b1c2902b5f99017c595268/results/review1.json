@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c588cb07-5e2a-49d9-b76b-af22ddf0a991",
+    "response_id": "chatcmpl-EtGYvVEZgIw3WzCd8nCTyE2t33mxt",
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14190
+    }
+  },
+  "received_at": "2026-12-09T18:35:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Fru Spänd, beskrivning av vad som kan göra henne missnöjd",
+        "severity": "minor",
+        "source_quote": "a husband that is not toeing the line",
+        "suggested_fix": "en man som inte rättar sig efter reglerna",
+        "translation_quote": "en man som inte håller sig i skinnet"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

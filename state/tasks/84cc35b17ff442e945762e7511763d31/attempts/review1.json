@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“common swearers”\",\"suggested_fix\":\"Consider «persone che bestemmiano abitualmente» or «persone che usano abitualmente un linguaggio volgare», according to the intended sense.\",\"translation_quote\":\"«bestemmiatori abituali»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 366,
+    "content_evidence_truncated": false,
+    "content_sha256": "4858fb50bb0a18e1b7a4b779a85c54854479addf5d01c7653b85ad21a71bf2c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6464,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5361,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7328
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

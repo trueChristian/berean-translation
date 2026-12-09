@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “He that doeth good…”\",\"severity\":\"major\",\"source_quote\":\"“He that doeth good cometh to the light, that his deeds may be made manifest that they are wrought in God.”\",\"suggested_fix\":\"Replace ״העושה את האמת בא אל האור״ with ״העושה טוב בא אל האור״, preserving the source’s meaning “does good.”\",\"translation_quote\":\"״העושה את האמת בא אל האור, למען ייגלו מעשיו, כי נעשו באלוהים.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 590,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7ea80bc1551f3088225925539b45d2bcb0d14ab361371a67dcd062d8f04e786",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5134,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4031,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5801
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

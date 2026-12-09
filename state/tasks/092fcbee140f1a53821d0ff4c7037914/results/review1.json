@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d070b1e6-bc81-4628-85c9-ca81b19fbeb5",
+    "response_id": "chatcmpl-EtGYJB4qxrvkETEU0oNCmLMPEehUK",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7481,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6378,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8280
+    }
+  },
+  "received_at": "2026-12-09T18:34:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "효력 있는 기도 섹션, 첫 문단",
+        "severity": "major",
+        "source_quote": "“Seek, knock, ask and ye shall!”",
+        "suggested_fix": "“찾으라, 두드리라, 구하라. 그러면 너희에게 주실 것이다!”",
+        "translation_quote": "“구하라, 두드리라, 청하라. 그러면 너희에게 주실 것이다!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f47a3783-3395-433b-9c09-feecb4c34178",
+    "response_id": "chatcmpl-EtGYYS8FSDqK3aLxqNbunp3ur4lE2",
+    "usage": {
+      "completion_tokens": 870,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7066
+    }
+  },
+  "received_at": "2026-12-09T18:34:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third paragraph, quotation about Addison’s birth",
+        "severity": "minor",
+        "source_quote": "“he was laid out for dead as soon as he was born.”",
+        "suggested_fix": "«han ble lagt frem som død straks han var født»",
+        "translation_quote": "«han ble lagt til side som død straks han var født»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문 3단락, 로마서 2:20 인용 뒤",
+      "severity": "major",
+      "source_quote": "“For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
+      "suggested_fix": "인용문 끝에 빠진 성경 구절 내용을 덧붙여 번역하십시오. 예: “이는 사람이 자기 집을 다스릴 줄 알지 못하면 어찌 하나님의 교회를 돌보리요?”",
+      "translation_quote": "“사람이 자기 집을 다스릴 줄 알지 못하면 어찌 하나님의 교회를 돌보리요?”(디모데전서 3:5, 6)."
+    },
+    {
+      "location": "본문 마지막 단락, 욥기 1:5 인용",
+      "severity": "major",
+      "source_quote": "“rose up early in the morning and offered burnt offerings according to the number of them all” (Job 1:5).",
+      "suggested_fix": "‘아침 일찍 일어났다’는 내용을 인용문에 포함하십시오. 예: “아침 일찍 일어나 그들의 수대로 번제를 드렸으니”",
+      "translation_quote": "“그들의 명수대로 번제를 드렸으니”(욥기 1:5)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

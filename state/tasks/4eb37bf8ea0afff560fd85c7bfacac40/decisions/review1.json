@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, final paragraph",
+      "severity": "major",
+      "source_quote": "“let potsherds of the earth strive for such earthly vanities”",
+      "suggested_fix": "Vervang “laat de aarden pottenbakkers strijden om zulke aardse ijdelheden” door “laat de aarden potscherven strijden om zulke aardse ijdelheden”.",
+      "translation_quote": "“laat de aarden pottenbakkers strijden om zulke aardse ijdelheden”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

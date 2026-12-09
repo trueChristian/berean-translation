@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title; final poem stanza, last line\",\"severity\":\"minor\",\"source_quote\":\"Thine All in All / “I am thine All in All.”\",\"suggested_fix\":\"Use a natural Arabic rendering meaning “I am everything to you,” for example: title «أنا كلُّ شيءٍ لك» and final line «أنا لك كلُّ شيء.»\",\"translation_quote\":\"أنا لك كلُّ شيءٍ في الكل\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 453,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5e73adffa99921f07ffb24829280a4a8e170ffafe3f6dffe80cc94011f55dfe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 738,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3981
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

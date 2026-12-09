@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First numbered section, paragraph citing James 1",
+      "severity": "major",
+      "source_quote": "Jas. 1: 2627",
+      "suggested_fix": "Jak. 1:26-27",
+      "translation_quote": "Jak. 1: 2627"
+    },
+    {
+      "location": "Second numbered section, paragraph citing Matthew",
+      "severity": "major",
+      "source_quote": "Matt. 111 :29",
+      "suggested_fix": "Matt. 11:29",
+      "translation_quote": "Matt. 111 :29"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

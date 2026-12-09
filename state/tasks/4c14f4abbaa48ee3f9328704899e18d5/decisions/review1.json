@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo tra parentesi",
+      "severity": "minor",
+      "source_quote": "the many verses of Scripture",
+      "suggested_fix": "«i molti versetti della Scrittura»",
+      "translation_quote": "«le molte versetti della Scrittura»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

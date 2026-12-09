@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:35:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ο Κλήμης της Ρώμης — δεύτερο στοιχείο λίστας\",\"severity\":\"major\",\"source_quote\":\"“they appointed those ministers already mentioned”\",\"suggested_fix\":\"«διόρισαν τους προαναφερθέντες λειτουργούς»\",\"translation_quote\":\"«διόρισαν τους προαναφερθέντες διακόνους και πρεσβυτέρους»\"},{\"location\":\"Παράγραφος μετά τα αποσπάσματα του Κλήμη — πρόταση για τη χειροτονημένη διακονία\",\"severity\":\"major\",\"source_quote\":\"“since our assembly had ordained ministry”\",\"suggested_fix\":\"«αφού η σύναξή μας είχε χειροτονημένη διακονία»\",\"translation_quote\":\"«αφού η σύναξή μας είχε χειροτονημένους διακόνους»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 963,
+    "content_evidence_truncated": false,
+    "content_sha256": "96415d10f1b9e6dbfbb80f11425f883c891a7ecf81d171dfbb8ea1cccae42063",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25305,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24202,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26296
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

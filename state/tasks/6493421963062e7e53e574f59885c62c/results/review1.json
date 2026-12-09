@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5863058d-f7fb-4515-bb93-d939b7ae5ec6",
+    "response_id": "chatcmpl-EtGYywsLaRLCwVlyLpPOPTGoIKt3C",
+    "usage": {
+      "completion_tokens": 926,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6115,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5012,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7041
+    }
+  },
+  "received_at": "2026-12-09T18:35:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Η ακαθαρσία στη ζωή…»",
+        "severity": "minor",
+        "source_quote": "“That he might sanctify it, having cleansed it by the washing of water with the word”",
+        "suggested_fix": "«Για να την αγιάσει, αφού την καθάρισε με το λουτρό του νερού μέσω του λόγου»",
+        "translation_quote": "«Για να την αγιάσει, αφού την καθάρισε με το λούσιμο του νερού με τον λόγο»"
+      },
+      {
+        "location": "Final paragraph beginning «Επίσκοποι…»",
+        "severity": "minor",
+        "source_quote": "“Sunday-school superintendents, Sunday-school teachers”",
+        "suggested_fix": "«διευθυντές και δάσκαλοι των Κυριακών σχολείων»",
+        "translation_quote": "«διευθυντές και δάσκαλοι Κυριακών σχολείων»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

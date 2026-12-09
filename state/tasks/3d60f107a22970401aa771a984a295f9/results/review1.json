@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0277ba19-3f62-4f3e-823b-b92c6f902b9c",
+    "response_id": "chatcmpl-EtGYwHyesUwq1zwDPehD2We4h4anL",
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 791,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7088,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5985,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7976
+    }
+  },
+  "received_at": "2026-12-09T18:35:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "EFFECTUAL PRAYER, first paragraph",
+        "severity": "minor",
+        "source_quote": "he is a rewarder of them that diligently seek him",
+        "suggested_fix": "«han lønner dem som oppriktig søker ham»",
+        "translation_quote": "han lønner dem som søker ham"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

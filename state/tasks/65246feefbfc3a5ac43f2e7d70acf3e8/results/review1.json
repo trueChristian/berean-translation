@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cc3d31a4-9080-4778-8e94-5e1d9e20327f",
+    "response_id": "chatcmpl-EtGYkOWO9mz6tqhWm1EgFbs9Oi7Fz",
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2722,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1619,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3290
+    }
+  },
+  "received_at": "2026-12-09T18:35:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 1",
+        "severity": "minor",
+        "source_quote": "“there was a burgomaster who was very bitter”",
+        "suggested_fix": "Ganti “sangat kejam” dengan “sangat penuh kebencian” agar sifat getir atau penuh kebencian dalam sumber tidak bergeser menjadi kejam.",
+        "translation_quote": "“ada seorang wali kota yang sangat kejam”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

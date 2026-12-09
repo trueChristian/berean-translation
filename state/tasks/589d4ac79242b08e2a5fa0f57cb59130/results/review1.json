@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8027291c-65cb-913e-b9c3-9c8dc2c75946",
+    "response_id": "chatcmpl-EtGYolwCQpMcbkQsgWc6vAZbz5GqC",
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 646,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3517
+    }
+  },
+  "received_at": "2026-12-09T18:35:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second paragraph",
+        "severity": "minor",
+        "source_quote": "by open acts of sin",
+        "suggested_fix": "por meio de atos manifestos de pecado",
+        "translation_quote": "por meio de atos públicos de pecado"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
