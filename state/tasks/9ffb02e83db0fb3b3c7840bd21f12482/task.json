@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "78bebe9f675b4795a684e4b2ab607fcb",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -28,9 +27,30 @@
         },
         "total_tokens": 8707
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "correct",
+      "usage": {
+        "completion_tokens": 4944,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 561,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8842,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8839,
+          "cached_tokens": 0
+        },
+        "total_tokens": 13786
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[67]: source /article[1]/p[12] ('end', 'p'); translation /article[1]/p[12]/em[5] ('start', 'em', ())",
+  "failure_kind": "invalid_result",
   "findings": [
     {
       "location": "HTML/metadata contract",
@@ -40,6 +60,7 @@
       "translation_quote": ""
     }
   ],
+  "finished_at": "2026-12-09T16:59:20+00:00",
   "id": "9ffb02e83db0fb3b3c7840bd21f12482",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "ita",
@@ -146,7 +167,7 @@
     "total_reserved_usd": 0.090154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f05616019e15c7b83f485d7ff9f2d8a632279493a07a51d1f91b961fee02c6c5",
   "translation_model_actual": "gpt-6-luna"
