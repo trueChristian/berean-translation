@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e5b9f1ac-ac9b-4323-adf9-9cb8f65c8379",
+    "response_id": "chatcmpl-EtGBznmWxmXn0SEbtEoxuyRCK8mb3",
+    "usage": {
+      "completion_tokens": 319,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 287,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2329,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1226,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2648
+    }
+  },
+  "received_at": "2026-12-09T18:00:42+00:00",
+  "result": {
+    "findings": [],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

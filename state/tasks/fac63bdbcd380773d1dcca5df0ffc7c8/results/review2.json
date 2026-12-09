@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc7d6e12-f420-4458-b7ee-6b0aad5a5d1d",
+    "response_id": "chatcmpl-EtGCKHq9McWChD9Xseoyp9PVbE7hu",
+    "usage": {
+      "completion_tokens": 548,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 454,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1917,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 814,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2465
+    }
+  },
+  "received_at": "2026-12-09T18:00:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, line 2",
+        "severity": "minor",
+        "source_quote": "Pierce the clouds of nature’s night;",
+        "suggested_fix": "Deurboor die wolke van die natuur se nag;",
+        "translation_quote": "Deurboor die wolke van die nag van die natuur;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

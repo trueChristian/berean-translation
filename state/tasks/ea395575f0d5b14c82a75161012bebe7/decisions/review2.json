@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lirik, bait pertama, baris 2",
+      "severity": "minor",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "Tembuslah awan yang menyelimuti malam alam;",
+      "translation_quote": "Tembuslah awan malam alam;"
+    },
+    {
+      "location": "Lirik, bait pertama, baris 8",
+      "severity": "minor",
+      "source_quote": "Man can wish, or God can send.",
+      "suggested_fix": "Yang dapat diinginkan manusia, atau dikirimkan Allah.",
+      "translation_quote": "Yang dapat diharapkan manusia, atau dikirimkan Allah."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

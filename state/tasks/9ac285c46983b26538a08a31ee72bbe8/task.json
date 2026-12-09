@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 3402
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 691,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 582,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2527,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1424,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3218
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[33]: source /article[1]/div[1]/p[2]/br[14] ('start', 'br', ()); translation /article[1]/div[1]/p[2] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Poema, strofa finale",
+      "severity": "minor",
+      "source_quote": "With His two-edged sword / Cuts open my heart",
+      "suggested_fix": "Con la Sua spada a doppio taglio / Mi squarcia il cuore",
+      "translation_quote": "Con la Sua spada a doppio taglio, / Mi apre il cuore"
     }
   ],
+  "finished_at": "2026-12-09T18:00:39+00:00",
   "id": "9ac285c46983b26538a08a31ee72bbe8",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "ita",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3d7397f9a887db725d3e3668b0e00d4547af71e390fde47dcac5de9e1c78ada4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.086225,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 8369
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 810,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 672,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5706,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4603,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6516
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[44]: source /article[1]/section[1]/p[5] ('end', 'p'); translation /article[1]/section[1]/p[5]/em[3] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Письмо из Троя, абзац о статье об Эндрю Мюррее",
+      "severity": "minor",
+      "source_quote": "I was not aware of the standards of excellence by which he guided his home.",
+      "suggested_fix": "Я не знала о высоких стандартах, которыми он руководствовался, ведя семейную жизнь.",
+      "translation_quote": "Я не знала, какими высокими принципами он руководствовался в семейной жизни."
     }
   ],
+  "finished_at": "2026-12-09T18:00:39+00:00",
   "id": "98425b98ea8cab988696787494822d73",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "rus",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4c345c4b63ef8989ed62d9e71c0ac417d3ef1ca53720f8979481b10b9e325087.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.088104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d80b249758dffc3eb9b286d4cb4614a552c6212680811ad4f369a0573b0dfa7a",
   "translation_model_actual": "gpt-6-luna"

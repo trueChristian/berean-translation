@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "96a71040-584f-47ea-888e-09c6cadeeab1",
+    "response_id": "chatcmpl-EtGBzlR2REHOdfbvBYuDYTPQ3N7FS",
+    "usage": {
+      "completion_tokens": 1037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 784,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8182,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7079,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9219
+    }
+  },
+  "received_at": "2026-12-09T18:00:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Ilionekana kuwa jambo la ajabu…”",
+        "severity": "minor",
+        "source_quote": "“there couldn’t help but be something romantic about the whole thing.”",
+        "suggested_fix": "Replace “kulikuwa na jambo la kimapenzi katika yote hayo” with “kulikuwa na mvuto wa aina ya kimahaba katika yote hayo” to avoid suggesting romantic love.",
+        "translation_quote": "“kulikuwa na jambo la kimapenzi katika yote hayo.”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Hawakujua walipoiona kometi hiyo…”",
+        "severity": "minor",
+        "source_quote": "“When I read the descriptions of these military attacks on the brethren as recorded in the Chronicles, I grimace.”",
+        "suggested_fix": "Replace “nasikitika” with “nakunja uso kwa uchungu” to convey the narrator’s grimace at the descriptions.",
+        "translation_quote": "“Ninaposoma maelezo ya mashambulizi haya ya kijeshi dhidi ya ndugu kama yalivyoandikwa katika Chronicles, nasikitika.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

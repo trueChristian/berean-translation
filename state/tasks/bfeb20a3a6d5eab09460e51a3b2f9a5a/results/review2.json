@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0caa09a0-d3e1-430d-8054-7987a2664890",
+    "response_id": "chatcmpl-EtGCHObF2ej9VRLmXYJ96e3nAHD2d",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9810,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8707,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10669
+    }
+  },
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “প্রিয় সহভারবাহীরা”",
+        "severity": "minor",
+        "source_quote": "“It is this persuasion that makes us desire to move forward carefully”",
+        "suggested_fix": "“এই বিশ্বাসের কারণেই আমরা সতর্কভাবে এগোতে চাই”",
+        "translation_quote": "“এই বিশ্বাসই আমাদের সতর্কভাবে এগোতে ... চায়”"
+      },
+      {
+        "location": "Paragraph beginning “প্রিয় বন্ধুরা, অইহুদীদের মধ্যে”",
+        "severity": "minor",
+        "source_quote": "“which I described above as both exciting and challenging”",
+        "suggested_fix": "“যে কাজকে আমি আগেই রোমাঞ্চকর ও চ্যালেঞ্জিং—দুই-ই বলেছি”",
+        "translation_quote": "“যে কাজকে আমি ওপরের দিকে রোমাঞ্চকর ও চ্যালেঞ্জিং—দুই-ই বলেছি”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

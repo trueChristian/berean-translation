@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "SON CARACTÈRE, citation des Proverbes",
+      "severity": "major",
+      "source_quote": "“Even a child is known by his doings, whether they be good, or whether they be right.”",
+      "suggested_fix": "« L’enfant lui-même se fait connaître par ses actes, qu’ils soient bons ou droits. »",
+      "translation_quote": "« L’enfant lui-même se fait connaître par ses actes, selon que sa conduite est pure et droite. »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

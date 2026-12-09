@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «(كريس أرمسترونغ) هم من بيرو»\",\"severity\":\"minor\",\"source_quote\":\"“you believe in nonresistance”\",\"suggested_fix\":\"استبدل «اللاعنف» بـ«عدم المقاومة» للحفاظ على المعنى المحدد لـ nonresistance.\",\"translation_quote\":\"«أنت تؤمن باللاعنف»\"},{\"location\":\"Paragraph beginning «(كريس أرمسترونغ) هم من بيرو»\",\"severity\":\"minor\",\"source_quote\":\"“I live here in this slum of about 200,000 people”\",\"suggested_fix\":\"يمكن ترجمة «slum» بـ«حي عشوائي فقير» لإبراز دلالة المنطقة الفقيرة المكتظة.\",\"translation_quote\":\"«أعيش هنا في هذا الحي الفقير الذي يقطنه نحو 200,000 شخص»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 879,
+    "content_evidence_truncated": false,
+    "content_sha256": "8cf261a6657e6fcb94338989e950824b7436276d74ec6e16091d9b75d428bd84",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1109,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 890,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8361
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

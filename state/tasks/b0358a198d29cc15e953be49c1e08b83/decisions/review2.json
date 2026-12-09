@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf onder “As daar enige deug is...” (aanhaling uit 2 Petrus)",
+      "severity": "major",
+      "source_quote": "“...him that hath called us to glory and virtue...”",
+      "suggested_fix": "Vertaal die frase as “wat ons tot heerlikheid en deug geroep het” (of ’n ewe getroue formulering), nie asof Hy ons deur sy heerlikheid en deug geroep het nie.",
+      "translation_quote": "“...Hom wat ons geroep het deur sy heerlikheid en deug...”"
+    },
+    {
+      "location": "Paragraaf onder “As daar enige deug is...” (aanhaling uit Jesaja)",
+      "severity": "major",
+      "source_quote": "“I will uphold thee with the right hand of my righteousness.”",
+      "suggested_fix": "Vervang “reddende regterhand” met ’n vertaling van “the right hand of my righteousness”, byvoorbeeld “met my regterhand van geregtigheid”.",
+      "translation_quote": "“Ek hou jou vas met my reddende regterhand.”"
+    },
+    {
+      "location": "Paragraaf onder “As daar enige lof is...” (aanhaling uit 1 Petrus 2:14)",
+      "severity": "major",
+      "source_quote": "“For the praise of them that do well...”",
+      "suggested_fix": "Behoud die verwysing na lof wat verdien word, byvoorbeeld: “...tot lof van dié wat goed doen...”",
+      "translation_quote": "“...as mense wat goed doen...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article HTML, quotation citing Romeine 10:17\",\"severity\":\"minor\",\"source_quote\":\"“Faith cometh by hearing, and hearing by the rhema of God.”\",\"suggested_fix\":\"Verwyder “dus” om die aangehaalde betekenis te behou: “Die geloof is uit die gehoor, en die gehoor is deur die rhema van God.”\",\"translation_quote\":\"“Die geloof is dus uit die gehoor, en die gehoor is deur die rhema van God.”\"},{\"location\":\"Article HTML, both paragraphs mentioning the healing date\",\"severity\":\"minor\",\"source_quote\":\"“I received my healing on December 25th.”; “On December 25th I fell asleep pondering these things.”\",\"suggested_fix\":\"Gebruik in albei plekke die idiomatiese datumvorm “op 25 Desember” en “Op 25 Desember”.\",\"translation_quote\":\"“Ek het my genesing op 25ste Desember ontvang.”; “Op 25ste Desember het ek aan die slaap geraak terwyl ek oor hierdie dinge nagedink het.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 980,
+    "content_evidence_truncated": false,
+    "content_sha256": "321e3affe01d7012b0faa53955808ef2de001c52635e2fb028ece641a20caaac",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1179,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 912,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9189,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8086,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10368
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraaf beginnend ‘Er kwam een moment waarop Mozes terug moest keren…’\",\"severity\":\"major\",\"source_quote\":\"“Now there came a time when it was time for Moses to ‘turn again’ into the camp and face the people; but Joshua didn’t.”\",\"suggested_fix\":\"Wijzig ‘Er kwam een moment waarop Mozes terug moest keren naar het kamp en het volk onder ogen moest komen; maar Jozua niet’ in ‘Er kwam een moment waarop Mozes terugkeerde naar het kamp en het volk onder ogen moest komen; maar Jozua deed dat niet.’\",\"translation_quote\":\"“Er kwam een moment waarop Mozes terug moest keren naar het kamp en het volk onder ogen moest komen; maar Jozua niet.”\"},{\"location\":\"Paragraaf beginnend ‘Misschien was een andere reden waarom Jozua…’\",\"severity\":\"major\",\"source_quote\":\"“Maybe another reason that Joshua ‘departed not out,’ was because he knew he was the leader for the next generation.”\",\"suggested_fix\":\"Vervang ‘niet naar buiten week’ door ‘niet wegging’ of ‘niet vertrok’, zodat de formulering niet suggereert dat Jozua naar buiten week.\",\"translation_quote\":\"“Misschien was een andere reden waarom Jozua ‘niet naar buiten week’ dat hij wist dat hij de leider van de volgende generatie zou zijn.”\"},{\"location\":\"Paragraaf beginnend ‘Op een dag zouden de broze handen…’\",\"severity\":\"major\",\"source_quote\":\"“Are you ready for the eternal responsibility of undying souls to be laid upon you?”\",\"suggested_fix\":\"Vervang ‘onsterfelijke zielen’ door ‘zielen die voor eeuwig voortbestaan’ of ‘onvergankelijke zielen’; ‘onsterfelijke’ verandert de bedoelde betekenis naar zielen die niet kunnen sterven.\",\"translation_quote\":\"“Ben je klaar om de eeuwige verantwoordelijkheid voor onsterfelijke zielen op je te nemen?”\"},{\"location\":\"Paragraaf beginnend ‘We worden niet met een stortvloed…’\",\"severity\":\"major\",\"source_quote\":\"“All these things cause spiritual alertness and sensitivity to dwindle, which in turn slays perseverance and forward movement of the Kingdom of God.”\",\"suggested_fix\":\"Vervang ‘ombrengt’ door bijvoorbeeld ‘doet afnemen’ of ‘ondermijnt’; het origineel zegt dat volharding en de voortgang van Gods Koninkrijk afnemen, niet dat ze worden gedood.\",\"translation_quote\":\"“Dit alles zorgt ervoor dat onze geestelijke waakzaamheid en gevoeligheid afnemen, wat vervolgens de volharding en de voortgang van Gods Koninkrijk ombrengt.”\"},{\"location\":\"Paragraaf beginnend ‘Aan allen van jullie die zich in de positie…’\",\"severity\":\"major\",\"source_quote\":\"“I know this verse doesn’t say these exact four points that I have mentioned above.”\",\"suggested_fix\":\"Wijzig ‘deze vier punten hierboven niet letterlijk noemt’ in ‘deze vier punten die ik hierboven heb genoemd niet letterlijk zegt’; het gaat erom wat het vers zegt, niet om het noemen van punten.\",\"translation_quote\":\"“ik weet dat dit vers deze vier punten hierboven niet letterlijk noemt.”\"},{\"location\":\"Paragraaf beginnend ‘Aan jullie allemaal, ‘Jozua’s’…’\",\"severity\":\"major\",\"source_quote\":\"“As we ‘wait’ our turn, let us not ‘wait’ our time frivolously away.”\",\"suggested_fix\":\"Vervang ‘moeten we onze tijd niet zomaar verkwanselen’ door ‘laten we onze tijd niet gedachteloos verspillen terwijl we wachten’; de vertaling laat de herhaling en het contrast rond ‘wachten’ weg.\",\"translation_quote\":\"“Terwijl we op onze beurt ‘wachten’, moeten we onze tijd niet zomaar verkwanselen.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 3606,
+    "content_evidence_truncated": false,
+    "content_sha256": "8158a4e26712a79f995756cb582324c8d3b18749c4563d5c78e2115de9f0d14f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11121
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

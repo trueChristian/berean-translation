@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 17143
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 893,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 692,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11630,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10527,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12523
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[276]: source /article[1]/section[1]/ol[1]/li[11]/em[1] ('start', 'em', ()); translation /article[1]/section[1]/ol[1]/li[11] ('end', 'li')",
-      "translation_quote": ""
+      "location": "HTML, paragraph under «Send syndene dine i forveien»; footnote 8 quotation",
+      "severity": "major",
+      "source_quote": "“And if any man sin, we have an advocate with the Father, Jesus Christ the righteous: And he is the propitiation for our sins.”",
+      "suggested_fix": "Remove the added opening sentence «Mine barn, dette skriver jeg til dere for at dere ikke skal synde.» Translate only the quoted material in the source, retaining the existing emphasis and footnote marker.",
+      "translation_quote": "«Mine barn, dette skriver jeg til dere for at dere ikke skal synde. Men om noen synder, har vi en talsmann hos Far, Jesus Kristus, Den rettferdige. Han er en soning for våre synder.»"
     }
   ],
+  "finished_at": "2026-12-09T18:00:34+00:00",
   "id": "36feb9e12afb2b5111038b51ea0434ea",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "nob",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1cc5cb6d153d0474ef0d7e35ee310494c76fbef521c3aab99cfca0c19e8a212.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.091354,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "85a70fe5ad551ef5906702128953ef9f7f9b28b63cbfc43957d29f51c2add448",
   "translation_model_actual": "gpt-6-luna"

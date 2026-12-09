@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b0cc9a9-b5c4-467d-a714-fbad741a443b",
+    "response_id": "chatcmpl-EtGCAbH9ZZJCc0aGMBy7qw9qVbiT4",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6616,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5513,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7341
+    }
+  },
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycke 1, Galaterbrevet 2:20-citatet",
+        "severity": "major",
+        "source_quote": "“I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me”",
+        "suggested_fix": "Översätt med innebörden: ”Jag är korsfäst med Kristus. Ändå lever jag, men inte längre jag själv, utan Kristus lever i mig.”",
+        "translation_quote": "”Jag är korsfäst med Kristus, och nu lever inte längre jag, utan Kristus lever i mig.”"
+      },
+      {
+        "location": "Stycke 5, Romarbrevet 10:1–3-citatet",
+        "severity": "major",
+        "source_quote": "“For they being ignorant of God’s righteousness, and going about to establish their own righteousness”",
+        "suggested_fix": "Ändra till exempelvis: ”De känner inte till Guds rättfärdighet och försöker upprätta sin egen rättfärdighet …”",
+        "translation_quote": "”De känner inte till Guds rättfärdighet, utan försöker upprätta sin egen rättfärdighet …”"
+      },
+      {
+        "location": "Stycke 7, Johannesevangeliet 12:24",
+        "severity": "major",
+        "source_quote": "“Except a corn of wheat fall into the ground and die, it abideth alone”",
+        "suggested_fix": "Ändra till: ”Om ett vetekorn inte faller i jorden och dör, förblir det ensamt.”",
+        "translation_quote": "”Om vetekornet inte faller i jorden och dör, förblir det ett ensamt korn.”"
+      },
+      {
+        "location": "Stycke 9, Lukasevangeliet 9:23",
+        "severity": "major",
+        "source_quote": "“take up his cross daily”",
+        "suggested_fix": "Ändra till: ”ta upp sitt kors dagligen” eller ”varje dag ta upp sitt kors”.",
+        "translation_quote": "”varje dag ta sitt kors”"
+      },
+      {
+        "location": "Stycke 12",
+        "severity": "major",
+        "source_quote": "“There is too much self on the throne for them to submit and commit themselves to a local body”",
+        "suggested_fix": "Ändra till: ”Det finns alltför mycket av jaget på tronen för att de ska underordna sig och engagera sig i en lokal gemenskap …”",
+        "translation_quote": "”Det finns alltför mycket jag på tronen för att de ska underordna sig och engagera sig i en lokal gemenskap …”"
+      },
+      {
+        "location": "Stycke 17, Filipperbrevet 2:5–8-citatet",
+        "severity": "major",
+        "source_quote": "“thought it not robbery to be equal with God”",
+        "suggested_fix": "Återge tanken att Kristus inte betraktade jämlikheten med Gud som något att gripa efter eller utnyttja; använd inte ”segerbyte”.",
+        "translation_quote": "”räknade inte jämlikheten med Gud som segerbyte”"
+      },
+      {
+        "location": "Stycke 19",
+        "severity": "major",
+        "source_quote": "“your good spoken evil of”",
+        "suggested_fix": "Ändra till exempelvis: ”om man talar illa om dig trots det goda du gjort”.",
+        "translation_quote": "”om man talar illa om det goda du gjort”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

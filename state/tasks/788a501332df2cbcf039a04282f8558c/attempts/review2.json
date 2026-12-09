@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Mwanzo 21:33, nukuu ya mwanzo\",\"severity\":\"minor\",\"source_quote\":\"“And Abraham planted a grove in Beersheba”\",\"suggested_fix\":\"“Abrahamu akapanda kijisitu huko Beer-sheba”\",\"translation_quote\":\"“Abrahamu akapanda miti huko Beer-sheba”\"},{\"location\":\"Aya ya 3 na aya ya 7, marejeo ya Waebrania\",\"severity\":\"minor\",\"source_quote\":\"“In the 11th chapter of Hebrews”; “in the eleventh of Hebrews”\",\"suggested_fix\":\"Tumia “sura ya 11” katika marejeo yote mawili, ukihifadhi maandishi ya <sup> kwa muundo uleule.\",\"translation_quote\":\"“sura ya 11<sup>th</sup> ya Waebrania”; “Waebrania sura ya kumi na moja”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 712,
+    "content_evidence_truncated": false,
+    "content_sha256": "5d7c70a836c160d28bb3807f5520802f64f02bf07b6c19e4e87d3e92b5160338",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6556
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88117a76-54ac-425f-9fe3-47725cd60a80",
+    "response_id": "chatcmpl-EtGByKPkDBlDxaJo9libCazba4hb1",
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1740,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 637,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2358
+    }
+  },
+  "received_at": "2026-12-09T18:00:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 3, line 1",
+        "severity": "minor",
+        "source_quote": "If Christ is my life, I'd be burdened with prayer",
+        "suggested_fix": "Wenn Christus mein Leben ist, würde mir das Gebet für andere am Herzen liegen,",
+        "translation_quote": "Wenn Christus mein Leben ist, würde mich das Gebet schwer beschäftigen,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

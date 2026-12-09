@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c768b58e-7ddf-4696-ab3e-472524401067",
+    "response_id": "chatcmpl-EtGC427JXcqjdEfEXYK0yV133awC8",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24222,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23119,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25100
+    }
+  },
+  "received_at": "2026-12-09T18:00:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading “Blaming sin on pain”",
+        "severity": "major",
+        "source_quote": "Blaming sin on pain",
+        "suggested_fix": "Pijn de schuld geven van zonde",
+        "translation_quote": "Zonde de schuld geven van pijn"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

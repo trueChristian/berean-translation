@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70e6c8b2-1556-4569-9564-d4dc052093e1",
+    "response_id": "chatcmpl-EtGBygnY5aHtX6aVcXzPgOL1WzZIU",
+    "usage": {
+      "completion_tokens": 1022,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1900,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4025
+    }
+  },
+  "received_at": "2026-12-09T18:00:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza, line 2",
+        "severity": "minor",
+        "source_quote": "the man at your door",
+        "suggested_fix": "el hombre que está en tu puerta",
+        "translation_quote": "el hombre de tu puerta"
+      },
+      {
+        "location": "Poem, first stanza, line 3",
+        "severity": "minor",
+        "source_quote": "The angry, the ugly",
+        "suggested_fix": "El enojado, el feo",
+        "translation_quote": "El enojado, el desagradable"
+      },
+      {
+        "location": "Poem, third stanza, line 4",
+        "severity": "minor",
+        "source_quote": "The loser, the user",
+        "suggested_fix": "El fracasado, el consumidor de drogas",
+        "translation_quote": "El fracasado, el consumidor"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, paragraph beginning «En 1995…»",
+      "severity": "major",
+      "source_quote": "“I have fallen in many areas of my life. It is my desire to please my Lord, but my child training was awful and my dear husband’s too.”",
+      "suggested_fix": "Replace «la manera en que me criaron fue terrible» with «la manera en que crié a mis hijos fue terrible» (or an equivalent rendering that says her child-rearing was awful).",
+      "translation_quote": "«He fracasado en muchas áreas de mi vida. Deseo agradar a mi Señor, pero la manera en que me criaron fue terrible, y también lo fue la de mi querido esposo.»"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration, and burden”",
+      "suggested_fix": "Replace «preocupaciones» with «cargas» to convey the shared burdens in this context.",
+      "translation_quote": "«un intercambio libre de edificación, inspiración y preocupaciones»"
+    },
+    {
+      "location": "Section 6, salutation",
+      "severity": "minor",
+      "source_quote": "“Dear Editor and Staff,”",
+      "suggested_fix": "Change «Estimados editor y equipo» to «Estimados editor y equipo editorial» or «Estimado editor y equipo», ensuring grammatical agreement.",
+      "translation_quote": "«Estimados editor y equipo:»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,53 @@
         },
         "total_tokens": 4078
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1022,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 838,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3003,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1900,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4025
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[24]: source /article[1]/div[1]/p[3]/br[5] ('start', 'br', ()); translation /article[1]/div[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Poem, first stanza, line 2",
+      "severity": "minor",
+      "source_quote": "the man at your door",
+      "suggested_fix": "el hombre que está en tu puerta",
+      "translation_quote": "el hombre de tu puerta"
+    },
+    {
+      "location": "Poem, first stanza, line 3",
+      "severity": "minor",
+      "source_quote": "The angry, the ugly",
+      "suggested_fix": "El enojado, el feo",
+      "translation_quote": "El enojado, el desagradable"
+    },
+    {
+      "location": "Poem, third stanza, line 4",
+      "severity": "minor",
+      "source_quote": "The loser, the user",
+      "suggested_fix": "El fracasado, el consumidor de drogas",
+      "translation_quote": "El fracasado, el consumidor"
     }
   ],
+  "finished_at": "2026-12-09T18:00:40+00:00",
   "id": "af11865a650f40662615756943e28b99",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "spa",
@@ -148,9 +182,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dae84127f5bcc5698b4f7644de656c6c38c8c774eeb4ded1d185977d91e32ec4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +202,7 @@
     "total_reserved_usd": 0.086569,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04",
   "translation_model_actual": "gpt-6-luna"

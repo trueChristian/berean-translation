@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c3a5f0f-59b9-45d6-beca-a838cdedf7de",
+    "response_id": "chatcmpl-EtGCI47WIlTwnqyVqDrDvERC7N3gk",
+    "usage": {
+      "completion_tokens": 1183,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1019,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 27414,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 26311,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 28597
+    }
+  },
+  "received_at": "2026-12-09T18:00:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "খ্রিষ্টীয় মনোবিজ্ঞান, কার্ল ইয়ুং সম্পর্কে অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“Karl Jung was into the occult and had a familiar spirit that would tell him about the unknown.”",
+        "suggested_fix": "“কার্ল ইয়ুং গুপ্তবিদ্যায় যুক্ত ছিলেন এবং তাঁর এমন এক অশুভ আত্মা ছিল, যা তাঁকে অজানা বিষয় জানাত।”",
+        "translation_quote": "“কার্ল ইয়ুং গুপ্তবিদ্যায় যুক্ত ছিলেন এবং তাঁর একটি পরিচিত আত্মা ছিল, যা তাঁকে অজানা বিষয় জানাত।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

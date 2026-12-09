@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2372dfce-b0df-4020-9e88-ebb3355b8192",
+    "response_id": "chatcmpl-EtGC4innlJq21jp5itLSCuXQosjqM",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 537,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13665,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12562,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14577
+    }
+  },
+  "received_at": "2026-12-09T18:00:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section “Όσα είναι δίκαια...”, first paragraph",
+        "severity": "major",
+        "source_quote": "“The word just, in this instance, means righteous rather than according to justice.”",
+        "suggested_fix": "Replace «Η λέξη «δίκαια» εδώ σημαίνει ενάρετα, όχι σύμφωνα με τη δικαιοσύνη» with «Η λέξη “δίκαια” εδώ σημαίνει δίκαια με την έννοια του ενάρετου, όχι σύμφωνα με τη δικαιοσύνη». Later in the paragraph, replace «η ίδια ελληνική λέξη που σημαίνει ενάρετος» with «η ίδια ελληνική λέξη που σημαίνει δίκαιος».",
+        "translation_quote": "“Η λέξη «δίκαια» εδώ σημαίνει ενάρετα, όχι σύμφωνα με τη δικαιοσύνη... Η λέξη που χρησιμοποιείται σε εκείνα τα εδάφια είναι η ίδια ελληνική λέξη που σημαίνει ενάρετος.”"
+      },
+      {
+        "location": "Section “Όσα είναι σεμνά...”, first paragraph",
+        "severity": "minor",
+        "source_quote": "“The Greek word for honest means grave or venerable.”",
+        "suggested_fix": "Clarify that the article refers to the Greek word in the original text: «Η λέξη στο πρωτότυπο ελληνικό κείμενο που αποδίδεται ως “σεμνά” σημαίνει σοβαρά ή αξιοσέβαστα.»",
+        "translation_quote": "“Η ελληνική λέξη που αποδίδεται ως «σεμνά» σημαίνει σοβαρά ή αξιοσέβαστα.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

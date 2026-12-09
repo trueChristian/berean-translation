@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 21514
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 912,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 537,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13665,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12562,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14577
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[29]: source /article[1]/p[9]/em[1] ('start', 'em', ()); translation /article[1]/p[9] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Section “Όσα είναι δίκαια...”, first paragraph",
+      "severity": "major",
+      "source_quote": "“The word just, in this instance, means righteous rather than according to justice.”",
+      "suggested_fix": "Replace «Η λέξη «δίκαια» εδώ σημαίνει ενάρετα, όχι σύμφωνα με τη δικαιοσύνη» with «Η λέξη “δίκαια” εδώ σημαίνει δίκαια με την έννοια του ενάρετου, όχι σύμφωνα με τη δικαιοσύνη». Later in the paragraph, replace «η ίδια ελληνική λέξη που σημαίνει ενάρετος» with «η ίδια ελληνική λέξη που σημαίνει δίκαιος».",
+      "translation_quote": "“Η λέξη «δίκαια» εδώ σημαίνει ενάρετα, όχι σύμφωνα με τη δικαιοσύνη... Η λέξη που χρησιμοποιείται σε εκείνα τα εδάφια είναι η ίδια ελληνική λέξη που σημαίνει ενάρετος.”"
+    },
+    {
+      "location": "Section “Όσα είναι σεμνά...”, first paragraph",
+      "severity": "minor",
+      "source_quote": "“The Greek word for honest means grave or venerable.”",
+      "suggested_fix": "Clarify that the article refers to the Greek word in the original text: «Η λέξη στο πρωτότυπο ελληνικό κείμενο που αποδίδεται ως “σεμνά” σημαίνει σοβαρά ή αξιοσέβαστα.»",
+      "translation_quote": "“Η ελληνική λέξη που αποδίδεται ως «σεμνά» σημαίνει σοβαρά ή αξιοσέβαστα.”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:34+00:00",
   "id": "3bb026990ed967cd13130369921173f3",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "ell",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/55cd37d26e797214865b705de72997f41726167fcb81b01354c97ad983414c62.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.09163,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad683184a55bea933a31f6e5cbd4db6d127ceb276952cacd24a5a2a03b87754c",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eae1eb1c-c09b-4842-b227-80b6f976b4ef",
+    "response_id": "chatcmpl-EtGCFBQPDtWlWcQaJRpX8s4ooGPFy",
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12751
+    }
+  },
+  "received_at": "2026-12-09T18:00:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Well, it had been one of my first days…”",
+        "severity": "major",
+        "source_quote": "“the scrub techs had their trainees”",
+        "suggested_fix": "“die operasiesaaltegnici het hul leerlinge gehad”",
+        "translation_quote": "“die skropverpleegkundiges hul leerlinge”"
+      },
+      {
+        "location": "Spurgeon quotation, paragraph beginning “Ask ye now…”",
+        "severity": "major",
+        "source_quote": "“And so that, beyond all others, it is certain that all Christians must appear there.”",
+        "suggested_fix": "“Dit is dus, bo alle twyfel, seker dat alle Christene daar moet verskyn.”",
+        "translation_quote": "“Dit is dus seker dat alle Christene daar moet verskyn, selfs meer as enigiemand anders.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf kutipan Wahyu 22:12",
+      "severity": "major",
+      "source_quote": "“he who is holy, let him be holy still”",
+      "suggested_fix": "“barangsiapa yang kudus, biarlah ia tetap kudus”",
+      "translation_quote": "“barangsiapa yang kudus, biarlah ia terus menguduskan dirinya”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

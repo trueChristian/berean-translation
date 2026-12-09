@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 2문단\",\"severity\":\"major\",\"source_quote\":\"The Father used his son as pastor to several congregations.\",\"suggested_fix\":\"하나님 아버지께서는 피어슨을 여러 회중의 목회자로 사용하셨습니다.\",\"translation_quote\":\"아버지께서는 아들을 여러 회중의 목회자로 사용하셨습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 408,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3a6e9995ebd4f3e15eaa8af0c3c72c6c5f4a4897d5c3c7fcb95df8f53145c00",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 846,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8806,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7703,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9769
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

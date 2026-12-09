@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5db9f6ff-e5a4-4357-83e8-602ed6c1c839",
+    "response_id": "chatcmpl-EtGCRv72gs3r2MgPRYtozjzBgeshw",
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6794,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5691,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7711
+    }
+  },
+  "received_at": "2026-12-09T18:00:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "h2, “New Family Joins Charity Ministries”",
+        "severity": "minor",
+        "source_quote": "New Family Joins Charity Ministries",
+        "suggested_fix": "En ny familj ansluter sig till Charity Ministries",
+        "translation_quote": "En ny familj ansluter sig till välgörenhetsverksamheten"
+      },
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Year End Financial Report",
+        "suggested_fix": "Ekonomisk rapport för årets slut",
+        "translation_quote": "Årsredovisning"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

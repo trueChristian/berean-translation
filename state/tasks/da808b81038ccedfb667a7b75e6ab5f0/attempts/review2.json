@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Dying to self is not a once-in-a-lifetime matter”\",\"severity\":\"major\",\"source_quote\":\"“It has its beginning with repentance and conversion. At that time one dies to all the self of which he is aware. After conversion…”\",\"suggested_fix\":\"Replace “অনুতাপ ও ধর্মান্তরের মধ্য দিয়ে এর শুরু। তখন ... ধর্মান্তরের পর” with “অনুতাপ ও আত্মিক রূপান্তরের মধ্য দিয়ে এর শুরু। তখন ... রূপান্তরের পর” to avoid suggesting a change of religion rather than spiritual conversion.\",\"translation_quote\":\"“অনুতাপ ও ধর্মান্তরের মধ্য দিয়ে এর শুরু। তখন একজন তার নিজের যে আত্মসত্তা সম্পর্কে সচেতন, তার সব কিছুর কাছেই মরে। ধর্মান্তরের পর...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1158,
+    "content_evidence_truncated": false,
+    "content_sha256": "4777383ed9497ce8cdd1857169f598eaa01617006711818954dadd2aae8d5db0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7062,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5959,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7978
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

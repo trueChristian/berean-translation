@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 5945
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 117,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4221,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3118,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4338
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[39]: source /article[1]/p[9]/em[1] ('start', 'em', ()); translation /article[1]/p[9] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML paragraph 6, quoted passage",
+      "severity": "major",
+      "source_quote": "When the improbable had become the impossible, then Abraham’s faith was made perfect",
+      "suggested_fix": "جب ناممکن دکھائی دینے والی بات ناممکن ہو چکی، تب ابراہیم کا ایمان کامل ہوا",
+      "translation_quote": "جب ناممکن دکھائی دینے والی بات، ناممکن ہو گئی، تب ابراہیم کا ایمان کامل ہوا"
     }
   ],
+  "finished_at": "2026-12-09T18:00:33+00:00",
   "id": "2e821b45e5a85a6f8ae1c1fd92030688",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "urd",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a6fb18d261b0e6df1ef4c1b1bbb15548883a0c21fddd08a729b916bedc5f93c7.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.087325,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "12cc101bdd4250f317db62b66c3a0232b43cb58aefe5d7efbc0fbb3e3ffa36be",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"“a gathered crowd”\",\"suggested_fix\":\"“Gravure van ’n staande spreker wat ’n vergaderde skare tussen monumentale geboue toespreek.”\",\"translation_quote\":\"“byeenvergaarde skare”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 322,
+    "content_evidence_truncated": false,
+    "content_sha256": "0859d9424e794301fb36a76f2ff56660d8ed4ab597af6cc7854a94d3121c369a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3226,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2123,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3836
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

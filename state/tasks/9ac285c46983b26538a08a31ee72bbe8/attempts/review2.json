@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poema, strofa finale\",\"severity\":\"minor\",\"source_quote\":\"With His two-edged sword / Cuts open my heart\",\"suggested_fix\":\"Con la Sua spada a doppio taglio / Mi squarcia il cuore\",\"translation_quote\":\"Con la Sua spada a doppio taglio, / Mi apre il cuore\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 331,
+    "content_evidence_truncated": false,
+    "content_sha256": "8fc5dc4f285214e7d8e01287652e1a0a0abc4dfd7a5c714d6d46f747f4f38eb4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3218
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

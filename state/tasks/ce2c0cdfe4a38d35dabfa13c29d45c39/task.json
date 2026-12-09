@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 41858
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1030,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 796,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 26955,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 25852,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 27985
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[333]: source /article[1]/p[114] ('end', 'p'); translation /article[1]/p[114]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "“अंतिम दिनों में हम…” अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“lovers of own selves”",
+      "suggested_fix": "“अपने ही प्रेमी” को “आत्म-प्रेमी” या “स्वार्थी” से बदलें।",
+      "translation_quote": "“अपने ही प्रेमी”"
+    },
+    {
+      "location": "“लेकिन बाइबल क्या कहती है?” अनुच्छेद, रोमियों 10:17 उद्धरण",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God.”",
+      "suggested_fix": "उद्धरण में “मसीह के वचन” के स्थान पर “परमेश्वर के वचन” करें: “इस प्रकार विश्वास सुनने से और सुनना परमेश्वर के वचन से होता है।”",
+      "translation_quote": "“इस प्रकार विश्वास सुनने से और सुनना मसीह के वचन से होता है।”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:46+00:00",
   "id": "ce2c0cdfe4a38d35dabfa13c29d45c39",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "hin",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d24a7c58f06b66575870ec8fb9d4efad78f23ba2d4df94d049d6bc91c42c61de.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.139118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "638eda109142b0fcbe1da721235792498e00891ea0a40595267dcc457cbfafc1",
   "translation_model_actual": "gpt-6-luna"

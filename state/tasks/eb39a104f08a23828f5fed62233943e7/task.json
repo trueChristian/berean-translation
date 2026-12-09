@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 8016
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 790,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 475,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5417,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4314,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6207
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[44]: source /article[1]/section[1]/p[5] ('end', 'p'); translation /article[1]/section[1]/p[5]/em[3] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Section 1, paragraph beginning «En 1995…»",
+      "severity": "major",
+      "source_quote": "“I have fallen in many areas of my life. It is my desire to please my Lord, but my child training was awful and my dear husband’s too.”",
+      "suggested_fix": "Replace «la manera en que me criaron fue terrible» with «la manera en que crié a mis hijos fue terrible» (or an equivalent rendering that says her child-rearing was awful).",
+      "translation_quote": "«He fracasado en muchas áreas de mi vida. Deseo agradar a mi Señor, pero la manera en que me criaron fue terrible, y también lo fue la de mi querido esposo.»"
+    },
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration, and burden”",
+      "suggested_fix": "Replace «preocupaciones» with «cargas» to convey the shared burdens in this context.",
+      "translation_quote": "«un intercambio libre de edificación, inspiración y preocupaciones»"
+    },
+    {
+      "location": "Section 6, salutation",
+      "severity": "minor",
+      "source_quote": "“Dear Editor and Staff,”",
+      "suggested_fix": "Change «Estimados editor y equipo» to «Estimados editor y equipo editorial» or «Estimado editor y equipo», ensuring grammatical agreement.",
+      "translation_quote": "«Estimados editor y equipo:»"
     }
   ],
+  "finished_at": "2026-12-09T18:00:50+00:00",
   "id": "eb39a104f08a23828f5fed62233943e7",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "spa",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4c345c4b63ef8989ed62d9e71c0ac417d3ef1ca53720f8979481b10b9e325087.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.088115,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d80b249758dffc3eb9b286d4cb4614a552c6212680811ad4f369a0573b0dfa7a",
   "translation_model_actual": "gpt-6-luna"

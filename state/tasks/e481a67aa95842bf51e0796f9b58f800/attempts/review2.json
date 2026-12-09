@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 7, line 2\",\"severity\":\"minor\",\"source_quote\":\"“And yet My words explain away?”\",\"suggested_fix\":\"«eppure cercate di svuotare di significato le mie parole?»\",\"translation_quote\":\"«e poi spiegate via le mie parole?»\"},{\"location\":\"Signature\",\"severity\":\"minor\",\"source_quote\":\"“—J. from Ky.”\",\"suggested_fix\":\"“—J. dal Kentucky.”\",\"translation_quote\":\"“—J. del Ky.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "2161326b5982d129381db3149a06cf7cd0217df526085d74bfac5f8e6f45149e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 864,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2418,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1315,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3282
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

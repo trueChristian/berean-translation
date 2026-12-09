@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stycke 8, citatet ur Hebreerbrevet 11:10",
+      "severity": "major",
+      "source_quote": "“he looked for a city which hath foundations”, and such foundation “whose builder and maker is God”",
+      "suggested_fix": "Ändra till: ”såg fram emot en stad med grundvalar”, vars byggmästare och skapare är Gud.",
+      "translation_quote": "”såg fram emot en stad med grundvalar”, vars grundval ”har Gud som byggmästare och skapare”"
+    },
+    {
+      "location": "Stycke 3",
+      "severity": "minor",
+      "source_quote": "I invite you to take four steady looks at this altar.",
+      "suggested_fix": "Ändra till exempelvis: ”Jag inbjuder er att betrakta detta altare noggrant från fyra olika håll.”",
+      "translation_quote": "Jag inbjuder er att betrakta detta altare fyra gånger, riktigt noga."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

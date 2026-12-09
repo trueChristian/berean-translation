@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17f02f17-ca01-4470-a6bb-c0777b7a9e31",
+    "response_id": "chatcmpl-EtGCFmx3La18sc1rEAl7pNm7yFaNk",
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4597,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3494,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5219
+    }
+  },
+  "received_at": "2026-12-09T18:00:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "Not only can I serve Him as a mother, but I can minister where I am",
+        "suggested_fix": "Sio tu kwamba ninaweza kumtumikia kama mama, bali ninaweza pia kuhudumu hapo nilipo",
+        "translation_quote": "Siwezi kumtumikia kama mama tu, bali ninaweza pia kuhudumu hapo nilipo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

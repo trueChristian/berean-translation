@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "caf03f13-b8eb-490c-a3a2-b2d5f4851d96",
+    "response_id": "chatcmpl-EtGCXRm3jlQaPqH5M2iELrGwTzVVC",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7232
+    }
+  },
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening paragraph",
+        "severity": "minor",
+        "source_quote": "“Bang! Crash!”",
+        "suggested_fix": "“Bum! Crac!”",
+        "translation_quote": "“Bum! Crash!”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Em outras palavras”",
+        "severity": "minor",
+        "source_quote": "“2nd-century”; “17th century”",
+        "suggested_fix": "Use the conventional Portuguese order: “século II” and “século XVII” (and likewise “século IV” in the later paragraph).",
+        "translation_quote": "“do 2º século”; “do 17º século”; later: “A partir do 4º século”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4, quoted passage beginning “Blessed day”",
+      "severity": "major",
+      "source_quote": "“Blessed bereavement”; “Blessed bankruptcy”; “Blessed failure in my ministry”; “Blessed collapse of all self-confidence”",
+      "suggested_fix": "Make “blessed” describe each experience, not the loss or failure itself: for example, “Kufiwa kunakobarikiwa”; “Kufilisika kunakobarikiwa”; “Kushindwa kunakobarikiwa katika huduma yangu”; “Kuporomoka kunakobarikiwa kwa kujiamini kote.”",
+      "translation_quote": "“Kufiwa kwa baraka”; “Kufilisika kwa baraka”; “Kushindwa kwa baraka katika huduma yangu”; “Kuvunjika kwa baraka kwa kujiamini kote”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

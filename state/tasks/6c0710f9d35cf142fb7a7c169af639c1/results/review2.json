@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "698f83e4-a58b-46ba-9fae-fe5aa62a26c4",
+    "response_id": "chatcmpl-EtGByX3zNZRFnznfoQQFbsppbjifI",
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6094
+    }
+  },
+  "received_at": "2026-12-09T18:00:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “不过，再看祭坛第三次”",
+        "severity": "major",
+        "source_quote": "“he would meet with those whom he had missed for a time”",
+        "suggested_fix": "将“他会与那些暂时失去音讯的人相见”改为“他会与那些曾一度离世、令他思念的人相见”，以保留此处与暂别之人的重逢含义。",
+        "translation_quote": "“他会与那些暂时失去音讯的人相见”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

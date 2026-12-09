@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8cc60ffd-57d9-4761-9118-d92963431e6d",
+    "response_id": "chatcmpl-EtGC6o8Uhn0byOB7VtoKnA6kcLcjL",
+    "usage": {
+      "completion_tokens": 1143,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 989,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5792,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8038
+    }
+  },
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “From there, the author leads the reader…”",
+        "severity": "minor",
+        "source_quote": "“his supposed access to little-known information from Jewish Rabbis”",
+        "suggested_fix": "Replace “וטענתם שהם נגישים למידע עלום מרבנים יהודים” with “וטענתם שיש להם גישה למידע עלום מרבנים יהודים” to make clear that the theologians claim to have access to the information.",
+        "translation_quote": "“וטענתם שהם נגישים למידע עלום מרבנים יהודים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

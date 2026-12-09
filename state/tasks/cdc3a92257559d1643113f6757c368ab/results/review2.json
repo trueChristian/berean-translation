@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0bcc192b-70fa-4ec9-b321-e7178785b8cf",
+    "response_id": "chatcmpl-EtGCEc4Bp3gfakRR6UwHNc2ToioDK",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7369
+    }
+  },
+  "received_at": "2026-12-09T18:00:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Premier paragraphe",
+        "severity": "minor",
+        "source_quote": "The Christian life begins with death and continues with a crucified, dying life.",
+        "suggested_fix": "La vie chrétienne commence par la mort et se poursuit dans une vie crucifiée, une vie où l’on meurt à soi-même.",
+        "translation_quote": "La vie chrétienne commence par la mort et se poursuit comme une vie crucifiée, une vie de mort."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

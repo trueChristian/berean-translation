@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9eb22136-6f50-4c16-97bc-9c2ffce1539e",
+    "response_id": "chatcmpl-EtGC9zcEgBmsSHFk8s7vcCL54NfpR",
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4466
+    }
+  },
+  "received_at": "2026-12-09T18:00:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "Tricky Tricki complex.",
+        "suggested_fix": "Keep the idea that the Tricki complex itself is tricky; for example: “Jambo la Tricki ni tata.”",
+        "translation_quote": "Tata ya Tricki yenyewe ni tata."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

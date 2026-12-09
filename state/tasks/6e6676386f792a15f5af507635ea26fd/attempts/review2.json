@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"SON CARACTÈRE, citation des Proverbes\",\"severity\":\"major\",\"source_quote\":\"“Even a child is known by his doings, whether they be good, or whether they be right.”\",\"suggested_fix\":\"« L’enfant lui-même se fait connaître par ses actes, qu’ils soient bons ou droits. »\",\"translation_quote\":\"« L’enfant lui-même se fait connaître par ses actes, selon que sa conduite est pure et droite. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 482,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4fb901d2c52c06854f83993e8e2774c43a660b94c9876e3af197ba8d8a47c20",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 738,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8262,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7159,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9000
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

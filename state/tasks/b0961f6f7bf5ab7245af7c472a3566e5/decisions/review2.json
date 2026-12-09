@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Training at home, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“Arthur’s early years were lived during days of national financial stress.”",
+      "suggested_fix": "Replace «ημέρες εθνικής οικονομικής κρίσης» with «ημέρες εθνικής οικονομικής δυσχέρειας» to preserve the source’s less specific sense of financial stress.",
+      "translation_quote": "«Τα πρώτα χρόνια του Arthur συνέπεσαν με ημέρες εθνικής οικονομικής κρίσης.»"
+    },
+    {
+      "location": "Character, final paragraph",
+      "severity": "minor",
+      "source_quote": "“filled it with His prevailing power”",
+      "suggested_fix": "Replace «την κυρίαρχη δύναμή Του» with «τη δύναμή Του που επικρατεί» or another rendering conveying prevailing power rather than sovereign power.",
+      "translation_quote": "«το γέμισε με την κυρίαρχη δύναμή Του»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

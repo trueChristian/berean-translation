@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 4\",\"severity\":\"major\",\"source_quote\":\"“the great contrast between the carnal mind and God’s mind”\",\"suggested_fix\":\"“نفسانی ذہن اور خدا کے ذہن”\",\"translation_quote\":\"“جسمانی ذہن اور خدا کے ذہن”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 343,
+    "content_evidence_truncated": false,
+    "content_sha256": "039f8b308d92eea4d13763662ec5e79ac575e3ad6a07bb63668017e121903cee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 911,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 810,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5212
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

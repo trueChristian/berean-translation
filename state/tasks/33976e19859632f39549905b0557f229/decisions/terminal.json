@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « Je me rends compte que beaucoup de gens… »",
+      "severity": "minor",
+      "source_quote": "“much darker times than I ever will”",
+      "suggested_fix": "« beaucoup de gens traversent des périodes bien plus sombres que celles que je ne connaîtrai jamais »",
+      "translation_quote": "« beaucoup de gens traversent des périodes bien plus sombres que celles que je connaîtrai jamais »"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

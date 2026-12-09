@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 11902
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1037,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 784,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8182,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7079,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9219
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article HTML, “Orodha ya Mashahidi” paragraph",
-      "severity": "major",
-      "source_quote": "“It is quite a sobering sight to see.”",
-      "suggested_fix": "Replace “Ni jambo la kutia moyo kwa uzito kutazama.” with “Ni jambo la kusikitisha na kutia uzito moyoni kuliona.”",
-      "translation_quote": "“Ni jambo la kutia moyo kwa uzito kutazama.”"
+      "location": "HTML, paragraph beginning “Ilionekana kuwa jambo la ajabu…”",
+      "severity": "minor",
+      "source_quote": "“there couldn’t help but be something romantic about the whole thing.”",
+      "suggested_fix": "Replace “kulikuwa na jambo la kimapenzi katika yote hayo” with “kulikuwa na mvuto wa aina ya kimahaba katika yote hayo” to avoid suggesting romantic love.",
+      "translation_quote": "“kulikuwa na jambo la kimapenzi katika yote hayo.”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Hawakujua walipoiona kometi hiyo…”",
+      "severity": "minor",
+      "source_quote": "“When I read the descriptions of these military attacks on the brethren as recorded in the Chronicles, I grimace.”",
+      "suggested_fix": "Replace “nasikitika” with “nakunja uso kwa uchungu” to convey the narrator’s grimace at the descriptions.",
+      "translation_quote": "“Ninaposoma maelezo ya mashambulizi haya ya kijeshi dhidi ya ndugu kama yalivyoandikwa katika Chronicles, nasikitika.”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:45+00:00",
   "id": "c7f28ed47770a935d95beae19022bb4b",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.089559,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9184927b7a4c294565a402290556b06c1e5e5ab034e88bf9c2f1bfa1747e4f57",
   "translation_model_actual": "gpt-6-luna"

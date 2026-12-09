@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3404
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2645,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1542,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3189
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, second stanza",
-      "severity": "major",
-      "source_quote": "Or just too busy to point the way / To become / Unlost.",
-      "suggested_fix": "یا راستہ دکھانے میں اتنے مصروف ہوں\nکہ اسے\nپھر سے راستہ مل جائے۔",
-      "translation_quote": "یا راستہ دکھانے میں اتنے مصروف ہوں / کہ اسے / راستہ نہ بھٹکنے دیں۔"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T18:00:46+00:00",
   "id": "ce537f7c3d5ed506bbc5ffcf3ff2ea4d",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "urd",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08623,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b9d3446524f87c6bb25c0e2e550ea876bbba578ba45c90402e1c92e0221ddaed",
   "translation_model_actual": "gpt-6-luna"

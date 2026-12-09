@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 6, quoted passage\",\"severity\":\"major\",\"source_quote\":\"When the improbable had become the impossible, then Abraham’s faith was made perfect\",\"suggested_fix\":\"جب ناممکن دکھائی دینے والی بات ناممکن ہو چکی، تب ابراہیم کا ایمان کامل ہوا\",\"translation_quote\":\"جب ناممکن دکھائی دینے والی بات، ناممکن ہو گئی، تب ابراہیم کا ایمان کامل ہوا\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "aeea8c179e890662bca2adc31765ef00a8d652686b6ec21fa34ddfc5da25f12a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 117,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4338
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

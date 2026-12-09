@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “Om det finns någon dygd...”, first paragraph, quoted passage from 2 Peter",
+      "severity": "major",
+      "source_quote": "“...through the knowledge of him that hath called us to glory and virtue...”",
+      "suggested_fix": "Ändra den citerade frasen till: ”...genom kunskapen om honom som har kallat oss till härlighet och dygd ...”",
+      "translation_quote": "”...genom kunskapen om honom som har kallat oss genom sin härlighet och dygd ...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

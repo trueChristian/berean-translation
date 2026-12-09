@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4, quoted passage beginning “Blessed day”\",\"severity\":\"major\",\"source_quote\":\"“Blessed bereavement”; “Blessed bankruptcy”; “Blessed failure in my ministry”; “Blessed collapse of all self-confidence”\",\"suggested_fix\":\"Make “blessed” describe each experience, not the loss or failure itself: for example, “Kufiwa kunakobarikiwa”; “Kufilisika kunakobarikiwa”; “Kushindwa kunakobarikiwa katika huduma yangu”; “Kuporomoka kunakobarikiwa kwa kujiamini kote.”\",\"translation_quote\":\"“Kufiwa kwa baraka”; “Kufilisika kwa baraka”; “Kushindwa kwa baraka katika huduma yangu”; “Kuvunjika kwa baraka kwa kujiamini kote”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 759,
+    "content_evidence_truncated": false,
+    "content_sha256": "5630a2deb6d8ebc1463b0953768c1ae2b79d735ff16df60479ce4eb461a54568",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 882,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 673,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5001
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

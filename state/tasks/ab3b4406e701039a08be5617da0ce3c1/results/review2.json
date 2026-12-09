@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fde2c5bc-7455-41f6-b2b9-6d23e4064086",
+    "response_id": "chatcmpl-EtGC5MVS5cn20Ur2gdMI9r6drALPX",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4386
+    }
+  },
+  "received_at": "2026-12-09T18:00:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац 4",
+        "severity": "minor",
+        "source_quote": "Do you have a burden for the building of His kingdom?",
+        "suggested_fix": "Есть ли у тебя бремя заботы о созидании Его Царства?",
+        "translation_quote": "Есть ли у тебя бремя за созидание Его Царства?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

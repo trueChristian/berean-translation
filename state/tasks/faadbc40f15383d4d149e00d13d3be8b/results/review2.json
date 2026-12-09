@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fef73870-59bc-442b-9154-7dc1e9563bb5",
+    "response_id": "chatcmpl-EtGC0GwJ2x969fShnSDRcJaw0Hie6",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 487,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5013,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3910,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5620
+    }
+  },
+  "received_at": "2026-12-09T18:00:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet «Begjæret etter kjøtt», siste del",
+        "severity": "major",
+        "source_quote": "“God calls us to moderation and temperance in the area of eating.”",
+        "suggested_fix": "«Gud kaller oss til måtehold og selvbeherskelse når det gjelder mat.»",
+        "translation_quote": "«Gud kaller oss til måtehold og avholdenhet når det gjelder mat.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "SUS PADRES, párrafo 4",
+      "severity": "major",
+      "source_quote": "“Anti-slavery issues threatened to plunge the nation into a grievous civil war.”",
+      "suggested_fix": "“Las cuestiones antiesclavistas amenazaban con sumir a la nación en una dolorosa guerra civil.”",
+      "translation_quote": "“La cuestión de la esclavitud amenazaba con sumir a la nación en una dolorosa guerra civil.”"
+    },
+    {
+      "location": "SUS PADRES, párrafo 6",
+      "severity": "major",
+      "source_quote": "“Sally, Arthur’s mother, was one of fourteen children.”",
+      "suggested_fix": "“Sally, la madre de Arthur, era una de catorce hijos.”",
+      "translation_quote": "“Sally, la madre de Arthur, era una de catorce hermanos.”"
+    },
+    {
+      "location": "SU CARÁCTER, lista, punto 5",
+      "severity": "minor",
+      "source_quote": "“This provided serving opportunities of prayer, sharing, and outside ministry.”",
+      "suggested_fix": "“Esto le brindó oportunidades de servir mediante la oración, el compartir y el ministerio de alcance externo.”",
+      "translation_quote": "“Esto le brindó oportunidades de servir mediante la oración, el compartir y el ministerio fuera de la sociedad.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "正文第2段，著作名称",
+      "severity": "minor",
+      "source_quote": "his classic book on missions, The New Acts of the Apostles",
+      "suggested_fix": "可将书名译为《新使徒行传》，以保留标题中对《使徒行传》的指涉。",
+      "translation_quote": "他那本关于宣教的经典著作《使徒的新纪事》"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

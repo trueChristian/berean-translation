@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “यदि कोई प्रशंसा की बात हो...”",
+      "severity": "major",
+      "source_quote": "“Well done, good and faithful servant.”",
+      "suggested_fix": "“शाबाश, अच्छे और विश्वासयोग्य दास।”",
+      "translation_quote": "“धन्य, अच्छे और विश्वासयोग्य दास।”"
+    },
+    {
+      "location": "Paragraph beginning “हमारे सांसारिक माता-पिता के अलावा...”",
+      "severity": "minor",
+      "source_quote": "“I do not want to be ashamed of the Lord listening in on my thoughts.”",
+      "suggested_fix": "“मैं नहीं चाहती कि प्रभु मेरे विचार सुन रहा हो, इस बात से मुझे लज्जा आए।”",
+      "translation_quote": "“मैं नहीं चाहती कि प्रभु मेरे विचारों को सुनता हुआ मुझे लज्जित पाए।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

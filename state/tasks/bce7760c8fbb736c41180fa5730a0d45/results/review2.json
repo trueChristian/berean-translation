@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a08a431-b0c5-4ef6-97ec-af5249a2463e",
+    "response_id": "chatcmpl-EtGBzeM3Zg203ROg2dxcrsG3jmBnN",
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12140
+    }
+  },
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “وعبّر يعقوب عن الفكرة نفسها”",
+        "severity": "major",
+        "source_quote": "“I will show you my faith by my works.”",
+        "suggested_fix": "«سأريك إيماني بأعمالي»",
+        "translation_quote": "«سأريك بإيماني أعمالي»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

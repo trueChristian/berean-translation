@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5f974dfb-6935-4f72-9935-a1812b1e9886",
+    "response_id": "chatcmpl-EtGCGQMdUFtzItgvmuDpsB6UvoZCG",
+    "usage": {
+      "completion_tokens": 1077,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 736,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12448
+    }
+  },
+  "received_at": "2026-12-09T18:00:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quote from Revelation 22:12 in the “Stuur uw zonden vooruit” section",
+        "severity": "major",
+        "source_quote": "“He who is unjust, let him be unjust still; he who is filthy, let him be filthy still; he who is righteous, let him be righteous still; he who is holy, let him be holy still.”",
+        "suggested_fix": "Change the four clauses to convey remaining in that state, for example: ‘Wie onrecht doet, laat hij nog steeds onrecht doen. Wie vuil is, laat hij nog steeds vuil zijn. Wie rechtvaardig is, laat hij nog steeds rechtvaardig zijn. En wie heilig is, laat hij nog steeds heilig zijn.’",
+        "translation_quote": "‘Wie onrecht doet, laat hij nog meer onrecht doen. Wie vuil is, laat hij nog vuiler worden. Wie rechtvaardig is, laat hij nog meer gerechtvaardigd worden. En wie heilig is, laat hij nog meer geheiligd worden.’"
+      },
+      {
+        "location": "HTML, John Piper quotation, final repeated contrast",
+        "severity": "major",
+        "source_quote": "“they do not deserve, they demonstrate.”",
+        "suggested_fix": "Translate the contrast as ‘ze verdienen niet, maar tonen aan’ or ‘ze verdienen Gods gunst niet, maar getuigen ervan,’ preserving the meaning of ‘deserve’ rather than replacing it with ‘justify.’",
+        "translation_quote": "‘ze rechtvaardigen ons niet, maar getuigen ervan.’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

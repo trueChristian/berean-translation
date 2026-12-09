@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Hebreerbrevets første kapittel-sitat",
+      "severity": "major",
+      "source_quote": "“These heavens shall pass away, but thou remainest,”",
+      "suggested_fix": "«Himlene skal forgå, men du består»,",
+      "translation_quote": "«Himmelen skal forgå, men du består»"
+    },
+    {
+      "location": "Avsnittet om den sørgende besøkende",
+      "severity": "major",
+      "source_quote": "“There happened to be upon the wall, ‘But thou remainest.’”",
+      "suggested_fix": "«På veggen sto det tilfeldigvis: «Men du består.»»",
+      "translation_quote": "«Der hang det tilfeldigvis et bilde med ordene: «Men du består.»»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

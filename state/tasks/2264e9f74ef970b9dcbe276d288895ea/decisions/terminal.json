@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "قسم «المساومة»، اقتباس عبرانيين 11:35-38",
+      "severity": "major",
+      "source_quote": "they wandered in deserts, and in mountains, and in dens and caves of the earth.",
+      "suggested_fix": "استبدل «ومنافِق الأرض» بـ«وكهوف الأرض» في نهاية الاقتباس.",
+      "translation_quote": "تائهين في براري وجبال ومغاير ومنافِق الأرض"
+    },
+    {
+      "location": "قسم ديفيد جانزن، اقتباس 1 بطرس 1:7",
+      "severity": "major",
+      "source_quote": "that the trial of your faith, being much more precious than of gold that perisheth",
+      "suggested_fix": "استبدل «تزكية إيمانكم» بـ«امتحان إيمانكم» أو «اختبار إيمانكم» للحفاظ على معنى امتحان الإيمان الوارد في المصدر.",
+      "translation_quote": "لكي تكون تزكية إيمانكم، وهي أثمن من الذهب الفاني"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

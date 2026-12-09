@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:02+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 8242
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 757,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 659,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5725,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4622,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6482
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[15]: source /article[1]/p[3]/sup[1] ('start', 'sup', ()); translation /article[1]/p[3] ('end', 'p')",
-      "translation_quote": ""
+      "location": "마지막 문단, 인용문",
+      "severity": "minor",
+      "source_quote": "‘What will it be to be there?’",
+      "suggested_fix": "“그곳에 있는 것은 어떤 모습일까?”",
+      "translation_quote": "“그곳에 가면 얼마나 좋을까?”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:32+00:00",
   "id": "137840fd288744236c4625448ba62652",
   "issue_id": "c9a9c184-9c75-4029-a839-f6082d61542d",
   "language": "kor",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c7e0db488077be6dd6d3591464ae6a43790646457fcac7a31a87751b350b4199.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.08812,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a1dc83e1e4826949926a16d560e2f78bd1171624ba7b9d4cac5848a1612a953a",
   "translation_model_actual": "gpt-6-luna"

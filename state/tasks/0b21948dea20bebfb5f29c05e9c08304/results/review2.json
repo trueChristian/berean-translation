@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c16c8111-b55f-4558-95b1-b350d98aebba",
+    "response_id": "chatcmpl-EtGDfMw8rRPAGkpa3t24nma6kw5O6",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9445
+    }
+  },
+  "received_at": "2026-12-09T18:00:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HIS CHARACTER, opening paragraph",
+        "severity": "minor",
+        "source_quote": "“character is moral or ethical strength.”",
+        "suggested_fix": "“tabia ni nguvu ya maadili au uadilifu.”",
+        "translation_quote": "“tabia ni uimara wa kimaadili au kimaadili.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

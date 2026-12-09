@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"SY KARAKTER, bullet 4\",\"severity\":\"minor\",\"source_quote\":\"“It was at this school that he was converted to Christ”\",\"suggested_fix\":\"“By hierdie skool het hy tot bekering tot Christus gekom”\",\"translation_quote\":\"“By hierdie skool het hy tot bekering gekom”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 348,
+    "content_evidence_truncated": false,
+    "content_sha256": "866a1302341fb6a237a0015918831f3cd477d6428f8faf12146f601cbe974ae8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 792,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9500
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

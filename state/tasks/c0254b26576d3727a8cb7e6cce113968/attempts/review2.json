@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second reader letter\",\"severity\":\"major\",\"source_quote\":\"“remaining faithful to God and living a separated lifestyle”\",\"suggested_fix\":\"ہمیں اس کے بہت سے مضامین خدا کے وفادار رہنے اور دنیا سے الگ طرزِ زندگی گزارنے میں حوصلہ افزا اور مددگار لگتے ہیں\",\"translation_quote\":\"“خدا کے وفادار رہنے اور اُس سے الگ طرزِ زندگی گزارنے میں”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 556,
+    "content_evidence_truncated": false,
+    "content_sha256": "4469d4fb1e7b9f9ee0454a79c0948b9ca1f146d0fed3ccae08c5584331a83b4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5843
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

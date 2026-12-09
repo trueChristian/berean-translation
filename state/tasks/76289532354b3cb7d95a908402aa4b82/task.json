@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 16733
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1005,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 854,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11178,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 12183
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[29]: source /article[1]/p[9]/em[1] ('start', 'em', ()); translation /article[1]/p[9] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Absatz unter „Wenn es irgendeine Tugend gibt ...“, Zitat aus 2. Petrus 1",
+      "severity": "major",
+      "source_quote": "“...through the knowledge of him that hath called us to glory and virtue...”",
+      "suggested_fix": "Ändere den Zitatteil zu: „... durch die Erkenntnis dessen, der uns zu seiner Herrlichkeit und Tugend berufen hat ...“",
+      "translation_quote": "„... durch die Erkenntnis dessen, der uns berufen hat durch seine Herrlichkeit und Tugend ...“"
     }
   ],
+  "finished_at": "2026-12-09T18:00:37+00:00",
   "id": "76289532354b3cb7d95a908402aa4b82",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "deu",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/55cd37d26e797214865b705de72997f41726167fcb81b01354c97ad983414c62.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.091623,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad683184a55bea933a31f6e5cbd4db6d127ceb276952cacd24a5a2a03b87754c",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Параграф 7, цитата из Послания к Евреям, глава 11",
+      "severity": "major",
+      "source_quote": "“he looked for a city which hath foundations”, and such foundation “whose builder and maker is God”",
+      "suggested_fix": "«он ожидал города, имеющего основание», и этот город «имеет основание, которого художник и строитель — Бог»",
+      "translation_quote": "«он ожидал города, имеющего основание», и что основание это заложил и создал Бог"
+    },
+    {
+      "location": "Параграф 3",
+      "severity": "minor",
+      "source_quote": "“I invite you to take four steady looks at this altar.”",
+      "suggested_fix": "«я приглашаю вас четырежды внимательно взглянуть на этот жертвенник»",
+      "translation_quote": "«я приглашаю вас внимательно взглянуть на этот жертвенник с четырёх сторон»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

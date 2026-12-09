@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e9ffbb9-9e88-4bbe-9026-ce205ebf5015",
+    "response_id": "chatcmpl-EtGBzHKN4pIksVYVUN6NOOETig10y",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4091,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5920
+    }
+  },
+  "received_at": "2026-12-09T18:00:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “משל הזורע,” Pot 3",
+        "severity": "minor",
+        "source_quote": "“the weeds will outgrow the good seed”",
+        "suggested_fix": "מניסיוננו אנו יודעים שהעשבים השוטים יצמחו יותר מהזרע הטוב.",
+        "translation_quote": "“העשבים השוטים יגדלו מהר יותר מהזרע הטוב”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

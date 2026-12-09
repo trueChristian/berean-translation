@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Virtue section, paragraph beginning “Cuando pienso en alguien con fuerza física”",
+      "severity": "minor",
+      "source_quote": "“They would never indulge in chocolate fudge brownies while lying on the couch all afternoon.”",
+      "suggested_fix": "Replace «brownies de chocolate y nueces» with «brownies de chocolate» to avoid adding an ingredient not specified in the source.",
+      "translation_quote": "«nunca se darían el gusto de comer brownies de chocolate y nueces mientras pasan toda la tarde tumbadas en el sofá»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

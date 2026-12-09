@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “משל הזורע,” Pot 3\",\"severity\":\"minor\",\"source_quote\":\"“the weeds will outgrow the good seed”\",\"suggested_fix\":\"מניסיוננו אנו יודעים שהעשבים השוטים יצמחו יותר מהזרע הטוב.\",\"translation_quote\":\"“העשבים השוטים יגדלו מהר יותר מהזרע הטוב”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "c51a5deb1bad992758ac77620a1de225792dd735f7e97e24c7674564b624a310",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5194,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4091,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5920
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

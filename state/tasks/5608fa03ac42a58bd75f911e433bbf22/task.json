@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 18311
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 967,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 669,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12183,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11080,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13150
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[276]: source /article[1]/section[1]/ol[1]/li[11]/em[1] ('start', 'em', ()); translation /article[1]/section[1]/ol[1]/li[11] ('end', 'li')",
-      "translation_quote": ""
+      "location": "Dhambi za kutotenda, paragraph beginning “Baada ya mtume Yohana…”",
+      "severity": "major",
+      "source_quote": "“how genuine sin-washed souls will act”",
+      "suggested_fix": "Change to “jinsi roho zilizooshwa dhambi zinavyotenda” or “jinsi roho zilizosafishwa kutokana na dhambi zinavyotenda” so the meaning is that the souls are cleansed of sin.",
+      "translation_quote": "“jinsi roho zilizosafishwa kweli na dhambi zinavyotenda”"
+    },
+    {
+      "location": "Closing Jude quotation, sentence beginning “Basi, yeye awezaye…”",
+      "severity": "major",
+      "source_quote": "“To the only wise God our Saviour, be glory and majesty, dominion and power”",
+      "suggested_fix": "Remove “kwa Yesu Kristo Bwana wetu” from the description of God, for example: “utukufu, ukuu, nguvu na mamlaka viwe kwa Mungu wa pekee, Mwokozi wetu, tangu milele na sasa na hata milele.”",
+      "translation_quote": "“yeye aliye Mungu wa pekee, Mwokozi wetu kwa Yesu Kristo Bwana wetu, utukufu, ukuu, nguvu na mamlaka vina yeye”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:35+00:00",
   "id": "5608fa03ac42a58bd75f911e433bbf22",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "swa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1cc5cb6d153d0474ef0d7e35ee310494c76fbef521c3aab99cfca0c19e8a212.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091341,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "85a70fe5ad551ef5906702128953ef9f7f9b28b63cbfc43957d29f51c2add448",
   "translation_model_actual": "gpt-6-luna"

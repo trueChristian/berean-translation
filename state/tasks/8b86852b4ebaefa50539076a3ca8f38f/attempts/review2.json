@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“The Father used his son as pastor to several congregations.”\",\"suggested_fix\":\"“परमपिता ने अपने पुत्र को कई मंडलियों के पादरी के रूप में इस्तेमाल किया।”\",\"translation_quote\":\"“पिता ने अपने पुत्र को कई मंडलियों के पादरी के रूप में इस्तेमाल किया।”\"},{\"location\":\"HTML, अंतिम से पहले का अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“filled it with His prevailing power”\",\"suggested_fix\":\"“उसे अपनी प्रबल सामर्थ्य से भर दिया”\",\"translation_quote\":\"“अपनी सर्वव्यापी सामर्थ्य से उसे भर दिया”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1035,
+    "content_evidence_truncated": false,
+    "content_sha256": "3da49646341066e2a2613ee42a3247f432c29ca1ba6948ec3324fbe0c0d26342",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1016,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 830,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8789,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7686,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9805
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

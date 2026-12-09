@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnittet under «Om det finnes noen dyd ...», sitatet fra 2. Petersbrev\",\"severity\":\"major\",\"source_quote\":\"“...through the knowledge of him that hath called us to glory and virtue...And beside this, giving all diligence, add to your faith virtue...”\",\"suggested_fix\":\"Endre sitatet til: «... ved kunnskapen om ham som kalte oss til herlighet og dyd ... Nettopp derfor skal dere sette alt inn på å føye dyd til troen ...»\",\"translation_quote\":\"«... ved kunnskapen om ham som kalte oss ved sin egen herlighet og makt ... Nettopp derfor skal dere sette alt inn på å la troen føre til dyd ...»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 687,
+    "content_evidence_truncated": false,
+    "content_sha256": "966287634add6b5e90dcca289e149d9aaa124f0582fe9d043b065ceb85fff664",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11413,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10310,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12334
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

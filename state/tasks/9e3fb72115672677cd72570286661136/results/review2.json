@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88d14da0-ac51-4b4c-b0af-1e593ac0ea5d",
+    "response_id": "chatcmpl-EtGByVsduZyn439rCC8NV9HsegORt",
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5425,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4322,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6350
+    }
+  },
+  "received_at": "2026-12-09T18:00:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Параграф 7, цитата из Послания к Евреям, глава 11",
+        "severity": "major",
+        "source_quote": "“he looked for a city which hath foundations”, and such foundation “whose builder and maker is God”",
+        "suggested_fix": "«он ожидал города, имеющего основание», и этот город «имеет основание, которого художник и строитель — Бог»",
+        "translation_quote": "«он ожидал города, имеющего основание», и что основание это заложил и создал Бог"
+      },
+      {
+        "location": "Параграф 3",
+        "severity": "minor",
+        "source_quote": "“I invite you to take four steady looks at this altar.”",
+        "suggested_fix": "«я приглашаю вас четырежды внимательно взглянуть на этот жертвенник»",
+        "translation_quote": "«я приглашаю вас внимательно взглянуть на этот жертвенник с четырёх сторон»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

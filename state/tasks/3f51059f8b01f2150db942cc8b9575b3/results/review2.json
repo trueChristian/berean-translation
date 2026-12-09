@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5af0d8dd-ad14-4664-9e00-e62bf70124b7",
+    "response_id": "chatcmpl-EtGC3HLQ0Lsmg6iCDdDkkSEHLhwwx",
+    "usage": {
+      "completion_tokens": 1107,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 938,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12351,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11248,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13458
+    }
+  },
+  "received_at": "2026-12-09T18:00:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “It is a convicting experience for me…”",
+        "severity": "major",
+        "source_quote": "“no one can even begin to grow and change old thought patterns until they learn about the new ones.”",
+        "suggested_fix": "«میں یاد رکھ سکتی ہوں کہ نئے طرزِ فکر کو سیکھے بغیر کوئی بھی پرانے طرزِ فکر کو بدلنا اور اس میں بڑھنا شروع بھی نہیں کر سکتا۔»",
+        "translation_quote": "«کوئی بھی پرانے طرزِ فکر کو سیکھے بغیر نئے طرزِ فکر کے بارے میں جانے، بڑھنا اور بدلنا شروع بھی نہیں کر سکتا۔»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

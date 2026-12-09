@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Letter from the Rubio family, paragraph beginning “In the year 1995”",
+      "severity": "major",
+      "source_quote": "“my child training was awful and my dear husband’s too”",
+      "suggested_fix": "Replace with: “אבל הדרך שבה גידלתי את ילדיי הייתה נוראה, וכך גם הדרך שבה בעלי היקר גידל את ילדיו.”",
+      "translation_quote": "“אבל חינוכי כילדה היה נורא, וכך גם חינוכו של בעלי היקר.”"
+    },
+    {
+      "location": "Opening list, third item",
+      "severity": "minor",
+      "source_quote": "“An edifying question from which everyone will benefit.”",
+      "suggested_fix": "“שאלה בונה שכולם יפיקו ממנה תועלת.”",
+      "translation_quote": "“שאלה מעודדת שממנה כולם יפיקו תועלת.”"
+    },
+    {
+      "location": "Opening list, first item",
+      "severity": "minor",
+      "source_quote": "“A meaningful lesson in family devotions”",
+      "suggested_fix": "“לקח משמעותי מזמן ההתמסרות המשפחתית לאלוהים”",
+      "translation_quote": "“לקח משמעותי מתפילה משפחתית”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

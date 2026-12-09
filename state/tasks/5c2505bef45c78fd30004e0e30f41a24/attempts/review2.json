@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 7, quotation about unity\",\"severity\":\"minor\",\"source_quote\":\"when hearts are melted and fused in the fires of the Spirit\",\"suggested_fix\":\"আত্মাগুলো আত্মার আগুনে গলে একীভূত হয় → হৃদয়গুলো আত্মার আগুনে গলে একীভূত হয়\",\"translation_quote\":\"আত্মাগুলো আত্মার আগুনে গলে একীভূত হয়\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 565,
+    "content_evidence_truncated": false,
+    "content_sha256": "803cea726712a61e4e0fab051089a10de8fb3e8872a490719067961fcbe31fe0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5054
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

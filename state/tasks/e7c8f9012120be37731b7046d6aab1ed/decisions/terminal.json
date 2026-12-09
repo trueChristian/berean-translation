@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Å komme ut av mørket”",
+      "severity": "major",
+      "source_quote": "the principles of confession, godly sorrow (mourning) and repentance",
+      "suggested_fix": "Her vil du legge vekt på prinsippene om bekjennelse, gudfryktig sorg (sorg) og omvendelse.",
+      "translation_quote": "prinsippene om bekjennelse, guddommelig sorg (sørgmodighet) og omvendelse"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Sharpened Words for Little Ones",
+      "suggested_fix": "Spissede ord for de små",
+      "translation_quote": "Kraftfulle ord for de små"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

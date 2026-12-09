@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e99ef5d0-8967-451f-9d2c-9e262b0fcd74",
+    "response_id": "chatcmpl-EtGCJYv9yg7CJc0cp7tndzIq3gBgg",
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5851
+    }
+  },
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph under “Å komme ut av mørket”",
+        "severity": "major",
+        "source_quote": "the principles of confession, godly sorrow (mourning) and repentance",
+        "suggested_fix": "Her vil du legge vekt på prinsippene om bekjennelse, gudfryktig sorg (sorg) og omvendelse.",
+        "translation_quote": "prinsippene om bekjennelse, guddommelig sorg (sørgmodighet) og omvendelse"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Sharpened Words for Little Ones",
+        "suggested_fix": "Spissede ord for de små",
+        "translation_quote": "Kraftfulle ord for de små"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "94239712-2b05-4bb7-8576-90f4b0a10753",
+    "response_id": "chatcmpl-EtGCLOwlf28fS2ioNzLS6PSA0qEiL",
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10191,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12330
+    }
+  },
+  "received_at": "2026-12-09T18:00:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац «Если есть добродетель...», цитата из 2 Петра 1",
+        "severity": "major",
+        "source_quote": "“...called us to glory and virtue...And beside this, giving all diligence, add to your faith virtue...”",
+        "suggested_fix": "В цитате замените «славою и благостию» на «славою и добродетелью», сохранив «добродетель» во второй части.",
+        "translation_quote": "«...Призвавшего нас славою и благостию... то вы, прилагая к сему все старание, покажите в вере вашей добродетель...»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

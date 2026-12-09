@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3fde51f-e603-48ec-a238-ce28528a457f",
+    "response_id": "chatcmpl-EtGByGPNyYK1E0goWsprjyQpPv8Y1",
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11080,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13150
+    }
+  },
+  "received_at": "2026-12-09T18:00:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dhambi za kutotenda, paragraph beginning “Baada ya mtume Yohana…”",
+        "severity": "major",
+        "source_quote": "“how genuine sin-washed souls will act”",
+        "suggested_fix": "Change to “jinsi roho zilizooshwa dhambi zinavyotenda” or “jinsi roho zilizosafishwa kutokana na dhambi zinavyotenda” so the meaning is that the souls are cleansed of sin.",
+        "translation_quote": "“jinsi roho zilizosafishwa kweli na dhambi zinavyotenda”"
+      },
+      {
+        "location": "Closing Jude quotation, sentence beginning “Basi, yeye awezaye…”",
+        "severity": "major",
+        "source_quote": "“To the only wise God our Saviour, be glory and majesty, dominion and power”",
+        "suggested_fix": "Remove “kwa Yesu Kristo Bwana wetu” from the description of God, for example: “utukufu, ukuu, nguvu na mamlaka viwe kwa Mungu wa pekee, Mwokozi wetu, tangu milele na sasa na hata milele.”",
+        "translation_quote": "“yeye aliye Mungu wa pekee, Mwokozi wetu kwa Yesu Kristo Bwana wetu, utukufu, ukuu, nguvu na mamlaka vina yeye”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

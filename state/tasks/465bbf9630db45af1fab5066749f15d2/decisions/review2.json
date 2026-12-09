@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Liebe Brüder, ich lade Sie ein”",
+      "severity": "minor",
+      "source_quote": "“I invite you to take four steady looks at this altar.”",
+      "suggested_fix": "Consider “Ich lade Sie ein, diesen Altar viermal in Ruhe zu betrachten” to convey the invitation to look steadily rather than from four different viewpoints.",
+      "translation_quote": "“ich lade Sie ein, diesen Altar aufmerksam aus vier Blickwinkeln zu betrachten.”"
+    },
+    {
+      "location": "Paragraph beginning “Eines Tages saß ich”",
+      "severity": "minor",
+      "source_quote": "“I was interested.”",
+      "suggested_fix": "Consider “Ich nahm Anteil” or “Ich war aufmerksam” to better convey the speaker’s engaged response to the visitor’s grief.",
+      "translation_quote": "“Ich war interessiert.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

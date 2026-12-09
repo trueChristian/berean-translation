@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third poem stanza, lines 1–2",
+      "severity": "major",
+      "source_quote": "Each passing year poor maid and king / Bestows respect on Jesus’ name;",
+      "suggested_fix": "ہر گزرتے سال غریب دوشیزہ اور بادشاہ، دونوں / یسوع کے نام کو احترام پیش کرتے ہیں؛",
+      "translation_quote": "ہر گزرتا سال، چاہے غریب دوشیزہ ہو یا بادشاہ، / یسوع کے نام کو احترام پیش کرتا ہے؛"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

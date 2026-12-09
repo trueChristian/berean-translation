@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, first list, item 4",
+      "severity": "minor",
+      "source_quote": "“Tell her how much you appreciate the hours she gives up her husband so that he can serve you.”",
+      "suggested_fix": "“ספרי לה עד כמה את מעריכה את הזמן שהיא מוותרת על בילוי עם בעלה כדי שיוכל לשרת אותך.”",
+      "translation_quote": "“ספרי לה עד כמה את מעריכה את השעות שבהן היא מוותרת על בעלה כדי שיוכל לשרת אותך.”"
+    },
+    {
+      "location": "Article, first list, item 6",
+      "severity": "minor",
+      "source_quote": "“The lost will be convicted and pointed to the cross.”",
+      "suggested_fix": "“האובדים יורשעו ויופנו אל הצלב.”",
+      "translation_quote": "“האובדים יחושו אשמה ויופנו אל הצלב.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

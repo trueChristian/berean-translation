@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“अंतिम दिनों में हम…” अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“lovers of own selves”\",\"suggested_fix\":\"“अपने ही प्रेमी” को “आत्म-प्रेमी” या “स्वार्थी” से बदलें।\",\"translation_quote\":\"“अपने ही प्रेमी”\"},{\"location\":\"“लेकिन बाइबल क्या कहती है?” अनुच्छेद, रोमियों 10:17 उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“So then faith cometh by hearing, and hearing by the word of God.”\",\"suggested_fix\":\"उद्धरण में “मसीह के वचन” के स्थान पर “परमेश्वर के वचन” करें: “इस प्रकार विश्वास सुनने से और सुनना परमेश्वर के वचन से होता है।”\",\"translation_quote\":\"“इस प्रकार विश्वास सुनने से और सुनना मसीह के वचन से होता है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1261,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d5b9c7f21c9a8182d9bdb2c98d93ca5420436a6597bc992d7e3e7005c607796",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 796,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27985
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

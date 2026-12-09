@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 18891
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Second image, alt text",
-      "severity": "major",
-      "source_quote": "Engraving of an execution scene with figures and an axe in a town square.",
-      "suggested_fix": "नगर के चौक में लोगों और कुल्हाड़ी के साथ मृत्युदंड दिए जाने के दृश्य की नक्काशीदार तस्वीर।",
-      "translation_quote": "नगर के चौक में लोगों और कुल्हाड़ी के साथ फाँसी के दृश्य की नक्काशीदार तस्वीर।"
     },
     {
-      "location": "Paragraph beginning “The challenge that I would like to leave you with”",
-      "severity": "major",
-      "source_quote": "If the rapture was going to take care of everything, then why are people being martyred today?",
-      "suggested_fix": "यदि स्वर्गारोहण सब कुछ सँभालने वाला था, तो आज लोगों को शहीद क्यों किया जा रहा है?",
-      "translation_quote": "यदि सब कुछ सँभालने के लिए प्रभु का आगमन होने वाला था, तो आज लोगों को शहीद क्यों किया जा रहा है?"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 476,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12479,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11376,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13240
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, “Love and Unity in Marriage” paragraph",
+      "severity": "major",
+      "source_quote": "“their fellowship with the Father and His Son was so sweet”",
+      "suggested_fix": "“परमपिता और उसके पुत्र के साथ उनकी सहभागिता इतनी मधुर थी”",
+      "translation_quote": "“पिता और उसके पुत्र के साथ उनकी सहभागिता इतनी मधुर थी”"
+    },
+    {
+      "location": "HTML, second paragraph; “The Word of God” section paragraph 1; “We Hate Sin and the World” paragraph and following quotation introduction",
+      "severity": "major",
+      "source_quote": "“burned at the stake” (second paragraph: “just before they were burned at the stake”; “a father who was going to be burned at the stake”; “burned at the stake not many days hence”)",
+      "suggested_fix": "इन सभी स्थानों पर “सूली पर जलाए जाने/सूली पर जलाया जाने वाला” की जगह “खूँटे से बाँधकर जलाए जाने/खूँटे से बाँधकर जलाया जाने वाला” लिखें।",
+      "translation_quote": "“सूली पर जलाए जाने से ठीक पहले”; “सूली पर जलाया जाने वाला था”; “सूली पर जलाया जाने वाला था”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:00:50+00:00",
   "id": "e9d4e7a5678b2cb8cc7d99350a74cf68",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "hin",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.092025,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6-luna"

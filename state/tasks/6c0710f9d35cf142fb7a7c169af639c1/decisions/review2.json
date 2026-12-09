@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “不过，再看祭坛第三次”",
+      "severity": "major",
+      "source_quote": "“he would meet with those whom he had missed for a time”",
+      "suggested_fix": "将“他会与那些暂时失去音讯的人相见”改为“他会与那些曾一度离世、令他思念的人相见”，以保留此处与暂别之人的重逢含义。",
+      "translation_quote": "“他会与那些暂时失去音讯的人相见”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

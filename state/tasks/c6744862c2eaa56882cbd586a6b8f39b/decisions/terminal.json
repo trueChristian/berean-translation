@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Die frühe Kirche verstand…”",
+      "severity": "major",
+      "source_quote": "“The early church experienced much martyrdom and persecution as a result.”",
+      "suggested_fix": "Replace “Die frühe Kirche erlitt infolgedessen viele Märtyrer und Verfolgung.” with “Die frühe Kirche erlebte infolgedessen viele Märtyrer und Verfolgung.”",
+      "translation_quote": "“Die frühe Kirche erlitt infolgedessen viele Märtyrer und Verfolgung.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

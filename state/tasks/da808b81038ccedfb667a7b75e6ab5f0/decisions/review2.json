@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Dying to self is not a once-in-a-lifetime matter”",
+      "severity": "major",
+      "source_quote": "“It has its beginning with repentance and conversion. At that time one dies to all the self of which he is aware. After conversion…”",
+      "suggested_fix": "Replace “অনুতাপ ও ধর্মান্তরের মধ্য দিয়ে এর শুরু। তখন ... ধর্মান্তরের পর” with “অনুতাপ ও আত্মিক রূপান্তরের মধ্য দিয়ে এর শুরু। তখন ... রূপান্তরের পর” to avoid suggesting a change of religion rather than spiritual conversion.",
+      "translation_quote": "“অনুতাপ ও ধর্মান্তরের মধ্য দিয়ে এর শুরু। তখন একজন তার নিজের যে আত্মসত্তা সম্পর্কে সচেতন, তার সব কিছুর কাছেই মরে। ধর্মান্তরের পর...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

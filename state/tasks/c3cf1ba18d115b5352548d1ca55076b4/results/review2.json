@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "df6350f5-80ed-4c5a-8d5f-f6af8bb22a2e",
+    "response_id": "chatcmpl-EtGCYoM2jPI5wtOL9DzKoC2LqaFRA",
+    "usage": {
+      "completion_tokens": 183,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10575,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9472,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10758
+    }
+  },
+  "received_at": "2026-12-09T18:00:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "আসাইড, অনুচ্ছেদ ২",
+        "severity": "major",
+        "source_quote": "There is no holiness in being different. However, if we follow the teachings on modesty in the Bible, we will be different",
+        "suggested_fix": "“আলাদা হওয়ার মধ্যে কোনো পবিত্রতা নেই। তবে, আমরা যদি বাইবেলে শালীনতা সম্বন্ধে দেওয়া শিক্ষা অনুসরণ করি, তাহলে আমরা আলাদা হব”—এই অংশটি অপরিবর্তিত রাখুন; এটি বিশ্বস্ত অনুবাদ।",
+        "translation_quote": "আলাদা হওয়ার মধ্যে কোনো পবিত্রতা নেই। তবে, আমরা যদি বাইবেলে শালীনতা সম্বন্ধে দেওয়া শিক্ষা অনুসরণ করি, তাহলে আমরা আলাদা হব"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

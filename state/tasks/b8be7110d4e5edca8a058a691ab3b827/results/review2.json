@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf7c2d1a-7501-4e9f-99c4-4069fd359a82",
+    "response_id": "chatcmpl-EtGBywyFk9rXs2TZSk0iPAQJTMg7y",
+    "usage": {
+      "completion_tokens": 728,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 484,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15380
+    }
+  },
+  "received_at": "2026-12-09T18:00:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jessica Chapman testimony",
+        "severity": "major",
+        "source_quote": "“I went away from this Bible School challenged, but also longing to have a heart of love and zeal for the glory of God on this earth.”",
+        "suggested_fix": "Ek het hierdie Bybelskool met ’n uitdaging, maar ook met ’n verlange vertrek om ’n hart vol liefde en ywer vir die heerlikheid van God op hierdie aarde te hê.",
+        "translation_quote": "“Ek het hierdie Bybelskool uitgedaag, maar ook met ’n verlange vertrek om ’n hart vol liefde en ywer te hê vir die heerlikheid van God op hierdie aarde.”"
+      },
+      {
+        "location": "Paragraph on forgiveness, John D. Martin section",
+        "severity": "minor",
+        "source_quote": "“I have found it very convicting in my life.”",
+        "suggested_fix": "Ek het dit in my eie lewe as ’n sterk gewetensoortuiging ervaar.",
+        "translation_quote": "“Ek het dit in my eie lewe baie oortuigend gevind.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

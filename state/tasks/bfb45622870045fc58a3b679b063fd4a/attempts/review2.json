@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title; introductory paragraph describing the resource\",\"severity\":\"major\",\"source_quote\":\"“Sharpened Words for Little Ones” / “Sharpened Words is designed to aid you...”\",\"suggested_fix\":\"Replace “Maneno Makali kwa Watoto Wadogo” with a title conveying carefully honed or refined words, such as “Maneno Yaliyoboreshwa kwa Watoto Wadogo,” in both locations.\",\"translation_quote\":\"“Maneno Makali kwa Watoto Wadogo” / “Maneno Makali kwa Watoto Wadogo yamekusudiwa kukusaidia...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 580,
+    "content_evidence_truncated": false,
+    "content_sha256": "194cb0787e27ac8d1446c6a87b49d764f8ee84b53a481ccb35771f4867e212b7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6077
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

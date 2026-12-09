@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Articolo, citazione iniziale e sezione «Giudicati in base alle opere?»",
+      "severity": "major",
+      "source_quote": "“that every one may receive the things done in his body” (2 Co. 5:10)",
+      "suggested_fix": "In entrambi i passaggi, sostituire «riceva la ricompensa per ciò che ha fatto quando era nel corpo» con «riceva ciò che ha fatto quando era nel corpo» (o una formulazione equivalente che non introduca l’idea di una ricompensa).",
+      "translation_quote": "«affinché ciascuno riceva la ricompensa per ciò che ha fatto quando era nel corpo»"
+    },
+    {
+      "location": "Paragrafo conclusivo, citazione di Giuda 1:24-25",
+      "severity": "major",
+      "source_quote": "“To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever. Amen.”",
+      "suggested_fix": "Rimuovere «per mezzo di Gesù Cristo nostro Signore», che non compare nella citazione fonte, e rendere il passo senza aggiunte: «al solo Dio, nostro Salvatore, siano gloria e maestà, dominio e potenza, ora e per sempre. Amen».",
+      "translation_quote": "«al solo Dio, nostro Salvatore per mezzo di Gesù Cristo nostro Signore, siano gloria, maestà, forza e potere da ogni eternità, ora e per tutti i secoli. Amen.»"
+    },
+    {
+      "location": "Sezione «Mandare avanti i propri peccati», paragrafo che inizia «Secondo gli apostoli»",
+      "severity": "major",
+      "source_quote": "“whether we confessed and repented of our sins and brought them to Christ”",
+      "suggested_fix": "Sostituire «abbiamo confessato e abbandonato i nostri peccati» con «abbiamo confessato i nostri peccati, ci siamo pentiti e li abbiamo portati a Cristo».",
+      "translation_quote": "«abbiamo confessato e abbandonato i nostri peccati e li abbiamo portati a Cristo»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

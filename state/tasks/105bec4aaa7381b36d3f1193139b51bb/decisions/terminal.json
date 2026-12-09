@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second paragraph, revival definition",
+      "severity": "minor",
+      "source_quote": "“in awful holiness and irresistible power”",
+      "suggested_fix": "“अद्भुत पवित्रता और अप्रतिरोध्य सामर्थ्य में”",
+      "translation_quote": "“भयानक पवित्रता और अप्रतिरोध्य सामर्थ्य में”"
+    },
+    {
+      "location": "HTML, final paragraph, closing quotation",
+      "severity": "minor",
+      "source_quote": "“Lord, I will be willing in the day of Thy power!”",
+      "suggested_fix": "“प्रभु, मैं तेरी सामर्थ्य के दिन में राज़ी रहूँगा!”",
+      "translation_quote": "“प्रभु, मैं तेरी सामर्थ्य के दिन में तैयार रहूँगा!”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

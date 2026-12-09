@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ebd50a47-4bac-401f-9bed-00246a47a056",
+    "response_id": "chatcmpl-EtGBzqYcjSi5hYxTFqEWeitoWx9lG",
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4003,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5854
+    }
+  },
+  "received_at": "2026-12-09T18:00:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "My Lord, and My lord",
+        "suggested_fix": "मेरा प्रभु और मेरे स्वामी",
+        "translation_quote": "मेरा प्रभु और मेरे पति"
+      },
+      {
+        "location": "पैराग्राफ 8",
+        "severity": "minor",
+        "source_quote": "Daniel took me on a special date that day",
+        "suggested_fix": "उस दिन डैनियल मुझे एक खास डेट पर ले गए",
+        "translation_quote": "उस दिन डैनियल मुझे एक खास मुलाकात पर ले गए"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

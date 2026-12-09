@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “প্রিয় সহভারবাহীরা”",
+      "severity": "minor",
+      "source_quote": "“It is this persuasion that makes us desire to move forward carefully”",
+      "suggested_fix": "“এই বিশ্বাসের কারণেই আমরা সতর্কভাবে এগোতে চাই”",
+      "translation_quote": "“এই বিশ্বাসই আমাদের সতর্কভাবে এগোতে ... চায়”"
+    },
+    {
+      "location": "Paragraph beginning “প্রিয় বন্ধুরা, অইহুদীদের মধ্যে”",
+      "severity": "minor",
+      "source_quote": "“which I described above as both exciting and challenging”",
+      "suggested_fix": "“যে কাজকে আমি আগেই রোমাঞ্চকর ও চ্যালেঞ্জিং—দুই-ই বলেছি”",
+      "translation_quote": "“যে কাজকে আমি ওপরের দিকে রোমাঞ্চকর ও চ্যালেঞ্জিং—দুই-ই বলেছি”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,67 +67,46 @@
         },
         "total_tokens": 14529
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 952,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 724,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9196,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8093,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10148
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Innledende avsnitt",
-      "severity": "major",
-      "source_quote": "He is the one, and the only one who WILLINGLY gave up everything he had, because of his UNWILLINGNESS for one thing.",
-      "suggested_fix": "Han er den ene, den eneste som FRIVILLIG ga avkall på alt han hadde, fordi han var UVILLIG til én ting.",
-      "translation_quote": "Han er den ene, den eneste som FRIVILLIG ga avkall på alt han hadde, på grunn av sin UVILJE mot én ting."
-    },
-    {
-      "location": "Innledende avsnitt",
-      "severity": "major",
-      "source_quote": "Oh, God, give me a holy stubbornness and a total unwillingness to see humanity rushing on toward hell when You gave Your life and by that gift totally purchased their redemption!",
-      "suggested_fix": "Å, Gud, gi meg en hellig stahet og en fullstendig uvillighet til å se menneskeheten styrte mot helvete når du ga livet ditt og med den gaven kjøpte deres forløsning fullt ut!",
-      "translation_quote": "Å, Gud, gi meg en hellig stahet og en fullstendig uvillighet til å se menneskeheten styrte mot helvete når du ga livet ditt og med den gaven kjøpte deres forløsning fullt ut!"
-    },
-    {
-      "location": "Avsnittet som begynner «Kjære venner» etter Romerne 9:26/Hosea 1:10",
-      "severity": "major",
-      "source_quote": "Though for centuries the Konkombas have undoubtedly not been God’s people, God, in his redemptive plan, is working right now to bring this tribe to the place that they can, individually and collectively, be called the children of the living God!",
-      "suggested_fix": "Selv om konkombaene utvilsomt ikke har vært Guds folk på århundrer, arbeider Gud akkurat nå, som ledd i sin frelsesplan, for å føre denne stammen til et sted der de, både enkeltvis og som fellesskap, kan kalles den levende Guds barn!",
-      "translation_quote": "Selv om konkombaene utvilsomt ikke har vært Guds folk på århundrer, arbeider Gud akkurat nå, som ledd i sin frelsesplan, for å føre denne stammen til et sted der de, både enkeltvis og som fellesskap, kan kalles den levende Guds barn!"
-    },
-    {
-      "location": "Innledende avsnitt, «hellig stahet»-setningen",
-      "severity": "major",
-      "source_quote": "Oh, God, give me a holy stubbornness and a total unwillingness to see humanity rushing on toward hell when You gave Your life and by that gift totally purchased their redemption!",
-      "suggested_fix": "Å, Gud, gi meg en hellig stahet og en fullstendig uvillighet til å se menneskeheten styrte mot helvete når du ga livet ditt og med den gaven kjøpte deres forløsning fullt ut!",
-      "translation_quote": "Å, Gud, gi meg en hellig stahet og en fullstendig uvillighet til å se menneskeheten styrte mot helvete når du ga livet ditt og med den gaven kjøpte deres forløsning fullt ut!"
-    },
-    {
-      "location": "Første avsnitt",
+      "location": "Opening paragraph",
       "severity": "minor",
-      "source_quote": "in the name of Jesus, our Jesus",
-      "suggested_fix": "i Jesu, vår Jesu, navn",
-      "translation_quote": "i Jesu, vår Jesus', navn"
+      "source_quote": "“in the name of Jesus, our Jesus”",
+      "suggested_fix": "Consider «i Jesu navn, Jesus, vår Herre» if the intended sense is an affectionate confession of faith; retain «vår Jesus» if it is a deliberate expression.",
+      "translation_quote": "«i Jesu navn, vår Jesus»"
     },
     {
-      "location": "Sitatet fra landsbyen Chabaatung",
-      "severity": "major",
-      "source_quote": "We have built our church (usually a cleared area with some log benches under a tree)",
-      "suggested_fix": "Vi har bygd kirken vår (vanligvis et ryddet område med noen benker av tømmerstokker under et tre)",
-      "translation_quote": "Vi har bygd kirken vår (vanligvis et ryddet område med noen benker av tømmerstokker under et tre)"
-    },
-    {
-      "location": "Avsnittet som begynner «Kjære venner, dette er ord»",
-      "severity": "major",
-      "source_quote": "these are actual words pled with me.",
-      "suggested_fix": "dette er faktiske ord som er blitt tryglet meg om.",
-      "translation_quote": "dette er ord som faktisk er blitt tryglet meg om."
-    },
-    {
-      "location": "Siste avsnitt",
+      "location": "Paragraph beginning “I am also excited for several reasons”",
       "severity": "minor",
-      "source_quote": "Maybe the call from Chabaatung or Damankudo or ??? is meant to be answered by you!?",
-      "suggested_fix": "Kanskje er det meningen at du skal svare på kallet fra Chabaatung eller Damankudo eller ???!",
-      "translation_quote": "Kanskje er det meningen at du skal svare på kallet fra Chabaatung eller Damankudo eller ???!"
+      "source_quote": "“this marvelous reaching out of God’s grace to a whole group of people”",
+      "suggested_fix": "Replace «denne vidunderlige utstrekningen av Guds nåde til en hel folkegruppe» with «at Guds nåde på vidunderlig vis rekker ut til en hel folkegruppe».",
+      "translation_quote": "«denne vidunderlige utstrekningen av Guds nåde til en hel folkegruppe»"
     }
   ],
+  "finished_at": "2026-12-09T18:00:50+00:00",
   "id": "eaa78ae521863fa4fd189d4d98203f23",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "nob",
@@ -217,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -237,7 +215,7 @@
     "total_reserved_usd": 0.090645,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6-luna"

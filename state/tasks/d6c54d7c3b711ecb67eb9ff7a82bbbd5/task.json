@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4467
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 682,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 644,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3200,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2097,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3882
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poem, paragraph 1, line 6",
-      "severity": "major",
-      "source_quote": "They all need His cleansing; they all need His light.",
-      "suggested_fix": "उन सभी को प्रभु द्वारा शुद्ध किए जाने की आवश्यकता है; उन सभी को उनके प्रकाश की आवश्यकता है।",
-      "translation_quote": "उन सभी को उनकी शुद्धि चाहिए; उन सभी को उनका प्रकाश चाहिए।"
-    },
-    {
-      "location": "Poem, paragraph 3, line 5",
-      "severity": "minor",
-      "source_quote": "They all are our neighbors, they all are “somebody.”",
-      "suggested_fix": "वे सभी हमारे पड़ोसी हैं, वे सभी महत्वपूर्ण व्यक्ति हैं।",
-      "translation_quote": "वे सभी हमारे पड़ोसी हैं, वे सभी “कोई-न-कोई” हैं।"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T18:00:48+00:00",
   "id": "d6c54d7c3b711ecb67eb9ff7a82bbbd5",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "hin",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086559,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7f266e5601f5fbf38bad3ce6b4e5863051c72e42822c7a369e05dee57ede5a04",
   "translation_model_actual": "gpt-6-luna"

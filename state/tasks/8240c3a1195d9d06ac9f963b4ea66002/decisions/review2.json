@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "ЕГО ХАРАКТЕР, абзац с цитатой из Книги Притчей",
+      "severity": "major",
+      "source_quote": "“Even a child is known by his doings, whether they be good, or whether they be right.”",
+      "suggested_fix": "«Даже ребёнка узнают по его поступкам: хороши ли они и правильны ли».",
+      "translation_quote": "«Даже ребёнок узнаётся по своим поступкам: чисто ли и правильно ли будет поведение его»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

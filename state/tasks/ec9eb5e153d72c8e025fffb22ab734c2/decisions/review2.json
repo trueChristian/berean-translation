@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “A quanto pare, questo Abraham…”",
+      "severity": "minor",
+      "source_quote": "He was a powerful preacher at Trinity College in Cambridge England",
+      "suggested_fix": "Era un predicatore di grande impatto al Trinity College di Cambridge, in Inghilterra",
+      "translation_quote": "Era un predicatore carismatico al Trinity College di Cambridge, in Inghilterra"
+    },
+    {
+      "location": "HTML, paragraph beginning “Facevano parte della chiesa…”",
+      "severity": "minor",
+      "source_quote": "the reformation denominations were shaking off the scales from their eyes",
+      "suggested_fix": "le denominazioni nate dalla Riforma si stavano togliendo le bende dagli occhi",
+      "translation_quote": "le denominazioni della Riforma si stavano liberando delle scaglie dagli occhi"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

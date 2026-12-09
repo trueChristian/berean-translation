@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"SUS PADRES, párrafo 4\",\"severity\":\"major\",\"source_quote\":\"“Anti-slavery issues threatened to plunge the nation into a grievous civil war.”\",\"suggested_fix\":\"“Las cuestiones antiesclavistas amenazaban con sumir a la nación en una dolorosa guerra civil.”\",\"translation_quote\":\"“La cuestión de la esclavitud amenazaba con sumir a la nación en una dolorosa guerra civil.”\"},{\"location\":\"SUS PADRES, párrafo 6\",\"severity\":\"major\",\"source_quote\":\"“Sally, Arthur’s mother, was one of fourteen children.”\",\"suggested_fix\":\"“Sally, la madre de Arthur, era una de catorce hijos.”\",\"translation_quote\":\"“Sally, la madre de Arthur, era una de catorce hermanos.”\"},{\"location\":\"SU CARÁCTER, lista, punto 5\",\"severity\":\"minor\",\"source_quote\":\"“This provided serving opportunities of prayer, sharing, and outside ministry.”\",\"suggested_fix\":\"“Esto le brindó oportunidades de servir mediante la oración, el compartir y el ministerio de alcance externo.”\",\"translation_quote\":\"“Esto le brindó oportunidades de servir mediante la oración, el compartir y el ministerio fuera de la sociedad.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1201,
+    "content_evidence_truncated": false,
+    "content_sha256": "9fd905b191256f0e43da4bbb9b818e889dd4491ef26202ef04694ea4b3765d61",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 644,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8864
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

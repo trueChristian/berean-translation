@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d52a2313-369b-4bee-aa78-36bb881fa0e5",
+    "response_id": "chatcmpl-EtGC00spIuoCe4wPEd7QuCcpT3mKH",
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 874,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8835,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7732,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9871
+    }
+  },
+  "received_at": "2026-12-09T18:00:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «ثالثًا، أصبحت كلمة الله صندوقًا مليئًا بالجواهر»; Romans 10:17 quotation",
+        "severity": "major",
+        "source_quote": "“Faith cometh by hearing, and hearing by the rhema of God.” Roman 10:17",
+        "suggested_fix": "غيّري الاقتباس إلى: «الإيمان يأتي بالسماع، والسماع بكلمة ريما الله.» مع الإبقاء على مرجع رومية 10:17.",
+        "translation_quote": "«الإيمان بالخبر، والخبر بكلمة ريما الله.» رومية 10:17"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

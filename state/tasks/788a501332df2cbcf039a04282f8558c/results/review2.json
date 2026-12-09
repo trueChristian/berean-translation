@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1db5258b-bf0a-41ac-ac37-78a908ec4606",
+    "response_id": "chatcmpl-EtGBy00XOdD1RCNNdDtcJ2jH36Ifb",
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6556
+    }
+  },
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Mwanzo 21:33, nukuu ya mwanzo",
+        "severity": "minor",
+        "source_quote": "“And Abraham planted a grove in Beersheba”",
+        "suggested_fix": "“Abrahamu akapanda kijisitu huko Beer-sheba”",
+        "translation_quote": "“Abrahamu akapanda miti huko Beer-sheba”"
+      },
+      {
+        "location": "Aya ya 3 na aya ya 7, marejeo ya Waebrania",
+        "severity": "minor",
+        "source_quote": "“In the 11th chapter of Hebrews”; “in the eleventh of Hebrews”",
+        "suggested_fix": "Tumia “sura ya 11” katika marejeo yote mawili, ukihifadhi maandishi ya <sup> kwa muundo uleule.",
+        "translation_quote": "“sura ya 11<sup>th</sup> ya Waebrania”; “Waebrania sura ya kumi na moja”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

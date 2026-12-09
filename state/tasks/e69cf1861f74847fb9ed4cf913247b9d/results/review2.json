@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c559221-5166-443e-b78f-a7371e18cde2",
+    "response_id": "chatcmpl-EtGBzcNwQwihqiR9YGi79X8rvAnvm",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4927
+    }
+  },
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraf 2, definisi kebangunan rohani",
+        "severity": "major",
+        "source_quote": "“the quickening of the saints”",
+        "suggested_fix": "Ganti “penguatan orang-orang kudus” dengan “dihidupkannya orang-orang kudus” atau padanan yang menyampaikan makna dihidupkan/dibangkitkan secara rohani.",
+        "translation_quote": "“penguatan orang-orang kudus”"
+      },
+      {
+        "location": "HTML paragraf 3, uraian tentang akar dan buah kebangunan rohani",
+        "severity": "major",
+        "source_quote": "“The quickening of the saints is the root”",
+        "suggested_fix": "Ganti “Penguatan orang-orang kudus adalah akarnya” dengan “Dihidupkannya orang-orang kudus adalah akarnya” atau padanan yang menyampaikan makna dihidupkan/dibangkitkan secara rohani.",
+        "translation_quote": "“Penguatan orang-orang kudus adalah akarnya”"
+      },
+      {
+        "location": "HTML paragraf 7, kutipan Yesaya 52:8",
+        "severity": "major",
+        "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion”",
+        "suggested_fix": "Terjemahkan “eye to eye” sebagai melihat atau memahami dengan seia sekata, bukan “muka dengan muka”; misalnya: “Mereka akan melihat dengan seia sekata ketika TUHAN kembali ke Sion” (Yes. 52:8).",
+        "translation_quote": "“Mereka akan melihat muka dengan muka, ketika TUHAN kembali ke Sion” (Yes. 52:8)."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

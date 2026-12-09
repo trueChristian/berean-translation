@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 5595
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 541,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3965,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2862,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4506
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz 6, Zitat über Selbstabwertung",
-      "severity": "major",
-      "source_quote": "The belittler is chagrined that one as obviously superior as he should not have done better",
-      "suggested_fix": "Wer sich selbst herabsetzt, ist gekränkt, dass er, der doch offensichtlich überlegen ist, nicht besser abgeschnitten hat",
-      "translation_quote": "Wer sich selbst herabsetzt, ist gekränkt, dass jemand, der so offensichtlich überlegen ist wie er, nicht besser abgeschnitten hat"
-    },
-    {
-      "location": "Absatz 7, erste Regel des Kinderklubs",
-      "severity": "major",
-      "source_quote": "Nobody act big, nobody act small, everybody act medium.",
-      "suggested_fix": "Niemand soll sich groß machen, niemand soll sich klein machen, jeder soll sich durchschnittlich verhalten.",
-      "translation_quote": "Niemand soll sich groß machen, niemand soll sich klein machen, jeder soll sich mittelmäßig geben."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T18:00:43+00:00",
   "id": "bf5abe542cb6f1d91573690f1597f162",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "deu",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08727,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

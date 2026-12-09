@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, kutipan Kisah Para Rasul 17:10-11\",\"severity\":\"major\",\"source_quote\":\"These were more noble than those in Thessalonica\",\"suggested_fix\":\"Orang-orang di Berea lebih mulia/berpikiran luhur daripada orang-orang di Tesalonika\",\"translation_quote\":\"Orang-orang di Berea lebih terbuka daripada orang-orang di Tesalonika\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 400,
+    "content_evidence_truncated": false,
+    "content_sha256": "d82174976796efa83ecd7cc48fb0635dc475999b41831c43296c71020506f611",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 883,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25079,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23976,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26082
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

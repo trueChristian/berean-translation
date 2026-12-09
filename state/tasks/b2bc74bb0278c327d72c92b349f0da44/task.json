@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,53 @@
         },
         "total_tokens": 9155
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 756,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 569,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6406,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5303,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7162
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph beginning “Yet if you are ignored”",
-      "severity": "major",
+      "location": "Lost son paragraph",
+      "severity": "minor",
+      "source_quote": "“I am not worthy of anything.”",
+      "suggested_fix": "‘Ik ben niets waardig.’",
+      "translation_quote": "‘Ik ben niets waard.’"
+    },
+    {
+      "location": "Paragraph beginning “Yet if you are ignored”",
+      "severity": "minor",
       "source_quote": "“your good spoken evil of”",
-      "suggested_fix": "Vervang dit gedeelte door “als er kwaad wordt gesproken over jouw goede daden” om weer te geven dat anderen kwaadspreken over het goede dat jij doet.",
-      "translation_quote": "“als er kwaad wordt gesproken over wat jij goed noemt”"
+      "suggested_fix": "“er kwaad wordt gesproken over wat goed aan jou is”",
+      "translation_quote": "“als er kwaad wordt gesproken over jouw goede daden”"
+    },
+    {
+      "location": "Paragraph beginning “Yet if you are ignored”",
+      "severity": "minor",
+      "source_quote": "“any raiment”",
+      "suggested_fix": "“elke kleding”",
+      "translation_quote": "“elke kleding”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:41+00:00",
   "id": "b2bc74bb0278c327d72c92b349f0da44",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "nld",
@@ -168,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +222,7 @@
     "total_reserved_usd": 0.088684,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bee3e31202968000ca3d86a83c4fa56181ff3103388c9707eef355443b198b3b",
   "translation_model_actual": "gpt-6-luna"

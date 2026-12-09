@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "126d8697-8d0b-430b-aefb-2e01b9de6c9d",
+    "response_id": "chatcmpl-EtGCPMDfGlty7STiXdZrxjW4VLAcf",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6516
+    }
+  },
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Письмо из Троя, абзац о статье об Эндрю Мюррее",
+        "severity": "minor",
+        "source_quote": "I was not aware of the standards of excellence by which he guided his home.",
+        "suggested_fix": "Я не знала о высоких стандартах, которыми он руководствовался, ведя семейную жизнь.",
+        "translation_quote": "Я не знала, какими высокими принципами он руководствовался в семейной жизни."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final Scripture quotation (Jude 1:24–25)",
+      "severity": "major",
+      "source_quote": "“To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever. Amen.”",
+      "suggested_fix": "« au seul Dieu sage, notre Sauveur, soient gloire et majesté, domination et puissance, dès maintenant et pour toujours. Amen. »",
+      "translation_quote": "« au seul Dieu, notre Sauveur, par Jésus-Christ notre Seigneur, soient gloire, majesté, force et puissance, dès avant tous les temps, maintenant et pour l'éternité ! Amen. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

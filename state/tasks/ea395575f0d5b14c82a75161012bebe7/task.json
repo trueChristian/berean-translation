@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 2297
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 626,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 469,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1931,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 828,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2557
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, second lyric stanza, line 7",
-      "severity": "major",
-      "source_quote": "Rest upon this congregation,",
-      "suggested_fix": "Turunlah ke atas jemaat ini,",
-      "translation_quote": "Berdiam di tengah jemaat ini,"
+      "location": "Lirik, bait pertama, baris 2",
+      "severity": "minor",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "Tembuslah awan yang menyelimuti malam alam;",
+      "translation_quote": "Tembuslah awan malam alam;"
+    },
+    {
+      "location": "Lirik, bait pertama, baris 8",
+      "severity": "minor",
+      "source_quote": "Man can wish, or God can send.",
+      "suggested_fix": "Yang dapat diinginkan manusia, atau dikirimkan Allah.",
+      "translation_quote": "Yang dapat diharapkan manusia, atau dikirimkan Allah."
     }
   ],
+  "finished_at": "2026-12-09T18:00:50+00:00",
   "id": "ea395575f0d5b14c82a75161012bebe7",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ind",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.085925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6aa1b9b7d41950ccdbc0226e58bab7bc619f5520924ba46580d31332823262e3",
   "translation_model_actual": "gpt-6-luna"

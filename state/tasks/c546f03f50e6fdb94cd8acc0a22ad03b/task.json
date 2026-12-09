@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:58:59+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 19131
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 950,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 912,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12640,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11537,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13590
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "जीवन के घमंड पर अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“Man’s pride seeks to be well thought of, to be honored by others, and to have authority over others.”",
-      "suggested_fix": "“मनुष्य का घमंड चाहता है कि लोग उसके बारे में अच्छा सोचें, दूसरे उसका आदर करें और वह दूसरों पर अधिकार रखे।”",
-      "translation_quote": "“मनुष्य का घमंड चाहता है कि लोग उसके बारे में अच्छा सोचें, दूसरे उसका आदर करें और उस पर दूसरों का अधिकार हो।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T18:00:44+00:00",
   "id": "c546f03f50e6fdb94cd8acc0a22ad03b",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "hin",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.09159,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "74bc8e1a33593dcef1c650ec3f06c2af8e48c8f2e2cc115cb316a57f6972855b",
   "translation_model_actual": "gpt-6-luna"

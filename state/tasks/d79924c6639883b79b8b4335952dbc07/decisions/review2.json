@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 4",
+      "severity": "major",
+      "source_quote": "“the great contrast between the carnal mind and God’s mind”",
+      "suggested_fix": "“نفسانی ذہن اور خدا کے ذہن”",
+      "translation_quote": "“جسمانی ذہن اور خدا کے ذہن”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

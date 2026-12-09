@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 6479
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 622,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 506,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4597,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3494,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5219
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
       "location": "Paragraph 4",
       "severity": "major",
       "source_quote": "Not only can I serve Him as a mother, but I can minister where I am",
-      "suggested_fix": "Si kwamba ninaweza kumtumikia kama mama tu, bali ninaweza pia kuhudumu hapo nilipo",
-      "translation_quote": "Siwezi kumtumikia tu kama mama, bali ninaweza pia kuhudumu hapo nilipo"
-    },
-    {
-      "location": "List item 6",
-      "severity": "major",
-      "source_quote": "The lost will be convicted and pointed to the cross.",
-      "suggested_fix": "Waliopotea watahukumiwa moyoni kwa dhambi zao na kuelekezwa msalabani.",
-      "translation_quote": "Waliopotea watahukumiwa na kuelekezwa msalabani."
-    },
-    {
-      "location": "List item 4",
-      "severity": "minor",
-      "source_quote": "Tell her how much you appreciate the hours she gives up her husband so that he can serve you.",
-      "suggested_fix": "Mwambie jinsi unavyothamini saa anazokosa kuwa pamoja na mumewe ili aweze kukuhudumia.",
-      "translation_quote": "Mwambie jinsi unavyothamini saa anazojinyima na mumewe ili aweze kukuhudumia."
+      "suggested_fix": "Sio tu kwamba ninaweza kumtumikia kama mama, bali ninaweza pia kuhudumu hapo nilipo",
+      "translation_quote": "Siwezi kumtumikia kama mama tu, bali ninaweza pia kuhudumu hapo nilipo"
     }
   ],
+  "finished_at": "2026-12-09T18:00:46+00:00",
   "id": "cde876804d829dedd2840a76ff21827e",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "swa",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.08749,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cab7d2acf99710444bfa1190b39026e286fe9ef9ec86f8769344724330f06e1c",
   "translation_model_actual": "gpt-6-luna"

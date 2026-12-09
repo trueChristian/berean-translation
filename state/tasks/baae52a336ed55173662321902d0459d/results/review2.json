@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ccae04c-74c0-4d14-a4e5-d011fcd52b21",
+    "response_id": "chatcmpl-EtGByYjXBzetdTdi1JLc7UPC21y9A",
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 835,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3178
+    }
+  },
+  "received_at": "2026-12-09T18:00:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "القصيدة، المقطع الثالث، السطران الأولان",
+        "severity": "minor",
+        "source_quote": "“Surrounded now, I reached and took / And held it—and the look,”",
+        "suggested_fix": "لتوافق الضمائر كلمة «وردة» المؤنثة في السياق، استخدم: «وقد أحاط بي الآن، مددت يدي وأخذتها / وأمسكتها—وكان منظرها،»",
+        "translation_quote": "«وقد أحاط بي الآن، مددت يدي وأخذته / وأمسكته—وكان منظره،»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

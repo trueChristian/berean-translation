@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,39 +67,54 @@
         },
         "total_tokens": 17201
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 268,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11533,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10430,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11801
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "الفقرة تحت عنوان «كلمة الله»؛ الاقتباس الذي يبدأ «منذ الطفولة عرفت الكتب المقدسة»",
+      "location": "html، الفقرة تحت عنوان «كلمة الله»",
       "severity": "major",
-      "source_quote": "“From a child, thou hast known the Holy Scriptures, which is able to make thee wise unto salvation.”",
-      "suggested_fix": "استبدل «القادرة أن تحكمك للخلاص» بعبارة تنقل معنى جعل القارئ حكيمًا للخلاص، مثل «القادرة أن تجعلك حكيمًا للخلاص».",
-      "translation_quote": "«منذ الطفولة عرفت الكتب المقدسة، القادرة أن تحكمك للخلاص»"
+      "source_quote": "“Whatsoever he doeth shall prosper.”",
+      "suggested_fix": "«كل ما يفعله ينجح»",
+      "translation_quote": "«كل ما يصنعه ينجح»"
     },
     {
-      "location": "النص البديل للصورة الأولى",
-      "severity": "minor",
-      "source_quote": "“a person bound to a ladder being lowered toward a fire”",
-      "suggested_fix": "استبدل «موثوق إلى سلّم» بـ«مقيّد إلى سلّم»، ليصبح الوصف: «نقش لشخص مقيّد إلى سلّم يُنزَل به نحو النار بينما يشاهد الناس».",
-      "translation_quote": "«نقش لشخص موثوق إلى سلّم يُنزَل به نحو النار بينما يشاهد الناس»"
+      "location": "html، الفقرة تحت عنوان «حياة التكريس»",
+      "severity": "major",
+      "source_quote": "Wheras we usually find some parents here and some parents there who truly walked with God before their children",
+      "suggested_fix": "فبينما نجد عادةً بعض الآباء هنا وهناك ممن ساروا حقًا مع الله أمام أبنائهم",
+      "translation_quote": "فبينما نجد عادة بعض الآباء هنا وبعضهم هناك ممن ساروا حقًا مع الله أمام أبنائهم"
     },
     {
-      "location": "فقرة «الإيمان الحقيقي»",
-      "severity": "minor",
-      "source_quote": "“The torch has to be burning in the heart and hand of one generation”",
-      "suggested_fix": "صحّح الصياغة النحوية إلى «ينبغي أن تكون الشعلة مشتعلة في قلب جيل ويده».",
-      "translation_quote": "«ينبغي أن يشتعلت الشعلة في قلب جيل ويده»"
-    },
-    {
-      "location": "الفقرة الختامية قبل الدعاء",
-      "severity": "minor",
-      "source_quote": "“We, the church, will not be shielded from martyrdom.”",
-      "suggested_fix": "صحّح التركيب إلى «نحن، الكنيسة، لن نُعفى من الاستشهاد».",
-      "translation_quote": "«لن تُعفى نحن الكنيسة من الاستشهاد»"
+      "location": "html، الفقرة تحت عنوان «المحبة الغالبة»",
+      "severity": "major",
+      "source_quote": "My dear mother, I wish you the gracious, eternal, merciful Father",
+      "suggested_fix": "يا أمي العزيزة، أسأل لكِ الآب الكريم الأبدي الرحيم",
+      "translation_quote": "يا أمي العزيزة، أتمنى لك نعمة الآب الأبدي الرحيم"
     }
   ],
+  "finished_at": "2026-12-09T18:00:41+00:00",
   "id": "b0cab1cf69f6912c418cb50bc9d8329f",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ara",
@@ -189,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +223,7 @@
     "total_reserved_usd": 0.092028,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6-luna"

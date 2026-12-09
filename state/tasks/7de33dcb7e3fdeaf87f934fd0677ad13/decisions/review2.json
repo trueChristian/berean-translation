@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "הפסקה המתחילה „האדון ישוע רוצה להיות שמחת חיינו”",
+      "severity": "major",
+      "source_quote": "“My Savior waits with open arms to lead me ever closer to Him”",
+      "suggested_fix": "החליפי את „להוביל אותי ולהקריב אותי אליו עוד ועוד” ב„להוביל אותי ולהקרב אותי אליו עוד ועוד” או „להוביל אותי קרוב יותר ויותר אליו” — בלי המשמעות של הקרבה.",
+      "translation_quote": "„מושיעי ממתין בזרועות פתוחות להוביל אותי ולהקריב אותי אליו עוד ועוד”"
+    },
+    {
+      "location": "הכותרת „כל אשר אהוב...” והציטוט בפסקת הפרידה, „כל אשר אמת... נכבד...”",
+      "severity": "major",
+      "source_quote": "“Whatsoever things are lovely...” / “whatsoever things are ... lovely”",
+      "suggested_fix": "החליפי את „אהוב” בשתי ההופעות ב„יפה” או „נאה”, כדי לשמר את המשמעות של דברים יפים או מעוררי חיבה, ולא דברים שאהובים על מישהו.",
+      "translation_quote": "„כל אשר אהוב...” / „כל אשר ... אהוב”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

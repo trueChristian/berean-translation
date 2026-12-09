@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, third poem stanza, lines 1–2\",\"severity\":\"major\",\"source_quote\":\"Each passing year poor maid and king / Bestows respect on Jesus’ name;\",\"suggested_fix\":\"ہر گزرتے سال غریب دوشیزہ اور بادشاہ، دونوں / یسوع کے نام کو احترام پیش کرتے ہیں؛\",\"translation_quote\":\"ہر گزرتا سال، چاہے غریب دوشیزہ ہو یا بادشاہ، / یسوع کے نام کو احترام پیش کرتا ہے؛\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 555,
+    "content_evidence_truncated": false,
+    "content_sha256": "2d29a7e2c9dc669ad24dffa01289923262f4dea046b65ea98db48919d5994614",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1018,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2539,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1436,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3557
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Jessica Chapman testimony",
+      "severity": "major",
+      "source_quote": "“I went away from this Bible School challenged, but also longing to have a heart of love and zeal for the glory of God on this earth.”",
+      "suggested_fix": "Ek het hierdie Bybelskool met ’n uitdaging, maar ook met ’n verlange vertrek om ’n hart vol liefde en ywer vir die heerlikheid van God op hierdie aarde te hê.",
+      "translation_quote": "“Ek het hierdie Bybelskool uitgedaag, maar ook met ’n verlange vertrek om ’n hart vol liefde en ywer te hê vir die heerlikheid van God op hierdie aarde.”"
+    },
+    {
+      "location": "Paragraph on forgiveness, John D. Martin section",
+      "severity": "minor",
+      "source_quote": "“I have found it very convicting in my life.”",
+      "suggested_fix": "Ek het dit in my eie lewe as ’n sterk gewetensoortuiging ervaar.",
+      "translation_quote": "“Ek het dit in my eie lewe baie oortuigend gevind.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

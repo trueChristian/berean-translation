@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lirik, bait pertama, baris 2\",\"severity\":\"minor\",\"source_quote\":\"Pierce the clouds of nature’s night;\",\"suggested_fix\":\"Tembuslah awan yang menyelimuti malam alam;\",\"translation_quote\":\"Tembuslah awan malam alam;\"},{\"location\":\"Lirik, bait pertama, baris 8\",\"severity\":\"minor\",\"source_quote\":\"Man can wish, or God can send.\",\"suggested_fix\":\"Yang dapat diinginkan manusia, atau dikirimkan Allah.\",\"translation_quote\":\"Yang dapat diharapkan manusia, atau dikirimkan Allah.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 553,
+    "content_evidence_truncated": false,
+    "content_sha256": "c08f296a89404f87b8bf7302f72b1707e54f0f5a9b1c9f70f2bd47f0dcfa8113",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 626,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1931,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 828,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2557
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

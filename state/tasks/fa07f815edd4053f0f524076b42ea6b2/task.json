@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 18254
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 652,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 614,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12038,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10935,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12690
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Die ware geloof, aangehaalde brief",
-      "severity": "major",
-      "source_quote": "“when you shall attain your years, pray the Lord that he will show you what is good and what is evil, what is lies and what is truth”",
-      "suggested_fix": "“Lees die Skrif, en bid die Here, wanneer jy volwasse is, om jou te wys wat goed en wat kwaad is, wat leuens en wat waarheid is”",
-      "translation_quote": "“Lees die Skrif, en bid die Here, wanneer jy volwasse word, dat Hy jou sal wys wat goed en wat kwaad is, wat leuens en wat waarheid is”"
-    },
-    {
-      "location": "Ons haat die sonde en die wêreld, aangehaalde brief",
-      "severity": "major",
-      "source_quote": "“When you see pomp, boasting, dancing, lying, cheating, swearing, fighting and other wickedness”",
-      "suggested_fix": "“Wanneer jy pronk, gespog, gedans, gelieg, bedrieg, gevloek, baklei en ander goddeloosheid sien” → “Wanneer jy pronk, spog, dans, lieg, bedrieg, vloek, baklei en ander goddeloosheid sien”",
-      "translation_quote": "“Wanneer jy pronk, gespog, gedans, gelieg, bedrieg, gevloek, baklei en ander goddeloosheid sien”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T18:00:53+00:00",
   "id": "fa07f815edd4053f0f524076b42ea6b2",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "afr",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.092024,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "4468639ec2400a34780dcfb3fda63579ddb914c21a503f8b30fa0936e34b818d",
   "translation_model_actual": "gpt-6-luna"

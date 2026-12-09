@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 6441
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 888,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 670,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4585,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3482,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5473
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "First advice list, third item",
-      "severity": "major",
-      "source_quote": "Stop and minister to the sister who comes to your door.",
-      "suggested_fix": "עצרי ושרתי לאחות באמונה שמגיעה אל פתח ביתך. → עצרי וטפלי באחות באמונה שמגיעה אל פתח ביתך.",
-      "translation_quote": "עצרי ושרתי לאחות באמונה שמגיעה אל פתח ביתך."
-    },
-    {
-      "location": "First advice list, first item",
-      "severity": "major",
-      "source_quote": "You can offer the sacrifice of praise.",
-      "suggested_fix": "את יכולה להקריב קורבן תודה. → את יכולה להקריב קורבן הלל.",
-      "translation_quote": "את יכולה להקריב קורבן תודה."
-    },
-    {
-      "location": "First advice list, fifth item",
+      "location": "Article, first list, item 4",
       "severity": "minor",
-      "source_quote": "times of long feeding on the meat of the Word are difficult to find",
-      "suggested_fix": "שקשה למצוא זמנים ארוכים להזנה מבשר הדבר. → שקשה למצוא זמן ממושך להתעמק בדבר אלוהים ולהזין את הנפש.",
-      "translation_quote": "שקשה למצוא זמנים ארוכים להזנה מבשר הדבר."
+      "source_quote": "“Tell her how much you appreciate the hours she gives up her husband so that he can serve you.”",
+      "suggested_fix": "“ספרי לה עד כמה את מעריכה את הזמן שהיא מוותרת על בילוי עם בעלה כדי שיוכל לשרת אותך.”",
+      "translation_quote": "“ספרי לה עד כמה את מעריכה את השעות שבהן היא מוותרת על בעלה כדי שיוכל לשרת אותך.”"
+    },
+    {
+      "location": "Article, first list, item 6",
+      "severity": "minor",
+      "source_quote": "“The lost will be convicted and pointed to the cross.”",
+      "suggested_fix": "“האובדים יורשעו ויופנו אל הצלב.”",
+      "translation_quote": "“האובדים יחושו אשמה ויופנו אל הצלב.”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:45+00:00",
   "id": "c570dc1a9302fe0dfe394295247a59e0",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "heb",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.087505,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cab7d2acf99710444bfa1190b39026e286fe9ef9ec86f8769344724330f06e1c",
   "translation_model_actual": "gpt-6-luna"

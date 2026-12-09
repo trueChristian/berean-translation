@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац «Если есть добродетель...», цитата из 2 Петра 1",
+      "severity": "major",
+      "source_quote": "“...called us to glory and virtue...And beside this, giving all diligence, add to your faith virtue...”",
+      "suggested_fix": "В цитате замените «славою и благостию» на «славою и добродетелью», сохранив «добродетель» во второй части.",
+      "translation_quote": "«...Призвавшего нас славою и благостию... то вы, прилагая к сему все старание, покажите в вере вашей добродетель...»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

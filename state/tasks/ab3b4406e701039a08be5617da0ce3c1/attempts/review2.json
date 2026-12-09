@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 4\",\"severity\":\"minor\",\"source_quote\":\"Do you have a burden for the building of His kingdom?\",\"suggested_fix\":\"Есть ли у тебя бремя заботы о созидании Его Царства?\",\"translation_quote\":\"Есть ли у тебя бремя за созидание Его Царства?\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 401,
+    "content_evidence_truncated": false,
+    "content_sha256": "49871e09b4891658356dbebf198725312bd43ac7df8efa107bb159018ceedd7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4386
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

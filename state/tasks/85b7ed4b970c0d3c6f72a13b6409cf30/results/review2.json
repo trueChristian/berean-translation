@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "740b5a8c-e588-4f2e-babc-b589748066fe",
+    "response_id": "chatcmpl-EtGByOq2QCX5dbEK1kiJ2NMEETJ4c",
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 676,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6755,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8650
+    }
+  },
+  "received_at": "2026-12-09T18:00:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HIS TRAINING AT HOME, paragraph on Sunday school",
+        "severity": "major",
+        "source_quote": "There were classes twice a day on Sunday that he was never allowed to miss.",
+        "suggested_fix": "Havia aulas duas vezes por dia aos domingos, e nunca o deixavam faltar.",
+        "translation_quote": "Havia aulas duas vezes aos domingos, e nunca o deixavam faltar."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

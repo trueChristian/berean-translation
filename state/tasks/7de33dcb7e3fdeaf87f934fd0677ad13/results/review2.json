@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ee30d2a-6001-4f32-88f7-433259434762",
+    "response_id": "chatcmpl-EtGBykyptUHlPIkzhcFXDmjFqkCL6",
+    "usage": {
+      "completion_tokens": 1112,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12632
+    }
+  },
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "הפסקה המתחילה „האדון ישוע רוצה להיות שמחת חיינו”",
+        "severity": "major",
+        "source_quote": "“My Savior waits with open arms to lead me ever closer to Him”",
+        "suggested_fix": "החליפי את „להוביל אותי ולהקריב אותי אליו עוד ועוד” ב„להוביל אותי ולהקרב אותי אליו עוד ועוד” או „להוביל אותי קרוב יותר ויותר אליו” — בלי המשמעות של הקרבה.",
+        "translation_quote": "„מושיעי ממתין בזרועות פתוחות להוביל אותי ולהקריב אותי אליו עוד ועוד”"
+      },
+      {
+        "location": "הכותרת „כל אשר אהוב...” והציטוט בפסקת הפרידה, „כל אשר אמת... נכבד...”",
+        "severity": "major",
+        "source_quote": "“Whatsoever things are lovely...” / “whatsoever things are ... lovely”",
+        "suggested_fix": "החליפי את „אהוב” בשתי ההופעות ב„יפה” או „נאה”, כדי לשמר את המשמעות של דברים יפים או מעוררי חיבה, ולא דברים שאהובים על מישהו.",
+        "translation_quote": "„כל אשר אהוב...” / „כל אשר ... אהוב”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

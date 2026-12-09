@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"डेविड जानज़ेन खंड, इस्राएलियों के विश्वास पर अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“They never trusted God for who He is.”\",\"suggested_fix\":\"“उन्होंने परमेश्वर पर उसके वास्तविक स्वरूप के कारण भरोसा नहीं किया।”\",\"translation_quote\":\"“उन्होंने परमेश्वर पर, उसके स्वरूप के कारण, कभी भरोसा नहीं किया।”\"},{\"location\":\"डेविड जानज़ेन खंड, इब्रानियों 11:13 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“were persuaded of them, and embraced them”\",\"suggested_fix\":\"उद्धरण में इस अर्थ को बहाल करें: “उन्होंने उन्हें दूर से देखा, उन पर विश्वास किया और उन्हें अपना लिया।”\",\"translation_quote\":\"“उन्हें दूर से देखकर आनन्दित हुए”\"},{\"location\":\"डेविड जानज़ेन खंड, इब्रानियों 11:35-38 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“others were tortured, not accepting deliverance”\",\"suggested_fix\":\"“दूसरे यातनाएँ सहते रहे और छुटकारा स्वीकार नहीं किया”\",\"translation_quote\":\"“और कितने ऐसे हुए, जो मार खाते खाते मर गए, और छुटकारे को न चाहा”\"},{\"location\":\"जॉन डी. मार्टिन खंड, यूसुफ के पहले बेटे के नाम का अर्थ\",\"severity\":\"major\",\"source_quote\":\"“God has made me to forget.”\",\"suggested_fix\":\"“परमेश्वर ने मुझे भुला दिया है” की जगह “परमेश्वर ने मुझे भुला दिया” नहीं, बल्कि “परमेश्वर ने मुझे भूलने दिया/भुला दिया है” ऐसा रूप दें जो यूसुफ के भूलने का अर्थ स्पष्ट करे; उदाहरण: “परमेश्वर ने मुझे अपनी विपत्ति भुला दी है।”\",\"translation_quote\":\"“परमेश्वर ने मुझे भुला दिया है।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2806,
+    "content_evidence_truncated": false,
+    "content_sha256": "43b48b523604bcc1bfdc04aaa1ece0e57b56d886003683c1ae92dec3e269d999",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14214,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16385
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

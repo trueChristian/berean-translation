@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Editor’s note, quotation citing Psalm 103:3",
+      "severity": "major",
+      "source_quote": "“Bless the Lord, who forgiveth all thine iniquities; who healeth all thy diseases.”",
+      "suggested_fix": "«Bendice al Señor, que perdona todas tus iniquidades y sana todas tus dolencias»",
+      "translation_quote": "«Bendice, alma mía, al Señor, y no olvides ninguno de sus beneficios. Él perdona todas tus iniquidades y sana todas tus dolencias»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

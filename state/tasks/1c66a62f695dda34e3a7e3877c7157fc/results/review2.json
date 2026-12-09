@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10e41919-7f37-4aaa-924b-1008b30a5dd7",
+    "response_id": "chatcmpl-EtGC3jlqREDtmyeQnN4nGS5qcLMwh",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 713,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12533
+    }
+  },
+  "received_at": "2026-12-09T18:00:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, section “שלחו את חטאיכם לפניכם,” Revelation 22:12 quotation",
+        "severity": "major",
+        "source_quote": "“he who is righteous, let him be righteous still”",
+        "suggested_fix": "הצדיק יוסיף לעשות צדק",
+        "translation_quote": "„הצדיק יצדיק עוד”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

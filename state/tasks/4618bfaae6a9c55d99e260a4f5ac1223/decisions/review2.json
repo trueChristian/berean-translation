@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «(كريس أرمسترونغ) هم من بيرو»",
+      "severity": "minor",
+      "source_quote": "“you believe in nonresistance”",
+      "suggested_fix": "استبدل «اللاعنف» بـ«عدم المقاومة» للحفاظ على المعنى المحدد لـ nonresistance.",
+      "translation_quote": "«أنت تؤمن باللاعنف»"
+    },
+    {
+      "location": "Paragraph beginning «(كريس أرمسترونغ) هم من بيرو»",
+      "severity": "minor",
+      "source_quote": "“I live here in this slum of about 200,000 people”",
+      "suggested_fix": "يمكن ترجمة «slum» بـ«حي عشوائي فقير» لإبراز دلالة المنطقة الفقيرة المكتظة.",
+      "translation_quote": "«أعيش هنا في هذا الحي الفقير الذي يقطنه نحو 200,000 شخص»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

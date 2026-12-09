@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "40aaa425-e9a3-4b84-95ba-1b0d877d72fd",
+    "response_id": "chatcmpl-EtGCVTjkjbevH7nxKO7fUp1DuBb5G",
+    "usage": {
+      "completion_tokens": 1033,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10370
+    }
+  },
+  "received_at": "2026-12-09T18:00:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Let’s back up another step”",
+        "severity": "minor",
+        "source_quote": "“As long as we are large in our own eyes, God will not commune with us.”",
+        "suggested_fix": "“כל עוד אנחנו גדולים בעיני עצמנו, אלוהים לא יקיים עמנו שותפות.”",
+        "translation_quote": "“כל עוד אנחנו גדולים בעיני עצמנו, אלוהים לא יתחבר עמנו.”"
+      },
+      {
+        "location": "Author biography paragraph",
+        "severity": "minor",
+        "source_quote": "“whose outreach extends from their next door neighbor to Tanzania”",
+        "suggested_fix": "“שפעילותה מגיעה משכנם מהבית הסמוך ועד טנזניה.”",
+        "translation_quote": "“שפעילותה מגיעה משכנם הסמוך ועד טנזניה.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

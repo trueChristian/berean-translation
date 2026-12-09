@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HIS CHARACTER, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“character is moral or ethical strength.”\",\"suggested_fix\":\"“tabia ni nguvu ya maadili au uadilifu.”\",\"translation_quote\":\"“tabia ni uimara wa kimaadili au kimaadili.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 328,
+    "content_evidence_truncated": false,
+    "content_sha256": "d8531ba560ce83a6fd024b82df5bb9bcc825e14a0ebc3bdcb4e3709938b5ae5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9445
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

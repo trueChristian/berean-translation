@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, first list, item 4\",\"severity\":\"minor\",\"source_quote\":\"“Tell her how much you appreciate the hours she gives up her husband so that he can serve you.”\",\"suggested_fix\":\"“ספרי לה עד כמה את מעריכה את הזמן שהיא מוותרת על בילוי עם בעלה כדי שיוכל לשרת אותך.”\",\"translation_quote\":\"“ספרי לה עד כמה את מעריכה את השעות שבהן היא מוותרת על בעלה כדי שיוכל לשרת אותך.”\"},{\"location\":\"Article, first list, item 6\",\"severity\":\"minor\",\"source_quote\":\"“The lost will be convicted and pointed to the cross.”\",\"suggested_fix\":\"“האובדים יורשעו ויופנו אל הצלב.”\",\"translation_quote\":\"“האובדים יחושו אשמה ויופנו אל הצלב.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 891,
+    "content_evidence_truncated": false,
+    "content_sha256": "9401fb632adc9a20e87a0604e372f04de8d43b52d64b694fecea78a32c86dfa9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 888,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 670,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4585,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3482,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5473
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "46f1f75f-f31f-4abc-a689-91451dd42b39",
+    "response_id": "chatcmpl-EtGCfC5VaAmJsMizH6B4eWmAXiYou",
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3218
+    }
+  },
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, strofa finale",
+        "severity": "minor",
+        "source_quote": "With His two-edged sword / Cuts open my heart",
+        "suggested_fix": "Con la Sua spada a doppio taglio / Mi squarcia il cuore",
+        "translation_quote": "Con la Sua spada a doppio taglio, / Mi apre il cuore"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "html، الفقرة تحت عنوان «كلمة الله»",
+      "severity": "major",
+      "source_quote": "“Whatsoever he doeth shall prosper.”",
+      "suggested_fix": "«كل ما يفعله ينجح»",
+      "translation_quote": "«كل ما يصنعه ينجح»"
+    },
+    {
+      "location": "html، الفقرة تحت عنوان «حياة التكريس»",
+      "severity": "major",
+      "source_quote": "Wheras we usually find some parents here and some parents there who truly walked with God before their children",
+      "suggested_fix": "فبينما نجد عادةً بعض الآباء هنا وهناك ممن ساروا حقًا مع الله أمام أبنائهم",
+      "translation_quote": "فبينما نجد عادة بعض الآباء هنا وبعضهم هناك ممن ساروا حقًا مع الله أمام أبنائهم"
+    },
+    {
+      "location": "html، الفقرة تحت عنوان «المحبة الغالبة»",
+      "severity": "major",
+      "source_quote": "My dear mother, I wish you the gracious, eternal, merciful Father",
+      "suggested_fix": "يا أمي العزيزة، أسأل لكِ الآب الكريم الأبدي الرحيم",
+      "translation_quote": "يا أمي العزيزة، أتمنى لك نعمة الآب الأبدي الرحيم"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

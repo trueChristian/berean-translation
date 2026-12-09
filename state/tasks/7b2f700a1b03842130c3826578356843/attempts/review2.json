@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"§ « Que tout ce qui est juste... », paragraphe 1\",\"severity\":\"major\",\"source_quote\":\"“The word just, in this instance, means righteous rather than according to justice.”\",\"suggested_fix\":\"« Dans ce passage, le mot “juste” signifie “juste” au sens de “righteous”, plutôt que “conforme à la justice” au sens juridique. »\",\"translation_quote\":\"« le mot “juste” signifie “conforme à la justice de Dieu”, plutôt que “conforme à la justice” au sens juridique »\"},{\"location\":\"§ « Que tout ce qui est juste... », paragraphe 1\",\"severity\":\"major\",\"source_quote\":\"“the path of the just is as the shining light, that shineth more and more unto the perfect day.”\",\"suggested_fix\":\"Remplacer « jusqu’au milieu du jour » par « jusqu’au plein jour » ou une formulation équivalente qui restitue « the perfect day ».\",\"translation_quote\":\"« le sentier des justes est comme la lumière resplendissante, dont l’éclat va croissant jusqu’au milieu du jour »\"},{\"location\":\"§ « S’il y a quelque vertu... », paragraphe 1\",\"severity\":\"major\",\"source_quote\":\"“...who hath called us to glory and virtue...”\",\"suggested_fix\":\"Remplacer « qui nous a appelés par sa propre gloire et par sa vertu » par « qui nous a appelés à sa propre gloire et à sa vertu » ou une formulation équivalente.\",\"translation_quote\":\"« celui qui nous a appelés par sa propre gloire et par sa vertu »\"},{\"location\":\"§ « S’il y a quelque vertu... », dernier paragraphe\",\"severity\":\"major\",\"source_quote\":\"“I will uphold thee with the right hand of my righteousness.”\",\"suggested_fix\":\"Remplacer « de ma droite triomphante » par « de ma droite juste » ou une formulation qui conserve l’idée de « my righteousness ».\",\"translation_quote\":\"« je te soutiens de ma droite triomphante »\"},{\"location\":\"Paragraphe après le titre « S’il y a quelque vertu... », citation biblique\",\"severity\":\"major\",\"source_quote\":\"“O Lord, thou hast searched me, and known me... thou understandest my thought afar off...and art acquainted with all my ways.”\",\"suggested_fix\":\"Supprimer l’ajout sur le fait de s’asseoir et de se lever, et conserver le sens imprimé : « tu comprends de loin ma pensée » ainsi que « tu connais toutes mes voies ».\",\"translation_quote\":\"« Éternel ! tu me sondes et tu me connais... tu sais quand je m’assieds et quand je me lève, tu pénètres de loin ma pensée... tu connais toutes mes voies. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":86}",
+    "content_bytes": 2565,
+    "content_evidence_truncated": false,
+    "content_sha256": "a96d39fa2aea87acb726493d54eec338cf5ec9cb5ace062a84e0c4c96ce520bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1401,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12630
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

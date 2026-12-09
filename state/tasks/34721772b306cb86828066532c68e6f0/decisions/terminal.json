@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "तीसरी बार वेदी देखने वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "‘he looked for a city which hath foundations’, and such foundation ‘whose builder and maker is God’",
+      "suggested_fix": "‘वह उस नगर की बाट जोहता था जिसकी नींव पड़ती है’, और जिसकी नींव का ‘रचने और बनाने वाला परमेश्वर है।’",
+      "translation_quote": "‘वह उस नगर की बाट जोहता था जिसके नींव पड़ती हैं’, और जिसकी नींव का ‘रचने और बनाने वाला परमेश्वर है।’"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, quote from Revelation 22:12 in the “Stuur uw zonden vooruit” section",
+      "severity": "major",
+      "source_quote": "“He who is unjust, let him be unjust still; he who is filthy, let him be filthy still; he who is righteous, let him be righteous still; he who is holy, let him be holy still.”",
+      "suggested_fix": "Change the four clauses to convey remaining in that state, for example: ‘Wie onrecht doet, laat hij nog steeds onrecht doen. Wie vuil is, laat hij nog steeds vuil zijn. Wie rechtvaardig is, laat hij nog steeds rechtvaardig zijn. En wie heilig is, laat hij nog steeds heilig zijn.’",
+      "translation_quote": "‘Wie onrecht doet, laat hij nog meer onrecht doen. Wie vuil is, laat hij nog vuiler worden. Wie rechtvaardig is, laat hij nog meer gerechtvaardigd worden. En wie heilig is, laat hij nog meer geheiligd worden.’"
+    },
+    {
+      "location": "HTML, John Piper quotation, final repeated contrast",
+      "severity": "major",
+      "source_quote": "“they do not deserve, they demonstrate.”",
+      "suggested_fix": "Translate the contrast as ‘ze verdienen niet, maar tonen aan’ or ‘ze verdienen Gods gunst niet, maar getuigen ervan,’ preserving the meaning of ‘deserve’ rather than replacing it with ‘justify.’",
+      "translation_quote": "‘ze rechtvaardigen ons niet, maar getuigen ervan.’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

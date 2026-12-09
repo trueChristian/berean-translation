@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文第2段，著作名称\",\"severity\":\"minor\",\"source_quote\":\"his classic book on missions, The New Acts of the Apostles\",\"suggested_fix\":\"可将书名译为《新使徒行传》，以保留标题中对《使徒行传》的指涉。\",\"translation_quote\":\"他那本关于宣教的经典著作《使徒的新纪事》\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "01b6e2fe2b6228b88cbea9bdff5518112012136def1c718d22b8a8b0ae8b2160",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8805
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

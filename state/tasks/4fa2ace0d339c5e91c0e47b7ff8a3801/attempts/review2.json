@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"David Janzen section, paragraph beginning “Também vi pessoas...”\",\"severity\":\"minor\",\"source_quote\":\"I have also watched people in my own life experience trials\",\"suggested_fix\":\"Também vi pessoas da minha vida passar por provações\",\"translation_quote\":\"Também vi pessoas da minha própria vida passar por provações\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 406,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0bc3d9105e1420e8caab22b8790b14afaa221298bd49a9e4d389a05be27bd60",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 988,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 884,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12409,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14500
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

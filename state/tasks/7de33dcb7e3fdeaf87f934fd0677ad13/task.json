@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 17344
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1112,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 817,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11520,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10417,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12632
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[29]: source /article[1]/p[9]/em[1] ('start', 'em', ()); translation /article[1]/p[9] ('end', 'p')",
-      "translation_quote": ""
+      "location": "הפסקה המתחילה „האדון ישוע רוצה להיות שמחת חיינו”",
+      "severity": "major",
+      "source_quote": "“My Savior waits with open arms to lead me ever closer to Him”",
+      "suggested_fix": "החליפי את „להוביל אותי ולהקריב אותי אליו עוד ועוד” ב„להוביל אותי ולהקרב אותי אליו עוד ועוד” או „להוביל אותי קרוב יותר ויותר אליו” — בלי המשמעות של הקרבה.",
+      "translation_quote": "„מושיעי ממתין בזרועות פתוחות להוביל אותי ולהקריב אותי אליו עוד ועוד”"
+    },
+    {
+      "location": "הכותרת „כל אשר אהוב...” והציטוט בפסקת הפרידה, „כל אשר אמת... נכבד...”",
+      "severity": "major",
+      "source_quote": "“Whatsoever things are lovely...” / “whatsoever things are ... lovely”",
+      "suggested_fix": "החליפי את „אהוב” בשתי ההופעות ב„יפה” או „נאה”, כדי לשמר את המשמעות של דברים יפים או מעוררי חיבה, ולא דברים שאהובים על מישהו.",
+      "translation_quote": "„כל אשר אהוב...” / „כל אשר ... אהוב”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:37+00:00",
   "id": "7de33dcb7e3fdeaf87f934fd0677ad13",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "heb",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/55cd37d26e797214865b705de72997f41726167fcb81b01354c97ad983414c62.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091633,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad683184a55bea933a31f6e5cbd4db6d127ceb276952cacd24a5a2a03b87754c",
   "translation_model_actual": "gpt-6-luna"

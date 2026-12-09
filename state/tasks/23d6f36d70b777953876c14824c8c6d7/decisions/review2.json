@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문 4문단",
+      "severity": "major",
+      "source_quote": "Stay at home and enjoy stillness instead of racing over the continent to throw your offerings at the next tournament.",
+      "suggested_fix": "다음 대회에 돈을 쏟아붓기 위해 대륙을 가로질러 달려가기보다 집에 머물며 고요함을 누기십시오.",
+      "translation_quote": "다음 대회에 나가 상을 휩쓸려고 대륙을 가로질러 달려가기보다 집에 머물며 고요함을 누리십시오."
+    },
+    {
+      "location": "본문 1문단",
+      "severity": "minor",
+      "source_quote": "a few days of cure—no food.",
+      "suggested_fix": "며칠간 치료하려고 트리키를 자기 병원으로 서둘러 데려갔습니다. 치료는 먹이를 주지 않는 것이었습니다.",
+      "translation_quote": "며칠간 치료하려고 트리키를 자기 병원으로 서둘러 데려갔습니다. 치료법은 음식 금식이었습니다."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

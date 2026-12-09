@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 7, line 2",
+      "severity": "minor",
+      "source_quote": "“And yet My words explain away?”",
+      "suggested_fix": "«eppure cercate di svuotare di significato le mie parole?»",
+      "translation_quote": "«e poi spiegate via le mie parole?»"
+    },
+    {
+      "location": "Signature",
+      "severity": "minor",
+      "source_quote": "“—J. from Ky.”",
+      "suggested_fix": "“—J. dal Kentucky.”",
+      "translation_quote": "“—J. del Ky.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

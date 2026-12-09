@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "a sizable group of neighborhood bullies gathered in the shadows of a dark alley",
+      "suggested_fix": "محلے کے غنڈوں کا ایک خاصا بڑا جتھا اندھیری گلی کے سائے میں جمع ہے",
+      "translation_quote": "محلے کے غنڈوں کا ایک بڑا جتھا اندھیری گلی کے سائے میں جمع ہے"
+    },
+    {
+      "location": "پیراگراف: “Bercot actually titles…”",
+      "severity": "minor",
+      "source_quote": "With a righteous passion that springs from a deep love for the children of the kingdom",
+      "suggested_fix": "خدا کی بادشاہی کے بچوں کے لیے گہری محبت سے پھوٹنے والے راست جذبے کے ساتھ",
+      "translation_quote": "خدا کی بادشاہی کے بچوں کے لیے گہری محبت سے پھوٹنے والے راست جذبے کے ساتھ"
+    },
+    {
+      "location": "پیراگراف: “Bercot begins his book…”",
+      "severity": "major",
+      "source_quote": "Caspar Zacher, a man accused of being a heretic. This was in 1562 in Europe, which means that if he is found guilty, he will certainly die for his crime.",
+      "suggested_fix": "کاسپر زاکر کی سچی کہانی بیان کرتے ہیں، جس پر بدعتی ہونے کا الزام تھا۔ یہ 1562ء کا یورپ تھا، جس کا مطلب ہے کہ اگر وہ قصوروار پایا جاتا تو اپنے جرم کی پاداش میں یقیناً جان سے ہاتھ دھو بیٹھتا۔",
+      "translation_quote": "کاسپر زاکر کی سچی کہانی بیان کرتے ہیں، جس پر بدعتی ہونے کا الزام تھا۔ یہ 1562ء کا یورپ ہے، یعنی اگر وہ مجرم قرار پاتا ہے تو اپنے جرم کی سزا میں یقیناً جان سے ہاتھ دھو بیٹھے گا۔"
+    },
+    {
+      "location": "پیراگراف: “Along came Martin Luther…”",
+      "severity": "minor",
+      "source_quote": "Seeing some of the errors of Catholicism, these men began to make reforms.",
+      "suggested_fix": "کیتھولک عقیدے کی بعض غلطیاں دیکھ کر ان لوگوں نے اصلاحات شروع کیں۔",
+      "translation_quote": "کیتھولک مذہب کی بعض غلطیاں دیکھ کر ان لوگوں نے اصلاحات شروع کیں۔"
+    },
+    {
+      "location": "پیراگراف: “The Teacher, once the group has quieted down…”",
+      "severity": "major",
+      "source_quote": "Today we are going to do a thorough review as to how a person gets saved.",
+      "suggested_fix": "آج ہم تفصیل سے جائزہ لیں گے کہ ایک شخص کیسے نجات پاتا ہے۔",
+      "translation_quote": "آج ہم تفصیل سے جائزہ لیں گے کہ انسان کیسے نجات پاتا ہے۔"
+    },
+    {
+      "location": "آخری اقتباس",
+      "severity": "major",
+      "source_quote": "the gospel He preached",
+      "suggested_fix": "یسوع اور اُس خوشخبری کے لیے کھڑے ہوں جس کی منادی انہوں نے کی۔",
+      "translation_quote": "یسوع اور اُس خوشخبری کے لیے کھڑے ہوں جس کی منادی انہوں نے کی۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Will the Theologians Please Sit Down",
+      "suggested_fix": "کیا مذہبیات کے علما مہربانی کرکے بیٹھ جائیں؟",
+      "translation_quote": "کیا علما مہربانی کرکے بیٹھ جائیں گے؟"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

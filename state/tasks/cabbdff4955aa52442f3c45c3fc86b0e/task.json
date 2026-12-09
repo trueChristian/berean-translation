@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,68 @@
         },
         "total_tokens": 10816
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 479,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7197,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6094,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7676
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[45]: source /article[1]/p[14]/sup[1] ('start', 'sup', ()); translation /article[1]/p[14]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "HTML, paragraph beginning “Suddenly, a squat…”",
+      "severity": "minor",
+      "source_quote": "“squat, slightly balding old man”",
+      "suggested_fix": "“খাটো, মাথায় কিছুটা টাক পড়া এক বৃদ্ধ”",
+      "translation_quote": "“খাটো, মাথার চুল কিছুটা পাতলা হয়ে আসা এক বৃদ্ধ”"
+    },
+    {
+      "location": "HTML, paragraph beginning “The daunting courage…”",
+      "severity": "minor",
+      "source_quote": "“quirky smiles”",
+      "suggested_fix": "“তারা একে অপরের দিকে অদ্ভুত হাসি নিয়ে তাকায়”",
+      "translation_quote": "“তারা একে অপরের দিকে বাঁকা হাসি নিয়ে তাকায়”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Bercot begins his book…”",
+      "severity": "major",
+      "source_quote": "“which means that if he is found guilty, he will certainly die for his crime.”",
+      "suggested_fix": "“অর্থাৎ, দোষী সাব্যস্ত হলে তার অপরাধের জন্য নিশ্চিতভাবেই তাকে মৃত্যুদণ্ড দেওয়া হবে।”",
+      "translation_quote": "“অর্থাৎ দোষী সাব্যস্ত হলে অপরাধের জন্য তার নিশ্চিত মৃত্যুদণ্ড হবে।”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Winding down his story…”",
+      "severity": "major",
+      "source_quote": "“the bottom line on Judgment Day is not going to be about what we believed, but about how much fruit we bore while on planet earth.”",
+      "suggested_fix": "“কিন্তু বিচারদিনে চূড়ান্ত হিসাব হবে আমরা কী বিশ্বাস করেছিলাম তা নিয়ে নয়; বরং পৃথিবীতে থাকাকালে আমরা কতটা ফল বহন করেছি, তা নিয়ে।”",
+      "translation_quote": "“কিন্তু বিচারদিনে চূড়ান্ত হিসাব হবে না আমরা কী বিশ্বাস করেছিলাম তা নিয়ে; বরং পৃথিবীতে থাকাকালে আমরা কতটা ফল বহন করেছি, তা নিয়ে।”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Then, standing to His feet…”",
+      "severity": "major",
+      "source_quote": "“speaking kind words to the weary”",
+      "suggested_fix": "“ক্লান্তদের সঙ্গে স্নেহপূর্ণ কথা বলতে”",
+      "translation_quote": "“ক্লান্তদের স্নেহের কথা বলতে”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:46+00:00",
   "id": "cabbdff4955aa52442f3c45c3fc86b0e",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ben",
@@ -148,9 +197,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f7a7fe898e30e0bd01fa4f8f9d9e5b06d942f012273258c07ac065b13fa20802.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +217,7 @@
     "total_reserved_usd": 0.088859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c5b18dc4f12ee15a1ba2065a07abe7861ba7d8de48268e6781b23aee843db2fe",
   "translation_model_actual": "gpt-6-luna"

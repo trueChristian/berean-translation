@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম তালিকার ষষ্ঠ বুলেট",
+      "severity": "minor",
+      "source_quote": "“The lost will be convicted and pointed to the cross.”",
+      "suggested_fix": "“যারা হারিয়ে গেছে, তারা পাপ সম্পর্কে অনুতপ্ত হবে” বদলে লিখুন: “হারিয়ে যাওয়া লোকেরা পাপ সম্পর্কে conviction অনুভব করবে এবং ক্রুশের দিকে পরিচালিত হবে।”",
+      "translation_quote": "“হারিয়ে যাওয়া লোকেরা পাপের জন্য অনুতপ্ত হবে এবং ক্রুশের দিকে পরিচালিত হবে।”"
+    },
+    {
+      "location": "প্রথম তালিকার পঞ্চম বুলেট",
+      "severity": "minor",
+      "source_quote": "“times of long feeding on the meat of the Word”",
+      "suggested_fix": "“বাক্যের আহারে দীর্ঘ সময় ধরে তৃপ্ত হওয়ার সুযোগ” বদলে লিখুন: “ঈশ্বরের বাক্যের গভীর/পুষ্টিকর আহারে দীর্ঘ সময় কাটানোর সুযোগ”।",
+      "translation_quote": "“বাক্যের আহারে দীর্ঘ সময় ধরে তৃপ্ত হওয়ার সুযোগ”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

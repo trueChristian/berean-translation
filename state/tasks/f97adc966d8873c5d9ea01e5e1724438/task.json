@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 5350
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 784,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 683,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3682,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2579,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4466
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "title",
-      "severity": "major",
-      "source_quote": "Tricki Complex",
-      "suggested_fix": "Tata ya Tricki",
-      "translation_quote": "Mwelekeo Mgumu wa Tricki"
-    },
-    {
       "location": "Paragraph 5",
-      "severity": "major",
+      "severity": "minor",
       "source_quote": "Tricky Tricki complex.",
-      "suggested_fix": "Usiwe na tata ya Tricki.",
-      "translation_quote": "Usijenge mtazamo mgumu wa Tricki."
-    },
-    {
-      "location": "Paragraph 5",
-      "severity": "major",
-      "source_quote": "obsession with non-rules detracts just as much from knowing Christ as obsession with rules.",
-      "suggested_fix": "Tambua kwamba kujishughulisha kupita kiasi na kutokuwepo kwa kanuni kunakuzuia kumjua Kristo vilevile kama kujishughulisha kupita kiasi na sheria.",
-      "translation_quote": "Tambua kwamba kujishughulisha kupita kiasi na mambo yasiyokatazwa kunakuzuia kumjua Kristo vilevile kama kujishughulisha kupita kiasi na sheria."
+      "suggested_fix": "Keep the idea that the Tricki complex itself is tricky; for example: “Jambo la Tricki ni tata.”",
+      "translation_quote": "Tata ya Tricki yenyewe ni tata."
     }
   ],
+  "finished_at": "2026-12-09T18:00:53+00:00",
   "id": "f97adc966d8873c5d9ea01e5e1724438",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086934,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0068f4cedd9e978b18f3888c837813036d63dc8d15b3174fafcc10697236f7ea",
   "translation_model_actual": "gpt-6-luna"

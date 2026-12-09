@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf kutipan Wahyu 22:12\",\"severity\":\"major\",\"source_quote\":\"“he who is holy, let him be holy still”\",\"suggested_fix\":\"“barangsiapa yang kudus, biarlah ia tetap kudus”\",\"translation_quote\":\"“barangsiapa yang kudus, biarlah ia terus menguduskan dirinya”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 349,
+    "content_evidence_truncated": false,
+    "content_sha256": "be8641bdf43c7376a66455bf5b5258405f85b03aa40b09ddc549576adbb25088",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12631
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

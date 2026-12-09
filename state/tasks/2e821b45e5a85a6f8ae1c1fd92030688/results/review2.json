@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3cbd3ec-1f7a-4ca8-938f-3d046159d928",
+    "response_id": "chatcmpl-EtGBx7PNMKbUP4veMjLpQrqlKN4k0",
+    "usage": {
+      "completion_tokens": 117,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3118,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4338
+    }
+  },
+  "received_at": "2026-12-09T18:00:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 6, quoted passage",
+        "severity": "major",
+        "source_quote": "When the improbable had become the impossible, then Abraham’s faith was made perfect",
+        "suggested_fix": "جب ناممکن دکھائی دینے والی بات ناممکن ہو چکی، تب ابراہیم کا ایمان کامل ہوا",
+        "translation_quote": "جب ناممکن دکھائی دینے والی بات، ناممکن ہو گئی، تب ابراہیم کا ایمان کامل ہوا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Ayat kutipan, Kejadian 21:33",
+      "severity": "major",
+      "source_quote": "“And Abraham planted a grove in Beersheba”",
+      "suggested_fix": "Ganti bagian ini dengan: “Lalu Abraham menanam sekelompok pohon di Bersyeba” agar tetap menyatakan bahwa Abraham menanam sekelompok pohon, bukan satu pohon tamariska.",
+      "translation_quote": "“Lalu Abraham menanam sebatang pohon tamariska di Bersyeba”"
+    },
+    {
+      "location": "Paragraf terakhir, kutipan tentang kota itu",
+      "severity": "major",
+      "source_quote": "“The Lamb is the light thereof”",
+      "suggested_fix": "Ganti “Anak Domba adalah pelitanya” dengan “Anak Domba adalah terang kota itu” agar maknanya tetap bahwa Anak Domba menjadi terang kota itu, bukan sebuah pelita.",
+      "translation_quote": "“Anak Domba adalah pelitanya”"
+    },
+    {
+      "location": "Paragraf ketiga, ajakan memandang mezbah",
+      "severity": "minor",
+      "source_quote": "“I invite you to take four steady looks at this altar.”",
+      "suggested_fix": "Ganti “memandang mezbah ini dengan saksama dari empat sisi” dengan “memandang mezbah ini dengan saksama sebanyak empat kali” agar tidak mengubah ajakan melihat berulang menjadi melihat dari empat sisi.",
+      "translation_quote": "“saya mengajak Anda memandang mezbah ini dengan saksama dari empat sisi”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

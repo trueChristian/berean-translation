@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6b7a14ba-60f1-4c4c-9073-8c26cceb0164",
+    "response_id": "chatcmpl-EtGC9ba3tIXyVw43vlqXhOshoZCm2",
+    "usage": {
+      "completion_tokens": 630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5054
+    }
+  },
+  "received_at": "2026-12-09T18:00:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 7, quotation about unity",
+        "severity": "minor",
+        "source_quote": "when hearts are melted and fused in the fires of the Spirit",
+        "suggested_fix": "আত্মাগুলো আত্মার আগুনে গলে একীভূত হয় → হৃদয়গুলো আত্মার আগুনে গলে একীভূত হয়",
+        "translation_quote": "আত্মাগুলো আত্মার আগুনে গলে একীভূত হয়"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

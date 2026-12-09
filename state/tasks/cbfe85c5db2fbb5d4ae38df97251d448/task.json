@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 13737
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1179,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 912,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9189,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8086,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10368
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Article, paragraph beginning “Ek het geleer en leer steeds”",
-      "severity": "major",
-      "source_quote": "“not to look to my husband, to my children or to my friends for help—but rather to ‘look unto the hills’”",
-      "suggested_fix": "“Ek het geleer en leer steeds om nie by my man, my kinders of my vriende hulp te soek nie, maar eerder om <em>‘my oë op te slaan na die berge: waarvandaan sal my hulp kom? My hulp is van die Here, wat hemel en aarde gemaak het.’ Psalm 121:1-2</em>”",
-      "translation_quote": "“om nie my man, my kinders of my vriende om hulp aan te sien nie, maar eerder om ‘my oë op te slaan na die berge’”"
+      "location": "Article HTML, quotation citing Romeine 10:17",
+      "severity": "minor",
+      "source_quote": "“Faith cometh by hearing, and hearing by the rhema of God.”",
+      "suggested_fix": "Verwyder “dus” om die aangehaalde betekenis te behou: “Die geloof is uit die gehoor, en die gehoor is deur die rhema van God.”",
+      "translation_quote": "“Die geloof is dus uit die gehoor, en die gehoor is deur die rhema van God.”"
+    },
+    {
+      "location": "Article HTML, both paragraphs mentioning the healing date",
+      "severity": "minor",
+      "source_quote": "“I received my healing on December 25th.”; “On December 25th I fell asleep pondering these things.”",
+      "suggested_fix": "Gebruik in albei plekke die idiomatiese datumvorm “op 25 Desember” en “Op 25 Desember”.",
+      "translation_quote": "“Ek het my genesing op 25ste Desember ontvang.”; “Op 25ste Desember het ek aan die slaap geraak terwyl ek oor hierdie dinge nagedink het.”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:46+00:00",
   "id": "cbfe85c5db2fbb5d4ae38df97251d448",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "afr",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.090155,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f05616019e15c7b83f485d7ff9f2d8a632279493a07a51d1f91b961fee02c6c5",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "831a868f-0ad6-40d0-aef0-18d2a918f5d2",
+    "response_id": "chatcmpl-EtGBz28U6KkNC8uTPGCxnD510Z87I",
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9793
+    }
+  },
+  "received_at": "2026-12-09T18:00:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "گھر میں ان کی تربیت، پیئرسن خاندان کی عبادت و تعلیم",
+        "severity": "major",
+        "source_quote": "“Father went through the catechism also”",
+        "suggested_fix": "“والد بچوں کو عقائد کی تعلیم بھی دیتے تھے”",
+        "translation_quote": "“والد بچوں کو زبور و عقائد بھی پڑھاتے تھے”"
+      },
+      {
+        "location": "ان کا کردار، مطالعے کی عادتوں والا نکتہ",
+        "severity": "major",
+        "source_quote": "“which stayed with him all his days as a minister”",
+        "suggested_fix": "“جو مسیحی خادم کی حیثیت سے ان کی پوری زندگی ان کے ساتھ رہیں”",
+        "translation_quote": "“جو وزیر کی حیثیت سے ان کی پوری زندگی ان کے ساتھ رہیں”"
+      },
+      {
+        "location": "ابتدائی تعارف، پیئرسن کی پادریانہ خدمت",
+        "severity": "major",
+        "source_quote": "“The Father used his son as pastor to several congregations.”",
+        "suggested_fix": "“خدا باپ نے اپنے اس خادم کو کئی جماعتوں کے پادری کے طور پر استعمال کیا۔”",
+        "translation_quote": "“باپ نے اپنے بیٹے کو کئی جماعتوں کے پادری کے طور پر استعمال کیا۔”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

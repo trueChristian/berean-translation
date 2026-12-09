@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац «Если есть добродетель...», цитата из 2 Петра 1\",\"severity\":\"major\",\"source_quote\":\"“...called us to glory and virtue...And beside this, giving all diligence, add to your faith virtue...”\",\"suggested_fix\":\"В цитате замените «славою и благостию» на «славою и добродетелью», сохранив «добродетель» во второй части.\",\"translation_quote\":\"«...Призвавшего нас славою и благостию... то вы, прилагая к сему все старание, покажите в вере вашей добродетель...»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 760,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e493bef9504eff973e64773db61e24729d628078ff4141122f46d50e55dc11b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10191,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12330
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

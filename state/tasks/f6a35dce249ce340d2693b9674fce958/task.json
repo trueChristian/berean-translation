@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 10476
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “(CA) They are Peruvians”",
-      "severity": "major",
-      "source_quote": "“The children don’t really have fathers, as they leave for work in Lima at about 6:00 in the morning and get home at 11:00 at night.”",
-      "suggested_fix": "“Anak-anak ini hampir tidak pernah bersama ayah mereka, karena para ayah berangkat bekerja di Lima sekitar pukul 6:00 pagi dan pulang pukul 11:00 malam.”",
-      "translation_quote": "“Anak-anak ini pada dasarnya tidak punya ayah, karena para ayah berangkat bekerja di Lima sekitar pukul 6:00 pagi dan pulang pukul 11:00 malam.”"
     },
     {
-      "location": "Subtitle",
-      "severity": "minor",
-      "source_quote": "Seed Sower Award",
-      "suggested_fix": "Penghargaan Penabur Benih",
-      "translation_quote": "Penabur Benih"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 199,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7188,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6085,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7387
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraf tentang anak-anak yang tinggal di tepi sungai",
+      "severity": "major",
+      "source_quote": "They have some pretty serious needs. Very immoral. They have no parents.",
+      "suggested_fix": "Kebutuhan mereka sangat serius. Mereka hidup dalam keadaan yang sangat amoral. Mereka tidak punya orang tua.",
+      "translation_quote": "Kebutuhan mereka cukup serius. Mereka sangat tidak bermoral. Mereka tidak punya orang tua."
+    },
+    {
+      "location": "Paragraf tentang anak-anak di sungai yang menghirup lem",
+      "severity": "major",
+      "source_quote": "The children on the river inhale 65 bags daily of glue.",
+      "suggested_fix": "Anak-anak yang tinggal di tepi sungai menghirup lem sebanyak 65 kantong setiap hari.",
+      "translation_quote": "Anak-anak di sungai menghirup lem dari 65 kantong setiap hari."
+    }
+  ],
+  "finished_at": "2026-12-09T18:00:52+00:00",
   "id": "f6a35dce249ce340d2693b9674fce958",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ind",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.08908,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f6c013edb72926d2a660415f4f42f48215f6c8b068aa0bf66e6d4f2a01e508f6",
   "translation_model_actual": "gpt-6-luna"

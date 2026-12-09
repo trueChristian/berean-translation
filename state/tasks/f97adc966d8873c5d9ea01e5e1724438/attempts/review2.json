@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"Tricky Tricki complex.\",\"suggested_fix\":\"Keep the idea that the Tricki complex itself is tricky; for example: “Jambo la Tricki ni tata.”\",\"translation_quote\":\"Tata ya Tricki yenyewe ni tata.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 322,
+    "content_evidence_truncated": false,
+    "content_sha256": "2711e8d1075c2a5ee710608e66011b4765292b287dbe166aaf3c792a215c0a9f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4466
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

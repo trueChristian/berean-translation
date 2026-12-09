@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Письмо из Троя, абзац о статье об Эндрю Мюррее",
+      "severity": "minor",
+      "source_quote": "I was not aware of the standards of excellence by which he guided his home.",
+      "suggested_fix": "Я не знала о высоких стандартах, которыми он руководствовался, ведя семейную жизнь.",
+      "translation_quote": "Я не знала, какими высокими принципами он руководствовался в семейной жизни."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

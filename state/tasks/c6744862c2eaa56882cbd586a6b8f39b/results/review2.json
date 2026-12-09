@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7c0f908-e82e-4275-8fc9-2e7a3b593769",
+    "response_id": "chatcmpl-EtGBzOTCRPFtsJFsHLsKkkA0abFOB",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11677,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10574,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12526
+    }
+  },
+  "received_at": "2026-12-09T18:00:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “Die frühe Kirche verstand…”",
+        "severity": "major",
+        "source_quote": "“The early church experienced much martyrdom and persecution as a result.”",
+        "suggested_fix": "Replace “Die frühe Kirche erlitt infolgedessen viele Märtyrer und Verfolgung.” with “Die frühe Kirche erlebte infolgedessen viele Märtyrer und Verfolgung.”",
+        "translation_quote": "“Die frühe Kirche erlitt infolgedessen viele Märtyrer und Verfolgung.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

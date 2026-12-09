@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "“Bang! Crash!”",
+      "suggested_fix": "“Bum! Crac!”",
+      "translation_quote": "“Bum! Crash!”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Em outras palavras”",
+      "severity": "minor",
+      "source_quote": "“2nd-century”; “17th century”",
+      "suggested_fix": "Use the conventional Portuguese order: “século II” and “século XVII” (and likewise “século IV” in the later paragraph).",
+      "translation_quote": "“do 2º século”; “do 17º século”; later: “A partir do 4º século”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “From there, the author leads the reader…”",
+      "severity": "minor",
+      "source_quote": "“his supposed access to little-known information from Jewish Rabbis”",
+      "suggested_fix": "Replace “וטענתם שהם נגישים למידע עלום מרבנים יהודים” with “וטענתם שיש להם גישה למידע עלום מרבנים יהודים” to make clear that the theologians claim to have access to the information.",
+      "translation_quote": "“וטענתם שהם נגישים למידע עלום מרבנים יהודים”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

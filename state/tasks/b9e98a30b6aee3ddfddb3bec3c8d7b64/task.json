@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 36362
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 878,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 792,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 24222,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 23119,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25100
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[333]: source /article[1]/p[114] ('end', 'p'); translation /article[1]/p[114]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Heading “Blaming sin on pain”",
+      "severity": "major",
+      "source_quote": "Blaming sin on pain",
+      "suggested_fix": "Pijn de schuld geven van zonde",
+      "translation_quote": "Zonde de schuld geven van pijn"
     }
   ],
+  "finished_at": "2026-12-09T18:00:42+00:00",
   "id": "b9e98a30b6aee3ddfddb3bec3c8d7b64",
   "issue_id": "c2a74b77-fa78-5891-9aa5-a22f70c4515d",
   "language": "nld",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d24a7c58f06b66575870ec8fb9d4efad78f23ba2d4df94d049d6bc91c42c61de.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.139111,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "638eda109142b0fcbe1da721235792498e00891ea0a40595267dcc457cbfafc1",
   "translation_model_actual": "gpt-6-luna"

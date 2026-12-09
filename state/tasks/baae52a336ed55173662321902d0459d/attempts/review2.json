@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"القصيدة، المقطع الثالث، السطران الأولان\",\"severity\":\"minor\",\"source_quote\":\"“Surrounded now, I reached and took / And held it—and the look,”\",\"suggested_fix\":\"لتوافق الضمائر كلمة «وردة» المؤنثة في السياق، استخدم: «وقد أحاط بي الآن، مددت يدي وأخذتها / وأمسكتها—وكان منظرها،»\",\"translation_quote\":\"«وقد أحاط بي الآن، مددت يدي وأخذته / وأمسكته—وكان منظره،»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 618,
+    "content_evidence_truncated": false,
+    "content_sha256": "a88606250082bce0be35247f623b18705de11a0f5817261ab12522d24527ba5b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 835,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3178
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

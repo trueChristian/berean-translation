@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0683b115-16c2-43d7-b908-1efee0024e90",
+    "response_id": "chatcmpl-EtGCBTkGlG13stg9GsT3xSQtI55Wb",
+    "usage": {
+      "completion_tokens": 703,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5287,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4184,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5990
+    }
+  },
+  "received_at": "2026-12-09T18:00:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Liebe Brüder, ich lade Sie ein”",
+        "severity": "minor",
+        "source_quote": "“I invite you to take four steady looks at this altar.”",
+        "suggested_fix": "Consider “Ich lade Sie ein, diesen Altar viermal in Ruhe zu betrachten” to convey the invitation to look steadily rather than from four different viewpoints.",
+        "translation_quote": "“ich lade Sie ein, diesen Altar aufmerksam aus vier Blickwinkeln zu betrachten.”"
+      },
+      {
+        "location": "Paragraph beginning “Eines Tages saß ich”",
+        "severity": "minor",
+        "source_quote": "“I was interested.”",
+        "suggested_fix": "Consider “Ich nahm Anteil” or “Ich war aufmerksam” to better convey the speaker’s engaged response to the visitor’s grief.",
+        "translation_quote": "“Ich war interessiert.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

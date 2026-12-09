@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"major\",\"source_quote\":\"Not only can I serve Him as a mother, but I can minister where I am\",\"suggested_fix\":\"Sio tu kwamba ninaweza kumtumikia kama mama, bali ninaweza pia kuhudumu hapo nilipo\",\"translation_quote\":\"Siwezi kumtumikia kama mama tu, bali ninaweza pia kuhudumu hapo nilipo\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 391,
+    "content_evidence_truncated": false,
+    "content_sha256": "21584f0da84c0279c4b5f66f78411656ea1cf91a2b59bdb75309e63eae535f90",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4597,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3494,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5219
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

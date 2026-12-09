@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Antwort auf „No matter how we dress…“\",\"severity\":\"minor\",\"source_quote\":\"“Just as well might the profane swearer say, ‘No matter what words I speak, if my heart is right.’”\",\"suggested_fix\":\"„Genauso gut könnte jemand, der flucht, sagen: ‚Es ist gleichgültig, welche Worte ich spreche, solange mein Herz recht steht.‘“\",\"translation_quote\":\"„Genauso gut könnte ein Gotteslästerer sagen: ‚Es ist gleichgültig, welche Worte ich spreche, solange mein Herz recht steht.‘“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 583,
+    "content_evidence_truncated": false,
+    "content_sha256": "172bf31869c940194df42d4e797648de4fe5f47ca046b30d292bbb248a5cc436",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1037,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 872,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9529,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8426,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10566
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

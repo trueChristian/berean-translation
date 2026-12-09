@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Title; introductory paragraph describing the resource",
+      "severity": "major",
+      "source_quote": "“Sharpened Words for Little Ones” / “Sharpened Words is designed to aid you...”",
+      "suggested_fix": "Replace “Maneno Makali kwa Watoto Wadogo” with a title conveying carefully honed or refined words, such as “Maneno Yaliyoboreshwa kwa Watoto Wadogo,” in both locations.",
+      "translation_quote": "“Maneno Makali kwa Watoto Wadogo” / “Maneno Makali kwa Watoto Wadogo yamekusudiwa kukusaidia...”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

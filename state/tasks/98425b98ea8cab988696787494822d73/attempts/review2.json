@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Письмо из Троя, абзац о статье об Эндрю Мюррее\",\"severity\":\"minor\",\"source_quote\":\"I was not aware of the standards of excellence by which he guided his home.\",\"suggested_fix\":\"Я не знала о высоких стандартах, которыми он руководствовался, ведя семейную жизнь.\",\"translation_quote\":\"Я не знала, какими высокими принципами он руководствовался в семейной жизни.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 609,
+    "content_evidence_truncated": false,
+    "content_sha256": "05a90eb547f384d974adaa3e808c9c14e4a4e8a5f7c168a6bcd5e18d6cf5b62e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6516
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

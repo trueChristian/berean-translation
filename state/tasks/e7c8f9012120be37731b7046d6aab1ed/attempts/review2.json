@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Å komme ut av mørket”\",\"severity\":\"major\",\"source_quote\":\"the principles of confession, godly sorrow (mourning) and repentance\",\"suggested_fix\":\"Her vil du legge vekt på prinsippene om bekjennelse, gudfryktig sorg (sorg) og omvendelse.\",\"translation_quote\":\"prinsippene om bekjennelse, guddommelig sorg (sørgmodighet) og omvendelse\"} ,{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Sharpened Words for Little Ones\",\"suggested_fix\":\"Spissede ord for de små\",\"translation_quote\":\"Kraftfulle ord for de små\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 619,
+    "content_evidence_truncated": false,
+    "content_sha256": "a4d58b1175ea66ea15b1891426de8cba7bd528a0b75c4c681fee58ef6c47f630",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5035,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3932,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5851
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

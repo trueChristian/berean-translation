@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “यदि कोई प्रशंसा की बात हो...”\",\"severity\":\"major\",\"source_quote\":\"“Well done, good and faithful servant.”\",\"suggested_fix\":\"“शाबाश, अच्छे और विश्वासयोग्य दास।”\",\"translation_quote\":\"“धन्य, अच्छे और विश्वासयोग्य दास।”\"},{\"location\":\"Paragraph beginning “हमारे सांसारिक माता-पिता के अलावा...”\",\"severity\":\"minor\",\"source_quote\":\"“I do not want to be ashamed of the Lord listening in on my thoughts.”\",\"suggested_fix\":\"“मैं नहीं चाहती कि प्रभु मेरे विचार सुन रहा हो, इस बात से मुझे लज्जा आए।”\",\"translation_quote\":\"“मैं नहीं चाहती कि प्रभु मेरे विचारों को सुनता हुआ मुझे लज्जित पाए।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1134,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a0f45f64c3413435a9213512ce732b03b21b2d244899fe068eb7f63b4f3acda",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12244,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11141,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13139
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

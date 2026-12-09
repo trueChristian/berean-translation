@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"قسم «المساومة»، اقتباس عبرانيين 11:35-38\",\"severity\":\"major\",\"source_quote\":\"they wandered in deserts, and in mountains, and in dens and caves of the earth.\",\"suggested_fix\":\"استبدل «ومنافِق الأرض» بـ«وكهوف الأرض» في نهاية الاقتباس.\",\"translation_quote\":\"تائهين في براري وجبال ومغاير ومنافِق الأرض\"},{\"location\":\"قسم ديفيد جانزن، اقتباس 1 بطرس 1:7\",\"severity\":\"major\",\"source_quote\":\"that the trial of your faith, being much more precious than of gold that perisheth\",\"suggested_fix\":\"استبدل «تزكية إيمانكم» بـ«امتحان إيمانكم» أو «اختبار إيمانكم» للحفاظ على معنى امتحان الإيمان الوارد في المصدر.\",\"translation_quote\":\"لكي تكون تزكية إيمانكم، وهي أثمن من الذهب الفاني\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1018,
+    "content_evidence_truncated": false,
+    "content_sha256": "dad85e634b0da103998fa52481cdb05295fc5a62da46ef4944ea991bacb5930c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 885,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14742
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "2 Kor. 11:1–4, blockquote",
+      "severity": "major",
+      "source_quote": "“or another gospel, which ye have not accepted, ye might well bear with him.”",
+      "suggested_fix": "Lägg till en svensk motsvarighet till den avslutande satsen, till exempel: ”… eller ett annat evangelium än det ni har tagit emot — och det står ni gärna ut med.”",
+      "translation_quote": "“Ni har ju tålamod med den som kommer och predikar en annan Jesus än den vi har predikat, eller tar emot en annan ande än den ni har fått, eller ett annat evangelium än det ni har tagit emot.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

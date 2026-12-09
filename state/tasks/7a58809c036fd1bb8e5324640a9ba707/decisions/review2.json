@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "اقتباس تكوين 21:33",
+      "severity": "major",
+      "source_quote": "“And Abraham planted a grove in Beersheba”",
+      "suggested_fix": "«وغرس إبراهيم بستانًا في بئر سبع»",
+      "translation_quote": "«وغرس إبراهيم شجرة في بئر سبع»"
+    },
+    {
+      "location": "الفقرة الأخيرة، وصف نور المدينة",
+      "severity": "major",
+      "source_quote": "“The Lamb is the light thereof”",
+      "suggested_fix": "«الحمل هو نورها»",
+      "translation_quote": "«الحمل هو سراجها»"
+    },
+    {
+      "location": "الفقرة الخامسة، وصف حزن الزائرة",
+      "severity": "minor",
+      "source_quote": "“under a cloud of sadness and sorrow from bereavement”",
+      "suggested_fix": "«كانت يلفّها حزنٌ وأسًى بسبب الفقد»",
+      "translation_quote": "«مثقلة بغيوم الحزن والأسى بسبب الفقد»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

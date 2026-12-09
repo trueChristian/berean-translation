@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Dhambi za kutotenda, paragraph beginning “Baada ya mtume Yohana…”",
+      "severity": "major",
+      "source_quote": "“how genuine sin-washed souls will act”",
+      "suggested_fix": "Change to “jinsi roho zilizooshwa dhambi zinavyotenda” or “jinsi roho zilizosafishwa kutokana na dhambi zinavyotenda” so the meaning is that the souls are cleansed of sin.",
+      "translation_quote": "“jinsi roho zilizosafishwa kweli na dhambi zinavyotenda”"
+    },
+    {
+      "location": "Closing Jude quotation, sentence beginning “Basi, yeye awezaye…”",
+      "severity": "major",
+      "source_quote": "“To the only wise God our Saviour, be glory and majesty, dominion and power”",
+      "suggested_fix": "Remove “kwa Yesu Kristo Bwana wetu” from the description of God, for example: “utukufu, ukuu, nguvu na mamlaka viwe kwa Mungu wa pekee, Mwokozi wetu, tangu milele na sasa na hata milele.”",
+      "translation_quote": "“yeye aliye Mungu wa pekee, Mwokozi wetu kwa Yesu Kristo Bwana wetu, utukufu, ukuu, nguvu na mamlaka vina yeye”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

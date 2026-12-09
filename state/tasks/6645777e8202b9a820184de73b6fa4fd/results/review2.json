@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "042cf0a3-24b2-49af-92ca-d8d0185576ef",
+    "response_id": "chatcmpl-EtGCGekOKSym4i9pE36klILskvmfB",
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 838,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15092,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 16054
+    }
+  },
+  "received_at": "2026-12-09T18:00:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "David Janzen section, Hebrews 11:13 quotation",
+        "severity": "minor",
+        "source_quote": "“having seen them afar off, and were persuaded of them, and embraced them”",
+        "suggested_fix": "“멀리서 그것을 보고, 그것이 참됨을 확신하고, 받아들였습니다”",
+        "translation_quote": "“멀리서 그것을 보고 기뻐하며 환영했고”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

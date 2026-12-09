@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9984e7b-72d8-486c-add6-13f99d58278b",
+    "response_id": "chatcmpl-EtGBy14FvGuyW3tm5sRCbikB9DnvF",
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15183
+    }
+  },
+  "received_at": "2026-12-09T18:00:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dean Taylor section; also Jennifer Chapman testimony",
+        "severity": "major",
+        "source_quote": "“What if Jesus really meant every word that He said?”",
+        "suggested_fix": "Replace both occurrences of « Et si Jésus avait vraiment pensé chaque mot qu’Il a dit ? » with « Et si Jésus avait vraiment voulu dire tout ce qu’Il a dit ? »",
+        "translation_quote": "« Et si Jésus avait vraiment pensé chaque mot qu’Il a dit ? »"
+      },
+      {
+        "location": "John D. Martin section, Matthew 23:12 quotation",
+        "severity": "major",
+        "source_quote": "“he that shall humble himself shall be exalted.”",
+        "suggested_fix": "Remove « celui qui s’élèvera sera abaissé, et » so the quotation says only « celui qui s’abaissera sera élevé ».",
+        "translation_quote": "« celui qui s’élèvera sera abaissé, et celui qui s’abaissera sera élevé »"
+      },
+      {
+        "location": "David Janzen section, 1 Pierre 2:6 quotation",
+        "severity": "major",
+        "source_quote": "“he that believeth on him shall not be confounded.”",
+        "suggested_fix": "Render « shall not be confounded » with the sense of not being put to shame, for example: « celui qui croit en lui ne sera pas couvert de honte ».",
+        "translation_quote": "« celui qui croit en lui ne sera pas confus »"
+      },
+      {
+        "location": "John D. Martin section, 2 Corinthiens 5:19 quotation",
+        "severity": "major",
+        "source_quote": "“and hath committed unto us the word of reconciliation.”",
+        "suggested_fix": "Replace « et il a mis en nous la parole de la réconciliation » with « et il nous a confié la parole de la réconciliation ».",
+        "translation_quote": "« et il a mis en nous la parole de la réconciliation »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

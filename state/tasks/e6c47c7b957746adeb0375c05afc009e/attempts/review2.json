@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"In your limited use of communication technology\",\"suggested_fix\":\"Gebruik kommunikasietegnologie beperk\",\"translation_quote\":\"Gebruik kommunikasietegnologie beperkt\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 292,
+    "content_evidence_truncated": false,
+    "content_sha256": "80b400339abf12d3d5ecca6583bc6726bbbe70748a10fa09c5f271c87b0d0e5d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3571,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2468,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4265
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

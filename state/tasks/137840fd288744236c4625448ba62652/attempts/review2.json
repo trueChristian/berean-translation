@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"마지막 문단, 인용문\",\"severity\":\"minor\",\"source_quote\":\"‘What will it be to be there?’\",\"suggested_fix\":\"“그곳에 있는 것은 어떤 모습일까?”\",\"translation_quote\":\"“그곳에 가면 얼마나 좋을까?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 313,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c98c9cb67fd9fa3933f37b1e9715f6d3e1b34d6141ba8e48d1aa6fff998e235",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5725,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4622,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6482
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

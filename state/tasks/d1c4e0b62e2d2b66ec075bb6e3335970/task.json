@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 4929
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3513,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2410,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4057
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf 5, kalimat setelah “For the most part, these are quite ordinary things, or they used to be.”",
-      "severity": "major",
-      "source_quote": "“Tricky Tricki complex.”",
-      "suggested_fix": "Ganti dengan padanan yang tetap mempertahankan fragmen/ungkapan sumber tanpa menambahkan perintah yang tidak tercantum, misalnya: “Kompleks Tricki yang rumit.”",
-      "translation_quote": "“Jangan terjebak dalam kerumitan Tricki.”"
-    },
-    {
-      "location": "Paragraf 5, kalimat terakhir",
-      "severity": "major",
-      "source_quote": "“What your home life is here will become your home life over there.”",
-      "suggested_fix": "“Kehidupanmu di rumah di sini akan menjadi kehidupanmu di rumah di sana.”",
-      "translation_quote": "“Kehidupan rumah tanggamu di sini akan menjadi kehidupan rumah tanggamu di sana.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T18:00:47+00:00",
   "id": "d1c4e0b62e2d2b66ec075bb6e3335970",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "ind",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086935,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0068f4cedd9e978b18f3888c837813036d63dc8d15b3174fafcc10697236f7ea",
   "translation_model_actual": "gpt-6-luna"

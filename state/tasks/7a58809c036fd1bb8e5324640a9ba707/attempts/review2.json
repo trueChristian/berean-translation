@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"اقتباس تكوين 21:33\",\"severity\":\"major\",\"source_quote\":\"“And Abraham planted a grove in Beersheba”\",\"suggested_fix\":\"«وغرس إبراهيم بستانًا في بئر سبع»\",\"translation_quote\":\"«وغرس إبراهيم شجرة في بئر سبع»\"},{\"location\":\"الفقرة الأخيرة، وصف نور المدينة\",\"severity\":\"major\",\"source_quote\":\"“The Lamb is the light thereof”\",\"suggested_fix\":\"«الحمل هو نورها»\",\"translation_quote\":\"«الحمل هو سراجها»\"},{\"location\":\"الفقرة الخامسة، وصف حزن الزائرة\",\"severity\":\"minor\",\"source_quote\":\"“under a cloud of sadness and sorrow from bereavement”\",\"suggested_fix\":\"«كانت يلفّها حزنٌ وأسًى بسبب الفقد»\",\"translation_quote\":\"«مثقلة بغيوم الحزن والأسى بسبب الفقد»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 946,
+    "content_evidence_truncated": false,
+    "content_sha256": "49f166855f07d7cf309e46c031e22f722fe847018914b8caf4b7fe2a7b0ddf06",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5368,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4265,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6171
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

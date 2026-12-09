@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Lost son paragraph",
+      "severity": "minor",
+      "source_quote": "“I am not worthy of anything.”",
+      "suggested_fix": "‘Ik ben niets waardig.’",
+      "translation_quote": "‘Ik ben niets waard.’"
+    },
+    {
+      "location": "Paragraph beginning “Yet if you are ignored”",
+      "severity": "minor",
+      "source_quote": "“your good spoken evil of”",
+      "suggested_fix": "“er kwaad wordt gesproken over wat goed aan jou is”",
+      "translation_quote": "“als er kwaad wordt gesproken over jouw goede daden”"
+    },
+    {
+      "location": "Paragraph beginning “Yet if you are ignored”",
+      "severity": "minor",
+      "source_quote": "“any raiment”",
+      "suggested_fix": "“elke kleding”",
+      "translation_quote": "“elke kleding”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

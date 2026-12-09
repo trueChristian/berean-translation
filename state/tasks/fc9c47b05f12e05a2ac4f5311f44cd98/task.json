@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,39 +67,39 @@
         },
         "total_tokens": 10828
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 808,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7280,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6177,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8088
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "subtitle",
-      "severity": "major",
-      "source_quote": "Seed Sower Award",
-      "suggested_fix": "פרס זורע הזרעים",
-      "translation_quote": "זורע זרעי המלכות"
-    },
-    {
-      "location": "HTML, paragraph beginning “(CA) They are Peruvians...”",
-      "severity": "major",
-      "source_quote": "The children don’t really have fathers, as they leave for work in Lima at about 6:00 in the morning and get home at 11:00 at night.",
-      "suggested_fix": "לילדים למעשה אין אבות נוכחים, כי אבותיהם יוצאים לעבודה בלימה בערך בשש בבוקר וחוזרים הביתה באחת עשרה בלילה.",
-      "translation_quote": "לילדים למעשה אין אבות, כי הם יוצאים לעבודה בלימה בערך בשש בבוקר וחוזרים הביתה באחת עשרה בלילה."
-    },
-    {
-      "location": "HTML, paragraph beginning “Street children have a lot of needs...”",
-      "severity": "major",
-      "source_quote": "and one even used a fork on me one time.",
-      "suggested_fix": "ופעם אחד מהם אפילו תקף אותי במזלג.",
-      "translation_quote": "ופעם אחד מהם השתמש בי במזלג."
-    },
-    {
-      "location": "HTML, Hosea quotation block",
-      "severity": "major",
-      "source_quote": "Hosea 14:3",
-      "suggested_fix": "הושע י״ד:ג׳",
-      "translation_quote": "הושע י״ד:ד׳"
+      "location": "Paragraph beginning “The children on the river inhale…”",
+      "severity": "minor",
+      "source_quote": "“inhale 65 bags daily of glue”",
+      "suggested_fix": "הילדים ליד הנהר שואפים מדי יום את תכולתן של 65 שקיות דבק.",
+      "translation_quote": "“שואפים מדי יום את תכולתם של 65 שקיות דבק”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:54+00:00",
   "id": "fc9c47b05f12e05a2ac4f5311f44cd98",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "heb",
@@ -189,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +208,7 @@
     "total_reserved_usd": 0.08909,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f6c013edb72926d2a660415f4f42f48215f6c8b068aa0bf66e6d4f2a01e508f6",
   "translation_model_actual": "gpt-6-luna"

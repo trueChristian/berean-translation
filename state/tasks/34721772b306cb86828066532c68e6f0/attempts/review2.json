@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"तीसरी बार वेदी देखने वाला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"‘he looked for a city which hath foundations’, and such foundation ‘whose builder and maker is God’\",\"suggested_fix\":\"‘वह उस नगर की बाट जोहता था जिसकी नींव पड़ती है’, और जिसकी नींव का ‘रचने और बनाने वाला परमेश्वर है।’\",\"translation_quote\":\"‘वह उस नगर की बाट जोहता था जिसके नींव पड़ती हैं’, और जिसकी नींव का ‘रचने और बनाने वाला परमेश्वर है।’\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 871,
+    "content_evidence_truncated": false,
+    "content_sha256": "d93107a47b97590c2a7bedd94896a59fce1117a9d7f8efaac3e0a06729c37115",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6503
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

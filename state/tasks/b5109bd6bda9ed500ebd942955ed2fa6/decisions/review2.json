@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "If Christ is my life, I'd be burdened with prayer",
+      "suggested_fix": "Wenn Christus mein Leben ist, würde mir das Gebet für andere am Herzen liegen,",
+      "translation_quote": "Wenn Christus mein Leben ist, würde mich das Gebet schwer beschäftigen,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

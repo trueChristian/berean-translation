@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aa4a4a25-6b63-474d-ade3-8dbe01c1a2a2",
+    "response_id": "chatcmpl-EtGBymV3GMg0oPmvoRaRCTyKNfkaj",
+    "usage": {
+      "completion_tokens": 1221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1110,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9493,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8390,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10714
+    }
+  },
+  "received_at": "2026-12-09T18:00:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Antwoord over de Methodisten",
+        "severity": "minor",
+        "source_quote": "“Would to God they had never thrown down this wall.”",
+        "suggested_fix": "‘Hadden ze die muur maar nooit afgebroken.’",
+        "translation_quote": "‘Had God gewild dat ze deze muur nooit hadden afgebroken.’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

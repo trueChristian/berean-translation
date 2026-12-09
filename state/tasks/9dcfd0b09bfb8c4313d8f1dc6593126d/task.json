@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,82 @@
         },
         "total_tokens": 10874
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 729,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7259,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6156,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7988
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[45]: source /article[1]/p[14]/sup[1] ('start', 'sup', ()); translation /article[1]/p[14]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "a sizable group of neighborhood bullies gathered in the shadows of a dark alley",
+      "suggested_fix": "محلے کے غنڈوں کا ایک خاصا بڑا جتھا اندھیری گلی کے سائے میں جمع ہے",
+      "translation_quote": "محلے کے غنڈوں کا ایک بڑا جتھا اندھیری گلی کے سائے میں جمع ہے"
+    },
+    {
+      "location": "پیراگراف: “Bercot actually titles…”",
+      "severity": "minor",
+      "source_quote": "With a righteous passion that springs from a deep love for the children of the kingdom",
+      "suggested_fix": "خدا کی بادشاہی کے بچوں کے لیے گہری محبت سے پھوٹنے والے راست جذبے کے ساتھ",
+      "translation_quote": "خدا کی بادشاہی کے بچوں کے لیے گہری محبت سے پھوٹنے والے راست جذبے کے ساتھ"
+    },
+    {
+      "location": "پیراگراف: “Bercot begins his book…”",
+      "severity": "major",
+      "source_quote": "Caspar Zacher, a man accused of being a heretic. This was in 1562 in Europe, which means that if he is found guilty, he will certainly die for his crime.",
+      "suggested_fix": "کاسپر زاکر کی سچی کہانی بیان کرتے ہیں، جس پر بدعتی ہونے کا الزام تھا۔ یہ 1562ء کا یورپ تھا، جس کا مطلب ہے کہ اگر وہ قصوروار پایا جاتا تو اپنے جرم کی پاداش میں یقیناً جان سے ہاتھ دھو بیٹھتا۔",
+      "translation_quote": "کاسپر زاکر کی سچی کہانی بیان کرتے ہیں، جس پر بدعتی ہونے کا الزام تھا۔ یہ 1562ء کا یورپ ہے، یعنی اگر وہ مجرم قرار پاتا ہے تو اپنے جرم کی سزا میں یقیناً جان سے ہاتھ دھو بیٹھے گا۔"
+    },
+    {
+      "location": "پیراگراف: “Along came Martin Luther…”",
+      "severity": "minor",
+      "source_quote": "Seeing some of the errors of Catholicism, these men began to make reforms.",
+      "suggested_fix": "کیتھولک عقیدے کی بعض غلطیاں دیکھ کر ان لوگوں نے اصلاحات شروع کیں۔",
+      "translation_quote": "کیتھولک مذہب کی بعض غلطیاں دیکھ کر ان لوگوں نے اصلاحات شروع کیں۔"
+    },
+    {
+      "location": "پیراگراف: “The Teacher, once the group has quieted down…”",
+      "severity": "major",
+      "source_quote": "Today we are going to do a thorough review as to how a person gets saved.",
+      "suggested_fix": "آج ہم تفصیل سے جائزہ لیں گے کہ ایک شخص کیسے نجات پاتا ہے۔",
+      "translation_quote": "آج ہم تفصیل سے جائزہ لیں گے کہ انسان کیسے نجات پاتا ہے۔"
+    },
+    {
+      "location": "آخری اقتباس",
+      "severity": "major",
+      "source_quote": "the gospel He preached",
+      "suggested_fix": "یسوع اور اُس خوشخبری کے لیے کھڑے ہوں جس کی منادی انہوں نے کی۔",
+      "translation_quote": "یسوع اور اُس خوشخبری کے لیے کھڑے ہوں جس کی منادی انہوں نے کی۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Will the Theologians Please Sit Down",
+      "suggested_fix": "کیا مذہبیات کے علما مہربانی کرکے بیٹھ جائیں؟",
+      "translation_quote": "کیا علما مہربانی کرکے بیٹھ جائیں گے؟"
     }
   ],
+  "finished_at": "2026-12-09T18:00:39+00:00",
   "id": "9dcfd0b09bfb8c4313d8f1dc6593126d",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "urd",
@@ -148,9 +211,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f7a7fe898e30e0bd01fa4f8f9d9e5b06d942f012273258c07ac065b13fa20802.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +231,7 @@
     "total_reserved_usd": 0.088859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c5b18dc4f12ee15a1ba2065a07abe7861ba7d8de48268e6781b23aee843db2fe",
   "translation_model_actual": "gpt-6-luna"

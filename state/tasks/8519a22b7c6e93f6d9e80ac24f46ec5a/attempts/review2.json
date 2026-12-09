@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, párrafo que comienza «Pero miren el altar por tercera vez»\",\"severity\":\"major\",\"source_quote\":\"“he looked for a city which hath foundations”, and such foundation “whose builder and maker is God”\",\"suggested_fix\":\"Conservar el sentido: «esperaba una ciudad que tiene fundamentos» y «cuyo arquitecto y constructor es Dios»; por ejemplo: «esperaba una ciudad que tiene fundamentos, cuyo arquitecto y constructor es Dios»\",\"translation_quote\":\"«esperaba una ciudad que tiene fundamentos», cuyos cimientos tienen «por arquitecto y constructor a Dios»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 653,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0232b66160533b1bda5ba875f406bed5a4fc483e7d152f935601102699190b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 152,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5133,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4030,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5285
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

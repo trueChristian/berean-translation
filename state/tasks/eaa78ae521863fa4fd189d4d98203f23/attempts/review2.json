@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“in the name of Jesus, our Jesus”\",\"suggested_fix\":\"Consider «i Jesu navn, Jesus, vår Herre» if the intended sense is an affectionate confession of faith; retain «vår Jesus» if it is a deliberate expression.\",\"translation_quote\":\"«i Jesu navn, vår Jesus»\"},{\"location\":\"Paragraph beginning “I am also excited for several reasons”\",\"severity\":\"minor\",\"source_quote\":\"“this marvelous reaching out of God’s grace to a whole group of people”\",\"suggested_fix\":\"Replace «denne vidunderlige utstrekningen av Guds nåde til en hel folkegruppe» with «at Guds nåde på vidunderlig vis rekker ut til en hel folkegruppe».\",\"translation_quote\":\"«denne vidunderlige utstrekningen av Guds nåde til en hel folkegruppe»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 867,
+    "content_evidence_truncated": false,
+    "content_sha256": "b064a50b9df41d7027644a6f444d6a8320f113cdd83a141e568d2147e1b450e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 952,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 724,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10148
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Training at home, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“Arthur’s early years were lived during days of national financial stress.”\",\"suggested_fix\":\"Replace «ημέρες εθνικής οικονομικής κρίσης» with «ημέρες εθνικής οικονομικής δυσχέρειας» to preserve the source’s less specific sense of financial stress.\",\"translation_quote\":\"«Τα πρώτα χρόνια του Arthur συνέπεσαν με ημέρες εθνικής οικονομικής κρίσης.»\"},{\"location\":\"Character, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“filled it with His prevailing power”\",\"suggested_fix\":\"Replace «την κυρίαρχη δύναμή Του» with «τη δύναμή Του που επικρατεί» or another rendering conveying prevailing power rather than sovereign power.\",\"translation_quote\":\"«το γέμισε με την κυρίαρχη δύναμή Του»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1052,
+    "content_evidence_truncated": false,
+    "content_sha256": "f008ab10f6b15af9bbd5170a4b654ab7376e526026941a00da7d56a6cace90a1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1119,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 896,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8986,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11208
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

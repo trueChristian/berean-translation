@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "749c8f57-879e-4588-8c98-a8de4a807d29",
+    "response_id": "chatcmpl-EtGC0KSNBSWAXpuU44VrABMSKsvrK",
+    "usage": {
+      "completion_tokens": 783,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3109,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2006,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3892
+    }
+  },
+  "received_at": "2026-12-09T18:00:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “It seems the Lord ordered…”",
+        "severity": "minor",
+        "source_quote": "sixteen points on true discipleship",
+        "suggested_fix": "vervang “zestien punten over waar discipelschap” door “zestien punten over echt discipelschap”",
+        "translation_quote": "zestien punten over waar discipelschap"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

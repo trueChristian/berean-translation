@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 5530
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 609,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 502,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3956,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2853,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4565
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 4, quotation about blessed circumstances",
-      "severity": "major",
-      "source_quote": "Blessed ill health that flings me upon the mighty virtue and healing that comes from Jesus, the Great Physician.",
-      "suggested_fix": "ومبارك اعتلال الصحة الذي يلقي بي إلى القوة العظيمة والشفاء الآتيين من يسوع، الطبيب الأعظم.",
-      "translation_quote": "ومبارض هو اعتلال الصحة الذي يلقي بي إلى القوة العظيمة والشفاء الآتيين من يسوع، الطبيب الأعظم."
+      "location": "العنوان ومواضع اسم الكتاب في المقال",
+      "severity": "minor",
+      "source_quote": "“Royal Insignia”",
+      "suggested_fix": "استخدم صيغة المفرد «الشارة الملكية» في العنوان ومواضع اسم الكتاب، اتساقًا مع الاسم المفرد في الأصل.",
+      "translation_quote": "«الشارات الملكية»"
     }
   ],
+  "finished_at": "2026-12-09T18:00:42+00:00",
   "id": "ba352bbf3846608dedf0971387a85d67",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ara",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087275,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

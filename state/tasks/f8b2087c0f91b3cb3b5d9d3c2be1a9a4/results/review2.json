@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "45a034fd-3b06-454e-966f-65df47284a70",
+    "response_id": "chatcmpl-EtGC6Fki8NEwTIqMy2rWEDhYfZcA3",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24047,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25782
+    }
+  },
+  "received_at": "2026-12-09T18:00:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "2 Kor. 11:1–4, blockquote",
+        "severity": "major",
+        "source_quote": "“or another gospel, which ye have not accepted, ye might well bear with him.”",
+        "suggested_fix": "Lägg till en svensk motsvarighet till den avslutande satsen, till exempel: ”… eller ett annat evangelium än det ni har tagit emot — och det står ni gärna ut med.”",
+        "translation_quote": "“Ni har ju tålamod med den som kommer och predikar en annan Jesus än den vi har predikat, eller tar emot en annan ande än den ni har fått, eller ett annat evangelium än det ni har tagit emot.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

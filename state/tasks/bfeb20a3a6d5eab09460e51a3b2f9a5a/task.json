@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 14693
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 859,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 645,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9810,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8707,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10669
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“He was not willing that any should perish!”",
-      "suggested_fix": "“তিনি চাননি যে কেউ বিনষ্ট হোক!”-এর বদলে লিখুন: “তিনি চাননি যে কেউ বিনষ্ট হোক!” (এই বাক্যটি ঠিক আছে); তবে পরের উদ্ধৃতিতে “নরকের দিকে ছুটে যেতে দেখার প্রতি সম্পূর্ণ অনিচ্ছা”র অর্থও একইভাবে ধরে রাখুন।",
-      "translation_quote": "“তিনি চাননি যে কেউ বিনষ্ট হোক!”"
+      "location": "Paragraph beginning “প্রিয় সহভারবাহীরা”",
+      "severity": "minor",
+      "source_quote": "“It is this persuasion that makes us desire to move forward carefully”",
+      "suggested_fix": "“এই বিশ্বাসের কারণেই আমরা সতর্কভাবে এগোতে চাই”",
+      "translation_quote": "“এই বিশ্বাসই আমাদের সতর্কভাবে এগোতে ... চায়”"
     },
     {
-      "location": "প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“He was not willing that any should perish!”",
-      "suggested_fix": "এখানে অনিচ্ছার বিষয়টি ঈশ্বরের ইচ্ছার সঙ্গে যুক্ত করে লিখুন: “তিনি চাননি যে কেউ বিনষ্ট হোক!”",
-      "translation_quote": "“তিনি চাননি যে কেউ বিনষ্ট হোক!”"
+      "location": "Paragraph beginning “প্রিয় বন্ধুরা, অইহুদীদের মধ্যে”",
+      "severity": "minor",
+      "source_quote": "“which I described above as both exciting and challenging”",
+      "suggested_fix": "“যে কাজকে আমি আগেই রোমাঞ্চকর ও চ্যালেঞ্জিং—দুই-ই বলেছি”",
+      "translation_quote": "“যে কাজকে আমি ওপরের দিকে রোমাঞ্চকর ও চ্যালেঞ্জিং—দুই-ই বলেছি”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:43+00:00",
   "id": "bfeb20a3a6d5eab09460e51a3b2f9a5a",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "ben",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.090644,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1ae07d6abbad23e0f7048514d833e3b72bffad5e657a9c0b466c3004869e7667",
   "translation_model_actual": "gpt-6-luna"

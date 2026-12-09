@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final quotation, last chapter",
+      "severity": "major",
+      "source_quote": "“It’s time for the children of the kingdom to stand up for Jesus and the gospel He preached.”",
+      "suggested_fix": "«Ήρθε η ώρα τα παιδιά της βασιλείας να υπερασπιστούν τον Ιησού και το ευαγγέλιο που κήρυξε.»",
+      "translation_quote": "«Ήρθε η ώρα τα παιδιά της βασιλείας να σταθούν στο πλευρό του Ιησού και του ευαγγελίου που κήρυξε.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"ЕГО ХАРАКТЕР, абзац с цитатой из Книги Притчей\",\"severity\":\"major\",\"source_quote\":\"“Even a child is known by his doings, whether they be good, or whether they be right.”\",\"suggested_fix\":\"«Даже ребёнка узнают по его поступкам: хороши ли они и правильны ли».\",\"translation_quote\":\"«Даже ребёнок узнаётся по своим поступкам: чисто ли и правильно ли будет поведение его»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 619,
+    "content_evidence_truncated": false,
+    "content_sha256": "83a4f40d4bf096c4f6f724d865f2b84c5500db603732966c5b53703ef7f903b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9007
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Let’s back up another step”",
+      "severity": "minor",
+      "source_quote": "“As long as we are large in our own eyes, God will not commune with us.”",
+      "suggested_fix": "“כל עוד אנחנו גדולים בעיני עצמנו, אלוהים לא יקיים עמנו שותפות.”",
+      "translation_quote": "“כל עוד אנחנו גדולים בעיני עצמנו, אלוהים לא יתחבר עמנו.”"
+    },
+    {
+      "location": "Author biography paragraph",
+      "severity": "minor",
+      "source_quote": "“whose outreach extends from their next door neighbor to Tanzania”",
+      "suggested_fix": "“שפעילותה מגיעה משכנם מהבית הסמוך ועד טנזניה.”",
+      "translation_quote": "“שפעילותה מגיעה משכנם הסמוך ועד טנזניה.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

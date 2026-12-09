@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Romans 10:17 quotation",
+      "severity": "major",
+      "source_quote": "“So then faith cometh by hearing, and hearing by the word of God.” Ro. 10:17",
+      "suggested_fix": "«La fede viene dall’udire, e l’udire si ha per mezzo della parola di Dio». Rm 10:17",
+      "translation_quote": "«La fede viene dall’udire, e l’udire si ha per mezzo della parola di Cristo». Rm 10:17"
+    },
+    {
+      "location": "Paragraph beginning “First, he speaks of…”",
+      "severity": "major",
+      "source_quote": "“pressing toward the mark of the high calling.”",
+      "suggested_fix": "«proseguire verso la meta della chiamata celeste».",
+      "translation_quote": "«proseguire verso la meta»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

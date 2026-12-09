@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"2 Kor. 11:1–4, blockquote\",\"severity\":\"major\",\"source_quote\":\"“or another gospel, which ye have not accepted, ye might well bear with him.”\",\"suggested_fix\":\"Lägg till en svensk motsvarighet till den avslutande satsen, till exempel: ”… eller ett annat evangelium än det ni har tagit emot — och det står ni gärna ut med.”\",\"translation_quote\":\"“Ni har ju tålamod med den som kommer och predikar en annan Jesus än den vi har predikat, eller tar emot en annan ande än den ni har fått, eller ett annat evangelium än det ni har tagit emot.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "4182ba087fc7c899557c3c0216682094a926648b880245a55f2c2bc0961d3fcc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 456,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 25150,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 24047,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25782
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

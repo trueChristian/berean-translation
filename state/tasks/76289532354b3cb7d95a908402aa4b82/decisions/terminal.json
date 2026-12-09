@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absatz unter „Wenn es irgendeine Tugend gibt ...“, Zitat aus 2. Petrus 1",
+      "severity": "major",
+      "source_quote": "“...through the knowledge of him that hath called us to glory and virtue...”",
+      "suggested_fix": "Ändere den Zitatteil zu: „... durch die Erkenntnis dessen, der uns zu seiner Herrlichkeit und Tugend berufen hat ...“",
+      "translation_quote": "„... durch die Erkenntnis dessen, der uns berufen hat durch seine Herrlichkeit und Tugend ...“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

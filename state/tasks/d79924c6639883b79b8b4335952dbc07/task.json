@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 6022
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 911,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 810,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4301,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3198,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5212
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML paragraph 3, quotation beginning “It isn’t the big shot”",
+      "location": "HTML paragraph 4",
       "severity": "major",
-      "source_quote": "“he has crushed until he is nothing but a doormat for people to walk on”",
-      "suggested_fix": "خدا اسی انسان کو استعمال کرتا ہے جسے اس نے کچل کر اس حال تک پہنچا دیا ہو کہ وہ لوگوں کے پاؤں تلے روندے جانے والا محض پادری بننے کے بجائے پاؤں پونچھنے کی چٹائی بن جائے، تاکہ وہ یسوع کے پاس آ سکیں۔",
-      "translation_quote": "“جسے اس نے کچل کر اس حال تک پہنچا دیا ہو کہ وہ لوگوں کے پاؤں تلے آنے والی محض پادری بن جائے”"
+      "source_quote": "“the great contrast between the carnal mind and God’s mind”",
+      "suggested_fix": "“نفسانی ذہن اور خدا کے ذہن”",
+      "translation_quote": "“جسمانی ذہن اور خدا کے ذہن”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:48+00:00",
   "id": "d79924c6639883b79b8b4335952dbc07",
   "issue_id": "c438f95a-c3cd-46ee-bbd5-a2d904c41870",
   "language": "urd",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087275,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1f3fe66541e73ac4ea8c732986be1ee399774a76373add6ab6661ac83d409c96",
   "translation_model_actual": "gpt-6-luna"

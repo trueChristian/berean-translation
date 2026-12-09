@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da30e6db-b840-44e9-82f3-8da8c3f3088f",
+    "response_id": "chatcmpl-EtGCBQJ3V7Q8HKvkArBk4KwP2zx9R",
+    "usage": {
+      "completion_tokens": 852,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 699,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7872
+    }
+  },
+  "received_at": "2026-12-09T18:00:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Kom ons kyk ’n bietjie dieper na die getuienis”; Ephesians 4:24 quotation",
+        "severity": "minor",
+        "source_quote": "“created in righteousness and true holiness”",
+        "suggested_fix": "“beklee julle met die nuwe mens wat na God geskape is in geregtigheid en ware heiligheid.” Ef. 4:24",
+        "translation_quote": "“beklee julle met die nuwe mens wat na God geskape is in ware geregtigheid en heiligheid.” Ef. 4:24"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

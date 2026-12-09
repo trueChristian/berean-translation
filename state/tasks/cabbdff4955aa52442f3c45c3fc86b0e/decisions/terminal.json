@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Suddenly, a squat…”",
+      "severity": "minor",
+      "source_quote": "“squat, slightly balding old man”",
+      "suggested_fix": "“খাটো, মাথায় কিছুটা টাক পড়া এক বৃদ্ধ”",
+      "translation_quote": "“খাটো, মাথার চুল কিছুটা পাতলা হয়ে আসা এক বৃদ্ধ”"
+    },
+    {
+      "location": "HTML, paragraph beginning “The daunting courage…”",
+      "severity": "minor",
+      "source_quote": "“quirky smiles”",
+      "suggested_fix": "“তারা একে অপরের দিকে অদ্ভুত হাসি নিয়ে তাকায়”",
+      "translation_quote": "“তারা একে অপরের দিকে বাঁকা হাসি নিয়ে তাকায়”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Bercot begins his book…”",
+      "severity": "major",
+      "source_quote": "“which means that if he is found guilty, he will certainly die for his crime.”",
+      "suggested_fix": "“অর্থাৎ, দোষী সাব্যস্ত হলে তার অপরাধের জন্য নিশ্চিতভাবেই তাকে মৃত্যুদণ্ড দেওয়া হবে।”",
+      "translation_quote": "“অর্থাৎ দোষী সাব্যস্ত হলে অপরাধের জন্য তার নিশ্চিত মৃত্যুদণ্ড হবে।”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Winding down his story…”",
+      "severity": "major",
+      "source_quote": "“the bottom line on Judgment Day is not going to be about what we believed, but about how much fruit we bore while on planet earth.”",
+      "suggested_fix": "“কিন্তু বিচারদিনে চূড়ান্ত হিসাব হবে আমরা কী বিশ্বাস করেছিলাম তা নিয়ে নয়; বরং পৃথিবীতে থাকাকালে আমরা কতটা ফল বহন করেছি, তা নিয়ে।”",
+      "translation_quote": "“কিন্তু বিচারদিনে চূড়ান্ত হিসাব হবে না আমরা কী বিশ্বাস করেছিলাম তা নিয়ে; বরং পৃথিবীতে থাকাকালে আমরা কতটা ফল বহন করেছি, তা নিয়ে।”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Then, standing to His feet…”",
+      "severity": "major",
+      "source_quote": "“speaking kind words to the weary”",
+      "suggested_fix": "“ক্লান্তদের সঙ্গে স্নেহপূর্ণ কথা বলতে”",
+      "translation_quote": "“ক্লান্তদের স্নেহের কথা বলতে”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

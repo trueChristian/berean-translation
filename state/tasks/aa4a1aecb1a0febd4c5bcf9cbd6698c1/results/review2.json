@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b496df5e-3ec4-4f37-b6ec-fdb62f9356cd",
+    "response_id": "chatcmpl-EtGCZXr6BU5VaerQYpeLbQw42vtO2",
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12482,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11379,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13485
+    }
+  },
+  "received_at": "2026-12-09T18:00:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "“আধুনিক বিকৃতি” section, Spurgeon quotation",
+        "severity": "minor",
+        "source_quote": "“So that, beyond all others, it is certain that all Christians must appear there.”",
+        "suggested_fix": "“সুতরাং, অন্য সব কথার ঊর্ধ্বে, এ কথা নিশ্চিত যে সব খ্রীষ্টানকেই সেখানে উপস্থিত হতে হবে।”",
+        "translation_quote": "“সুতরাং, অন্য সবার চেয়ে খ্রীষ্টানদেরই যে সেখানে উপস্থিত হতে হবে, তা নিশ্চিত।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

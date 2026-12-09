@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraphs beginning “Enligt apostlarna…” and “Nåväl …”; both uses of “förebedjare”\",\"severity\":\"minor\",\"source_quote\":\"whether we will meet Christ as an Advocate or as a Judge\",\"suggested_fix\":\"Replace “förebedjare” with “försvarare” in both places to preserve the legal sense of “Advocate” in this contrast.\",\"translation_quote\":\"om vi möter Kristus som vår förebedjare eller som domare; … antingen som din förebedjare eller som domare\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 564,
+    "content_evidence_truncated": false,
+    "content_sha256": "69543934fe7515d43ab5fab41a1fc84e42ffc5976d956562cf23b4eb5298dc1b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1029,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 870,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11674,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10571,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12703
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

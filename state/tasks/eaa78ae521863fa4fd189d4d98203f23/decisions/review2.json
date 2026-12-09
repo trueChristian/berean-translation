@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“in the name of Jesus, our Jesus”",
+      "suggested_fix": "Consider «i Jesu navn, Jesus, vår Herre» if the intended sense is an affectionate confession of faith; retain «vår Jesus» if it is a deliberate expression.",
+      "translation_quote": "«i Jesu navn, vår Jesus»"
+    },
+    {
+      "location": "Paragraph beginning “I am also excited for several reasons”",
+      "severity": "minor",
+      "source_quote": "“this marvelous reaching out of God’s grace to a whole group of people”",
+      "suggested_fix": "Replace «denne vidunderlige utstrekningen av Guds nåde til en hel folkegruppe» with «at Guds nåde på vidunderlig vis rekker ut til en hel folkegruppe».",
+      "translation_quote": "«denne vidunderlige utstrekningen av Guds nåde til en hel folkegruppe»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

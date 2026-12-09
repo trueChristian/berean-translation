@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letter from the Rubio family, paragraph beginning “In the year 1995”\",\"severity\":\"major\",\"source_quote\":\"“my child training was awful and my dear husband’s too”\",\"suggested_fix\":\"Replace with: “אבל הדרך שבה גידלתי את ילדיי הייתה נוראה, וכך גם הדרך שבה בעלי היקר גידל את ילדיו.”\",\"translation_quote\":\"“אבל חינוכי כילדה היה נורא, וכך גם חינוכו של בעלי היקר.”\"},{\"location\":\"Opening list, third item\",\"severity\":\"minor\",\"source_quote\":\"“An edifying question from which everyone will benefit.”\",\"suggested_fix\":\"“שאלה בונה שכולם יפיקו ממנה תועלת.”\",\"translation_quote\":\"“שאלה מעודדת שממנה כולם יפיקו תועלת.”\"},{\"location\":\"Opening list, first item\",\"severity\":\"minor\",\"source_quote\":\"“A meaningful lesson in family devotions”\",\"suggested_fix\":\"“לקח משמעותי מזמן ההתמסרות המשפחתית לאלוהים”\",\"translation_quote\":\"“לקח משמעותי מתפילה משפחתית”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1180,
+    "content_evidence_truncated": false,
+    "content_sha256": "915df2dc66cbad8371532f27166f2c21f51be59112f3ee5c154cbac8a16a6d6e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 752,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6737
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

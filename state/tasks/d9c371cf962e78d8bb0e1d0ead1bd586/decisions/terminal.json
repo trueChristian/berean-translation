@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "گھر میں ان کی تربیت، پیئرسن خاندان کی عبادت و تعلیم",
+      "severity": "major",
+      "source_quote": "“Father went through the catechism also”",
+      "suggested_fix": "“والد بچوں کو عقائد کی تعلیم بھی دیتے تھے”",
+      "translation_quote": "“والد بچوں کو زبور و عقائد بھی پڑھاتے تھے”"
+    },
+    {
+      "location": "ان کا کردار، مطالعے کی عادتوں والا نکتہ",
+      "severity": "major",
+      "source_quote": "“which stayed with him all his days as a minister”",
+      "suggested_fix": "“جو مسیحی خادم کی حیثیت سے ان کی پوری زندگی ان کے ساتھ رہیں”",
+      "translation_quote": "“جو وزیر کی حیثیت سے ان کی پوری زندگی ان کے ساتھ رہیں”"
+    },
+    {
+      "location": "ابتدائی تعارف، پیئرسن کی پادریانہ خدمت",
+      "severity": "major",
+      "source_quote": "“The Father used his son as pastor to several congregations.”",
+      "suggested_fix": "“خدا باپ نے اپنے اس خادم کو کئی جماعتوں کے پادری کے طور پر استعمال کیا۔”",
+      "translation_quote": "“باپ نے اپنے بیٹے کو کئی جماعتوں کے پادری کے طور پر استعمال کیا۔”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

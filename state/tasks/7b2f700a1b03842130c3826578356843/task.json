@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:01+00:00",
   "events": [
@@ -48,18 +47,68 @@
         },
         "total_tokens": 16834
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1401,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 778,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11229,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10126,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12630
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[29]: source /article[1]/p[9]/em[1] ('start', 'em', ()); translation /article[1]/p[9] ('end', 'p')",
-      "translation_quote": ""
+      "location": "§ « Que tout ce qui est juste... », paragraphe 1",
+      "severity": "major",
+      "source_quote": "“The word just, in this instance, means righteous rather than according to justice.”",
+      "suggested_fix": "« Dans ce passage, le mot “juste” signifie “juste” au sens de “righteous”, plutôt que “conforme à la justice” au sens juridique. »",
+      "translation_quote": "« le mot “juste” signifie “conforme à la justice de Dieu”, plutôt que “conforme à la justice” au sens juridique »"
+    },
+    {
+      "location": "§ « Que tout ce qui est juste... », paragraphe 1",
+      "severity": "major",
+      "source_quote": "“the path of the just is as the shining light, that shineth more and more unto the perfect day.”",
+      "suggested_fix": "Remplacer « jusqu’au milieu du jour » par « jusqu’au plein jour » ou une formulation équivalente qui restitue « the perfect day ».",
+      "translation_quote": "« le sentier des justes est comme la lumière resplendissante, dont l’éclat va croissant jusqu’au milieu du jour »"
+    },
+    {
+      "location": "§ « S’il y a quelque vertu... », paragraphe 1",
+      "severity": "major",
+      "source_quote": "“...who hath called us to glory and virtue...”",
+      "suggested_fix": "Remplacer « qui nous a appelés par sa propre gloire et par sa vertu » par « qui nous a appelés à sa propre gloire et à sa vertu » ou une formulation équivalente.",
+      "translation_quote": "« celui qui nous a appelés par sa propre gloire et par sa vertu »"
+    },
+    {
+      "location": "§ « S’il y a quelque vertu... », dernier paragraphe",
+      "severity": "major",
+      "source_quote": "“I will uphold thee with the right hand of my righteousness.”",
+      "suggested_fix": "Remplacer « de ma droite triomphante » par « de ma droite juste » ou une formulation qui conserve l’idée de « my righteousness ».",
+      "translation_quote": "« je te soutiens de ma droite triomphante »"
+    },
+    {
+      "location": "Paragraphe après le titre « S’il y a quelque vertu... », citation biblique",
+      "severity": "major",
+      "source_quote": "“O Lord, thou hast searched me, and known me... thou understandest my thought afar off...and art acquainted with all my ways.”",
+      "suggested_fix": "Supprimer l’ajout sur le fait de s’asseoir et de se lever, et conserver le sens imprimé : « tu comprends de loin ma pensée » ainsi que « tu connais toutes mes voies ».",
+      "translation_quote": "« Éternel ! tu me sondes et tu me connais... tu sais quand je m’assieds et quand je me lève, tu pénètres de loin ma pensée... tu connais toutes mes voies. »"
     }
   ],
+  "finished_at": "2026-12-09T18:00:37+00:00",
   "id": "7b2f700a1b03842130c3826578356843",
   "issue_id": "c53b0f7b-c173-4882-b9b2-5e9fd1f4083d",
   "language": "fra",
@@ -148,9 +197,11 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/55cd37d26e797214865b705de72997f41726167fcb81b01354c97ad983414c62.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +217,7 @@
     "total_reserved_usd": 0.091628,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ad683184a55bea933a31f6e5cbd4db6d127ceb276952cacd24a5a2a03b87754c",
   "translation_model_actual": "gpt-6-luna"

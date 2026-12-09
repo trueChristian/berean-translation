@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "h2, “New Family Joins Charity Ministries”",
+      "severity": "minor",
+      "source_quote": "New Family Joins Charity Ministries",
+      "suggested_fix": "En ny familj ansluter sig till Charity Ministries",
+      "translation_quote": "En ny familj ansluter sig till välgörenhetsverksamheten"
+    },
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Year End Financial Report",
+      "suggested_fix": "Ekonomisk rapport för årets slut",
+      "translation_quote": "Årsredovisning"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

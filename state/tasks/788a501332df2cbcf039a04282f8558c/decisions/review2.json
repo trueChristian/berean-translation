@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Mwanzo 21:33, nukuu ya mwanzo",
+      "severity": "minor",
+      "source_quote": "“And Abraham planted a grove in Beersheba”",
+      "suggested_fix": "“Abrahamu akapanda kijisitu huko Beer-sheba”",
+      "translation_quote": "“Abrahamu akapanda miti huko Beer-sheba”"
+    },
+    {
+      "location": "Aya ya 3 na aya ya 7, marejeo ya Waebrania",
+      "severity": "minor",
+      "source_quote": "“In the 11th chapter of Hebrews”; “in the eleventh of Hebrews”",
+      "suggested_fix": "Tumia “sura ya 11” katika marejeo yote mawili, ukihifadhi maandishi ya <sup> kwa muundo uleule.",
+      "translation_quote": "“sura ya 11<sup>th</sup> ya Waebrania”; “Waebrania sura ya kumi na moja”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

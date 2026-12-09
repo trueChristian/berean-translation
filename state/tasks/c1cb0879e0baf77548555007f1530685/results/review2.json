@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "231710c4-ec5c-420a-9c67-7b5d93c69d3f",
+    "response_id": "chatcmpl-EtGBzsjwlBKz40VS6JQm6oQ697SBX",
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5085
+    }
+  },
+  "received_at": "2026-12-09T18:00:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, quoted definition of revival",
+        "severity": "minor",
+        "source_quote": "It is more than a great ingathering of souls.",
+        "suggested_fix": "היא יותר מקציר גדול של נפשות.",
+        "translation_quote": "היא יותר מהתקבצות גדולה של נפשות."
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "I trust it will inspire you to “clean hands and a pure heart” that dare to approach God in prevailing prayer.",
+        "suggested_fix": "אני מקווה שהוא יעורר בך השראה ל״ידיים נקיות ולב טהור״ שיעזו להתקרב לאלוהים בתפילה עיקשת.",
+        "translation_quote": "אני מאמין שהוא יעורר בך השראה ל״ידיים נקיות ולב טהור״ שיעזו להתקרב לאלוהים בתפילה נחרצת."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

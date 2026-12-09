@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 16635
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1077,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 736,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11371,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10268,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12448
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[276]: source /article[1]/section[1]/ol[1]/li[11]/em[1] ('start', 'em', ()); translation /article[1]/section[1]/ol[1]/li[11] ('end', 'li')",
-      "translation_quote": ""
+      "location": "HTML, quote from Revelation 22:12 in the “Stuur uw zonden vooruit” section",
+      "severity": "major",
+      "source_quote": "“He who is unjust, let him be unjust still; he who is filthy, let him be filthy still; he who is righteous, let him be righteous still; he who is holy, let him be holy still.”",
+      "suggested_fix": "Change the four clauses to convey remaining in that state, for example: ‘Wie onrecht doet, laat hij nog steeds onrecht doen. Wie vuil is, laat hij nog steeds vuil zijn. Wie rechtvaardig is, laat hij nog steeds rechtvaardig zijn. En wie heilig is, laat hij nog steeds heilig zijn.’",
+      "translation_quote": "‘Wie onrecht doet, laat hij nog meer onrecht doen. Wie vuil is, laat hij nog vuiler worden. Wie rechtvaardig is, laat hij nog meer gerechtvaardigd worden. En wie heilig is, laat hij nog meer geheiligd worden.’"
+    },
+    {
+      "location": "HTML, John Piper quotation, final repeated contrast",
+      "severity": "major",
+      "source_quote": "“they do not deserve, they demonstrate.”",
+      "suggested_fix": "Translate the contrast as ‘ze verdienen niet, maar tonen aan’ or ‘ze verdienen Gods gunst niet, maar getuigen ervan,’ preserving the meaning of ‘deserve’ rather than replacing it with ‘justify.’",
+      "translation_quote": "‘ze rechtvaardigen ons niet, maar getuigen ervan.’"
     }
   ],
+  "finished_at": "2026-12-09T18:00:31+00:00",
   "id": "0757bc31bbb93348607021f1649ac6b2",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "nld",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1cc5cb6d153d0474ef0d7e35ee310494c76fbef521c3aab99cfca0c19e8a212.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091344,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "85a70fe5ad551ef5906702128953ef9f7f9b28b63cbfc43957d29f51c2add448",
   "translation_model_actual": "gpt-6-luna"

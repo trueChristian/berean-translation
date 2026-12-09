@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "30842b10-dae8-4add-be00-15ab23156599",
+    "response_id": "chatcmpl-EtGC3em1fbkA1tcFURUrNOfmVijpq",
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3214,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5194
+    }
+  },
+  "received_at": "2026-12-09T18:00:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second paragraph, revival definition",
+        "severity": "minor",
+        "source_quote": "“in awful holiness and irresistible power”",
+        "suggested_fix": "“अद्भुत पवित्रता और अप्रतिरोध्य सामर्थ्य में”",
+        "translation_quote": "“भयानक पवित्रता और अप्रतिरोध्य सामर्थ्य में”"
+      },
+      {
+        "location": "HTML, final paragraph, closing quotation",
+        "severity": "minor",
+        "source_quote": "“Lord, I will be willing in the day of Thy power!”",
+        "suggested_fix": "“प्रभु, मैं तेरी सामर्थ्य के दिन में राज़ी रहूँगा!”",
+        "translation_quote": "“प्रभु, मैं तेरी सामर्थ्य के दिन में तैयार रहूँगा!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

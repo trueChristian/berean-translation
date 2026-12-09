@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraf 2, definisi kebangunan rohani\",\"severity\":\"major\",\"source_quote\":\"“the quickening of the saints”\",\"suggested_fix\":\"Ganti “penguatan orang-orang kudus” dengan “dihidupkannya orang-orang kudus” atau padanan yang menyampaikan makna dihidupkan/dibangkitkan secara rohani.\",\"translation_quote\":\"“penguatan orang-orang kudus”\"},{\"location\":\"HTML paragraf 3, uraian tentang akar dan buah kebangunan rohani\",\"severity\":\"major\",\"source_quote\":\"“The quickening of the saints is the root”\",\"suggested_fix\":\"Ganti “Penguatan orang-orang kudus adalah akarnya” dengan “Dihidupkannya orang-orang kudus adalah akarnya” atau padanan yang menyampaikan makna dihidupkan/dibangkitkan secara rohani.\",\"translation_quote\":\"“Penguatan orang-orang kudus adalah akarnya”\"},{\"location\":\"HTML paragraf 7, kutipan Yesaya 52:8\",\"severity\":\"major\",\"source_quote\":\"“They shall see, eye to eye, when the Lord returneth to Zion”\",\"suggested_fix\":\"Terjemahkan “eye to eye” sebagai melihat atau memahami dengan seia sekata, bukan “muka dengan muka”; misalnya: “Mereka akan melihat dengan seia sekata ketika TUHAN kembali ke Sion” (Yes. 52:8).\",\"translation_quote\":\"“Mereka akan melihat muka dengan muka, ketika TUHAN kembali ke Sion” (Yes. 52:8).\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1358,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4965cb94bf774b6f1661b2c7691ee0fc2a66443defb7c220421572e75aad512",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4117,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3014,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4927
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

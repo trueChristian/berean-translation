@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, quoted definition of revival",
+      "severity": "minor",
+      "source_quote": "It is more than a great ingathering of souls.",
+      "suggested_fix": "היא יותר מקציר גדול של נפשות.",
+      "translation_quote": "היא יותר מהתקבצות גדולה של נפשות."
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "I trust it will inspire you to “clean hands and a pure heart” that dare to approach God in prevailing prayer.",
+      "suggested_fix": "אני מקווה שהוא יעורר בך השראה ל״ידיים נקיות ולב טהור״ שיעזו להתקרב לאלוהים בתפילה עיקשת.",
+      "translation_quote": "אני מאמין שהוא יעורר בך השראה ל״ידיים נקיות ולב טהור״ שיעזו להתקרב לאלוהים בתפילה נחרצת."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

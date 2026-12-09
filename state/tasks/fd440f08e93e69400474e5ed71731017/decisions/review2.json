@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Set 110 description",
+      "severity": "major",
+      "source_quote": "“the vision that the apostle John had of the record of Jesus Christ”",
+      "suggested_fix": "যিশু খ্রিস্টের বিবরণ সম্পর্কে প্রেরিত যোহনের যে দৃষ্টিভঙ্গি ছিল",
+      "translation_quote": "“যিশু খ্রিস্টের ঘটনাবলি সম্পর্কে প্রেরিত যোহনের যে দৃষ্টিভঙ্গি ছিল”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

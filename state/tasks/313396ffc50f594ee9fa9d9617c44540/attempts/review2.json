@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph under “অন্ধকার থেকে বেরিয়ে আসা,” sentence 2\",\"severity\":\"major\",\"source_quote\":\"Take a child and wrap his or her eyes till the child cannot see.\",\"suggested_fix\":\"একটি শিশুর চোখে জাল পেঁচিয়ে দিন, যতক্ষণ না সে দেখতে পায় না।\",\"translation_quote\":\"একটি শিশুর চোখে জাল পেঁচিয়ে দিন, যতক্ষণ না সে দেখতে পায়।\"},{\"location\":\"HTML paragraph under “অন্ধকার থেকে বেরিয়ে আসা,” sentence 9\",\"severity\":\"major\",\"source_quote\":\"Keep on repenting until all the netting is off and your child can see again.\",\"suggested_fix\":\"সব জাল খুলে গিয়ে আপনার শিশু আবার দেখতে পাওয়া পর্যন্ত অনুতপ্ত হতে থাকুন।\",\"translation_quote\":\"সব জাল খুলে গিয়ে আপনার শিশু আবার দেখতে না পারা পর্যন্ত অনুতপ্ত হতে থাকুন।\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1307,
+    "content_evidence_truncated": false,
+    "content_sha256": "b97d27d83a1060de870866e4c645c33e78871cbf558bc55166859aba4b57e426",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5441,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4338,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6049
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7c18d92d-aed7-47c5-9c35-c9e0f2cf5238",
+    "response_id": "chatcmpl-EtGByX49M3PtmQsYvbzQl1cUbf2Xx",
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9796,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8693,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10555
+    }
+  },
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Konkomba Villages Waiting for the Words of Life",
+        "suggested_fix": "जीवन के वचनों की प्रतीक्षा करते कोंकोम्बा गाँव",
+        "translation_quote": "अनन्त जीवन के वचन की प्रतीक्षा करते कोंकोम्बा गाँव"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

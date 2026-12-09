@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9acc3417-1c55-4039-8fbc-872758d56e4d",
+    "response_id": "chatcmpl-EtGBza0CZnfB9DJRCGqCtPRhWI0Jd",
+    "usage": {
+      "completion_tokens": 1089,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1013,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11649,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10546,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12738
+    }
+  },
+  "received_at": "2026-12-09T18:00:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "~Century 21~",
+        "suggested_fix": "~21e eeuw~",
+        "translation_quote": "~Eeuw 21~"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

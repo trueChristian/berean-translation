@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "18348d76-8480-4dbf-b133-082f58a0a0ee",
+    "response_id": "chatcmpl-EtGBykpDixB2cseMWo90hstVufDq3",
+    "usage": {
+      "completion_tokens": 1005,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 854,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11178,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 12183
+    }
+  },
+  "received_at": "2026-12-09T18:00:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz unter „Wenn es irgendeine Tugend gibt ...“, Zitat aus 2. Petrus 1",
+        "severity": "major",
+        "source_quote": "“...through the knowledge of him that hath called us to glory and virtue...”",
+        "suggested_fix": "Ändere den Zitatteil zu: „... durch die Erkenntnis dessen, der uns zu seiner Herrlichkeit und Tugend berufen hat ...“",
+        "translation_quote": "„... durch die Erkenntnis dessen, der uns berufen hat durch seine Herrlichkeit und Tugend ...“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

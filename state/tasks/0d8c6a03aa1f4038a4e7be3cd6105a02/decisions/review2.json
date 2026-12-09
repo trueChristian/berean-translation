@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Absätze 1, 3 und 9",
+      "severity": "minor",
+      "source_quote": "“this Home History”; “In this Home History”; “for a Home History”",
+      "suggested_fix": "Die drei Vorkommen idiomatisch als „diese Familiengeschichte“ beziehungsweise „eine Familiengeschichte“ wiedergeben.",
+      "translation_quote": "“dieser Home History”; “dieser Home History”; “für eine Home History”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

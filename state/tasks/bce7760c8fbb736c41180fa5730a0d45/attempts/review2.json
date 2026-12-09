@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “وعبّر يعقوب عن الفكرة نفسها”\",\"severity\":\"major\",\"source_quote\":\"“I will show you my faith by my works.”\",\"suggested_fix\":\"«سأريك إيماني بأعمالي»\",\"translation_quote\":\"«سأريك بإيماني أعمالي»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 368,
+    "content_evidence_truncated": false,
+    "content_sha256": "6a4871f84be8f8b0e19be12cb67d5e9bdb61e21abc4663fd11dade6a40588cf1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 489,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12140
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

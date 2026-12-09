@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9a3dd238-f211-4a9a-8238-c625f98e8f37",
+    "response_id": "chatcmpl-EtGByk3EeMhEGraEnfRWQ4Qju373G",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11589
+    }
+  },
+  "received_at": "2026-12-09T18:00:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Virtue section, paragraph beginning “Cuando pienso en alguien con fuerza física”",
+        "severity": "minor",
+        "source_quote": "“They would never indulge in chocolate fudge brownies while lying on the couch all afternoon.”",
+        "suggested_fix": "Replace «brownies de chocolate y nueces» with «brownies de chocolate» to avoid adding an ingredient not specified in the source.",
+        "translation_quote": "«nunca se darían el gusto de comer brownies de chocolate y nueces mientras pasan toda la tarde tumbadas en el sofá»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

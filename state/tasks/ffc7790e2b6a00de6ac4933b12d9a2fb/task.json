@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 3083
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 853,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 815,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2373,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1270,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3226
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Poema, 3ª estrofe, 1º verso",
-      "severity": "major",
-      "source_quote": "Each passing year poor maid and king",
-      "suggested_fix": "A cada ano que passa, a humilde camponesa e o rei",
-      "translation_quote": "A cada ano que passa, pobres donzelas e reis"
-    },
-    {
-      "location": "Poema, 5ª estrofe, 3º verso",
-      "severity": "major",
-      "source_quote": "Can only be explained sublime!",
-      "suggested_fix": "Só pode ser explicada de modo sublime!",
-      "translation_quote": "Só pode ser explicada por algo sublime!"
-    },
-    {
-      "location": "Poema, 7ª estrofe, 2º verso",
-      "severity": "major",
-      "source_quote": "And yet My words explain away?",
-      "suggested_fix": "E, ainda assim, dão um jeito de descartar as minhas palavras?",
-      "translation_quote": "E, ainda assim, explicam para longe as minhas palavras?"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T18:00:54+00:00",
   "id": "ffc7790e2b6a00de6ac4933b12d9a2fb",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "por",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.08621,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d34fd5148ea30913663a6f7e9726d942cbd54a0862a66f3a6851d18ee4d6a673",
   "translation_model_actual": "gpt-6-luna"

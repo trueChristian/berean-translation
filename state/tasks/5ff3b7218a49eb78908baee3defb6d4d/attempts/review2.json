@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ayat kutipan, Kejadian 21:33\",\"severity\":\"major\",\"source_quote\":\"“And Abraham planted a grove in Beersheba”\",\"suggested_fix\":\"Ganti bagian ini dengan: “Lalu Abraham menanam sekelompok pohon di Bersyeba” agar tetap menyatakan bahwa Abraham menanam sekelompok pohon, bukan satu pohon tamariska.\",\"translation_quote\":\"“Lalu Abraham menanam sebatang pohon tamariska di Bersyeba”\"},{\"location\":\"Paragraf terakhir, kutipan tentang kota itu\",\"severity\":\"major\",\"source_quote\":\"“The Lamb is the light thereof”\",\"suggested_fix\":\"Ganti “Anak Domba adalah pelitanya” dengan “Anak Domba adalah terang kota itu” agar maknanya tetap bahwa Anak Domba menjadi terang kota itu, bukan sebuah pelita.\",\"translation_quote\":\"“Anak Domba adalah pelitanya”\"},{\"location\":\"Paragraf ketiga, ajakan memandang mezbah\",\"severity\":\"minor\",\"source_quote\":\"“I invite you to take four steady looks at this altar.”\",\"suggested_fix\":\"Ganti “memandang mezbah ini dengan saksama dari empat sisi” dengan “memandang mezbah ini dengan saksama sebanyak empat kali” agar tidak mengubah ajakan melihat berulang menjadi melihat dari empat sisi.\",\"translation_quote\":\"“saya mengajak Anda memandang mezbah ini dengan saksama dari empat sisi”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1321,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c7a693027c4c7675b9a3c830234c95038c40d96dd520e2240aac96545a7246f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5443,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4340,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6425
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “وعبّر يعقوب عن الفكرة نفسها”",
+      "severity": "major",
+      "source_quote": "“I will show you my faith by my works.”",
+      "suggested_fix": "«سأريك إيماني بأعمالي»",
+      "translation_quote": "«سأريك بإيماني أعمالي»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

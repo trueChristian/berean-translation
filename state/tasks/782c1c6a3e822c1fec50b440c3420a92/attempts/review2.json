@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Concluding quotation, Jude 1:24–25\",\"severity\":\"major\",\"source_quote\":\"“To the only wise God our Saviour, be glory and majesty, dominion and power, both now and ever. Amen.”\",\"suggested_fix\":\"Replace the ending with a translation of the printed source that does not add “por Jesus Cristo, nosso Senhor”; for example: “ao único Deus sábio, nosso Salvador, sejam glória e majestade, domínio e poder, agora e para todo o sempre. Amém.”\",\"translation_quote\":\"“ao único Deus, nosso Salvador, por Jesus Cristo, nosso Senhor, sejam glória, majestade, domínio e poder, antes de todos os séculos, agora e para todo o sempre. Amém.”\"},{\"location\":\"Quote attributed to John Piper, final distinction\",\"severity\":\"minor\",\"source_quote\":\"“they do not deserve, they demonstrate.”\",\"suggested_fix\":\"Change “não justificam, demonstram” to “não merecem, demonstram” to preserve the source’s distinction between deserving and demonstrating.\",\"translation_quote\":\"“não justificam, demonstram.”\"},{\"location\":\"Section “Julgados pelas obras?”, paragraph on modern Christianity\",\"severity\":\"minor\",\"source_quote\":\"“Modern Christianity is very quick these days to explain away the whole idea of a Judgment Day”\",\"suggested_fix\":\"Replace “explicar e afastar toda a ideia” with a more idiomatic equivalent such as “desconsiderar toda a ideia” or “encontrar justificativas para descartar toda a ideia.”\",\"translation_quote\":\"“o cristianismo moderno é muito rápido em explicar e afastar toda a ideia de um Dia do Juízo”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1648,
+    "content_evidence_truncated": false,
+    "content_sha256": "178142edf25be1d9f3efbbbc32e93b82837881736cf317d45ebe126fa8ae3eb3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1055,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 669,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10080,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12238
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

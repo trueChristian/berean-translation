@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lost son paragraph\",\"severity\":\"minor\",\"source_quote\":\"“I am not worthy of anything.”\",\"suggested_fix\":\"‘Ik ben niets waardig.’\",\"translation_quote\":\"‘Ik ben niets waard.’\"},{\"location\":\"Paragraph beginning “Yet if you are ignored”\",\"severity\":\"minor\",\"source_quote\":\"“your good spoken evil of”\",\"suggested_fix\":\"“er kwaad wordt gesproken over wat goed aan jou is”\",\"translation_quote\":\"“als er kwaad wordt gesproken over jouw goede daden”\"},{\"location\":\"Paragraph beginning “Yet if you are ignored”\",\"severity\":\"minor\",\"source_quote\":\"“any raiment”\",\"suggested_fix\":\"“elke kleding”\",\"translation_quote\":\"“elke kleding”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 743,
+    "content_evidence_truncated": false,
+    "content_sha256": "17418841b1ba2f090371c89c067d26fef7079c38a94816fed9448a56d2a547d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 756,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6406,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5303,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7162
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

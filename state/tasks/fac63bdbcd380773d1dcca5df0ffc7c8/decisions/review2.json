@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First stanza, line 2",
+      "severity": "minor",
+      "source_quote": "Pierce the clouds of nature’s night;",
+      "suggested_fix": "Deurboor die wolke van die natuur se nag;",
+      "translation_quote": "Deurboor die wolke van die nag van die natuur;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

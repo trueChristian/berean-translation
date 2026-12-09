@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, second stanza, final line",
+      "severity": "minor",
+      "source_quote": "With lovely, longing swell.",
+      "suggested_fix": "Met ’n lieflike, verlangende sweltoon.",
+      "translation_quote": "Met ’n lieflike, verlangende swelgeluid."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

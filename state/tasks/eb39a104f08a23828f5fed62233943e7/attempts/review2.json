@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 1, paragraph beginning «En 1995…»\",\"severity\":\"major\",\"source_quote\":\"“I have fallen in many areas of my life. It is my desire to please my Lord, but my child training was awful and my dear husband’s too.”\",\"suggested_fix\":\"Replace «la manera en que me criaron fue terrible» with «la manera en que crié a mis hijos fue terrible» (or an equivalent rendering that says her child-rearing was awful).\",\"translation_quote\":\"«He fracasado en muchas áreas de mi vida. Deseo agradar a mi Señor, pero la manera en que me criaron fue terrible, y también lo fue la de mi querido esposo.»\"},{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration, and burden”\",\"suggested_fix\":\"Replace «preocupaciones» with «cargas» to convey the shared burdens in this context.\",\"translation_quote\":\"«un intercambio libre de edificación, inspiración y preocupaciones»\"},{\"location\":\"Section 6, salutation\",\"severity\":\"minor\",\"source_quote\":\"“Dear Editor and Staff,”\",\"suggested_fix\":\"Change «Estimados editor y equipo» to «Estimados editor y equipo editorial» or «Estimado editor y equipo», ensuring grammatical agreement.\",\"translation_quote\":\"«Estimados editor y equipo:»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1331,
+    "content_evidence_truncated": false,
+    "content_sha256": "9704b0eab03dfa9e48242e50c9fe12711d65d4675abe0ff7018b237d791e078a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5417,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4314,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6207
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

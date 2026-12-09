@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0a3e660-ca68-4b9f-8eee-d871bdffa866",
+    "response_id": "chatcmpl-EtGBya8kiWOlLfovYWESGAWqfFRDZ",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3223,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2120,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4113
+    }
+  },
+  "received_at": "2026-12-09T18:00:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 4, line 2",
+        "severity": "minor",
+        "source_quote": "The druggie who stares with a sad, vacant eye;",
+        "suggested_fix": "نشے کا عادی، جو اداس، خالی نگاہوں سے گھورتا ہے؛",
+        "translation_quote": "نشے کا عادی، جس کی اداس، خالی نگاہیں گھورتی ہیں؛"
+      },
+      {
+        "location": "Poem, stanza 6, line 2",
+        "severity": "minor",
+        "source_quote": "The self-sufficient know-it-all, the snobby church crowd;",
+        "suggested_fix": "خود کفیل، سب کچھ جاننے کا زعم رکھنے والا، نخوت زدہ کلیسائی حلقہ؛",
+        "translation_quote": "خود کفیل، سب کچھ جاننے کا دعویٰ کرنے والا، نخریلا کلیسائی حلقہ؛"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

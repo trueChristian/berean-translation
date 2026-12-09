@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Answer to “No matter how we dress, if our hearts are right?”\",\"severity\":\"minor\",\"source_quote\":\"“Just as well might the profane swearer say, ‘No matter what words I speak, if my heart is right.’”\",\"suggested_fix\":\"“Net so goed kan iemand wat vloek sê: ‘Dit maak nie saak watter woorde ek praat nie, solank my hart reg is.’”\",\"translation_quote\":\"“Net so goed kan die godslasteraar sê: ‘Dit maak nie saak watter woorde ek praat nie, solank my hart reg is.’”\"},{\"location\":\"Answer about the Methodists’ former plain dress\",\"severity\":\"minor\",\"source_quote\":\"“they had the universal respect of the world as sincere Christians”\",\"suggested_fix\":\"“hulle is deur die wêreld as opregte Christene gerespekteer”\",\"translation_quote\":\"“hulle wêreldwyd as opregte Christene gerespekteer is”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 906,
+    "content_evidence_truncated": false,
+    "content_sha256": "1f7560bef49cd5712078d851874c797845f3d5ea15f7ad88bafc7a5253c6fad6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9893,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8790,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10955
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

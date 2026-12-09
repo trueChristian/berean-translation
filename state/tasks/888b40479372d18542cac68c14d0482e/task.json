@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "07ce825a2c76401e84965e4bcaf9626e",
   "campaign": "auto-6c199f742d26f47b500f94acd7b080da12ed2c765b6e472b6bea7fe78257e063",
   "created_at": "2026-12-04T10:59:00+00:00",
   "events": [
@@ -48,18 +47,61 @@
         },
         "total_tokens": 23589
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1068,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 623,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15317,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14214,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16385
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[46]: source /article[1]/p[13]/em[1] ('start', 'em', ()); translation /article[1]/p[13] ('end', 'p')",
-      "translation_quote": ""
+      "location": "डेविड जानज़ेन खंड, इस्राएलियों के विश्वास पर अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“They never trusted God for who He is.”",
+      "suggested_fix": "“उन्होंने परमेश्वर पर उसके वास्तविक स्वरूप के कारण भरोसा नहीं किया।”",
+      "translation_quote": "“उन्होंने परमेश्वर पर, उसके स्वरूप के कारण, कभी भरोसा नहीं किया।”"
+    },
+    {
+      "location": "डेविड जानज़ेन खंड, इब्रानियों 11:13 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“were persuaded of them, and embraced them”",
+      "suggested_fix": "उद्धरण में इस अर्थ को बहाल करें: “उन्होंने उन्हें दूर से देखा, उन पर विश्वास किया और उन्हें अपना लिया।”",
+      "translation_quote": "“उन्हें दूर से देखकर आनन्दित हुए”"
+    },
+    {
+      "location": "डेविड जानज़ेन खंड, इब्रानियों 11:35-38 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“others were tortured, not accepting deliverance”",
+      "suggested_fix": "“दूसरे यातनाएँ सहते रहे और छुटकारा स्वीकार नहीं किया”",
+      "translation_quote": "“और कितने ऐसे हुए, जो मार खाते खाते मर गए, और छुटकारे को न चाहा”"
+    },
+    {
+      "location": "जॉन डी. मार्टिन खंड, यूसुफ के पहले बेटे के नाम का अर्थ",
+      "severity": "major",
+      "source_quote": "“God has made me to forget.”",
+      "suggested_fix": "“परमेश्वर ने मुझे भुला दिया है” की जगह “परमेश्वर ने मुझे भुला दिया” नहीं, बल्कि “परमेश्वर ने मुझे भूलने दिया/भुला दिया है” ऐसा रूप दें जो यूसुफ के भूलने का अर्थ स्पष्ट करे; उदाहरण: “परमेश्वर ने मुझे अपनी विपत्ति भुला दी है।”",
+      "translation_quote": "“परमेश्वर ने मुझे भुला दिया है।”"
     }
   ],
+  "finished_at": "2026-12-09T18:00:38+00:00",
   "id": "888b40479372d18542cac68c14d0482e",
   "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
   "language": "hin",
@@ -148,9 +190,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/022b89f15860110f4a294414633e81a469754b368602516c02dc81e7fe237927.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +210,7 @@
     "total_reserved_usd": 0.129939,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c4eb6698e827e1d9719f1560e4b8296fdd26758e7655716392923848db736545",
   "translation_model_actual": "gpt-6-luna"

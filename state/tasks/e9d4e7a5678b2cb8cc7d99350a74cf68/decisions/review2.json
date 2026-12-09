@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, “Love and Unity in Marriage” paragraph",
+      "severity": "major",
+      "source_quote": "“their fellowship with the Father and His Son was so sweet”",
+      "suggested_fix": "“परमपिता और उसके पुत्र के साथ उनकी सहभागिता इतनी मधुर थी”",
+      "translation_quote": "“पिता और उसके पुत्र के साथ उनकी सहभागिता इतनी मधुर थी”"
+    },
+    {
+      "location": "HTML, second paragraph; “The Word of God” section paragraph 1; “We Hate Sin and the World” paragraph and following quotation introduction",
+      "severity": "major",
+      "source_quote": "“burned at the stake” (second paragraph: “just before they were burned at the stake”; “a father who was going to be burned at the stake”; “burned at the stake not many days hence”)",
+      "suggested_fix": "इन सभी स्थानों पर “सूली पर जलाए जाने/सूली पर जलाया जाने वाला” की जगह “खूँटे से बाँधकर जलाए जाने/खूँटे से बाँधकर जलाया जाने वाला” लिखें।",
+      "translation_quote": "“सूली पर जलाए जाने से ठीक पहले”; “सूली पर जलाया जाने वाला था”; “सूली पर जलाया जाने वाला था”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

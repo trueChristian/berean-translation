@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycke 8, citatet ur Hebreerbrevet 11:10\",\"severity\":\"major\",\"source_quote\":\"“he looked for a city which hath foundations”, and such foundation “whose builder and maker is God”\",\"suggested_fix\":\"Ändra till: ”såg fram emot en stad med grundvalar”, vars byggmästare och skapare är Gud.\",\"translation_quote\":\"”såg fram emot en stad med grundvalar”, vars grundval ”har Gud som byggmästare och skapare”\"},{\"location\":\"Stycke 3\",\"severity\":\"minor\",\"source_quote\":\"I invite you to take four steady looks at this altar.\",\"suggested_fix\":\"Ändra till exempelvis: ”Jag inbjuder er att betrakta detta altare noggrant från fyra olika håll.”\",\"translation_quote\":\"Jag inbjuder er att betrakta detta altare fyra gånger, riktigt noga.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 833,
+    "content_evidence_truncated": false,
+    "content_sha256": "850d60420d2bae8b95d68db457ef3391a16c10fe9ea96fd0506c5bf38679db5e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 916,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 682,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5342,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4239,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6258
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

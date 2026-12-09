@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce86eb66-b814-433c-8593-e36bb6a5edfc",
+    "response_id": "chatcmpl-EtGCRoj1wKZgyHg0iDMXb7chnqdNb",
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 443,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3988,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2885,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4577
+    }
+  },
+  "received_at": "2026-12-09T18:00:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe 7, citation d’Ésaïe 52:8",
+        "severity": "minor",
+        "source_quote": "“They shall see, eye to eye, when the Lord returneth to Zion”",
+        "suggested_fix": "Traduire « eye to eye » par une formule évoquant le fait de voir clairement ou d’un même regard, par exemple : « Ils verront clairement lorsque le Seigneur reviendra à Sion ».",
+        "translation_quote": "« Ils verront face à face, lorsque le Seigneur reviendra à Sion »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

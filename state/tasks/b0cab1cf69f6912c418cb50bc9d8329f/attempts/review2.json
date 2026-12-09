@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html، الفقرة تحت عنوان «كلمة الله»\",\"severity\":\"major\",\"source_quote\":\"“Whatsoever he doeth shall prosper.”\",\"suggested_fix\":\"«كل ما يفعله ينجح»\",\"translation_quote\":\"«كل ما يصنعه ينجح»\"},{\"location\":\"html، الفقرة تحت عنوان «حياة التكريس»\",\"severity\":\"major\",\"source_quote\":\"Wheras we usually find some parents here and some parents there who truly walked with God before their children\",\"suggested_fix\":\"فبينما نجد عادةً بعض الآباء هنا وهناك ممن ساروا حقًا مع الله أمام أبنائهم\",\"translation_quote\":\"فبينما نجد عادة بعض الآباء هنا وبعضهم هناك ممن ساروا حقًا مع الله أمام أبنائهم\"},{\"location\":\"html، الفقرة تحت عنوان «المحبة الغالبة»\",\"severity\":\"major\",\"source_quote\":\"My dear mother, I wish you the gracious, eternal, merciful Father\",\"suggested_fix\":\"يا أمي العزيزة، أسأل لكِ الآب الكريم الأبدي الرحيم\",\"translation_quote\":\"يا أمي العزيزة، أتمنى لك نعمة الآب الأبدي الرحيم\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1280,
+    "content_evidence_truncated": false,
+    "content_sha256": "700903639e26adbbf3770dab9954843ea96daf7dc9d560525dc2c6891523c157",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 268,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11533,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10430,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11801
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

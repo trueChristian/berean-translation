@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Well, it had been one of my first days…”",
+      "severity": "major",
+      "source_quote": "“the scrub techs had their trainees”",
+      "suggested_fix": "“die operasiesaaltegnici het hul leerlinge gehad”",
+      "translation_quote": "“die skropverpleegkundiges hul leerlinge”"
+    },
+    {
+      "location": "Spurgeon quotation, paragraph beginning “Ask ye now…”",
+      "severity": "major",
+      "source_quote": "“And so that, beyond all others, it is certain that all Christians must appear there.”",
+      "suggested_fix": "“Dit is dus, bo alle twyfel, seker dat alle Christene daar moet verskyn.”",
+      "translation_quote": "“Dit is dus seker dat alle Christene daar moet verskyn, selfs meer as enigiemand anders.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

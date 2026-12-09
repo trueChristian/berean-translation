@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "70c9fd85-0672-42de-a6ba-d549c4b9c9c8",
+    "response_id": "chatcmpl-EtGBzJ3SyeZVJi8vKbNXyy0J3mR4R",
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 593,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3122,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2019,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3874
+    }
+  },
+  "received_at": "2026-12-09T18:00:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 1",
+        "severity": "minor",
+        "source_quote": "The students arriving early were full of expectations in the Lord.",
+        "suggested_fix": "Die früh eintreffenden Schüler waren voller Zuversicht im Herrn.",
+        "translation_quote": "Die Schüler, die früh eintrafen, waren voller Erwartungen an den Herrn."
+      },
+      {
+        "location": "Absatz 3",
+        "severity": "minor",
+        "source_quote": "and sixteen points on true discipleship.",
+        "suggested_fix": "sowie sechzehn Punkte über echte Jüngerschaft.",
+        "translation_quote": "sowie sechzehn Kennzeichen echter Jüngerschaft."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

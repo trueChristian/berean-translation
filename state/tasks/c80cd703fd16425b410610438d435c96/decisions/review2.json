@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "My Lord, and My lord",
+      "suggested_fix": "मेरा प्रभु और मेरे स्वामी",
+      "translation_quote": "मेरा प्रभु और मेरे पति"
+    },
+    {
+      "location": "पैराग्राफ 8",
+      "severity": "minor",
+      "source_quote": "Daniel took me on a special date that day",
+      "suggested_fix": "उस दिन डैनियल मुझे एक खास डेट पर ले गए",
+      "translation_quote": "उस दिन डैनियल मुझे एक खास मुलाकात पर ले गए"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

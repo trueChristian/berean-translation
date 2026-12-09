@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:00:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Bang! Crash!”\",\"suggested_fix\":\"“Bum! Crac!”\",\"translation_quote\":\"“Bum! Crash!”\"},{\"location\":\"HTML, paragraph beginning “Em outras palavras”\",\"severity\":\"minor\",\"source_quote\":\"“2nd-century”; “17th century”\",\"suggested_fix\":\"Use the conventional Portuguese order: “século II” and “século XVII” (and likewise “século IV” in the later paragraph).\",\"translation_quote\":\"“do 2º século”; “do 17º século”; later: “A partir do 4º século”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 630,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4190e8d27a4f2c518780fbfc899aa33568c75e78f02d4f1166341187b283e9a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7232
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}
