@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d43308fc06ec414bad193b07c6b8c596",
   "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
   "created_at": "2026-12-08T16:17:06+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 27099
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 53,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 21,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17504,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16401,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17557
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "अनुच्छेद 16",
-      "severity": "major",
-      "source_quote": "“I delight to do thy will.,O God.”",
-      "suggested_fix": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” के बाद पौलुस के बारे में अगला वाक्य अनुवाद करें: “नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और श्रम-क्षेत्र के लिए अपनी बाँहें नंगी कर लीं।”",
-      "translation_quote": "“हे परमेश्वर, तेरी इच्छा पूरी करने में मैं प्रसन्न हूँ।” क्या यह प्रेरित पौलुस का स्वभाव है? नहीं, उसने तुरंत अपने ऊपर के वस्त्र उतार दिए और मेहनत के मैदान के लिए अपनी बाँहें खोल दीं।"
-    },
-    {
-      "location": "टिप्पणी 5",
-      "severity": "major",
-      "source_quote": "“But we let this point in the text, as seeking the lost is an important part of glorifying Christ.”",
-      "suggested_fix": "“फिर भी हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।” में “रहने दिया है” की जगह “जाने दिया है” या “छोड़ दिया है” लिखें।",
-      "translation_quote": "“लेकिन हमने पाठ के इस बिंदु को रहने दिया है, क्योंकि खोए हुओं को खोजना मसीह की महिमा करने का एक महत्वपूर्ण हिस्सा है।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T03:02:46+00:00",
   "id": "b403d4cfb1ffc387abed2a496c3132a8",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "hin",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/f91529a1a8aad01c503d5a291e2c623604607aa597576aca838728de3db5c963.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 1.070533,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c484290bdffe3e11fafeded4a436bbd01559b8db71c7203ee8e5292badc6db11",
   "translation_model_actual": "gpt-6.1-sol"

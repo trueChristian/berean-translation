@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d43308fc06ec414bad193b07c6b8c596",
   "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
   "created_at": "2026-12-08T16:17:06+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 17301
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11390,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10287,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11447
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "2 تیمتھیس 2:4،16،22، آیت 16 کا اقتباس",
-      "severity": "major",
-      "source_quote": "“But shun profane and vain babblings: for they will increase unto more ungodliness.”",
-      "suggested_fix": "(16) بے دینی کی بے ہودہ باتوں سے پرہیز کر، کیونکہ وہ مزید بے دینی کا باعث بنیں گی۔",
-      "translation_quote": "“بے دینی کی بے ہودہ باتوں سے پرہیز کر، کیونکہ اُن کے کہنے والے اور زیادہ بے دینی میں بڑھتے جائیں گے۔”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T03:02:46+00:00",
   "id": "5f4a4b7a053ad510dfb9bbf8ea3cbc4d",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "urd",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/fbfe063cbd4b793ac936ce69bc07b6ce429062bf48418550a186962816dba089.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.608833,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
   "translation_model_actual": "gpt-6.1-sol"

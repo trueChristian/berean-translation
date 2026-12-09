@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T03:02:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, “ज्योति का दूत” खंड, “अब शैतान के प्रलोभन पर लौटें” से शुरू होने वाला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"Later in His ministry, he fed thousand with a few loaves.\",\"suggested_fix\":\"“उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया” को “उन्होंने कुछ रोटियों से हज़ारों लोगों को भोजन कराया” करें; मूल में “thousand” का प्रयोग व्याकरणतः त्रुटिपूर्ण है, लेकिन ठीक एक हज़ार की संख्या निर्दिष्ट नहीं है।\",\"translation_quote\":\"बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1197,
+    "content_evidence_truncated": false,
+    "content_sha256": "40a6bd92b328087fc25189e8ea7f1cc4f2273d3a2d2d2a26a4b59e82f65f9b1d",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 340,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 150,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12124
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

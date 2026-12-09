@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "c4e3e2d3-0dc9-496a-b560-6597c235179c",
+    "response_id": "chatcmpl-Et2BbeQYsDuYAvgNIbSTPefUIWAHQ",
+    "usage": {
+      "completion_tokens": 340,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 150,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12124
+    }
+  },
+  "received_at": "2026-12-09T03:02:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html, “ज्योति का दूत” खंड, “अब शैतान के प्रलोभन पर लौटें” से शुरू होने वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "Later in His ministry, he fed thousand with a few loaves.",
+        "suggested_fix": "“उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया” को “उन्होंने कुछ रोटियों से हज़ारों लोगों को भोजन कराया” करें; मूल में “thousand” का प्रयोग व्याकरणतः त्रुटिपूर्ण है, लेकिन ठीक एक हज़ार की संख्या निर्दिष्ट नहीं है।",
+        "translation_quote": "बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

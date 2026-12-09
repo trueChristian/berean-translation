@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d43308fc06ec414bad193b07c6b8c596",
   "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
   "created_at": "2026-12-08T16:17:06+00:00",
   "events": [
@@ -28,60 +27,31 @@
         },
         "total_tokens": 17809
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 86,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 54,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11389,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10286,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11475
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "1 तीमुथियुस 4:12-13 की उद्धरण-पंक्ति",
-      "severity": "major",
-      "source_quote": "“in word, in conversation, in charity, in spirit, in faith, in purity”",
-      "suggested_fix": "आत्मा के लिए “आत्मा में” की जगह “आत्मिक जीवन में” लिखें, ताकि मूल सूची का अर्थ बना रहे।",
-      "translation_quote": "“वचन, चालचलन, प्रेम, आत्मा, विश्वास और पवित्रता में”"
-    },
-    {
-      "location": "यशायाह 61:10 उद्धरण",
-      "severity": "major",
-      "source_quote": "“as a bridegroom decketh himself with ornaments”",
-      "suggested_fix": "“जैसे दूल्हा अपने आभूषणों से सजता है” लिखें।",
-      "translation_quote": "“जैसे दूल्हा फूलों का सेहरा बाँधता है”"
-    },
-    {
-      "location": "रत्नों और आभूषणों वाला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“if we are surrendered to the prince of the air”",
-      "suggested_fix": "“यदि हम वायु के अधिकारी के अधीन समर्पित हैं” लिखें।",
-      "translation_quote": "“यदि हम आकाश के अधिकारी के अधीन समर्पित हैं”"
-    },
-    {
-      "location": "प्रकाशितवाक्य 21:2-3 उद्धरण",
-      "severity": "major",
-      "source_quote": "“prepared as a bride adorned for her husband”",
-      "suggested_fix": "“अपने दूल्हे के लिए सजी हुई दुल्हन के समान तैयार” लिखें।",
-      "translation_quote": "“अपने पति के लिए सजी हुई दुल्हन के समान तैयार”"
-    },
-    {
-      "location": "प्रकाशितवाक्य 21:2-3 उद्धरण",
-      "severity": "major",
-      "source_quote": "“And I John saw the holy city, new Jerusalem”",
-      "suggested_fix": "“और मैंने, यूहन्ना ने, पवित्र नगर, नए यरूशलेम को देखा” लिखें।",
-      "translation_quote": "“और मैंने यूहन्ना ने पवित्र नगर, नए यरूशलेम को ... देखा”"
-    },
-    {
-      "location": "अनुच्छेद ‘परमेश्वर का उपहास नहीं किया जा सकता’",
-      "severity": "major",
-      "source_quote": "“not just for the unconverted”",
-      "suggested_fix": "“केवल उन लोगों के लिए नहीं जो अभी तक परिवर्तित नहीं हुए हैं” लिखें।",
-      "translation_quote": "“केवल उन लोगों के लिए नहीं जिन्होंने अभी विश्वास नहीं किया”"
-    },
-    {
-      "location": "अनुच्छेद ‘मूर्खता और ढीले-ढाले आचरण के विषय में’",
-      "severity": "major",
-      "source_quote": "“cast body and soul into eternal torment”",
-      "suggested_fix": "“शरीर और आत्मा दोनों को अनंत यातना में डालने” लिखें।",
-      "translation_quote": "“शरीर और प्राण दोनों को अनंत यातना में डालने”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T03:02:46+00:00",
   "id": "5c1ad51489fa98c733eecd8c41e1239a",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "hin",
@@ -170,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/fbfe063cbd4b793ac936ce69bc07b6ce429062bf48418550a186962816dba089.json",
   "stage": "review2",
   "stage_budget": {
@@ -186,7 +158,7 @@
     "total_reserved_usd": 0.627379,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "fff6afa3167ca40870f08112d82209c4ef1bbe9f801c70bf17800a7f1991ef78",
   "translation_model_actual": "gpt-6.1-sol"

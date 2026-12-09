@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d43308fc06ec414bad193b07c6b8c596",
   "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
   "created_at": "2026-12-08T16:17:06+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 24344
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 94,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 62,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15977,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14874,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16071
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "§ « La confusion moderne », citation de 1 Corinthiens 7:27-28",
-      "severity": "major",
-      "source_quote": "“Art thou loosed from a wife? seek not a wife. But and if thou marry, thou hast not sinned”",
-      "suggested_fix": "« Es-tu libre de toute femme ? Ne cherche pas de femme. Mais si tu te maries, tu ne pèches pas »",
-      "translation_quote": "« Es-tu lié à une femme ? Ne cherche pas à rompre ce lien. N’es-tu pas lié à une femme ? Ne cherche pas de femme. Mais si tu te maries, tu ne pèches pas »"
-    },
-    {
-      "location": "§ « Jésus propose une meilleure voie », référence biblique",
-      "severity": "major",
-      "source_quote": "“(John 11:16:33)”",
-      "suggested_fix": "Remplacer la référence par « (Jean 16:33) » : la citation correspond à Jean 16:33, et non à Jean 11:16:33.",
-      "translation_quote": "« (Jean 11:16:33) »"
-    },
-    {
-      "location": "Titre",
-      "severity": "minor",
-      "source_quote": "“Not Under Bondage”",
-      "suggested_fix": "« Non tenu par un lien »",
-      "translation_quote": "« Pas lié »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T03:02:45+00:00",
   "id": "02d545cf362298bc7ecd2e5142cbd167",
   "issue_id": "fc10b0ef-1255-413c-8283-f5d6f83232b5",
   "language": "fra",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/41c69d5edd1f03d2bc15a218419dde0ae7654c9f43c9e23cafb1b5d51cf21b33.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 1.015081,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0a69cd1b8cf24fb26619ce0bcc59951ba7cd688a4ef10bce366b4c7e8eb380dc",
   "translation_model_actual": "gpt-6.1-sol"

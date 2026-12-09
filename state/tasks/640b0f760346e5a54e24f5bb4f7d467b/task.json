@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d43308fc06ec414bad193b07c6b8c596",
   "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
   "created_at": "2026-12-08T16:17:07+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 12486
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 90,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 58,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8393,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7290,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8483
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Последняя цитата, Притчи 13:11",
-      "severity": "major",
-      "source_quote": "“Wealth gotten by vanity shall be diminished: but he that gathereth by labor shall increase.”",
-      "suggested_fix": "Заменить «Имение, нажитое неправдою, истощается» на «Богатство, нажитое суетно, истощается»; остальную цитату и ссылку оставить без изменений.",
-      "translation_quote": "«Имение, нажитое неправдою, истощается, а собирающий трудом умножает его»."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T03:02:46+00:00",
   "id": "640b0f760346e5a54e24f5bb4f7d467b",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "rus",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/2474e76aa10feaaf311ec48fef69aa46673b885677586167e49725df29678c82.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.597959,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "00f4098db4de1d02cc0ae67386f28506e1f07ffc8e7716816803aea851913d8b",
   "translation_model_actual": "gpt-6.1-sol"

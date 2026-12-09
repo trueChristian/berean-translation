@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "d43308fc06ec414bad193b07c6b8c596",
   "campaign": "auto-53f29189e7dbbafb8355b78f07c12619da093ee12aca2d10f4ab0dd439612857",
   "created_at": "2026-12-08T16:17:07+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 16633
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 52,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 20,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10995,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9892,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11047
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Épigraphe, citation de 2 Timothée 1:7",
-      "severity": "major",
-      "source_quote": "“and of a sound mind.”",
-      "suggested_fix": "Remplacer « et de sagesse » par « et de maîtrise de soi » (ou une formulation française équivalente à « un esprit sain et maître de lui »).",
-      "translation_quote": "« et de sagesse. »"
-    },
-    {
-      "location": "Paragraphe commençant par « Jean nous dit que l’amour parfait bannit la crainte »",
-      "severity": "minor",
-      "source_quote": "“the end of the commandment”",
-      "suggested_fix": "Remplacer « le but de la loi » par « le but du commandement » pour préserver le terme de la citation source.",
-      "translation_quote": "« le but de la loi »"
-    },
-    {
-      "location": "Intertitre « Et si… » et premier paragraphe sous cet intertitre",
-      "severity": "minor",
-      "source_quote": "“In my experience”",
-      "suggested_fix": "Remplacer « À mon expérience » par « D’après mon expérience ».",
-      "translation_quote": "« À mon expérience »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T03:02:46+00:00",
   "id": "fd1fe72f8174d3d4917be6d25c0e5e25",
   "issue_id": "fda64a2f-faeb-4516-9c08-4259c95e88c5",
   "language": "fra",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/6b1abb52fc542220456e6ac7e5abd3e708087b6ebd28f7791f45c947376add6d.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.60392,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "92621598f582e11fe16fe317a53293e6ca168d459dd7f60ab0ce495441055424",
   "translation_model_actual": "gpt-6.1-sol"

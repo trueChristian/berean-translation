@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, “ज्योति का दूत” खंड, “अब शैतान के प्रलोभन पर लौटें” से शुरू होने वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "Later in His ministry, he fed thousand with a few loaves.",
+      "suggested_fix": "“उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया” को “उन्होंने कुछ रोटियों से हज़ारों लोगों को भोजन कराया” करें; मूल में “thousand” का प्रयोग व्याकरणतः त्रुटिपूर्ण है, लेकिन ठीक एक हज़ार की संख्या निर्दिष्ट नहीं है।",
+      "translation_quote": "बाद में अपनी सेवकाई में, उन्होंने कुछ रोटियों से एक हज़ार लोगों को भोजन कराया।"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}
