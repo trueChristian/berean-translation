@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T09:04:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"Soul Nourishment FIRST\",\"suggested_fix\":\"Makanan bagi Jiwa TERLEBIH DAHULU\",\"translation_quote\":\"Pemeliharaan Jiwa TERLEBIH DAHULU\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 252,
+    "content_evidence_truncated": false,
+    "content_sha256": "bf577806820578f3fb9dcdfafa113ef69059e53a1ba05092411d6f4fcf40fd7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 562,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 477,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4824,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5389
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "7a3b51353373405b8f2c1c58648ae9a7",
   "campaign": "auto-5dfb7ceb43c5cdba41491ffcbaa5af9bda9cb7da77845073dad041062afb293d",
   "created_at": "2026-12-07T10:02:10+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4519
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 562,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 477,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4827,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4824,
+          "cached_tokens": 0
+        },
+        "total_tokens": 5389
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Soul Nourishment FIRST",
+      "suggested_fix": "Makanan bagi Jiwa TERLEBIH DAHULU",
+      "translation_quote": "Pemeliharaan Jiwa TERLEBIH DAHULU"
+    }
+  ],
+  "finished_at": "2026-12-09T09:04:44+00:00",
   "id": "bba2e22566717ca870d0036a28e33b9b",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "ind",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfe4511f50a69a5182e6858a6619d9581a84acbcd1c7efdbc1bf257f8ca47dea.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.0879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ec1e388910e3aa260fd46b2d82e61335d33e6f09519dfd68d4d6a1a9f0ff5121",
   "translation_model_actual": "gpt-6-luna"
