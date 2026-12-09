@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d0b7500-f0e7-40e8-aef2-1cca76564b72",
+    "response_id": "chatcmpl-EtDiOd4CO5rHOth32PW3Qg51ICtd4",
+    "usage": {
+      "completion_tokens": 1002,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 698,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11227,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10124,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12229
+    }
+  },
+  "received_at": "2026-12-09T18:25:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening epigraph Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+        "suggested_fix": "(Α΄ Ιωάννου 5:21)",
+        "translation_quote": "«Παιδάκια, φυλάξτε τον εαυτό σας από τα είδωλα. Αμήν.» (Ιωάννης 5:21)"
+      },
+      {
+        "location": "Final paragraph before the closing signature",
+        "severity": "major",
+        "source_quote": "“Oh, the burnings that true revival so often brings!”",
+        "suggested_fix": "«Ω, πόσο συχνά η αληθινή αναζωπύρωση φέρνει πνευματική φλόγα!»",
+        "translation_quote": "«Ω, πόσες πυρκαγιές φέρνει συχνά η αληθινή αναζωπύρωση!»"
+      },
+      {
+        "location": "Postscript, final sentence",
+        "severity": "minor",
+        "source_quote": "“The Highway of Holiness is strait and narrow”",
+        "suggested_fix": "«Η Οδός της Αγιότητας είναι στενή και δύσβατη»",
+        "translation_quote": "«Η Οδός της Αγιότητας είναι στενή και τεθλιμμένη»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

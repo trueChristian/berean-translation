@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b5778deb-0f2a-4978-b658-da7174c8bcff",
+    "response_id": "chatcmpl-EtEA40OX3UiWlZ7Fg5g9pwuuy8EYX",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9221,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9218
+      },
+      "total_tokens": 10065
+    }
+  },
+  "received_at": "2026-12-09T18:25:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening epigraph, Scripture reference",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+        "suggested_fix": "(1. Johannes 5:21)",
+        "translation_quote": "«Små barn, hold dere borte fra avgudene. Amen.» (Johannes 5:21)"
+      },
+      {
+        "location": "Final paragraph, quoted warning",
+        "severity": "major",
+        "source_quote": "“Little children, keep yourselves form idols. Amen.”",
+        "suggested_fix": "<em>Små barn, hold dere borte fra avgudene. Amen.</em>",
+        "translation_quote": "<em>Små barn, hold dere form avgudene. Amen.</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

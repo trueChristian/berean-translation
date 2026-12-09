@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "This is a time of great reason to war against the enemies of our soul",
+      "suggested_fix": "إنه لوقتٌ ذو سببٍ عظيم لمحاربة أعداء نفوسنا",
+      "translation_quote": "إنه لوقتٌ يدعونا بقوة إلى محاربة أعداء نفوسنا"
+    },
+    {
+      "location": "HTML, paragraph beginning “The war against the flesh”",
+      "severity": "minor",
+      "source_quote": "to find grace to help him in time of need",
+      "suggested_fix": "لينال نعمةً تعينه في وقت الحاجة",
+      "translation_quote": "لينال نعمةً عونًا في حين الحاجة"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

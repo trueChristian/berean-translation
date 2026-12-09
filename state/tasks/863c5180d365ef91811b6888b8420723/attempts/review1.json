@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 2문단\",\"severity\":\"minor\",\"source_quote\":\"picked up a quantity of dry leaves and straw\",\"suggested_fix\":\"마른 낙엽과 짚을 상당량 집어\",\"translation_quote\":\"마른 낙엽과 짚을 한 움큼 집어\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 298,
+    "content_evidence_truncated": false,
+    "content_sha256": "b549da13fd83cad6b34b3620f4a8f64c2a8d7581b57077a0836f65f8e37a70ae",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 521,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2823,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2820
+      },
+      "total_tokens": 3344
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

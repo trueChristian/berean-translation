@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3, Scripture reference after “Довольно для тебя благодати Моей”",
+      "severity": "major",
+      "source_quote": "“My grace is sufficient for thee” (2 Corinthians 12:6)",
+      "suggested_fix": "Preserve the printed reference: «Довольно для тебя благодати Моей» (2 Коринфянам 12:6).",
+      "translation_quote": "«Довольно для тебя благодати Моей» (2 Коринфянам 12:9)"
+    },
+    {
+      "location": "Section “Илия также учит нас кротости перед лицом провокации,” paragraph 1",
+      "severity": "major",
+      "source_quote": "“Art thou come unto me to call my sin to remembrance, and to slay my son?” (1 Kings 17:18).",
+      "suggested_fix": "Remove the added opening clause so the quotation corresponds to the source: «Ты пришёл ко мне напомнить о грехе моём и умертвить сына моего?» (3 Царств 17:18).",
+      "translation_quote": "«Что мне и тебе, человек Божий? Ты пришёл ко мне напомнить о грехе моём и умертвить сына моего?» (3 Царств 17:18)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

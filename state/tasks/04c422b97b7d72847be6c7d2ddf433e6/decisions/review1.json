@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Die Bybel sê die wêreld word elke dag…”",
+      "severity": "minor",
+      "source_quote": "“the church is also interested in fashion and keeping up with modern-day living”",
+      "suggested_fix": "“dat die kerk ook in mode en daarin belangstel om tred te hou met die moderne lewenswyse”",
+      "translation_quote": "“dat die kerk ook in mode en tred hou met die moderne lewenswyse belangstel”"
+    },
+    {
+      "location": "Paragraph beginning “Ek onthou dat ek eendag lughawe toe gegaan het…”",
+      "severity": "minor",
+      "source_quote": "“there came a man that was definitely him”",
+      "suggested_fix": "“daar het ’n man aangekom wat beslis die man was”",
+      "translation_quote": "“daar het ’n man aangekom wat beslis hy was”"
+    },
+    {
+      "location": "Paragraph beginning “Onlangs het hy die hele verhaal met my gedeel.”",
+      "severity": "minor",
+      "source_quote": "“then I met you, Pastor Barry”",
+      "suggested_fix": "“toe het ek jou ontmoet, Pastoor Barry”",
+      "translation_quote": "“toe het ek jou ontmoet, Pastor Barry”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

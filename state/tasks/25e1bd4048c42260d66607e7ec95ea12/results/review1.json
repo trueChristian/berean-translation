@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42a486e5-10a7-4ed0-bf7e-6ad30e6a3407",
+    "response_id": "chatcmpl-EtDiVkyGE6S35EvHNYYYLzXTta2u6",
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 841,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8451
+    }
+  },
+  "received_at": "2026-12-09T18:25:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “Tunawezaje kuhakikisha…”",
+        "severity": "minor",
+        "source_quote": "“If God is a king, then we must fulfill His requests.”",
+        "suggested_fix": "“Ikiwa Mungu ni Mfalme, basi lazima tutimize matakwa yake.”",
+        "translation_quote": "“Ikiwa Mungu ni Mfalme, basi lazima tutimize maombi yake.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

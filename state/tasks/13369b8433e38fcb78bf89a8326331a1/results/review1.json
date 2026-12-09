@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0b52729-75e9-4681-ad73-9780a66a0f96",
+    "response_id": "chatcmpl-EtDhl5hXwyvj0C227bEQZIYRWlRbG",
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 332,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2752
+    }
+  },
+  "received_at": "2026-12-09T18:25:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, line 2",
+        "severity": "major",
+        "source_quote": "May I stand firm in the truth of your Word",
+        "suggested_fix": "Nisimame imara katika kweli ya Neno lako",
+        "translation_quote": "Na isimame imara katika kweli ya Neno lako"
+      },
+      {
+        "location": "Paragraph 4, line 2",
+        "severity": "major",
+        "source_quote": "May I stand firm in the good news of the gospel",
+        "suggested_fix": "Nisimame imara katika habari njema ya injili",
+        "translation_quote": "Na nisikaze kusimama katika habari njema ya injili"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

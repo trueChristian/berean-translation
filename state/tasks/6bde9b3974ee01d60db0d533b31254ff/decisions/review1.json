@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ons was traag”",
+      "severity": "minor",
+      "source_quote": "“Even when we have been instant in season, we have not been so out of season”",
+      "suggested_fix": "“Selfs wanneer ons op die regte tyd ywerig was, was ons dit nie buite seisoen nie”",
+      "translation_quote": "“Selfs wanneer ons betyds besig was, was ons dit nie buite seisoen nie”"
+    },
+    {
+      "location": "Scripture references throughout the article (Ro. 7:14; Ga. 6:2; Re. 2:3; Is. 21:8; 1 Jn. 2:20)",
+      "severity": "minor",
+      "source_quote": "“Ro. 7:14”; “Ga. 6:2”; “Re. 2:3”; “Is. 21:8”; “1 Jn. 2:20”",
+      "suggested_fix": "Use conventional Afrikaans book abbreviations, for example: “Rom. 7:14”; “Gal. 6:2”; “Op. 2:3”; “Jes. 21:8”; “1 Joh. 2:20”",
+      "translation_quote": "“Ro. 7:14”; “Ga. 6:2”; “Re. 2:3”; “Is. 21:8”; “1 Jn. 2:20”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

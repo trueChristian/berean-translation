@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1206868d-aadd-4fe9-b2da-45a3b716d228",
+    "response_id": "chatcmpl-EtDhpRtMIJiD4Uo5szZNi5AzHSBr1",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7888
+    }
+  },
+  "received_at": "2026-12-09T18:26:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe sous « Christ est le Roi de l’Église », inscription de la croix",
+        "severity": "minor",
+        "source_quote": "“THIS IS JESUS THE KING OF THE JEWS”",
+        "suggested_fix": "« Voici Jésus, le roi des Juifs »",
+        "translation_quote": "« JÉSUS, LE ROI DES JUIFS »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

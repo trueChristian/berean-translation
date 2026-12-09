@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "737e9696-c6de-40ed-9e9f-86fa9ef4260c",
+    "response_id": "chatcmpl-EtEA70441qCGgdvUxYNsPookCx4xC",
+    "usage": {
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7593,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7590
+      },
+      "total_tokens": 8687
+    }
+  },
+  "received_at": "2026-12-09T18:25:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Hii ni amri”",
+        "severity": "major",
+        "source_quote": "“Confess your faults one to another” / “Confess... Your... Faults...”",
+        "suggested_fix": "Replace “Ungameni dhambi zenu ninyi kwa ninyi” with “Ungameni makosa yenu ninyi kwa ninyi,” and “Dhambi” with “Makosa,” preserving the distinction between faults and sins.",
+        "translation_quote": "“Ungameni dhambi zenu ninyi kwa ninyi” / “Ungameni... Dhambi... Zenu...”"
+      },
+      {
+        "location": "Paragraph beginning “Kumweleza jirani ‘Sue’”",
+        "severity": "major",
+        "source_quote": "“The carnal response is to go by feelings”",
+        "suggested_fix": "Replace “Mwitikio wa kimwili” with “Mwitikio wa kufuata tamaa za mwili” or “Mwitikio wa kibinadamu wa dhambi” to convey the self-centered, fleshly response meant here.",
+        "translation_quote": "“Mwitikio wa kimwili ni kufuata hisia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

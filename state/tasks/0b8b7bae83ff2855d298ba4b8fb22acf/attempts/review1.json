@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"“The ministers of the day had lost their relationship with God”\",\"suggested_fix\":\"“Die bedienaars van daardie tyd het hulle verhouding met God verloor”\",\"translation_quote\":\"“Die dienaars van daardie tyd het hulle verhouding met God verloor”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 381,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e6ab733bdb54325a105df75c99dc92701b4348c2525f7ccf95746ade4caabdf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7747,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6644,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8652
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

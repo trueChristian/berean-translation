@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “When we fight and war with our brothers”",
+      "severity": "major",
+      "source_quote": "“we have lost the war against self”",
+      "suggested_fix": "Change “अपने स्वार्थ के विरुद्ध युद्ध हार दिया है” to “अपने आप के विरुद्ध युद्ध हार दिया है” so the translation preserves the source’s broader idea of the struggle against self.",
+      "translation_quote": "“हमने अपने स्वार्थ के विरुद्ध युद्ध हार दिया है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

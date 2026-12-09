@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9639968d-d9e7-4ec3-a20a-81e09ba13ed3",
+    "response_id": "chatcmpl-EtDhY8hmcly6Coru4OBIXTMHdwAPt",
+    "usage": {
+      "completion_tokens": 487,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2819
+    }
+  },
+  "received_at": "2026-12-09T18:26:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 11",
+        "severity": "minor",
+        "source_quote": "“We are and we live within her and through her.”",
+        "suggested_fix": "״אנחנו נמצאים וחיים בתוכה ודרכה.״",
+        "translation_quote": "״אנחנו נמצאים וחיים בתוכה ובזכותה.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

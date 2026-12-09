@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, Hebrews 10:22–24 quotation\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering—for He is faithful that promised!”\",\"suggested_fix\":\"Change “ungamo la tumaini letu” to “ungamo la imani yenu” to preserve “profession of your faith.”\",\"translation_quote\":\"“kulishika sana ungamo la tumaini letu lisigeukegeuke; maana yeye aliyeahidi ni mwaminifu!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d1382e9e9ee8f8d8b6211d01aa96f8fab90860ebf7faa01484066781f8108b2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 770,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12224,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11121,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13136
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

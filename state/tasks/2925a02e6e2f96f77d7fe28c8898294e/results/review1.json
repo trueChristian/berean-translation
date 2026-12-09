@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f16d5d1e-e47d-4291-90b2-e421efb260ae",
+    "response_id": "chatcmpl-EtDht9dFRsPI5Dq0ZMB8eIRZSviPH",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 613,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6628,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5525,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7368
+    }
+  },
+  "received_at": "2026-12-09T18:25:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citation, paragraphe 2",
+        "severity": "minor",
+        "source_quote": "“Nor do we look for the whole crop the day after we plant.”",
+        "suggested_fix": "« Nous ne nous attendons pas non plus à récolter toute la récolte le lendemain de la plantation. »",
+        "translation_quote": "« Nous ne nous attendons pas non plus à récolter toute la culture le lendemain de la plantation. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

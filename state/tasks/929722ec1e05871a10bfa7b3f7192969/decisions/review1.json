@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "Sinners were testified to and invited to come to Christ and the church.",
+      "suggested_fix": "Грешникам свидетельствовали о Христе и приглашали прийти ко Христу и в церковь.",
+      "translation_quote": "Грешникам свидетельствовали о Христе и приглашали прийти к Нему и в церковь."
+    },
+    {
+      "location": "HTML, paragraph 12",
+      "severity": "minor",
+      "source_quote": "Unknown to far too many of our people, this was one of the basic distinctions between our Anabaptist heritage and mainline Protestants.",
+      "suggested_fix": "К сожалению, слишком многие из наших людей не знают, что это было одним из основных различий между нашим анабаптистским наследием и основными протестантскими церквами.",
+      "translation_quote": "Многие наши люди даже не знают, что это было одним из основных различий между нашим анабаптистским наследием и традиционными протестантами."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "77d06b4b-0758-4135-8045-86e0675e4285",
+    "response_id": "chatcmpl-EtDhjCXDq1v1LXyRGrx3t9FNWUXu7",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10442,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9339,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11282
+    }
+  },
+  "received_at": "2026-12-09T18:25:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة الأخيرة، الاقتباس الختامي (كورنثوس الأولى 7:16)",
+        "severity": "major",
+        "source_quote": "“And how knowest thou, O man, whether thou shalt save thy wife”",
+        "suggested_fix": "«وكيف تعلم أيها الرجل لعلك تخلّص امرأتك؟»",
+        "translation_quote": "«لأنك أيتها المرأة، كيف تعلمين لعلك تخلصين الرجل؟»"
+      },
+      {
+        "location": "الفقرة التي تبدأ «لذلك أقول»",
+        "severity": "major",
+        "source_quote": "“Therefore bear with their weaknesses, help their infirmities, and honor them as the weaker vessels”",
+        "suggested_fix": "«لذلك احتمل ضعفها، وساعدها في نقائصها، وأكرمها باعتبارها الإناء الأضعف»",
+        "translation_quote": "«لذلك احتملن ضعفهن، وساعدهن في نقائصهن، وأكرمهن باعتبارهن الإناء الأضعف»"
+      },
+      {
+        "location": "القائمة المرقمة، الفقرة الثانية، اقتباس تيموثاوس الأولى 3:4",
+        "severity": "minor",
+        "source_quote": "“having thy children—with others in thy family—in subjection, with all gravity”",
+        "suggested_fix": "«وله أولاد—وسائر أهل بيته—في الخضوع بكل وقار»",
+        "translation_quote": "«وله أولاد في الخضوع بكل وقار»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

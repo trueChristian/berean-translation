@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem paragraph 1, line 4",
+      "severity": "minor",
+      "source_quote": "at least he would try.",
+      "suggested_fix": "הוא היה חייב לספר למישהו, ולפחות לנסות.",
+      "translation_quote": "הוא היה חייב לספר למישהו, לפחות לנסות."
+    },
+    {
+      "location": "HTML, poem paragraph 3, line 10",
+      "severity": "minor",
+      "source_quote": "Day after day, persecution he’d meet.",
+      "suggested_fix": "יום אחר יום נתקל ברדיפות.",
+      "translation_quote": "יום אחר יום פגש ברדיפות."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

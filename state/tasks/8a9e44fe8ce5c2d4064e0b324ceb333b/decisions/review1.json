@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «تحياتي. وصلتني أحدث نسخة»",
+      "severity": "major",
+      "source_quote": "“I also enjoyed the stirring article on the Anabaptists.”",
+      "suggested_fix": "Replace «قائلِي معمودية البالغين» with «الأنابابتست» or «قائلي إعادة المعمودية», preserving the reference to the Anabaptist movement.",
+      "translation_quote": "«وأعجبتني أيضًا المقالة المؤثرة عن قائلِي معمودية البالغين.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab762103-3d29-4ec4-b917-66589d31408c",
+    "response_id": "chatcmpl-EtDiKAEwRRGeca3mTEv1qxFsxoh55",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3597
+    }
+  },
+  "received_at": "2026-12-09T18:25:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf surat dari seorang pastor di Illinois",
+        "severity": "major",
+        "source_quote": "Your tapes came as a Godsend from friends across the country",
+        "suggested_fix": "Kaset-kaset Anda merupakan berkat dari Allah melalui teman-teman dari berbagai penjuru negeri",
+        "translation_quote": "Kaset-kaset Anda merupakan kiriman dari Allah melalui teman-teman dari seberang negeri"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

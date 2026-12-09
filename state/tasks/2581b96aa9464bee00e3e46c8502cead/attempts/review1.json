@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letzter Absatz\",\"severity\":\"minor\",\"source_quote\":\"“after collation this copy was found to agree [with the original]”\",\"suggested_fix\":\"„nach dem Vergleich wurde festgestellt, dass diese Abschrift mit dem Original übereinstimmt“\",\"translation_quote\":\"„nach Vergleich wurde diese Abschrift als mit dem Original übereinstimmend befunden [mit dem Original]“\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 448,
+    "content_evidence_truncated": false,
+    "content_sha256": "f72f01b23544e7079422e7bda5e0ef777694e976a0c6a8d144527c53fc8c26bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3816,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2713,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4444
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Revelation 3:20 quotation",
+      "severity": "major",
+      "source_quote": "If any man hear my <strong>voice</strong>, and open the door,",
+      "suggested_fix": "यदि कोई मेरी <strong>आवाज़</strong> सुनकर द्वार खोले,",
+      "translation_quote": "यदि कोई मेरा <strong>शब्द</strong> सुनकर द्वार खोले,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

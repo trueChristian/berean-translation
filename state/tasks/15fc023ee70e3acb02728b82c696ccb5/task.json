@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7065
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 655,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7363,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6260,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8018
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“The ministers of the day had lost their relationship with God”",
+      "suggested_fix": "فقد خدام الدين في ذلك الزمان علاقتهم بالله",
+      "translation_quote": "«فقد الوزراء في ذلك الزمان علاقتهم بالله»"
+    },
+    {
+      "location": "الفقرة الثالثة",
+      "severity": "major",
+      "source_quote": "“It means, ‘to make healthy,’ or ‘to be strengthened.’”",
+      "suggested_fix": "فهي تعني «أن يجعل صحيحًا/معافى» أو «أن يتقوّى».",
+      "translation_quote": "«فهي تعني «أن يجعل صحيحًا» أو «أن يتقوى»»"
+    }
+  ],
   "id": "15fc023ee70e3acb02728b82c696ccb5",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "ara",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3f90709838ea0be7d8cbff20d7d5ba7d1ee0b6326466906107bf1e8ce9771366.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089399,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "246db57e67a22138b5773ddc91f9de249db6a2b4ea9d95f18340aaedd0092ed1",
   "translation_model_actual": "gpt-6-luna"

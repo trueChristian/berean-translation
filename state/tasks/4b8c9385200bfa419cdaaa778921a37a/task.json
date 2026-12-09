@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 3600
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 719,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 504,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3895,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3892
+        },
+        "total_tokens": 4614
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "subtitle",
+      "severity": "major",
+      "source_quote": "A beautiful testimony of nonresistance",
+      "suggested_fix": "شهادة بديعة على عدم المقاومة",
+      "translation_quote": "شهادة بديعة على اللاعنف"
+    },
+    {
+      "location": "HTML paragraph 4",
+      "severity": "major",
+      "source_quote": "As we have come into possession of the sentence which these rulers of darkness passed upon this friend of God",
+      "suggested_fix": "ولما حصلنا على الحكم الذي أصدره حكام الظلمة هؤلاء على صديق الله هذا",
+      "translation_quote": "ولما حُكم لنا بالحصول على الحكم الذي أصدره حكام الظلمة هؤلاء على صديق الله هذا"
+    },
+    {
+      "location": "HTML paragraph 3",
+      "severity": "minor",
+      "source_quote": "the place where this offering occurred",
+      "suggested_fix": "المكان الذي جرى فيه هذا الاستشهاد",
+      "translation_quote": "المكان الذي جرى فيه هذا التقديم"
+    }
+  ],
   "id": "4b8c9385200bfa419cdaaa778921a37a",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3563c4cc68e4d1ad4c89813fb8b5836f8f00296bb49a759d50195f52f99d9a39.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087229,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ea7a614a1e9d033f6c9e309c7472813f2baad5cff70216aded282159dcdbd7ab",
   "translation_model_actual": "gpt-6-luna"

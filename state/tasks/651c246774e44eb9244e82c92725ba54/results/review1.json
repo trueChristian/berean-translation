@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4b141aa-d597-485b-a064-3e93c1f184c8",
+    "response_id": "chatcmpl-EtEGwrp4glr1vmiTTJYYRZbUkvnrr",
+    "usage": {
+      "completion_tokens": 794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4993,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3890,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5787
+    }
+  },
+  "received_at": "2026-12-09T18:25:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe commençant « Le temps a continué de passer »",
+        "severity": "major",
+        "source_quote": "I was very up and down.",
+        "suggested_fix": "J’étais très instable émotionnellement.",
+        "translation_quote": "J’allais très souvent de haut en bas."
+      },
+      {
+        "location": "HTML, paragraphe commençant « Tout est si nouveau ! » — citation de 2 Timothée 1:7",
+        "severity": "major",
+        "source_quote": "of a sound mind.",
+        "suggested_fix": "d’un esprit de maîtrise de soi.",
+        "translation_quote": "et de sagesse."
+      },
+      {
+        "location": "HTML, paragraphe commençant « J’ai été sauvée à l’âge de treize ans »",
+        "severity": "minor",
+        "source_quote": "on February 18th, 1996.",
+        "suggested_fix": "le 18 février 1996.",
+        "translation_quote": "le 18th février 1996."
+      },
+      {
+        "location": "HTML, paragraphe commençant « J’ai épousé mon cher Steve »",
+        "severity": "minor",
+        "source_quote": "on August 31st, 2002.",
+        "suggested_fix": "le 31 août 2002.",
+        "translation_quote": "le 31st août 2002."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

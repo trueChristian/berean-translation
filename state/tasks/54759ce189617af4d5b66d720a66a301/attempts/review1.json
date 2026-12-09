@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 2\",\"severity\":\"minor\",\"source_quote\":\"“his master’s fatal illness”\",\"suggested_fix\":\"„dass sein Herr todkrank sei“\",\"translation_quote\":\"„dass sein Herr unheilbar krank sei“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 274,
+    "content_evidence_truncated": false,
+    "content_sha256": "6485f5626ed66b0e91b3da03bf48f77d256a63b2c0d22620ce6d1a6462c08a1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 390,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 306,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2295
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

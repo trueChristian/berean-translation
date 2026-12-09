@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "98fbc5b8-8cf9-4287-8cc1-5e2838e5e0f5",
+    "response_id": "chatcmpl-EtDi0pLlDeVGoO5ZnCW70ciFZ4djQ",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 498,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4273
+    }
+  },
+  "received_at": "2026-12-09T18:26:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद 3",
+        "severity": "minor",
+        "source_quote": "I could be alive on a day like this and not cooped up at home, hurt or sick.",
+        "suggested_fix": "मैं कितना आभारी था कि इस तरह के दिन मैं जीवित था, घर में बीमार या चोटिल होकर बंद नहीं पड़ा था।",
+        "translation_quote": "मैं कितना आभारी था कि इस तरह के दिन मैं जीवित और स्वस्थ था, घर में बीमार या चोटिल होकर बंद नहीं पड़ा था।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

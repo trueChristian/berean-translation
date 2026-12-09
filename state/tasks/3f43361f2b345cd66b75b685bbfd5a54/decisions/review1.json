@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 9",
+      "severity": "major",
+      "source_quote": "“let us have grace”",
+      "suggested_fix": "«будем иметь благодать»",
+      "translation_quote": "«будем хранить благодать»"
+    },
+    {
+      "location": "HTML, paragraph 10",
+      "severity": "major",
+      "source_quote": "“Charity Christian Fellowship”",
+      "suggested_fix": "«община “Чэрити Кристиан Феллоушип”»",
+      "translation_quote": "«Благотворительная христианская община»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

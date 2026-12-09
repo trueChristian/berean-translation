@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Laatste alinea, citaat uit Hebreeën 10:22-24\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering”\",\"suggested_fix\":\"Vervang ‘de belijdenis van uw hoop onwankelbaar vasthouden’ door ‘de belijdenis van uw geloof onwankelbaar vasthouden’.\",\"translation_quote\":\"‘de belijdenis van uw hoop onwankelbaar vasthouden’\"},{\"location\":\"Laatste alinea, citaat uit Hebreeën 3:14\",\"severity\":\"minor\",\"source_quote\":\"“the beginning of our confidence”\",\"suggested_fix\":\"Wijzig ‘het begin van onze vaste vertrouwen’ in ‘het begin van ons vaste vertrouwen’.\",\"translation_quote\":\"‘het begin van onze vaste vertrouwen’\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 755,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c596956d3825a3710868c4baa73b53a4515f94ed9a33fe2abf37cab2a31ca28",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12504
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

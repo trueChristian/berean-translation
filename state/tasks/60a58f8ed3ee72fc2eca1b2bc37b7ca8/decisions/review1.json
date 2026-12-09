@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, line 4",
+      "severity": "major",
+      "source_quote": "“Come and possess me, fill me with light and truth.”",
+      "suggested_fix": "«Έλα και κυρίευσέ με, γέμισέ με με φως και αλήθεια.»",
+      "translation_quote": "«Έλα και κατοίκησε μέσα μου, γέμισέ με με φως και αλήθεια.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

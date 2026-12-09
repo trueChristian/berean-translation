@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Fullness paragraph\",\"severity\":\"major\",\"source_quote\":\"A true revival must certainly empty people of themselves and refill them with Christ.\",\"suggested_fix\":\"Uamsho wa kweli lazima hakika uwavue watu ubinafsi wao na kuwajaza tena Kristo.\",\"translation_quote\":\"Uamsho wa kweli lazima hakika uwamwage watu nafsi zao wenyewe na kuwajaza tena Kristo.\"},{\"location\":\"Wind paragraph, quoted expression\",\"severity\":\"major\",\"source_quote\":\"“The Stirrings of God in the Mulberry Branches,”\",\"suggested_fix\":\"“Mitetemo ya Mungu katika matawi ya mikuyu,”\",\"translation_quote\":\"“Mtetemeko wa Mungu Katika Matawi ya Miberoshi,”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 708,
+    "content_evidence_truncated": false,
+    "content_sha256": "19d7bc8328e7063e5d85da1269ef1523ff3402a84ac9691af0d93a794e01b97d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9031
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

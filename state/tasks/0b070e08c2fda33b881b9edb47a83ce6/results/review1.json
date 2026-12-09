@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d0a5f1d1-bf01-4708-874c-0758e092e989",
+    "response_id": "chatcmpl-EtGZZH4epFAEgZhmUiH5iGNqV1XvW",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 782,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12176
+    }
+  },
+  "received_at": "2026-12-09T18:24:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Jag har lagt märke till”",
+        "severity": "minor",
+        "source_quote": "“much less strength in all the graces exhibited by converts”",
+        "suggested_fix": "Överväg att ändra ”nådegåvor” till ”dygder” eller ”kristna egenskaper” för att återge ”graces” här.",
+        "translation_quote": "“mycket mindre styrka i alla de nådegåvor som de omvända uppvisar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

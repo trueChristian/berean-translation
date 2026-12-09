@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2b2addd5-679d-450c-b7ca-540ae207e267",
+    "response_id": "chatcmpl-EtDiOHS7ZhuC9CNCxVNpxZgxyihkk",
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4157
+    }
+  },
+  "received_at": "2026-12-09T18:26:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The True Holy War",
+        "suggested_fix": "Vita Takatifu ya Kweli",
+        "translation_quote": "Vita Vitakatifu vya Kweli"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

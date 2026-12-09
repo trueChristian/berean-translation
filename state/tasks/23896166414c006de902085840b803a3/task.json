@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7559
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 902,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 772,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7913,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 7910
+        },
+        "total_tokens": 8815
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“the inroads of worldliness and compromise that plague the church today”",
+      "suggested_fix": "Replace “do mundanismo e do comprometimento” with “do mundanismo e das concessões” for clearer expression of compromise with worldly influences.",
+      "translation_quote": "“as infiltrações do mundanismo e do comprometimento que afligem a igreja hoje”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:25:14+00:00",
   "id": "23896166414c006de902085840b803a3",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1fdb0917c60e5fef2cb4a8e7d253b62271f562b83455f0736307ac68bbfddca.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.09012,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "57e088c2a83fc1fcdbf82c64a05d9bbe7da2afb70a98d04ffa78d87752e88672",
   "translation_model_actual": "gpt-6-luna"

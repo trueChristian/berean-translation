@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "67fb2cc8-7335-4b41-a043-41d131169c7f",
+    "response_id": "chatcmpl-EtDhixiIru2rRFcNC85YBwiZ24JzX",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3476
+    }
+  },
+  "received_at": "2026-12-09T18:26:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem, paragraph 3, line 5",
+        "severity": "minor",
+        "source_quote": "He continued to preach, hoping one soul he would find,",
+        "suggested_fix": "সে প্রচার করতে থাকল, আশায়—অন্তত একজনের আত্মার কাছে পৌঁছাবে,",
+        "translation_quote": "সে প্রচার করতে থাকল, আশা করল অন্তত একজনের আত্মাকে পাবে,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

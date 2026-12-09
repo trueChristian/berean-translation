@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 2, line 4",
+      "severity": "minor",
+      "source_quote": "The musical splash of the fountain’s fall;",
+      "suggested_fix": "Il melodioso scroscio della fontana;",
+      "translation_quote": "Il musicale scroscio della fontana che cade;"
+    },
+    {
+      "location": "Poem, stanza 3, line 4",
+      "severity": "minor",
+      "source_quote": "To stores of treasures their way shall win.",
+      "suggested_fix": "Si apriranno la strada verso tesori inestimabili.",
+      "translation_quote": "Otterranno lungo il cammino tesori preziosi."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

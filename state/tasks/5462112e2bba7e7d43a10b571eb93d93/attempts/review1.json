@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“until he met with a greater fool than himself, and if he met with such a one to deliver it over to him.”\",\"suggested_fix\":\"«حتى يلقى أحمق أكبر منه، فإن لقي أحمق أكبر منه سلّمها إليه.»\",\"translation_quote\":\"«حتى يلقى أحمق أكبر منه، فإن لقي مثله سلّمها إليه.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 485,
+    "content_evidence_truncated": false,
+    "content_sha256": "1390332dd9b5f94551e066dc03dfa43d38741a56c45706c14aa6b565040cbb24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 342,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 216,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1929,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 826,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2271
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

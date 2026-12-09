@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Ordered list, second item, paragraph beginning “Learn to distinguish”",
+      "severity": "major",
+      "source_quote": "“Be not then like those that will rage and stare like madmen, when they are injured; and yet either laugh, or at least not soberly rebuke, and warn, when God is dishonored.”",
+      "suggested_fix": "“Moet dus nie soos dié wees wat woedend raak en soos waansinniges staar wanneer hulle veronreg word, en tog lag of ten minste nie ernstig bestraf en waarsku wanneer God oneer aangedoen word nie.”",
+      "translation_quote": "“Moet dus nie soos dié wees wat woedend raak en soos waansinniges staar wanneer hulle veronreg word nie, maar lag, of ten minste nie ernstig bestraf en waarsku wanneer God oneer aangedoen word nie.”"
+    },
+    {
+      "location": "Final bullet list, last item, quotation from 2 Tim 2:25–26",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "“met sagmoedigheid dié onderrig wat hulle verset, in die hoop dat hulle uit die strik van die duiwel tot hulle sinne sal kom—hulle wat deur hom gevange gehou word om sy wil te doen”",
+      "translation_quote": "“met sagmoedigheid dié onderrig wat hulle verset, of God hulle nie miskien bekering sal gee om die waarheid te ken nie, en hulle weer nugter sal word, losgeruk uit die strik van die duiwel, deur wie hulle gevange gehou word om sy wil te doen”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

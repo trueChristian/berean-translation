@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"두 번째 문단 아래, 부모의 기도에 관한 문단\",\"severity\":\"minor\",\"source_quote\":\"“all their particular needs and necessities”\",\"suggested_fix\":\"“자녀의 구체적인 필요와 요구 사항을 모두”\",\"translation_quote\":\"“자녀의 구체적인 필요와 부족함을 모두”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 386,
+    "content_evidence_truncated": false,
+    "content_sha256": "696030704ba3439d118659b73ad4465a4b3b9fb69cc04e004bccc1e0f39c6025",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3976,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2873,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4574
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

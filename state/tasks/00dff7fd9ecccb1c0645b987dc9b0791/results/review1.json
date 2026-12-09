@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "602e2eaa-b155-483f-a081-ce10b3e602e7",
+    "response_id": "chatcmpl-EtDiWzmzFKJsyE8ZIoOJVkx2qKTIz",
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12408
+    }
+  },
+  "received_at": "2026-12-09T18:24:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "以利亚教导我们温柔（以赛亚书55:13引文）",
+        "severity": "major",
+        "source_quote": "“instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree”",
+        "suggested_fix": "“松树长出，代替荆棘；桃金娘长出，代替蒺藜；”",
+        "translation_quote": "“松树长出，代替荆棘；番石榴长出，代替蒺藜；”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

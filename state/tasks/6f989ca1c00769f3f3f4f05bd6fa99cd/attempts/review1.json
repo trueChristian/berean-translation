@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 6\",\"severity\":\"minor\",\"source_quote\":\"among the ceremonially religious mainstream “churches.”\",\"suggested_fix\":\"в среде основных «церквей», придерживающихся формальной религиозности\",\"translation_quote\":\"в среде церемониально-религиозных «церквей» мейнстрима\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b580b2bc2bbdab9c9af28e0f2489070fa77371b27616a182158b2be076126ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3498,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2395,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4191
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

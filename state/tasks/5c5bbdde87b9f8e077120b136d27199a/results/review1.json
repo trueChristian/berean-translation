@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "89c1d4c5-b8be-43b4-a6c5-710302b70581",
+    "response_id": "chatcmpl-EtDi6SZjgpFA17XJh3BgkMACcbn7i",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3232
+    }
+  },
+  "received_at": "2026-12-09T18:25:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza 1, line 4",
+        "severity": "minor",
+        "source_quote": "“find the door to the Entrance Hall”",
+        "suggested_fix": "«και βρίσκουν την πόρτα της Αίθουσας της Εισόδου»",
+        "translation_quote": "«Και βρίσκουν την πόρτα της εισόδου»"
+      },
+      {
+        "location": "HTML, poem stanza 3, line 1",
+        "severity": "minor",
+        "source_quote": "“who have heeded His invitation”",
+        "suggested_fix": "«Μα όσοι ανταποκρίθηκαν στην πρόσκλησή Του»",
+        "translation_quote": "«Μα όσοι άκουσαν την πρόσκλησή Του»"
+      },
+      {
+        "location": "HTML, poem stanza 3, line 4",
+        "severity": "minor",
+        "source_quote": "“To stores of treasures their way shall win.”",
+        "suggested_fix": "«Προς θησαυρούς πολλούς θα βρουν τον δρόμο.»",
+        "translation_quote": "«Θα βρουν θησαυρούς που τους περιμένουν.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

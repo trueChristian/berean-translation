@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a743bca-4398-4e68-8865-4a362c6b26ff",
+    "response_id": "chatcmpl-EtDiIPUJfPd0fxS42dFlmmno95KPO",
+    "usage": {
+      "completion_tokens": 1142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 938,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16856
+    }
+  },
+  "received_at": "2026-12-09T18:26:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Después de entrar en el ministerio; párrafo sobre la predicación y la política",
+        "severity": "minor",
+        "source_quote": "“too much, too frequent, and unnecessary speaking by others of public business and transactions”",
+        "suggested_fix": "«y que otros hablen demasiado, con demasiada frecuencia e innecesariamente de asuntos y acontecimientos públicos»",
+        "translation_quote": "«y hablar otros demasiado, con demasiada frecuencia e innecesariamente de asuntos y acontecimientos públicos»"
+      },
+      {
+        "location": "Después de entrar en el ministerio; párrafo sobre la catequesis",
+        "severity": "minor",
+        "source_quote": "“though many of these stand in great need of instruction”",
+        "suggested_fix": "«aunque muchos de ellos necesitan mucha instrucción»",
+        "translation_quote": "«aunque muchos de ellos necesitan mucho instrucción»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

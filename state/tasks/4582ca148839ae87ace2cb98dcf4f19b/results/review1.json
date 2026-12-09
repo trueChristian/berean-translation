@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42179ded-97ef-4ae8-9a3a-819679cfb4f5",
+    "response_id": "chatcmpl-EtDiCwsKSSvlkz3eRrjS49sQfj2By",
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8866,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7763,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9857
+    }
+  },
+  "received_at": "2026-12-09T18:25:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet ”Himmelsk valuta”, stycket som börjar ”Det handlar bara om ett valutabyte”",
+        "severity": "minor",
+        "source_quote": "“from the decaying, changing currency of this world”",
+        "suggested_fix": "Ändra till ”från den förgängliga, föränderliga valutan i denna värld” för grammatisk samordning och korrekt bestämd form.",
+        "translation_quote": "”från den förgängliga, föränderlig valuta som denna värld och dess flyktiga nöjen utgör”"
+      },
+      {
+        "location": "Citatet i avsnittet ”Ve över de rika”",
+        "severity": "minor",
+        "source_quote": "“Your gold and silver is cankered”",
+        "suggested_fix": "Ändra till exempelvis ”Ert guld och silver har rostat …” eller ”Ert guld och silver är angripet av rost …”.",
+        "translation_quote": "”Ert guld och silver ärgat …”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

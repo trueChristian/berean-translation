@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "068f4a7b-cb18-444f-98fc-f2838634bce5",
+    "response_id": "chatcmpl-EtDiGaCP6cbf9J3bfgbGj62MIqXNG",
+    "usage": {
+      "completion_tokens": 669,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12630
+    }
+  },
+  "received_at": "2026-12-09T18:25:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, subsection “Il segreto di una vita generosa,” quotation of 1 Re 17:19-20",
+        "severity": "major",
+        "source_quote": "“He took him out of her bosom, and carried him up into a loft, where he abode, and laid him upon his own bed.”",
+        "suggested_fix": "«Lo tolse dal suo seno, lo portò nella camera superiore dove abitava e lo depose sul suo letto.»",
+        "translation_quote": "«La tolse dal suo seno, la portò nella camera superiore dove abitava e la depose sul suo letto.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

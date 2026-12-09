@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, prayer after the first lyric stanza",
+      "severity": "major",
+      "source_quote": "“manifest, illumine to us, simply and only Thyself!”",
+      "suggested_fix": "“हमारे सामने प्रकट हो, और हमें बस अपना ही दर्शन दे!”",
+      "translation_quote": "“हमारे लिए प्रकट हो, हमें केवल और केवल अपना ही प्रकाश दिखाओ!”"
+    },
+    {
+      "location": "HTML, lyric stanza beginning “Lord we are baptized in Thee”",
+      "severity": "major",
+      "source_quote": "“for Thy seed, with Thy subsistence”",
+      "suggested_fix": "“तेरे बीज के लिए, तेरे पोषण से”",
+      "translation_quote": "“तुम्हारे बीज के लिए, तुम्हारे पालन-पोषण से”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

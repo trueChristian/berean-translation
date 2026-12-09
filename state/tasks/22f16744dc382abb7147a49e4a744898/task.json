@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 11430
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1031,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 807,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11784,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10681,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12815
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Élie nous enseigne aussi la douceur face aux provocations, citation d’Ésaïe 55:13",
+      "severity": "minor",
+      "source_quote": "“and it shall be to the LORD for a name, for an everlasting sign that shall not be cut off”",
+      "suggested_fix": "« et ce sera pour l’Éternel un nom, un signe éternel qui ne sera pas retranché »",
+      "translation_quote": "« et ce sera pour l’Éternel une gloire, un monument perpétuel, impérissable »"
+    },
+    {
+      "location": "Élie nous enseigne le secret d’une vie qui donne, paragraphe final",
+      "severity": "minor",
+      "source_quote": "“her work was small, her conceptions obscure”",
+      "suggested_fix": "« son œuvre était modeste, ses conceptions obscures »",
+      "translation_quote": "« Son œuvre était modeste, sa compréhension limitée »"
+    }
+  ],
+  "finished_at": "2026-12-09T18:25:12+00:00",
   "id": "22f16744dc382abb7147a49e4a744898",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "fra",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4f839411cb0144c2bc50fc01a6367ae3286f3c7c5e5bbeadf8c2cb901d4e2a28.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.092075,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7c71282a5ce2b9af13f27af8159e56f3c34d01201d3f82b1957c932f3820f4b4",
   "translation_model_actual": "gpt-6-luna"

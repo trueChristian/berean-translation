@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf di bawah heading “Penyakit pada Mata”; kutipan Why. 3:18c",
+      "severity": "major",
+      "source_quote": "“anoint thine eyes with eye salve, that thou mayest see”",
+      "suggested_fix": "“oleskanlah salep mata pada matamu, supaya engkau dapat melihat”",
+      "translation_quote": "“oleskanlah minyak pada matamu, supaya engkau dapat melihat”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

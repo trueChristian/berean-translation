@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6809755-0279-4f9c-8197-25fa23e3a2ce",
+    "response_id": "chatcmpl-EtDhlnbK3RG1FVhNj2T5SpiHpLdIZ",
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14224
+    }
+  },
+  "received_at": "2026-12-09T18:25:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Church Life without Revival, paragraph beginning “These revivals were beginning”",
+        "severity": "major",
+        "source_quote": "“the efforts of Universalists and errorists of every description”",
+        "suggested_fix": "Replace «των οπαδών του οικουμενισμού» with «των οπαδών του οικουμενισμού της σωτηρίας» or another accurate Greek rendering of Universalists, without changing the surrounding text.",
+        "translation_quote": "«τις προσπάθειες των οπαδών του οικουμενισμού και των πλανεμένων κάθε είδους»"
+      },
+      {
+        "location": "Church Life without Revival, paragraph beginning “But to come nearer home”",
+        "severity": "major",
+        "source_quote": "“mark how great and overcoming are their temptations to please men”",
+        "suggested_fix": "Replace «πόσο μεγάλες και ακατανίκητες είναι οι προσπάθειές τους να ευχαριστούν τους ανθρώπους» with «πόσο ισχυροί και ακατανίκητοι είναι οι πειρασμοί τους να ευχαριστούν τους ανθρώπους».",
+        "translation_quote": "«προσέξτε πόσο μεγάλες και ακατανίκητες είναι οι προσπάθειές τους να ευχαριστούν τους ανθρώπους»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

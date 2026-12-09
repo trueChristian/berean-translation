@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "246af12a-40fa-4b61-9a90-1bd3c652cb91",
+    "response_id": "chatcmpl-EtDhV8eXwfUrdCVih7oDruJTR6kxU",
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4754,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3651,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5524
+    }
+  },
+  "received_at": "2026-12-09T18:25:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "The Reasons Why ...",
+        "suggested_fix": "टेलीविजन को घर में न रखने के कारण ...",
+        "translation_quote": "कारण क्यों ..."
+      },
+      {
+        "location": "HTML list item 22, subitem “Of good report”",
+        "severity": "minor",
+        "source_quote": "Of good report",
+        "suggested_fix": "सुनाम योग्य",
+        "translation_quote": "सुनाम की"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

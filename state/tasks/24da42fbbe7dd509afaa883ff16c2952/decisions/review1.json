@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning «Δεν μπορείς να γνωρίσεις τη χαρά της σωτηρίας»",
+      "severity": "major",
+      "source_quote": "Does the Word of God feed your soul?",
+      "suggested_fix": "Τρέφει την ψυχή σου ο Λόγος του Θεού;",
+      "translation_quote": "Τρέφει τον νου σου ο Λόγος του Θεού;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

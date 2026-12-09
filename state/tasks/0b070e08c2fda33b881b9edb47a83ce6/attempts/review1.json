@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Jag har lagt märke till”\",\"severity\":\"minor\",\"source_quote\":\"“much less strength in all the graces exhibited by converts”\",\"suggested_fix\":\"Överväg att ändra ”nådegåvor” till ”dygder” eller ”kristna egenskaper” för att återge ”graces” här.\",\"translation_quote\":\"“mycket mindre styrka i alla de nådegåvor som de omvända uppvisar”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 469,
+    "content_evidence_truncated": false,
+    "content_sha256": "0026fe287d432c7705957518b522aec2f3d4823348a4e5d9034c13a0e3bcd73f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 782,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12176
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

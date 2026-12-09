@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2289a73a-5a77-4de1-a7ba-925d89f604ad",
+    "response_id": "chatcmpl-EtDi1bVnUaoNVn784ymtqRUSxXxCl",
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7279
+    }
+  },
+  "received_at": "2026-12-09T18:25:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letztes Bild, Alt-Text",
+        "severity": "minor",
+        "source_quote": "A still life of assorted garden vegetables",
+        "suggested_fix": "Ein Stillleben mit verschiedenem Gartengemüse",
+        "translation_quote": "Ein Stillleben mit verschiedenen Gartengemüsen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

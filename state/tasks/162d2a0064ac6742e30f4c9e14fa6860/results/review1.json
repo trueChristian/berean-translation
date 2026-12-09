@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dfb051b2-1436-4f9e-b8a3-ee4ec8be775f",
+    "response_id": "chatcmpl-EtEGhUyIl3tWyzB0aSOi8gVLSYR3z",
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2007,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 904,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2900
+    }
+  },
+  "received_at": "2026-12-09T18:25:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third poem stanza, final two lines",
+        "severity": "major",
+        "source_quote": "Never a mountain rocky and steep,\nNever a river turbid and deep.",
+        "suggested_fix": "Δεν υποσχέθηκε πως δεν θα συναντήσουμε ποτέ βουνά βραχώδη και απόκρημνα,\nούτε ποτάμια θολά και βαθιά.",
+        "translation_quote": "ούτε βουνά που να μην είναι απόκρημνα και πετρώδη,\nούτε ποτάμια που να μην είναι θολά και βαθιά."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

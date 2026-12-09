@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "580d0269-2168-4014-bd17-33d509d5ab0e",
+    "response_id": "chatcmpl-EtDiNliZRrjGV8uEXZSsnwCTpY6Xa",
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 825,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11825,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10722,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12839
+    }
+  },
+  "received_at": "2026-12-09T18:25:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5",
+        "severity": "minor",
+        "source_quote": "He was not too great or good for human nature’s daily food.",
+        "suggested_fix": "Han var ikke for stor eller god til å ta del i menneskenaturens daglige føde.",
+        "translation_quote": "Han var ikke for stor eller god til å ta del i menneskenaturens daglige føde."
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "These may be as lofty in an obscure widow as in Elijah himself.",
+        "suggested_fix": "Slike motiver kan være like edle hos en enkel enke som hos Elia selv.",
+        "translation_quote": "Disse kan være like høye hos en ukjent enke som hos Elia selv."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

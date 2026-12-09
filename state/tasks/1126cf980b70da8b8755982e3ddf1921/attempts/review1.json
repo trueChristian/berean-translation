@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Hele denne virksomheten…”\",\"severity\":\"major\",\"source_quote\":\"“whatever stray dollars happen to be left in the wallet”\",\"suggested_fix\":\"“de dollarene som tilfeldigvis ligger igjen i lommeboka”\",\"translation_quote\":\"“de kronene som tilfeldigvis ligger igjen i lommeboka”\"},{\"location\":\"Paragraph beginning “McKirken bemannes…”\",\"severity\":\"minor\",\"source_quote\":\"“hastily hired, part-timers”\",\"suggested_fix\":\"“raskt ansatte deltidsarbeidere”\",\"translation_quote\":\"“hastig ansatte deltidsarbeidere”\"},{\"location\":\"Subtitle\",\"severity\":\"minor\",\"source_quote\":\"“Our culture demands convenience Christianity.”\",\"suggested_fix\":\"“Kulturen vår krever bekvemmelighetskristendom.”\",\"translation_quote\":\"“Kulturen vår krever kristendom som er bekvem.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 895,
+    "content_evidence_truncated": false,
+    "content_sha256": "a625a710c5c6d25a27d7f5ece5fe585d782d8df7b284bae0150f2e70571a34bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2998,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1895,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3731
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

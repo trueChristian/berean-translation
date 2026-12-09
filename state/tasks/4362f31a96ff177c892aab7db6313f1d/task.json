@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 4354
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 999,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 659,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4708,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3605,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5707
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“The Spirit-led preacher is not fearful of being labeled legalistic”",
+      "suggested_fix": "Replace ״כחוקי״ with ״כמי שמטיף לחוקיות״ or another clear equivalent of “legalistic.”",
+      "translation_quote": "״המטיף המונהג בידי רוח הקודש אינו חושש שיתייגו אותו כחוקי״"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“Let us not be intimidated by the fear of being labeled as legalists.”",
+      "suggested_fix": "Replace ״כחוקיים״ with ״כמטיפים לחוקיות״ or another clear equivalent of “legalists.”",
+      "translation_quote": "״אל לנו להירתע מפחד שיתייגו אותנו כחוקיים״"
+    },
+    {
+      "location": "Final paragraph, Titus 2:15 quotation",
+      "severity": "major",
+      "source_quote": "“These things speak, and exhort, and rebuke with all authority.”",
+      "suggested_fix": "Translate the three distinct actions: ״דבר את הדברים האלה, עודד והוכח בכל סמכות״.",
+      "translation_quote": "״אֶת הַדְּבָרִים הָאֵלֶּה דַּבֵּר וְהוֹכֵחַ וְהוֹכֵחַ בְּכָל סַמְכוּת״"
+    }
+  ],
   "id": "4362f31a96ff177c892aab7db6313f1d",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "heb",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/33a94e3e1fdeda633189ba3ec45e9dad6c18d7647b39cb122da4ff3274a59736.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.087653,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "177efd01429cdde720c7ee8c58d1c372a2e51a2b7b20ffa32440b24002d04023",
   "translation_model_actual": "gpt-6-luna"

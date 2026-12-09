@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "آخری پیراگراف، سیمینار کے لفظ کی تمہید",
+      "severity": "major",
+      "source_quote": "“Here is something I wrote while in Ephrata. It applied a bit to me and to what I heard when my dad was there. It is the word SEMINAR.”",
+      "suggested_fix": "یہ جملہ یوں درست کریں: ”یہ وہ چیز ہے جو میں نے ایفراتا میں رہتے ہوئے لکھی تھی۔ یہ کچھ حد تک مجھ پر اور اُس بات پر صادق آتی تھی جو میں نے اُس وقت سنی جب میرے والد وہاں تھے۔ یہ لفظ SEMINAR ہے۔“",
+      "translation_quote": "یہ وہ چیز ہے جو میں نے ایفراتا میں رہتے ہوئے لکھی تھی۔ یہ کچھ حد تک مجھ پر اور اُس بات پر صادق آتی تھی جو میں نے وہاں اپنے والد کے ہونے کے دوران سنی۔ یہ لفظ ”سیمینار“ ہے۔"
+    },
+    {
+      "location": "آخری نظم، SEMINAR کے حروف کی توضیح",
+      "severity": "major",
+      "source_quote": "“SEMInar”: S—Singing; E—Encouraging; M—Memories; I—Inspiration; N—New Zeal; A—Arrangements; R—Resting",
+      "suggested_fix": "حروفِ تہجی اور ان کے انگریزی الفاظ کو جوں کا توں رکھتے ہوئے ہر لفظ کا اردو مفہوم ساتھ دیں، مثلاً: S—گیت گانا، E—حوصلہ افزا، M—یادیں، I—الہام، N—نیا جوش، A—انتظامات، R—آرام کرنا۔",
+      "translation_quote": "S گیت گانا؛ E حوصلہ افزائی؛ M یادیں؛ I الہام؛ N نیا جوش؛ A ترتیبات؛ R آرام کرنا"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

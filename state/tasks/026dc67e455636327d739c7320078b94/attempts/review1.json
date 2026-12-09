@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 1\",\"severity\":\"minor\",\"source_quote\":\"our suspicions and our fears\",\"suggested_fix\":\"unseren Argwohn und unsere Ängste\",\"translation_quote\":\"unsere Argwohn und unsere Ängste\"},{\"location\":\"Absatz 4\",\"severity\":\"minor\",\"source_quote\":\"There is nothing in your life that may not be lived in Me, for Me, through Me\",\"suggested_fix\":\"Alles in deinem Leben kann in mir, für mich und durch mich gelebt werden\",\"translation_quote\":\"Nichts in deinem Leben kann nicht in mir, für mich und durch mich gelebt werden\"},{\"location\":\"Überschrift „Elijah Teaches Us The Secret Of A Giving Life“\",\"severity\":\"minor\",\"source_quote\":\"The Secret Of A Giving Life\",\"suggested_fix\":\"Das Geheimnis eines freigebigen Lebens\",\"translation_quote\":\"das Geheimnis eines gebenden Lebens\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 854,
+    "content_evidence_truncated": false,
+    "content_sha256": "a719a98725a0096a51d59475a754224c89847e002d938634142e9dab3f93cc9a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12699
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

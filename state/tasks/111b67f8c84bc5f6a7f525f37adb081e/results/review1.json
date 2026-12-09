@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13d27dc6-ad6f-41b3-bcda-8b4a105a7639",
+    "response_id": "chatcmpl-EtDiizE34KYIVKjWQ2dMneQ3MNqt2",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4145,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3042,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4802
+    }
+  },
+  "received_at": "2026-12-09T18:25:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7",
+        "severity": "major",
+        "source_quote": "“Do you witness to others about the Christian experience you now enjoy, or are you blind to win souls for Christ?”",
+        "suggested_fix": "“Je, unawashuhudia wengine kuhusu uzoefu wa Kikristo unaoufurahia sasa, au umepofushwa kuhusu kuwaongoza watu kwa Kristo?”",
+        "translation_quote": "“Je, unawashuhudia wengine kuhusu uzoefu wa Kikristo unaoufurahia sasa, au hupati nafasi ya kuwaongoza watu kwa Kristo?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

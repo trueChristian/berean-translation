@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "628c1c30-3ccf-462c-b6fe-fb605814aa2d",
+    "response_id": "chatcmpl-EtDhg5bzJ10rC7c7FvcWkTHzUf8Y2",
+    "usage": {
+      "completion_tokens": 708,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 509,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4656,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3553,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5364
+    }
+  },
+  "received_at": "2026-12-09T18:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "“He is a proper requirement for true spiritual ministration of the Word.”",
+        "suggested_fix": "“그는 말씀을 참으로 영적으로 섬기는 데 꼭 필요한 존재입니다.”",
+        "translation_quote": "“이러한 적용은 말씀을 참으로 영적으로 섬기는 데 정당하게 요구됩니다.”"
+      },
+      {
+        "location": "HTML, paragraph 6",
+        "severity": "major",
+        "source_quote": "“Sinners were testified to and invited to come to Christ and the church.”",
+        "suggested_fix": "“죄인들에게 복음을 증언하고 그리스도와 교회로 오도록 초청했습니다.”",
+        "translation_quote": "“죄인들을 증언으로 드러내고 그리스도와 교회로 오도록 초청했습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

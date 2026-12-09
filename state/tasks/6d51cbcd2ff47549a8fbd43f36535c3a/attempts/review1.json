@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Maandishi baada ya kichwa “Kukiri mapungufu yetu”\",\"severity\":\"major\",\"source_quote\":\"“Instead of the special particularization of the sin reproved”\",\"suggested_fix\":\"“Badala ya kutaja dhambi inayokemewa kwa uwazi na kwa umahususi”\",\"translation_quote\":\"“Badala ya kutaja dhambi inayokemewa kwa uwazi na kwa umahususi”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 415,
+    "content_evidence_truncated": false,
+    "content_sha256": "b224ec817908a5c377566967eda9037e45417f1e573bfa50ae8f08895ec726cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 117,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17074,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15971,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17191
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

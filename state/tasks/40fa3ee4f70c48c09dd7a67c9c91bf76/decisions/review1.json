@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening epigraph Scripture reference",
+      "severity": "major",
+      "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+      "suggested_fix": "(Α΄ Ιωάννου 5:21)",
+      "translation_quote": "«Παιδάκια, φυλάξτε τον εαυτό σας από τα είδωλα. Αμήν.» (Ιωάννης 5:21)"
+    },
+    {
+      "location": "Final paragraph before the closing signature",
+      "severity": "major",
+      "source_quote": "“Oh, the burnings that true revival so often brings!”",
+      "suggested_fix": "«Ω, πόσο συχνά η αληθινή αναζωπύρωση φέρνει πνευματική φλόγα!»",
+      "translation_quote": "«Ω, πόσες πυρκαγιές φέρνει συχνά η αληθινή αναζωπύρωση!»"
+    },
+    {
+      "location": "Postscript, final sentence",
+      "severity": "minor",
+      "source_quote": "“The Highway of Holiness is strait and narrow”",
+      "suggested_fix": "«Η Οδός της Αγιότητας είναι στενή και δύσβατη»",
+      "translation_quote": "«Η Οδός της Αγιότητας είναι στενή και τεθλιμμένη»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

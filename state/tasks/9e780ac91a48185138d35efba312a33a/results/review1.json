@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ba917cd-ab1a-4ae9-b1ac-382016e8efa7",
+    "response_id": "chatcmpl-EtEA4MoXKsODHlvcUFcA76GfPs3zj",
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2279
+      },
+      "total_tokens": 3000
+    }
+  },
+  "received_at": "2026-12-09T18:26:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML body, quotation of Proverbs 1:28–33",
+        "severity": "minor",
+        "source_quote": "“For the turning away of the simple shall slay them”",
+        "suggested_fix": "«Γιατί η απομάκρυνση των αφελών θα τους αφανίσει»",
+        "translation_quote": "«Γιατί η απομάκρυνση των απερίσκεπτων θα τους αφανίσει»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

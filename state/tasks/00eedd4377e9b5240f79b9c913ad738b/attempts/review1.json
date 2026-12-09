@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML poem, line beginning “That I may dethrone self”\",\"severity\":\"minor\",\"source_quote\":\"That I may dethrone self in my heart and make Him King,\",\"suggested_fix\":\"যেন আমার হৃদয়ে অহংকে সিংহাসনচ্যুত করে তাঁকে রাজা করতে পারি,\",\"translation_quote\":\"যেন আমার হৃদয়ে আত্মকে সিংহাসনচ্যুত করে তাঁকে রাজা করতে পারি,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 593,
+    "content_evidence_truncated": false,
+    "content_sha256": "66b064aa9bd6fa55399055d167e33d6af1d9935457067c1a9ae91d0e34d05a15",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2449
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

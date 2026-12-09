@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"“a dark tree line”\",\"suggested_fix\":\"Een zwaard boven blauwe stormwolken en bliksem, boven een donkere bomenrij.\",\"translation_quote\":\"“een donkere boomgrens”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 297,
+    "content_evidence_truncated": false,
+    "content_sha256": "b31d9eb2a7375584b60332e3bdaa081908f2ce7f29dd97d5113f58963393bda0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 442,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 356,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2252,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1149,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2694
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

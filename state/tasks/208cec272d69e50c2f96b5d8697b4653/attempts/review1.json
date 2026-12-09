@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML poem, line beginning “That I may dethrone self…”\",\"severity\":\"major\",\"source_quote\":\"That I may dethrone self in my heart and make Him King,\",\"suggested_fix\":\"Ili niondoe ubinafsi kwenye kiti cha enzi cha moyo wangu na kumfanya Yeye kuwa Mfalme,\",\"translation_quote\":\"Ili niutokeze ubinafsi moyoni mwangu na kumfanya Yeye kuwa Mfalme,\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 426,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b36e881c81eb98a75d6af701b02124d3e818ea43813c77dc2f203845fbebfce",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 323,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 190,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2172
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

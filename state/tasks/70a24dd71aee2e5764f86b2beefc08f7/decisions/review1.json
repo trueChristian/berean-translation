@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Ελάτε τώρα»; quoted exhortation",
+      "severity": "major",
+      "source_quote": "“cry aloud, spare not, and show my people their sin.”",
+      "suggested_fix": "Αφαιρέστε το «ύψωσε τη φωνή σου σαν σάλπιγγα» ώστε το παράθεμα να αποδίδει μόνο το κείμενο της πηγής: «Φώναξε δυνατά, μη λυπηθείς, και δείξε στον λαό μου την αμαρτία του.»",
+      "translation_quote": "«Φώναξε δυνατά, μη λυπηθείς, ύψωσε τη φωνή σου σαν σάλπιγγα και δείξε στον λαό μου την αμαρτία του.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lyrics, stanza beginning «Μένεις ακόμη ανάμεσά τους»\",\"severity\":\"minor\",\"source_quote\":\"“With united sighings, praying?”\",\"suggested_fix\":\"«Προσεύχονται με ενωμένους αναστεναγμούς;»\",\"translation_quote\":\"«Προσεύχονται με κοινό πόθο;»\"},{\"location\":\"Lyrics, stanza beginning «Μένεις ακόμη ανάμεσά τους»\",\"severity\":\"minor\",\"source_quote\":\"“with Thy Spirit fill, control.”\",\"suggested_fix\":\"«γέμισέ μας με το Πνεύμα Σου και κυβέρνησέ μας.»\",\"translation_quote\":\"«γέμισέ μας με το Πνεύμα Σου, οδήγησέ μας.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 776,
+    "content_evidence_truncated": false,
+    "content_sha256": "1df9cc6b69dc288711ae9c893c5b508eae540806383940e76a4ce3281bf5aeb3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1161,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 959,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3927,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2824,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5088
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

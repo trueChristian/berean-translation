@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "61322a22-6b51-4ad7-abce-a94b715d45ac",
+    "response_id": "chatcmpl-EtDhnI2m3tDDKnqtl3RdwIwDex5gm",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9501,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8398,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10308
+    }
+  },
+  "received_at": "2026-12-09T18:25:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening, third paragraph",
+        "severity": "minor",
+        "source_quote": "“but Christ prescribes something else.”",
+        "suggested_fix": "אך המשיח מציע תרופה אחרת.",
+        "translation_quote": "״אך המשיח מצווה על דבר אחר.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

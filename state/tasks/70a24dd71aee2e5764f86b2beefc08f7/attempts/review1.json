@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Ελάτε τώρα»; quoted exhortation\",\"severity\":\"major\",\"source_quote\":\"“cry aloud, spare not, and show my people their sin.”\",\"suggested_fix\":\"Αφαιρέστε το «ύψωσε τη φωνή σου σαν σάλπιγγα» ώστε το παράθεμα να αποδίδει μόνο το κείμενο της πηγής: «Φώναξε δυνατά, μη λυπηθείς, και δείξε στον λαό μου την αμαρτία του.»\",\"translation_quote\":\"«Φώναξε δυνατά, μη λυπηθείς, ύψωσε τη φωνή σου σαν σάλπιγγα και δείξε στον λαό μου την αμαρτία του.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 775,
+    "content_evidence_truncated": false,
+    "content_sha256": "a593d2e963b4a5b0110236d3f5b846a1234eb105c3444130598f2110e0d27bc2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 552,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 360,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3971,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2868,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4523
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

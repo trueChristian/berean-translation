@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “McMarriages”",
+      "severity": "major",
+      "source_quote": "“throw-away vows are the big feature”",
+      "suggested_fix": "Replace “दिखावे की कसमें” with wording that conveys vows that are easily discarded, such as “आसानी से तोड़ी जा सकने वाली कसमें”.",
+      "translation_quote": "“उनमें दिखावे की कसमें मुख्य आकर्षण होती हैं।”"
+    },
+    {
+      "location": "Second image alt text",
+      "severity": "minor",
+      "source_quote": "“A man running with one hand raised to his hat.”",
+      "suggested_fix": "Use “एक आदमी दौड़ रहा है और उसका एक हाथ टोपी की ओर उठा हुआ है।”",
+      "translation_quote": "“एक आदमी दौड़ रहा है और एक हाथ से अपनी टोपी थामे हुए है।”"
+    },
+    {
+      "location": "HTML paragraph beginning “The McPastor”",
+      "severity": "minor",
+      "source_quote": "“a touchy-feely guy”",
+      "suggested_fix": "Use a Hindi idiom conveying an overly warm, sentimental manner, such as “बहुत भावुक और लाड़-प्यार से पेश आने वाला व्यक्ति”.",
+      "translation_quote": "“एक छूने-और-दुलारने वाला व्यक्ति”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c407344-3327-4564-811d-f2f9037f2ffd",
+    "response_id": "chatcmpl-EtDhUe831UWxdPbHVw3qrEJT1Qbry",
+    "usage": {
+      "completion_tokens": 444,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11322
+    }
+  },
+  "received_at": "2026-12-09T18:24:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац статьи",
+        "severity": "major",
+        "source_quote": "They are exhortations concerning his perspective of the growing superficiality of church life and revival meetings around the year 1870.",
+        "suggested_fix": "Это увещевания о его взглядах на растущую поверхностность церковной жизни и собраний пробуждения около 1870 года.",
+        "translation_quote": "Это наставления, в которых он высказывает свою точку зрения о растущей поверхностности церковной жизни и евангелизационных собраний около 1870 года."
+      },
+      {
+        "location": "Раздел «Нет пищи», первый абзац",
+        "severity": "major",
+        "source_quote": "they may encompass sea and laud to make proselytes",
+        "suggested_fix": "они могут обойти моря и земли, чтобы обращать людей в свою веру",
+        "translation_quote": "они могут обойти моря и земли, чтобы обращать людей в свою веру"
+      },
+      {
+        "location": "Раздел «Церковная жизнь без пробуждения», абзац о пробуждениях 1820–1840 годов",
+        "severity": "major",
+        "source_quote": "the great truths and principles that are the sheet-anchor of every Government of opinion under heaven",
+        "suggested_fix": "великие истины и принципы, которые служат надёжной опорой каждого правительства, основанного на общественном мнении, под небесами",
+        "translation_quote": "великие истины и принципы, которые служат краеугольным камнем каждого основанного на общественном мнении правительства под небесами"
+      },
+      {
+        "location": "Раздел «Церковная жизнь без пробуждения», абзац о папстве и пьюзианстве",
+        "severity": "major",
+        "source_quote": "the running to and fro of lecturers on every subject",
+        "suggested_fix": "разъезды лекторов, выступающих на самые разные темы",
+        "translation_quote": "бесконечные разъезды лекторов, читающих лекции обо всём на свете"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

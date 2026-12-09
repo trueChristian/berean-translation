@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph before the poem",
+      "severity": "major",
+      "source_quote": "“a harvest of the sweet fruits of love, joy, and peace.”",
+      "suggested_fix": "«en høst av kjærlighetens, gledens og fredens søte frukter.»",
+      "translation_quote": "«en høst av kjærlighetens søte frukter: glede og fred.»"
+    },
+    {
+      "location": "Alt text for image 3",
+      "severity": "minor",
+      "source_quote": "“A man hoeing a garden”",
+      "suggested_fix": "«En mann som hakker i en hage»",
+      "translation_quote": "«En mann luker i en hage»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

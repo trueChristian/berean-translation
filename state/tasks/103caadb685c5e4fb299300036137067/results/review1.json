@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "103822b2-39a4-4941-9429-89644139effe",
+    "response_id": "chatcmpl-EtDhUfjkZGsBf5vuzAhjSmAi09xca",
+    "usage": {
+      "completion_tokens": 589,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 423,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7226
+    }
+  },
+  "received_at": "2026-12-09T18:25:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph before the poem",
+        "severity": "major",
+        "source_quote": "“a harvest of the sweet fruits of love, joy, and peace.”",
+        "suggested_fix": "«en høst av kjærlighetens, gledens og fredens søte frukter.»",
+        "translation_quote": "«en høst av kjærlighetens søte frukter: glede og fred.»"
+      },
+      {
+        "location": "Alt text for image 3",
+        "severity": "minor",
+        "source_quote": "“A man hoeing a garden”",
+        "suggested_fix": "«En mann som hakker i en hage»",
+        "translation_quote": "«En mann luker i en hage»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

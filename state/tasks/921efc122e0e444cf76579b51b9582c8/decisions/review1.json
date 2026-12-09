@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Nous devons nous rappeler que nous vivons à une époque… »",
+      "severity": "major",
+      "source_quote": "« One of the first characteristics is covetousness (which is idolatry) »",
+      "suggested_fix": "Remplacer « l’amour de l’argent » par « la convoitise » : « L’une de ses premières caractéristiques est la convoitise (qui est de l’idolâtrie) »",
+      "translation_quote": "« L’une de ses premières caractéristiques est l’amour de l’argent (qui est de l’idolâtrie) »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

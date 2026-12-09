@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2cdac357-a836-4ee7-bc14-bc00d4b4a3b4",
+    "response_id": "chatcmpl-EtDitL5rlknhIyRULQTA7s4HszZzu",
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4343
+    }
+  },
+  "received_at": "2026-12-09T18:24:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Första citatet; stycket som börjar ”När vi tänker på ståthållarens andra taktik”",
+        "severity": "major",
+        "source_quote": "“forty pious youths”; “These forty youths”",
+        "suggested_fix": "Ändra ”fyrtio fromma unga män” till ”fyrtio fromma ungdomar” i citatet och ”Dessa fyrtio unga män” till ”Dessa fyrtio ungdomar” i det senare stycket. Källtexten anger inte att de fyrtio var män.",
+        "translation_quote": "“fyrtio fromma unga män”; “Dessa fyrtio unga män skulle ha hotats”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

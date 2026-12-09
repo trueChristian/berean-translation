@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 3379
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1046,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 855,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3649,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2546,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4695
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, prayer after the first lyric stanza",
+      "severity": "major",
+      "source_quote": "“manifest, illumine to us, simply and only Thyself!”",
+      "suggested_fix": "“हमारे सामने प्रकट हो, और हमें बस अपना ही दर्शन दे!”",
+      "translation_quote": "“हमारे लिए प्रकट हो, हमें केवल और केवल अपना ही प्रकाश दिखाओ!”"
+    },
+    {
+      "location": "HTML, lyric stanza beginning “Lord we are baptized in Thee”",
+      "severity": "major",
+      "source_quote": "“for Thy seed, with Thy subsistence”",
+      "suggested_fix": "“तेरे बीज के लिए, तेरे पोषण से”",
+      "translation_quote": "“तुम्हारे बीज के लिए, तुम्हारे पालन-पोषण से”"
+    }
+  ],
   "id": "822aca9b30ef6f60be25ce1ab88bfcf0",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a98cac995d82b917e01774af0f9b5609afcda6ace067e94f6e7f019b83777fe9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.086735,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "dcfefae303ef6581e6548c833dc89099f8a21d85b731c0cc224956ad3e609f74",
   "translation_model_actual": "gpt-6-luna"

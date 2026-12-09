@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Heavenly Currency, paragraph 3",
+      "severity": "major",
+      "source_quote": "“He is no fool who gives what he cannot keep to gain what he cannot lose.”",
+      "suggested_fix": "“वह मूर्ख नहीं जो वह चीज़ दे देता है जिसे वह अपने पास रख नहीं सकता, ताकि वह वह चीज़ पा सके जिसे वह खो नहीं सकता।”",
+      "translation_quote": "“वह मूर्ख नहीं, जो उस चीज़ को पाने के लिए वह दे देता है जिसे वह रख नहीं सकता, जिसे वह कभी खो नहीं सकता।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3bbf0ade-3467-4f77-969e-20ee798150db",
+    "response_id": "chatcmpl-EtDiPZr6J79xzIfu6jLmlv3w132Vw",
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2439,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1336,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3061
+    }
+  },
+  "received_at": "2026-12-09T18:25:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "“a dark tree line”",
+        "suggested_fix": "Ένα σπαθί πάνω από μπλε σύννεφα καταιγίδας και κεραυνούς, πάνω από μια σειρά σκοτεινών δέντρων.",
+        "translation_quote": "“μια σκοτεινή δεντρογραμμή”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

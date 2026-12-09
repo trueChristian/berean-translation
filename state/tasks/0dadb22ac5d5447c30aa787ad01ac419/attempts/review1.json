@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang perubahan batin; kutipan Yesaya 55:13\",\"severity\":\"major\",\"source_quote\":\"“instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree”\",\"suggested_fix\":\"Ganti “sebagai ganti kecubung akan tumbuh pohon murad” dengan “sebagai ganti semak duri akan tumbuh pohon murad”, sehingga pasangan tumbuhan dalam kutipan sesuai dengan sumber.\",\"translation_quote\":\"“sebagai ganti semak duri akan tumbuh pohon sanobar, dan sebagai ganti kecubung akan tumbuh pohon murad”\"},{\"location\":\"Paragraf tentang kelemahlembutan; kutipan 1 Korintus 13:4–7\",\"severity\":\"major\",\"source_quote\":\"“beareth all things; believeth all things; hopeth all things; endureth all things”\",\"suggested_fix\":\"Terjemahkan “beareth all things” sebagai “menanggung segala sesuatu”, agar tidak berubah menjadi makna “menutupi”.\",\"translation_quote\":\"“menutupi segala sesuatu, percaya segala sesuatu, mengharapkan segala sesuatu, sabar menanggung segala sesuatu”\"},{\"location\":\"Paragraf tentang kesabaran menghadapi kesulitan\",\"severity\":\"minor\",\"source_quote\":\"“a spoiled or late meal”\",\"suggested_fix\":\"Ganti “makanan yang gosong” dengan “makanan yang basi” atau “makanan yang rusak”, sesuai makna spoiled dalam konteks ini.\",\"translation_quote\":\"“makanan yang gosong atau terlambat”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1441,
+    "content_evidence_truncated": false,
+    "content_sha256": "47960f034cab55ff2ed18b349d1e6bfc38f1930efee285cc3eca5e86e30e4e1d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1155,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13161
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

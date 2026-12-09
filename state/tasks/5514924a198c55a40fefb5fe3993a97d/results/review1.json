@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66c72ec5-dd06-4ea5-9666-1c5445f7889d",
+    "response_id": "chatcmpl-EtDhhJlvNVRX3Mhhi3a0ZQhf5VkMY",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3612,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2509,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4216
+    }
+  },
+  "received_at": "2026-12-09T18:25:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First blockquote",
+        "severity": "major",
+        "source_quote": "“forty pious youths”",
+        "suggested_fix": "Replace “veertig vrome jongemannen” with “veertig vrome jongeren” to preserve the source’s gender-neutral wording.",
+        "translation_quote": "“veertig vrome jongemannen”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

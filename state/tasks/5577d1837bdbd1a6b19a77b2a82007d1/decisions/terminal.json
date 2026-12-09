@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph 2",
+      "severity": "minor",
+      "source_quote": "“thus snatching me as a brand from the burning”",
+      "suggested_fix": "«og dermed rive meg ut av ilden som en brennende pinne»",
+      "translation_quote": "«og dermed rive meg ut av ilden»"
+    },
+    {
+      "location": "Article body, paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Jesus, who is at the right hand of the Majesty on high”",
+      "suggested_fix": "«Jesus, som er ved Majestetens høyre hånd i det høye»",
+      "translation_quote": "«Jesus, som sitter ved høyre hånd av Majesteten i det høye»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

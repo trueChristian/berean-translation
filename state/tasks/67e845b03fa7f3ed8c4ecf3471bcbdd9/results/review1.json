@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9f5a5314-7906-4dbe-a242-79488257f02c",
+    "response_id": "chatcmpl-EtDhWsgRljcEemnqYpqcMUFwiZT3V",
+    "usage": {
+      "completion_tokens": 814,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2284,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1181,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3098
+    }
+  },
+  "received_at": "2026-12-09T18:25:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second stanza, line 5",
+        "severity": "major",
+        "source_quote": "They feast on the fruits of the Spirit’s giving",
+        "suggested_fix": "הם סועדים על הפירות שהרוח מעניקה",
+        "translation_quote": "הם סועדים על פירות רוחו הנדיבה"
+      },
+      {
+        "location": "Fourth stanza, line 1",
+        "severity": "major",
+        "source_quote": "Clothed with His glory they leave His presence,",
+        "suggested_fix": "עטויים בכבודו הם יוצאים מלפניו,",
+        "translation_quote": "עטויים בתהילתו הם יוצאים מלפניו,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Second stanza, line 5",
+      "severity": "major",
+      "source_quote": "They feast on the fruits of the Spirit’s giving",
+      "suggested_fix": "הם סועדים על הפירות שהרוח מעניקה",
+      "translation_quote": "הם סועדים על פירות רוחו הנדיבה"
+    },
+    {
+      "location": "Fourth stanza, line 1",
+      "severity": "major",
+      "source_quote": "Clothed with His glory they leave His presence,",
+      "suggested_fix": "עטויים בכבודו הם יוצאים מלפניו,",
+      "translation_quote": "עטויים בתהילתו הם יוצאים מלפניו,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

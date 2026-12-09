@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 12472
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1218,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 709,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12802,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 12799
+        },
+        "total_tokens": 14020
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “It is impossible to tell whose eyes…”",
+      "severity": "major",
+      "source_quote": "“Surely we are meant to be stewards; not storing up our Lord’s money for ourselves, but administering for Him…”",
+      "suggested_fix": "“یقیناً ہمیں مختار نہیں بلکہ مختار (امین) ہونا ہے؛ اپنے لیے اپنے آقا کا پیسہ جمع کرنے کے بجائے، اُس کے لیے…”",
+      "translation_quote": "“یقیناً ہمیں مختار ہونا ہے؛ اپنے لیے اپنے آقا کا پیسہ جمع کرنے والے نہیں، بلکہ اُس کے لیے…”"
+    },
+    {
+      "location": "Paragraph beginning “And if any shall be conscious…”",
+      "severity": "major",
+      "source_quote": "“some hidden but unforgiven sin”",
+      "suggested_fix": "“کسی پوشیدہ مگر ایسے گناہ کا جس کی معافی نہیں ہوئی”",
+      "translation_quote": "“کسی پوشیدہ مگر ناقابلِ معافی گناہ”"
+    },
+    {
+      "location": "Paragraph beginning “And if any shall be conscious…”",
+      "severity": "major",
+      "source_quote": "“Confess your sin and claim that cleansing now”",
+      "suggested_fix": "“اپنے گناہ کا اقرار کرو اور ابھی اُس پاک کرنے والی صفائی کو قبول کرو”",
+      "translation_quote": "“اپنے گناہ کا اقرار کرو اور ابھی اُس پاکیزگی کا دعویٰ کرو”"
+    },
+    {
+      "location": "Paragraph beginning “And his supplication met with the favor of God.”",
+      "severity": "major",
+      "source_quote": "“Yet, because her motives were noble and her spirit in sympathy with Elijah’s, it was announced by Him…”",
+      "suggested_fix": "“پھر بھی، چونکہ اُس کے ارادے بلند اور اُس کی روح ایلیاہ کے ساتھ ہم آہنگ تھی، خدا نے اعلان کیا…”",
+      "translation_quote": "“پھر بھی، چونکہ اُس کے ارادے بلند اور اُس کی روح ایلیاہ کے ساتھ ہم آہنگ تھی، اُس نے اعلان کیا…”"
+    },
+    {
+      "location": "Paragraph beginning “2. Humility”",
+      "severity": "major",
+      "source_quote": "“We must seek the conversion of children…”",
+      "suggested_fix": "“ہمیں بچوں کو ایمان کی طرف لانے کی کوشش کرنی چاہیے…”",
+      "translation_quote": "“ہمیں بچوں … کی تبدیلی کے لیے کوشش کرنی چاہیے…”"
+    }
+  ],
   "id": "57a49d95f9bdc36a5519e3ddf2082c91",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "urd",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4f839411cb0144c2bc50fc01a6367ae3286f3c7c5e5bbeadf8c2cb901d4e2a28.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.092078,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7c71282a5ce2b9af13f27af8159e56f3c34d01201d3f82b1957c932f3820f4b4",
   "translation_model_actual": "gpt-6-luna"

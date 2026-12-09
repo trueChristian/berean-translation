@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "706a1fad-385b-4b24-97f0-bf46bdeff041",
+    "response_id": "chatcmpl-EtDiRocIVWHM2k5MIiSpF0RbXhhKx",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3094,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1991,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3752
+    }
+  },
+  "received_at": "2026-12-09T18:25:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה על תוכנית מק-נוער",
+        "severity": "major",
+        "source_quote": "“to teen-sit them so that their parents can go out and have fun evenings”",
+        "suggested_fix": "החליפו את „להעסיק את בני הנוער” ב„לשמור על בני הנוער”, כדי לשמר את הדימוי של השגחה עליהם בזמן שהוריהם יוצאים.",
+        "translation_quote": "„להעסיק את בני הנוער כך שהוריהם יוכלו לצאת לערבים מהנים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

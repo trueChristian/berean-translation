@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d10709f-a0d1-4dab-87b3-a196d94f31a7",
+    "response_id": "chatcmpl-EtDhg0LEboRMryOMgwF2RzTaeoQyd",
+    "usage": {
+      "completion_tokens": 633,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4233
+    }
+  },
+  "received_at": "2026-12-09T18:25:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Ultima lettera, paragrafo che inizia «Vorreste pregare…»",
+        "severity": "major",
+        "source_quote": "“I listed my web site above; in case you want to read my writings on it.”",
+        "suggested_fix": "«Ho indicato sopra il mio sito web, nel caso vogliate leggere i miei scritti che vi ho pubblicato.»",
+        "translation_quote": "«Ho indicato sopra il mio sito web, nel caso vogliate leggere ciò che vi ho scritto.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"युवावस्था का समय वाले अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“He loves to hear an infant sing - he loves to hear praise from the mouths of babes and sucklings.”\",\"suggested_fix\":\"“उसे शिशु का गाना सुनना प्रिय है—उसे बच्चों और दूध पीते शिशुओं के मुख से स्तुति सुनना प्रिय है।”\",\"translation_quote\":\"“उसे शिशु का गाना सुनना प्रिय है—उसे बच्चों और दूध पीते बालकों के मुख से स्तुति सुनना प्रिय है।”\"},{\"location\":\"“सुसमाचार की सेवकाई का समय” वाला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“The last enemy may have come to many of you, and you called to give in your account before this night twelve months.”\",\"suggested_fix\":\"“तुममें से बहुतों के पास आखिरी शत्रु आ सकता है, और आज से बारह महीने पहले तुम्हें अपना हिसाब देने के लिए बुलाया जा सकता है।”\",\"translation_quote\":\"“तुममें से बहुतों के पास आखिरी शत्रु आ चुका होगा और तुम्हें आज से बारह महीने पहले अपना हिसाब देने के लिए बुलाया जा चुका होगा।”\"},{\"location\":\"“पवित्र आत्मा के उंडेले जाने” वाला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“know the day of your merciful visitation”\",\"suggested_fix\":\"“अपनी दया-भरी भेंट के दिन को पहचानते”\",\"translation_quote\":\"“अपनी दयालु भेंट के दिन को पहचानते”\"},{\"location\":\"मृत्यु के समय शांति वाले पहले अनुच्छेद का अंत\",\"severity\":\"minor\",\"source_quote\":\"“but in the end it will bit like an adder.”\",\"suggested_fix\":\"“पर अंत में वह साँप की तरह डसेगा।”\",\"translation_quote\":\"“पर अंत में वह साँप की तरह डसेगा।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2707,
+    "content_evidence_truncated": false,
+    "content_sha256": "00ef527a0f69821cceb8b947fceba77c1db6afa4c2df1b70951862edecbfee1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 439,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9718,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8615,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10157
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

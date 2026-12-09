@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“欢喜”部分，亚伯拉罕与麦基洗德的战事段落\",\"severity\":\"major\",\"source_quote\":\"“Just as in the Old Testament when Abraham was returning from the battle of Hobah.”\",\"suggested_fix\":\"将“从何把战场归来时”改为“从何巴战场归来时”。\",\"translation_quote\":\"“正如旧约时代，亚伯拉罕从何把战场归来时一样。”\"},{\"location\":\"“欢喜”部分，麦基洗德祝福亚伯拉罕的段落\",\"severity\":\"major\",\"source_quote\":\"“Coming back from the battle Melchizedek said to him”\",\"suggested_fix\":\"改为“亚伯拉罕从战场回来时，麦基洗德对他说”。\",\"translation_quote\":\"“麦基洗德从战场回来时对他说”\"},{\"location\":\"结尾段，希伯来书 10:22-24 引文\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering”\",\"suggested_fix\":\"将“坚定持守所承认的指望，不至摇动”改为“坚定持守所承认的信仰，不至摇动”。\",\"translation_quote\":\"“坚定持守所承认的指望，不至摇动”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1141,
+    "content_evidence_truncated": false,
+    "content_sha256": "23df256278fb6418c3bd2936173f0810c833ecdd65ace71f4743579ef12adb40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12882
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

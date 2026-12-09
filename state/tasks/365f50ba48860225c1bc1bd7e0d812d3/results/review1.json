@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f9b1d147-4275-431e-8bf6-d07e464e394a",
+    "response_id": "chatcmpl-EtDhVIXh5wQ613TDAjBJqqTqG5zto",
+    "usage": {
+      "completion_tokens": 650,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3842,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2739,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4492
+    }
+  },
+  "received_at": "2026-12-09T18:25:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, alt text for both images",
+        "severity": "minor",
+        "source_quote": "“Illustration of a kneeling man…”; “Illustration of an adult and child kneeling together.”",
+        "suggested_fix": "Use the more natural Russian phrasing «мужчина преклонил колени» and «взрослый и ребёнок вместе преклонили колени».",
+        "translation_quote": "“мужчина стоит на коленях”; “взрослый и ребёнок вместе стоят на коленях”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

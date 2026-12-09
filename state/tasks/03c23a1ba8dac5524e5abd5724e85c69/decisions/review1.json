@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Laatste alinea, citaat uit Hebreeën 10:22-24",
+      "severity": "major",
+      "source_quote": "“hold fast the profession of your faith without wavering”",
+      "suggested_fix": "Vervang ‘de belijdenis van uw hoop onwankelbaar vasthouden’ door ‘de belijdenis van uw geloof onwankelbaar vasthouden’.",
+      "translation_quote": "‘de belijdenis van uw hoop onwankelbaar vasthouden’"
+    },
+    {
+      "location": "Laatste alinea, citaat uit Hebreeën 3:14",
+      "severity": "minor",
+      "source_quote": "“the beginning of our confidence”",
+      "suggested_fix": "Wijzig ‘het begin van onze vaste vertrouwen’ in ‘het begin van ons vaste vertrouwen’.",
+      "translation_quote": "‘het begin van onze vaste vertrouwen’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

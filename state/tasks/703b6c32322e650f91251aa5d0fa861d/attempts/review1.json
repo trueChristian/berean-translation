@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Erster Brief, Absatz 2\",\"severity\":\"minor\",\"source_quote\":\"giving light for our way\",\"suggested_fix\":\"und unserem Weg Licht gibt\",\"translation_quote\":\"und gibt unserem Weg Licht\"},{\"location\":\"Letzter Brief, Absatz 2\",\"severity\":\"minor\",\"source_quote\":\"All of this said, I wanted this ministry to know\",\"suggested_fix\":\"All das wollte ich diesem Dienst mitteilen\",\"translation_quote\":\"All das gesagt, wollte ich diesem Dienst mitteilen\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 515,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3cb1124b4793c68abc64550a4f3d08019e748e50194c65e4a9ed18c912b94b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4174,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3071,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4941
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

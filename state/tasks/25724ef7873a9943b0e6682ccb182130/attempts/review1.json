@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph quoting Proverbs 31:30\",\"severity\":\"major\",\"source_quote\":\"“Favor is deceitful, and beauty is vain”\",\"suggested_fix\":\"استبدل «الغِشّ نعمة» بـ«النعمة خادعة»، لتكون العبارة: «النعمة خادعة، والجمال باطل»\",\"translation_quote\":\"«الغِشّ نعمة، والجمال باطل»\"},{\"location\":\"HTML, paragraph near the end quoting Psalm 139:23\",\"severity\":\"minor\",\"source_quote\":\"“Search me, God, and know my heart”\",\"suggested_fix\":\"استبدل «اختبرني يا الله» بـ«فتّشني يا الله» أو «افحصني يا الله»\",\"translation_quote\":\"«اختبرني يا الله واعرف قلبي»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 797,
+    "content_evidence_truncated": false,
+    "content_sha256": "ca3e1867bf3adf6e1a555deb1deaa960c47e449eca8afa8d585338bcb0f187b3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 780,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10039
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

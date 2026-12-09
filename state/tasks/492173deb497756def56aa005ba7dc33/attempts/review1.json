@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, Romans reference\",\"severity\":\"minor\",\"source_quote\":\"Ro. 16:26\",\"suggested_fix\":\"Rm. 16:26\",\"translation_quote\":\"Ro. 16:26\"},{\"location\":\"Final paragraph, Titus reference\",\"severity\":\"minor\",\"source_quote\":\"Ti. 2:15\",\"suggested_fix\":\"Tt. 2:15\",\"translation_quote\":\"Ti. 2:15\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 370,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c21c2110e7a6aebdfae98defb5bd4c2eb0e16aa02123ff2b4ef3bb50d7f0fb1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5191
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

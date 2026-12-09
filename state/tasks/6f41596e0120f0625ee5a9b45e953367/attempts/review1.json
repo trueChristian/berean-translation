@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first list item\",\"severity\":\"minor\",\"source_quote\":\"A meaningful lesson in family devotions that you can pass on to other fathers.\",\"suggested_fix\":\"Полезный урок из семейного благочестия, которым вы могли бы поделиться с другими отцами.\",\"translation_quote\":\"Полезный урок из семейного devotional, которым вы могли бы поделиться с другими отцами.\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Precious Letters from Our Readers\",\"suggested_fix\":\"Драгоценные письма наших читателей\",\"translation_quote\":\"Дорогие письма наших читателей\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 825,
+    "content_evidence_truncated": false,
+    "content_sha256": "0d0d43b157acf89d2957337518640e1c41c5142fec3f47e4de8c5aff9eba63c8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 371,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3535
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

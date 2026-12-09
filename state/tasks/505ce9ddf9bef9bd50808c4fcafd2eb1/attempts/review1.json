@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Concerns shared by local sisters…”\",\"severity\":\"major\",\"source_quote\":\"“Concerns shared by local sisters should hold more weight than condolences from sisters afar.”\",\"suggested_fix\":\"Οι ανησυχίες που μοιράζονται οι αδελφές της περιοχής μας πρέπει να έχουν μεγαλύτερη βαρύτητα από τη συμπαράσταση των αδελφών που βρίσκονται μακριά.\",\"translation_quote\":\"«Οι ανησυχίες που μοιράζονται οι αδελφές της περιοχής μας πρέπει να έχουν μεγαλύτερη βαρύτητα από τα συλλυπητήρια των αδελφών που βρίσκονται μακριά.»\"},{\"location\":\"Paragraph beginning “Washing and cooking for a dozen relief workers…”\",\"severity\":\"minor\",\"source_quote\":\"“a dozen relief workers”\",\"suggested_fix\":\"«μια ντουζίνα εργαζομένους σε ανθρωπιστική αποστολή»\",\"translation_quote\":\"«μια ντουζίνα εργαζομένους στην ανακούφιση»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1246,
+    "content_evidence_truncated": false,
+    "content_sha256": "26b6f6d799fdd26bfb142f3632cfd7547f59fe280d85d97cef9d8c92d33b5cef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 967,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8908,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7805,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9875
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, line beginning “That I may dethrone self”",
+      "severity": "minor",
+      "source_quote": "That I may dethrone self in my heart and make Him King,",
+      "suggested_fix": "যেন আমার হৃদয়ে অহংকে সিংহাসনচ্যুত করে তাঁকে রাজা করতে পারি,",
+      "translation_quote": "যেন আমার হৃদয়ে আত্মকে সিংহাসনচ্যুত করে তাঁকে রাজা করতে পারি,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Caption, Genesi 18:19a\",\"severity\":\"major\",\"source_quote\":\"“For I know him, that he will command his children and his household after him...”\",\"suggested_fix\":\"«Poiché io lo conosco: egli comanderà ai suoi figli e alla sua casa dopo di lui, ed essi osserveranno la via del SIGNORE....»\",\"translation_quote\":\"«Poiché io l’ho scelto affinché ordini ai suoi figli e alla sua casa dopo di lui, ed essi osservino la via del SIGNORE....»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 526,
+    "content_evidence_truncated": false,
+    "content_sha256": "401cef24060d30125da17f2078602a99c22cc268cf965e2a534c34ff3ea4b432",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10664,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9561,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11527
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

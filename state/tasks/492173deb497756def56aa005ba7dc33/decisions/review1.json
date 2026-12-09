@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, Romans reference",
+      "severity": "minor",
+      "source_quote": "Ro. 16:26",
+      "suggested_fix": "Rm. 16:26",
+      "translation_quote": "Ro. 16:26"
+    },
+    {
+      "location": "Final paragraph, Titus reference",
+      "severity": "minor",
+      "source_quote": "Ti. 2:15",
+      "suggested_fix": "Tt. 2:15",
+      "translation_quote": "Ti. 2:15"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

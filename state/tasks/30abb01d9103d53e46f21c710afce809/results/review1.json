@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3e57e125-95b2-4b65-9e90-8f4a70d12aa4",
+    "response_id": "chatcmpl-EtDhnOpo380rqpDXWF5SEGpLdCNOu",
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 704,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5135
+    }
+  },
+  "received_at": "2026-12-09T18:25:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "major",
+        "source_quote": "“Sinners were testified to and invited to come to Christ and the church.”",
+        "suggested_fix": "“Os pecadores ouviam testemunhos e eram convidados a vir a Cristo e à igreja.”",
+        "translation_quote": "“Os pecadores eram chamados ao arrependimento e convidados a vir a Cristo e à igreja.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

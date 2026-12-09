@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc25806e-d9a1-41b6-8a1e-718cf670a1d8",
+    "response_id": "chatcmpl-EtDiirpBI4C9OxKNP41XCqi3KCsch",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8721
+    }
+  },
+  "received_at": "2026-12-09T18:25:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "فقرة «الملء»؛ وفقرة «التقدم أو النجاح»",
+        "severity": "major",
+        "source_quote": "“the backslider as one who is filled again with his own ways” / “are badly backslidden”",
+        "suggested_fix": "استبدل «المرتد» في الفقرة الأولى بـ«المتراجع روحيًا»، واستبدل «ارتدوا بشدة» في الفقرة الثانية بـ«تراجعوا روحيًا بشدة»؛ فالمقصود تراجع المؤمن روحيًا لا ارتداده عن الإيمان.",
+        "translation_quote": "«المرتد بأنه من يمتلئ ثانيةً بطرقه» / «أو أنهم ارتدوا بشدة»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

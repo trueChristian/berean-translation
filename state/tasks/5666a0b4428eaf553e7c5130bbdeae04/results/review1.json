@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ec5cd32c-6669-43c1-9613-cb14e0c6cdf6",
+    "response_id": "chatcmpl-EtGJx2AUYgeKox87zw6mqTEZZ7knZ",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4050
+    }
+  },
+  "received_at": "2026-12-09T18:25:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 10",
+        "severity": "minor",
+        "source_quote": "we have lost the war against self",
+        "suggested_fix": "„dass wir den Kampf gegen unser eigenes Ich verloren haben“",
+        "translation_quote": "dass wir den Krieg gegen uns selbst verloren haben"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

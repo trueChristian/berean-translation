@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71486971-889c-481b-9c1a-0e30d09b7c0f",
+    "response_id": "chatcmpl-EtE7OsMGL9N1dNYdcnsEbQoG3clkt",
+    "usage": {
+      "completion_tokens": 1372,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 999,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7780,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7777
+      },
+      "total_tokens": 9152
+    }
+  },
+  "received_at": "2026-12-09T18:25:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "कलीसिया के युग वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“the sword, infant baptism, penance, mass, indulgences, and many other pagan devices”",
+        "suggested_fix": "“तलवार, शिशु-बपतिस्मा, प्रायश्चित, मिस्सा, पापमोचन-पत्र और कई अन्य मूर्तिपूजक प्रथाएँ”",
+        "translation_quote": "“तलवार, शिशु-बपतिस्मा, प्रायश्चित, मिस्सा, पापमोचन-पत्र और कई अन्य गैर-ईसाई प्रथाएँ”"
+      },
+      {
+        "location": "अंतिम अनुच्छेद, जकर्याह 9:9 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”",
+        "suggested_fix": "उद्धरण से “हे सिय्योन की बेटी, अति मगन हो! हे यरूशलेम की बेटी, जयजयकार कर!” हटाएँ; स्रोत में यह अंश नहीं है।",
+        "translation_quote": "“हे सिय्योन की बेटी, अति मगन हो! हे यरूशलेम की बेटी, जयजयकार कर! क्योंकि तेरा राजा तेरे पास आता है; वह धर्मी है और उद्धार से युक्त है; वह दीन है और गदहे पर, वरन् गदही के बच्चे पर चढ़ा हुआ आता है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

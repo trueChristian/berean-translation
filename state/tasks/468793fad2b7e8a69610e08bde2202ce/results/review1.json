@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8247f1be-1b1b-4361-8306-4bb03f32d7a6",
+    "response_id": "chatcmpl-EtDiDyUeootPD4JAUzKMjGvT8AJCb",
+    "usage": {
+      "completion_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 313,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2475
+    }
+  },
+  "received_at": "2026-12-09T18:25:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "major",
+        "source_quote": "“...the gentleman, who added an oath, or some blasphemous expression, to almost every sentence he uttered.”",
+        "suggested_fix": "Replace «Han føyde et banneord eller et blasfemisk uttrykk til nesten hver setning han sa» with «Herren føyde et banneord eller et blasfemisk uttrykk til nesten hver setning han sa» so the gentleman is clearly identified as the one swearing.",
+        "translation_quote": "«Han føyde et banneord eller et blasfemisk uttrykk til nesten hver setning han sa.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

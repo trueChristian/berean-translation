@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e90a459a-c8a9-428e-9933-ff9ba2baf2e0",
+    "response_id": "chatcmpl-EtECxjjdmbujSKKZoKT3SUKztM41i",
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11861,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10758,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12860
+    }
+  },
+  "received_at": "2026-12-09T18:25:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3, Scripture reference after “Довольно для тебя благодати Моей”",
+        "severity": "major",
+        "source_quote": "“My grace is sufficient for thee” (2 Corinthians 12:6)",
+        "suggested_fix": "Preserve the printed reference: «Довольно для тебя благодати Моей» (2 Коринфянам 12:6).",
+        "translation_quote": "«Довольно для тебя благодати Моей» (2 Коринфянам 12:9)"
+      },
+      {
+        "location": "Section “Илия также учит нас кротости перед лицом провокации,” paragraph 1",
+        "severity": "major",
+        "source_quote": "“Art thou come unto me to call my sin to remembrance, and to slay my son?” (1 Kings 17:18).",
+        "suggested_fix": "Remove the added opening clause so the quotation corresponds to the source: «Ты пришёл ко мне напомнить о грехе моём и умертвить сына моего?» (3 Царств 17:18).",
+        "translation_quote": "«Что мне и тебе, человек Божий? Ты пришёл ко мне напомнить о грехе моём и умертвить сына моего?» (3 Царств 17:18)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

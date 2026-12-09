@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6, quotation from Matthew 7:22–23",
+      "severity": "major",
+      "source_quote": "“Many shall say to me in that day, ‘Lord, Lord, have we not prophesied in thy name? And in thy name done many wonderful works?’”",
+      "suggested_fix": "Ta bort tillägget om att driva ut onda andar och återge bara det som finns i källan: ”Många ska säga till mig på den dagen: ’Herre, Herre, har vi inte profeterat i ditt namn och gjort många underbara gärningar i ditt namn?’”",
+      "translation_quote": "”Många ska säga till mig på den dagen: ’Herre, Herre, har vi inte profeterat i ditt namn och drivit ut onda andar i ditt namn och gjort många kraftgärningar i ditt namn?’”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

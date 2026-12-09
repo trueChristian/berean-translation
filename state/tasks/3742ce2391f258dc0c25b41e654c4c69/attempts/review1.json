@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第二段，浪子的比喻\",\"severity\":\"minor\",\"source_quote\":\"“the eldest brother”\",\"suggested_fix\":\"“哥哥”改为“长子”或“哥哥（长子）”。\",\"translation_quote\":\"“但哥哥从显露出来的态度看，却迷失在家中屋檐下。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 345,
+    "content_evidence_truncated": false,
+    "content_sha256": "c3fbccba5793ed183d74ff23f2092357c780200c329536b6b290b345e90e7dc7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4711
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

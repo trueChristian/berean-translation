@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8e610305-3f80-487e-be5d-7b0c7bdedb14",
+    "response_id": "chatcmpl-EtE8rfC5xQGTjshKA5dk06EWAPuob",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 13520
+      },
+      "total_tokens": 14215
+    }
+  },
+  "received_at": "2026-12-09T18:25:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Third examination, Tharacus’s reply beginning “Woe shall come upon them.”",
+        "severity": "major",
+        "source_quote": "“Thou thinkest that the world is governed by them; whereas they are destined for eternal fire; and not they only, but all those also who serve them.”",
+        "suggested_fix": "“Unafikiri ulimwengu unatawaliwa nayo; lakini hiyo imekusudiwa kwa moto wa milele; na si hiyo pekee, bali pia wote wanaoitumikia.”",
+        "translation_quote": "“Unadhani ulimwengu unatawaliwa nayo; lakini imewekewa moto wa milele; na siyo hiyo pekee, bali pia wote wanaoitumikia.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

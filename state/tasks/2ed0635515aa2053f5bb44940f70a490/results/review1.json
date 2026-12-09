@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d8df4a13-d7d6-49c7-b4d6-7e6c461fcae1",
+    "response_id": "chatcmpl-EtEGa2S6q3mswTMo7WbVwfmfVqRMG",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7597,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6494,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8233
+    }
+  },
+  "received_at": "2026-12-09T18:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf di bawah heading “Penyakit pada Mata”; kutipan Why. 3:18c",
+        "severity": "major",
+        "source_quote": "“anoint thine eyes with eye salve, that thou mayest see”",
+        "suggested_fix": "“oleskanlah salep mata pada matamu, supaya engkau dapat melihat”",
+        "translation_quote": "“oleskanlah minyak pada matamu, supaya engkau dapat melihat”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

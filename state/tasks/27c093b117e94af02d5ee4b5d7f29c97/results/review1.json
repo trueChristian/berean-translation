@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "34b8c571-c52b-471d-872c-df045c57ca29",
+    "response_id": "chatcmpl-EtDhsZmxdhErv3vL99Z4vEREiO1UI",
+    "usage": {
+      "completion_tokens": 643,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 461,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8634,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7531,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9277
+    }
+  },
+  "received_at": "2026-12-09T18:25:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, Malachi 4:6 quotation",
+        "severity": "major",
+        "source_quote": "“And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse.”",
+        "suggested_fix": "“En hy sal die hart van die vaders tot die kinders terugbring, en die hart van die kinders tot hulle vaders, anders kom Ek en tref die aarde met ’n vloek.”",
+        "translation_quote": "“En hy sal die hart van die vaders terugbring tot die kinders, en die hart van die kinders tot hulle vaders, sodat Ek nie kom en die aarde met ’n vloek tref nie.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

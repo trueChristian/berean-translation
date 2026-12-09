@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 1",
+      "severity": "major",
+      "source_quote": "“until he met with a greater fool than himself, and if he met with such a one to deliver it over to him.”",
+      "suggested_fix": "«حتى يلقى أحمق أكبر منه، فإن لقي أحمق أكبر منه سلّمها إليه.»",
+      "translation_quote": "«حتى يلقى أحمق أكبر منه، فإن لقي مثله سلّمها إليه.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

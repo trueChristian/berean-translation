@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第3段，关于火刑柱的位置",
+      "severity": "major",
+      "source_quote": "“as he stood at the stake”",
+      "suggested_fix": "将“而他站在火刑柱旁”改为“而他被绑在火刑柱上”或其他能表达他在火刑柱上受刑的译法。",
+      "translation_quote": "“火焰被吹得远离他身体上部，而他站在火刑柱旁。”"
+    },
+    {
+      "location": "最后一段，档案抄本核对说明",
+      "severity": "minor",
+      "source_quote": "“this copy was found to agree [with the original]”",
+      "suggested_fix": "将“[原文如此]”改为“（与原件）”，保留方括号所补出的“与原件”这一含义。",
+      "translation_quote": "“此抄本与原件相符[原文如此]。”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

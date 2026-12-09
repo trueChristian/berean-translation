@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,94 @@
         },
         "total_tokens": 6244
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 974,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6598,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5495,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7572
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf 3, kutipan surat",
+      "severity": "major",
+      "source_quote": "“You have not done anything that makes me want to dissolve the relationship. It is rather that I am not sure that I can be who I need to be...”",
+      "suggested_fix": "“Kamu tidak melakukan apa pun yang membuatku ingin mengakhiri hubungan ini. Hanya saja, aku tidak yakin bisa menjadi pribadi seperti yang seharusnya...”",
+      "translation_quote": "“Kamu tidak melakukan apa pun yang membuatku ingin mengakhiri hubungan ini. Masalahnya adalah aku tidak yakin bisa menjadi pribadi yang seharusnya...”"
+    },
+    {
+      "location": "Paragraf 4",
+      "severity": "major",
+      "source_quote": "“he did not want to lose her.”",
+      "suggested_fix": "“tetapi ia tidak ingin kehilangan gadis itu.”",
+      "translation_quote": "“tetapi ia tidak ingin kehilangan dirinya.”"
+    },
+    {
+      "location": "Paragraf 4",
+      "severity": "major",
+      "source_quote": "“They were planting an early garden.”",
+      "suggested_fix": "“Mereka sedang menanam kebun untuk awal musim.”",
+      "translation_quote": "“mereka sedang menanam kebun awal musim.”"
+    },
+    {
+      "location": "Kutipan surat, paragraf tentang kacang polong dan stroberi",
+      "severity": "major",
+      "source_quote": "“I thought the peas would pick themselves and the strawberries would jump into the dishpan on their own.”",
+      "suggested_fix": "“aku mengira kacang polong akan memetik dirinya sendiri dan stroberi akan melompat sendiri ke dalam baskom cuci piring.”",
+      "translation_quote": "“kupikir kacang polong akan memetik dirinya sendiri dan stroberi akan melompat sendiri ke dalam baskom cuci piring.”"
+    },
+    {
+      "location": "Kutipan surat, paragraf tentang tanaman kacang",
+      "severity": "major",
+      "source_quote": "“We will train the bean vines up the poles as they grow, and certainly not before they have trailers.”",
+      "suggested_fix": "“Kita akan merambatkan tanaman kacang ke tiang-tiang saat tumbuh, tentu bukan sebelum tanaman itu memiliki sulur.”",
+      "translation_quote": "“Kita akan merambatkan tanaman kacang ke tiang-tiang saat tumbuh, tentu bukan sebelum tanaman itu memiliki sulur.”"
+    },
+    {
+      "location": "Kutipan surat, paragraf tentang masalah yang akan tumbuh",
+      "severity": "major",
+      "source_quote": "“I certainly cannot solve the problems that will ‘grow’ before they get here...”",
+      "suggested_fix": "“Tentu aku tidak bisa menyelesaikan masalah-masalah yang akan ‘tumbuh’ sebelum masalah itu muncul...”",
+      "translation_quote": "“Tentu aku tidak bisa menyelesaikan masalah-masalah yang akan ‘tumbuh’ sebelum masalah itu muncul...”"
+    },
+    {
+      "location": "Kutipan surat, paragraf tentang buah kasih",
+      "severity": "major",
+      "source_quote": "“I would be deluded to think that fruits of love would hop into my lap without any effort, or to think that there will likely not be any fruit of love.”",
+      "suggested_fix": "“Aku akan tertipu jika berpikir bahwa buah kasih akan melompat ke pangkuanku tanpa usaha, atau berpikir bahwa kemungkinan besar tidak akan ada buah kasih sama sekali.”",
+      "translation_quote": "“Aku akan tertipu jika berpikir bahwa buah kasih akan melompat ke pangkuanku tanpa usaha, atau berpikir bahwa kemungkinan besar tidak akan ada buah kasih sama sekali.”"
+    },
+    {
+      "location": "Kutipan surat, paragraf tentang surat satu paragraf",
+      "severity": "major",
+      "source_quote": "“Imagine with me for a moment how you would feel if this letter was only one paragraph long, telling you that if that is the way things are, I am not interested anymore.”",
+      "suggested_fix": "“Bayangkan sejenak bagaimana perasaanmu jika surat ini hanya satu paragraf, yang mengatakan bahwa jika memang begitulah keadaannya, aku tidak tertarik lagi.”",
+      "translation_quote": "“Bayangkan sejenak bagaimana perasaanmu jika surat ini hanya satu paragraf, yang mengatakan bahwa jika memang begitulah keadaannya, aku tidak tertarik lagi.”"
+    },
+    {
+      "location": "Kutipan surat, paragraf tentang janji Allah",
+      "severity": "major",
+      "source_quote": "“Has He not promised that He will never give us more than we can handle with Him?”",
+      "suggested_fix": "“Bukankah Dia berjanji tidak akan pernah memberi kita beban yang tidak sanggup kita tanggung bersama-Nya?”",
+      "translation_quote": "“Bukankah Dia berjanji tidak akan pernah memberi kita beban yang tidak sanggup kita tanggung bersama-Nya?”"
+    }
+  ],
   "id": "572c6def1fbfd998cd9ba3b719da8137",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ind",
@@ -120,11 +203,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/5ef6081713f320dc80df2eda5a6f1e494592550ce3f767b01fbcb84c91958643.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +223,7 @@
     "total_reserved_usd": 0.088775,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c29157c229fdb98afd005f62de9d6bbf85f6497471b7bd7e0104adda7f0174a3",
   "translation_model_actual": "gpt-6-luna"

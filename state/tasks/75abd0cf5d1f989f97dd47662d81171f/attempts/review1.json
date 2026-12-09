@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first poem stanza, line 2\",\"severity\":\"minor\",\"source_quote\":\"Large and lofty, or low and small;\",\"suggested_fix\":\"grandes y elevadas, o bajas y pequeñas;\",\"translation_quote\":\"grandes y espaciosas, o bajas y pequeñas;\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 306,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa30b7628e5c809416f3899600cb2682ab57a681c80b6564e128e8e0ee53ac80",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2256,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1153,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2860
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de874c37-2097-4520-b426-be7139e8c25d",
+    "response_id": "chatcmpl-EtDhWPpWILfr1psNCEsXE64bUbhSM",
+    "usage": {
+      "completion_tokens": 768,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4644
+    }
+  },
+  "received_at": "2026-12-09T18:26:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 5, sentence beginning “Eftersom Dirk Willems…”",
+        "severity": "minor",
+        "source_quote": "“without torture and iron bonds (or otherwise)”",
+        "suggested_fix": "“utan tortyr och järnbojor (eller på annat sätt)”",
+        "translation_quote": "“utan tortyr och järnfängsel (eller på annat sätt)”"
+      },
+      {
+        "location": "Subtitle, line 2",
+        "severity": "minor",
+        "source_quote": "“A beautiful testimony of nonresistance”",
+        "suggested_fix": "“Ett vackert vittnesbörd om icke-motstånd”",
+        "translation_quote": "“Ett vackert vittnesbörd om icke-våld”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

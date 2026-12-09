@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, paragraph 3, line 5",
+      "severity": "minor",
+      "source_quote": "He continued to preach, hoping one soul he would find,",
+      "suggested_fix": "সে প্রচার করতে থাকল, আশায়—অন্তত একজনের আত্মার কাছে পৌঁছাবে,",
+      "translation_quote": "সে প্রচার করতে থাকল, আশা করল অন্তত একজনের আত্মাকে পাবে,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

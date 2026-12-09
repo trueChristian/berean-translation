@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poème, première strophe, deuxième vers",
+      "severity": "minor",
+      "source_quote": "Not knowing exactly just what he might face.",
+      "suggested_fix": "Sans savoir exactement à quoi il pourrait être confronté.",
+      "translation_quote": "Sans savoir exactement ce qui pourrait lui faire face."
+    },
+    {
+      "location": "Poème, deuxième strophe, vers « If they only knew »",
+      "severity": "minor",
+      "source_quote": "If they only knew, then they too would seek.",
+      "suggested_fix": "S’ils le savaient, eux aussi se mettraient à chercher.",
+      "translation_quote": "S’ils le savaient seulement, eux aussi chercheraient."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

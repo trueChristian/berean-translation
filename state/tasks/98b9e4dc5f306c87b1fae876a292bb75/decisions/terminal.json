@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Jeg sa at jeg ser på ting fra en kirkelederes perspektiv»",
+      "severity": "minor",
+      "source_quote": "“I look at things from the perspective of a church leader”",
+      "suggested_fix": "Jeg sa at jeg ser på ting fra en kirkeleder sitt perspektiv",
+      "translation_quote": "«jeg ser på ting fra en kirkelederes perspektiv»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

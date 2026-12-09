@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1f52621-ab34-48ec-a60f-7ba673ba210f",
+    "response_id": "chatcmpl-EtEHgcdwsmKIMMcOKTeAii05aBCDB",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5051,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3948,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5849
+    }
+  },
+  "received_at": "2026-12-09T18:25:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "“bigotry, or sectarian spirit”",
+        "suggested_fix": "“onverdraagsaamheid of ’n sektariese gees”",
+        "translation_quote": "“dweepsug of ’n sektariese gees”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

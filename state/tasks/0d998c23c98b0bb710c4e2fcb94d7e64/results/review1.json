@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ce070d9-3ddb-4d3f-bfac-0394f2ba47f1",
+    "response_id": "chatcmpl-EtECzyPzNK2Aw16iMBlh8ZykBAIJG",
+    "usage": {
+      "completion_tokens": 764,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2661
+    }
+  },
+  "received_at": "2026-12-09T18:25:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Erste Strophe, zweite Zeile",
+        "severity": "major",
+        "source_quote": "Flower strewn pathways all our lives through;",
+        "suggested_fix": "Wege, die unser ganzes Leben lang mit Blüten bestreut sind;",
+        "translation_quote": "keine Wege, die unser Leben lang blütenbestreut sind;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

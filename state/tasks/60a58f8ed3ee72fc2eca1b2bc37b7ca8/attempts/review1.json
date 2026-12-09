@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, line 4\",\"severity\":\"major\",\"source_quote\":\"“Come and possess me, fill me with light and truth.”\",\"suggested_fix\":\"«Έλα και κυρίευσέ με, γέμισέ με με φως και αλήθεια.»\",\"translation_quote\":\"«Έλα και κατοίκησε μέσα μου, γέμισέ με με φως και αλήθεια.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "e9cc645785c72b406e1c206d805f05e8742baddbd44d16347ef0e7fd8a48fe67",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 402,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1971,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 868,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2494
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

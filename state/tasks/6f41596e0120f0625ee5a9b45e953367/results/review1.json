@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c3452cc-e3cb-4c88-9921-76863fcc41ad",
+    "response_id": "chatcmpl-EtDhmLEdu30N6QhNrpYHOqREGrNNG",
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 371,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3535
+    }
+  },
+  "received_at": "2026-12-09T18:25:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first list item",
+        "severity": "minor",
+        "source_quote": "A meaningful lesson in family devotions that you can pass on to other fathers.",
+        "suggested_fix": "Полезный урок из семейного благочестия, которым вы могли бы поделиться с другими отцами.",
+        "translation_quote": "Полезный урок из семейного devotional, которым вы могли бы поделиться с другими отцами."
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Precious Letters from Our Readers",
+        "suggested_fix": "Драгоценные письма наших читателей",
+        "translation_quote": "Дорогие письма наших читателей"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4bb72eba-48f2-4b5e-8b7a-77d823b603ec",
+    "response_id": "chatcmpl-EtDhpt872h0fGFqk5Jf6m53TUpmXJ",
+    "usage": {
+      "completion_tokens": 969,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10510,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9407,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11479
+    }
+  },
+  "received_at": "2026-12-09T18:25:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bildunterschrift zum zweiten Bild",
+        "severity": "major",
+        "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
+        "suggested_fix": "„Denn ich kenne ihn: Er wird seinen Kindern und seinem Haus nach ihm gebieten, dass sie den Weg des HERRN halten …“ 1. Mose 18,19a",
+        "translation_quote": "„Denn ich habe ihn erkoren, dass er seinen Kindern und seinem Haus nach ihm gebiete, dass sie den Weg des HERRN halten …“ 1. Mose 18,19a"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

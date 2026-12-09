@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph quoting Proverbs 31:30",
+      "severity": "major",
+      "source_quote": "“Favor is deceitful, and beauty is vain”",
+      "suggested_fix": "استبدل «الغِشّ نعمة» بـ«النعمة خادعة»، لتكون العبارة: «النعمة خادعة، والجمال باطل»",
+      "translation_quote": "«الغِشّ نعمة، والجمال باطل»"
+    },
+    {
+      "location": "HTML, paragraph near the end quoting Psalm 139:23",
+      "severity": "minor",
+      "source_quote": "“Search me, God, and know my heart”",
+      "suggested_fix": "استبدل «اختبرني يا الله» بـ«فتّشني يا الله» أو «افحصني يا الله»",
+      "translation_quote": "«اختبرني يا الله واعرف قلبي»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

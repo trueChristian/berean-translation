@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1049f29a-15ba-479d-abae-b0e7fdbec54d",
+    "response_id": "chatcmpl-EtDhsxtVO8MtBhmDKwdek3eQ2Ta6l",
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3157
+    }
+  },
+  "received_at": "2026-12-09T18:25:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 10",
+        "severity": "major",
+        "source_quote": "“We are and we live within her and through her.”",
+        "suggested_fix": "«Υπάρχουμε και ζούμε μέσα της και μέσω αυτής.»",
+        "translation_quote": "«Υπάρχουμε και ζούμε μέσα της και χάρη σ’ εκείνη.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

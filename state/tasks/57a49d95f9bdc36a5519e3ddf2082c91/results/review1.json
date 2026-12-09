@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eff6fa80-46ae-47c4-9f67-a357fe0816e1",
+    "response_id": "chatcmpl-EtE4vOzjOWKyoJzvUQ5ZzOaZTNV7C",
+    "usage": {
+      "completion_tokens": 1218,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12802,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 12799
+      },
+      "total_tokens": 14020
+    }
+  },
+  "received_at": "2026-12-09T18:25:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “It is impossible to tell whose eyes…”",
+        "severity": "major",
+        "source_quote": "“Surely we are meant to be stewards; not storing up our Lord’s money for ourselves, but administering for Him…”",
+        "suggested_fix": "“یقیناً ہمیں مختار نہیں بلکہ مختار (امین) ہونا ہے؛ اپنے لیے اپنے آقا کا پیسہ جمع کرنے کے بجائے، اُس کے لیے…”",
+        "translation_quote": "“یقیناً ہمیں مختار ہونا ہے؛ اپنے لیے اپنے آقا کا پیسہ جمع کرنے والے نہیں، بلکہ اُس کے لیے…”"
+      },
+      {
+        "location": "Paragraph beginning “And if any shall be conscious…”",
+        "severity": "major",
+        "source_quote": "“some hidden but unforgiven sin”",
+        "suggested_fix": "“کسی پوشیدہ مگر ایسے گناہ کا جس کی معافی نہیں ہوئی”",
+        "translation_quote": "“کسی پوشیدہ مگر ناقابلِ معافی گناہ”"
+      },
+      {
+        "location": "Paragraph beginning “And if any shall be conscious…”",
+        "severity": "major",
+        "source_quote": "“Confess your sin and claim that cleansing now”",
+        "suggested_fix": "“اپنے گناہ کا اقرار کرو اور ابھی اُس پاک کرنے والی صفائی کو قبول کرو”",
+        "translation_quote": "“اپنے گناہ کا اقرار کرو اور ابھی اُس پاکیزگی کا دعویٰ کرو”"
+      },
+      {
+        "location": "Paragraph beginning “And his supplication met with the favor of God.”",
+        "severity": "major",
+        "source_quote": "“Yet, because her motives were noble and her spirit in sympathy with Elijah’s, it was announced by Him…”",
+        "suggested_fix": "“پھر بھی، چونکہ اُس کے ارادے بلند اور اُس کی روح ایلیاہ کے ساتھ ہم آہنگ تھی، خدا نے اعلان کیا…”",
+        "translation_quote": "“پھر بھی، چونکہ اُس کے ارادے بلند اور اُس کی روح ایلیاہ کے ساتھ ہم آہنگ تھی، اُس نے اعلان کیا…”"
+      },
+      {
+        "location": "Paragraph beginning “2. Humility”",
+        "severity": "major",
+        "source_quote": "“We must seek the conversion of children…”",
+        "suggested_fix": "“ہمیں بچوں کو ایمان کی طرف لانے کی کوشش کرنی چاہیے…”",
+        "translation_quote": "“ہمیں بچوں … کی تبدیلی کے لیے کوشش کرنی چاہیے…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

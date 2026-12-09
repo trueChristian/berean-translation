@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4d6950c8-074d-4145-aa90-3284780e18e4",
+    "response_id": "chatcmpl-EtDi8mFEj5rHOvqUjzL0PJfhZgqEQ",
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4331
+    }
+  },
+  "received_at": "2026-12-09T18:25:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 10",
+        "severity": "minor",
+        "source_quote": "“this time the starter jumped a little”",
+        "suggested_fix": "Replace “ilitikisika kidogo” with wording that conveys the starter engaging or turning over briefly, such as “ilijaribu kuzunguka kidogo.”",
+        "translation_quote": "“safari hii mota ya kuwashia ilitikisika kidogo”"
+      },
+      {
+        "location": "Article, paragraph 10",
+        "severity": "minor",
+        "source_quote": "“It coughed and choked a little”",
+        "suggested_fix": "Correct “Lilikohoa” to a grammatical form such as “Likakohoa” or “Lilikohola.”",
+        "translation_quote": "“Lilikohoa na kutoa sauti ya kukwama kidogo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة الأولى\",\"severity\":\"major\",\"source_quote\":\"“The ministers of the day had lost their relationship with God”\",\"suggested_fix\":\"فقد خدام الدين في ذلك الزمان علاقتهم بالله\",\"translation_quote\":\"«فقد الوزراء في ذلك الزمان علاقتهم بالله»\"},{\"location\":\"الفقرة الثالثة\",\"severity\":\"major\",\"source_quote\":\"“It means, ‘to make healthy,’ or ‘to be strengthened.’”\",\"suggested_fix\":\"فهي تعني «أن يجعل صحيحًا/معافى» أو «أن يتقوّى».\",\"translation_quote\":\"«فهي تعني «أن يجعل صحيحًا» أو «أن يتقوى»»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 754,
+    "content_evidence_truncated": false,
+    "content_sha256": "d7499dbcd08a56c28d5cc20c58ceaf55c06459f96f73f4db2c02eab906762665",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 655,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7363,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6260,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8018
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

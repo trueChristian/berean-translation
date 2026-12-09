@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 10",
+      "severity": "minor",
+      "source_quote": "“this time the starter jumped a little”",
+      "suggested_fix": "Replace “ilitikisika kidogo” with wording that conveys the starter engaging or turning over briefly, such as “ilijaribu kuzunguka kidogo.”",
+      "translation_quote": "“safari hii mota ya kuwashia ilitikisika kidogo”"
+    },
+    {
+      "location": "Article, paragraph 10",
+      "severity": "minor",
+      "source_quote": "“It coughed and choked a little”",
+      "suggested_fix": "Correct “Lilikohoa” to a grammatical form such as “Likakohoa” or “Lilikohola.”",
+      "translation_quote": "“Lilikohoa na kutoa sauti ya kukwama kidogo”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

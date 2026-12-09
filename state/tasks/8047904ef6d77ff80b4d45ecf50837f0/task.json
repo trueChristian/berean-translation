@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4860
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 826,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 658,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5173,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4070,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5999
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "عبرانیوں 12:26-29 کا اقتباس",
+      "severity": "minor",
+      "source_quote": "“...let us have grace, whereby we may serve God acceptably with reverence and godly fear...”",
+      "suggested_fix": "”...آئیں فضل حاصل کریں، جس کے وسیلے سے ہم تعظیم اور خدا ترسی کے ساتھ خدا کی پسند کے مطابق اُس کی خدمت کر سکیں...“",
+      "translation_quote": "”...آئیں فضل حاصل کریں، جس کے وسیلے سے ہم تعظیم اور خدا ترسی کے ساتھ خدا کی پسند کے مطابق اُس کی عبادت کر سکیں...“"
+    }
+  ],
+  "finished_at": "2026-12-09T18:26:03+00:00",
   "id": "8047904ef6d77ff80b4d45ecf50837f0",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "urd",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ebc63865a8afebb15cb265f583f652a747db2986ec514ad0aa812a6a2683583b.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087793,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "f165aec5e2ce207582a85e44d1465a6e88263df6a22ff41564e077da2aa3e53c",
   "translation_model_actual": "gpt-6-luna"

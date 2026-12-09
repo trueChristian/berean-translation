@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heading: Israel rejected God as their king",
+      "severity": "major",
+      "source_quote": "Israel rejected God as their king",
+      "suggested_fix": "ישראל דחתה את אלוהים כמלכה",
+      "translation_quote": "ישראל דחתה את אלוהים כמלכה"
+    },
+    {
+      "location": "Paragraph beginning “The Jews may have rejected their King”",
+      "severity": "major",
+      "source_quote": "“the head of the body, the church ... the firstborn from the dead; that in all things he might have the preeminence.”",
+      "suggested_fix": "„ראש הגוף, היא הכנסייה... הבכור מן המתים, כדי שיהיה הראשון בכל דבר”",
+      "translation_quote": "„ראש הגוף, היא הכנסייה... ראשית הבכורים מן המתים, כדי שיהיה הראשון בכל דבר”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

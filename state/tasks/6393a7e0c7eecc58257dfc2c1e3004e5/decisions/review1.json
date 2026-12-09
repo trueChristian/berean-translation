@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo 6",
+      "severity": "major",
+      "source_quote": "“I was working with God for His desire to seek a godly seed in me!”",
+      "suggested_fix": "«estaba trabajando con Dios para que él cumpliera su deseo de suscitar en mí una descendencia piadosa»",
+      "translation_quote": "«¡estaba trabajando con Dios para que él buscara en mí una descendencia piadosa!»"
+    },
+    {
+      "location": "Párrafo 7",
+      "severity": "major",
+      "source_quote": "“One of Brother Denny’s greatest burdens for writing this book can be found in the pages of this chapter.”",
+      "suggested_fix": "«En las páginas de este capítulo puede encontrarse una de las mayores preocupaciones que impulsaron al hermano Denny a escribir este libro.»",
+      "translation_quote": "«En las páginas de este capítulo se encuentra una de las mayores cargas que impulsaron al hermano Denny a escribir este libro.»"
+    },
+    {
+      "location": "Párrafo 12",
+      "severity": "major",
+      "source_quote": "“Many parents are missing the whole concept of chastisement. Chastisement is not judgment meted out for wrongdoing. It is correction for wrongdoing with future conduct in mind.”",
+      "suggested_fix": "«Muchos padres no comprenden el concepto de la disciplina correctiva. Esta no es un juicio impuesto por una mala conducta. Es una corrección de la mala conducta teniendo en cuenta el comportamiento futuro»",
+      "translation_quote": "«Muchos padres no comprenden el concepto de la disciplina correctiva. Esta no es un castigo impuesto por una mala conducta. Es una corrección de la mala conducta teniendo en cuenta el comportamiento futuro»"
+    },
+    {
+      "location": "Párrafo 13",
+      "severity": "major",
+      "source_quote": "“the testimonies of families that have been turned completely around after hearing these messages are overwhelming.”",
+      "suggested_fix": "«son abrumadores los testimonios de familias cuya situación se transformó por completo después de escuchar estos mensajes.»",
+      "translation_quote": "«son abrumadores los testimonios de familias cuya situación cambió por completo después de escuchar estos mensajes.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

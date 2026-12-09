@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Élie nous enseigne aussi la douceur face aux provocations, citation d’Ésaïe 55:13\",\"severity\":\"minor\",\"source_quote\":\"“and it shall be to the LORD for a name, for an everlasting sign that shall not be cut off”\",\"suggested_fix\":\"« et ce sera pour l’Éternel un nom, un signe éternel qui ne sera pas retranché »\",\"translation_quote\":\"« et ce sera pour l’Éternel une gloire, un monument perpétuel, impérissable »\"},{\"location\":\"Élie nous enseigne le secret d’une vie qui donne, paragraphe final\",\"severity\":\"minor\",\"source_quote\":\"“her work was small, her conceptions obscure”\",\"suggested_fix\":\"« son œuvre était modeste, ses conceptions obscures »\",\"translation_quote\":\"« Son œuvre était modeste, sa compréhension limitée »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 840,
+    "content_evidence_truncated": false,
+    "content_sha256": "0262e7d969fd5d261a4f3d845c51b1ee2ce6c2ee6d73561af6f29f7a4722b025",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 807,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12815
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

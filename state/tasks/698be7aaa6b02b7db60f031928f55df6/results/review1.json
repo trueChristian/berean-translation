@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eaad3de0-0f5b-4ab6-8de8-b1b4683cf401",
+    "response_id": "chatcmpl-EtDhnf1FR1FnuApkeXQjQf6ys1a42",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 442,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2102,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 999,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2715
+    }
+  },
+  "received_at": "2026-12-09T18:25:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Цитата, Притчи 1:32",
+        "severity": "major",
+        "source_quote": "“the prosperity of fools shall destroy them”",
+        "suggested_fix": "«и благоденствие глупцов погубит их»",
+        "translation_quote": "«и беспечность глупцов уничтожит их»"
+      },
+      {
+        "location": "Цитата, Притчи 1:32",
+        "severity": "major",
+        "source_quote": "“the turning away of the simple shall slay them”",
+        "suggested_fix": "«ибо отступление простодушных погубит их»",
+        "translation_quote": "«Ибо непокорность неразумных погубит их»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

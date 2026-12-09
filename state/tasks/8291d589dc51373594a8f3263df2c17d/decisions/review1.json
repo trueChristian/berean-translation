@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Παράγραφος για την Πεντηκοστή",
+      "severity": "major",
+      "source_quote": "On that day, 3,120 people were filled with the promise of the Father.",
+      "suggested_fix": "Εκείνη την ημέρα, 3.120 άνθρωποι γέμισαν με την υπόσχεση του Πατέρα.",
+      "translation_quote": "Εκείνη την ημέρα, 3.120 άνθρωποι γέμισαν με την υπόσχεση του Πατέρα."
+    },
+    {
+      "location": "Παράγραφος για τον Ιωάννη και τη Λαοδίκεια",
+      "severity": "minor",
+      "source_quote": "His counsel to them concerning their blindness was",
+      "suggested_fix": "Η συμβουλή Του προς αυτούς σχετικά με την τύφλωσή τους ήταν:",
+      "translation_quote": "Η συμβουλή Του σχετικά με την τύφλωσή τους ήταν:"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

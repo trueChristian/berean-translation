@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final bullet on an unbelieving wife, 2 Timothy 2:25–26 quotation\",\"severity\":\"major\",\"source_quote\":\"“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”\",\"suggested_fix\":\"“जो अपना विरोध करते हैं, उन्हें नम्रता से समझाते हुए; क्या जाने वे शैतान के फंदे से अपने आप को छुड़ा लें—वे, जो उसकी इच्छा से उसके द्वारा बंदी बनाए गए हैं।”\",\"translation_quote\":\"‘विरोधियों को नम्रता से समझा; क्या जाने परमेश्वर उन्हें मन फिराव का अवसर दे, कि वे सत्य को पहचानें, और उसकी इच्छा पूरी करने के लिए शैतान के फंदे से छूटकर होश में आ जाएँ’\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1236,
+    "content_evidence_truncated": false,
+    "content_sha256": "94b252002b270586654554d523ee8ab768c2b18a3db33cdd5d0cc034925b7393",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11378,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10275,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12432
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

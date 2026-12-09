@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Första citatet; stycket som börjar ”När vi tänker på ståthållarens andra taktik”\",\"severity\":\"major\",\"source_quote\":\"“forty pious youths”; “These forty youths”\",\"suggested_fix\":\"Ändra ”fyrtio fromma unga män” till ”fyrtio fromma ungdomar” i citatet och ”Dessa fyrtio unga män” till ”Dessa fyrtio ungdomar” i det senare stycket. Källtexten anger inte att de fyrtio var män.\",\"translation_quote\":\"“fyrtio fromma unga män”; “Dessa fyrtio unga män skulle ha hotats”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 592,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e9bf0007da017f04f6dd642e13408f50463deeb24bb3a768a1dc1487a49a2b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 683,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4343
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

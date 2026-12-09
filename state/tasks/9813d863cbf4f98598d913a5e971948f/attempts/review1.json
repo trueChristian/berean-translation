@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Take heed that you do not neglect family duties”\",\"severity\":\"major\",\"source_quote\":\"“Do not neglect family duties among them yourself; as, reading the word and prayer”\",\"suggested_fix\":\"“היזהר שלא להזניח את קיום חובות המשפחה בקרבם, כגון קריאת דבר אלוהים ותפילה”\",\"translation_quote\":\"“היזהר שלא להזניח בעצמך את חובות המשפחה כלפיהם, כגון קריאת דבר אלוהים ותפילה”\"},{\"location\":\"Paragraph beginning “Take heed that you do not neglect family duties”\",\"severity\":\"major\",\"source_quote\":\"“you have both liberty to go to God through Christ, and also are at that time in a capacity of having the universal church join with you for the whole number of those that shall be saved”\",\"suggested_fix\":\"“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם אפשרות שבאותה שעה תצטרף אליך הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”\",\"translation_quote\":\"“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם באותה שעה אתה יכול להצטרף אל הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”\"},{\"location\":\"Paragraph beginning “Christians, ‘The time is short’”\",\"severity\":\"major\",\"source_quote\":\"“and they that rejoice, as though they rejoiced not; and they that use this world, as not abusing it”\",\"suggested_fix\":\"“והשמחים כאילו אינם שמחים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”\",\"translation_quote\":\"“והשמחים כאילו אינם שמחים, והקונים כאילו אינם מחזיקים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”\"},{\"location\":\"Paragraph beginning “Therefore, I say, ‘So ought men to love their wives’”\",\"severity\":\"major\",\"source_quote\":\"“(Eph 5:8, 29)”\",\"suggested_fix\":\"“(אפסים ה׳:8, 29)”\",\"translation_quote\":\"“(אפסים ה׳:28, 29)”\"},{\"location\":\"Paragraph beginning “That it lies upon you to care for them”\",\"severity\":\"major\",\"source_quote\":\"“If any man provide not for his own, and specially for those of his own house”\",\"suggested_fix\":\"“ואם אין אדם דואג לבני ביתו, ובייחוד לאלה שבביתו”\",\"translation_quote\":\"“ואם אין אדם דואג לקרוביו, ובייחוד לבני ביתו”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2667,
+    "content_evidence_truncated": false,
+    "content_sha256": "bbda3ea404c9c4602ef27dc87b8cb953c32ce19df78de7933e54add9217e45a2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1262,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11933
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

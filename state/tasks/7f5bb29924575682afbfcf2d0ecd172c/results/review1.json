@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0b06e54e-cede-4ae3-b3be-585d961e63bc",
+    "response_id": "chatcmpl-EtDhmRXNR6x2hh3JPop60UZ0EOvUD",
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10373
+    }
+  },
+  "received_at": "2026-12-09T18:26:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe avec Proverbes 31:30",
+        "severity": "minor",
+        "source_quote": "“Favor is deceitful, and beauty is vain”",
+        "suggested_fix": "« Le charme est trompeur, et la beauté est vaine »",
+        "translation_quote": "« La grâce est trompeuse, et la beauté est vaine »"
+      },
+      {
+        "location": "Poème final, ligne S",
+        "severity": "minor",
+        "source_quote": "Singing",
+        "suggested_fix": "Remplacer « Sonner » par « S’exprimer en chantant » pour conserver l’initiale S et le sens de la ligne.",
+        "translation_quote": "Sonner"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

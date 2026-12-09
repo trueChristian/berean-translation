@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "শেষ অনুচ্ছেদ, উদ্ধৃত বাক্য",
+      "severity": "minor",
+      "source_quote": "“Now is the accepted time, behold now is the day of salvation.”",
+      "suggested_fix": "“এখনই সুপ্রসন্ন সময়, দেখো, এখনই পরিত্রাণের দিন।”",
+      "translation_quote": "“এখনই অনুগ্রহের সময়, দেখো, এখনই পরিত্রাণের দিন।”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Carta de Inglaterra\",\"severity\":\"minor\",\"source_quote\":\"“I have no one to fellowship with.”\",\"suggested_fix\":\"“no tengo a nadie con quien tener comunión.”\",\"translation_quote\":\"“no tengo a nadie con quien compartir la fe.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 315,
+    "content_evidence_truncated": false,
+    "content_sha256": "84320d56e5afd20ecc0fe9e24772cf68415363698b101da3872a5f53bb63128c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 399,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3422
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

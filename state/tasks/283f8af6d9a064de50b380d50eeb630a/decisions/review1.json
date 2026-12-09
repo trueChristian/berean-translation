@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, line beginning “Come and possess me”",
+      "severity": "major",
+      "source_quote": "Come and possess me, fill me with light and truth.",
+      "suggested_fix": "Vieni e prendi possesso di me, riempimi di luce e di verità.",
+      "translation_quote": "Vieni e prendimi possesso, riempimi di luce e di verità."
+    },
+    {
+      "location": "HTML, poem, line beginning “Of myself”",
+      "severity": "minor",
+      "source_quote": "Of myself I am an empty vessel.",
+      "suggested_fix": "In me stesso sono un vaso vuoto.",
+      "translation_quote": "Da solo sono un vaso vuoto."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

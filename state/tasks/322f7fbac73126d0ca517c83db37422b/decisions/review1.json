@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “It is impossible to tell whose eyes…”",
+      "severity": "major",
+      "source_quote": "“those who are bought slaves of Christ”",
+      "suggested_fix": "Replace «بمن اشتروا عبيداً للمسيح» with «بالذين اشتراهم المسيح ليكونوا عبيداً له» or equivalent wording that says they were bought as Christ’s slaves.",
+      "translation_quote": "«بمن اشتروا عبيداً للمسيح»"
+    },
+    {
+      "location": "Paragraph beginning “Oh, to live in the power…”",
+      "severity": "major",
+      "source_quote": "“piercing to the dividing of the joints and marrow, of soul and spirit.”",
+      "suggested_fix": "Translate the image as piercing to the division of soul and spirit, and of joints and marrow; for example: «نافذة إلى مفصل النفس والروح، وإلى مفاصل العظام ومخاخها».",
+      "translation_quote": "«تنفذ إلى مفصل النفس والروح، والمفاصل والمخاخ»"
+    },
+    {
+      "location": "Final paragraph, quotation from 1 Kings 17:24",
+      "severity": "major",
+      "source_quote": "“Now by this I know that thou art a man of God, and that the word of the LORD in thy mouth is truth”",
+      "suggested_fix": "Restore the omitted first clause: «الآن بهذا علمت أنك رجل الله، وأن كلام الرب في فمك حق».",
+      "translation_quote": "«الآن علمت أن كلام الرب في فمك حق»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

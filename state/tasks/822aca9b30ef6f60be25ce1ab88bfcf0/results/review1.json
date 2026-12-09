@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c65c9096-f0ab-4d5c-a45f-c2f1deaa220b",
+    "response_id": "chatcmpl-EtDhqvjjUzRk6lkkF0amDyCXWLWjL",
+    "usage": {
+      "completion_tokens": 1046,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3649,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2546,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4695
+    }
+  },
+  "received_at": "2026-12-09T18:26:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, prayer after the first lyric stanza",
+        "severity": "major",
+        "source_quote": "“manifest, illumine to us, simply and only Thyself!”",
+        "suggested_fix": "“हमारे सामने प्रकट हो, और हमें बस अपना ही दर्शन दे!”",
+        "translation_quote": "“हमारे लिए प्रकट हो, हमें केवल और केवल अपना ही प्रकाश दिखाओ!”"
+      },
+      {
+        "location": "HTML, lyric stanza beginning “Lord we are baptized in Thee”",
+        "severity": "major",
+        "source_quote": "“for Thy seed, with Thy subsistence”",
+        "suggested_fix": "“तेरे बीज के लिए, तेरे पोषण से”",
+        "translation_quote": "“तुम्हारे बीज के लिए, तुम्हारे पालन-पोषण से”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

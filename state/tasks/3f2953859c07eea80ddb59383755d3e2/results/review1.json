@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "474a1cbf-64d5-46f1-b775-9fc4983b6829",
+    "response_id": "chatcmpl-EtDhqYtYn074tWRzSKb4R8FhjS8Vh",
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3269,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2166,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4005
+    }
+  },
+  "received_at": "2026-12-09T18:25:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “McSalvation”",
+        "severity": "major",
+        "source_quote": "“does not have any deep doctrine of substitutionary atonement and regeneration”",
+        "suggested_fix": "“প্রতিস্থাপনমূলক প্রায়শ্চিত্ত ও নতুন জন্মের কোনো গভীর মতবাদ নেই”",
+        "translation_quote": "“বিকল্প প্রায়শ্চিত্ত ও পুনর্জন্মের কোনো গভীর মতবাদ নেই”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

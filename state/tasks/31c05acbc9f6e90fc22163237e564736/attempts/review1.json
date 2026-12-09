@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, alinea onder ‘Voorbede van ouders’\",\"severity\":\"minor\",\"source_quote\":\"Yet, if parents were to make themselves advocates and intercessors with God for their children—constantly petitioning heaven on behalf of them—nothing would be more likely to bless their children.\",\"suggested_fix\":\"Toch zou er waarschijnlijk niets zijn dat hun kinderen meer tot zegen zou zijn dan wanneer ouders zich als pleitbezorgers en voorbidders bij God voor hun kinderen zouden opwerpen en voortdurend namens hen de hemel zouden smeken.\",\"translation_quote\":\"Toch zou niets waarschijnlijker zijn om hun kinderen tot zegen te zijn dan wanneer ouders zich als pleitbezorgers en voorbidders bij God voor hun kinderen zouden opwerpen—en voortdurend namens hen de hemel zouden smeken.\"},{\"location\":\"HTML, alinea die begint met ‘Als een vader God dagelijks’\",\"severity\":\"minor\",\"source_quote\":\"what could be more likely to make the father himself become exemplary in those virtues?\",\"suggested_fix\":\"wat zou de vader zelf er eerder toe brengen in die deugden een voorbeeld te worden?\",\"translation_quote\":\"wat zou hem dan waarschijnlijker zelf tot een voorbeeld in die deugden maken?\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1256,
+    "content_evidence_truncated": false,
+    "content_sha256": "5c44ab85a3f086c7fc2714b788bf0bc4ca424f3a83e384132439f3e1f54213e5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 855,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 565,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4624
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

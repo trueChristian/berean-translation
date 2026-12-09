@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8390212-8565-4ebe-890d-424046df0e32",
+    "response_id": "chatcmpl-EtDhuqtRKYVKzYm7M3CMLs8hk4GTn",
+    "usage": {
+      "completion_tokens": 330,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 236,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2577
+    }
+  },
+  "received_at": "2026-12-09T18:25:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first poem stanza",
+        "severity": "minor",
+        "source_quote": "Today I claim victory over Satan by putting on",
+        "suggested_fix": "I dag vinner jag seger över Satan genom att ta på mig",
+        "translation_quote": "I dag tar jag seger över Satan genom att ta på mig"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

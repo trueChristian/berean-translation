@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Último párrafo, cita de Hebreos 10:22-24\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering”\",\"suggested_fix\":\"«mantengamos firme, sin fluctuar, la profesión de nuestra fe»\",\"translation_quote\":\"«mantenga firme, sin fluctuar, la profesión de nuestra esperanza»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "417444ccbedaad439d712bf944777ec468cb699b6dccc449a86c6d42a05d17de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 432,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11897
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

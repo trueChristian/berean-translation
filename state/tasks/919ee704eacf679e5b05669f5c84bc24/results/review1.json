@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f91589e3-8061-41f4-b71b-c1495ac11b95",
+    "response_id": "chatcmpl-EtDibzPGt7x7jiEGeu0UwdN8Y265P",
+    "usage": {
+      "completion_tokens": 961,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 621,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8587,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7484,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9548
+    }
+  },
+  "received_at": "2026-12-09T18:26:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקה 1, הציטוט ממלאכי ד׳:ו׳",
+        "severity": "major",
+        "source_quote": "“lest I come and smite the earth with a curse.”",
+        "suggested_fix": "„פן אבוא ואכה את הארץ בקללה.”",
+        "translation_quote": "„פֶּן־אָבוֹא וְהִכֵּיתִי אֶת־הָאָרֶץ חֵרֶם.”"
+      },
+      {
+        "location": "פסקה 5, תנאי הסף ליישום ההמלצות",
+        "severity": "major",
+        "source_quote": "“there is one crucial prerequisite that must be in place before any of his recommendations may be employed successfully, and that is a clear conversion.”",
+        "suggested_fix": "„יש תנאי מוקדם מכריע שחייב להתקיים לפני שאפשר ליישם בהצלחה את המלצותיו: המרה ברורה לאמונה.”",
+        "translation_quote": "„יש תנאי מוקדם מכריע שחייב להתקיים לפני שאפשר ליישם בהצלחה את המלצותיו: חזרה בתשובה ברורה.”"
+      },
+      {
+        "location": "פסקה 4, ציטוט הכריכה האחורית",
+        "severity": "minor",
+        "source_quote": "“filled with old-fashioned bible principles”",
+        "suggested_fix": "„מלא בעקרונות תנ״כיים מסורתיים”",
+        "translation_quote": "„מלא בעקרונות תנ״כיים מיושנים”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

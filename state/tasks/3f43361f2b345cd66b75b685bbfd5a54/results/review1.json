@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "041b9af8-bd81-4077-8bbe-d472c392da2b",
+    "response_id": "chatcmpl-EtE5RyRsOrXqB9wzYn3H4tQuRudGu",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4778,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4775
+      },
+      "total_tokens": 5613
+    }
+  },
+  "received_at": "2026-12-09T18:25:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 9",
+        "severity": "major",
+        "source_quote": "“let us have grace”",
+        "suggested_fix": "«будем иметь благодать»",
+        "translation_quote": "«будем хранить благодать»"
+      },
+      {
+        "location": "HTML, paragraph 10",
+        "severity": "major",
+        "source_quote": "“Charity Christian Fellowship”",
+        "suggested_fix": "«община “Чэрити Кристиан Феллоушип”»",
+        "translation_quote": "«Благотворительная христианская община»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

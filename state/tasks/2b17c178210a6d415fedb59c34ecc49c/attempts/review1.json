@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 13\",\"severity\":\"minor\",\"source_quote\":\"“What would happen if the ministers in our land openly confessed and repented?”\",\"suggested_fix\":\"“Wat zou er gebeuren als de predikanten in ons land openlijk belijdenis deden en berouw toonden?”\",\"translation_quote\":\"“Wat zou er gebeuren als de predikanten in ons land openlijk hun zonden beleden en berouw toonden?”\"},{\"location\":\"Paragraph 9\",\"severity\":\"minor\",\"source_quote\":\"“are all part of that anguish of the ‘whole creation that waits for the full redemption.’”\",\"suggested_fix\":\"“maken allemaal deel uit van het lijden van de ‘hele schepping die op de volledige verlossing wacht’.”\",\"translation_quote\":\"“maken allemaal deel uit van de angst van de ‘hele schepping die op de volledige verlossing wacht’.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 880,
+    "content_evidence_truncated": false,
+    "content_sha256": "76a926ddeb28fbe91635688caff5bb0165d97dee50c51349551d50f382264769",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 528,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4658,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3555,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5407
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

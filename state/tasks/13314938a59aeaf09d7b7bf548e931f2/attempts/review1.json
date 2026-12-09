@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Hebreerne 4:1 quote, «… komme inn til hans hvile …»\",\"severity\":\"major\",\"source_quote\":\"“lest … any of you should seem to come short of it”\",\"suggested_fix\":\"Replace «komme for sent» with wording that means failing to attain the promised rest, for example «ikke skulle nå fram til den»; retain the rest of the quote and its reference.\",\"translation_quote\":\"«… så ingen av dere skal vise seg å komme for sent, når løftet om å komme inn til hans hvile fortsatt står ved lag.»\"},{\"location\":\"Paragraph on rest, bird description\",\"severity\":\"minor\",\"source_quote\":\"“the song of the rose-breasted grosbeak”\",\"suggested_fix\":\"Use a Norwegian name for the rose-breasted grosbeak, such as «rosenbrystet kardinalfink», rather than «kardinal».\",\"translation_quote\":\"«sangen fra rosenbrystet kardinal»\"},{\"location\":\"2. Korinter 12:9 reference\",\"severity\":\"minor\",\"source_quote\":\"“2 Corinhtians 12:9”\",\"suggested_fix\":\"Correct the misspelled book name to «2. Korinter 12:9».\",\"translation_quote\":\"«2. Korinhtier 12:9»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1132,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b195b812c30095baf78f43f3a954adb30681f526814c4e54e05049d57837432",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1025,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10479
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

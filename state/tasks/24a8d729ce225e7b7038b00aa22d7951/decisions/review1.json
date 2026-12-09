@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "도입부 첫 문단",
+      "severity": "major",
+      "source_quote": "“were brought to prison before the tribunal, and questioned”",
+      "suggested_fix": "“재판정 앞으로 끌려와 심문을 받았습니다”로 고쳐 재판정에 끌려와 심문받았다는 뜻을 살려 주세요.",
+      "translation_quote": "“재판정 앞에 있는 감옥으로 끌려와 심문을 받았습니다”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

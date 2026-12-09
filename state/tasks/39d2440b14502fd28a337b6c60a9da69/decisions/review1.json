@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“Do you know the teacher?” he asked. She replied this time with a nod.",
+      "suggested_fix": "“Je, unamjua mwalimu?” akauliza. Safari hii alijibu kwa kuitikia kwa kichwa.",
+      "translation_quote": "“Je, unamjua mwalimu?” akauliza. Safari hii alijibu kwa kutikisa kichwa."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

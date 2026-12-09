@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Renouveau, dernière phrase\",\"severity\":\"minor\",\"source_quote\":\"any person suffering from “cabin fever” ever yearned for spring\",\"suggested_fix\":\"Remplacer « mal du chalet » par « mal-être lié au confinement » (ou une formulation équivalente qui évoque l’impatience due à un confinement prolongé).\",\"translation_quote\":\"toute personne souffrant du « mal du chalet » n’a jamais aspiré au printemps\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 497,
+    "content_evidence_truncated": false,
+    "content_sha256": "7fa3043cac466469def25ac74e1243d806969c1e3a12910f6e5866713cba4f24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8546
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

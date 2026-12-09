@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf pembuka, kalimat pertama",
+      "severity": "minor",
+      "source_quote": "“were brought to prison before the tribunal, and questioned”",
+      "suggested_fix": "“dibawa ke penjara untuk menghadap pengadilan dan diinterogasi”",
+      "translation_quote": "“dibawa ke hadapan pengadilan dan diinterogasi”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

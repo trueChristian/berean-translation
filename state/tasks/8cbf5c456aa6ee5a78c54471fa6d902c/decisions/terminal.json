@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "he met a little native girl about twelve years of age, to whom he said",
+      "suggested_fix": "마을을 향해 가던 중, 그는 열두 살쯤 된 어린 원주민 소녀를 만났습니다. 그녀에게 이렇게 말했습니다.",
+      "translation_quote": "그는 열두 살쯤 된 어린 원주민 소녀를 만났습니다. 그에게 이렇게 말했습니다."
+    },
+    {
+      "location": "본문 마지막 문단",
+      "severity": "minor",
+      "source_quote": "the little girl had once been taken to a distant tribe",
+      "suggested_fix": "모팻 씨는 그 어린 소녀가 한때 먼 부족으로 데려가졌으며, 그곳에서 한 선교사가 사람들에게 예수님의 사랑을 전하는 것을 들었다는 사실을 알게 되었습니다.",
+      "translation_quote": "모팻 씨는 그 어린 소녀가 한때 먼 부족에게로 보내져, 그곳에서 한 선교사가 사람들에게 예수님의 사랑을 전하는 것을 들었다는 사실을 알게 되었습니다."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

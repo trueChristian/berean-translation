@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "393fcc64-3f26-4b1a-8f55-3b29ee74cf1d",
+    "response_id": "chatcmpl-EtDiJyhXih3AxxsTJ9rVEUtMxkkei",
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 827,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11927
+    }
+  },
+  "received_at": "2026-12-09T18:25:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraf terakhir dalam daftar tentang istri yang tidak percaya, kutipan 2 Timotius 2:25–26",
+        "severity": "major",
+        "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+        "suggested_fix": "Terjemahkan kutipan sesuai makna yang tercetak, misalnya: “Dengan lemah lembut menuntun orang-orang yang menentang dirinya sendiri, dengan harapan mereka dapat sadar kembali dari jerat Iblis, yang telah menawan mereka untuk melakukan kehendaknya.”",
+        "translation_quote": "‘Dengan lemah lembut menuntun orang yang melawan, sebab mungkin Allah memberi mereka kesempatan untuk bertobat dan memimpin mereka sehingga mereka mengenal kebenaran, dan dengan demikian mereka menjadi sadar kembali, sebab terlepas dari jerat Iblis yang telah mengikat mereka dan membuat mereka tunduk kepada kehendaknya’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

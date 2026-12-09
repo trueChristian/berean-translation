@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 4553
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 814,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 616,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4789,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3686,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5603
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph quoting Hebrews 12:26–29",
+      "severity": "major",
+      "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
+      "suggested_fix": "Replace «siamo riconoscenti e serviamo Dio in modo a lui gradito» with «abbiamo la grazia di servire Dio in modo a lui gradito, con riverenza e timore» to preserve the source’s reference to grace.",
+      "translation_quote": "«Perciò, poiché riceviamo un regno che non può essere scosso, siamo riconoscenti e serviamo Dio in modo a lui gradito, con riverenza e timore»"
+    }
+  ],
   "id": "1d88de5453f89b83fb720c3c317ce4b0",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ita",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ebc63865a8afebb15cb265f583f652a747db2986ec514ad0aa812a6a2683583b.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.087788,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "f165aec5e2ce207582a85e44d1465a6e88263df6a22ff41564e077da2aa3e53c",
   "translation_model_actual": "gpt-6-luna"

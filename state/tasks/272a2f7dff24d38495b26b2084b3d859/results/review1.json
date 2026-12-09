@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e6bbdd5e-c9be-411c-a425-d3639d438445",
+    "response_id": "chatcmpl-EtDiheFdg3vLWiM64KfIV4ORdK1y5",
+    "usage": {
+      "completion_tokens": 1143,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 959,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5888
+    }
+  },
+  "received_at": "2026-12-09T18:25:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Hebrews quotation, paragraph 8",
+        "severity": "major",
+        "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
+        "suggested_fix": "„Darum lasst uns, da wir ein unerschütterliches Reich empfangen, an der Gnade festhalten, durch die wir Gott wohlgefällig mit Ehrfurcht und Gottesfurcht dienen können“",
+        "translation_quote": "„Darum wollen wir, die wir ein unerschütterliches Reich empfangen, dankbar sein und Gott so dienen, wie es ihm gefällt, mit Ehrfurcht und Gottesfurcht“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

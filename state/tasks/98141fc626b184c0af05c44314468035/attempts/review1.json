@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“as there had been some frost”\",\"suggested_fix\":\"“چونکہ کچھ کہرا پڑا تھا” کی جگہ “چونکہ کچھ پالہ پڑا تھا” لکھیں۔\",\"translation_quote\":\"“چونکہ کچھ دن پہلے کہرا پڑا تھا”\"},{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“the kindled fire was much driven away from the upper part of his body, as he stood at the stake”\",\"suggested_fix\":\"اسے یوں درست کریں: “تیز ہوا جلتی آگ کو اس کے جسم کے اوپری حصے سے بہت دور ہٹا دیتی تھی، جب وہ کھمبے کے ساتھ کھڑا تھا۔”\",\"translation_quote\":\"“اس کھمبے کے اوپری حصے سے آگ کے شعلوں کو بہت دور لے جاتی تھی جس کے ساتھ وہ کھڑا تھا”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 948,
+    "content_evidence_truncated": false,
+    "content_sha256": "9da9211b22c4139cfeea32329493ac176300a1c8c555116640b3f5c830f4cf04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 694,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 468,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4159
+      },
+      "total_tokens": 4856
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

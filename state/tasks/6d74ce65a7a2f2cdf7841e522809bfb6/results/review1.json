@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d543b789-31f2-4857-a00b-1084960e7a5f",
+    "response_id": "chatcmpl-EtDhXEMsSAeI1w1GOs9FIrSGxdTJo",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 416,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3010,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1907,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3646
+    }
+  },
+  "received_at": "2026-12-09T18:25:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “This is the church that offers McFellowship”",
+        "severity": "major",
+        "source_quote": "“McFellowship, which is not bonding”",
+        "suggested_fix": "Replace “McComunione” with “McComunione fraterna” or another rendering that conveys fellowship and community, not the sacrament of Communion.",
+        "translation_quote": "“la McComunione, che non consiste nel creare un legame”"
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“where the grill is scorching and the deep fry grease super hot”",
+        "suggested_fix": "Change “è caldissimo” to “sono caldissime” to agree with both “la griglia” and “l’olio”; alternatively restructure the sentence so each subject has correct agreement.",
+        "translation_quote": "“la griglia rovente e l’olio per friggere è caldissimo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

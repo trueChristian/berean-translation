@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e84d2976-2441-410a-a7a3-b95eaef78fa2",
+    "response_id": "chatcmpl-EtE8RGadFxN7lIkZFwniQUg6PJDKV",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9705,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 9702
+      },
+      "total_tokens": 10454
+    }
+  },
+  "received_at": "2026-12-09T18:25:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading before the paragraph beginning “And when he was come near”",
+        "severity": "minor",
+        "source_quote": "Christ is willing to save even the hardest of sinners.",
+        "suggested_fix": "اب میں تمہیں دکھاتا ہوں کہ مسیح سب سے زیادہ سخت دل گنہگاروں کو بھی نجات دینے کے لیے رضامند ہے۔",
+        "translation_quote": "اب میں تمہیں دکھاتا ہوں کہ مسیح بدترین گنہگاروں کو بھی نجات دینے کے لیے رضامند ہے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

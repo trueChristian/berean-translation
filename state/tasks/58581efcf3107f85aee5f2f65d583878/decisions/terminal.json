@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "Each McPrayer is centered on temporal and material things",
+      "suggested_fix": "Varje McBön kretsar kring tidsbundna och materiella saker",
+      "translation_quote": "Varje McBön kretsar kring det världsliga och materiella"
+    },
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "who majored in pop psychology",
+      "suggested_fix": "som hade populärpsykologi som huvudämne",
+      "translation_quote": "som har läst populärpsykologi"
+    },
+    {
+      "location": "HTML, paragraph 5",
+      "severity": "minor",
+      "source_quote": "but not taken too seriously",
+      "suggested_fix": "men tas inte alltför allvarligt",
+      "translation_quote": "men tas inte på allvar"
+    },
+    {
+      "location": "HTML, paragraph 1",
+      "severity": "minor",
+      "source_quote": "so that you can add your own spiritual thoughts",
+      "suggested_fix": "så att du kan skriva ner dina egna andliga tankar",
+      "translation_quote": "så att du kan skriva till dina egna andliga tankar"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 5 alt text\",\"severity\":\"minor\",\"source_quote\":\"A still life of assorted garden vegetables\",\"suggested_fix\":\"طبيعة صامتة تضم خضروات متنوعة من الحديقة\",\"translation_quote\":\"ترتيب صامت لخضروات حديقة متنوعة\"},{\"location\":\"Poem, line 1\",\"severity\":\"minor\",\"source_quote\":\"Go, labor on; spend and be spent,\",\"suggested_fix\":\"امضِ في العمل؛ ابذل جهدك واستنفد طاقتك،\",\"translation_quote\":\"امضِ في العمل، وابذل جهدك حتى الفناء،\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 629,
+    "content_evidence_truncated": false,
+    "content_sha256": "094aeef3d7cb71b4e4d060413a4e44ba044134ff25a79a16f5857fc770cca543",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7474
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

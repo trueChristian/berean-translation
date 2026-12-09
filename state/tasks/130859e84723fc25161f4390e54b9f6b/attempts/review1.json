@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden”\",\"suggested_fix\":\"“روحانی تقویت، ترغیب اور دل کا بوجھ”\",\"translation_quote\":\"“اصلاح، ترغیب اور دل کا بوجھ”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 361,
+    "content_evidence_truncated": false,
+    "content_sha256": "edba01fe7b6f56af0c12d16f16f98d4d2a4d7313b957329f6ebbcbf714054551",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2073,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3947
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "33047d44-48e6-45e2-beb0-0b0092037510",
+    "response_id": "chatcmpl-EtDiAgv2L0eN1PMu4rMTc4lGZA8Jh",
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2823
+    }
+  },
+  "received_at": "2026-12-09T18:25:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, quinta strofa, primo verso",
+        "severity": "minor",
+        "source_quote": "Use me, fill me, and possess me,",
+        "suggested_fix": "Usami, riempimi e prendi possesso di me,",
+        "translation_quote": "Usami, riempimi e prendimi possesso,"
+      },
+      {
+        "location": "Testo alternativo dell’immagine",
+        "severity": "minor",
+        "source_quote": "An autumn forest path framed by vivid red and orange trees",
+        "suggested_fix": "Un sentiero in un bosco autunnale, incorniciato da alberi dai vivaci colori rossi e arancioni",
+        "translation_quote": "Un sentiero in un bosco autunnale, incorniciato da vividi alberi rossi e arancioni"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

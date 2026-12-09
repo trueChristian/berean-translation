@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Third examination, Tharacus’s reply beginning “Woe shall come upon them.”\",\"severity\":\"major\",\"source_quote\":\"“Thou thinkest that the world is governed by them; whereas they are destined for eternal fire; and not they only, but all those also who serve them.”\",\"suggested_fix\":\"“Unafikiri ulimwengu unatawaliwa nayo; lakini hiyo imekusudiwa kwa moto wa milele; na si hiyo pekee, bali pia wote wanaoitumikia.”\",\"translation_quote\":\"“Unadhani ulimwengu unatawaliwa nayo; lakini imewekewa moto wa milele; na siyo hiyo pekee, bali pia wote wanaoitumikia.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 650,
+    "content_evidence_truncated": false,
+    "content_sha256": "0d038a3765d2d4061a023f7308c5ee7823988823ab635bf91066f82ed620d7cd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13523,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 13520
+      },
+      "total_tokens": 14215
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

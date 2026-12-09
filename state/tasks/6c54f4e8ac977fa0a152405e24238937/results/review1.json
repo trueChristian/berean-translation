@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0cb00f03-6c11-4ce0-b90c-0873999d5d10",
+    "response_id": "chatcmpl-EtECByvTWRMD044x4lM7NLhmRhzoj",
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2409,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4293
+    }
+  },
+  "received_at": "2026-12-09T18:25:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "“manifest, illumine to us, simply and only Thyself!”",
+        "suggested_fix": "«أعلن ذاتك لنا وأنر لنا، ببساطة، ذاتك وحدك!»",
+        "translation_quote": "«أعلن ذاتك لنا، وأنر لنا الطريق، ولا تُرِنا إلا ذاتك!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 5, Anekdote über das Hausmädchen",
+      "severity": "minor",
+      "source_quote": "the housemaid, who was brought to Jesus in my family",
+      "suggested_fix": "das Hausmädchen, das in meiner Familie zu Jesus geführt wurde",
+      "translation_quote": "das Hausmädchen, das in meiner Familie zu Jesus gefunden hat"
+    },
+    {
+      "location": "Absatz 8",
+      "severity": "minor",
+      "source_quote": "jealousy, envy, strife, bigotry, or sectarian spirit",
+      "suggested_fix": "Eifersucht, Neid, Streit, Intoleranz oder einen sektiererischen Geist",
+      "translation_quote": "Eifersucht, Neid, Streit, Engstirnigkeit oder einen sektiererischen Geist"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

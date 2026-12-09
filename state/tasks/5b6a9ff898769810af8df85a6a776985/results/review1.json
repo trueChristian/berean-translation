@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ab482b0-9d78-4584-b1d5-02f9e24c74f4",
+    "response_id": "chatcmpl-EtDhVfreoMiYi78ufIcgLbf0J16jT",
+    "usage": {
+      "completion_tokens": 922,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 824,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2207,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1104,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3129
+    }
+  },
+  "received_at": "2026-12-09T18:25:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 1, line 2",
+        "severity": "major",
+        "source_quote": "Now I owe my all to Thee;",
+        "suggested_fix": "Sasa nina deni kwako la kila kitu;",
+        "translation_quote": "Sasa ninakudaiwa yote;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

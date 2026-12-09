@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Laatste opsomming, citaat bij 2 Tim. 2:25-26",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "Vervang de aangehaalde tekst door een vertaling die alleen de gedrukte bron weergeeft, bijvoorbeeld: ‘en wijs hen met zachtmoedigheid terecht die zich verzetten, in de hoop dat zij tot zichzelf komen en ontsnappen uit de strik van de duivel, die hen gevangenhoudt om zijn wil te doen’.",
+      "translation_quote": "‘en wijs hen met zachtmoedigheid terecht die zich verzetten; misschien geeft God hun bekering, zodat zij tot kennis van de waarheid komen en zij weer mogen ontwaken uit de strik van de duivel, door wie zij gevangen zijn om zijn wil te doen’"
+    },
+    {
+      "location": "Deel ‘Ten tweede’, eerste alinea over levensonderhoud",
+      "severity": "major",
+      "source_quote": "“That it lies upon you to care for them that they have a convenient livelihood.”",
+      "suggested_fix": "‘Het is uw verantwoordelijkheid voor hen te zorgen, zodat zij in een passend levensonderhoud voorzien zijn.’",
+      "translation_quote": "“Het is uw verantwoordelijkheid ervoor te zorgen dat zij in hun levensonderhoud kunnen voorzien.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 1, line 2",
+      "severity": "major",
+      "source_quote": "Now I owe my all to Thee;",
+      "suggested_fix": "Sasa nina deni kwako la kila kitu;",
+      "translation_quote": "Sasa ninakudaiwa yote;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

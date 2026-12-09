@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“Scores of Christians never know the peace of God”",
+      "suggested_fix": "“Wakristo wengi hawajui kamwe amani ya Mungu”",
+      "translation_quote": "“Makumi ya maelfu ya Wakristo hawajui kamwe amani ya Mungu”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "major",
+      "source_quote": "“pray that he may have grace to love them and keep them”",
+      "suggested_fix": "“aombe daima ili apate neema ya kuyapenda na kuyashika”",
+      "translation_quote": "“kuomba daima ili apate neema ya kuzithamini na kuzishika”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

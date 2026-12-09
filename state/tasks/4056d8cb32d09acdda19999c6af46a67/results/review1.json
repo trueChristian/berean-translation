@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b28c4625-2850-4469-b66e-0b5e773de622",
+    "response_id": "chatcmpl-EtGRnMHBPjVbhxFR9sHc8EzRxXzGa",
+    "usage": {
+      "completion_tokens": 1110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 907,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10650
+    }
+  },
+  "received_at": "2026-12-09T18:25:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ta på er mitt ok”",
+        "severity": "minor",
+        "source_quote": "“a burden-free load to pull”",
+        "suggested_fix": "Replace “en börda som är fri från last” with “en börda utan tyngd” to convey the intended image naturally in Swedish.",
+        "translation_quote": "“en börda som är fri från last”"
+      },
+      {
+        "location": "Paragraph beginning “Därför måste han i allt bli lik sina bröder”",
+        "severity": "minor",
+        "source_quote": "“No pain, no gain,” chant the athletes.",
+        "suggested_fix": "Use a more idiomatic Swedish rendering, such as “Ingen möda, ingen framgång”, while preserving the athletes’ chant.",
+        "translation_quote": "”Ingen smärta, ingen vinst”, ropar idrottarna."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59a5805b-cb44-4b66-a32f-f1f0b7fb4071",
+    "response_id": "chatcmpl-EtDi9RxizeomnS1grIBEFmBah48lH",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4559,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3456,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5191
+    }
+  },
+  "received_at": "2026-12-09T18:25:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Romans reference",
+        "severity": "minor",
+        "source_quote": "Ro. 16:26",
+        "suggested_fix": "Rm. 16:26",
+        "translation_quote": "Ro. 16:26"
+      },
+      {
+        "location": "Final paragraph, Titus reference",
+        "severity": "minor",
+        "source_quote": "Ti. 2:15",
+        "suggested_fix": "Tt. 2:15",
+        "translation_quote": "Ti. 2:15"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

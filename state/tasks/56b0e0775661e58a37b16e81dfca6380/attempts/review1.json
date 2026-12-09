@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second section, paragraph beginning “Wakristo” (quotation of 1 Corinthians 7:29–31)\",\"severity\":\"major\",\"source_quote\":\"“and they that use this world, as not abusing it”\",\"suggested_fix\":\"“nao wautumiao ulimwengu huu, wasiuutumie vibaya”\",\"translation_quote\":\"“nao wautumiaji ulimwengu huu, wasijitumie sana”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 407,
+    "content_evidence_truncated": false,
+    "content_sha256": "27449e5d6c1ef37c8ceab8942eee16caa545fb8237fa5510720e8a17ec0ada46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9840,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11581
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

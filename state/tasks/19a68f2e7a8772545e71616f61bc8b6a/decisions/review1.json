@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 2, réplique « Il m’a sauvé ! »",
+      "severity": "minor",
+      "source_quote": "“He has saved me!” said the Indian convert, with great animation",
+      "suggested_fix": "Remplacer « avec beaucoup d’animation » par « avec beaucoup d’enthousiasme » ou « avec beaucoup de vivacité ».",
+      "translation_quote": "« Il m’a sauvé ! » dit le converti indien avec beaucoup d’animation."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

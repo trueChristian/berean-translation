@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d412dfed-8307-460c-aeca-6067ffae7798",
+    "response_id": "chatcmpl-EtEG5DK4MNcZhQW3NnFhCAKfAWXDT",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 658,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5999
+    }
+  },
+  "received_at": "2026-12-09T18:26:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "عبرانیوں 12:26-29 کا اقتباس",
+        "severity": "minor",
+        "source_quote": "“...let us have grace, whereby we may serve God acceptably with reverence and godly fear...”",
+        "suggested_fix": "”...آئیں فضل حاصل کریں، جس کے وسیلے سے ہم تعظیم اور خدا ترسی کے ساتھ خدا کی پسند کے مطابق اُس کی خدمت کر سکیں...“",
+        "translation_quote": "”...آئیں فضل حاصل کریں، جس کے وسیلے سے ہم تعظیم اور خدا ترسی کے ساتھ خدا کی پسند کے مطابق اُس کی عبادت کر سکیں...“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

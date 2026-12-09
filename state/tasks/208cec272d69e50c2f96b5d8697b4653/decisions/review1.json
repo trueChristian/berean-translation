@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML poem, line beginning “That I may dethrone self…”",
+      "severity": "major",
+      "source_quote": "That I may dethrone self in my heart and make Him King,",
+      "suggested_fix": "Ili niondoe ubinafsi kwenye kiti cha enzi cha moyo wangu na kumfanya Yeye kuwa Mfalme,",
+      "translation_quote": "Ili niutokeze ubinafsi moyoni mwangu na kumfanya Yeye kuwa Mfalme,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

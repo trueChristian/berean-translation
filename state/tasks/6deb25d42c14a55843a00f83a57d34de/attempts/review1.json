@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Revelation 3:20 quotation\",\"severity\":\"major\",\"source_quote\":\"If any man hear my <strong>voice</strong>, and open the door,\",\"suggested_fix\":\"यदि कोई मेरी <strong>आवाज़</strong> सुनकर द्वार खोले,\",\"translation_quote\":\"यदि कोई मेरा <strong>शब्द</strong> सुनकर द्वार खोले,\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 465,
+    "content_evidence_truncated": false,
+    "content_sha256": "09f710174e018a46324602ae01eecd915975263f0981596de7f2437e42b64334",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8583
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"قبل دخول الخدمة، الفقرة الأولى\",\"severity\":\"major\",\"source_quote\":\"Not studying to be in Christ before they be in the ministry\",\"suggested_fix\":\"عدم الاجتهاد في أن يكونوا في المسيح قبل دخولهم الخدمة\",\"translation_quote\":\"وعدم الاجتهاد في الثبات في المسيح قبل دخول الخدمة\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 462,
+    "content_evidence_truncated": false,
+    "content_sha256": "b5555e31d6fc16a8494218ccc9ec4b2c51516b21066a1b677507168ee99e1c6a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 882,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15861,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14758,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16850
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

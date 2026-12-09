@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang perubahan batin; kutipan Yesaya 55:13",
+      "severity": "major",
+      "source_quote": "“instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree”",
+      "suggested_fix": "Ganti “sebagai ganti kecubung akan tumbuh pohon murad” dengan “sebagai ganti semak duri akan tumbuh pohon murad”, sehingga pasangan tumbuhan dalam kutipan sesuai dengan sumber.",
+      "translation_quote": "“sebagai ganti semak duri akan tumbuh pohon sanobar, dan sebagai ganti kecubung akan tumbuh pohon murad”"
+    },
+    {
+      "location": "Paragraf tentang kelemahlembutan; kutipan 1 Korintus 13:4–7",
+      "severity": "major",
+      "source_quote": "“beareth all things; believeth all things; hopeth all things; endureth all things”",
+      "suggested_fix": "Terjemahkan “beareth all things” sebagai “menanggung segala sesuatu”, agar tidak berubah menjadi makna “menutupi”.",
+      "translation_quote": "“menutupi segala sesuatu, percaya segala sesuatu, mengharapkan segala sesuatu, sabar menanggung segala sesuatu”"
+    },
+    {
+      "location": "Paragraf tentang kesabaran menghadapi kesulitan",
+      "severity": "minor",
+      "source_quote": "“a spoiled or late meal”",
+      "suggested_fix": "Ganti “makanan yang gosong” dengan “makanan yang basi” atau “makanan yang rusak”, sesuai makna spoiled dalam konteks ini.",
+      "translation_quote": "“makanan yang gosong atau terlambat”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

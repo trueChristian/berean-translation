@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf6e1048-d301-46b4-b133-d020fc84f381",
+    "response_id": "chatcmpl-EtDiuENWPYuCqcZJVeNWl7sFZ1bFC",
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11654,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10551,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12504
+    }
+  },
+  "received_at": "2026-12-09T18:24:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Laatste alinea, citaat uit Hebreeën 10:22-24",
+        "severity": "major",
+        "source_quote": "“hold fast the profession of your faith without wavering”",
+        "suggested_fix": "Vervang ‘de belijdenis van uw hoop onwankelbaar vasthouden’ door ‘de belijdenis van uw geloof onwankelbaar vasthouden’.",
+        "translation_quote": "‘de belijdenis van uw hoop onwankelbaar vasthouden’"
+      },
+      {
+        "location": "Laatste alinea, citaat uit Hebreeën 3:14",
+        "severity": "minor",
+        "source_quote": "“the beginning of our confidence”",
+        "suggested_fix": "Wijzig ‘het begin van onze vaste vertrouwen’ in ‘het begin van ons vaste vertrouwen’.",
+        "translation_quote": "‘het begin van onze vaste vertrouwen’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

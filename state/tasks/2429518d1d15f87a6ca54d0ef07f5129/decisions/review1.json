@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza beginning «Μένεις ακόμη ανάμεσά τους»",
+      "severity": "minor",
+      "source_quote": "“With united sighings, praying?”",
+      "suggested_fix": "«Προσεύχονται με ενωμένους αναστεναγμούς;»",
+      "translation_quote": "«Προσεύχονται με κοινό πόθο;»"
+    },
+    {
+      "location": "Lyrics, stanza beginning «Μένεις ακόμη ανάμεσά τους»",
+      "severity": "minor",
+      "source_quote": "“with Thy Spirit fill, control.”",
+      "suggested_fix": "«γέμισέ μας με το Πνεύμα Σου και κυβέρνησέ μας.»",
+      "translation_quote": "«γέμισέ μας με το Πνεύμα Σου, οδήγησέ μας.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

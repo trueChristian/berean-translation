@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e77ea56d-dd93-4361-beda-4a94bcac0984",
+    "response_id": "chatcmpl-EtEFAObBZzxZs2Z1ACs3onpm7O979",
+    "usage": {
+      "completion_tokens": 752,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4711
+    }
+  },
+  "received_at": "2026-12-09T18:25:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二段，浪子的比喻",
+        "severity": "minor",
+        "source_quote": "“the eldest brother”",
+        "suggested_fix": "“哥哥”改为“长子”或“哥哥（长子）”。",
+        "translation_quote": "“但哥哥从显露出来的态度看，却迷失在家中屋檐下。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae394abc-d321-4933-8d8c-ba973cb1e4a2",
+    "response_id": "chatcmpl-EtE4VomggAKWDeTkhaERpOVrTuBBu",
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 412,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4585,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4582
+      },
+      "total_tokens": 5201
+    }
+  },
+  "received_at": "2026-12-09T18:25:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo 2",
+        "severity": "minor",
+        "source_quote": "the magazine is now under the publishing oversight of Ephrata Christian Fellowship",
+        "suggested_fix": "a revista agora está sob a supervisão da publicação pela Ephrata Christian Fellowship",
+        "translation_quote": "a revista agora está sob a supervisão editorial da Ephrata Christian Fellowship"
+      },
+      {
+        "location": "Parágrafos 3 e 5",
+        "severity": "minor",
+        "source_quote": "I feel a strange sense of anticipation or eagerness”; “I get a bit eager”",
+        "suggested_fix": "Use “expectativa” (ou “anseio”) no parágrafo 3 e “fico um pouco entusiasmado” no parágrafo 5, evitando sugerir ansiedade/preocupação.",
+        "translation_quote": "sinto uma estranha expectativa ou ansiedade”; “me sinto um pouco ansioso”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2668b39-59ad-4cbb-af77-d7aa1fee2496",
+    "response_id": "chatcmpl-EtDiGHoBbcIMDuYIpYy8NVBoEvftQ",
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 747,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13135,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12032,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14101
+    }
+  },
+  "received_at": "2026-12-09T18:25:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, dialogo di Maximus a Tharacus",
+        "severity": "minor",
+        "source_quote": "“Break his jaws, and tell him not to answer me thus any more.”",
+        "suggested_fix": "«Spezziategli le mascelle e ditegli di non rispondermi più così».",
+        "translation_quote": "«Spezziamogli le mascelle e ditegli di non rispondermi più così»."
+      },
+      {
+        "location": "HTML, ordine del proconsole di preparare Andronicus alla tortura",
+        "severity": "minor",
+        "source_quote": "“that he should be stripped, ungirded, and suspended to the torture stake.”",
+        "suggested_fix": "«che fosse spogliato, privato della cintura e appeso al palo della tortura»",
+        "translation_quote": "«che fosse spogliato, slegato e appeso al palo della tortura»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

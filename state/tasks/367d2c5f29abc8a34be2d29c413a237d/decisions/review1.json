@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "पैराग्राफ 3, उद्धरण का संदर्भ",
+      "severity": "major",
+      "source_quote": "“My grace is sufficient for thee” (2 Corinthians 12:6)",
+      "suggested_fix": "“मेरा अनुग्रह तेरे लिए पर्याप्त है” (2 कुरिन्थियों 12:9)",
+      "translation_quote": "“मेरा अनुग्रह तेरे लिए पर्याप्त है” (2 कुरिन्थियों 12:6)"
+    },
+    {
+      "location": "पैराग्राफ 11",
+      "severity": "major",
+      "source_quote": "“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness” (Galatians 5:22).",
+      "suggested_fix": "“आत्मा का फल प्रेम, आनंद, शांति, धीरज, कोमलता है” (गलातियों 5:22)।",
+      "translation_quote": "“आत्मा का फल प्रेम, आनंद, शांति, धीरज, नम्रता है” (गलातियों 5:22)।"
+    },
+    {
+      "location": "पैराग्राफ 18, बाइबल-संदर्भ वाला उद्धरण",
+      "severity": "major",
+      "source_quote": "“The LORD heard the voice of Elijah; and the soul of the child came into him again, and he revived” (1 Kings 17:22).",
+      "suggested_fix": "“यहोवा ने एलिय्याह की सुनी, और बालक का प्राण उसमें लौट आया, और वह जी उठा” (1 राजा 17:22)।",
+      "translation_quote": "“यहोवा ने एलिय्याह की सुनी, और बालक का प्राण उसमें लौट आया, और वह जी उठा” (1 राजा 17:22)।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

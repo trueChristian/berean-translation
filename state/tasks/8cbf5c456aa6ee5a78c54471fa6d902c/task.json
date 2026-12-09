@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 1722
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 712,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 451,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2076,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 973,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2788
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "he met a little native girl about twelve years of age, to whom he said",
+      "suggested_fix": "마을을 향해 가던 중, 그는 열두 살쯤 된 어린 원주민 소녀를 만났습니다. 그녀에게 이렇게 말했습니다.",
+      "translation_quote": "그는 열두 살쯤 된 어린 원주민 소녀를 만났습니다. 그에게 이렇게 말했습니다."
+    },
+    {
+      "location": "본문 마지막 문단",
+      "severity": "minor",
+      "source_quote": "the little girl had once been taken to a distant tribe",
+      "suggested_fix": "모팻 씨는 그 어린 소녀가 한때 먼 부족으로 데려가졌으며, 그곳에서 한 선교사가 사람들에게 예수님의 사랑을 전하는 것을 들었다는 사실을 알게 되었습니다.",
+      "translation_quote": "모팻 씨는 그 어린 소녀가 한때 먼 부족에게로 보내져, 그곳에서 한 선교사가 사람들에게 예수님의 사랑을 전하는 것을 들었다는 사실을 알게 되었습니다."
+    }
+  ],
+  "finished_at": "2026-12-09T18:26:08+00:00",
   "id": "8cbf5c456aa6ee5a78c54471fa6d902c",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "kor",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/718395a9bec6ca3641b1722aeafa62b852f6848053555efc661e2f0764868ab5.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08602,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "60d85ba58abcf3515a6ef0aa2374a59bdb7d0503700e109202c42df120b67ef1",
   "translation_model_actual": "gpt-6-luna"

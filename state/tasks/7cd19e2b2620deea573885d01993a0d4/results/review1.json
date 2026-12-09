@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a75cd8e-1eeb-4430-9264-bcbdf9dd754a",
+    "response_id": "chatcmpl-EtDhka2KvXMuxoYadL2PrPC5KJvRo",
+    "usage": {
+      "completion_tokens": 930,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10812
+    }
+  },
+  "received_at": "2026-12-09T18:26:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "major",
+        "source_quote": "“Come unto me, all ye that labour and are heavy laden, and I will give you rest.”",
+        "suggested_fix": "Njoni kwangu, ninyi nyote mnaosumbuka na kulemewa na mizigo, nami nitawapumzisha.",
+        "translation_quote": "“Njoni kwangu ninyi nyote ms definirio na kulemewa na mizigo, nami nitawapumzisha.”"
+      },
+      {
+        "location": "Paragraph beginning “While repentance will alleviate…”",
+        "severity": "major",
+        "source_quote": "“Stress is the response of our sympathetic nervous system to a perceived or actual threat.”",
+        "suggested_fix": "Msongo wa mawazo ni mwitikio wa mfumo wetu wa neva wa simpatetiki kwa tishio linalodhaniwa au lililo halisi.",
+        "translation_quote": "“Msongo wa mawazo ni mwitikio wa mfumo wetu wa neva wenye huruma kwa tishio linalodhaniwa au lililo halisi.”"
+      },
+      {
+        "location": "Poem dialogue, response to “What use are you there?”",
+        "severity": "minor",
+        "source_quote": "“It is not revealed to me yet.”",
+        "suggested_fix": "“Bado sijaambiwa.”",
+        "translation_quote": "“Bado sijafunuliwa.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

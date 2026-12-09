@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A rowboat silhouetted against a vivid red sunset\",\"suggested_fix\":\"چمکتے سرخ غروبِ آفتاب کے سامنے سیاہ سایے کی صورت میں دکھتی ایک چپوؤں والی کشتی\",\"translation_quote\":\"چمکتے سرخ غروبِ آفتاب کے سامنے سیاہ سایے کی صورت میں دکھتی ایک کشتی\"},{\"location\":\"Paragraph beginning “While we all desire to be prudent”\",\"severity\":\"minor\",\"source_quote\":\"The fragrance of the lilac bush\",\"suggested_fix\":\"سرخ گلِ یاس کی جھاڑی کی خوشبو\",\"translation_quote\":\"سرِ گل کی خوشبو\"},{\"location\":\"Poem, third stanza\",\"severity\":\"minor\",\"source_quote\":\"Like the digits in a sum.\",\"suggested_fix\":\"جیسے جمع کے عمل میں اعداد\",\"translation_quote\":\"جیسے جمع کے ہندسے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 963,
+    "content_evidence_truncated": false,
+    "content_sha256": "13b921be71db8315402c61bc19b3f5b46426f530386ded13365d553f2508af74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1179,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 946,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10135,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9032,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11314
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

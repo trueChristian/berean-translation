@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Final bold sentence",
+      "severity": "major",
+      "source_quote": "And if thine eye offend thee, pluck it out ...",
+      "suggested_fix": "Und wenn dein Auge dich zur Sünde verführt, so reiß es aus ...",
+      "translation_quote": "Und wenn dein Auge dich zum Abfall verführt, so reiß es aus ..."
+    },
+    {
+      "location": "Scripture references in blockquote and item 21 (including its nested quotation)",
+      "severity": "minor",
+      "source_quote": "Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7; Genesis 3:6; Philippians 4:7-8",
+      "suggested_fix": "Verwende die gebräuchlichen deutschen Buchnamen, zum Beispiel „Psalm 101:3“, „5. Mose 7:26“, „1. Thessalonicher 5:22“, „Hesekiel 20:7“, „1. Mose 3:6“ und „Philipper 4:7-8“; Zahlen und Referenzpositionen beibehalten.",
+      "translation_quote": "Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7; Genesis 3:6; Philipper 4:7-8"
+    },
+    {
+      "location": "List items 9 and 17",
+      "severity": "minor",
+      "source_quote": "20th century",
+      "suggested_fix": "Das englische Ordinal-Suffix durch die deutsche Ordinalschreibweise ersetzen, etwa „20<sup>.</sup> Jahrhundert“.",
+      "translation_quote": "20<sup>th</sup> Jahrhunderts"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4759f4a-653c-4cfb-aa3c-57454cf66d71",
+    "response_id": "chatcmpl-EtDhk0BS9rYPopzVXlgwLEMv9dy3M",
+    "usage": {
+      "completion_tokens": 945,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 783,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10286
+    }
+  },
+  "received_at": "2026-12-09T18:26:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning « Nous devons nous rappeler que nous vivons à une époque… »",
+        "severity": "major",
+        "source_quote": "« One of the first characteristics is covetousness (which is idolatry) »",
+        "suggested_fix": "Remplacer « l’amour de l’argent » par « la convoitise » : « L’une de ses premières caractéristiques est la convoitise (qui est de l’idolâtrie) »",
+        "translation_quote": "« L’une de ses premières caractéristiques est l’amour de l’argent (qui est de l’idolâtrie) »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

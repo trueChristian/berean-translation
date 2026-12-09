@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « La McSalut »",
+      "severity": "major",
+      "source_quote": "“a deep doctrine of substitutionary atonement and regeneration”",
+      "suggested_fix": "Remplacer « la substitution pénale » par « l’expiation par substitution » afin de préserver le sens sans restreindre la doctrine à sa dimension pénale.",
+      "translation_quote": "« une doctrine profonde de la substitution pénale et de la régénération »"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "“Our culture demands convenience Christianity.”",
+      "suggested_fix": "Traduire l’idée de commodité, par exemple : « Notre culture exige un christianisme de facilité. »",
+      "translation_quote": "« Notre culture exige un christianisme pratique et sans complications. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

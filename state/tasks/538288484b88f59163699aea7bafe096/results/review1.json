@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a3613291-a223-4d07-b657-bb74d693e5df",
+    "response_id": "chatcmpl-EtDiAox0xy07HKjuVLG5Lz4zS0GY3",
+    "usage": {
+      "completion_tokens": 835,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 583,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11127,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10024,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11962
+    }
+  },
+  "received_at": "2026-12-09T18:25:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Innledningen, andre avsnitt",
+        "severity": "minor",
+        "source_quote": "not only to the revival fire of the 1830’s, but further still, until the Book of Acts becomes our reality in this day",
+        "suggested_fix": "Det er min bønn at denne tidløse irettesettelsen skal anspore oss til å vende tilbake, ikke bare til vekkelsesilden fra 1830-årene, men enda lenger, helt til Apostlenes gjerninger blir vår virkelighet i dag.",
+        "translation_quote": "ikke bare til vekkelsesilden fra 1830-årene, men enda lenger tilbake, helt til Apostlenes gjerninger blir vår virkelighet i dag"
+      },
+      {
+        "location": "Avsnittet under «Ingen føde», siste setning",
+        "severity": "minor",
+        "source_quote": "they are in no state to feed the Church",
+        "suggested_fix": "er de ikke i stand til å fø menigheten",
+        "translation_quote": "er de ikke i stand til å fø menigheten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

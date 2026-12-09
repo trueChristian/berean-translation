@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A campaign-style button reading ‘VOTE FOR JESUS’ surrounded by stars",
+      "suggested_fix": "Um botão de campanha, rodeado por estrelas, com os dizeres ‘VOTE EM JESUS’",
+      "translation_quote": "Um botão de campanha com os dizeres ‘VOTE EM JESUS’, rodeados por estrelas"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 3087
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 737,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 560,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3441,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2338,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4178
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "This is a time of great reason to war against the enemies of our soul",
+      "suggested_fix": "إنه لوقتٌ ذو سببٍ عظيم لمحاربة أعداء نفوسنا",
+      "translation_quote": "إنه لوقتٌ يدعونا بقوة إلى محاربة أعداء نفوسنا"
+    },
+    {
+      "location": "HTML, paragraph beginning “The war against the flesh”",
+      "severity": "minor",
+      "source_quote": "to find grace to help him in time of need",
+      "suggested_fix": "لينال نعمةً تعينه في وقت الحاجة",
+      "translation_quote": "لينال نعمةً عونًا في حين الحاجة"
+    }
+  ],
+  "finished_at": "2026-12-09T18:26:17+00:00",
   "id": "9eb0c7c1b7a94ed96aab7609c1de01f3",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ara",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c211a6a24c23aaba38a11140897845ec6873a8785101904cc00f8420d894fa3f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.08687,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "000a7f89e08eaa6db15ed6aebf573b02bf07e8dcf6b87de85ef253387688c5cd",
   "translation_model_actual": "gpt-6-luna"

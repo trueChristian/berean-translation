@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "პ paragraph, section “Elijah Also Teaches Us Gentleness Under Provocation”",
+      "severity": "major",
+      "source_quote": "“If there were a momentary uprising of indignation it was immediately quelled by the Dove”",
+      "suggested_fix": "Replace the English word with Hebrew, for example: ״אם התעוררה בו לרגע תרעומת, היונה שבאה לקנן בקן לבו דיכאה אותה מיד.״",
+      "translation_quote": "״אם התעוררה בו לרגע indignation, היונה שבאה לקנן בקן לבו דיכאה אותה מיד.״"
+    },
+    {
+      "location": "Paragraph under “1. Lonely Wrestlings”",
+      "severity": "major",
+      "source_quote": "“we do not spend enough time in intercession”",
+      "suggested_fix": "Replace ״להפגעה״ with a Hebrew expression for intercession, such as ״בתפילה בעד אחרים״: ״ואיננו מקדישים די זמן לתפילה בעד אחרים, ומתעכבים בלהט קדוש על כל שם אהוב ועל כל מקרה קורע לב.״",
+      "translation_quote": "״ואיננו מקדישים די זמן להפגעה, בהתמסרות לכל שם אהוב ולכל מקרה קורע לב בלהט קדוש.״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

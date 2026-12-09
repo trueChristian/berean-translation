@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, segundo párrafo\",\"severity\":\"minor\",\"source_quote\":\"“The man darted his hand through the smoke”\",\"suggested_fix\":\"«El hombre lanzó rápidamente la mano a través del humo»\",\"translation_quote\":\"«El hombre metió la mano entre el humo»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 330,
+    "content_evidence_truncated": false,
+    "content_sha256": "11cc7e75d2cefb934e325d2835442e5a424ec37537d0495312d0cb2f83954a04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 486,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 394,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2633,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1530,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3119
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

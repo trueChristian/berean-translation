@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26b6d23b-0e6f-4aa1-bec2-f9838362cee0",
+    "response_id": "chatcmpl-EtDhXkJsrqPckjVMAt4zAyg9deVg4",
+    "usage": {
+      "completion_tokens": 997,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4069,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2966,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5066
+    }
+  },
+  "received_at": "2026-12-09T18:26:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2; paragraph 4; final paragraph",
+        "severity": "major",
+        "source_quote": "“lost in sin”; “many people will discover the sad fact that they are lost”; “be lost in the church”",
+        "suggested_fix": "In these contexts, render “lost” as spiritually lost or unsaved, not as having died. For example: “потерянная во грехе”; “обнаружат с прискорбием, что они не спасены”; “останешься потерянным в церкви”. Apply the same distinction to the other occurrences of “погиб/погибли” describing people who are still alive but unsaved.",
+        "translation_quote": "“погибавшей во грехе”; “обнаружат с прискорбием, что погибли”; “останешься потерянным в церкви”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

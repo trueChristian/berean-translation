@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7b60b2bd-d2c7-4e15-9079-3292e87eaec1",
+    "response_id": "chatcmpl-EtEAc7CPs9YBA2huXNnN32zGXGVaw",
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 13263
+      },
+      "total_tokens": 14287
+    }
+  },
+  "received_at": "2026-12-09T18:26:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph, sentence beginning “May the Lord use…”",
+        "severity": "minor",
+        "source_quote": "prepare our hearts with a non compromising devotion to Him",
+        "suggested_fix": "ويهيئ قلوبنا لتكريسٍ له لا مساومة فيه",
+        "translation_quote": "ويهيئ قلوبنا لتكريس لا يعرف المساومة له"
+      },
+      {
+        "location": "Tharacus’s reply after the Proconsul says to sacrifice",
+        "severity": "minor",
+        "source_quote": "that thou mayest be delivered from these pangs",
+        "suggested_fix": "لكي تتحرر من هذه الآلام",
+        "translation_quote": "لكي تخلّص من هذه الآلام"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

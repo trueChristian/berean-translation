@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "major",
+      "source_quote": "“I feel a strange, renewed hope to keep watching for the coming of my Lord.”",
+      "suggested_fix": "«kjenner jeg et underlig, fornyet håp om å fortsette å våke og vente på at Herren min skal komme.»",
+      "translation_quote": "«kjenner jeg i slike tider et underlig, fornyet håp om å fortsette å våke etter at Herren min kommer.»"
+    },
+    {
+      "location": "HTML, paragraph 8, Hebrews 12:26–29 quotation",
+      "severity": "major",
+      "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
+      "suggested_fix": "«Når vi nå får et rike som ikke kan rokkes, la oss ta imot nåden, så vi kan tjene Gud på en måte som behager ham, med ærefrykt og gudsfrykt.»",
+      "translation_quote": "«Når vi nå får et rike som ikke kan rokkes, skal vi være takknemlige og tjene Gud slik han vil, med ærefrykt og gudsfrykt.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

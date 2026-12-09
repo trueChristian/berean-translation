@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"he traveled far into the interior\",\"suggested_fix\":\"het hy ver die binneland in gereis\",\"translation_quote\":\"het hy diep die binneland ingetrek\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 281,
+    "content_evidence_truncated": false,
+    "content_sha256": "ba36cc335f16044b90f1736b09ffea2e9efc8e1e662843b8d6a0c4d51fdaef4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 323,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2457
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

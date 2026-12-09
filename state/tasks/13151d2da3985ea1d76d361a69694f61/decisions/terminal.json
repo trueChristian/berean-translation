@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Em que medida os avivamentos neste país...”",
+      "severity": "minor",
+      "source_quote": "“the sheet-anchor of every Government of opinion under heaven”",
+      "suggested_fix": "“a principal âncora de todo governo baseado na opinião sob o céu”",
+      "translation_quote": "“a âncora de salvação de todo governo baseado na opinião sob o céu”"
+    },
+    {
+      "location": "Article, paragraph beginning “Os cristãos são muito menos espirituais...”",
+      "severity": "minor",
+      "source_quote": "“much less prevalent in prayers”",
+      "suggested_fix": "“muito menos eficazes em oração”",
+      "translation_quote": "“muito menos fervorosos em oração”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

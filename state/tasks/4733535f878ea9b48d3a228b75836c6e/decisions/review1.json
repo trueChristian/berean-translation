@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Subtitle",
+      "severity": "major",
+      "source_quote": "“Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly...”",
+      "suggested_fix": "“Karena itu, ingatlah dari mana engkau telah jatuh, bertobatlah, dan lakukanlah lagi perbuatan-perbuatanmu yang semula; jika tidak, Aku akan segera datang kepadamu dan mengambil kaki dianmu dari tempatnya, kecuali jika engkau bertobat. Why. 2:5”",
+      "translation_quote": "“Karena itu, ingatlah betapa dalamnya engkau telah jatuh! Bertobatlah dan lakukanlah lagi apa yang semula kaulakukan. Jika tidak, Aku akan datang kepadamu dan mengambil kaki dianmu dari tempatnya, kecuali jika engkau bertobat. Why. 2:5”"
+    },
+    {
+      "location": "Article, paragraph under “Confessing our shortcomings”",
+      "severity": "major",
+      "source_quote": "“We have dealt deceitfully with God, whose servants we profess to be.”",
+      "suggested_fix": "“Kita telah berlaku curang terhadap Allah, yang kita akui sebagai hamba-Nya.”",
+      "translation_quote": "“Kita telah berlaku curang terhadap Allah, yang kita akui sebagai Tuhan kita.”"
+    },
+    {
+      "location": "Article, paragraph under “Confessing our shortcomings”",
+      "severity": "major",
+      "source_quote": "“We have not made conscience of our work.”",
+      "suggested_fix": "“Kita tidak menjalankan pekerjaan kita dengan sungguh-sungguh.”",
+      "translation_quote": "“Kita tidak menjalankan pekerjaan kita dengan hati nurani yang jernih.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

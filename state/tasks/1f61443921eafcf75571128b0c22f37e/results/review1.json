@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47fec267-f2dc-4c1a-a3c3-7d98a2014288",
+    "response_id": "chatcmpl-EtDi7cWurxG15jx6c23eRBDSAbQHh",
+    "usage": {
+      "completion_tokens": 221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7067
+    }
+  },
+  "received_at": "2026-12-09T18:25:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Brief-aanhaling, paragraaf 2",
+        "severity": "major",
+        "source_quote": "“We will train the bean vines up the poles as they grow, and certainly not before they have trailers.”",
+        "suggested_fix": "Ons sal die boontjieranke teen die pale ophelp namate hulle groei, en beslis nie voordat hulle ranke het nie.",
+        "translation_quote": "“Ons sal die boontierplante teen die pale ophelp namate hulle groei, en beslis nie voordat hulle ranke het nie.”"
+      },
+      {
+        "location": "Brief-aanhaling, paragraaf 6",
+        "severity": "major",
+        "source_quote": "“But we can ‘hoe’ them out before they are even very noticeable.”",
+        "suggested_fix": "Maar ons kan dit “uitskoffel” voordat dit enigsins baie opvallend is.",
+        "translation_quote": "“Maar ons kan dit ‘uit skoffel’ voordat dit enigsins baie opvallend is.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

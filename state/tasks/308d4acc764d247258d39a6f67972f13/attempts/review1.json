@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Prima di entrare nel ministero, secondo paragrafo\",\"severity\":\"major\",\"source_quote\":\"Entering the ministry without respect to a commission from Jesus Christ\",\"suggested_fix\":\"Essere entrati nel ministero senza riguardo per un mandato ricevuto da Gesù Cristo\",\"translation_quote\":\"Essere entrati nel ministero senza riguardo per la chiamata di Gesù Cristo\"},{\"location\":\"Siamo stati pigri\",\"severity\":\"major\",\"source_quote\":\"Even when we have been instant in season, we have not been so out of season\",\"suggested_fix\":\"Anche quando siamo stati pronti nei momenti opportuni, non lo siamo stati in quelli inopportuni\",\"translation_quote\":\"Anche quando siamo stati pronti in ogni occasione, non lo siamo stati fuori tempo\"},{\"location\":\"Siamo stati pigri, citazione biblica\",\"severity\":\"major\",\"source_quote\":\"“For my name’s sake [thou] hast labored, and hast not fainted.” Re. 2:3\",\"suggested_fix\":\"«Per amore del mio nome [tu] hai faticato e non ti sei stancato». Ap. 2:3\",\"translation_quote\":\"«Per amore del mio nome [tu] hai faticato e non ti sei stancato». Re. 2:3\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1159,
+    "content_evidence_truncated": false,
+    "content_sha256": "8af8e59cad0f145eb8f2ff3e39495b8333d2807dac8729e4bee14c11eae4a316",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1144,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17846
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

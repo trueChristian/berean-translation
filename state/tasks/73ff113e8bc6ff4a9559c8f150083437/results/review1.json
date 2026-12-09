@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9cae296f-4e18-460f-b610-c3468a9bef8d",
+    "response_id": "chatcmpl-EtDi1WFjGqFeufFahRKm5LWAQfxk6",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1900,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3811
+    }
+  },
+  "received_at": "2026-12-09T18:25:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “McSins”",
+        "severity": "minor",
+        "source_quote": "McSins, commonly called boo-boos",
+        "suggested_fix": "麦当劳式罪，通常被称为小过错",
+        "translation_quote": "麦当劳式罪行通常被称为小过错"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

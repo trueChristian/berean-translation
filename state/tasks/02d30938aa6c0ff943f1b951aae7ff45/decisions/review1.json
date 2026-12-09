@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Första citatet; stycket som börjar ”När vi tänker på ståthållarens andra taktik”",
+      "severity": "major",
+      "source_quote": "“forty pious youths”; “These forty youths”",
+      "suggested_fix": "Ändra ”fyrtio fromma unga män” till ”fyrtio fromma ungdomar” i citatet och ”Dessa fyrtio unga män” till ”Dessa fyrtio ungdomar” i det senare stycket. Källtexten anger inte att de fyrtio var män.",
+      "translation_quote": "“fyrtio fromma unga män”; “Dessa fyrtio unga män skulle ha hotats”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

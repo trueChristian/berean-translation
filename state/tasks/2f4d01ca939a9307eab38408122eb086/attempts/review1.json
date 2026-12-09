@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final question, paragraph beginning “Does my use…”\",\"severity\":\"major\",\"source_quote\":\"Does my use of the Internet expand the kingdom of God, or detract from it?\",\"suggested_fix\":\"Breek my gebruik van die Internet die koninkryk van God uit, of doen dit afbreuk daaraan? → Help my gebruik van die Internet om die koninkryk van God uit te brei, of doen dit afbreuk daaraan?\",\"translation_quote\":\"Breek my gebruik van die Internet die koninkryk van God uit, of doen dit afbreuk daaraan?\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 572,
+    "content_evidence_truncated": false,
+    "content_sha256": "2e7236a88a752cff47edcd43ce71bb2b4f9d45e7c0b147b8edc46a8fbdda3424",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 371,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5080
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

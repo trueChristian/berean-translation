@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষের আগের অনুচ্ছেদ, জন ক্লাইনের পরিচয়\",\"severity\":\"major\",\"source_quote\":\"“even ultimately giving his life rather than quit serving.”\",\"suggested_fix\":\"“এমনকি সেবা ছেড়ে দেওয়ার পরিবর্তে শেষ পর্যন্ত নিজের জীবন দিয়েছিলেন।”\",\"translation_quote\":\"“এমনকি সেবা করা ছেড়ে দেওয়ার চেয়ে শেষ পর্যন্ত নিজের জীবন দিতেও প্রস্তুত ছিলেন।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 739,
+    "content_evidence_truncated": false,
+    "content_sha256": "6abf842919f565627f73573e3ad24ec07b4f23e780d4e609665b34b531bba4d9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 754,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5157,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 5154
+      },
+      "total_tokens": 5911
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

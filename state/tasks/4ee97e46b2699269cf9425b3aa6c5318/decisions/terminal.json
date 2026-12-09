@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 2",
+      "severity": "minor",
+      "source_quote": "“This miner was a simple-hearted and earnest Christian”",
+      "suggested_fix": "Dieser Bergmann war ein schlichter, aufrichtiger Christ",
+      "translation_quote": "Dieser Bergmann war ein schlichtes, aufrichtiges Christ"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

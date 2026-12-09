@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ta på er mitt ok”",
+      "severity": "minor",
+      "source_quote": "“a burden-free load to pull”",
+      "suggested_fix": "Replace “en börda som är fri från last” with “en börda utan tyngd” to convey the intended image naturally in Swedish.",
+      "translation_quote": "“en börda som är fri från last”"
+    },
+    {
+      "location": "Paragraph beginning “Därför måste han i allt bli lik sina bröder”",
+      "severity": "minor",
+      "source_quote": "“No pain, no gain,” chant the athletes.",
+      "suggested_fix": "Use a more idiomatic Swedish rendering, such as “Ingen möda, ingen framgång”, while preserving the athletes’ chant.",
+      "translation_quote": "”Ingen smärta, ingen vinst”, ropar idrottarna."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

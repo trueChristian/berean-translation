@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 7239
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1094,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 832,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7593,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 7590
+        },
+        "total_tokens": 8687
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Hii ni amri”",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another” / “Confess... Your... Faults...”",
+      "suggested_fix": "Replace “Ungameni dhambi zenu ninyi kwa ninyi” with “Ungameni makosa yenu ninyi kwa ninyi,” and “Dhambi” with “Makosa,” preserving the distinction between faults and sins.",
+      "translation_quote": "“Ungameni dhambi zenu ninyi kwa ninyi” / “Ungameni... Dhambi... Zenu...”"
+    },
+    {
+      "location": "Paragraph beginning “Kumweleza jirani ‘Sue’”",
+      "severity": "major",
+      "source_quote": "“The carnal response is to go by feelings”",
+      "suggested_fix": "Replace “Mwitikio wa kimwili” with “Mwitikio wa kufuata tamaa za mwili” or “Mwitikio wa kibinadamu wa dhambi” to convey the self-centered, fleshly response meant here.",
+      "translation_quote": "“Mwitikio wa kimwili ni kufuata hisia”"
+    }
+  ],
   "id": "58ed8f8cf394d8aa01eca6cb0df00e20",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "swa",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24fea669c240870b395508111b6b7a79ad640c4de8578df09ef215b77d5b4679.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.089104,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

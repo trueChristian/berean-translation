@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Ordspråksboken 19:18-citatet\",\"severity\":\"major\",\"source_quote\":\"“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”\",\"suggested_fix\":\"”Tukta din son (dotter) medan det ännu finns hopp, och skona honom (henne) inte för hans (hennes) gråt.”\",\"translation_quote\":\"”Tukta din son (dotter) medan det ännu finns hopp, och skona inte din själ från hans (hennes) gråt.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 510,
+    "content_evidence_truncated": false,
+    "content_sha256": "70b171696f6e98d4f37fa6f8929e221853451949fe627882bd03593b42e68194",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10410
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الشعرية الثالثة، السطر الرابع",
+      "severity": "major",
+      "source_quote": "To stores of treasures their way shall win.",
+      "suggested_fix": "فسيشقّون طريقهم إلى مخازن الكنوز.",
+      "translation_quote": "فسينالون كنوزاً وفيرة في طريقهم."
+    },
+    {
+      "location": "الفقرة الشعرية الثانية، السطر السادس",
+      "severity": "minor",
+      "source_quote": "And muse on the thought of the joys to come,",
+      "suggested_fix": "ويتأملون أفراح المستقبل،",
+      "translation_quote": "ويتأملون أفراح الآتي،"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

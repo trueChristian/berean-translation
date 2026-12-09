@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "480b1b22-394e-42d2-99ef-ec7cedd963ec",
+    "response_id": "chatcmpl-EtDibfm7E3gqDqpf1vam8zQU44xir",
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2316
+    }
+  },
+  "received_at": "2026-12-09T18:25:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem, line 7",
+        "severity": "minor",
+        "source_quote": "Of myself I am an empty vessel.",
+        "suggested_fix": "I mig själv är jag ett tomt kärl.",
+        "translation_quote": "Av mig själv är jag ett tomt kärl."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

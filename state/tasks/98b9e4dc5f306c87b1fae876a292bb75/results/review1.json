@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ba71067f-3a2d-4847-b24f-38d5b6262c84",
+    "response_id": "chatcmpl-EtDhgMa4dZTqljsr8pv9uyojWmkVe",
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7575
+    }
+  },
+  "received_at": "2026-12-09T18:26:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Jeg sa at jeg ser på ting fra en kirkelederes perspektiv»",
+        "severity": "minor",
+        "source_quote": "“I look at things from the perspective of a church leader”",
+        "suggested_fix": "Jeg sa at jeg ser på ting fra en kirkeleder sitt perspektiv",
+        "translation_quote": "«jeg ser på ting fra en kirkelederes perspektiv»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

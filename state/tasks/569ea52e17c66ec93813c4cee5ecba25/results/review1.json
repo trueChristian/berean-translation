@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0270189f-7832-4fdc-8294-f11e8fb1569a",
+    "response_id": "chatcmpl-EtEHgRNinoHC9InPdJnRppAB1QygP",
+    "usage": {
+      "completion_tokens": 1147,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 784,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4466,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3363,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5613
+    }
+  },
+  "received_at": "2026-12-09T18:25:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you, and you to us”",
+        "suggested_fix": "“हमसे आप तक और आपसे हम तक आत्मिक उन्नति, प्रेरणा और आत्मिक बोझ का मुक्त आदान-प्रदान”",
+        "translation_quote": "“हमसे आप तक और आपसे हम तक आत्मिक उन्नति, प्रेरणा और मन की चिंता का मुक्त आदान-प्रदान”"
+      },
+      {
+        "location": "चीन पर लेखों का उल्लेख",
+        "severity": "minor",
+        "source_quote": "“Radical Chinese House Churches, Pt. 1 & 2”",
+        "suggested_fix": "“मूलगामी चीनी गृह-कलीसियाएँ, भाग 1 और 2”",
+        "translation_quote": "“कट्टरपंथी चीनी घरेलू कलीसियाएँ, भाग 1 और 2”"
+      },
+      {
+        "location": "चीन पर लेखों का उल्लेख",
+        "severity": "minor",
+        "source_quote": "“issues Jan-Feb 2003 & March-April 2003”",
+        "suggested_fix": "“जनवरी-फरवरी 2003 और मार्च-अप्रैल 2003 के अंकों”",
+        "translation_quote": "“जनवरी-फरवरी 2003 और मार्च-अप्रैल 2003 के अंक”"
+      },
+      {
+        "location": "प्रिय मित्रों वाला अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“your ministry”",
+        "suggested_fix": "“आपकी सेवकाई”",
+        "translation_quote": "“आपके सेवकाई”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

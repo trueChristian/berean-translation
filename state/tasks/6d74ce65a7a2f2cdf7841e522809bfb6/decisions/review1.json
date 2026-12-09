@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “This is the church that offers McFellowship”",
+      "severity": "major",
+      "source_quote": "“McFellowship, which is not bonding”",
+      "suggested_fix": "Replace “McComunione” with “McComunione fraterna” or another rendering that conveys fellowship and community, not the sacrament of Communion.",
+      "translation_quote": "“la McComunione, che non consiste nel creare un legame”"
+    },
+    {
+      "location": "HTML, final paragraph",
+      "severity": "minor",
+      "source_quote": "“where the grill is scorching and the deep fry grease super hot”",
+      "suggested_fix": "Change “è caldissimo” to “sono caldissime” to agree with both “la griglia” and “l’olio”; alternatively restructure the sentence so each subject has correct agreement.",
+      "translation_quote": "“la griglia rovente e l’olio per friggere è caldissimo”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ta på er mitt ok”\",\"severity\":\"minor\",\"source_quote\":\"“a burden-free load to pull”\",\"suggested_fix\":\"Replace “en börda som är fri från last” with “en börda utan tyngd” to convey the intended image naturally in Swedish.\",\"translation_quote\":\"“en börda som är fri från last”\"},{\"location\":\"Paragraph beginning “Därför måste han i allt bli lik sina bröder”\",\"severity\":\"minor\",\"source_quote\":\"“No pain, no gain,” chant the athletes.\",\"suggested_fix\":\"Use a more idiomatic Swedish rendering, such as “Ingen möda, ingen framgång”, while preserving the athletes’ chant.\",\"translation_quote\":\"”Ingen smärta, ingen vinst”, ropar idrottarna.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 786,
+    "content_evidence_truncated": false,
+    "content_sha256": "b111b0d6d54897d4096787072508373230110df1cffe15f72313b5df2dfe74e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1110,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 907,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10650
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

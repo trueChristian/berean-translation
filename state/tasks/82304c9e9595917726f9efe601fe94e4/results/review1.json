@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a8f8cfba-8c86-4fe4-8217-35325b5121e6",
+    "response_id": "chatcmpl-EtDi7i0MorqYxaDqZ0eZeHZKZp7u6",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5720
+    }
+  },
+  "received_at": "2026-12-09T18:26:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 5, Anekdote über das Hausmädchen",
+        "severity": "minor",
+        "source_quote": "the housemaid, who was brought to Jesus in my family",
+        "suggested_fix": "das Hausmädchen, das in meiner Familie zu Jesus geführt wurde",
+        "translation_quote": "das Hausmädchen, das in meiner Familie zu Jesus gefunden hat"
+      },
+      {
+        "location": "Absatz 8",
+        "severity": "minor",
+        "source_quote": "jealousy, envy, strife, bigotry, or sectarian spirit",
+        "suggested_fix": "Eifersucht, Neid, Streit, Intoleranz oder einen sektiererischen Geist",
+        "translation_quote": "Eifersucht, Neid, Streit, Engstirnigkeit oder einen sektiererischen Geist"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

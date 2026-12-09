@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "488e3980-6e48-43ec-aa26-705a1f136b34",
+    "response_id": "chatcmpl-EtDhUAdpbX363KZZvl33LezTFEF5m",
+    "usage": {
+      "completion_tokens": 403,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 323,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2457
+    }
+  },
+  "received_at": "2026-12-09T18:25:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "he traveled far into the interior",
+        "suggested_fix": "het hy ver die binneland in gereis",
+        "translation_quote": "het hy diep die binneland ingetrek"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

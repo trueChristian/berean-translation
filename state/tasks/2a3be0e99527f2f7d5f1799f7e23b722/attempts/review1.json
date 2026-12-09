@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“As many of these awakened fathers and mothers have sought to bring their homes under biblical subjection, many have grown hungry for more practical advice and answers to numerous questions.”\",\"suggested_fix\":\"“Veel van deze ontwaakte vaders en moeders hebben ernaar gestreefd hun gezin onder Bijbelse onderwerping te brengen; velen van hen zijn gaan verlangen naar meer praktische raad en antwoorden op talrijke vragen.”\",\"translation_quote\":\"“Veel van deze ontwaakte vaders en moeders zijn hun gezin onder Bijbelse onderwerping gaan brengen en hebben daardoor behoefte gekregen aan meer praktische raad en antwoorden op talrijke vragen.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 779,
+    "content_evidence_truncated": false,
+    "content_sha256": "7562d65feff2cabc9412061f62e687109e2a7f314e4a9ba2a8f8aaf076271e40",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1042,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 858,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8159
+      },
+      "total_tokens": 9204
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

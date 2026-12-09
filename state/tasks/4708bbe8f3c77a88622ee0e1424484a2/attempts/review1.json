@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf surat dari seorang pastor di Illinois\",\"severity\":\"major\",\"source_quote\":\"Your tapes came as a Godsend from friends across the country\",\"suggested_fix\":\"Kaset-kaset Anda merupakan berkat dari Allah melalui teman-teman dari berbagai penjuru negeri\",\"translation_quote\":\"Kaset-kaset Anda merupakan kiriman dari Allah melalui teman-teman dari seberang negeri\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4114446a340e1c396da3269f65493c02659108f2880743b0ece20b18844f6ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3597
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f706016b-8610-4250-a04f-06ed23ebf468",
+    "response_id": "chatcmpl-EtEGUB67OluW9ur7fLq4jk79MTDFa",
+    "usage": {
+      "completion_tokens": 911,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7459,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6356,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8370
+    }
+  },
+  "received_at": "2026-12-09T18:25:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Jakobus 5:16a quotation and the following paragraph",
+        "severity": "major",
+        "source_quote": "“Confess your faults one to another, and pray one for another, that ye may be healed.” / “Confess... Your... Faults...”",
+        "suggested_fix": "Vervang “sondes” in die aanhaling en “Sondes” in die daaropvolgende beklemtoning deur “foute” of “tekortkominge”, sodat die vertaling die breër betekenis van “faults” behou.",
+        "translation_quote": "“Bely julle sondes teenoor mekaar en bid vir mekaar, sodat julle gesond kan word.” / “Bely... Julle... Sondes...”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“T-shirt sales”",
+      "suggested_fix": "استبدل «بيع القمصان ذات الشعارات» بـ«بيع القمصان ذات الأكمام القصيرة» أو «بيع قمصان تي-شيرت» لتجنب إضافة وصف غير موجود في المصدر.",
+      "translation_quote": "«بيع القمصان ذات الشعارات»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

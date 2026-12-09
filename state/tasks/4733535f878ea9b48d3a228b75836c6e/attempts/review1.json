@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Subtitle\",\"severity\":\"major\",\"source_quote\":\"“Remember therefore from whence thou art fallen, and repent, and do the first works; or else I will come unto thee quickly...”\",\"suggested_fix\":\"“Karena itu, ingatlah dari mana engkau telah jatuh, bertobatlah, dan lakukanlah lagi perbuatan-perbuatanmu yang semula; jika tidak, Aku akan segera datang kepadamu dan mengambil kaki dianmu dari tempatnya, kecuali jika engkau bertobat. Why. 2:5”\",\"translation_quote\":\"“Karena itu, ingatlah betapa dalamnya engkau telah jatuh! Bertobatlah dan lakukanlah lagi apa yang semula kaulakukan. Jika tidak, Aku akan datang kepadamu dan mengambil kaki dianmu dari tempatnya, kecuali jika engkau bertobat. Why. 2:5”\"},{\"location\":\"Article, paragraph under “Confessing our shortcomings”\",\"severity\":\"major\",\"source_quote\":\"“We have dealt deceitfully with God, whose servants we profess to be.”\",\"suggested_fix\":\"“Kita telah berlaku curang terhadap Allah, yang kita akui sebagai hamba-Nya.”\",\"translation_quote\":\"“Kita telah berlaku curang terhadap Allah, yang kita akui sebagai Tuhan kita.”\"},{\"location\":\"Article, paragraph under “Confessing our shortcomings”\",\"severity\":\"major\",\"source_quote\":\"“We have not made conscience of our work.”\",\"suggested_fix\":\"“Kita tidak menjalankan pekerjaan kita dengan sungguh-sungguh.”\",\"translation_quote\":\"“Kita tidak menjalankan pekerjaan kita dengan hati nurani yang jernih.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1518,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e3ecf8498aa0a8f9390729ee79b26bd65811360f437758827cbf5f1221d96ef",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 907,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16436,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15333,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17725
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

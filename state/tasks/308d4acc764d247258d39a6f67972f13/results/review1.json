@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71bbf8e8-6a81-49bb-8cc6-f74a067e474f",
+    "response_id": "chatcmpl-EtDiBzmXCLGEVUNyXUSLv4NMoTego",
+    "usage": {
+      "completion_tokens": 1144,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17846
+    }
+  },
+  "received_at": "2026-12-09T18:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Prima di entrare nel ministero, secondo paragrafo",
+        "severity": "major",
+        "source_quote": "Entering the ministry without respect to a commission from Jesus Christ",
+        "suggested_fix": "Essere entrati nel ministero senza riguardo per un mandato ricevuto da Gesù Cristo",
+        "translation_quote": "Essere entrati nel ministero senza riguardo per la chiamata di Gesù Cristo"
+      },
+      {
+        "location": "Siamo stati pigri",
+        "severity": "major",
+        "source_quote": "Even when we have been instant in season, we have not been so out of season",
+        "suggested_fix": "Anche quando siamo stati pronti nei momenti opportuni, non lo siamo stati in quelli inopportuni",
+        "translation_quote": "Anche quando siamo stati pronti in ogni occasione, non lo siamo stati fuori tempo"
+      },
+      {
+        "location": "Siamo stati pigri, citazione biblica",
+        "severity": "major",
+        "source_quote": "“For my name’s sake [thou] hast labored, and hast not fainted.” Re. 2:3",
+        "suggested_fix": "«Per amore del mio nome [tu] hai faticato e non ti sei stancato». Ap. 2:3",
+        "translation_quote": "«Per amore del mio nome [tu] hai faticato e non ti sei stancato». Re. 2:3"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

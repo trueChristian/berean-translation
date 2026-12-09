@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae87a509-830b-45c0-b641-dc24892713ef",
+    "response_id": "chatcmpl-EtE86Jyt4kLJbVpHTjvq8tTzA56B9",
+    "usage": {
+      "completion_tokens": 334,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 247,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2034,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2031
+      },
+      "total_tokens": 2368
+    }
+  },
+  "received_at": "2026-12-09T18:25:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, primo paragrafo",
+        "severity": "minor",
+        "source_quote": "he traveled far into the interior",
+        "suggested_fix": "viaggiò molto addentro nell'entroterra",
+        "translation_quote": "si spinse in viaggio molto addentro nell'entroterra"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

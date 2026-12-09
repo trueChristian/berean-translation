@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e4e91a1-467e-401c-bf42-f7f7e2e8aa96",
+    "response_id": "chatcmpl-EtDhhFOJm3I319NGjfjRqu757E8fb",
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 420,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5147
+    }
+  },
+  "received_at": "2026-12-09T18:25:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stycket om predikan om television",
+        "severity": "major",
+        "source_quote": "There was no blushing about making applications of Bible principles against this tool so effectively used for evil mind control.",
+        "suggested_fix": "Ingen drog sig för att tillämpa Bibelns principer på detta redskap, som används så effektivt för ondskefull tankekontroll.",
+        "translation_quote": "Ingen rodde sig för att tillämpa Bibelns principer på detta redskap, som används så effektivt för ondskefull tankekontroll."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

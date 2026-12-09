@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d288af7b-2e7b-4b45-a01f-047ed315c10e",
+    "response_id": "chatcmpl-EtDiGKK4vgMFOjiuJoe2ZBS7UMd8N",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4927,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3824,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5546
+    }
+  },
+  "received_at": "2026-12-09T18:25:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 8",
+        "severity": "minor",
+        "source_quote": "“this tool so effectively used for evil mind control”",
+        "suggested_fix": "“মন্দ উদ্দেশ্যে মনকে এত কার্যকরভাবে নিয়ন্ত্রণ করতে ব্যবহৃত এই মাধ্যমের বিরুদ্ধে”",
+        "translation_quote": "“মনের ওপর মন্দ প্রভাব বিস্তারের জন্য এত কার্যকরভাবে ব্যবহৃত এই মাধ্যমের বিরুদ্ধে”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

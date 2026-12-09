@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza 1, line 4\",\"severity\":\"minor\",\"source_quote\":\"For You’ve paid the price for me.\",\"suggested_fix\":\"Sebab Engkau telah membayar harga demi aku.\",\"translation_quote\":\"Sebab Engkau telah membayar lunas hargaku.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 301,
+    "content_evidence_truncated": false,
+    "content_sha256": "f20693474f51f5b29ca0775170983e29f4332bd7bdf5525e37c392f5b542ad48",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 375,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2682
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

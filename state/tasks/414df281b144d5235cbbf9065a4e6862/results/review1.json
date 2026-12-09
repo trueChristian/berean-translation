@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97e26d1e-eb06-4952-9e28-b938d1a103ed",
+    "response_id": "chatcmpl-EtDhe6eKaACyY3spJMKCD6NytuZw3",
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 680,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4722
+    }
+  },
+  "received_at": "2026-12-09T18:25:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“the conscience void of offense toward God and man”",
+        "suggested_fix": "“en een geweten dat tegenover God en mensen zuiver is”",
+        "translation_quote": "“en een geweten hebt dat tegenover God en mensen vrij is van aanstoot”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

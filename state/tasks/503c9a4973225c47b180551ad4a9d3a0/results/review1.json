@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd6c2d3c-b75e-430c-972d-0cf3c44c7f65",
+    "response_id": "chatcmpl-EtEHpUhrttTxGNgEY9kJqnaAIwF6R",
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12506,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11403,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13521
+    }
+  },
+  "received_at": "2026-12-09T18:25:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, “God’s rule is, Day by day” 문단",
+        "severity": "major",
+        "source_quote": "“those temptations to self-sufficiency, which work ruin in the rich”",
+        "suggested_fix": "“부자들을 파멸시키는 자기충족의 유혹”처럼, 여기서 말하는 것은 하나님을 의지하지 않는 자기충족의 유혹임을 살려 번역하세요.",
+        "translation_quote": "“부자들을 파멸시키는 자족의 유혹”"
+      },
+      {
+        "location": "본문, “Elijah Also Teaches Us Gentleness Under Provocation” 절 첫 문단",
+        "severity": "major",
+        "source_quote": "“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness”",
+        "suggested_fix": "인용문을 원문에 맞춰 “성령의 열매는 사랑과 기쁨과 화평과 오래 참음과 온유함입니다”처럼 옮기고, 원문에 없는 항목은 덧붙이지 마세요.",
+        "translation_quote": "“성령의 열매는 사랑과 희락과 화평과 오래 참음과 자비와 양선과”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

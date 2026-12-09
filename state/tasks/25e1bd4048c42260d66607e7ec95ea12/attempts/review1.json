@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “Tunawezaje kuhakikisha…”\",\"severity\":\"minor\",\"source_quote\":\"“If God is a king, then we must fulfill His requests.”\",\"suggested_fix\":\"“Ikiwa Mungu ni Mfalme, basi lazima tutimize matakwa yake.”\",\"translation_quote\":\"“Ikiwa Mungu ni Mfalme, basi lazima tutimize maombi yake.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 407,
+    "content_evidence_truncated": false,
+    "content_sha256": "47e25f0fdf73ea760f4815f10f1e7ad9c7b7a2b5eac92f36dead523429449141",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 960,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 841,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8451
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

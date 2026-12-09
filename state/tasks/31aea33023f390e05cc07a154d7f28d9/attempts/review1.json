@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section\",\"severity\":\"major\",\"source_quote\":\"VICTORIOUS CHRISTIAN LIVING\",\"suggested_fix\":\"ПОБЕДОНОСНАЯ ХРИСТИАНСКАЯ ЖИЗНЬ\",\"translation_quote\":\"ПРАВОСЛАВНАЯ ХРИСТИАНСКАЯ ЖИЗНЬ\"},{\"location\":\"Paragraph beginning “The Apostle Paul bore more stress…”\",\"severity\":\"major\",\"source_quote\":\"Beside those things that are without, that which cometh upon me daily, the care of all the churches.\",\"suggested_fix\":\"Кроме внешних испытаний, ежедневно лежит на мне забота о всех церквах.\",\"translation_quote\":\"Кроме посторонних приключений, у меня ежедневно стечение людей, забота о всех церквах.\"},{\"location\":\"Paragraph beginning “Trouble and anguish have taken hold on me…”; Scripture reference\",\"severity\":\"major\",\"source_quote\":\"Psalm 119:143\",\"suggested_fix\":\"Псалом 119:143\",\"translation_quote\":\"Псалом 118:143\"},{\"location\":\"Poem, second stanza\",\"severity\":\"major\",\"source_quote\":\"Any moment of thankfulness / Is a moment of living.\",\"suggested_fix\":\"Каждый миг благодарности — / Миг жизни.\",\"translation_quote\":\"Каждый миг признательности — / Миг жизни и удачи.\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1421,
+    "content_evidence_truncated": false,
+    "content_sha256": "6c2ca79597d80c038a2c5873443520d2822451937e956e18c806dd9e32d700a3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 979,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10408
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

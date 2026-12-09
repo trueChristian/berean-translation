@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Ultima lettera, paragrafo che inizia «Vorreste pregare…»",
+      "severity": "major",
+      "source_quote": "“I listed my web site above; in case you want to read my writings on it.”",
+      "suggested_fix": "«Ho indicato sopra il mio sito web, nel caso vogliate leggere i miei scritti che vi ho pubblicato.»",
+      "translation_quote": "«Ho indicato sopra il mio sito web, nel caso vogliate leggere ciò che vi ho scritto.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

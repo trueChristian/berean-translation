@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a10c9a1-dd03-4585-9498-6e24ee62cc37",
+    "response_id": "chatcmpl-EtEDHCTQjbgvIsfku6TB2ryETRaip",
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8468
+    }
+  },
+  "received_at": "2026-12-09T18:25:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «وهكذا نفرغ مظالمنا»",
+        "severity": "major",
+        "source_quote": "“The carnal response is to go by feelings”",
+        "suggested_fix": "«والاستجابة الجسدية» → «والاستجابة الجسدية الخاطئة» أو «والاستجابة النابعة من الطبيعة البشرية الخاطئة»",
+        "translation_quote": "«والاستجابة الجسدية هي أن نتصرف بدافع المشاعر»"
+      },
+      {
+        "location": "الاقتباس ١ بطرس ٣:٨ والفقرة التي تبدأ «كونوا متواضعين»",
+        "severity": "major",
+        "source_quote": "“be pitiful, be courteous”؛ “‘Be courteous.’ One definition of courteous is ‘marked by respect for, and consideration of, others.’”",
+        "suggested_fix": "استبدلي «متواضعين» في الاقتباس والفقرة بـ«مهذبين» أو «مراعين للآخرين»، وصوغي العبارة لتدل على الاحترام ومراعاة الآخرين، لا التواضع.",
+        "translation_quote": "«مشفقين، متواضعين»؛ ««كونوا متواضعين». ومن معاني التواضع: «إظهار الاحترام للآخرين ومراعاتهم».»"
+      },
+      {
+        "location": "النص البديل للصورة",
+        "severity": "minor",
+        "source_quote": "“Two heart-shaped soaps among purple flowers”",
+        "suggested_fix": "«صابوناَن على شكل قلب بين أزهار بنفسجية»",
+        "translation_quote": "«صابونة على شكل قلب بين أزهار بنفسجية»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

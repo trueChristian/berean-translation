@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第4段",
+      "severity": "major",
+      "source_quote": "After a billion years in hell",
+      "suggested_fix": "将“一千亿年”改为“十亿年”。",
+      "translation_quote": "罪人在地狱里待了一千亿年之后"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

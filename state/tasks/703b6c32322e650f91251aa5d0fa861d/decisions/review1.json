@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Erster Brief, Absatz 2",
+      "severity": "minor",
+      "source_quote": "giving light for our way",
+      "suggested_fix": "und unserem Weg Licht gibt",
+      "translation_quote": "und gibt unserem Weg Licht"
+    },
+    {
+      "location": "Letzter Brief, Absatz 2",
+      "severity": "minor",
+      "source_quote": "All of this said, I wanted this ministry to know",
+      "suggested_fix": "All das wollte ich diesem Dienst mitteilen",
+      "translation_quote": "All das gesagt, wollte ich diesem Dienst mitteilen"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d9ac56d4-53ce-4876-9787-78f871f20f73",
+    "response_id": "chatcmpl-EtDiCwq87Cdnzy9fTKm4PzApLnwoX",
+    "usage": {
+      "completion_tokens": 1054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9248,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8145,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10302
+    }
+  },
+  "received_at": "2026-12-09T18:25:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "Needless to say, we would get glued to the screen",
+        "suggested_fix": "Само собой, мы буквально прилипали к экрану",
+        "translation_quote": "Needless to say — мы буквально прилипали к экрану"
+      },
+      {
+        "location": "Paragraph beginning “At one point of my stay”",
+        "severity": "major",
+        "source_quote": "They had two houses rented side by side where they and the workers lived",
+        "suggested_fix": "У них были арендованные два соседних дома, где жили они и рабочие",
+        "translation_quote": "У них были две сдаваемые в аренду соседние дома, где жили они и рабочие"
+      },
+      {
+        "location": "Opening quotation, Scripture reference",
+        "severity": "major",
+        "source_quote": "(John 5:21)",
+        "suggested_fix": "(Ин. 5:21)",
+        "translation_quote": "(1 Ин. 5:21)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

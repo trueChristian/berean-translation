@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs 1–2",
+      "severity": "major",
+      "source_quote": "“the papists (Roman Catholics.)”; “the deceitful papists”; “the tyrannous papists.”",
+      "suggested_fix": "Replace each use of אפיפיורים with קתולים (or קתולים רומים), including the forms in “האפיפיורים הרמאים” and “האפיפיורים העריצים,” so the text refers to Catholics, not popes.",
+      "translation_quote": "“מידי האפיפיורים (הקתולים הרומים)”; “מידי האפיפיורים הרמאים”; “לאפיפיורים העריצים”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "340324e0-e7ee-4db0-9fc9-87e7fe76bcce",
+    "response_id": "chatcmpl-EtDhjQfUx8ebmKAr6Jlio30CJ7JF4",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13184,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12081,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14052
+    }
+  },
+  "received_at": "2026-12-09T18:25:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, dialogue with Andronicus during the final examination",
+        "severity": "minor",
+        "source_quote": "“They are cursed, who, as the pestilence, and as bloodhounds, turn the whole world upside down”",
+        "suggested_fix": "« Maudits soient-ils, eux qui, tels la peste et des chiens de chasse, bouleversent le monde entier »",
+        "translation_quote": "« Maudits soient-ils, eux qui, tels la peste et des chiens enragés, bouleversent le monde entier »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

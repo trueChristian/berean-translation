@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "开篇引文，括号中的经文出处",
+      "severity": "major",
+      "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+      "suggested_fix": "将出处改为“（约翰一书 5:21）”。引文内容及文章后文都表明这是《约翰一书》5:21，而非《约翰福音》5:21。",
+      "translation_quote": "小子们，你们要自守，远避偶像。阿们。（约翰福音 5:21）"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

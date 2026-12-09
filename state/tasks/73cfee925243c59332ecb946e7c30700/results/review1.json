@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08aa414b-c923-45a8-9327-fe6f403e4ead",
+    "response_id": "chatcmpl-EtEGRWWZfb1JuHbez2uhnHxH2WH6t",
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3870,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2767,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4693
+    }
+  },
+  "received_at": "2026-12-09T18:25:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primo paragrafo, frase 1",
+        "severity": "minor",
+        "source_quote": "“a great and necessary part of the Christian life”",
+        "suggested_fix": "Sostituire «importante» con «grande» per conservare l’enfasi del testo: «una parte grande e necessaria della vita cristiana» (oppure «una parte di grande importanza e necessaria»).",
+        "translation_quote": "«una parte importante e necessaria della vita cristiana»"
+      },
+      {
+        "location": "Sezione «L’intercessione dei genitori», paragrafo 4",
+        "severity": "minor",
+        "source_quote": "“such a prayer life would also mold and dispose the parents’ hearts”",
+        "suggested_fix": "Usare il condizionale, in accordo con l’ipotesi introdotta da «se»: «una simile vita di preghiera plasmerebbe anche il cuore dei genitori e li disporrebbe…»",
+        "translation_quote": "«una simile vita di preghiera plasmerà anche il cuore dei genitori e li disporrà…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

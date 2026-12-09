@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2bcde0fe-3aa6-4b5b-b596-e09d7f3ea583",
+    "response_id": "chatcmpl-EtDhVsRB9wnDvVr2b3opc4ldImQ2j",
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 775,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3524,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2421,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4405
+    }
+  },
+  "received_at": "2026-12-09T18:25:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Liebste christliche Familie Charity“",
+        "severity": "minor",
+        "source_quote": "“the depth of my heart for my family”",
+        "suggested_fix": "„die Tiefe meiner Zuneigung zu euch“",
+        "translation_quote": "„die Tiefe meiner Zuneigung zu meiner Familie“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

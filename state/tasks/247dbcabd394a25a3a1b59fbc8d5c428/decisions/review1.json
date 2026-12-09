@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац под заголовком «Израиль отверг Бога как своего царя», цитата Ос. 13:9–11",
+      "severity": "major",
+      "source_quote": "“O Israel, thou hast destroyed thyself; but in me is thine help. I will be thy king: where is any other that may save thee in all thy cities? and thy judges of whom thou saidst, Give me a king and princes?”",
+      "suggested_fix": "Восстановить пропущенное «Я буду твоим Царём» и передать следующий вопрос без смены смысла, например: «Я буду твоим Царём: где ещё тот, кто мог бы спасти тебя во всех городах твоих? Где судьи твои, о которых ты говорил: “Дай мне царя и князей”?»",
+      "translation_quote": "«Ты погубил себя, Израиль, ибо только во Мне опора твоя. Где же царь твой? Пусть он спасёт тебя во всех городах твоих! Где судьи твои, о которых ты говорил: “Дай мне царя и князей”?»"
+    },
+    {
+      "location": "Последний абзац, цитата Зах. 9:9",
+      "severity": "major",
+      "source_quote": "“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”",
+      "suggested_fix": "Убрать добавленное обращение к дочери Сиона и Иерусалима и точно передать напечатанную цитату, например: «Вот, Царь твой грядёт к тебе: Он праведен и несёт спасение; кроток и едет на ослице, на молодом осле, сыне ослицы».",
+      "translation_quote": "«Ликуй от радости, дщерь Сиона, торжествуй, дщерь Иерусалима: се Царь твой грядёт к тебе, праведный и спасающий, кроткий, сидящий на ослице и на молодом осле, сыне подъяремной»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Bildunterschrift zum zweiten Bild",
+      "severity": "major",
+      "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
+      "suggested_fix": "„Denn ich kenne ihn: Er wird seinen Kindern und seinem Haus nach ihm gebieten, dass sie den Weg des HERRN halten …“ 1. Mose 18,19a",
+      "translation_quote": "„Denn ich habe ihn erkoren, dass er seinen Kindern und seinem Haus nach ihm gebiete, dass sie den Weg des HERRN halten …“ 1. Mose 18,19a"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

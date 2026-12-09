@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third poem stanza, lines 3–4",
+      "severity": "major",
+      "source_quote": "Never a mountain rocky and steep,\nNever a river turbid and deep.",
+      "suggested_fix": "ولم يعدنا قطّ بألّا نلقى جبلًا صخريًا شديدَ الانحدار،\nولا نهرًا عكرًا عميقًا.",
+      "translation_quote": "ولا جبالًا قطّ وعرةً شديدةَ الانحدار،\nولا أنهارًا قطّ عكرةً عميقة."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

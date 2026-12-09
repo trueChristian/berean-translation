@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Letztes Bild, Alt-Text\",\"severity\":\"minor\",\"source_quote\":\"A still life of assorted garden vegetables\",\"suggested_fix\":\"Ein Stillleben mit verschiedenem Gartengemüse\",\"translation_quote\":\"Ein Stillleben mit verschiedenen Gartengemüsen\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 316,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bc0c79c12598dc8781d0282350bf15690c6653a27a0b7308fb0a97978e46833",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6555,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5452,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7279
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

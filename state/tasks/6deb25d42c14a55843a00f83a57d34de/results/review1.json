@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cbd23415-d507-4ad1-928e-9a16e95d2cd4",
+    "response_id": "chatcmpl-EtDhgkWn2X2zGRKQmOvW8efKEy0Z8",
+    "usage": {
+      "completion_tokens": 545,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 430,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8038,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6935,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8583
+    }
+  },
+  "received_at": "2026-12-09T18:25:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Revelation 3:20 quotation",
+        "severity": "major",
+        "source_quote": "If any man hear my <strong>voice</strong>, and open the door,",
+        "suggested_fix": "यदि कोई मेरी <strong>आवाज़</strong> सुनकर द्वार खोले,",
+        "translation_quote": "यदि कोई मेरा <strong>शब्द</strong> सुनकर द्वार खोले,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

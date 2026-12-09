@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c566a5d7-e9c9-4853-8da7-d86bec281712",
+    "response_id": "chatcmpl-EtDhWj2zD2kbSjoYARWcYS5HYWWGA",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3682,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2579,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4448
+    }
+  },
+  "received_at": "2026-12-09T18:25:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “When we fight and war with our brothers”",
+        "severity": "major",
+        "source_quote": "“we have lost the war against self”",
+        "suggested_fix": "Change “अपने स्वार्थ के विरुद्ध युद्ध हार दिया है” to “अपने आप के विरुद्ध युद्ध हार दिया है” so the translation preserves the source’s broader idea of the struggle against self.",
+        "translation_quote": "“हमने अपने स्वार्थ के विरुद्ध युद्ध हार दिया है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

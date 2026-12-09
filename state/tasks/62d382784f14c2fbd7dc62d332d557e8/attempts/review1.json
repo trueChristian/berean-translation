@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final attribution line\",\"severity\":\"major\",\"source_quote\":\"November 2004 Christ Life Ministries Feature Article at\",\"suggested_fix\":\"مقال مميز لشهر نوفمبر 2004، لخدمات حياة المسيح، على\",\"translation_quote\":\"مقال مميز لشهر نوفمبر 2004، منشورات حياة المسيح، على\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "30c74459d6b93570e957aca0710a39233853273ca296d7c23e7e5343f351d14f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 816,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3932
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

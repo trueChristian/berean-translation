@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“as there had been some frost”",
+      "suggested_fix": "“چونکہ کچھ کہرا پڑا تھا” کی جگہ “چونکہ کچھ پالہ پڑا تھا” لکھیں۔",
+      "translation_quote": "“چونکہ کچھ دن پہلے کہرا پڑا تھا”"
+    },
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“the kindled fire was much driven away from the upper part of his body, as he stood at the stake”",
+      "suggested_fix": "اسے یوں درست کریں: “تیز ہوا جلتی آگ کو اس کے جسم کے اوپری حصے سے بہت دور ہٹا دیتی تھی، جب وہ کھمبے کے ساتھ کھڑا تھا۔”",
+      "translation_quote": "“اس کھمبے کے اوپری حصے سے آگ کے شعلوں کو بہت دور لے جاتی تھی جس کے ساتھ وہ کھڑا تھا”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

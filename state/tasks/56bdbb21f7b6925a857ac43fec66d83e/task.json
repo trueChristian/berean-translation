@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 10180
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 969,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 790,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10510,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9407,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11479
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Bildunterschrift zum zweiten Bild",
+      "severity": "major",
+      "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
+      "suggested_fix": "„Denn ich kenne ihn: Er wird seinen Kindern und seinem Haus nach ihm gebieten, dass sie den Weg des HERRN halten …“ 1. Mose 18,19a",
+      "translation_quote": "„Denn ich habe ihn erkoren, dass er seinen Kindern und seinem Haus nach ihm gebiete, dass sie den Weg des HERRN halten …“ 1. Mose 18,19a"
+    }
+  ],
   "id": "56bdbb21f7b6925a857ac43fec66d83e",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "deu",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/84253079e49e8a2673852ea117adf61df972c770a49070ef91f5aa0263a56dd3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.091055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

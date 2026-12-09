@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ae07cdf-09cb-458a-b81a-ff27b26e83e9",
+    "response_id": "chatcmpl-EtDhVt17T9EaWraCRQ09f7fwg3eYs",
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12775
+    }
+  },
+  "received_at": "2026-12-09T18:25:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Galatia 4:30 quotation",
+        "severity": "major",
+        "source_quote": "“the son of the bondwoman shall not be heir with the son of the freewoman.”",
+        "suggested_fix": "Ganti “anak perempuan hamba itu” dan “anak perempuan merdeka” dengan “anak laki-laki hamba itu” dan “anak perempuan merdeka” tidak tepat; gunakan “anak laki-laki hamba itu tidak akan menjadi ahli waris bersama-sama dengan anak laki-laki perempuan merdeka itu.”",
+        "translation_quote": "“anak perempuan hamba itu tidak akan menjadi ahli waris bersama-sama dengan anak perempuan merdeka.”"
+      },
+      {
+        "location": "Penutup, kutipan Ibrani 10:22-24",
+        "severity": "major",
+        "source_quote": "“hold fast the profession of your faith without wavering”",
+        "suggested_fix": "Terjemahkan “pengakuan iman kita” alih-alih “pengakuan tentang pengharapan kita,” misalnya: “berpegang teguh pada pengakuan iman kita tanpa goyah.”",
+        "translation_quote": "“berpegang teguh pada pengakuan tentang pengharapan kita tanpa goyah”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

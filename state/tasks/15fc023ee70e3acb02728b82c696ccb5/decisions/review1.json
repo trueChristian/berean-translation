@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“The ministers of the day had lost their relationship with God”",
+      "suggested_fix": "فقد خدام الدين في ذلك الزمان علاقتهم بالله",
+      "translation_quote": "«فقد الوزراء في ذلك الزمان علاقتهم بالله»"
+    },
+    {
+      "location": "الفقرة الثالثة",
+      "severity": "major",
+      "source_quote": "“It means, ‘to make healthy,’ or ‘to be strengthened.’”",
+      "suggested_fix": "فهي تعني «أن يجعل صحيحًا/معافى» أو «أن يتقوّى».",
+      "translation_quote": "«فهي تعني «أن يجعل صحيحًا» أو «أن يتقوى»»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الرسالة من إيطاليا، الفقرة الثانية",
+      "severity": "major",
+      "source_quote": "Finally I have found a remnant and we have started home-churching since the beginning of November. ... when I receive the messages I listen to them and give a report to the others.",
+      "suggested_fix": "وأخيراً وجدت بقية، وبدأنا إقامة اجتماعات كنسية منزلية منذ بداية نوفمبر. ... لذلك، عندما تصلني العظات المسجلة، أستمع إليها وأقدم تقريراً عنها للآخرين.",
+      "translation_quote": "وأخيراً وجدت بقية، وبدأنا إقامة اجتماعات كنسية منزلية منذ بداية نوفمبر. ... لذلك، عندما تصلني الرسائل، أستمع إليها وأقدم تقريراً عنها للآخرين."
+    },
+    {
+      "location": "الرسالة من تكساس، الفقرة الثانية",
+      "severity": "major",
+      "source_quote": "shining light into darkness so deep it is like the Egyptian plague—it can be felt.",
+      "suggested_fix": "وتضيئون نوراً في ظلام شديد إلى حد أنه أشبه بإحدى ضربات مصر، حتى إنه يمكن الإحساس به.",
+      "translation_quote": "وتضيئون نوراً في ظلام شديد إلى حد أنه أشبه بوباء المصريين—إذ يمكن الإحساس به."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

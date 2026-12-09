@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "33d838d9-f32e-414c-bbfd-0bf1f52c0f3c",
+    "response_id": "chatcmpl-EtEIerTnkXn11GrIUmrDyY9z1DPS6",
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 404,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4660,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3557,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5176
+    }
+  },
+  "received_at": "2026-12-09T18:25:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "Sinners were testified to and invited to come to Christ and the church.",
+        "suggested_fix": "Daar is vir sondaars getuig en hulle is uitgenooi om na Christus en die kerk te kom.",
+        "translation_quote": "Sondaars is aangespreek en uitgenooi om na Christus en die kerk te kom."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

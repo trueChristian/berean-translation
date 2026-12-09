@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second poem stanza, line 4",
+      "severity": "minor",
+      "source_quote": "And I’ll see Thee in Thy pow’r!",
+      "suggested_fix": "och jag ska se dig i din makt!",
+      "translation_quote": "och jag ska se dig i din härlighet!"
+    },
+    {
+      "location": "HTML, third poem stanza, line 3",
+      "severity": "minor",
+      "source_quote": "But I’d reap for it, and dearly;",
+      "suggested_fix": "men jag skulle få betala dyrt för det;",
+      "translation_quote": "men jag skulle få skörda bittert för det;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

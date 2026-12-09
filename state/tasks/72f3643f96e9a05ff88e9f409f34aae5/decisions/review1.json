@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Blockquote, Proverbs 1:32",
+      "severity": "major",
+      "source_quote": "“the prosperity of fools shall destroy them”",
+      "suggested_fix": "Ändra till exempelvis: ”dårarnas välgång ska förgöra dem.”",
+      "translation_quote": "”dårarnas trygghet ska förgöra dem.”"
+    },
+    {
+      "location": "Paragraph 1, final sentence",
+      "severity": "minor",
+      "source_quote": "“Then His words will come to mind:”",
+      "suggested_fix": "Ändra till: ”Då ska hans ord komma för dig:” → ”Då ska du komma att tänka på hans ord:”",
+      "translation_quote": "”Då ska hans ord komma för dig:”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

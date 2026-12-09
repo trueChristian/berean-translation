@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph, address to the unsaved sinner\",\"severity\":\"minor\",\"source_quote\":\"Unsaved Sinner, think what then will be your position\",\"suggested_fix\":\"Ufrelt synder, tenk på hvilken stilling du da vil være i\",\"translation_quote\":\"Ufreiste synder, tenk på hvilken stilling du da vil være i\"},{\"location\":\"Article paragraph, reference to the judgment seat\",\"severity\":\"minor\",\"source_quote\":\"at that Great Judgment seat\",\"suggested_fix\":\"ved det store dommersetet\",\"translation_quote\":\"ved den store dommersetet\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 599,
+    "content_evidence_truncated": false,
+    "content_sha256": "9da7b23935277e720e27119e69eff70ddc07ffd10b2e6d9f576dd6fb4ba7cf3e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2106,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2103
+      },
+      "total_tokens": 2876
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

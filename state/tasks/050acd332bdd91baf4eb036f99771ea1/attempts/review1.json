@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Hebrews 12:26–29 quotation\",\"severity\":\"major\",\"source_quote\":\"“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”\",\"suggested_fix\":\"“Daarom, aangesien ons ’n koninkryk ontvang wat nie geskud kan word nie, laat ons genade hê, sodat ons God welgevallig kan dien met eerbied en godsvrug”\",\"translation_quote\":\"“Daarom, aangesien ons ’n koninkryk ontvang wat nie geskud kan word nie, laat ons dankbaar wees, en God op ’n welgevallige wyse dien met eerbied en godsvrug.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 659,
+    "content_evidence_truncated": false,
+    "content_sha256": "0868538da3fc6c6244271040e2616a3da2a3ce1df62290cdb4ef940264a207c4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 466,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4873,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3770,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5524
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

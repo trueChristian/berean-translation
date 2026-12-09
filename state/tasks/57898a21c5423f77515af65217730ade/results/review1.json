@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ed01cd30-6119-4187-924d-66f703fbc7bb",
+    "response_id": "chatcmpl-EtEJJbzTe4Gd74xQlGCm5SEQwQk6z",
+    "usage": {
+      "completion_tokens": 1023,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 871,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1964,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 861,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2987
+    }
+  },
+  "received_at": "2026-12-09T18:25:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third poem stanza, lines 3–4",
+        "severity": "major",
+        "source_quote": "Never a mountain rocky and steep,\nNever a river turbid and deep.",
+        "suggested_fix": "ولم يعدنا قطّ بألّا نلقى جبلًا صخريًا شديدَ الانحدار،\nولا نهرًا عكرًا عميقًا.",
+        "translation_quote": "ولا جبالًا قطّ وعرةً شديدةَ الانحدار،\nولا أنهارًا قطّ عكرةً عميقة."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

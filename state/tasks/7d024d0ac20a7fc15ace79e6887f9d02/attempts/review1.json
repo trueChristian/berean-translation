@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"अंतिम अनुच्छेद, अय्यूब 33:24 का उद्धरण\",\"severity\":\"minor\",\"source_quote\":\"“Deliver him from going down to the pit: I have found a ransom.”\",\"suggested_fix\":\"“उसे गड्ढे में उतरने से बचा ले; मैंने उसके लिए छुड़ौती पा ली है।”\",\"translation_quote\":\"“उसे गड्ढे में उतरने से बचा ले; मैंने उसके लिए प्रायश्चित-मूल्य पा लिया है।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 684,
+    "content_evidence_truncated": false,
+    "content_sha256": "31360ca179906fc592c29f07aff39e3315b2f0e0153f9d8ba3bef76e7692f959",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2792,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1689,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3602
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

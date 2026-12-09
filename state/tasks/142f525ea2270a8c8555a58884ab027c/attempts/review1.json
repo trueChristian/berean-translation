@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"فقرة «الملء»؛ وفقرة «التقدم أو النجاح»\",\"severity\":\"major\",\"source_quote\":\"“the backslider as one who is filled again with his own ways” / “are badly backslidden”\",\"suggested_fix\":\"استبدل «المرتد» في الفقرة الأولى بـ«المتراجع روحيًا»، واستبدل «ارتدوا بشدة» في الفقرة الثانية بـ«تراجعوا روحيًا بشدة»؛ فالمقصود تراجع المؤمن روحيًا لا ارتداده عن الإيمان.\",\"translation_quote\":\"«المرتد بأنه من يمتلئ ثانيةً بطرقه» / «أو أنهم ارتدوا بشدة»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 749,
+    "content_evidence_truncated": false,
+    "content_sha256": "4aa7d5c465a497ccbff46e41c33877fccab9c7643b9ba9ff94b488da471e3d89",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8721
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

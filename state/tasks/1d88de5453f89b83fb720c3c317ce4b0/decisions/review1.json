@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph quoting Hebrews 12:26–29",
+      "severity": "major",
+      "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
+      "suggested_fix": "Replace «siamo riconoscenti e serviamo Dio in modo a lui gradito» with «abbiamo la grazia di servire Dio in modo a lui gradito, con riverenza e timore» to preserve the source’s reference to grace.",
+      "translation_quote": "«Perciò, poiché riceviamo un regno che non può essere scosso, siamo riconoscenti e serviamo Dio in modo a lui gradito, con riverenza e timore»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

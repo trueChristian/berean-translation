@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "HTML, citazione Proverbi 19:18",
+      "severity": "major",
+      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
+      "suggested_fix": "«Correggi tuo figlio (tua figlia) finché c'è speranza, e non trattenerti per il suo (la sua) pianto».",
+      "translation_quote": "«Correggi tuo figlio (tua figlia) finché c'è speranza, e non risparmiare la tua anima per il suo (la sua) pianto»."
+    },
+    {
+      "location": "HTML, citazione Proverbi 31:30",
+      "severity": "major",
+      "source_quote": "“Favor is deceitful”",
+      "suggested_fix": "«Il fascino è ingannevole»",
+      "translation_quote": "«La grazia è ingannevole»"
+    },
+    {
+      "location": "HTML, citazione 2 Cronache 30:8",
+      "severity": "major",
+      "source_quote": "“yield yourselves unto the LORD”",
+      "suggested_fix": "«sottomettetevi al Signore»",
+      "translation_quote": "«arrendetevi al Signore»"
+    },
+    {
+      "location": "HTML, citazione Proverbi 22:15",
+      "severity": "major",
+      "source_quote": "“the rod of correction shall drive it far from him (her)”",
+      "suggested_fix": "«la verga della correzione la allontanerà da lui (lei)»",
+      "translation_quote": "«la verga della correzione l'allontanerà da lei»"
+    },
+    {
+      "location": "HTML, paragrafo su Jody e lo studio biblico",
+      "severity": "major",
+      "source_quote": "“I believe if I would have stayed I wouldn’t have gotten a troubled conscious.”",
+      "suggested_fix": "«Credo che, se fossi rimasta, non avrei avuto la coscienza turbata»",
+      "translation_quote": "«Credo che, se fossi rimasta, non avrei avuto la coscienza turbata»"
+    },
+    {
+      "location": "HTML, preghiera dopo Proverbi 31:10",
+      "severity": "minor",
+      "source_quote": "“Oh, God may you find me.”",
+      "suggested_fix": "«Oh, Dio, fa’ che tu mi trovi»",
+      "translation_quote": "«Oh, Dio, fa' che tu mi trovi»"
+    },
+    {
+      "location": "HTML, poesia/acrostico SEMINAR",
+      "severity": "major",
+      "source_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”",
+      "suggested_fix": "Preservare l'acrostico SEMINAR con sette voci italiane che inizino rispettivamente con S, E, M, I, N, A e R; per esempio: «S cantare / E incoraggiare / M ricordi / I ispirazione / N nuovo zelo / A accordi / R riposo».",
+      "translation_quote": "«S cantare / E incoraggiamento / M emorie / I spirazione / N uovo zelo / A ccordi / R iposo»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

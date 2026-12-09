@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "96b37e87-7834-4802-ac0b-95d2e0010f71",
+    "response_id": "chatcmpl-EtDhs54TlwF5VJif89LsPZfwYY4J7",
+    "usage": {
+      "completion_tokens": 502,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2085,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 982,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2587
+    }
+  },
+  "received_at": "2026-12-09T18:24:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "“thatched village buildings”",
+        "suggested_fix": "ایک شخص کی تصویر جو چھپر والی دیہاتی عمارتوں کے درمیان چل رہا ہے۔",
+        "translation_quote": "“جھونپڑی نما دیہاتی عمارتوں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

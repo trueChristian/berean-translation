@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "041a4948-5e6f-4bfd-8a4e-df035e21e9eb",
+    "response_id": "chatcmpl-EtDhnkLMAtG2ixwilvPQ8vvtY0KRD",
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 594,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7820,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6717,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8546
+    }
+  },
+  "received_at": "2026-12-09T18:25:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Renouveau, dernière phrase",
+        "severity": "minor",
+        "source_quote": "any person suffering from “cabin fever” ever yearned for spring",
+        "suggested_fix": "Remplacer « mal du chalet » par « mal-être lié au confinement » (ou une formulation équivalente qui évoque l’impatience due à un confinement prolongé).",
+        "translation_quote": "toute personne souffrant du « mal du chalet » n’a jamais aspiré au printemps"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

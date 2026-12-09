@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f509c651-3e19-44f6-9410-d0e3ab70679c",
+    "response_id": "chatcmpl-EtDi8bM8z3s7AYY6hta866fbDidHd",
+    "usage": {
+      "completion_tokens": 941,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24774,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23671,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25715
+    }
+  },
+  "received_at": "2026-12-09T18:25:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Dikten, samtliga strofer",
+        "severity": "major",
+        "source_quote": "“Soon, alas! was his fall, but he died at his post.” The refrain “he died at his post” recurs throughout the poem.",
+        "suggested_fix": "Översätt återkommande “he died at his post” med en trogen formulering, till exempel ”han dog på sin post”. Ändra särskilt ”men på sin post han döpte”, som säger att han döpte någon, och återge även de övriga diktstroferna så att deras betydelse bevaras.",
+        "translation_quote": "”snart, ack! föll han, men på sin post han döpte.” Även andra rader ändrar eller förvränger diktens innehåll, till exempel ”dog på sin post så lätt” och ”hur han dog i landet”."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

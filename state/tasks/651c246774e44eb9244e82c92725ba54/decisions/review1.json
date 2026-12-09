@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe commençant « Le temps a continué de passer »",
+      "severity": "major",
+      "source_quote": "I was very up and down.",
+      "suggested_fix": "J’étais très instable émotionnellement.",
+      "translation_quote": "J’allais très souvent de haut en bas."
+    },
+    {
+      "location": "HTML, paragraphe commençant « Tout est si nouveau ! » — citation de 2 Timothée 1:7",
+      "severity": "major",
+      "source_quote": "of a sound mind.",
+      "suggested_fix": "d’un esprit de maîtrise de soi.",
+      "translation_quote": "et de sagesse."
+    },
+    {
+      "location": "HTML, paragraphe commençant « J’ai été sauvée à l’âge de treize ans »",
+      "severity": "minor",
+      "source_quote": "on February 18th, 1996.",
+      "suggested_fix": "le 18 février 1996.",
+      "translation_quote": "le 18th février 1996."
+    },
+    {
+      "location": "HTML, paragraphe commençant « J’ai épousé mon cher Steve »",
+      "severity": "minor",
+      "source_quote": "on August 31st, 2002.",
+      "suggested_fix": "le 31 août 2002.",
+      "translation_quote": "le 31st août 2002."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

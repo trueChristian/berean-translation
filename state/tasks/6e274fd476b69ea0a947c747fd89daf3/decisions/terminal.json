@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "unlike so many other children overseas",
+      "suggested_fix": "בניגוד לילדים רבים כל כך החיים מעבר לים",
+      "translation_quote": "בניגוד לילדים רבים כל כך בארצות רחוקות"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "the brakes did not work as well as they should have, and they slipped easily",
+      "suggested_fix": "הבלמים שלו לא פעלו כראוי והחליקו בקלות",
+      "translation_quote": "הבלמים שלו לא פעלו כראוי והחליקו בקלות"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

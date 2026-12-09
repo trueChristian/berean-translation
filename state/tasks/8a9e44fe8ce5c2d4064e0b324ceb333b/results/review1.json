@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "491c23d5-959b-48ad-9a0b-ed1f8d107530",
+    "response_id": "chatcmpl-EtDiLQ0vsNBf44rheobBdig57pRov",
+    "usage": {
+      "completion_tokens": 443,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 300,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3449
+    }
+  },
+  "received_at": "2026-12-09T18:26:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning «تحياتي. وصلتني أحدث نسخة»",
+        "severity": "major",
+        "source_quote": "“I also enjoyed the stirring article on the Anabaptists.”",
+        "suggested_fix": "Replace «قائلِي معمودية البالغين» with «الأنابابتست» or «قائلي إعادة المعمودية», preserving the reference to the Anabaptist movement.",
+        "translation_quote": "«وأعجبتني أيضًا المقالة المؤثرة عن قائلِي معمودية البالغين.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

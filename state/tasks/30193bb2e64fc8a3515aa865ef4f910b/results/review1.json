@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71bb1aee-4c68-4833-ac8b-f85fa5e39e70",
+    "response_id": "chatcmpl-EtDhUm9ltei2q44d2luvrtRbCOAKj",
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 603,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7070,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5967,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7814
+    }
+  },
+  "received_at": "2026-12-09T18:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "The Sisters’ Corner",
+        "suggested_fix": "بہنوں کا گوشہ",
+        "translation_quote": "سِسٹرز کارنر"
+      },
+      {
+        "location": "آخری تصویر کا alt متن",
+        "severity": "minor",
+        "source_quote": "A still life of assorted garden vegetables",
+        "suggested_fix": "باغیچے کی مختلف سبزیوں کی ساکن ترتیب",
+        "translation_quote": "باغیچے کی مختلف سبزیوں کا خاموش منظر"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

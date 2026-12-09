@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7eee5be9-b02f-452a-84b4-44b788030cda",
+    "response_id": "chatcmpl-EtEHtBtqJnLm8v4KjUIQPMaQvMYrC",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4556
+    }
+  },
+  "received_at": "2026-12-09T18:25:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 9, kutipan Yakobus 5:16",
+        "severity": "major",
+        "source_quote": "“the fervent prayer of a righteous man availeth much.”",
+        "suggested_fix": "“doa yang tekun dari orang benar besar kuasanya.”",
+        "translation_quote": "“doa orang benar, bila dengan yakin didoakan, sangat besar kuasanya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

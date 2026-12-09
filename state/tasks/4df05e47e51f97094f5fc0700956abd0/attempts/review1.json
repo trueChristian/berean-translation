@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第4段\",\"severity\":\"major\",\"source_quote\":\"After a billion years in hell\",\"suggested_fix\":\"将“一千亿年”改为“十亿年”。\",\"translation_quote\":\"罪人在地狱里待了一千亿年之后\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 283,
+    "content_evidence_truncated": false,
+    "content_sha256": "970d93c492f9f200f2ed7ce9c924ce4b11332a99d242fef3f501baa73d7d1b1f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 654,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7640,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6537,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8388
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

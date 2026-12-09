@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First reader letter\",\"severity\":\"minor\",\"source_quote\":\"I am a 21-year-old girl and I live in England.\",\"suggested_fix\":\"আমার বয়স ২১ বছর, আমি একজন তরুণী এবং ইংল্যান্ডে থাকি।\",\"translation_quote\":\"আমার বয়স ২১, আমি ইংল্যান্ডে থাকি।\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 453,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f091c0d66a69e88d95741153e4bb669249116a5769dcfbc8d550e82346e3158",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4563
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

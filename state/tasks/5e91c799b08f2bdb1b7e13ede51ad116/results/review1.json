@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "37d6f037-3a5c-4375-8dbf-ce71b2f3a19b",
+    "response_id": "chatcmpl-EtDhoMW3YoP703zeNwOcVDXzVJSiJ",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 414,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4401,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3298,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4929
+    }
+  },
+  "received_at": "2026-12-09T18:25:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "“all their particular needs and necessities unto God”",
+        "suggested_fix": "Replace «ανάγκες και ελλείψεις τους» with «συγκεκριμένες ανάγκες τους» to avoid changing necessities into deficiencies.",
+        "translation_quote": "«όλες τις ξεχωριστές ανάγκες και ελλείψεις τους»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

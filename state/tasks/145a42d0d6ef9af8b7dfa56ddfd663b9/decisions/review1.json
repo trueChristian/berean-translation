@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final Scripture quotation (1 Peter 3:7)",
+      "severity": "major",
+      "source_quote": "“... Heirs together of the grace of life, that your prayers be not hindered.”",
+      "suggested_fix": "«... Συγκληρονόμοι της χάρης της ζωής, ώστε να μην εμποδίζονται οι προσευχές σας.»",
+      "translation_quote": "«... Κληρονόμοι μαζί της χάρης της ζωής, για να μην εμποδίζονται οι προσευχές σας.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

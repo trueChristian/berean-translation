@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d297387c-cef9-404d-8fe2-a89a980e4b9b",
+    "response_id": "chatcmpl-EtDi7sPBdM6m2b54vdgEiZ2Gjo2jL",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7858
+    }
+  },
+  "received_at": "2026-12-09T18:24:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Christ wird als König der Könige kommen; Sacharja 9:9-Zitat",
+        "severity": "major",
+        "source_quote": "“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass”",
+        "suggested_fix": "„Siehe, dein König kommt zu dir; gerecht und als Retter, demütig und reitet auf einem Esel …“",
+        "translation_quote": "„Siehe, dein König kommt zu dir; gerecht und siegreich ist er, demütig und reitet auf einem Esel …“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poème, ligne « Afin que… »",
+      "severity": "major",
+      "source_quote": "That I may dethrone self in my heart and make Him King,",
+      "suggested_fix": "Afin que je détrône le moi dans mon cœur et que je fasse du Christ mon roi,",
+      "translation_quote": "Afin que je détrône le moi dans mon cœur et que je le fasse roi,"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

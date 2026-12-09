@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "db80a405-8f97-4ba1-8b0b-804e26fcef6b",
+    "response_id": "chatcmpl-EtE7jWiD6OV8htDtSYh5F61UYP1YF",
+    "usage": {
+      "completion_tokens": 853,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2716,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2713
+      },
+      "total_tokens": 3569
+    }
+  },
+  "received_at": "2026-12-09T18:25:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2, kalimat kutipan tentang apa yang dilakukan Yesus",
+        "severity": "minor",
+        "source_quote": "“that is what the blessed Jesus has done for me”",
+        "suggested_fix": "“itulah yang telah dilakukan Yesus yang penuh berkat bagiku”",
+        "translation_quote": "“itulah yang telah dilakukan Yesus yang terpuji bagiku”"
+      },
+      {
+        "location": "Paragraf 2, kiasan tentang penyelamatan dari api",
+        "severity": "minor",
+        "source_quote": "“thus snatching me as a brand from the burning”",
+        "suggested_fix": "“sehingga menyelamatkanku seperti sepotong kayu yang ditarik dari api”",
+        "translation_quote": "“sehingga merenggutku seperti kayu yang terbakar dari dalam api”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

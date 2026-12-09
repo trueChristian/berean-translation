@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “They have been urged to repent”",
+      "severity": "major",
+      "source_quote": "“to repent, before they have really understood the nature and desert of sin”",
+      "suggested_fix": "Vervang “de aard en de verdienste van de zonde” door “de aard en de strafwaardigheid van de zonde”.",
+      "translation_quote": "“berouw te hebben voordat ze de aard en de verdienste van de zonde werkelijk begrepen”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Christians are much less spiritual”",
+      "severity": "minor",
+      "source_quote": "“much less prevalent in prayers”",
+      "suggested_fix": "Vervang “veel minder volhardend in gebed” door “veel minder krachtig in het gebed”.",
+      "translation_quote": "“veel minder volhardend in gebed”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

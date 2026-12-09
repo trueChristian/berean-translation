@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,53 @@
         },
         "total_tokens": 16974
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1194,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 885,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17328,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16225,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18522
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "The Preachers Confess!",
+      "suggested_fix": "مناد اعتراف کرتے ہیں!",
+      "translation_quote": "مناد توبہ کا اقرار کرتے ہیں!"
+    },
+    {
+      "location": "خدا سے زیادہ عیش و عشرت کو عزیز رکھنا، پیراگراف 1",
+      "severity": "minor",
+      "source_quote": "Confession in secret much slighted, even of those things whereof we are convicted.",
+      "suggested_fix": "خلوت میں اقرار کو بہت کم اہمیت دینا، حتیٰ کہ اُن باتوں کا بھی جن پر ہمیں ملامت کی گئی ہے۔",
+      "translation_quote": "خلوت میں اقرار کو بہت کم اہمیت دینا، حتیٰ کہ ان باتوں کا بھی جن کے بارے میں ہمیں قائل کیا گیا ہے۔"
+    },
+    {
+      "location": "مخالفین کے بارے میں رویہ، پیراگراف 4",
+      "severity": "minor",
+      "source_quote": "Not knowing how to speak with the tongue of the learned a word in season to the weary.",
+      "suggested_fix": "تھکے ماندوں کے لیے وقت پر موزوں بات کہنے کا سلیقہ نہ ہونا۔",
+      "translation_quote": "تھکے ماندوں سے بروقت بات کرنے کے لیے سیکھے ہوئے کی زبان سے موزوں بات کہنا نہیں جانتے۔"
+    }
+  ],
+  "finished_at": "2026-12-09T18:26:16+00:00",
   "id": "9d76c660df4f6234ea07c3a832e0f89f",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "urd",
@@ -120,9 +162,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e503e9c83bd9ebf0b4095ea95aab80340b17ade835640f6f45781265ae0f745f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +182,7 @@
     "total_reserved_usd": 0.132132,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

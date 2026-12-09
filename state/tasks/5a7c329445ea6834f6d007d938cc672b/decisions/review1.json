@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "پیراگراف: ’’ہمارا دشمن عدم تحفظ…‘‘؛ اختتامی پیراگراف: ’’شفافیت۔ رابطہ۔‘‘",
+      "severity": "major",
+      "source_quote": "“He provides a faultless, impenetrable helmet…”; “Take off your helmet, sister.”",
+      "suggested_fix": "پہلے مقام پر ’’وہ ہمیں دیوار سے سر ذرا سا باہر نکالنے کے وقت ایک بے عیب، ناقابلِ نفوذ خوذ فراہم کرتا ہے۔‘‘ اور اختتامی پیراگراف میں ’’بہن، اپنا خوذ اتار دو۔‘‘ لکھیں۔",
+      "translation_quote": "’’وہ ہمیں بے عیب اور ناقابلِ نفوذ خودی کا ایک خود فراہم کرتا ہے‘‘؛ ’’بہن، اپنا خود اتار دو۔‘‘"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

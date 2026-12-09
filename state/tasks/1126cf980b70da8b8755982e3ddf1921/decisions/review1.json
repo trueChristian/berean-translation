@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Hele denne virksomheten…”",
+      "severity": "major",
+      "source_quote": "“whatever stray dollars happen to be left in the wallet”",
+      "suggested_fix": "“de dollarene som tilfeldigvis ligger igjen i lommeboka”",
+      "translation_quote": "“de kronene som tilfeldigvis ligger igjen i lommeboka”"
+    },
+    {
+      "location": "Paragraph beginning “McKirken bemannes…”",
+      "severity": "minor",
+      "source_quote": "“hastily hired, part-timers”",
+      "suggested_fix": "“raskt ansatte deltidsarbeidere”",
+      "translation_quote": "“hastig ansatte deltidsarbeidere”"
+    },
+    {
+      "location": "Subtitle",
+      "severity": "minor",
+      "source_quote": "“Our culture demands convenience Christianity.”",
+      "suggested_fix": "“Kulturen vår krever bekvemmelighetskristendom.”",
+      "translation_quote": "“Kulturen vår krever kristendom som er bekvem.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पाँचवें अनुच्छेद के बाद का अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"Sinners were testified to and invited to come to Christ and the church.\",\"suggested_fix\":\"पापियों को सुसमाचार की गवाही दी गई और उन्हें मसीह तथा कलीसिया के पास आने का निमंत्रण दिया गया।\",\"translation_quote\":\"पापियों के बारे में गवाही दी गई और उन्हें मसीह तथा कलीसिया के पास आने का निमंत्रण दिया गया।\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 809,
+    "content_evidence_truncated": false,
+    "content_sha256": "eb4d6a0533ad397a1092d7050d5e281f308620c321839f105ca466fe3608931a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 600,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5452
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

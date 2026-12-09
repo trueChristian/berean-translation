@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74689931-ff77-4887-a0f5-75397a55c065",
+    "response_id": "chatcmpl-EtDiXQ5GHGuKQ48ZfEHVEPDP1lcJv",
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 361,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2958
+    }
+  },
+  "received_at": "2026-12-09T18:25:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "major",
+        "source_quote": "“There is the umbilical cord that nourishes us. ... The umbilical cord is much too short.”",
+        "suggested_fix": "Replace both instances of “kitovu” with “kamba ya kitovu” to specify the umbilical cord.",
+        "translation_quote": "“Kuna kitovu kinachotulisha. ... Kitovu ni kifupi mno.”"
+      },
+      {
+        "location": "HTML, paragraph 12",
+        "severity": "major",
+        "source_quote": "“...or feel how she caresses our world.”",
+        "suggested_fix": "Replace “anavyoupa ulimwengu wetu mapenzi” with “anavyoubembeleza ulimwengu wetu” to convey caressing the world.",
+        "translation_quote": "“...au kuhisi jinsi anavyoupa ulimwengu wetu mapenzi.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

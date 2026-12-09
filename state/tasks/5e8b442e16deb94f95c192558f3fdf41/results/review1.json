@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ce1050e9-ffa7-43ff-b931-be26e39ca5ee",
+    "response_id": "chatcmpl-EtE5Ew5a6cLwTh59WlynvXlWr2evg",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 726,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7023
+      },
+      "total_tokens": 7885
+    }
+  },
+  "received_at": "2026-12-09T18:25:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "What Gospel Are We Living?",
+        "suggested_fix": "Каким Евангелием мы живём?",
+        "translation_quote": "Какому Евангелию мы следуем?"
+      },
+      {
+        "location": "Opening quotation",
+        "severity": "minor",
+        "source_quote": "known and read of all men",
+        "suggested_fix": "известное и читаемое всеми",
+        "translation_quote": "узнаваемое и читаемое всеми"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

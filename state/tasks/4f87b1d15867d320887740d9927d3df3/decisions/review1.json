@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph",
+      "severity": "minor",
+      "source_quote": "“edification, inspiration and burden from us to you”",
+      "suggested_fix": "Αποδώστε το “burden” ως «έντονο ενδιαφέρον» ή «μέριμνα», όχι ως «ενδιαφέροντος» χωρίς τη συγκεκριμένη απόχρωση.",
+      "translation_quote": "«οικοδομής, έμπνευσης και ενδιαφέροντος από εμάς προς εσάς»"
+    },
+    {
+      "location": "HTML, επιστολή από την Αγγλία",
+      "severity": "minor",
+      "source_quote": "“I wear hanging veils and cape dresses and jumpers.”",
+      "suggested_fix": "Αντικαταστήστε το «φούτερ» με «πουλόβερ», που αποδίδει εδώ το βρετανικό “jumpers”.",
+      "translation_quote": "«Φοράω μακριά πέπλα και φορέματα με κάπα, καθώς και φούτερ.»"
+    },
+    {
+      "location": "HTML, επιστολή από το Τέξας",
+      "severity": "major",
+      "source_quote": "“to-big-to-be-pure ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective ‘church programs’”",
+      "suggested_fix": "Αναδιατυπώστε το επίμαχο σημείο ώστε να διατηρείται ότι πλήθος καλοπροαίρετων αλλά παραπλανημένων διακονιών απορροφάται καθημερινά από τα αναποτελεσματικά «εκκλησιαστικά προγράμματα», π.χ. «ούτε σε διακονίες τόσο μεγάλες που δεν μπορούν να παραμείνουν αγνές—διακονίες που καθημερινά απορροφούν πλήθος καλοπροαίρετων αλλά παραπλανημένων έργων στη μάζα των “εκκλησιαστικών προγραμμάτων” που δεν είναι πλέον αποτελεσματικά».",
+      "translation_quote": "«σε τέτοιες διακονίες καταλήγουν καθημερινά πλήθη καλοπροαίρετων, αλλά παραπλανημένων έργων, που απορροφώνται από τη μάζα των “εκκλησιαστικών προγραμμάτων” που δεν είναι πλέον αποτελεσματικά»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

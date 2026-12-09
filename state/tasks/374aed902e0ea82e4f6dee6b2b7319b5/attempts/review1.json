@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, quinta strofa, primo verso\",\"severity\":\"minor\",\"source_quote\":\"Use me, fill me, and possess me,\",\"suggested_fix\":\"Usami, riempimi e prendi possesso di me,\",\"translation_quote\":\"Usami, riempimi e prendimi possesso,\"},{\"location\":\"Testo alternativo dell’immagine\",\"severity\":\"minor\",\"source_quote\":\"An autumn forest path framed by vivid red and orange trees\",\"suggested_fix\":\"Un sentiero in un bosco autunnale, incorniciato da alberi dai vivaci colori rossi e arancioni\",\"translation_quote\":\"Un sentiero in un bosco autunnale, incorniciato da vividi alberi rossi e arancioni\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 660,
+    "content_evidence_truncated": false,
+    "content_sha256": "8072f4a22ad48594724ea617b380a1b3899fcbb3f342cd32e4edb1e47969c31b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 648,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2823
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

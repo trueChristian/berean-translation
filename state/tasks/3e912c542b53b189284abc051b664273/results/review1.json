@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "206f3a33-d978-4538-8ace-eaa65901f0a4",
+    "response_id": "chatcmpl-EtDi34wLhj41I5Ux9cdLLfi2EeYDY",
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10123,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9020,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11105
+    }
+  },
+  "received_at": "2026-12-09T18:25:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4, quotation from the book’s back cover",
+        "severity": "minor",
+        "source_quote": "“The Pursuit of Godly Seed is an inspiring manual”",
+        "suggested_fix": "«Η επιδίωξη ευσεβούς απογόνου είναι ένα εμπνευσμένο εγχειρίδιο»",
+        "translation_quote": "«Το Η επιδίωξη ευσεβούς απογόνου είναι ένα εμπνευσμένο εγχειρίδιο»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

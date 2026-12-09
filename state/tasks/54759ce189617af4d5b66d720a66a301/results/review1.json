@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01bca987-2062-4f82-a39f-9338bd05017b",
+    "response_id": "chatcmpl-EtDiAMIJ5FOX3hN8KL9vluzw6ycDZ",
+    "usage": {
+      "completion_tokens": 390,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 306,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1905,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 802,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2295
+    }
+  },
+  "received_at": "2026-12-09T18:25:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 2",
+        "severity": "minor",
+        "source_quote": "“his master’s fatal illness”",
+        "suggested_fix": "„dass sein Herr todkrank sei“",
+        "translation_quote": "„dass sein Herr unheilbar krank sei“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "正文第3段",
+      "severity": "major",
+      "source_quote": "He trusts the Holy Spirit to bring effective conviction to both the principles and their applications.",
+      "suggested_fix": "将“使人对这些原则及其应用产生有效的 conviction”改为“使人对这些原则及其应用都深受责备并信服”。",
+      "translation_quote": "他信靠圣灵，使人对这些原则及其应用产生有效的 conviction。"
+    },
+    {
+      "location": "正文第13段，罗马书16:26引文",
+      "severity": "major",
+      "source_quote": "with an urgency that commands unto “the obedience of faith.” Ro. 16:26",
+      "suggested_fix": "将“呼召人‘顺服真道’”改为“呼召人‘顺服信心’”或“呼召人‘有信心的顺服’”。",
+      "translation_quote": "并带着迫切感，呼召人“顺服真道”。罗马书16:26"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

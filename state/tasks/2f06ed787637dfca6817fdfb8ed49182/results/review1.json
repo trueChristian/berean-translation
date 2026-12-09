@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "35771b9e-2ed3-4d62-b402-aebdf3da14cc",
+    "response_id": "chatcmpl-EtDhUnsaKEnhGPlLyCtbbYzvkpfcC",
+    "usage": {
+      "completion_tokens": 433,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 359,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2334
+    }
+  },
+  "received_at": "2026-12-09T18:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Prayer for Quiet Time",
+        "suggested_fix": "शांत समय की प्रार्थना",
+        "translation_quote": "एकांत के समय की प्रार्थना"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

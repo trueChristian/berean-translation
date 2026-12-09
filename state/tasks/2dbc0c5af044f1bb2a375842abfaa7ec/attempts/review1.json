@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“There is the umbilical cord that nourishes us. ... The umbilical cord is much too short.”\",\"suggested_fix\":\"Replace both instances of “kitovu” with “kamba ya kitovu” to specify the umbilical cord.\",\"translation_quote\":\"“Kuna kitovu kinachotulisha. ... Kitovu ni kifupi mno.”\"},{\"location\":\"HTML, paragraph 12\",\"severity\":\"major\",\"source_quote\":\"“...or feel how she caresses our world.”\",\"suggested_fix\":\"Replace “anavyoupa ulimwengu wetu mapenzi” with “anavyoubembeleza ulimwengu wetu” to convey caressing the world.\",\"translation_quote\":\"“...au kuhisi jinsi anavyoupa ulimwengu wetu mapenzi.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 761,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ce42c25fc0f26e4b25d238e8ecd122d7e5beed4e5468cbce0db63751096a6ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 361,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2388,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1285,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2958
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

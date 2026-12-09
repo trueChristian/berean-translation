@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "40161295-c61d-4911-ac2b-25cd147b8094",
+    "response_id": "chatcmpl-EtDhUQOqAqea5jkDqxQf2abvgkscF",
+    "usage": {
+      "completion_tokens": 771,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2073,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3947
+    }
+  },
+  "received_at": "2026-12-09T18:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden”",
+        "suggested_fix": "“روحانی تقویت، ترغیب اور دل کا بوجھ”",
+        "translation_quote": "“اصلاح، ترغیب اور دل کا بوجھ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

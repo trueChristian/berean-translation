@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b341d02-b449-4bfd-b258-880390659bc5",
+    "response_id": "chatcmpl-EtE7ah7wCoWjPCKjYW5NQcT20cslE",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4407
+      },
+      "total_tokens": 5269
+    }
+  },
+  "received_at": "2026-12-09T18:26:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第3段",
+        "severity": "major",
+        "source_quote": "He trusts the Holy Spirit to bring effective conviction to both the principles and their applications.",
+        "suggested_fix": "将“使人对这些原则及其应用产生有效的 conviction”改为“使人对这些原则及其应用都深受责备并信服”。",
+        "translation_quote": "他信靠圣灵，使人对这些原则及其应用产生有效的 conviction。"
+      },
+      {
+        "location": "正文第13段，罗马书16:26引文",
+        "severity": "major",
+        "source_quote": "with an urgency that commands unto “the obedience of faith.” Ro. 16:26",
+        "suggested_fix": "将“呼召人‘顺服真道’”改为“呼召人‘顺服信心’”或“呼召人‘有信心的顺服’”。",
+        "translation_quote": "并带着迫切感，呼召人“顺服真道”。罗马书16:26"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

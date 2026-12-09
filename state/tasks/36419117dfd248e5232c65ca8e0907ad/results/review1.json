@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "52a2d2d5-1965-4f56-b1fe-29a18e0d9ea0",
+    "response_id": "chatcmpl-EtDhw2ADtWhfklupnGr2TauCRCSbB",
+    "usage": {
+      "completion_tokens": 496,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 408,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2268,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1165,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2764
+    }
+  },
+  "received_at": "2026-12-09T18:25:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, first stanza",
+        "severity": "minor",
+        "source_quote": "Today I claim victory over Satan by putting on",
+        "suggested_fix": "Vandag eis ek die oorwinning oor Satan deur",
+        "translation_quote": "Vandag behaal ek die oorwinning oor Satan deur"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

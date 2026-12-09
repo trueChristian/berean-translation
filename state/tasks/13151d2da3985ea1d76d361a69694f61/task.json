@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 9984
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 786,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 606,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10338,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9235,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11124
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Em que medida os avivamentos neste país...”",
+      "severity": "minor",
+      "source_quote": "“the sheet-anchor of every Government of opinion under heaven”",
+      "suggested_fix": "“a principal âncora de todo governo baseado na opinião sob o céu”",
+      "translation_quote": "“a âncora de salvação de todo governo baseado na opinião sob o céu”"
+    },
+    {
+      "location": "Article, paragraph beginning “Os cristãos são muito menos espirituais...”",
+      "severity": "minor",
+      "source_quote": "“much less prevalent in prayers”",
+      "suggested_fix": "“muito menos eficazes em oração”",
+      "translation_quote": "“muito menos fervorosos em oração”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:25:04+00:00",
   "id": "13151d2da3985ea1d76d361a69694f61",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "por",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/64a7a2d3b8aa4c845828cb5473f99d8a6a988612fb263edb747474442bc62eb0.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.091924,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "7df891d368d0227b4ea002cc386eb9e213b28e4da490ba27e68260d5398b2b9e",
   "translation_model_actual": "gpt-6-luna"

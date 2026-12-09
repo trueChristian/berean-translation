@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c37b26c4-ccea-44ff-9c24-fb210217d5b0",
+    "response_id": "chatcmpl-EtDhWpZgIGMKPj9zMqJdbxpVfQaI7",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11678
+    }
+  },
+  "received_at": "2026-12-09T18:26:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“T-shirt sales”",
+        "suggested_fix": "استبدل «بيع القمصان ذات الشعارات» بـ«بيع القمصان ذات الأكمام القصيرة» أو «بيع قمصان تي-شيرت» لتجنب إضافة وصف غير موجود في المصدر.",
+        "translation_quote": "«بيع القمصان ذات الشعارات»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

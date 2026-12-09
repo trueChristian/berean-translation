@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Hii ni amri”",
+      "severity": "major",
+      "source_quote": "“Confess your faults one to another” / “Confess... Your... Faults...”",
+      "suggested_fix": "Replace “Ungameni dhambi zenu ninyi kwa ninyi” with “Ungameni makosa yenu ninyi kwa ninyi,” and “Dhambi” with “Makosa,” preserving the distinction between faults and sins.",
+      "translation_quote": "“Ungameni dhambi zenu ninyi kwa ninyi” / “Ungameni... Dhambi... Zenu...”"
+    },
+    {
+      "location": "Paragraph beginning “Kumweleza jirani ‘Sue’”",
+      "severity": "major",
+      "source_quote": "“The carnal response is to go by feelings”",
+      "suggested_fix": "Replace “Mwitikio wa kimwili” with “Mwitikio wa kufuata tamaa za mwili” or “Mwitikio wa kibinadamu wa dhambi” to convey the self-centered, fleshly response meant here.",
+      "translation_quote": "“Mwitikio wa kimwili ni kufuata hisia”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

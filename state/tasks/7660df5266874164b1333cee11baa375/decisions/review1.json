@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second poem stanza, final line",
+      "severity": "minor",
+      "source_quote": "And I’ll see Thee in Thy pow’r!",
+      "suggested_fix": "και θα Σε δω με όλη τη δύναμή Σου!",
+      "translation_quote": "και θα Σε δω μέσα στη δύναμή Σου!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

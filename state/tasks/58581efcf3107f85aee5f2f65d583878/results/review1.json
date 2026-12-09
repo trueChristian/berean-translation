@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f37cc7ef-3c10-43b5-9d00-f6c6aa239fb7",
+    "response_id": "chatcmpl-EtE7QpoVXDOPBOKI91WxnYEwflHBx",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3032,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3029
+      },
+      "total_tokens": 3945
+    }
+  },
+  "received_at": "2026-12-09T18:25:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "Each McPrayer is centered on temporal and material things",
+        "suggested_fix": "Varje McBön kretsar kring tidsbundna och materiella saker",
+        "translation_quote": "Varje McBön kretsar kring det världsliga och materiella"
+      },
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "minor",
+        "source_quote": "who majored in pop psychology",
+        "suggested_fix": "som hade populärpsykologi som huvudämne",
+        "translation_quote": "som har läst populärpsykologi"
+      },
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "but not taken too seriously",
+        "suggested_fix": "men tas inte alltför allvarligt",
+        "translation_quote": "men tas inte på allvar"
+      },
+      {
+        "location": "HTML, paragraph 1",
+        "severity": "minor",
+        "source_quote": "so that you can add your own spiritual thoughts",
+        "suggested_fix": "så att du kan skriva ner dina egna andliga tankar",
+        "translation_quote": "så att du kan skriva till dina egna andliga tankar"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

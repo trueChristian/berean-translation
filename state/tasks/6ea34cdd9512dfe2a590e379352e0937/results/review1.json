@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b1af362-dfb0-4e55-960b-d2a9064c4564",
+    "response_id": "chatcmpl-EtDhjdgRq7v2GaYcD8tWAMrwFazDG",
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9623
+    }
+  },
+  "received_at": "2026-12-09T18:25:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo che inizia «Che Dio richiami la nostra attenzione…»",
+        "severity": "minor",
+        "source_quote": "“May he save us from one day waking up…”",
+        "suggested_fix": "Sostituire «dal svegliarci» con «dallo svegliarci».",
+        "translation_quote": "«Che ci risparmi dal svegliarci un giorno…»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

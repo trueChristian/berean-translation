@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 3\",\"severity\":\"minor\",\"source_quote\":\"I found myself putt-ing along on our small, Ford 8N tractor\",\"suggested_fix\":\"saya mendapati diri sedang melaju perlahan dengan traktor kecil Ford 8N kami\",\"translation_quote\":\"saya mendapati diri saya berjalan perlahan dengan traktor kecil Ford 8N kami\"},{\"location\":\"Paragraf 9\",\"severity\":\"minor\",\"source_quote\":\"with almost no brakes\",\"suggested_fix\":\"dengan rem yang hampir tidak pakem\",\"translation_quote\":\"dengan rem yang hampir tidak berfungsi\"},{\"location\":\"Paragraf 10\",\"severity\":\"minor\",\"source_quote\":\"I jabbed the starter button\",\"suggested_fix\":\"Saya menekan tombol starter dengan cepat\",\"translation_quote\":\"Saya menekan tombol starter\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 778,
+    "content_evidence_truncated": false,
+    "content_sha256": "614cf7cf53f3146a213dfbb16856a6d4d987e791854e238e9d1a67cc24a8420b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 193,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3507,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2404,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3700
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

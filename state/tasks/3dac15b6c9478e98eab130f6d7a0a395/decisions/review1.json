@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "첫 번째 이미지 alt 텍스트",
+      "severity": "minor",
+      "source_quote": "“a bag”",
+      "suggested_fix": "“드라이브스루 표지판 아래에서 직원이 가방을 건네고 있다.”처럼 ‘봉투’를 ‘가방’으로 바꾸어 주세요.",
+      "translation_quote": "“직원이 봉투를 건네고 있다.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

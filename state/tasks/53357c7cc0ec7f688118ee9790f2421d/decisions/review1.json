@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation, Scripture reference",
+      "severity": "major",
+      "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+      "suggested_fix": "इस उद्धरण का संदर्भ 1 यूहन्ना 5:21 है; इसे “(1 यूहन्ना 5:21)” करें।",
+      "translation_quote": "हे छोटे बालको, अपने आप को मूर्तियों से बचाए रखो। आमीन। (यूहन्ना 5:21)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

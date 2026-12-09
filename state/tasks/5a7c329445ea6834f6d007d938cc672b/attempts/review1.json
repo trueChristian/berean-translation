@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پیراگراف: ’’ہمارا دشمن عدم تحفظ…‘‘؛ اختتامی پیراگراف: ’’شفافیت۔ رابطہ۔‘‘\",\"severity\":\"major\",\"source_quote\":\"“He provides a faultless, impenetrable helmet…”; “Take off your helmet, sister.”\",\"suggested_fix\":\"پہلے مقام پر ’’وہ ہمیں دیوار سے سر ذرا سا باہر نکالنے کے وقت ایک بے عیب، ناقابلِ نفوذ خوذ فراہم کرتا ہے۔‘‘ اور اختتامی پیراگراف میں ’’بہن، اپنا خوذ اتار دو۔‘‘ لکھیں۔\",\"translation_quote\":\"’’وہ ہمیں بے عیب اور ناقابلِ نفوذ خودی کا ایک خود فراہم کرتا ہے‘‘؛ ’’بہن، اپنا خود اتار دو۔‘‘\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 875,
+    "content_evidence_truncated": false,
+    "content_sha256": "d6b8c4c6303253354009253f709c1ced88146991411831ffe2db09bdb20ddab9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7966
+      },
+      "total_tokens": 8838
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

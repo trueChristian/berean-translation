@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d0ebc04-c6c2-42df-accc-3dabe5d6053f",
+    "response_id": "chatcmpl-EtDhrskgjBFU8vIfAfTh5ayb9cOL3",
+    "usage": {
+      "completion_tokens": 976,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13106,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15185
+    }
+  },
+  "received_at": "2026-12-09T18:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पहला मुख्य अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "“Three men, Tharacus, Probus, and Andronicus were brought by the captain Demetrius before Maximus, the President”",
+        "suggested_fix": "जब डायोक्लेटियन सम्राट था, तब कप्तान डेमेट्रियुस थाराकुस, प्रोबस और एंड्रोनिकुस नाम के तीन पुरुषों को झूठे देवताओं को बलि चढ़ाने से इनकार करने के मुकदमे के लिए अध्यक्ष मैक्सिमुस के सामने लाया।",
+        "translation_quote": "“थाराकुस, प्रोबस और एंड्रोनिकुस नाम के तीन पुरुषों को कप्तान डेमेट्रियुस, मैक्सिमुस अध्यक्ष के सामने मुकदमे के लिए लाया”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

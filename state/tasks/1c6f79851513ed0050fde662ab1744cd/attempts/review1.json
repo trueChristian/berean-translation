@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ: Deuteronomy 28-সংক্রান্ত অংশ\",\"severity\":\"minor\",\"source_quote\":\"“a people, baptized in, and overflowing with blessings”\",\"suggested_fix\":\"“আশীর্বাদে নিমজ্জিত ও উপচে-পড়া এক জাতি”\",\"translation_quote\":\"“যারা আশীর্বাদে অভিষিক্ত ও পরিপূর্ণ”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 504,
+    "content_evidence_truncated": false,
+    "content_sha256": "892c37b0b521eb563157e517b47c2349bdc02b8414315c9a53e34bc07e4c30ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 767,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8198,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7095,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9087
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

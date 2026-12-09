@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Alinea onder ‘Israël verwierp God als zijn koning’",
+      "severity": "major",
+      "source_quote": "“God called Moses to lead their descendents out of Egypt, and raised up Joshua to lead them into the Promised Land.”",
+      "suggested_fix": "Vervang ‘verwekte Jozua’ door ‘wekte Jozua op’ of ‘stelde Jozua aan’: ‘God riep Mozes om hun nakomelingen uit Egypte te leiden en stelde Jozua aan om hen het Beloofde Land binnen te leiden.’",
+      "translation_quote": "‘God riep Mozes om hun nakomelingen uit Egypte te leiden en verwekte Jozua om hen het Beloofde Land binnen te leiden.’"
+    },
+    {
+      "location": "Alinea met de vragen over Christus’ koningschap",
+      "severity": "minor",
+      "source_quote": "“Do we appeal His judgments when we do not like them?”",
+      "suggested_fix": "‘Gaan we tegen zijn oordelen in beroep als ze ons niet bevallen?’",
+      "translation_quote": "‘Gaan we tegen zijn oordelen in beroep als we ze niet bevallen?’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

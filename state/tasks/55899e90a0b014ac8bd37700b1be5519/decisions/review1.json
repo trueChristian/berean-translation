@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, Scripture quotation",
+      "severity": "major",
+      "source_quote": "“As cold waters to a thirsty soul, so is good news from a far country.”",
+      "suggested_fix": "«כמים קרים לנפש צמאה, כן שמועה טובה מארץ מרחק.» משלי כ״ה:כ״ה ~",
+      "translation_quote": "«כמים קרים לנפש עייפה, כן שמועה טובה מארץ מרחק.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

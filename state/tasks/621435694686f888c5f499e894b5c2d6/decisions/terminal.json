@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, dialogo di Maximus a Tharacus",
+      "severity": "minor",
+      "source_quote": "“Break his jaws, and tell him not to answer me thus any more.”",
+      "suggested_fix": "«Spezziategli le mascelle e ditegli di non rispondermi più così».",
+      "translation_quote": "«Spezziamogli le mascelle e ditegli di non rispondermi più così»."
+    },
+    {
+      "location": "HTML, ordine del proconsole di preparare Andronicus alla tortura",
+      "severity": "minor",
+      "source_quote": "“that he should be stripped, ungirded, and suspended to the torture stake.”",
+      "suggested_fix": "«che fosse spogliato, privato della cintura e appeso al palo della tortura»",
+      "translation_quote": "«che fosse spogliato, slegato e appeso al palo della tortura»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31ffc190-e877-4fa8-b8c4-a3d5002e71b6",
+    "response_id": "chatcmpl-EtEHOhmXMsm7RDm1ksLHf5FA5tTtB",
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4062,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2959,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4757
+    }
+  },
+  "received_at": "2026-12-09T18:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6, quotation from Matthew 7:22–23",
+        "severity": "major",
+        "source_quote": "“Many shall say to me in that day, ‘Lord, Lord, have we not prophesied in thy name? And in thy name done many wonderful works?’”",
+        "suggested_fix": "Ta bort tillägget om att driva ut onda andar och återge bara det som finns i källan: ”Många ska säga till mig på den dagen: ’Herre, Herre, har vi inte profeterat i ditt namn och gjort många underbara gärningar i ditt namn?’”",
+        "translation_quote": "”Många ska säga till mig på den dagen: ’Herre, Herre, har vi inte profeterat i ditt namn och drivit ut onda andar i ditt namn och gjort många kraftgärningar i ditt namn?’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

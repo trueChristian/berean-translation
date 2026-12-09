@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Closing paragraph, contrast in Philippians 3:7–8",
+      "severity": "minor",
+      "source_quote": "It is in the actual suffering loss that the blessing key is found, not in the counting loss",
+      "suggested_fix": "Dit is in die werklike <strong>verlies te ly</strong> dat die sleutel tot die seën gevind word, nie in die <strong>verlies te bereken</strong> nie, hoe goed dit ook al is.",
+      "translation_quote": "Dit is in die werklike <strong>verlies ly</strong> dat die sleutel tot die seën gevind word, nie in die <strong>verlies bereken</strong> nie, hoe goed dit ook al is."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

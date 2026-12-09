@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Galatia 4:30 quotation\",\"severity\":\"major\",\"source_quote\":\"“the son of the bondwoman shall not be heir with the son of the freewoman.”\",\"suggested_fix\":\"Ganti “anak perempuan hamba itu” dan “anak perempuan merdeka” dengan “anak laki-laki hamba itu” dan “anak perempuan merdeka” tidak tepat; gunakan “anak laki-laki hamba itu tidak akan menjadi ahli waris bersama-sama dengan anak laki-laki perempuan merdeka itu.”\",\"translation_quote\":\"“anak perempuan hamba itu tidak akan menjadi ahli waris bersama-sama dengan anak perempuan merdeka.”\"},{\"location\":\"Penutup, kutipan Ibrani 10:22-24\",\"severity\":\"major\",\"source_quote\":\"“hold fast the profession of your faith without wavering”\",\"suggested_fix\":\"Terjemahkan “pengakuan iman kita” alih-alih “pengakuan tentang pengharapan kita,” misalnya: “berpegang teguh pada pengakuan iman kita tanpa goyah.”\",\"translation_quote\":\"“berpegang teguh pada pengakuan tentang pengharapan kita tanpa goyah”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1065,
+    "content_evidence_truncated": false,
+    "content_sha256": "6bbf2e348a118826d90b69b33dbd997aa5c26920b064827688a04b1bff9d0b1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11886,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10783,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12775
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

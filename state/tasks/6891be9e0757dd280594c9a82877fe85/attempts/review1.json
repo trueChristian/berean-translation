@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 5, line 1\",\"severity\":\"major\",\"source_quote\":\"Use me, fill me, and possess me,\",\"suggested_fix\":\"השתמש בי, מלא אותי וקח אותי לרשותך,\",\"translation_quote\":\"השתמש בי, מלא אותי והחזק בי,\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 319,
+    "content_evidence_truncated": false,
+    "content_sha256": "73ccc1d4a209e7373fe9754327a43b3ea9d88a4d78fbe4e8d99411f4e4814bfa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3036
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

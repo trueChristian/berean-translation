@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb521eb4-a282-45b4-892e-095bcda76594",
+    "response_id": "chatcmpl-EtDiO5G3mfHpvrHp8OMRTmI42NrEI",
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7474
+    }
+  },
+  "received_at": "2026-12-09T18:26:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 5 alt text",
+        "severity": "minor",
+        "source_quote": "A still life of assorted garden vegetables",
+        "suggested_fix": "طبيعة صامتة تضم خضروات متنوعة من الحديقة",
+        "translation_quote": "ترتيب صامت لخضروات حديقة متنوعة"
+      },
+      {
+        "location": "Poem, line 1",
+        "severity": "minor",
+        "source_quote": "Go, labor on; spend and be spent,",
+        "suggested_fix": "امضِ في العمل؛ ابذل جهدك واستنفد طاقتك،",
+        "translation_quote": "امضِ في العمل، وابذل جهدك حتى الفناء،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

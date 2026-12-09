@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second stanza, line 2",
+      "severity": "minor",
+      "source_quote": "That opens out of the entrance hall,",
+      "suggested_fix": "die sich aus der Eingangshalle öffnet,",
+      "translation_quote": "die sich zur Eingangshalle hin öffnet,"
+    },
+    {
+      "location": "HTML, second stanza, line 4",
+      "severity": "minor",
+      "source_quote": "The musical splash of the fountain’s fall;",
+      "suggested_fix": "das melodische Plätschern des herabfallenden Wassers im Brunnen;",
+      "translation_quote": "dem melodischen Plätschern des herabstürzenden Brunnens;"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

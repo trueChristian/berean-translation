@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "377d34ae-e8b7-46a8-8457-59b823b47c2c",
+    "response_id": "chatcmpl-EtE6nYNnapPYGbY7xFYz11BobCbCW",
+    "usage": {
+      "completion_tokens": 896,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10779
+      },
+      "total_tokens": 11678
+    }
+  },
+  "received_at": "2026-12-09T18:25:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “They have been urged to repent”",
+        "severity": "major",
+        "source_quote": "“to repent, before they have really understood the nature and desert of sin”",
+        "suggested_fix": "Vervang “de aard en de verdienste van de zonde” door “de aard en de strafwaardigheid van de zonde”.",
+        "translation_quote": "“berouw te hebben voordat ze de aard en de verdienste van de zonde werkelijk begrepen”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Christians are much less spiritual”",
+        "severity": "minor",
+        "source_quote": "“much less prevalent in prayers”",
+        "suggested_fix": "Vervang “veel minder volhardend in gebed” door “veel minder krachtig in het gebed”.",
+        "translation_quote": "“veel minder volhardend in gebed”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

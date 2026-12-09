@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e12baea7-3f46-4a4e-ba5f-024ba1ddfbb5",
+    "response_id": "chatcmpl-EtDhtX2UO52pUkzUOsm2FClNC5XIS",
+    "usage": {
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 380,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1888,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 785,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2400
+    }
+  },
+  "received_at": "2026-12-09T18:25:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poema, terceira estrofe",
+        "severity": "minor",
+        "source_quote": "God hath not promised smooth roads and wide,",
+        "suggested_fix": "Deus não prometeu estradas suaves e largas,",
+        "translation_quote": "Deus não prometeu estradas planas e largas,"
+      },
+      {
+        "location": "Refrão",
+        "severity": "minor",
+        "source_quote": "Rest for the labor,",
+        "suggested_fix": "Descanso para o trabalho,",
+        "translation_quote": "Descanso para o labor,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

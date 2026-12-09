@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 1–8; terutama paragraf 1, 4, 7, dan 8\",\"severity\":\"major\",\"source_quote\":\"“lost” / “LOST in the Church”; “they are lost”; “the horror of being LOST”; “be lost in the church”\",\"suggested_fix\":\"Ganti “sesat” dengan “terhilang” secara konsisten untuk makna lost dalam konteks ini, misalnya “orang banyak yang TERHILANG di dalam Gereja” dan “terhilang untuk selama-lamanya.”\",\"translation_quote\":\"“SESAT di dalam Gereja”; “mereka sesat”; “ngerinya keadaan SESAT”; “sesat untuk selama-lamanya”\"},{\"location\":\"Paragraf 6, kutipan Mat. 7:22,23\",\"severity\":\"minor\",\"source_quote\":\"“have we not prophesied in thy name? And in thy name done many wonderful works?”\",\"suggested_fix\":\"Terjemahkan “many wonderful works” sebagai “banyak perbuatan ajaib” atau ungkapan setara, bukan “banyak mukjizat.”\",\"translation_quote\":\"“bukankah kami bernubuat demi nama-Mu? Dan demi nama-Mu melakukan banyak mukjizat?”\"},{\"location\":\"Paragraf 7\",\"severity\":\"minor\",\"source_quote\":\"“Has this confession led you to make restitution as far as humanly possible?”\",\"suggested_fix\":\"Gunakan “melakukan ganti rugi” atau “memulihkan kerugian” sejauh mungkin, agar makna restitution lebih jelas.\",\"translation_quote\":\"“Apakah pengakuan ini mendorong Anda untuk melakukan pemulihan sejauh yang dimungkinkan secara manusiawi?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1469,
+    "content_evidence_truncated": false,
+    "content_sha256": "eee5f35c1236e6252ed56fd70d7bfd53346e0655414f7df3f0008fc9fe14ce25",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1009,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3996,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2893,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5005
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

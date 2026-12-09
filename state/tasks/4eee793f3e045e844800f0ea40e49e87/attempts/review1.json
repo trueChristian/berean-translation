@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, ‘우리의 겉치레는 복일까’ 단락\",\"severity\":\"major\",\"source_quote\":\"friends from a non-plain background\",\"suggested_fix\":\"‘평범한 배경’ 대신 공동체 맥락에서 ‘비평복 배경’ 또는 ‘비평범파 배경’처럼 plain 공동체와 구별되는 뜻을 살려 번역하세요.\",\"translation_quote\":\"평범한 배경을 지닌 친구들\"},{\"location\":\"본문, 첫 번째 성경 인용 (야고보서 5:16a) 및 바로 뒤 문단\",\"severity\":\"major\",\"source_quote\":\"Confess your faults one to another\",\"suggested_fix\":\"인용문의 ‘죄’를 ‘허물’로 고쳐 원문의 faults 의미를 살리세요. 이어지는 강조 문구도 ‘너희의… 허물을…’로 맞추세요.\",\"translation_quote\":\"너희 죄를 서로 고백하며 … 고백하라… 너희의… 죄를…\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 909,
+    "content_evidence_truncated": false,
+    "content_sha256": "0eeb303072bd9ea69f03cacc14ebf46118d51834aa1c982fa6e82c071ec6b4bf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7836,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6733,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8668
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

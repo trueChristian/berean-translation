@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Het zou goed zijn…”",
+      "severity": "major",
+      "source_quote": "“give to him that asketh”",
+      "suggested_fix": "Vervang ‘te geven aan wie u vraagt’ door ‘te geven aan degene die u erom vraagt’.",
+      "translation_quote": "‘te geven aan wie u vraagt’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

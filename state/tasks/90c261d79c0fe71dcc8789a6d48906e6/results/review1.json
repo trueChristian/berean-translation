@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9632676-770f-4495-b173-f523e949d58c",
+    "response_id": "chatcmpl-EtDhW3ROgcmha5KTp8QNP3HkazsAb",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13173,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12070,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14022
+    }
+  },
+  "received_at": "2026-12-09T18:26:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Andronicus’s reply to the President after he is placed on the rack",
+        "severity": "major",
+        "source_quote": "“May God never suffer thee, O tyrant, that I do aught against the law of God.”",
+        "suggested_fix": "«Må Gud aldri tillate at du, tyrann, får meg til å gjøre noe som strider mot Guds lov.»",
+        "translation_quote": "«Må Gud aldri la deg, tyrann, gjøre noe som strider mot Guds lov.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 95
+  }
+}

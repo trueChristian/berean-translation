@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Παράγραφος 1",
+      "severity": "major",
+      "source_quote": "“he shall also through grace hear the words”",
+      "suggested_fix": "«κι εκείνος θα ακούσει με τη χάρη [του Θεού] τα λόγια»",
+      "translation_quote": "«κι εκείνος θα ακούσει με τη χάρη Του τα λόγια»"
+    },
+    {
+      "location": "Παράγραφος 3",
+      "severity": "major",
+      "source_quote": "“the place where this offering occurred”",
+      "suggested_fix": "«ο τόπος όπου έγινε αυτή η θυσία»",
+      "translation_quote": "«η εκτέλεση έγινε»"
+    },
+    {
+      "location": "Παράγραφος 5, αντίγραφο της απόφασης",
+      "severity": "major",
+      "source_quote": "“confessed, that at the age of fifteen, eighteen or twenty years, he was rebaptized”",
+      "suggested_fix": "«ομολόγησε ότι, σε ηλικία δεκαπέντε, δεκαοκτώ ή είκοσι ετών, αναβαπτίστηκε»",
+      "translation_quote": "«ομολόγησε χωρίς βασανιστήρια και σιδερένια δεσμά (ή με άλλον τρόπο)»"
+    },
+    {
+      "location": "Παράγραφος 5, υπογραφές",
+      "severity": "major",
+      "source_quote": "“Cornelis Goverts”",
+      "suggested_fix": "«Κορνέλις Χόφερτς» → «Κορνέλις Γκόφερτς»",
+      "translation_quote": "«Κορνέλις Χόφερτς»"
+    },
+    {
+      "location": "Υπότιτλος",
+      "severity": "major",
+      "source_quote": "“taken from The Martyrs Mirror.”",
+      "suggested_fix": "«από το βιβλίο “Ο Καθρέφτης των Μαρτύρων”.» → «παρμένο από τον “Καθρέφτη των Μαρτύρων”.»",
+      "translation_quote": "«από το βιβλίο «Ο Καθρέφτης των Μαρτύρων».»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

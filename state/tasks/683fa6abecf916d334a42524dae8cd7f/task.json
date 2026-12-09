@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 4257
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 449,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4570,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3467,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5019
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Παράγραφος 1",
+      "severity": "major",
+      "source_quote": "“he shall also through grace hear the words”",
+      "suggested_fix": "«κι εκείνος θα ακούσει με τη χάρη [του Θεού] τα λόγια»",
+      "translation_quote": "«κι εκείνος θα ακούσει με τη χάρη Του τα λόγια»"
+    },
+    {
+      "location": "Παράγραφος 3",
+      "severity": "major",
+      "source_quote": "“the place where this offering occurred”",
+      "suggested_fix": "«ο τόπος όπου έγινε αυτή η θυσία»",
+      "translation_quote": "«η εκτέλεση έγινε»"
+    },
+    {
+      "location": "Παράγραφος 5, αντίγραφο της απόφασης",
+      "severity": "major",
+      "source_quote": "“confessed, that at the age of fifteen, eighteen or twenty years, he was rebaptized”",
+      "suggested_fix": "«ομολόγησε ότι, σε ηλικία δεκαπέντε, δεκαοκτώ ή είκοσι ετών, αναβαπτίστηκε»",
+      "translation_quote": "«ομολόγησε χωρίς βασανιστήρια και σιδερένια δεσμά (ή με άλλον τρόπο)»"
+    },
+    {
+      "location": "Παράγραφος 5, υπογραφές",
+      "severity": "major",
+      "source_quote": "“Cornelis Goverts”",
+      "suggested_fix": "«Κορνέλις Χόφερτς» → «Κορνέλις Γκόφερτς»",
+      "translation_quote": "«Κορνέλις Χόφερτς»"
+    },
+    {
+      "location": "Υπότιτλος",
+      "severity": "major",
+      "source_quote": "“taken from The Martyrs Mirror.”",
+      "suggested_fix": "«από το βιβλίο “Ο Καθρέφτης των Μαρτύρων”.» → «παρμένο από τον “Καθρέφτη των Μαρτύρων”.»",
+      "translation_quote": "«από το βιβλίο «Ο Καθρέφτης των Μαρτύρων».»"
+    }
+  ],
   "id": "683fa6abecf916d334a42524dae8cd7f",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "ell",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/3563c4cc68e4d1ad4c89813fb8b5836f8f00296bb49a759d50195f52f99d9a39.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.08723,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "ea7a614a1e9d033f6c9e309c7472813f2baad5cff70216aded282159dcdbd7ab",
   "translation_model_actual": "gpt-6-luna"

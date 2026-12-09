@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "962d25b4-4f22-4181-a196-2f670f8a3d97",
+    "response_id": "chatcmpl-EtEGfXQrI1gBtB3KLChuEHCC36KD5",
+    "usage": {
+      "completion_tokens": 673,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 502,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11926
+    }
+  },
+  "received_at": "2026-12-09T18:25:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Era tudo o que Abraão precisava ouvir”",
+        "severity": "minor",
+        "source_quote": "“Being led through mountains and deserts”",
+        "suggested_fix": "“Conduzido através de montanhas e desertos”",
+        "translation_quote": "“Guiado por montanhas e desertos”"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "“Our perseverance in the faith is a direct reflection of our confidence in Christ.”",
+        "suggested_fix": "“A nossa perseverança na fé é um reflexo direto da nossa confiança em Cristo.”",
+        "translation_quote": "“ nossa perseverança na fé é um reflexo direto da nossa confiança em Cristo.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

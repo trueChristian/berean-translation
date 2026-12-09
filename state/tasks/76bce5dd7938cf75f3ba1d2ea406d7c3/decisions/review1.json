@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "শেষের আগের অনুচ্ছেদ, জন ক্লাইনের পরিচয়",
+      "severity": "major",
+      "source_quote": "“even ultimately giving his life rather than quit serving.”",
+      "suggested_fix": "“এমনকি সেবা ছেড়ে দেওয়ার পরিবর্তে শেষ পর্যন্ত নিজের জীবন দিয়েছিলেন।”",
+      "translation_quote": "“এমনকি সেবা করা ছেড়ে দেওয়ার চেয়ে শেষ পর্যন্ত নিজের জীবন দিতেও প্রস্তুত ছিলেন।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

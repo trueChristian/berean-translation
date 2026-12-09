@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“the inroads of worldliness and compromise that plague the church today”\",\"suggested_fix\":\"Replace “do mundanismo e do comprometimento” with “do mundanismo e das concessões” for clearer expression of compromise with worldly influences.\",\"translation_quote\":\"“as infiltrações do mundanismo e do comprometimento que afligem a igreja hoje”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 489,
+    "content_evidence_truncated": false,
+    "content_sha256": "acc1c6d4ecb7e7e2a12e433078d30359daa8bef23ec4200d49cda0b23d846f4c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 902,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7913,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7910
+      },
+      "total_tokens": 8815
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

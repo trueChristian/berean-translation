@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Era tudo o que Abraão precisava ouvir”",
+      "severity": "minor",
+      "source_quote": "“Being led through mountains and deserts”",
+      "suggested_fix": "“Conduzido através de montanhas e desertos”",
+      "translation_quote": "“Guiado por montanhas e desertos”"
+    },
+    {
+      "location": "Final paragraph",
+      "severity": "minor",
+      "source_quote": "“Our perseverance in the faith is a direct reflection of our confidence in Christ.”",
+      "suggested_fix": "“A nossa perseverança na fé é um reflexo direto da nossa confiança em Cristo.”",
+      "translation_quote": "“ nossa perseverança na fé é um reflexo direto da nossa confiança em Cristo.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

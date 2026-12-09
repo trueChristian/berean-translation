@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 12152
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1015,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 730,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12506,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11403,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13521
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문, “God’s rule is, Day by day” 문단",
+      "severity": "major",
+      "source_quote": "“those temptations to self-sufficiency, which work ruin in the rich”",
+      "suggested_fix": "“부자들을 파멸시키는 자기충족의 유혹”처럼, 여기서 말하는 것은 하나님을 의지하지 않는 자기충족의 유혹임을 살려 번역하세요.",
+      "translation_quote": "“부자들을 파멸시키는 자족의 유혹”"
+    },
+    {
+      "location": "본문, “Elijah Also Teaches Us Gentleness Under Provocation” 절 첫 문단",
+      "severity": "major",
+      "source_quote": "“The fruit of the Spirit is love, joy, peace, long-suffering, gentleness”",
+      "suggested_fix": "인용문을 원문에 맞춰 “성령의 열매는 사랑과 기쁨과 화평과 오래 참음과 온유함입니다”처럼 옮기고, 원문에 없는 항목은 덧붙이지 마세요.",
+      "translation_quote": "“성령의 열매는 사랑과 희락과 화평과 오래 참음과 자비와 양선과”"
+    }
+  ],
   "id": "503c9a4973225c47b180551ad4a9d3a0",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "kor",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/4f839411cb0144c2bc50fc01a6367ae3286f3c7c5e5bbeadf8c2cb901d4e2a28.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.09208,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7c71282a5ce2b9af13f27af8159e56f3c34d01201d3f82b1957c932f3820f4b4",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "763557d1-db4b-4d36-a993-c403859215f5",
+    "response_id": "chatcmpl-EtDiGphJp7DzPYNPfMicPHPWCj8m2",
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 371,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4770,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3667,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5339
+    }
+  },
+  "received_at": "2026-12-09T18:26:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 8, citation d’Hébreux 12:26-29",
+        "severity": "major",
+        "source_quote": "“Wherefore we receiving a kingdom which cannot be moved, let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
+        "suggested_fix": "Remplacer « soyons reconnaissants et rendons à Dieu un culte qui lui soit agréable » par « recevons la grâce qui nous permet de servir Dieu d’une manière qui lui soit agréable » (en conservant la suite « avec respect et crainte »).",
+        "translation_quote": "« C’est pourquoi, puisque nous recevons un royaume inébranlable, soyons reconnaissants et rendons à Dieu un culte qui lui soit agréable, avec respect et crainte »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

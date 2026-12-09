@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraphs 2–5 and 9",
+      "severity": "minor",
+      "source_quote": "“Your warrior” / “I am prepared” (no gender specified)",
+      "suggested_fix": "For consistency with the masculine “il tuo guerriero,” use masculine agreement in the speaker’s descriptions: “saldo,” “puro e santo,” and “pronto.”",
+      "translation_quote": "“il tuo guerriero”; “salda”; “pura e santa”; “pronta”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

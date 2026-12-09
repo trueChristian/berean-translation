@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, segundo párrafo",
+      "severity": "minor",
+      "source_quote": "“The man darted his hand through the smoke”",
+      "suggested_fix": "«El hombre lanzó rápidamente la mano a través del humo»",
+      "translation_quote": "«El hombre metió la mano entre el humo»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

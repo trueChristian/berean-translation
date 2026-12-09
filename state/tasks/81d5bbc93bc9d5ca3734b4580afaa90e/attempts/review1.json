@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"图像替代文本\",\"severity\":\"minor\",\"source_quote\":\"A kneeling figure holding a staff before a standing king.\",\"suggested_fix\":\"一个跪着的人手持手杖，面对一位站立的国王。\",\"translation_quote\":\"一个跪着的人手持手杖，站在一位国王面前。\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 357,
+    "content_evidence_truncated": false,
+    "content_sha256": "04c2f876b0917b5c08af916acd0f68ef581747edc5e7acfd7e59c584783935ad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 536,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 427,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1911,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 808,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2447
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

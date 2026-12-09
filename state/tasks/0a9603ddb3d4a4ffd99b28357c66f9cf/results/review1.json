@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57b80a5b-3ab9-4e21-bbeb-b193ed583075",
+    "response_id": "chatcmpl-EtDhzjI0hh0Hi0biPRTnuqYrQzf4Z",
+    "usage": {
+      "completion_tokens": 766,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5564
+    }
+  },
+  "received_at": "2026-12-09T18:24:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo 3 (data da salvação) e parágrafo 6 (data do casamento)",
+        "severity": "minor",
+        "source_quote": "“on February 18th, 1996” and “on August 31st, 2002”",
+        "suggested_fix": "Use Portuguese date forms without the untranslated English ordinal suffixes: “em 18 de fevereiro de 1996” and “em 31 de agosto de 2002”.",
+        "translation_quote": "“em 18 de fevereiro<sup>th</sup> de 1996” and “em 31 de agosto<sup>st</sup> de 2002”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1225e2ea-01f8-4901-bf1f-1c775763afcb",
+    "response_id": "chatcmpl-EtDhY8KaP6eIjUsy1zRFV8muurw3i",
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 777,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4093,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2990,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5005
+    }
+  },
+  "received_at": "2026-12-09T18:26:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "You may observe the ordinances of the household of God, which are right and proper for saved people",
+        "suggested_fix": "Jy mag die verordeninge van die huisgesin van God onderhou, wat reg en gepas is vir geredde mense",
+        "translation_quote": "Jy mag die instellings van die huisgesin van God onderhou, wat reg en gepas is vir geredde mense"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

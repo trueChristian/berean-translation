@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"结尾段\",\"severity\":\"major\",\"source_quote\":\"“The promises are yours and the power to have victory is yours through faith in Christ Jesus, the Master Gardener.”\",\"suggested_fix\":\"应许属于你；借着对基督耶稣——园艺大师——的信心，你也拥有得胜的能力。\",\"translation_quote\":\"“应许属于你，借着基督耶稣——园艺大师——的信心，你也拥有得胜的能力。”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 501,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a1e767a7a6766f29ccbd145b1829aa9eba4941ae20a5d433572b59d68aee91e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 445,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 305,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6445,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5342,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6890
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

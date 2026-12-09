@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Het zou goed zijn…”\",\"severity\":\"major\",\"source_quote\":\"“give to him that asketh”\",\"suggested_fix\":\"Vervang ‘te geven aan wie u vraagt’ door ‘te geven aan degene die u erom vraagt’.\" ,\"translation_quote\":\"‘te geven aan wie u vraagt’\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "c2b7cc92fbd77680cd4e5e04215f0115b739942c8ff82699046b92059b989d59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4892
+      },
+      "total_tokens": 5771
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

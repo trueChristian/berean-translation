@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "669cb132-8481-45c1-9aa4-cfe595c11bb2",
+    "response_id": "chatcmpl-EtDhkYJtylQHppGMZjcDc54XoxEOG",
+    "usage": {
+      "completion_tokens": 472,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7897,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6794,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8369
+    }
+  },
+  "received_at": "2026-12-09T18:25:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "आरंभिक अनुच्छेद, राहतकर्मियों के लिए एडना का काम",
+        "severity": "major",
+        "source_quote": "Washing and cooking for a dozen relief workers was strenuous work for Edna.",
+        "suggested_fix": "“दर्जन भर राहतकर्मियों के लिए कपड़े धोना और खाना पकाना एडना के लिए थका देने वाला काम था।”",
+        "translation_quote": "दर्जन भर राहतकर्मियों के लिए खाना धोना और पकाना एडना के लिए थका देने वाला काम था।"
+      },
+      {
+        "location": "याकूब 5:16 पर टिप्पणी",
+        "severity": "major",
+        "source_quote": "Confess... Your... Faults...",
+        "suggested_fix": "“अपने... दोष... स्वीकार करो...”",
+        "translation_quote": "अपने... दोष... मानो..."
+      },
+      {
+        "location": "याकूब 5:16 के बाद, पादरी पति के उपदेश का उल्लेख",
+        "severity": "major",
+        "source_quote": "“May I share some of our recent marriage bumps in my sermon about marriage tomorrow?” my minister husband asked.",
+        "suggested_fix": "“क्या मैं कल विवाह पर अपने उपदेश में हमारी शादी की हाल की कुछ परेशानियों के बारे में बता सकता हूँ?” मेरे पादरी पति ने पूछा।",
+        "translation_quote": "“क्या मैं कल विवाह पर अपने उपदेश में हमारी शादी की हाल की कुछ ठोकरों के बारे में बता सकता हूँ?” मेरे पादरी पति ने पूछा।"
+      },
+      {
+        "location": "याकूब 5:16 के बाद, प्रार्थना-समूह वाला अनुच्छेद",
+        "severity": "major",
+        "source_quote": "I have missed blessings by being too proud to share or considering my problem too insignificant with which to bother others.",
+        "suggested_fix": "“मैंने बहुत-सी आशीषें इसलिए खो दीं कि मैं अपनी बात साझा करने में बहुत घमंडी थी या अपनी समस्या को इतना मामूली समझती थी कि दूसरों को उससे परेशान करना ठीक नहीं लगा।”",
+        "translation_quote": "मैंने बहुत-सी आशीषें इसलिए खो दीं कि मैं अपनी बात साझा करने में बहुत घमंडी थी या अपनी समस्या को इतना मामूली समझती थी कि दूसरों को उससे परेशान करना ठीक नहीं लगा।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

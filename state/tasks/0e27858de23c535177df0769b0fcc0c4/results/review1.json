@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d31b94e6-7768-4e75-b354-b84891718977",
+    "response_id": "chatcmpl-EtDiDrqqNgziw6yoSSGt0PPKzPgtf",
+    "usage": {
+      "completion_tokens": 799,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8319
+    }
+  },
+  "received_at": "2026-12-09T18:25:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "A Motivating Vision for Our Homes",
+        "suggested_fix": "En motiverande vision för våra hem",
+        "translation_quote": "En motiverande syn för våra hem"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

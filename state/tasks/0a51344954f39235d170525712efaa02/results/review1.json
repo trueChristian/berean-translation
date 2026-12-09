@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4e74b88-9186-4319-bbe3-6b8c5a68ba15",
+    "response_id": "chatcmpl-EtEBrqh2unRiv574lUJ72x0yEezQo",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10328
+    }
+  },
+  "received_at": "2026-12-09T18:24:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, “...Stress into Strength” paragraph, final Scripture reference",
+        "severity": "minor",
+        "source_quote": "-2 Corinhtians 12:9",
+        "suggested_fix": "-2 Corinthiens 12:9",
+        "translation_quote": "-2 Corinhtiens 12:9"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

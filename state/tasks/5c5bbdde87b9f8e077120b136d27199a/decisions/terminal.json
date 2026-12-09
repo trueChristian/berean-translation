@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza 1, line 4",
+      "severity": "minor",
+      "source_quote": "“find the door to the Entrance Hall”",
+      "suggested_fix": "«και βρίσκουν την πόρτα της Αίθουσας της Εισόδου»",
+      "translation_quote": "«Και βρίσκουν την πόρτα της εισόδου»"
+    },
+    {
+      "location": "HTML, poem stanza 3, line 1",
+      "severity": "minor",
+      "source_quote": "“who have heeded His invitation”",
+      "suggested_fix": "«Μα όσοι ανταποκρίθηκαν στην πρόσκλησή Του»",
+      "translation_quote": "«Μα όσοι άκουσαν την πρόσκλησή Του»"
+    },
+    {
+      "location": "HTML, poem stanza 3, line 4",
+      "severity": "minor",
+      "source_quote": "“To stores of treasures their way shall win.”",
+      "suggested_fix": "«Προς θησαυρούς πολλούς θα βρουν τον δρόμο.»",
+      "translation_quote": "«Θα βρουν θησαυρούς που τους περιμένουν.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

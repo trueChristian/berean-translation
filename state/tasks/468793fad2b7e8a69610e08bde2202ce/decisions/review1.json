@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "major",
+      "source_quote": "“...the gentleman, who added an oath, or some blasphemous expression, to almost every sentence he uttered.”",
+      "suggested_fix": "Replace «Han føyde et banneord eller et blasfemisk uttrykk til nesten hver setning han sa» with «Herren føyde et banneord eller et blasfemisk uttrykk til nesten hver setning han sa» so the gentleman is clearly identified as the one swearing.",
+      "translation_quote": "«Han føyde et banneord eller et blasfemisk uttrykk til nesten hver setning han sa.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

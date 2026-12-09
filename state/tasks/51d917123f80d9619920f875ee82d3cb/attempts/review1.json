@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"‘기독교’ 간증 영상에 관한 문단\",\"severity\":\"major\",\"source_quote\":\"“others need to see it, so they can also be delivered”\",\"suggested_fix\":\"“다른 사람들도 보고 그 죄에서 벗어날 수 있어야 한다”\",\"translation_quote\":\"“다른 사람들도 보고 구원받을 수 있어야 한다”\"},{\"location\":\"역대하 16:9 인용 뒤 문단\",\"severity\":\"major\",\"source_quote\":\"“please do not sell it; fix it once for all with a huge wrench or sledgehammer”\",\"suggested_fix\":\"“부디 팔지 말고, 예수의 이름으로 큰 렌치나 쇠망치로 단번에 부수십시오.”\",\"translation_quote\":\"“부디 팔지 마십시오. 예수의 이름으로 큰 렌치나 쇠망치를 써서 단번에 해결하십시오.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 841,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ad10c9997943faa1590ff462aa1c46ae35eb12e9daab3fcace57a3a93c33496",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 895,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9629,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8526,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10757
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

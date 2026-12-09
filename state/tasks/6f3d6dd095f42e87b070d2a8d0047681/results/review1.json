@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0a385f73-142c-4120-822f-cb053f285901",
+    "response_id": "chatcmpl-EtDhnrP9H43TmDoNQ8et9esStcqOr",
+    "usage": {
+      "completion_tokens": 544,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 432,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11353,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10250,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11897
+    }
+  },
+  "received_at": "2026-12-09T18:25:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Último párrafo, cita de Hebreos 10:22-24",
+        "severity": "major",
+        "source_quote": "“hold fast the profession of your faith without wavering”",
+        "suggested_fix": "«mantengamos firme, sin fluctuar, la profesión de nuestra fe»",
+        "translation_quote": "«mantenga firme, sin fluctuar, la profesión de nuestra esperanza»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

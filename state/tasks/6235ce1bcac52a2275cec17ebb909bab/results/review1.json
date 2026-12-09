@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "964ad51c-1fd4-4529-8234-5b0eb487d048",
+    "response_id": "chatcmpl-EtDhVNbyvlm1eLSqBkzoFEW3XUX7j",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 690,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4378,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3275,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5195
+    }
+  },
+  "received_at": "2026-12-09T18:25:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ অনুচ্ছেদ, উদ্ধৃত বাক্য",
+        "severity": "minor",
+        "source_quote": "“Now is the accepted time, behold now is the day of salvation.”",
+        "suggested_fix": "“এখনই সুপ্রসন্ন সময়, দেখো, এখনই পরিত্রাণের দিন।”",
+        "translation_quote": "“এখনই অনুগ্রহের সময়, দেখো, এখনই পরিত্রাণের দিন।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

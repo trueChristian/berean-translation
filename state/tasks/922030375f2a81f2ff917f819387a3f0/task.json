@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,60 @@
         },
         "total_tokens": 6751
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 845,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 588,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7105,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6002,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7950
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "פסקת שדה התעופה: שם המדינה",
+      "severity": "minor",
+      "source_quote": "what is coming into Haiti from America",
+      "suggested_fix": "מה שמגיע להאיטי מאמריקה",
+      "translation_quote": "מה מגיע לארטי מאמריקה"
+    },
+    {
+      "location": "הציטוט הפותח: הפניה למקרא",
+      "severity": "minor",
+      "source_quote": "2 Corinthians 3:2-3",
+      "suggested_fix": "השנייה אל הקורינתים ג׳:2–3",
+      "translation_quote": "2 Corinthians 3:2-3"
+    },
+    {
+      "location": "הפסקה האחרונה: הפניה למקרא",
+      "severity": "minor",
+      "source_quote": "1 Corinthians 11:1",
+      "suggested_fix": "הראשונה אל הקורינתים י״א:1",
+      "translation_quote": "1 Corinthians 11:1"
+    },
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "What Gospel Are We Living?",
+      "suggested_fix": "לפי איזו בשורה אנו חיים?",
+      "translation_quote": "לאיזו בשורה אנחנו חיים?"
+    }
+  ],
+  "finished_at": "2026-12-09T18:26:11+00:00",
   "id": "922030375f2a81f2ff917f819387a3f0",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "heb",
@@ -120,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9e76f52250f987f6d21c282300a61050bc7afd4c26e3b8ea1dae61430e34511e.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +189,7 @@
     "total_reserved_usd": 0.08913,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "a0efcb8c9fd98ac7e169583482a626549bcd7194a214394355053c25b3621780",
   "translation_model_actual": "gpt-6-luna"

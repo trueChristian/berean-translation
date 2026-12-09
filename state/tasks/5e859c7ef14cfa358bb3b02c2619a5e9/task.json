@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10428
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 896,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 684,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10782,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 10779
+        },
+        "total_tokens": 11678
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “They have been urged to repent”",
+      "severity": "major",
+      "source_quote": "“to repent, before they have really understood the nature and desert of sin”",
+      "suggested_fix": "Vervang “de aard en de verdienste van de zonde” door “de aard en de strafwaardigheid van de zonde”.",
+      "translation_quote": "“berouw te hebben voordat ze de aard en de verdienste van de zonde werkelijk begrepen”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Christians are much less spiritual”",
+      "severity": "minor",
+      "source_quote": "“much less prevalent in prayers”",
+      "suggested_fix": "Vervang “veel minder volhardend in gebed” door “veel minder krachtig in het gebed”.",
+      "translation_quote": "“veel minder volhardend in gebed”"
+    }
+  ],
   "id": "5e859c7ef14cfa358bb3b02c2619a5e9",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "nld",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/64a7a2d3b8aa4c845828cb5473f99d8a6a988612fb263edb747474442bc62eb0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091905,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "7df891d368d0227b4ea002cc386eb9e213b28e4da490ba27e68260d5398b2b9e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, alt text for both images",
+      "severity": "minor",
+      "source_quote": "“Illustration of a kneeling man…”; “Illustration of an adult and child kneeling together.”",
+      "suggested_fix": "Use the more natural Russian phrasing «мужчина преклонил колени» and «взрослый и ребёнок вместе преклонили колени».",
+      "translation_quote": "“мужчина стоит на коленях”; “взрослый и ребёнок вместе стоят на коленях”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 16675
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1553,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1212,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17001,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15898,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 18554
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ons was traag”",
+      "severity": "minor",
+      "source_quote": "“Even when we have been instant in season, we have not been so out of season”",
+      "suggested_fix": "“Selfs wanneer ons op die regte tyd ywerig was, was ons dit nie buite seisoen nie”",
+      "translation_quote": "“Selfs wanneer ons betyds besig was, was ons dit nie buite seisoen nie”"
+    },
+    {
+      "location": "Scripture references throughout the article (Ro. 7:14; Ga. 6:2; Re. 2:3; Is. 21:8; 1 Jn. 2:20)",
+      "severity": "minor",
+      "source_quote": "“Ro. 7:14”; “Ga. 6:2”; “Re. 2:3”; “Is. 21:8”; “1 Jn. 2:20”",
+      "suggested_fix": "Use conventional Afrikaans book abbreviations, for example: “Rom. 7:14”; “Gal. 6:2”; “Op. 2:3”; “Jes. 21:8”; “1 Joh. 2:20”",
+      "translation_quote": "“Ro. 7:14”; “Ga. 6:2”; “Re. 2:3”; “Is. 21:8”; “1 Jn. 2:20”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:25:51+00:00",
   "id": "6bde9b3974ee01d60db0d533b31254ff",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "afr",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e503e9c83bd9ebf0b4095ea95aab80340b17ade835640f6f45781265ae0f745f.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.132128,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

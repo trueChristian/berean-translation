@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8832
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1017,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 779,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9095,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7992,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10112
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning «Прошедший год показал…»",
+      "severity": "minor",
+      "source_quote": "The gospel gives peace at death.",
+      "suggested_fix": "Евангелие дарует мир в час смерти.",
+      "translation_quote": "Евангелие дарует мир перед смертью."
+    },
+    {
+      "location": "Paragraph beginning «Прошедший год показал…»",
+      "severity": "major",
+      "source_quote": "He took away the sting of death in his own body.",
+      "suggested_fix": "Своим телом Он устранил жало смерти.",
+      "translation_quote": "Своим телом Он принял на Себя жало смерти."
+    },
+    {
+      "location": "Section «Теперь я покажу вам, что есть день благодати», цитата Иоанна",
+      "severity": "minor",
+      "source_quote": "(John 7:3 7)",
+      "suggested_fix": "(Иоанна 7:37)",
+      "translation_quote": "(Иоанна 7:3 7)"
+    }
+  ],
   "id": "2e3eabeddc6ad4fef5b75ce0612b3f82",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/dc903b733de646204ce7dc73e4ef02ff9b6ce25227be97c5dfa85a4fb7fe0c65.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09019,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "4941ed0db6d18f09a8879c86615efd9c247784bc1d15884dab2432c765d690dd",
   "translation_model_actual": "gpt-6-luna"

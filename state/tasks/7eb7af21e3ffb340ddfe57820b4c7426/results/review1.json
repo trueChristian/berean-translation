@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ed552f4-b7eb-4885-ad56-d4b0b042b6f9",
+    "response_id": "chatcmpl-EtE3hRKUHnTVpH3ri0R6DiVmVQHiP",
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 683,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7444,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7441
+      },
+      "total_tokens": 8373
+    }
+  },
+  "received_at": "2026-12-09T18:26:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац, начинающийся «Мнение местных сестер…»",
+        "severity": "major",
+        "source_quote": "“Concerns shared by local sisters should hold more weight than condolences from sisters afar.”",
+        "suggested_fix": "«Опасения, которыми делятся местные сестры, должны иметь больший вес, чем слова сочувствия от сестер издалека».",
+        "translation_quote": "«Мнение местных сестер, которые делятся своими опасениями, должно иметь больший вес, чем сочувственные слова сестер издалека»."
+      },
+      {
+        "location": "Абзац, начинающийся «И все же у каждой из нас есть трудности…»",
+        "severity": "minor",
+        "source_quote": "“share something you remember from when you were her age”",
+        "suggested_fix": "«расскажите о чем-нибудь, что помните из того времени, когда сами были в ее возрасте»",
+        "translation_quote": "«расскажите о чем-нибудь, что помните из своего возраста»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

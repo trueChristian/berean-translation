@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة الأخيرة، الاقتباس الختامي (كورنثوس الأولى 7:16)",
+      "severity": "major",
+      "source_quote": "“And how knowest thou, O man, whether thou shalt save thy wife”",
+      "suggested_fix": "«وكيف تعلم أيها الرجل لعلك تخلّص امرأتك؟»",
+      "translation_quote": "«لأنك أيتها المرأة، كيف تعلمين لعلك تخلصين الرجل؟»"
+    },
+    {
+      "location": "الفقرة التي تبدأ «لذلك أقول»",
+      "severity": "major",
+      "source_quote": "“Therefore bear with their weaknesses, help their infirmities, and honor them as the weaker vessels”",
+      "suggested_fix": "«لذلك احتمل ضعفها، وساعدها في نقائصها، وأكرمها باعتبارها الإناء الأضعف»",
+      "translation_quote": "«لذلك احتملن ضعفهن، وساعدهن في نقائصهن، وأكرمهن باعتبارهن الإناء الأضعف»"
+    },
+    {
+      "location": "القائمة المرقمة، الفقرة الثانية، اقتباس تيموثاوس الأولى 3:4",
+      "severity": "minor",
+      "source_quote": "“having thy children—with others in thy family—in subjection, with all gravity”",
+      "suggested_fix": "«وله أولاد—وسائر أهل بيته—في الخضوع بكل وقار»",
+      "translation_quote": "«وله أولاد في الخضوع بكل وقار»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

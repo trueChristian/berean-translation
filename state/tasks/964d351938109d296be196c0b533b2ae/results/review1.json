@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76d09673-1700-4602-86cc-a470d3653040",
+    "response_id": "chatcmpl-EtDhWuqndpklxoL0N74Z1qr4nJMUI",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4563
+    }
+  },
+  "received_at": "2026-12-09T18:26:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First reader letter",
+        "severity": "minor",
+        "source_quote": "I am a 21-year-old girl and I live in England.",
+        "suggested_fix": "আমার বয়স ২১ বছর, আমি একজন তরুণী এবং ইংল্যান্ডে থাকি।",
+        "translation_quote": "আমার বয়স ২১, আমি ইংল্যান্ডে থাকি।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

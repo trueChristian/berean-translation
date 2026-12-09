@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקת שדה התעופה: שם המדינה\",\"severity\":\"minor\",\"source_quote\":\"what is coming into Haiti from America\",\"suggested_fix\":\"מה שמגיע להאיטי מאמריקה\",\"translation_quote\":\"מה מגיע לארטי מאמריקה\"},{\"location\":\"הציטוט הפותח: הפניה למקרא\",\"severity\":\"minor\",\"source_quote\":\"2 Corinthians 3:2-3\",\"suggested_fix\":\"השנייה אל הקורינתים ג׳:2–3\",\"translation_quote\":\"2 Corinthians 3:2-3\"},{\"location\":\"הפסקה האחרונה: הפניה למקרא\",\"severity\":\"minor\",\"source_quote\":\"1 Corinthians 11:1\",\"suggested_fix\":\"הראשונה אל הקורינתים י״א:1\",\"translation_quote\":\"1 Corinthians 11:1\"},{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"What Gospel Are We Living?\",\"suggested_fix\":\"לפי איזו בשורה אנו חיים?\",\"translation_quote\":\"לאיזו בשורה אנחנו חיים?\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 989,
+    "content_evidence_truncated": false,
+    "content_sha256": "4258dc68ef4d74d826faeb0c925b151e47cc5618259e7b7c43e845a9e9acea5a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7105,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6002,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7950
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

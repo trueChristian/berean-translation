@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, line 2",
+      "severity": "major",
+      "source_quote": "May I stand firm in the truth of your Word",
+      "suggested_fix": "Nisimame imara katika kweli ya Neno lako",
+      "translation_quote": "Na isimame imara katika kweli ya Neno lako"
+    },
+    {
+      "location": "Paragraph 4, line 2",
+      "severity": "major",
+      "source_quote": "May I stand firm in the good news of the gospel",
+      "suggested_fix": "Nisimame imara katika habari njema ya injili",
+      "translation_quote": "Na nisikaze kusimama katika habari njema ya injili"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML title\",\"severity\":\"minor\",\"source_quote\":\"While Life Is In the Prime Of Youth\",\"suggested_fix\":\"Mens livet ennå er i sin ungdoms vår\",\"translation_quote\":\"Mens livet ennå er ungt\"},{\"location\":\"HTML, third poem stanza, third line\",\"severity\":\"minor\",\"source_quote\":\"But I’d reap for it, and dearly;\",\"suggested_fix\":\"men jeg ville høste konsekvensene – og betale dyrt;\",\"translation_quote\":\"men det ville få sin pris, og dyrt;\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 520,
+    "content_evidence_truncated": false,
+    "content_sha256": "0afdaae323fceb9e78637c4abb1638794cd3ec5dfd02b5a26408f5f6e344ac67",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 550,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1092,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2894
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

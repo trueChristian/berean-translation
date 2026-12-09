@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "16e982f7-c7be-456a-b460-21e8c00f104b",
+    "response_id": "chatcmpl-EtDi51eKNKguC5MzVz1mb84Bi6QeW",
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 905,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12231,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11128,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13245
+    }
+  },
+  "received_at": "2026-12-09T18:26:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “En as iemand bewus is...”",
+        "severity": "minor",
+        "source_quote": "“the spirit of the victim haunts the murderer”",
+        "suggested_fix": "“die slagoffer se gees by die moordenaar spook”",
+        "translation_quote": "“die slagoffer se gees die moordenaar spook”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

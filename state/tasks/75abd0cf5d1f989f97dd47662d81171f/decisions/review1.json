@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first poem stanza, line 2",
+      "severity": "minor",
+      "source_quote": "Large and lofty, or low and small;",
+      "suggested_fix": "grandes y elevadas, o bajas y pequeñas;",
+      "translation_quote": "grandes y espaciosas, o bajas y pequeñas;"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

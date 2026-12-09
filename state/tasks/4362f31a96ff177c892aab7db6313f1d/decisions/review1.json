@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“The Spirit-led preacher is not fearful of being labeled legalistic”",
+      "suggested_fix": "Replace ״כחוקי״ with ״כמי שמטיף לחוקיות״ or another clear equivalent of “legalistic.”",
+      "translation_quote": "״המטיף המונהג בידי רוח הקודש אינו חושש שיתייגו אותו כחוקי״"
+    },
+    {
+      "location": "Paragraph 8",
+      "severity": "major",
+      "source_quote": "“Let us not be intimidated by the fear of being labeled as legalists.”",
+      "suggested_fix": "Replace ״כחוקיים״ with ״כמטיפים לחוקיות״ or another clear equivalent of “legalists.”",
+      "translation_quote": "״אל לנו להירתע מפחד שיתייגו אותנו כחוקיים״"
+    },
+    {
+      "location": "Final paragraph, Titus 2:15 quotation",
+      "severity": "major",
+      "source_quote": "“These things speak, and exhort, and rebuke with all authority.”",
+      "suggested_fix": "Translate the three distinct actions: ״דבר את הדברים האלה, עודד והוכח בכל סמכות״.",
+      "translation_quote": "״אֶת הַדְּבָרִים הָאֵלֶּה דַּבֵּר וְהוֹכֵחַ וְהוֹכֵחַ בְּכָל סַמְכוּת״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 7138
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 976,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 610,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7492,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6389,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8468
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «وهكذا نفرغ مظالمنا»",
+      "severity": "major",
+      "source_quote": "“The carnal response is to go by feelings”",
+      "suggested_fix": "«والاستجابة الجسدية» → «والاستجابة الجسدية الخاطئة» أو «والاستجابة النابعة من الطبيعة البشرية الخاطئة»",
+      "translation_quote": "«والاستجابة الجسدية هي أن نتصرف بدافع المشاعر»"
+    },
+    {
+      "location": "الاقتباس ١ بطرس ٣:٨ والفقرة التي تبدأ «كونوا متواضعين»",
+      "severity": "major",
+      "source_quote": "“be pitiful, be courteous”؛ “‘Be courteous.’ One definition of courteous is ‘marked by respect for, and consideration of, others.’”",
+      "suggested_fix": "استبدلي «متواضعين» في الاقتباس والفقرة بـ«مهذبين» أو «مراعين للآخرين»، وصوغي العبارة لتدل على الاحترام ومراعاة الآخرين، لا التواضع.",
+      "translation_quote": "«مشفقين، متواضعين»؛ ««كونوا متواضعين». ومن معاني التواضع: «إظهار الاحترام للآخرين ومراعاتهم».»"
+    },
+    {
+      "location": "النص البديل للصورة",
+      "severity": "minor",
+      "source_quote": "“Two heart-shaped soaps among purple flowers”",
+      "suggested_fix": "«صابوناَن على شكل قلب بين أزهار بنفسجية»",
+      "translation_quote": "«صابونة على شكل قلب بين أزهار بنفسجية»"
+    }
+  ],
   "id": "693ca8840f68593e27aec02d05f51eb7",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "ara",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24fea669c240870b395508111b6b7a79ad640c4de8578df09ef215b77d5b4679.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.089113,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "e1f46ad3568410bb97841912d69bc807e46fbe9e4f23050a22cf84961269bb71",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Прошедший год показал…»",
+      "severity": "minor",
+      "source_quote": "The gospel gives peace at death.",
+      "suggested_fix": "Евангелие дарует мир в час смерти.",
+      "translation_quote": "Евангелие дарует мир перед смертью."
+    },
+    {
+      "location": "Paragraph beginning «Прошедший год показал…»",
+      "severity": "major",
+      "source_quote": "He took away the sting of death in his own body.",
+      "suggested_fix": "Своим телом Он устранил жало смерти.",
+      "translation_quote": "Своим телом Он принял на Себя жало смерти."
+    },
+    {
+      "location": "Section «Теперь я покажу вам, что есть день благодати», цитата Иоанна",
+      "severity": "minor",
+      "source_quote": "(John 7:3 7)",
+      "suggested_fix": "(Иоанна 7:37)",
+      "translation_quote": "(Иоанна 7:3 7)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

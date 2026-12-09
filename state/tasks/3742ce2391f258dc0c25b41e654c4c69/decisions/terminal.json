@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第二段，浪子的比喻",
+      "severity": "minor",
+      "source_quote": "“the eldest brother”",
+      "suggested_fix": "“哥哥”改为“长子”或“哥哥（长子）”。",
+      "translation_quote": "“但哥哥从显露出来的态度看，却迷失在家中屋檐下。”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "कलीसिया के युग वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“the sword, infant baptism, penance, mass, indulgences, and many other pagan devices”",
+      "suggested_fix": "“तलवार, शिशु-बपतिस्मा, प्रायश्चित, मिस्सा, पापमोचन-पत्र और कई अन्य मूर्तिपूजक प्रथाएँ”",
+      "translation_quote": "“तलवार, शिशु-बपतिस्मा, प्रायश्चित, मिस्सा, पापमोचन-पत्र और कई अन्य गैर-ईसाई प्रथाएँ”"
+    },
+    {
+      "location": "अंतिम अनुच्छेद, जकर्याह 9:9 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“Behold, thy King cometh unto thee: he is just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.”",
+      "suggested_fix": "उद्धरण से “हे सिय्योन की बेटी, अति मगन हो! हे यरूशलेम की बेटी, जयजयकार कर!” हटाएँ; स्रोत में यह अंश नहीं है।",
+      "translation_quote": "“हे सिय्योन की बेटी, अति मगन हो! हे यरूशलेम की बेटी, जयजयकार कर! क्योंकि तेरा राजा तेरे पास आता है; वह धर्मी है और उद्धार से युक्त है; वह दीन है और गदहे पर, वरन् गदही के बच्चे पर चढ़ा हुआ आता है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "480b6564-bbbe-4df7-92fd-7356a5cc6167",
+    "response_id": "chatcmpl-EtDhmcjaSB61cMOIPwyjRhEkumnmc",
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3816,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2713,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4444
+    }
+  },
+  "received_at": "2026-12-09T18:25:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Letzter Absatz",
+        "severity": "minor",
+        "source_quote": "“after collation this copy was found to agree [with the original]”",
+        "suggested_fix": "„nach dem Vergleich wurde festgestellt, dass diese Abschrift mit dem Original übereinstimmt“",
+        "translation_quote": "„nach Vergleich wurde diese Abschrift als mit dem Original übereinstimmend befunden [mit dem Original]“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

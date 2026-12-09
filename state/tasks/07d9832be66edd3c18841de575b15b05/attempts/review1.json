@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final bold sentence\",\"severity\":\"major\",\"source_quote\":\"And if thine eye offend thee, pluck it out ...\",\"suggested_fix\":\"Und wenn dein Auge dich zur Sünde verführt, so reiß es aus ...\",\"translation_quote\":\"Und wenn dein Auge dich zum Abfall verführt, so reiß es aus ...\"},{\"location\":\"Scripture references in blockquote and item 21 (including its nested quotation)\",\"severity\":\"minor\",\"source_quote\":\"Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7; Genesis 3:6; Philippians 4:7-8\",\"suggested_fix\":\"Verwende die gebräuchlichen deutschen Buchnamen, zum Beispiel „Psalm 101:3“, „5. Mose 7:26“, „1. Thessalonicher 5:22“, „Hesekiel 20:7“, „1. Mose 3:6“ und „Philipper 4:7-8“; Zahlen und Referenzpositionen beibehalten.\",\"translation_quote\":\"Ps. 101:3; De. 7:26; 1 Th. 5:22; Ez. 20:7; Genesis 3:6; Philipper 4:7-8\"},{\"location\":\"List items 9 and 17\",\"severity\":\"minor\",\"source_quote\":\"20th century\",\"suggested_fix\":\"Das englische Ordinal-Suffix durch die deutsche Ordinalschreibweise ersetzen, etwa „20<sup>.</sup> Jahrhundert“.\",\"translation_quote\":\"20<sup>th</sup> Jahrhunderts\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1183,
+    "content_evidence_truncated": false,
+    "content_sha256": "1548b84919bc298c222f7a984103012145bb8e51b751eab2414aee026ed4625e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4468,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3365,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5571
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"პ paragraph, section “Elijah Also Teaches Us Gentleness Under Provocation”\",\"severity\":\"major\",\"source_quote\":\"“If there were a momentary uprising of indignation it was immediately quelled by the Dove”\",\"suggested_fix\":\"Replace the English word with Hebrew, for example: ״אם התעוררה בו לרגע תרעומת, היונה שבאה לקנן בקן לבו דיכאה אותה מיד.״\",\"translation_quote\":\"״אם התעוררה בו לרגע indignation, היונה שבאה לקנן בקן לבו דיכאה אותה מיד.״\"},{\"location\":\"Paragraph under “1. Lonely Wrestlings”\",\"severity\":\"major\",\"source_quote\":\"“we do not spend enough time in intercession”\",\"suggested_fix\":\"Replace ״להפגעה״ with a Hebrew expression for intercession, such as ״בתפילה בעד אחרים״: ״ואיננו מקדישים די זמן לתפילה בעד אחרים, ומתעכבים בלהט קדוש על כל שם אהוב ועל כל מקרה קורע לב.״\",\"translation_quote\":\"״ואיננו מקדישים די זמן להפגעה, בהתמסרות לכל שם אהוב ולכל מקרה קורע לב בלהט קדוש.״\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1242,
+    "content_evidence_truncated": false,
+    "content_sha256": "9bb99381d319b7642ae8862c56a7135ecdca9543b115ece9f66bdb4a71d557e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1030,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 723,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12616,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11513,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13646
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

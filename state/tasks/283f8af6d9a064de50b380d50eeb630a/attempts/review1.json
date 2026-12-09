@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem, line beginning “Come and possess me”\",\"severity\":\"major\",\"source_quote\":\"Come and possess me, fill me with light and truth.\",\"suggested_fix\":\"Vieni e prendi possesso di me, riempimi di luce e di verità.\",\"translation_quote\":\"Vieni e prendimi possesso, riempimi di luce e di verità.\"},{\"location\":\"HTML, poem, line beginning “Of myself”\",\"severity\":\"minor\",\"source_quote\":\"Of myself I am an empty vessel.\",\"suggested_fix\":\"In me stesso sono un vaso vuoto.\",\"translation_quote\":\"Da solo sono un vaso vuoto.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 607,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b009f88ca594d767fa043d65dfe88ec17df32c548561357fb97f37cd94397ab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 564,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 398,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1845,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 1842
+      },
+      "total_tokens": 2409
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

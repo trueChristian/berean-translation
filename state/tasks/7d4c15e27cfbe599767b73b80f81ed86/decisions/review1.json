@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphs beginning “Another example they used…” and “People are acting like modesty…”",
+      "severity": "major",
+      "source_quote": "“the modest cape dress”; “one can be modest with a skirt and blouse”; “modesty isn’t important”",
+      "suggested_fix": "Replace “schlichte Cape-Kleid” with “sittsame Cape-Kleid” (or “Cape-Kleid, das den Anforderungen an sittsame Kleidung entspricht”); replace “schlicht gekleidet sein” with “sittsam gekleidet sein”; and replace “Schlichtheit unwichtig” with “Sittsamkeit unwichtig”.",
+      "translation_quote": "“das schlichte Cape-Kleid”; “man mit Rock und Bluse schlicht gekleidet sein kann”; “als sei Schlichtheit unwichtig”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 5, sentence beginning “Eftersom Dirk Willems…”",
+      "severity": "minor",
+      "source_quote": "“without torture and iron bonds (or otherwise)”",
+      "suggested_fix": "“utan tortyr och järnbojor (eller på annat sätt)”",
+      "translation_quote": "“utan tortyr och järnfängsel (eller på annat sätt)”"
+    },
+    {
+      "location": "Subtitle, line 2",
+      "severity": "minor",
+      "source_quote": "“A beautiful testimony of nonresistance”",
+      "suggested_fix": "“Ett vackert vittnesbörd om icke-motstånd”",
+      "translation_quote": "“Ett vackert vittnesbörd om icke-våld”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

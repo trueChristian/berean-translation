@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6065792f-7db4-4b31-a4e6-492422a7eca9",
+    "response_id": "chatcmpl-EtDiJ7jG0iesUeWLp5kxY2Ccy6o8Y",
+    "usage": {
+      "completion_tokens": 516,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1933,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 830,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2449
+    }
+  },
+  "received_at": "2026-12-09T18:24:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML poem, line beginning “That I may dethrone self”",
+        "severity": "minor",
+        "source_quote": "That I may dethrone self in my heart and make Him King,",
+        "suggested_fix": "যেন আমার হৃদয়ে অহংকে সিংহাসনচ্যুত করে তাঁকে রাজা করতে পারি,",
+        "translation_quote": "যেন আমার হৃদয়ে আত্মকে সিংহাসনচ্যুত করে তাঁকে রাজা করতে পারি,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

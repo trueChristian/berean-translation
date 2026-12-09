@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0471e17d-c72c-4b4d-a311-641de889627c",
+    "response_id": "chatcmpl-EtDhf0HA9Mlu8ociBmQ6fKO3PAjNp",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2915
+    }
+  },
+  "received_at": "2026-12-09T18:26:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 3, line 5",
+        "severity": "minor",
+        "source_quote": "What eye hath seen them? What mind conceived them?",
+        "suggested_fix": "Watter oog het hulle gesien? Watter verstand het hulle bedink?",
+        "translation_quote": "Watter oog het hulle gesien? Watter verstand hulle bedink?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 9366
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1128,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 895,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9629,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8526,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10757
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "‘기독교’ 간증 영상에 관한 문단",
+      "severity": "major",
+      "source_quote": "“others need to see it, so they can also be delivered”",
+      "suggested_fix": "“다른 사람들도 보고 그 죄에서 벗어날 수 있어야 한다”",
+      "translation_quote": "“다른 사람들도 보고 구원받을 수 있어야 한다”"
+    },
+    {
+      "location": "역대하 16:9 인용 뒤 문단",
+      "severity": "major",
+      "source_quote": "“please do not sell it; fix it once for all with a huge wrench or sledgehammer”",
+      "suggested_fix": "“부디 팔지 말고, 예수의 이름으로 큰 렌치나 쇠망치로 단번에 부수십시오.”",
+      "translation_quote": "“부디 팔지 마십시오. 예수의 이름으로 큰 렌치나 쇠망치를 써서 단번에 해결하십시오.”"
+    }
+  ],
   "id": "51d917123f80d9619920f875ee82d3cb",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "kor",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e24b6a22ef6c700b74d0f926c6e47d6e7fe0dfb8de1e04f8ff28d15a74bf35c5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.09036,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2ae670f66afcd0436fa36de51551893de166cc0cf3f43e228a2f830984c2a9a6",
   "translation_model_actual": "gpt-6-luna"

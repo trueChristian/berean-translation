@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1ec106c5-1eb9-42a9-af1b-900dc2bf8c93",
+    "response_id": "chatcmpl-EtEGFqUH3JkH7tfNK51BmHV8VOHGn",
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9243,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8140,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10040
+    }
+  },
+  "received_at": "2026-12-09T18:26:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "section metadata",
+        "severity": "major",
+        "source_quote": "VICTORIOUS CHRISTIAN LIVING",
+        "suggested_fix": "OVERWINNEND CHRISTELIJK LEVEN",
+        "translation_quote": "VICTORIOUS CHRISTIAN LIVING"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

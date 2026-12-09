@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ: “টেলিভিশন সেট নিয়ে ঈশ্বর যদি আপনার সঙ্গে কথা বলে থাকেন…”\",\"severity\":\"major\",\"source_quote\":\"“please do not sell it; fix it once for all with a huge wrench or sledgehammer, in the name of Jesus.”\",\"suggested_fix\":\"“দয়া করে সেটি বিক্রি করবেন না; যিশুর নামে এক বিশাল রেঞ্চ বা স্লেজহ্যামার দিয়ে একবারেই সেটিকে ভেঙে ফেলুন।”\",\"translation_quote\":\"“দয়া করে সেটি বিক্রি করবেন না; যিশুর নামে এক বিশাল রেঞ্চ বা স্লেজহ্যামার দিয়ে একবারেই সেটিকে ঠিকঠাক করে দিন।”\"},{\"location\":\"অনুচ্ছেদ: “সঙ্গে সঙ্গেই ঘুম ভাঙল…”\",\"severity\":\"minor\",\"source_quote\":\"“it was 5:00 A.M.”\",\"suggested_fix\":\"“সময় 5:00 A.M.” অথবা “সময় ভোর 5:00।”\",\"translation_quote\":\"“সময় 5:00।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1338,
+    "content_evidence_truncated": false,
+    "content_sha256": "3d177841d1f96c8ab7392815d97859d97290574365145cc96a248a23aa6ca972",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9040,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11090
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

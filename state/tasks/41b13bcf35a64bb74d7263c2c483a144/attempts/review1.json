@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“Scores of Christians never know the peace of God”\",\"suggested_fix\":\"“Wakristo wengi hawajui kamwe amani ya Mungu”\",\"translation_quote\":\"“Makumi ya maelfu ya Wakristo hawajui kamwe amani ya Mungu”\"},{\"location\":\"Paragraph 5\",\"severity\":\"major\",\"source_quote\":\"“pray that he may have grace to love them and keep them”\",\"suggested_fix\":\"“aombe daima ili apate neema ya kuyapenda na kuyashika”\",\"translation_quote\":\"“kuomba daima ili apate neema ya kuzithamini na kuzishika”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 624,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ef304d62d48ebad4a0313eb8238edc2ebe1d73eaf1c011f39f4474ecea70e82",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 689,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5045,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3942,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5734
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

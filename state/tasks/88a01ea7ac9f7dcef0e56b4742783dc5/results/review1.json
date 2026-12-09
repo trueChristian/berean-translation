@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eda4a4d6-0a99-41d6-8445-ae99d60ff67c",
+    "response_id": "chatcmpl-EtDhWXUfFLkGgjSYzk7P2H43Kdtt4",
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1927,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 824,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2543
+    }
+  },
+  "received_at": "2026-12-09T18:26:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“And what provision have you made for the place you are going?”",
+        "suggested_fix": "«E quali preparativi avete fatto per il luogo in cui state andando?»",
+        "translation_quote": "«E quali provviste avete preparato per il luogo in cui state andando?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

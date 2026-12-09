@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e3cfa01c-a5fa-4514-bdef-704afd2b1055",
+    "response_id": "chatcmpl-EtDhsljYAazFgYs2tgfI06aQdBpHt",
+    "usage": {
+      "completion_tokens": 845,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8186,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7083,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9031
+    }
+  },
+  "received_at": "2026-12-09T18:25:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Fullness paragraph",
+        "severity": "major",
+        "source_quote": "A true revival must certainly empty people of themselves and refill them with Christ.",
+        "suggested_fix": "Uamsho wa kweli lazima hakika uwavue watu ubinafsi wao na kuwajaza tena Kristo.",
+        "translation_quote": "Uamsho wa kweli lazima hakika uwamwage watu nafsi zao wenyewe na kuwajaza tena Kristo."
+      },
+      {
+        "location": "Wind paragraph, quoted expression",
+        "severity": "major",
+        "source_quote": "“The Stirrings of God in the Mulberry Branches,”",
+        "suggested_fix": "“Mitetemo ya Mungu katika matawi ya mikuyu,”",
+        "translation_quote": "“Mtetemeko wa Mungu Katika Matawi ya Miberoshi,”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

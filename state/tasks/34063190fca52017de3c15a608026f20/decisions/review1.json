@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম মূল অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "A man who refused to vacate, moved his wife up the ladder to their attic as the water rose to his waist.",
+      "suggested_fix": "এক ব্যক্তি সরে যেতে অস্বীকার করেন; জল তাঁর কোমর পর্যন্ত উঠে এলে তিনি মই বেয়ে স্ত্রীকে চিলেকোঠায় তুলে দেন।",
+      "translation_quote": "এক ব্যক্তি সরে যেতে অস্বীকার করে; জল যখন তার কোমর ছুঁয়েছে, তখন সে মই বেয়ে তার স্ত্রীকে চিলেকোঠায় তুলে দেয়।"
+    },
+    {
+      "location": "অনুচ্ছেদ: “As we face the grind…”",
+      "severity": "major",
+      "source_quote": "We do well to examine the Father’s purpose of our struggles and consider him that endured such contradiction of sinners against himself, lest ye be wearied and faint in your minds. -Hebrews 12:3",
+      "suggested_fix": "আমাদের সংগ্রামের পেছনে পিতার উদ্দেশ্য পরীক্ষা করা এবং <em>যিনি নিজের বিরুদ্ধে পাপীদের এমন বিরোধিতা সহ্য করেছেন, তাঁকে বিবেচনা করা আমাদের উচিত, যেন তোমরা মনে ক্লান্ত ও অবসন্ন না হয়ে পড়ো। -ইব্রীয় ১২:৩</em>",
+      "translation_quote": "আমাদের সংগ্রামের পেছনে পিতার উদ্দেশ্য পরীক্ষা করা এবং <em>যিনি নিজের বিরুদ্ধে পাপীদের এমন বিরোধিতা সহ্য করেছেন, তাঁকে বিবেচনা করা আমাদের উচিত, যেন তোমরা মনে ক্লান্ত ও অবসন্ন না হয়ে পড়ো। -ইব্রীয় ১২:৩</em>"
+    },
+    {
+      "location": "অনুচ্ছেদ: “Though he were a Son…”",
+      "severity": "major",
+      "source_quote": "the heavenly environment was an insufficient field to produce the harvest of golden obedience required to redeem mankind.",
+      "suggested_fix": "কিন্তু এখানেও, মানবজাতিকে উদ্ধার করার জন্য প্রয়োজনীয় সোনালি আনুগত্যের ফসল ফলানোর পক্ষে স্বর্গীয় পরিবেশ যথেষ্ট ক্ষেত্র ছিল না।",
+      "translation_quote": "কিন্তু এখানেও স্বর্গীয় পরিবেশ মানবজাতিকে উদ্ধার করার জন্য প্রয়োজনীয় সোনালি আনুগত্যের ফসল ফলানোর যথেষ্ট ক্ষেত্র ছিল না।"
+    },
+    {
+      "location": "অনুচ্ছেদ: “There is no doubt, stress steals our rest…”",
+      "severity": "major",
+      "source_quote": "A Christ-given problem is something we can do something about. If we can’t do anything about it, it ceases to be our problem, but rather it is a fact of life.",
+      "suggested_fix": "খ্রিস্টপ্রদত্ত সমস্যা এমন কিছু, যার জন্য আমরা কিছু করতে পারি। যদি সে বিষয়ে কিছুই করার না থাকে, তাহলে তা আর আমাদের সমস্যা থাকে না; বরং তা জীবনের বাস্তবতা।",
+      "translation_quote": "খ্রিস্টপ্রদত্ত সমস্যা এমন কিছু, যার জন্য আমরা কিছু করতে পারি। যদি সে বিষয়ে কিছুই করার না থাকে, তাহলে তা আর আমাদের সমস্যা থাকে না; বরং তা জীবনের বাস্তবতা।"
+    },
+    {
+      "location": "অনুচ্ছেদ: “We can endure a lot…”",
+      "severity": "major",
+      "source_quote": "We can endure a lot if that joy remains before our eyes. God places these things before us every day, but we often fail to notice them.",
+      "suggested_fix": "সেই আনন্দ যদি আমাদের চোখের সামনে থাকে, তবে আমরা অনেক কিছুই সহ্য করতে পারি। ঈশ্বর প্রতিদিন এসব বিষয় আমাদের সামনে রাখেন, কিন্তু আমরা প্রায়ই সেগুলো লক্ষ করতে ব্যর্থ হই।",
+      "translation_quote": "সেই আনন্দ যদি আমাদের চোখের সামনে থাকে, তবে আমরা অনেক কিছুই সহ্য করতে পারি। ঈশ্বর প্রতিদিন এসব বিষয় আমাদের সামনে রাখেন, কিন্তু আমরা প্রায়ই সেগুলো লক্ষ করতে ব্যর্থ হই।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

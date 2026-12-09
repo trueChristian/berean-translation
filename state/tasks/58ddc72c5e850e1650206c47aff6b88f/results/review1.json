@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4410bb0b-754f-41bc-ac1d-494b23f3deca",
+    "response_id": "chatcmpl-EtDi8Usb4OIw9pnTsTQp77VEiz9pZ",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 582,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2935
+    }
+  },
+  "received_at": "2026-12-09T18:25:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second poem stanza, line 4",
+        "severity": "minor",
+        "source_quote": "And I’ll see Thee in Thy pow’r!",
+        "suggested_fix": "och jag ska se dig i din makt!",
+        "translation_quote": "och jag ska se dig i din härlighet!"
+      },
+      {
+        "location": "HTML, third poem stanza, line 3",
+        "severity": "minor",
+        "source_quote": "But I’d reap for it, and dearly;",
+        "suggested_fix": "men jag skulle få betala dyrt för det;",
+        "translation_quote": "men jag skulle få skörda bittert för det;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

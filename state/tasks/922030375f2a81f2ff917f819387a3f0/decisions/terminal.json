@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "פסקת שדה התעופה: שם המדינה",
+      "severity": "minor",
+      "source_quote": "what is coming into Haiti from America",
+      "suggested_fix": "מה שמגיע להאיטי מאמריקה",
+      "translation_quote": "מה מגיע לארטי מאמריקה"
+    },
+    {
+      "location": "הציטוט הפותח: הפניה למקרא",
+      "severity": "minor",
+      "source_quote": "2 Corinthians 3:2-3",
+      "suggested_fix": "השנייה אל הקורינתים ג׳:2–3",
+      "translation_quote": "2 Corinthians 3:2-3"
+    },
+    {
+      "location": "הפסקה האחרונה: הפניה למקרא",
+      "severity": "minor",
+      "source_quote": "1 Corinthians 11:1",
+      "suggested_fix": "הראשונה אל הקורינתים י״א:1",
+      "translation_quote": "1 Corinthians 11:1"
+    },
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "What Gospel Are We Living?",
+      "suggested_fix": "לפי איזו בשורה אנו חיים?",
+      "translation_quote": "לאיזו בשורה אנחנו חיים?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

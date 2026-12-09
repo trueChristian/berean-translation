@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Élie nous enseigne aussi la douceur face aux provocations, citation d’Ésaïe 55:13",
+      "severity": "minor",
+      "source_quote": "“and it shall be to the LORD for a name, for an everlasting sign that shall not be cut off”",
+      "suggested_fix": "« et ce sera pour l’Éternel un nom, un signe éternel qui ne sera pas retranché »",
+      "translation_quote": "« et ce sera pour l’Éternel une gloire, un monument perpétuel, impérissable »"
+    },
+    {
+      "location": "Élie nous enseigne le secret d’une vie qui donne, paragraphe final",
+      "severity": "minor",
+      "source_quote": "“her work was small, her conceptions obscure”",
+      "suggested_fix": "« son œuvre était modeste, ses conceptions obscures »",
+      "translation_quote": "« Son œuvre était modeste, sa compréhension limitée »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

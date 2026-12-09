@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Premature Conversions, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“before they have really understood the nature and desert of sin”\",\"suggested_fix\":\"“voordat hulle werklik die aard van sonde en die straf wat dit verdien, verstaan het”\",\"translation_quote\":\"“voordat hulle werklik die aard en verdienstelikheid van sonde verstaan het”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "93fdf9bdfc1bb961d6f0fbcf96baba01a125143c8e3c221b39be3580a0318126",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 571,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12000
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

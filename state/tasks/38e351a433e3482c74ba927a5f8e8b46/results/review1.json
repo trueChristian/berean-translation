@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a767e38c-a5c6-44b2-9875-542623c995df",
+    "response_id": "chatcmpl-EtDhVF77JxBOFpv7bvGmUF562dDVh",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 671,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2341,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1238,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3113
+    }
+  },
+  "received_at": "2026-12-09T18:25:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second stanza, line 5",
+        "severity": "minor",
+        "source_quote": "They feast on the fruits of the Spirit’s giving",
+        "suggested_fix": "Hufurahia matunda ya yale ambayo Roho hutoa",
+        "translation_quote": "Husherehekea matunda ya zawadi za Roho"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

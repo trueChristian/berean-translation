@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem, line 7\",\"severity\":\"minor\",\"source_quote\":\"Of myself I am an empty vessel.\",\"suggested_fix\":\"I mig själv är jag ett tomt kärl.\",\"translation_quote\":\"Av mig själv är jag ett tomt kärl.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 281,
+    "content_evidence_truncated": false,
+    "content_sha256": "02ef1cdac89576cf80b876e85b417a2883fae25dfed7df39567370f158bb585e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 382,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1846,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 743,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2316
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “Bortom rättfärdiggörelsen”",
+      "severity": "major",
+      "source_quote": "“when we rely upon ourselves we forfeit all the blessings that come when we allow the very God of peace to sanctify us wholly.”",
+      "suggested_fix": "”Dessutom går vi miste om alla välsignelser som kommer när vi låter fridens Gud själv helga oss helt och fullt.”",
+      "translation_quote": "”Dessutom går vi miste om alla välsignelser som kommer när vi låter fridens Gud själv helga oss helt och fullt, om vi förlitar oss på oss själva.”"
+    },
+    {
+      "location": "Paragraph beginning “Denna fasta glädje innebär för övrigt inte passivitet”",
+      "severity": "major",
+      "source_quote": "“As one Keswick writer, Steven Barabas put it”",
+      "suggested_fix": "”Som Keswick-författaren Steven Barabas uttryckte det”",
+      "translation_quote": "”Som Keswick-författaren Steven Barabas uttryckte det”"
+    },
+    {
+      "location": "Paragraph beginning “Denna fasta glädje innebär för övrigt inte passivitet”",
+      "severity": "major",
+      "source_quote": "“The believer must by faith plant his feet on the victorious position which Christ has obtained for him”",
+      "suggested_fix": "Preserve the translated quote; the attribution is correct in context.",
+      "translation_quote": "”den troende måste genom tron inta den segrande ställning som Kristus har vunnit åt honom”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

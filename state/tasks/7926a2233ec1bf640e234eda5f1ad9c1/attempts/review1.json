@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Заключительный абзац, последняя фраза\",\"severity\":\"minor\",\"source_quote\":\"“Our confidence is always in Thee!”\",\"suggested_fix\":\"«Наша уверенность всегда в Тебе!»\",\"translation_quote\":\"«Наша надежда всегда на Тебя!»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 384,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1280c8db5a28e2620c8ab299dea141ca8f30e86a356efa237e1f7d242b3c493",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 803,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4447
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

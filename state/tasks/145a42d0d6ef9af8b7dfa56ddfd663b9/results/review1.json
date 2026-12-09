@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "323dae9c-31f0-4fcb-936b-ab28ecc28580",
+    "response_id": "chatcmpl-EtDhlXnR6HQQfVhECA63gfdGUDREh",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8363
+    }
+  },
+  "received_at": "2026-12-09T18:25:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final Scripture quotation (1 Peter 3:7)",
+        "severity": "major",
+        "source_quote": "“... Heirs together of the grace of life, that your prayers be not hindered.”",
+        "suggested_fix": "«... Συγκληρονόμοι της χάρης της ζωής, ώστε να μην εμποδίζονται οι προσευχές σας.»",
+        "translation_quote": "«... Κληρονόμοι μαζί της χάρης της ζωής, για να μην εμποδίζονται οι προσευχές σας.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

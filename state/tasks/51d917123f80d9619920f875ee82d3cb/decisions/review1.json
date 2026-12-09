@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "‘기독교’ 간증 영상에 관한 문단",
+      "severity": "major",
+      "source_quote": "“others need to see it, so they can also be delivered”",
+      "suggested_fix": "“다른 사람들도 보고 그 죄에서 벗어날 수 있어야 한다”",
+      "translation_quote": "“다른 사람들도 보고 구원받을 수 있어야 한다”"
+    },
+    {
+      "location": "역대하 16:9 인용 뒤 문단",
+      "severity": "major",
+      "source_quote": "“please do not sell it; fix it once for all with a huge wrench or sledgehammer”",
+      "suggested_fix": "“부디 팔지 말고, 예수의 이름으로 큰 렌치나 쇠망치로 단번에 부수십시오.”",
+      "translation_quote": "“부디 팔지 마십시오. 예수의 이름으로 큰 렌치나 쇠망치를 써서 단번에 해결하십시오.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

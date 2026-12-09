@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cc115d36-eb0a-9e61-b7ce-83096cb19806",
+    "response_id": "chatcmpl-EtDhUCuo5h57OvnXWdC4RKd2bRc3z",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3225
+    }
+  },
+  "received_at": "2026-12-09T18:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, second stanza, line 9",
+        "severity": "minor",
+        "source_quote": "He then felt a tear, roll down his cheek,",
+        "suggested_fix": "तब उसे एक आँसू अपने गाल पर लुढ़कता महसूस हुआ,",
+        "translation_quote": "तब उसे एक आँसू अपनी गाल पर लुढ़कता महसूस हुआ,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

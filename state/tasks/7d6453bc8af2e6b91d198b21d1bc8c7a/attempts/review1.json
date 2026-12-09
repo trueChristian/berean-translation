@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 4문단\",\"severity\":\"major\",\"source_quote\":\"the road became very hilly. Up and down, up and down, and up again, the hills continued on one after the other\",\"suggested_fix\":\"길이 언덕이 많은 지형으로 접어들었습니다. 오르막, 내리막, 다시 오르막이 이어지고 언덕이 하나씩 끝없이 나타나는 듯했습니다.\",\"translation_quote\":\"길이 무척 구불구불한 언덕길로 접어드는 곳에 이르렀습니다. 오르막, 내리막, 다시 오르막이 끝도 없이 이어지는 듯했습니다.\"},{\"location\":\"본문 8문단\",\"severity\":\"major\",\"source_quote\":\"the brakes did not work as well as they should have, and they slipped easily\",\"suggested_fix\":\"브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았고 쉽게 미끄러졌습니다.\",\"translation_quote\":\"브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다.\"},{\"location\":\"본문 10문단\",\"severity\":\"major\",\"source_quote\":\"jump back onto the tractor\",\"suggested_fix\":\"다시 트랙터에 뛰어올라\",\"translation_quote\":\"트랙터에 올라타\"},{\"location\":\"본문 11문단\",\"severity\":\"major\",\"source_quote\":\"But, just as quickly, it died again.\",\"suggested_fix\":\"하지만 그 시동도 곧바로 다시 꺼졌습니다.\",\"translation_quote\":\"하지만 곧바로 다시 멈췄습니다.\"},{\"location\":\"본문 11문단\",\"severity\":\"major\",\"source_quote\":\"I jabbed the starter button, and the tractor jumped to life with a roar and a cloud of smoke!\",\"suggested_fix\":\"제가 시동 버튼을 힘껏 눌렀더니 트랙터가 굉음을 내며 연기구름을 뿜고 다시 살아났습니다!\",\"translation_quote\":\"제가 시동 버튼을 세게 눌렀더니 트랙터가 굉음을 내며 연기구름을 뿜고 살아났습니다!\"},{\"location\":\"본문 11문단\",\"severity\":\"major\",\"source_quote\":\"I quickly shoved the gear shift lever into gear and I was on my way again!\",\"suggested_fix\":\"저는 재빨리 기어 변속 레버를 기어에 넣고 다시 길을 나섰습니다!\",\"translation_quote\":\"저는 재빨리 기어 변속 레버를 기어에 넣었고, 다시 길을 갈 수 있었습니다!\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2270,
+    "content_evidence_truncated": false,
+    "content_sha256": "00a02e6bc6703fa83f43598fc50c807cf14d202766193a67f08fe7177a1e729c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 576,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3649
+      },
+      "total_tokens": 4228
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

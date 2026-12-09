@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“The Spirit-led preacher is not fearful of being labeled legalistic”\",\"suggested_fix\":\"Replace ״כחוקי״ with ״כמי שמטיף לחוקיות״ or another clear equivalent of “legalistic.”\",\"translation_quote\":\"״המטיף המונהג בידי רוח הקודש אינו חושש שיתייגו אותו כחוקי״\"},{\"location\":\"Paragraph 8\",\"severity\":\"major\",\"source_quote\":\"“Let us not be intimidated by the fear of being labeled as legalists.”\",\"suggested_fix\":\"Replace ״כחוקיים״ with ״כמטיפים לחוקיות״ or another clear equivalent of “legalists.”\",\"translation_quote\":\"״אל לנו להירתע מפחד שיתייגו אותנו כחוקיים״\"},{\"location\":\"Final paragraph, Titus 2:15 quotation\",\"severity\":\"major\",\"source_quote\":\"“These things speak, and exhort, and rebuke with all authority.”\",\"suggested_fix\":\"Translate the three distinct actions: ״דבר את הדברים האלה, עודד והוכח בכל סמכות״.\",\"translation_quote\":\"״אֶת הַדְּבָרִים הָאֵלֶּה דַּבֵּר וְהוֹכֵחַ וְהוֹכֵחַ בְּכָל סַמְכוּת״\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1282,
+    "content_evidence_truncated": false,
+    "content_sha256": "5ac3bf7b8b82bd5837f80869a1b9f29eabb4b3f79946f4caa0bde8d3316dc532",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4708,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3605,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5707
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

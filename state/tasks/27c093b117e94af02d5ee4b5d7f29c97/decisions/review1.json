@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Opening paragraph, Malachi 4:6 quotation",
+      "severity": "major",
+      "source_quote": "“And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse.”",
+      "suggested_fix": "“En hy sal die hart van die vaders tot die kinders terugbring, en die hart van die kinders tot hulle vaders, anders kom Ek en tref die aarde met ’n vloek.”",
+      "translation_quote": "“En hy sal die hart van die vaders terugbring tot die kinders, en die hart van die kinders tot hulle vaders, sodat Ek nie kom en die aarde met ’n vloek tref nie.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

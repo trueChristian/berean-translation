@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A campaign-style button reading ‘VOTE FOR JESUS’ surrounded by stars\",\"suggested_fix\":\"Um botão de campanha, rodeado por estrelas, com os dizeres ‘VOTE EM JESUS’\",\"translation_quote\":\"Um botão de campanha com os dizeres ‘VOTE EM JESUS’, rodeados por estrelas\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "46d7900605e2f33eb390ed4bc330fea2786322af260863a56f5094e06ac1a042",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6881,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5778,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7718
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

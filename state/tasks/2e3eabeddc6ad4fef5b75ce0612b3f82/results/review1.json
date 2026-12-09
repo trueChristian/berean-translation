@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8403fcc4-9cef-4cde-a5d4-3f251ee7ccdd",
+    "response_id": "chatcmpl-EtDiFHBoUCsJnTcLWCVRJvE2SSIvc",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 779,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9095,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7992,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10112
+    }
+  },
+  "received_at": "2026-12-09T18:25:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Прошедший год показал…»",
+        "severity": "minor",
+        "source_quote": "The gospel gives peace at death.",
+        "suggested_fix": "Евангелие дарует мир в час смерти.",
+        "translation_quote": "Евангелие дарует мир перед смертью."
+      },
+      {
+        "location": "Paragraph beginning «Прошедший год показал…»",
+        "severity": "major",
+        "source_quote": "He took away the sting of death in his own body.",
+        "suggested_fix": "Своим телом Он устранил жало смерти.",
+        "translation_quote": "Своим телом Он принял на Себя жало смерти."
+      },
+      {
+        "location": "Section «Теперь я покажу вам, что есть день благодати», цитата Иоанна",
+        "severity": "minor",
+        "source_quote": "(John 7:3 7)",
+        "suggested_fix": "(Иоанна 7:37)",
+        "translation_quote": "(Иоанна 7:3 7)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

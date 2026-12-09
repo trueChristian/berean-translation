@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 10\",\"severity\":\"major\",\"source_quote\":\"“We are and we live within her and through her.”\",\"suggested_fix\":\"«Υπάρχουμε και ζούμε μέσα της και μέσω αυτής.»\",\"translation_quote\":\"«Υπάρχουμε και ζούμε μέσα της και χάρη σ’ εκείνη.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 409,
+    "content_evidence_truncated": false,
+    "content_sha256": "c191b9e49ed0776ba083dd4c5e263f3c3653f3ec1bd761702b81f66a9d1cf06e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 665,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 554,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2492,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1389,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3157
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

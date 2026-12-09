@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First reader letter",
+      "severity": "minor",
+      "source_quote": "I am a 21-year-old girl and I live in England.",
+      "suggested_fix": "আমার বয়স ২১ বছর, আমি একজন তরুণী এবং ইংল্যান্ডে থাকি।",
+      "translation_quote": "আমার বয়স ২১, আমি ইংল্যান্ডে থাকি।"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

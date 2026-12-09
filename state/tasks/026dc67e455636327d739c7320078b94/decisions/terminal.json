@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 1",
+      "severity": "minor",
+      "source_quote": "our suspicions and our fears",
+      "suggested_fix": "unseren Argwohn und unsere Ängste",
+      "translation_quote": "unsere Argwohn und unsere Ängste"
+    },
+    {
+      "location": "Absatz 4",
+      "severity": "minor",
+      "source_quote": "There is nothing in your life that may not be lived in Me, for Me, through Me",
+      "suggested_fix": "Alles in deinem Leben kann in mir, für mich und durch mich gelebt werden",
+      "translation_quote": "Nichts in deinem Leben kann nicht in mir, für mich und durch mich gelebt werden"
+    },
+    {
+      "location": "Überschrift „Elijah Teaches Us The Secret Of A Giving Life“",
+      "severity": "minor",
+      "source_quote": "The Secret Of A Giving Life",
+      "suggested_fix": "Das Geheimnis eines freigebigen Lebens",
+      "translation_quote": "das Geheimnis eines gebenden Lebens"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

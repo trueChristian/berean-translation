@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ: “টেলিভিশন সেট নিয়ে ঈশ্বর যদি আপনার সঙ্গে কথা বলে থাকেন…”",
+      "severity": "major",
+      "source_quote": "“please do not sell it; fix it once for all with a huge wrench or sledgehammer, in the name of Jesus.”",
+      "suggested_fix": "“দয়া করে সেটি বিক্রি করবেন না; যিশুর নামে এক বিশাল রেঞ্চ বা স্লেজহ্যামার দিয়ে একবারেই সেটিকে ভেঙে ফেলুন।”",
+      "translation_quote": "“দয়া করে সেটি বিক্রি করবেন না; যিশুর নামে এক বিশাল রেঞ্চ বা স্লেজহ্যামার দিয়ে একবারেই সেটিকে ঠিকঠাক করে দিন।”"
+    },
+    {
+      "location": "অনুচ্ছেদ: “সঙ্গে সঙ্গেই ঘুম ভাঙল…”",
+      "severity": "minor",
+      "source_quote": "“it was 5:00 A.M.”",
+      "suggested_fix": "“সময় 5:00 A.M.” অথবা “সময় ভোর 5:00।”",
+      "translation_quote": "“সময় 5:00।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

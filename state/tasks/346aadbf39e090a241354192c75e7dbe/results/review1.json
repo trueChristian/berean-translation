@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "124f50b9-76fa-4778-a815-b069233ecc25",
+    "response_id": "chatcmpl-EtDiC65zYixys5VUHth0k32Sx769A",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8851
+    }
+  },
+  "received_at": "2026-12-09T18:25:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Раздел «Слава», абзац об Исходе 33:17–23",
+        "severity": "major",
+        "source_quote": "“caused all His goodness to pass before him”",
+        "suggested_fix": "Заменить «провёл перед ним всё Своё благоволение» на «провёл перед ним всю Свою благость».",
+        "translation_quote": "«провёл перед ним всё Своё благоволение»"
+      },
+      {
+        "location": "Заголовок раздела перед абзацем «Наши отцы говорили…»",
+        "severity": "major",
+        "source_quote": "<h2>Refreshing</h2>",
+        "suggested_fix": "Заменить заголовок «Ободрение» на «Освежение» или «Отрада», чтобы передать смысл обновления сил и духовного подкрепления.",
+        "translation_quote": "<h2>Ободрение</h2>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

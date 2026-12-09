@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "사본 판결문 단락",
+      "severity": "major",
+      "source_quote": "“at his house, at divers hours, harbored and admitted secret conventicles and prohibited doctrines”",
+      "suggested_fix": "“아스페런에 있는 자기 집에서 여러 차례 비밀 집회와 금지된 교리를 받아들여 머물게 했으며”로 고쳐, 비밀 집회와 금지된 교리를 집에서 받아들였다는 혐의를 보존하세요.",
+      "translation_quote": "“아스페런에 있는 자기 집에서 여러 차례 비밀 집회와 금지된 교리를 받아들이고 모이게 했으며”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

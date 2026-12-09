@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58554ca2-6834-4c06-aff7-f32ff48bdd68",
+    "response_id": "chatcmpl-EtDi9RM6TOFiaYKFzEE8TO5LvQrxh",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 780,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2217,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1114,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3095
+    }
+  },
+  "received_at": "2026-12-09T18:26:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fifth stanza, final line",
+        "severity": "major",
+        "source_quote": "How I joy to call Thee mine!",
+        "suggested_fix": "一想到称你是我的，我就欢喜！",
+        "translation_quote": "一想到称你为我的主，我就欢喜！"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

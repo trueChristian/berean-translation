@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Blockquote, Proverbs 1:32\",\"severity\":\"major\",\"source_quote\":\"“the prosperity of fools shall destroy them”\",\"suggested_fix\":\"Ändra till exempelvis: ”dårarnas välgång ska förgöra dem.”\",\"translation_quote\":\"”dårarnas trygghet ska förgöra dem.”\"},{\"location\":\"Paragraph 1, final sentence\",\"severity\":\"minor\",\"source_quote\":\"“Then His words will come to mind:”\",\"suggested_fix\":\"Ändra till: ”Då ska hans ord komma för dig:” → ”Då ska du komma att tänka på hans ord:”\",\"translation_quote\":\"”Då ska hans ord komma för dig:”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 646,
+    "content_evidence_truncated": false,
+    "content_sha256": "dde94f8046fa96671b706b50ee85ff9f5491e0d02c5860e44bd6a138758a7ff4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2938
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

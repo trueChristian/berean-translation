@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 6, quotation attributed to Matthew 7:22–23\",\"severity\":\"major\",\"source_quote\":\"I never knew you; depart from me\",\"suggested_fix\":\"“मैंने तुम्हें कभी नहीं जाना; हे अधर्म करनेवालो, मुझसे दूर हो जाओ”\",\"translation_quote\":\"मैंने तुमसे कभी नहीं जाना; हे अधर्म करनेवालो, मुझसे दूर हो जाओ\"},{\"location\":\"HTML, paragraph 7, quotation attributed to Luke 19:19\",\"severity\":\"major\",\"source_quote\":\"The Son of man came to seek that which was lost\",\"suggested_fix\":\"“मनुष्य का पुत्र खोए हुओं को ढूँढ़ने आया है”\",\"translation_quote\":\"मनुष्य का पुत्र खोए हुओं को ढूँढ़ने और उनका उद्धार करने आया है\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1057,
+    "content_evidence_truncated": false,
+    "content_sha256": "e30747cc03cf33b678d35175ef3bb4ebf314e436e880fc04db96dcd9fffa6e9e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 604,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4322,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3219,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5139
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

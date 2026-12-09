@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Последний абзац, цитата (Иов 33:24)",
+      "severity": "major",
+      "source_quote": "“Deliver him from going down to the pit: I have found a ransom.”",
+      "suggested_fix": "«Избавь его от нисхождения в яму; я нашёл выкуп».",
+      "translation_quote": "«Избавь его от могилы; Я нашёл умилостивление»."
+    },
+    {
+      "location": "Последний абзац, цитата (Ис. 38:17)",
+      "severity": "major",
+      "source_quote": "“Thou hast in love to my soul delivered it from the pit of corruption: for Thou hast cast all my sins behind Thy back.”",
+      "suggested_fix": "«Ты по любви к душе моей избавил её от ямы тления, ибо Ты бросил все грехи мои за спину Свою».",
+      "translation_quote": "«Вот, во благо мне сильная горесть, и Ты избавил душу мою от рва погибели: ибо Ты отбросил все грехи мои за хребет Свой»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

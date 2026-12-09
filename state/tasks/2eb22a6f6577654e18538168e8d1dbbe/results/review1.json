@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4826f951-0fdf-4ef9-8edd-dcd96dcf2f82",
+    "response_id": "chatcmpl-EtEHggVv54Mj0N0iZdnU7kKviHShd",
+    "usage": {
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8858,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9616
+    }
+  },
+  "received_at": "2026-12-09T18:25:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsluttende avsnitt",
+        "severity": "minor",
+        "source_quote": "May we lay down our lives and loves to His glory and to our future!",
+        "suggested_fix": "Må vi ofre livene våre og det vi elsker, til hans ære og for vår framtid!",
+        "translation_quote": "Må vi legge livene og kjærligheten vår ned til hans ære og til vår framtid!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

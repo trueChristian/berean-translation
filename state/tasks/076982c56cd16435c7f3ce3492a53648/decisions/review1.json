@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second poem stanza, lines 1–2",
+      "severity": "major",
+      "source_quote": "God hath not promised we shall not know / Toil and temptation, trouble and woe;",
+      "suggested_fix": "Dieu n’a pas promis que nous ne connaîtrions pas / L’effort, la tentation, les ennuis et le malheur ;",
+      "translation_quote": "Dieu n’a pas promis que nous ne connaîtrions / Ni l’effort ni la tentation, ni les ennuis ni le malheur ;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

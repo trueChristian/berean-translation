@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «وهكذا نفرغ مظالمنا»",
+      "severity": "major",
+      "source_quote": "“The carnal response is to go by feelings”",
+      "suggested_fix": "«والاستجابة الجسدية» → «والاستجابة الجسدية الخاطئة» أو «والاستجابة النابعة من الطبيعة البشرية الخاطئة»",
+      "translation_quote": "«والاستجابة الجسدية هي أن نتصرف بدافع المشاعر»"
+    },
+    {
+      "location": "الاقتباس ١ بطرس ٣:٨ والفقرة التي تبدأ «كونوا متواضعين»",
+      "severity": "major",
+      "source_quote": "“be pitiful, be courteous”؛ “‘Be courteous.’ One definition of courteous is ‘marked by respect for, and consideration of, others.’”",
+      "suggested_fix": "استبدلي «متواضعين» في الاقتباس والفقرة بـ«مهذبين» أو «مراعين للآخرين»، وصوغي العبارة لتدل على الاحترام ومراعاة الآخرين، لا التواضع.",
+      "translation_quote": "«مشفقين، متواضعين»؛ ««كونوا متواضعين». ومن معاني التواضع: «إظهار الاحترام للآخرين ومراعاتهم».»"
+    },
+    {
+      "location": "النص البديل للصورة",
+      "severity": "minor",
+      "source_quote": "“Two heart-shaped soaps among purple flowers”",
+      "suggested_fix": "«صابوناَن على شكل قلب بين أزهار بنفسجية»",
+      "translation_quote": "«صابونة على شكل قلب بين أزهار بنفسجية»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

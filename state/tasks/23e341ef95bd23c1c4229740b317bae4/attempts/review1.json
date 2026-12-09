@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষ অনুচ্ছেদ, ইয়োব 33:24 উদ্ধৃতি\",\"severity\":\"minor\",\"source_quote\":\"“Deliver him from going down to the pit: I have found a ransom.”\",\"suggested_fix\":\"“তাকে গর্তে নেমে যাওয়া থেকে রক্ষা করো: আমি মুক্তির মূল্য খুঁজে পেয়েছি।”\",\"translation_quote\":\"“তাকে গর্তে নেমে যাওয়া থেকে রক্ষা করো: আমি মুক্তির মূল্য পেয়েছি।”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 680,
+    "content_evidence_truncated": false,
+    "content_sha256": "50b2d6d594cf583a8d65cb8cae1c8597cc6766c077ac4fac58bc265b9259759a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3526
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

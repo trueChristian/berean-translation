@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Brief-aanhaling, paragraaf 2",
+      "severity": "major",
+      "source_quote": "“We will train the bean vines up the poles as they grow, and certainly not before they have trailers.”",
+      "suggested_fix": "Ons sal die boontjieranke teen die pale ophelp namate hulle groei, en beslis nie voordat hulle ranke het nie.",
+      "translation_quote": "“Ons sal die boontierplante teen die pale ophelp namate hulle groei, en beslis nie voordat hulle ranke het nie.”"
+    },
+    {
+      "location": "Brief-aanhaling, paragraaf 6",
+      "severity": "major",
+      "source_quote": "“But we can ‘hoe’ them out before they are even very noticeable.”",
+      "suggested_fix": "Maar ons kan dit “uitskoffel” voordat dit enigsins baie opvallend is.",
+      "translation_quote": "“Maar ons kan dit ‘uit skoffel’ voordat dit enigsins baie opvallend is.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

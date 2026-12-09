@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First reader letter, lifestyle description\",\"severity\":\"minor\",\"source_quote\":\"I am trying to live a plain and simple lifestyle.\",\"suggested_fix\":\"Ninajitahidi kuishi maisha ya kiasi na rahisi.\",\"translation_quote\":\"Ninajitahidi kuishi maisha ya kawaida na rahisi.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 344,
+    "content_evidence_truncated": false,
+    "content_sha256": "00e46ec6cda61c6215f8b4af59c25b3e31f0882516d1e1275b7d3a0bf7e661da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4489
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

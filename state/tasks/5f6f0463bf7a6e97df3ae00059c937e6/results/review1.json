@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07eba2a9-1775-425e-b0b2-5a686c7cb176",
+    "response_id": "chatcmpl-EtDiA2d0aVqieaccQwxLmDoi6Fqk2",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23558,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22455,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 24364
+    }
+  },
+  "received_at": "2026-12-09T18:25:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "War section, diary quotation dated December 20, 1861",
+        "severity": "major",
+        "source_quote": "Many have already expressed to me their determination to flee from their homes rather than disobey God.",
+        "suggested_fix": "Many já me manifestaram a determinação de fugir de suas casas em vez de desobedecer a Deus.",
+        "translation_quote": "Muitos já me manifestaram a determinação de fugir de suas casas a desobedecer a Deus."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

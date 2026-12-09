@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4024
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 690,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4378,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3275,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5195
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "শেষ অনুচ্ছেদ, উদ্ধৃত বাক্য",
+      "severity": "minor",
+      "source_quote": "“Now is the accepted time, behold now is the day of salvation.”",
+      "suggested_fix": "“এখনই সুপ্রসন্ন সময়, দেখো, এখনই পরিত্রাণের দিন।”",
+      "translation_quote": "“এখনই অনুগ্রহের সময়, দেখো, এখনই পরিত্রাণের দিন।”"
+    }
+  ],
+  "finished_at": "2026-12-09T18:25:47+00:00",
   "id": "6235ce1bcac52a2275cec17ebb909bab",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ben",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/8e3d30b79c08a217e3f9acf674dd3c1ac91c653bc1823f85635330e848b72906.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087305,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "49a576f333a99fd4be69761166551618147b75e83bad97ee3fe4e2759ebad603",
   "translation_model_actual": "gpt-6-luna"

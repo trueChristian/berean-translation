@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"The True Holy War\",\"suggested_fix\":\"Vita Takatifu ya Kweli\",\"translation_quote\":\"Vita Vitakatifu vya Kweli\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 228,
+    "content_evidence_truncated": false,
+    "content_sha256": "786e33a9b8b16ec526e1ba3fddb2e8e121658c0fe9a82fc0252b307708cc6b29",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 569,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3588,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2485,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4157
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

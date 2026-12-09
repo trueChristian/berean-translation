@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Erste Strophe, zweite Zeile",
+      "severity": "major",
+      "source_quote": "Flower strewn pathways all our lives through;",
+      "suggested_fix": "Wege, die unser ganzes Leben lang mit Blüten bestreut sind;",
+      "translation_quote": "keine Wege, die unser Leben lang blütenbestreut sind;"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

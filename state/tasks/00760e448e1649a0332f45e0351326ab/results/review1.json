@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47b46062-fbf4-4ca9-943c-b0c8d199a7a7",
+    "response_id": "chatcmpl-EtDiT5nipxRTn8u0WOA5Tb4FronCM",
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6881,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5778,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7718
+    }
+  },
+  "received_at": "2026-12-09T18:24:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A campaign-style button reading ‘VOTE FOR JESUS’ surrounded by stars",
+        "suggested_fix": "Um botão de campanha, rodeado por estrelas, com os dizeres ‘VOTE EM JESUS’",
+        "translation_quote": "Um botão de campanha com os dizeres ‘VOTE EM JESUS’, rodeados por estrelas"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "08fb40fa-dc71-4311-84ea-f083a7c7192e",
+    "response_id": "chatcmpl-EtDhWWiSo9EyTexZGz8yTlmBtl2I1",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1065,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2925
+    }
+  },
+  "received_at": "2026-12-09T18:26:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second poem, final line",
+        "severity": "major",
+        "source_quote": "And I’ll see Thee in Thy pow’r!",
+        "suggested_fix": "И увижу Тебя в могуществе Твоём!",
+        "translation_quote": "И увижу Тебя в славе Твоей!"
+      },
+      {
+        "location": "HTML, first poem, third line",
+        "severity": "minor",
+        "source_quote": "You deserve my best, yea, utmost,",
+        "suggested_fix": "Ты достоин всего лучшего, самого дорогого,",
+        "translation_quote": "Ты достоин лучшего, всего —"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

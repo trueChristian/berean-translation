@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "17d258a1-f0c5-4b33-a3b6-1d3aaf069fe4",
+    "response_id": "chatcmpl-EtDiCk7zK6f1mnsBBK9pZrFu0uAm4",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4329
+    }
+  },
+  "received_at": "2026-12-09T18:25:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Scripture quotation",
+        "severity": "major",
+        "source_quote": "“As cold waters to a thirsty soul, so is good news from a far country.”",
+        "suggested_fix": "«כמים קרים לנפש צמאה, כן שמועה טובה מארץ מרחק.» משלי כ״ה:כ״ה ~",
+        "translation_quote": "«כמים קרים לנפש עייפה, כן שמועה טובה מארץ מרחק.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

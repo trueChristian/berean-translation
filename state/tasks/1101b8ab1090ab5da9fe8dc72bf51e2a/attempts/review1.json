@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “We are to hate iniquity…”\",\"severity\":\"major\",\"source_quote\":\"“unbelief”\",\"suggested_fix\":\"”بے اعتقادی“\",\"translation_quote\":\"”بے ایمانی“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 274,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b589a48bdcafbcf0fe249a1dd2d571554662a1db30c5e59a3d88abd26eb3522",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 719,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3631,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3628
+      },
+      "total_tokens": 4350
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

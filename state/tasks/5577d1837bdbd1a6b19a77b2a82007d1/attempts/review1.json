@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“thus snatching me as a brand from the burning”\",\"suggested_fix\":\"«og dermed rive meg ut av ilden som en brennende pinne»\",\"translation_quote\":\"«og dermed rive meg ut av ilden»\"},{\"location\":\"Article body, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“Jesus, who is at the right hand of the Majesty on high”\",\"suggested_fix\":\"«Jesus, som er ved Majestetens høyre hånd i det høye»\",\"translation_quote\":\"«Jesus, som sitter ved høyre hånd av Majesteten i det høye»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 628,
+    "content_evidence_truncated": false,
+    "content_sha256": "2612b96885acba1756b988fd5956ae6946ec5f894d045c6f749f342717ac8a98",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2692,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1589,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3526
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

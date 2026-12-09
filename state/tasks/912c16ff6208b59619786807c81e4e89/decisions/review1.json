@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “This whole business”",
+      "severity": "major",
+      "source_quote": "“This whole business is sustained by the McTithe, which is not 10%...”",
+      "suggested_fix": "“اس سارے کاروبار کا خرچ میک دہ یکی سے چلتا ہے، جو دس فیصد نہیں ہوتی...”",
+      "translation_quote": "“اس سارے کاروبار کا خرچ میک اعشاریہ سے چلتا ہے، جو دس فیصد نہیں ہوتا...”"
+    },
+    {
+      "location": "HTML, paragraph beginning “McSalvation”",
+      "severity": "major",
+      "source_quote": "“McSalvation does not have any deep doctrine of substitutionary atonement and regeneration...”",
+      "suggested_fix": "“میک نجات میں کفارۂ نیابتی اور نئی پیدائش کا کوئی گہرا عقیدہ نہیں...”",
+      "translation_quote": "“میک نجات میں کفارے اور نئی پیدائش کا کوئی گہرا عقیدہ نہیں...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

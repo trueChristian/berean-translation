@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz 5, Anekdote über das Hausmädchen\",\"severity\":\"minor\",\"source_quote\":\"the housemaid, who was brought to Jesus in my family\",\"suggested_fix\":\"das Hausmädchen, das in meiner Familie zu Jesus geführt wurde\",\"translation_quote\":\"das Hausmädchen, das in meiner Familie zu Jesus gefunden hat\"},{\"location\":\"Absatz 8\",\"severity\":\"minor\",\"source_quote\":\"jealousy, envy, strife, bigotry, or sectarian spirit\",\"suggested_fix\":\"Eifersucht, Neid, Streit, Intoleranz oder einen sektiererischen Geist\",\"translation_quote\":\"Eifersucht, Neid, Streit, Engstirnigkeit oder einen sektiererischen Geist\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 673,
+    "content_evidence_truncated": false,
+    "content_sha256": "501bea4b9e07047ca0825cfe4269813a3c354a5ce54ef111f13a16cf746ed25b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4862,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3759,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5720
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

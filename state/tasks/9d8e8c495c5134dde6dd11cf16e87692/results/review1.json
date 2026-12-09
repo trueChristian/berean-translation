@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82acae82-df72-40f0-9b01-65a654d3232d",
+    "response_id": "chatcmpl-EtDhwZT8D6GJQFO8dwXEYhVJydytA",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14564
+    }
+  },
+  "received_at": "2026-12-09T18:26:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pembuka, kalimat pertama",
+        "severity": "minor",
+        "source_quote": "“were brought to prison before the tribunal, and questioned”",
+        "suggested_fix": "“dibawa ke penjara untuk menghadap pengadilan dan diinterogasi”",
+        "translation_quote": "“dibawa ke hadapan pengadilan dan diinterogasi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

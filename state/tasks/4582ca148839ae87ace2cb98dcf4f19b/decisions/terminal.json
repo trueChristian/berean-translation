@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet ”Himmelsk valuta”, stycket som börjar ”Det handlar bara om ett valutabyte”",
+      "severity": "minor",
+      "source_quote": "“from the decaying, changing currency of this world”",
+      "suggested_fix": "Ändra till ”från den förgängliga, föränderliga valutan i denna värld” för grammatisk samordning och korrekt bestämd form.",
+      "translation_quote": "”från den förgängliga, föränderlig valuta som denna värld och dess flyktiga nöjen utgör”"
+    },
+    {
+      "location": "Citatet i avsnittet ”Ve över de rika”",
+      "severity": "minor",
+      "source_quote": "“Your gold and silver is cankered”",
+      "suggested_fix": "Ändra till exempelvis ”Ert guld och silver har rostat …” eller ”Ert guld och silver är angripet av rost …”.",
+      "translation_quote": "”Ert guld och silver ärgat …”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

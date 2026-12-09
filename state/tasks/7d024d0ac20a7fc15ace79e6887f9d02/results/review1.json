@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e3c2e69-1f0a-4d54-a88b-3722d712e984",
+    "response_id": "chatcmpl-EtDhhFdaO2SEPon7xtfyNpcvzwy21",
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 660,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2792,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1689,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3602
+    }
+  },
+  "received_at": "2026-12-09T18:26:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अंतिम अनुच्छेद, अय्यूब 33:24 का उद्धरण",
+        "severity": "minor",
+        "source_quote": "“Deliver him from going down to the pit: I have found a ransom.”",
+        "suggested_fix": "“उसे गड्ढे में उतरने से बचा ले; मैंने उसके लिए छुड़ौती पा ली है।”",
+        "translation_quote": "“उसे गड्ढे में उतरने से बचा ले; मैंने उसके लिए प्रायश्चित-मूल्य पा लिया है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

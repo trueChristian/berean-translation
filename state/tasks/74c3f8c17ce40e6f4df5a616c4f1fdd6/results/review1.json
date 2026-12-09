@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "246d8b65-960d-423a-93c5-9ab99f25950a",
+    "response_id": "chatcmpl-EtE6gH0jKjEIiAax03vUEqIl6l4qE",
+    "usage": {
+      "completion_tokens": 954,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3843,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3840
+      },
+      "total_tokens": 4797
+    }
+  },
+  "received_at": "2026-12-09T18:25:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第3段，关于火刑柱的位置",
+        "severity": "major",
+        "source_quote": "“as he stood at the stake”",
+        "suggested_fix": "将“而他站在火刑柱旁”改为“而他被绑在火刑柱上”或其他能表达他在火刑柱上受刑的译法。",
+        "translation_quote": "“火焰被吹得远离他身体上部，而他站在火刑柱旁。”"
+      },
+      {
+        "location": "最后一段，档案抄本核对说明",
+        "severity": "minor",
+        "source_quote": "“this copy was found to agree [with the original]”",
+        "suggested_fix": "将“[原文如此]”改为“（与原件）”，保留方括号所补出的“与原件”这一含义。",
+        "translation_quote": "“此抄本与原件相符[原文如此]。”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

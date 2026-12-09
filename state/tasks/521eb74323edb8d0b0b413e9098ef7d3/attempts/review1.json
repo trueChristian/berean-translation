@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primeiro parágrafo, citação de Filipenses 4:6-7\",\"severity\":\"minor\",\"source_quote\":\"“by prayer and thanksgiving let your requests be made known unto God”\",\"suggested_fix\":\"“pela oração e pelas ações de graças, sejam os vossos pedidos conhecidos diante de Deus”\",\"translation_quote\":\"“pela oração e pela súplica com ações de graças”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 437,
+    "content_evidence_truncated": false,
+    "content_sha256": "4829505bb4ec98f893d2714ff26273e5e90996dfb7581b1740d9d76e1f0a7261",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4681
+      },
+      "total_tokens": 5311
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

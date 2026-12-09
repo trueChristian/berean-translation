@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“this time the starter jumped a little”\",\"suggested_fix\":\"Replace “ilitikisika kidogo” with wording that conveys the starter engaging or turning over briefly, such as “ilijaribu kuzunguka kidogo.”\",\"translation_quote\":\"“safari hii mota ya kuwashia ilitikisika kidogo”\"},{\"location\":\"Article, paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“It coughed and choked a little”\",\"suggested_fix\":\"Correct “Lilikohoa” to a grammatical form such as “Likakohoa” or “Lilikohola.”\",\"translation_quote\":\"“Lilikohoa na kutoa sauti ya kukwama kidogo”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 711,
+    "content_evidence_truncated": false,
+    "content_sha256": "486f3ca9b211d8c2dc1c0afe2e4ca2ce93599eb3a4b59b5e9de9f628f7d044ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3636,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2533,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4331
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

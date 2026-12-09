@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Opening Scripture quotation",
+      "severity": "major",
+      "source_quote": "“Come unto me, all ye that labour and are heavy laden, and I will give you rest.”",
+      "suggested_fix": "Njoni kwangu, ninyi nyote mnaosumbuka na kulemewa na mizigo, nami nitawapumzisha.",
+      "translation_quote": "“Njoni kwangu ninyi nyote ms definirio na kulemewa na mizigo, nami nitawapumzisha.”"
+    },
+    {
+      "location": "Paragraph beginning “While repentance will alleviate…”",
+      "severity": "major",
+      "source_quote": "“Stress is the response of our sympathetic nervous system to a perceived or actual threat.”",
+      "suggested_fix": "Msongo wa mawazo ni mwitikio wa mfumo wetu wa neva wa simpatetiki kwa tishio linalodhaniwa au lililo halisi.",
+      "translation_quote": "“Msongo wa mawazo ni mwitikio wa mfumo wetu wa neva wenye huruma kwa tishio linalodhaniwa au lililo halisi.”"
+    },
+    {
+      "location": "Poem dialogue, response to “What use are you there?”",
+      "severity": "minor",
+      "source_quote": "“It is not revealed to me yet.”",
+      "suggested_fix": "“Bado sijaambiwa.”",
+      "translation_quote": "“Bado sijafunuliwa.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

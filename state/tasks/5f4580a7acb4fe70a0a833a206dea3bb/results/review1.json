@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "26b162f6-65c5-44ac-b402-c75eaeecd02f",
+    "response_id": "chatcmpl-EtDhak7H5KwZHVF5o2vKtUVaFxbfv",
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 686,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6828,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5725,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7614
+    }
+  },
+  "received_at": "2026-12-09T18:25:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "We need men and women who are confident in what they have",
+        "suggested_fix": "We hebben mannen en vrouwen nodig die zeker zijn van wat ze hebben",
+        "translation_quote": "We hebben mannen en vrouwen nodig die vertrouwen hebben in wat ze bezitten"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

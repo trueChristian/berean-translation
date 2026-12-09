@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3042b24c-9437-414c-8ec1-7314ea7087cd",
+    "response_id": "chatcmpl-EtDiiRQLIasSOFBo5M4YFD9J7MQ17",
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2290,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1187,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2949
+    }
+  },
+  "received_at": "2026-12-09T18:25:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second stanza, line 2",
+        "severity": "minor",
+        "source_quote": "That opens out of the entrance hall,",
+        "suggested_fix": "die sich aus der Eingangshalle öffnet,",
+        "translation_quote": "die sich zur Eingangshalle hin öffnet,"
+      },
+      {
+        "location": "HTML, second stanza, line 4",
+        "severity": "minor",
+        "source_quote": "The musical splash of the fountain’s fall;",
+        "suggested_fix": "das melodische Plätschern des herabfallenden Wassers im Brunnen;",
+        "translation_quote": "dem melodischen Plätschern des herabstürzenden Brunnens;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

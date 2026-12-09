@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 8894
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1054,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 826,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9248,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8145,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10302
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "Needless to say, we would get glued to the screen",
+      "suggested_fix": "Само собой, мы буквально прилипали к экрану",
+      "translation_quote": "Needless to say — мы буквально прилипали к экрану"
+    },
+    {
+      "location": "Paragraph beginning “At one point of my stay”",
+      "severity": "major",
+      "source_quote": "They had two houses rented side by side where they and the workers lived",
+      "suggested_fix": "У них были арендованные два соседних дома, где жили они и рабочие",
+      "translation_quote": "У них были две сдаваемые в аренду соседние дома, где жили они и рабочие"
+    },
+    {
+      "location": "Opening quotation, Scripture reference",
+      "severity": "major",
+      "source_quote": "(John 5:21)",
+      "suggested_fix": "(Ин. 5:21)",
+      "translation_quote": "(1 Ин. 5:21)"
+    }
+  ],
   "id": "32ba18708e4657e0255f03806f2009c3",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "rus",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e24b6a22ef6c700b74d0f926c6e47d6e7fe0dfb8de1e04f8ff28d15a74bf35c5.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.09035,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2ae670f66afcd0436fa36de51551893de166cc0cf3f43e228a2f830984c2a9a6",
   "translation_model_actual": "gpt-6-luna"

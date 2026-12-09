@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, “...Stress into Strength” paragraph, final Scripture reference\",\"severity\":\"minor\",\"source_quote\":\"-2 Corinhtians 12:9\",\"suggested_fix\":\"-2 Corinthiens 12:9\",\"translation_quote\":\"-2 Corinhtiens 12:9\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 291,
+    "content_evidence_truncated": false,
+    "content_sha256": "ee6f3b7745a0c759ccac21309eeb4218d91e7265b935b6ee33219c6fcce4259f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9465,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8362,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10328
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

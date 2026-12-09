@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf pembuka, kalimat pertama\",\"severity\":\"minor\",\"source_quote\":\"“were brought to prison before the tribunal, and questioned”\",\"suggested_fix\":\"“dibawa ke penjara untuk menghadap pengadilan dan diinterogasi”\",\"translation_quote\":\"“dibawa ke hadapan pengadilan dan diinterogasi”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 374,
+    "content_evidence_truncated": false,
+    "content_sha256": "1ae9bfa8554c008dc3c743b4a38fb39b5be2ca5a0ae76bede90e28e62f570988",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13696,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12593,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14564
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

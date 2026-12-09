@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Bortom rättfärdiggörelsen”\",\"severity\":\"major\",\"source_quote\":\"“when we rely upon ourselves we forfeit all the blessings that come when we allow the very God of peace to sanctify us wholly.”\",\"suggested_fix\":\"”Dessutom går vi miste om alla välsignelser som kommer när vi låter fridens Gud själv helga oss helt och fullt.”\",\"translation_quote\":\"”Dessutom går vi miste om alla välsignelser som kommer när vi låter fridens Gud själv helga oss helt och fullt, om vi förlitar oss på oss själva.”\"},{\"location\":\"Paragraph beginning “Denna fasta glädje innebär för övrigt inte passivitet”\",\"severity\":\"major\",\"source_quote\":\"“As one Keswick writer, Steven Barabas put it”\",\"suggested_fix\":\"”Som Keswick-författaren Steven Barabas uttryckte det”\",\"translation_quote\":\"”Som Keswick-författaren Steven Barabas uttryckte det”\"},{\"location\":\"Paragraph beginning “Denna fasta glädje innebär för övrigt inte passivitet”\",\"severity\":\"major\",\"source_quote\":\"“The believer must by faith plant his feet on the victorious position which Christ has obtained for him”\",\"suggested_fix\":\"Preserve the translated quote; the attribution is correct in context.\",\"translation_quote\":\"”den troende måste genom tron inta den segrande ställning som Kristus har vunnit åt honom”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1418,
+    "content_evidence_truncated": false,
+    "content_sha256": "c357e21dc07e26c0a58fa5e2ccea05b0bca520a97f1888d0e4ed04eb8438328c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 339,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12251
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

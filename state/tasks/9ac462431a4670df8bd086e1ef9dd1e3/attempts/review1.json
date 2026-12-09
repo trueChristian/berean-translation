@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 11\",\"severity\":\"minor\",\"source_quote\":\"“We are and we live within her and through her.”\",\"suggested_fix\":\"״אנחנו נמצאים וחיים בתוכה ודרכה.״\",\"translation_quote\":\"״אנחנו נמצאים וחיים בתוכה ובזכותה.״\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 349,
+    "content_evidence_truncated": false,
+    "content_sha256": "262ff9a27c037e880e4734943490e98cda62d05072c3b0cd5af1c89b4ca8fb0f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 487,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2819
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

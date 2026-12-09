@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fbec4934-6084-465c-8106-78026a520d95",
+    "response_id": "chatcmpl-EtE9DWoOjX1hmsYaNwESkDpPr3otP",
+    "usage": {
+      "completion_tokens": 876,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 769,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4895,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4892
+      },
+      "total_tokens": 5771
+    }
+  },
+  "received_at": "2026-12-09T18:25:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Het zou goed zijn…”",
+        "severity": "major",
+        "source_quote": "“give to him that asketh”",
+        "suggested_fix": "Vervang ‘te geven aan wie u vraagt’ door ‘te geven aan degene die u erom vraagt’.",
+        "translation_quote": "‘te geven aan wie u vraagt’"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

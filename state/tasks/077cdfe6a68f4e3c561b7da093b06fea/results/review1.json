@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "784661f8-2307-4038-bf7f-0ca41720e94e",
+    "response_id": "chatcmpl-EtDhn8KREmfYj8wqsbd9vK3Z8reRS",
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3572,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2469,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4238
+    }
+  },
+  "received_at": "2026-12-09T18:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "minor",
+        "source_quote": "its brakes did not work as well as they should have, and they slipped easily.",
+        "suggested_fix": "Tout d’abord, il était vieux et, même si nous en avions bien pris soin, ses freins ne fonctionnaient pas aussi bien qu’ils auraient dû et ils patinaient facilement.",
+        "translation_quote": "ses freins ne fonctionnaient pas aussi bien qu’ils auraient dû et ils dérapaient facilement."
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "minor",
+        "source_quote": "the tractor jumped to life with a roar and a cloud of smoke!",
+        "suggested_fix": "J’ai appuyé brusquement sur le bouton de démarrage, et le tracteur a démarré dans un rugissement et un nuage de fumée !",
+        "translation_quote": "le tracteur s’est mis à vivre dans un rugissement et un nuage de fumée !"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo 4",
+      "severity": "major",
+      "source_quote": "“Is thy heart right with God?”",
+      "suggested_fix": "“Está o teu coração reto diante de Deus?”",
+      "translation_quote": "“Está o teu coração em paz com Deus?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

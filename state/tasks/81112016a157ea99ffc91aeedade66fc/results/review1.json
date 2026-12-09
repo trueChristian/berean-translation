@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e4665af-71f4-4a29-93f0-491d118ed2dc",
+    "response_id": "chatcmpl-EtDi2Ht01JoFP45UCA1N507J8AC3y",
+    "usage": {
+      "completion_tokens": 468,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 375,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2214,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1111,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2682
+    }
+  },
+  "received_at": "2026-12-09T18:26:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stanza 1, line 4",
+        "severity": "minor",
+        "source_quote": "For You’ve paid the price for me.",
+        "suggested_fix": "Sebab Engkau telah membayar harga demi aku.",
+        "translation_quote": "Sebab Engkau telah membayar lunas hargaku."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

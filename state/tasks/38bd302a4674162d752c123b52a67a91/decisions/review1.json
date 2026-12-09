@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf kutipan, Yeremia 17:9",
+      "severity": "major",
+      "source_quote": "“The heart is deceitful above all things, and desperately wicked: who can know it? God can know it.”",
+      "suggested_fix": "Ganti “hatinya sudah membatu” dengan padanan yang menyampaikan bahwa hati itu sangat jahat/busuk, misalnya “hatinya sangat jahat”; pertahankan bagian “Allah dapat mengetahuinya.”",
+      "translation_quote": "“Betapa liciknya hati, lebih licik daripada segala sesuatu, hatinya sudah membatu: siapakah yang dapat mengetahuinya? Allah dapat mengetahuinya.”"
+    },
+    {
+      "location": "Paragraf kutipan, 1 Samuel 15:23",
+      "severity": "major",
+      "source_quote": "“For rebellion is as the sin of witchcraft, and stubbornness is as iniquity and idolatry.”",
+      "suggested_fix": "Terjemahkan “iniquity and idolatry” tanpa menambahkan terafim, misalnya “kedegilan adalah seperti kejahatan dan penyembahan berhala.”",
+      "translation_quote": "“Sebab kedurhakaan adalah seperti dosa bertenung, dan kedegilan adalah seperti menyembah berhala dan terafim.”"
+    },
+    {
+      "location": "Paragraf puisi akrostik di akhir artikel",
+      "severity": "major",
+      "source_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”",
+      "suggested_fix": "Terjemahkan setiap baris puisi ke dalam bahasa Indonesia, sambil mempertahankan struktur akrostik dan menjelaskan bahwa huruf-hurufnya membentuk kata SEMINAR.",
+      "translation_quote": "“Singing / Encouraging / Memories / Inspiration / New Zeal / Arrangements / Resting”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo 2",
+      "severity": "minor",
+      "source_quote": "the magazine is now under the publishing oversight of Ephrata Christian Fellowship",
+      "suggested_fix": "a revista agora está sob a supervisão da publicação pela Ephrata Christian Fellowship",
+      "translation_quote": "a revista agora está sob a supervisão editorial da Ephrata Christian Fellowship"
+    },
+    {
+      "location": "Parágrafos 3 e 5",
+      "severity": "minor",
+      "source_quote": "I feel a strange sense of anticipation or eagerness”; “I get a bit eager”",
+      "suggested_fix": "Use “expectativa” (ou “anseio”) no parágrafo 3 e “fico um pouco entusiasmado” no parágrafo 5, evitando sugerir ansiedade/preocupação.",
+      "translation_quote": "sinto uma estranha expectativa ou ansiedade”; “me sinto um pouco ansioso”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

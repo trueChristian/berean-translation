@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“from us to you, and you to us”",
+      "suggested_fix": "“हमसे आप तक और आपसे हम तक”",
+      "translation_quote": "“आपसे हम तक और आपसे हमारी ओर”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

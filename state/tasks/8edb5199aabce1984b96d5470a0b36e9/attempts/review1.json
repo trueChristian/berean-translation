@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph, sentence beginning “May the Lord use…”\",\"severity\":\"minor\",\"source_quote\":\"prepare our hearts with a non compromising devotion to Him\",\"suggested_fix\":\"ويهيئ قلوبنا لتكريسٍ له لا مساومة فيه\",\"translation_quote\":\"ويهيئ قلوبنا لتكريس لا يعرف المساومة له\"},{\"location\":\"Tharacus’s reply after the Proconsul says to sacrifice\",\"severity\":\"minor\",\"source_quote\":\"that thou mayest be delivered from these pangs\",\"suggested_fix\":\"لكي تتحرر من هذه الآلام\",\"translation_quote\":\"لكي تخلّص من هذه الآلام\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 701,
+    "content_evidence_truncated": false,
+    "content_sha256": "9b76d22f9c4b1857526d63a993b5e74e12fa0f2e667d7b19dcf6267bd3b324b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 13263
+      },
+      "total_tokens": 14287
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

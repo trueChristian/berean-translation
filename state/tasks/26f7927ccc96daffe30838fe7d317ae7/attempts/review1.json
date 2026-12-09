@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphs 1–2\",\"severity\":\"major\",\"source_quote\":\"“the papists (Roman Catholics.)”; “the deceitful papists”; “the tyrannous papists.”\",\"suggested_fix\":\"Replace each use of אפיפיורים with קתולים (or קתולים רומים), including the forms in “האפיפיורים הרמאים” and “האפיפיורים העריצים,” so the text refers to Catholics, not popes.\",\"translation_quote\":\"“מידי האפיפיורים (הקתולים הרומים)”; “מידי האפיפיורים הרמאים”; “לאפיפיורים העריצים”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 669,
+    "content_evidence_truncated": false,
+    "content_sha256": "dad81532f6cb27dbfd17b859baa6df21d27632dcdcc9f60da238560a224ce7ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3931,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2828,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4831
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

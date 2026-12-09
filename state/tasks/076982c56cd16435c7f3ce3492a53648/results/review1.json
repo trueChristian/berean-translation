@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1fea1ff6-b608-494c-a06b-34182a0f648a",
+    "response_id": "chatcmpl-EtEDoNLWwvl0X06S6oZsjtx837KMz",
+    "usage": {
+      "completion_tokens": 656,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1916,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 813,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2572
+    }
+  },
+  "received_at": "2026-12-09T18:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, second poem stanza, lines 1–2",
+        "severity": "major",
+        "source_quote": "God hath not promised we shall not know / Toil and temptation, trouble and woe;",
+        "suggested_fix": "Dieu n’a pas promis que nous ne connaîtrions pas / L’effort, la tentation, les ennuis et le malheur ;",
+        "translation_quote": "Dieu n’a pas promis que nous ne connaîtrions / Ni l’effort ni la tentation, ni les ennuis ni le malheur ;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

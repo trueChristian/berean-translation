@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:24:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Die Bybel sê die wêreld word elke dag…”\",\"severity\":\"minor\",\"source_quote\":\"“the church is also interested in fashion and keeping up with modern-day living”\",\"suggested_fix\":\"“dat die kerk ook in mode en daarin belangstel om tred te hou met die moderne lewenswyse”\",\"translation_quote\":\"“dat die kerk ook in mode en tred hou met die moderne lewenswyse belangstel”\"},{\"location\":\"Paragraph beginning “Ek onthou dat ek eendag lughawe toe gegaan het…”\",\"severity\":\"minor\",\"source_quote\":\"“there came a man that was definitely him”\",\"suggested_fix\":\"“daar het ’n man aangekom wat beslis die man was”\",\"translation_quote\":\"“daar het ’n man aangekom wat beslis hy was”\"},{\"location\":\"Paragraph beginning “Onlangs het hy die hele verhaal met my gedeel.”\",\"severity\":\"minor\",\"source_quote\":\"“then I met you, Pastor Barry”\",\"suggested_fix\":\"“toe het ek jou ontmoet, Pastoor Barry”\",\"translation_quote\":\"“toe het ek jou ontmoet, Pastor Barry”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1091,
+    "content_evidence_truncated": false,
+    "content_sha256": "00283a56005d9f197f247539740d756b84be7cd252d4ad36e42f0b05c3932d98",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1019,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 743,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7136,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6033,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8155
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

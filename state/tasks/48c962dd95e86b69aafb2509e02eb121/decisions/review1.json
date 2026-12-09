@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Galatia 4:30 quotation",
+      "severity": "major",
+      "source_quote": "“the son of the bondwoman shall not be heir with the son of the freewoman.”",
+      "suggested_fix": "Ganti “anak perempuan hamba itu” dan “anak perempuan merdeka” dengan “anak laki-laki hamba itu” dan “anak perempuan merdeka” tidak tepat; gunakan “anak laki-laki hamba itu tidak akan menjadi ahli waris bersama-sama dengan anak laki-laki perempuan merdeka itu.”",
+      "translation_quote": "“anak perempuan hamba itu tidak akan menjadi ahli waris bersama-sama dengan anak perempuan merdeka.”"
+    },
+    {
+      "location": "Penutup, kutipan Ibrani 10:22-24",
+      "severity": "major",
+      "source_quote": "“hold fast the profession of your faith without wavering”",
+      "suggested_fix": "Terjemahkan “pengakuan iman kita” alih-alih “pengakuan tentang pengharapan kita,” misalnya: “berpegang teguh pada pengakuan iman kita tanpa goyah.”",
+      "translation_quote": "“berpegang teguh pada pengakuan tentang pengharapan kita tanpa goyah”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

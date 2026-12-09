@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poème, ligne « Afin que… »\",\"severity\":\"major\",\"source_quote\":\"That I may dethrone self in my heart and make Him King,\",\"suggested_fix\":\"Afin que je détrône le moi dans mon cœur et que je fasse du Christ mon roi,\",\"translation_quote\":\"Afin que je détrône le moi dans mon cœur et que je le fasse roi,\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "a2571539c2bee8994e7c4af67aa5fa8e3321e454f32677d5f4e477915008db38",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 393,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 279,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1849,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 746,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2242
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

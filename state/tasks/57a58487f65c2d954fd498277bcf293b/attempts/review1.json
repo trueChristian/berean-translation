@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Say, do you actually believe in life after birth?” the one twin asks.\",\"suggested_fix\":\"‘Zeg, geloof jij eigenlijk in leven na de geboorte?’ vraagt de ene.\",\"translation_quote\":\"‘Zeg, geloof jij eigenlijk in leven na de geboorte?’ vraagt de ene tweeling.\"},{\"location\":\"HTML, second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Yes, definitely! Inside we grow and are prepared for what will come outside,” answered the other twin.\",\"suggested_fix\":\"‘Ja, absoluut! Binnenin groeien we en worden we voorbereid op wat ons buiten te wachten staat,’ antwoordt de andere.\",\"translation_quote\":\"‘Ja, absoluut! Binnenin groeien we en worden we voorbereid op wat ons buiten te wachten staat,’ antwoordt de andere tweeling.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 880,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1e03d0e9057b3e164ec99026cb56d75a0323ec7fb50ad75fb1a4be18e0a0252",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 327,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2301,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1198,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2834
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

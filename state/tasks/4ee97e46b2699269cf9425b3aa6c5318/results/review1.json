@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ea2ce89d-b640-4eb9-a0a9-d49cf0df3a9f",
+    "response_id": "chatcmpl-EtDhVnUstAl16lZtEGjPjvesD5YAd",
+    "usage": {
+      "completion_tokens": 386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 291,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1973,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 870,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2359
+    }
+  },
+  "received_at": "2026-12-09T18:25:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 2",
+        "severity": "minor",
+        "source_quote": "“This miner was a simple-hearted and earnest Christian”",
+        "suggested_fix": "Dieser Bergmann war ein schlichter, aufrichtiger Christ",
+        "translation_quote": "Dieser Bergmann war ein schlichtes, aufrichtiges Christ"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

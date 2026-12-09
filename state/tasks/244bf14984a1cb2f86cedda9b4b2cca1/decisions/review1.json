@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, refrain, final line",
+      "severity": "minor",
+      "source_quote": "Unfailing sympathy, undying love.",
+      "suggested_fix": "অবিচল সহমর্মিতা, অবিনশ্বর ভালোবাসা।",
+      "translation_quote": "অক্লান্ত সহমর্মিতা, অবিনশ্বর ভালোবাসা।"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

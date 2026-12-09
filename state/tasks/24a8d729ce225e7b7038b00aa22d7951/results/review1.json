@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b61090c9-ff04-4c8a-8d8f-e2b3a220b692",
+    "response_id": "chatcmpl-EtECo81IsuKaVJqekwjv73eTYGk1e",
+    "usage": {
+      "completion_tokens": 1265,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1126,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15239
+    }
+  },
+  "received_at": "2026-12-09T18:25:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "도입부 첫 문단",
+        "severity": "major",
+        "source_quote": "“were brought to prison before the tribunal, and questioned”",
+        "suggested_fix": "“재판정 앞으로 끌려와 심문을 받았습니다”로 고쳐 재판정에 끌려와 심문받았다는 뜻을 살려 주세요.",
+        "translation_quote": "“재판정 앞에 있는 감옥으로 끌려와 심문을 받았습니다”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

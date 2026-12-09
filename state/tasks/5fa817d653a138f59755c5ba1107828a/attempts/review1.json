@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"A Prayer for Quiet Time\",\"suggested_fix\":\"安静灵修时的祷告\",\"translation_quote\":\"静修祷告\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 223,
+    "content_evidence_truncated": false,
+    "content_sha256": "b33ac9f66fb1d366aa03c2897272861ec134384d55349b3092e86bfdd75c0b7b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 567,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1867,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 764,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2513
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

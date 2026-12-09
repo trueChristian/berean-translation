@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "36051626-1a73-4d8a-b383-a34cd3de83a9",
+    "response_id": "chatcmpl-EtEIkTpNmAgtC6BF68zbuGLQxtU1a",
+    "usage": {
+      "completion_tokens": 849,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 548,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3620,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2517,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4469
+    }
+  },
+  "received_at": "2026-12-09T18:24:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الرسالة من إيطاليا، الفقرة الثانية",
+        "severity": "major",
+        "source_quote": "Finally I have found a remnant and we have started home-churching since the beginning of November. ... when I receive the messages I listen to them and give a report to the others.",
+        "suggested_fix": "وأخيراً وجدت بقية، وبدأنا إقامة اجتماعات كنسية منزلية منذ بداية نوفمبر. ... لذلك، عندما تصلني العظات المسجلة، أستمع إليها وأقدم تقريراً عنها للآخرين.",
+        "translation_quote": "وأخيراً وجدت بقية، وبدأنا إقامة اجتماعات كنسية منزلية منذ بداية نوفمبر. ... لذلك، عندما تصلني الرسائل، أستمع إليها وأقدم تقريراً عنها للآخرين."
+      },
+      {
+        "location": "الرسالة من تكساس، الفقرة الثانية",
+        "severity": "major",
+        "source_quote": "shining light into darkness so deep it is like the Egyptian plague—it can be felt.",
+        "suggested_fix": "وتضيئون نوراً في ظلام شديد إلى حد أنه أشبه بإحدى ضربات مصر، حتى إنه يمكن الإحساس به.",
+        "translation_quote": "وتضيئون نوراً في ظلام شديد إلى حد أنه أشبه بوباء المصريين—إذ يمكن الإحساس به."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

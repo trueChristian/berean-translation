@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Παράγραφος 1\",\"severity\":\"major\",\"source_quote\":\"“he shall also through grace hear the words”\",\"suggested_fix\":\"«κι εκείνος θα ακούσει με τη χάρη [του Θεού] τα λόγια»\",\"translation_quote\":\"«κι εκείνος θα ακούσει με τη χάρη Του τα λόγια»\"},{\"location\":\"Παράγραφος 3\",\"severity\":\"major\",\"source_quote\":\"“the place where this offering occurred”\",\"suggested_fix\":\"«ο τόπος όπου έγινε αυτή η θυσία»\",\"translation_quote\":\"«η εκτέλεση έγινε»\"},{\"location\":\"Παράγραφος 5, αντίγραφο της απόφασης\",\"severity\":\"major\",\"source_quote\":\"“confessed, that at the age of fifteen, eighteen or twenty years, he was rebaptized”\",\"suggested_fix\":\"«ομολόγησε ότι, σε ηλικία δεκαπέντε, δεκαοκτώ ή είκοσι ετών, αναβαπτίστηκε»\",\"translation_quote\":\"«ομολόγησε χωρίς βασανιστήρια και σιδερένια δεσμά (ή με άλλον τρόπο)»\"},{\"location\":\"Παράγραφος 5, υπογραφές\",\"severity\":\"major\",\"source_quote\":\"“Cornelis Goverts”\",\"suggested_fix\":\"«Κορνέλις Χόφερτς» → «Κορνέλις Γκόφερτς»\",\"translation_quote\":\"«Κορνέλις Χόφερτς»\"},{\"location\":\"Υπότιτλος\",\"severity\":\"major\",\"source_quote\":\"“taken from The Martyrs Mirror.”\",\"suggested_fix\":\"«από το βιβλίο “Ο Καθρέφτης των Μαρτύρων”.» → «παρμένο από τον “Καθρέφτη των Μαρτύρων”.»\",\"translation_quote\":\"«από το βιβλίο «Ο Καθρέφτης των Μαρτύρων».»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1845,
+    "content_evidence_truncated": false,
+    "content_sha256": "16d2d0ccdb5deaf0854529b9f9989e80009ba7a5a6d0820a643cac71443b34a9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 449,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4570,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3467,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5019
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

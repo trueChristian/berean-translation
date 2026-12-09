@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"A Prayer for Quiet Time\",\"suggested_fix\":\"Een gebed voor stille tijd\",\"translation_quote\":\"Een gebed voor een moment van stilte\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 249,
+    "content_evidence_truncated": false,
+    "content_sha256": "b67a4b28ec90a1244957a1eea8585921260a50cee6746b6eca7d014fc00aee4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 344,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 271,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2171
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

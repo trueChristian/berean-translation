@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -28,10 +27,73 @@
         },
         "total_tokens": 3345
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 576,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3652,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 3649
+        },
+        "total_tokens": 4228
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "본문 4문단",
+      "severity": "major",
+      "source_quote": "the road became very hilly. Up and down, up and down, and up again, the hills continued on one after the other",
+      "suggested_fix": "길이 언덕이 많은 지형으로 접어들었습니다. 오르막, 내리막, 다시 오르막이 이어지고 언덕이 하나씩 끝없이 나타나는 듯했습니다.",
+      "translation_quote": "길이 무척 구불구불한 언덕길로 접어드는 곳에 이르렀습니다. 오르막, 내리막, 다시 오르막이 끝도 없이 이어지는 듯했습니다."
+    },
+    {
+      "location": "본문 8문단",
+      "severity": "major",
+      "source_quote": "the brakes did not work as well as they should have, and they slipped easily",
+      "suggested_fix": "브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았고 쉽게 미끄러졌습니다.",
+      "translation_quote": "브레이크는 마땅히 그래야 할 만큼 잘 작동하지 않았으며 쉽게 미끄러졌습니다."
+    },
+    {
+      "location": "본문 10문단",
+      "severity": "major",
+      "source_quote": "jump back onto the tractor",
+      "suggested_fix": "다시 트랙터에 뛰어올라",
+      "translation_quote": "트랙터에 올라타"
+    },
+    {
+      "location": "본문 11문단",
+      "severity": "major",
+      "source_quote": "But, just as quickly, it died again.",
+      "suggested_fix": "하지만 그 시동도 곧바로 다시 꺼졌습니다.",
+      "translation_quote": "하지만 곧바로 다시 멈췄습니다."
+    },
+    {
+      "location": "본문 11문단",
+      "severity": "major",
+      "source_quote": "I jabbed the starter button, and the tractor jumped to life with a roar and a cloud of smoke!",
+      "suggested_fix": "제가 시동 버튼을 힘껏 눌렀더니 트랙터가 굉음을 내며 연기구름을 뿜고 다시 살아났습니다!",
+      "translation_quote": "제가 시동 버튼을 세게 눌렀더니 트랙터가 굉음을 내며 연기구름을 뿜고 살아났습니다!"
+    },
+    {
+      "location": "본문 11문단",
+      "severity": "major",
+      "source_quote": "I quickly shoved the gear shift lever into gear and I was on my way again!",
+      "suggested_fix": "저는 재빨리 기어 변속 레버를 기어에 넣고 다시 길을 나섰습니다!",
+      "translation_quote": "저는 재빨리 기어 변속 레버를 기어에 넣었고, 다시 길을 갈 수 있었습니다!"
+    }
+  ],
   "id": "7d6453bc8af2e6b91d198b21d1bc8c7a",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "kor",
@@ -120,11 +182,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/29855494e30f3d4ab4c2623be063eaaa99cdbcd6309d93e1c42b279603ef7a3f.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +202,7 @@
     "total_reserved_usd": 0.086935,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2dda723cad38af75107d3d5ffda6914e22c4f87b6512c254b9dad3b4c9bd49a8",
   "translation_model_actual": "gpt-6-luna"

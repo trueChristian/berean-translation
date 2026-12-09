@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph before the biography; Psalm 80:3 quotation\",\"severity\":\"minor\",\"source_quote\":\"“Turn us again, O God, and cause Thy face to shine; and we will be saved.”\",\"suggested_fix\":\"„Stelle uns wieder her, o Gott, und lass dein Angesicht leuchten; so werden wir gerettet.“\",\"translation_quote\":\"„Wende uns wieder zu, o Gott, und lass dein Angesicht leuchten; so werden wir gerettet.“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 481,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec3d3d64755ed7050d727b1465178bf4861dc58a68bd9e6c0e81b450c33fb3c4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8889
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

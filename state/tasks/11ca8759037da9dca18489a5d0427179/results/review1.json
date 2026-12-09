@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "271d0147-c3b0-4c8a-ad88-515e8c46527c",
+    "response_id": "chatcmpl-EtDhi22lAW9scGruu6xjyE4HR5scu",
+    "usage": {
+      "completion_tokens": 344,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 271,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1827,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 724,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2171
+    }
+  },
+  "received_at": "2026-12-09T18:25:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Prayer for Quiet Time",
+        "suggested_fix": "Een gebed voor stille tijd",
+        "translation_quote": "Een gebed voor een moment van stilte"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

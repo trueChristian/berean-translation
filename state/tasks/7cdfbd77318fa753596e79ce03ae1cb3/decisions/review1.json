@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe sous « Christ est le Roi de l’Église », inscription de la croix",
+      "severity": "minor",
+      "source_quote": "“THIS IS JESUS THE KING OF THE JEWS”",
+      "suggested_fix": "« Voici Jésus, le roi des Juifs »",
+      "translation_quote": "« JÉSUS, LE ROI DES JUIFS »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a8a3409a-57c3-44de-8c00-7a87c2409214",
+    "response_id": "chatcmpl-EtDi0H56aBivoU00Lvd7OA6pynmaX",
+    "usage": {
+      "completion_tokens": 795,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 700,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4914,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3811,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5709
+    }
+  },
+  "received_at": "2026-12-09T18:25:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 6, sitatet om Herrens bud",
+        "severity": "major",
+        "source_quote": "“give to him that asketh”",
+        "suggested_fix": "«gi til den som ber om»",
+        "translation_quote": "«gi til den som ber»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

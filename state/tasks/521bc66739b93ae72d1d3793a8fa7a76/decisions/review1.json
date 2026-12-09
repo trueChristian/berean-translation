@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, lyric stanza beginning “Damit wir den Vater preisen”",
+      "severity": "major",
+      "source_quote": "“Gather in the minds far straying;”",
+      "suggested_fix": "„Sammle die weit umherirrenden Gedanken;“",
+      "translation_quote": "„Hol die weit Umherirrenden zurück;“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

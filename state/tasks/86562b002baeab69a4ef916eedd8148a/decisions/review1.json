@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Después de entrar en el ministerio; párrafo sobre la predicación y la política",
+      "severity": "minor",
+      "source_quote": "“too much, too frequent, and unnecessary speaking by others of public business and transactions”",
+      "suggested_fix": "«y que otros hablen demasiado, con demasiada frecuencia e innecesariamente de asuntos y acontecimientos públicos»",
+      "translation_quote": "«y hablar otros demasiado, con demasiada frecuencia e innecesariamente de asuntos y acontecimientos públicos»"
+    },
+    {
+      "location": "Después de entrar en el ministerio; párrafo sobre la catequesis",
+      "severity": "minor",
+      "source_quote": "“though many of these stand in great need of instruction”",
+      "suggested_fix": "«aunque muchos de ellos necesitan mucha instrucción»",
+      "translation_quote": "«aunque muchos de ellos necesitan mucho instrucción»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

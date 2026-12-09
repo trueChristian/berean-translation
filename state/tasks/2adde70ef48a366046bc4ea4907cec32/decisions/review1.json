@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo «…lo stress in pace», descrizione dell’uccello",
+      "severity": "major",
+      "source_quote": "“the song of the rose-breasted grosbeak”",
+      "suggested_fix": "Sostituire «il canto del piranga pettorosa» con «il canto del beccogrosso pettorosa».",
+      "translation_quote": "«il canto del piranga pettorosa»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

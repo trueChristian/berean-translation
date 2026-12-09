@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aced0303-01dc-40ff-b314-728f5ea4d94b",
+    "response_id": "chatcmpl-EtDiR7192HTqSua0gUHPWQydaB4pE",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 705,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10511,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9408,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11336
+    }
+  },
+  "received_at": "2026-12-09T18:25:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conversiones prematuras, primer párrafo",
+        "severity": "minor",
+        "source_quote": "to repent, before they have really understood the nature and desert of sin",
+        "suggested_fix": "«a arrepentirse antes de que hayan entendido realmente la naturaleza del pecado y el castigo que merece»",
+        "translation_quote": "a arrepentirse antes de que hayan entendido realmente la naturaleza y las consecuencias del pecado"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

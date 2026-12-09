@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4453e554-3867-4c98-99f3-cc57afbf1ac3",
+    "response_id": "chatcmpl-EtECDBZ2PRwrtALMM0UWxx00i9YYC",
+    "usage": {
+      "completion_tokens": 680,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 541,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2956
+    }
+  },
+  "received_at": "2026-12-09T18:25:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, paragraphs 2–5 and 9",
+        "severity": "minor",
+        "source_quote": "“Your warrior” / “I am prepared” (no gender specified)",
+        "suggested_fix": "For consistency with the masculine “il tuo guerriero,” use masculine agreement in the speaker’s descriptions: “saldo,” “puro e santo,” and “pronto.”",
+        "translation_quote": "“il tuo guerriero”; “salda”; “pura e santa”; “pronta”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

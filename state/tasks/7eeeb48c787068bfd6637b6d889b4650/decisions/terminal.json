@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza beginning ‘Blijft U nog in hun midden’",
+      "severity": "minor",
+      "source_quote": "“With united sighings, praying?”",
+      "suggested_fix": "Vervang ‘Bidden zij met eensgezucht?’ door bijvoorbeeld ‘Bidden zij met gezamenlijke verzuchtingen?’",
+      "translation_quote": "‘Bidden zij met eensgezucht?’"
+    },
+    {
+      "location": "Lyrics, stanza beginning ‘Heer, wij zijn in U gedoopt’",
+      "severity": "minor",
+      "source_quote": "“for Thy seed, with Thy subsistence,”",
+      "suggested_fix": "Maak de obscure formulering natuurlijker en begrijpelijker, bijvoorbeeld: ‘voor Uw zaad, door Uw onderhoud gevoed,’",
+      "translation_quote": "‘voor Uw zaad, door Uw onderhouding,’"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

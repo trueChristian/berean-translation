@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“were brought to prison before the tribunal, and questioned”\",\"suggested_fix\":\"“naar de gevangenis gebracht, voor het gerecht geleid en ondervraagd”\",\"translation_quote\":\"“voor het gerecht gebracht en ondervraagd”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 359,
+    "content_evidence_truncated": false,
+    "content_sha256": "73b7e6b92b3a4859d65ca7cf9487adbb2be60b9b675a8ccd141619410a262e94",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13566
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

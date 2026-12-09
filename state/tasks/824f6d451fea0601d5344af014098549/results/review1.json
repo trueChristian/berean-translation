@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b08381d6-c1d9-4f28-9aef-9bcde2f65418",
+    "response_id": "chatcmpl-EtDiWFTpzBPBCVBVymqg7qS2U9MmG",
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2674,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1571,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3681
+    }
+  },
+  "received_at": "2026-12-09T18:26:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, second stanza, line beginning “If they only knew”",
+        "severity": "minor",
+        "source_quote": "“If they only knew, then they too would seek.”",
+        "suggested_fix": "«Αν το ήξεραν μονάχα, τότε κι αυτοί θα αναζητούσαν.»",
+        "translation_quote": "«Αν ήξεραν μόνο, τότε κι αυτοί θα αναζητούσαν."
+      },
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A kneeling man praying in silhouette",
+        "suggested_fix": "Η σιλουέτα ενός γονατιστού άνδρα που προσεύχεται",
+        "translation_quote": "Ένας γονατιστός άνδρας προσεύχεται ως σιλουέτα"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

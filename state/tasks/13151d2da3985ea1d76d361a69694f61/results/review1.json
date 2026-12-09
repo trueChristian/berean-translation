@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b4566d04-3f3b-494d-8b99-899f2141df51",
+    "response_id": "chatcmpl-EtDhhH1oJIz4gqV34WCOjDnovTDma",
+    "usage": {
+      "completion_tokens": 786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 606,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10338,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9235,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11124
+    }
+  },
+  "received_at": "2026-12-09T18:25:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph beginning “Em que medida os avivamentos neste país...”",
+        "severity": "minor",
+        "source_quote": "“the sheet-anchor of every Government of opinion under heaven”",
+        "suggested_fix": "“a principal âncora de todo governo baseado na opinião sob o céu”",
+        "translation_quote": "“a âncora de salvação de todo governo baseado na opinião sob o céu”"
+      },
+      {
+        "location": "Article, paragraph beginning “Os cristãos são muito menos espirituais...”",
+        "severity": "minor",
+        "source_quote": "“much less prevalent in prayers”",
+        "suggested_fix": "“muito menos eficazes em oração”",
+        "translation_quote": "“muito menos fervorosos em oração”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

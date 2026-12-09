@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A rowboat silhouetted against a vivid red sunset",
+      "suggested_fix": "چمکتے سرخ غروبِ آفتاب کے سامنے سیاہ سایے کی صورت میں دکھتی ایک چپوؤں والی کشتی",
+      "translation_quote": "چمکتے سرخ غروبِ آفتاب کے سامنے سیاہ سایے کی صورت میں دکھتی ایک کشتی"
+    },
+    {
+      "location": "Paragraph beginning “While we all desire to be prudent”",
+      "severity": "minor",
+      "source_quote": "The fragrance of the lilac bush",
+      "suggested_fix": "سرخ گلِ یاس کی جھاڑی کی خوشبو",
+      "translation_quote": "سرِ گل کی خوشبو"
+    },
+    {
+      "location": "Poem, third stanza",
+      "severity": "minor",
+      "source_quote": "Like the digits in a sum.",
+      "suggested_fix": "جیسے جمع کے عمل میں اعداد",
+      "translation_quote": "جیسے جمع کے ہندسے۔"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

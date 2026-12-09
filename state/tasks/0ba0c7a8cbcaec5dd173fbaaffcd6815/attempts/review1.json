@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"intercessory prayer is a great and necessary part\",\"suggested_fix\":\"מן הכתובים ברור מאוד שתפילת השתדלות בעד אחרים היא חלק חשוב והכרחי\",\"translation_quote\":\"תפילת תחינה בעד אחרים היא חלק חשוב והכרחי\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 413,
+    "content_evidence_truncated": false,
+    "content_sha256": "78f04e908f9a4fdc9d9fd95d6ba7efd133dcfc1d7b9d924548fb14d2457b1ef7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3910,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3907
+      },
+      "total_tokens": 4523
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

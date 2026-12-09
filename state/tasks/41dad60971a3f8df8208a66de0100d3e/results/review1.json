@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "68279fe6-e061-46aa-b086-8b3d9889750c",
+    "response_id": "chatcmpl-EtDhjTvw6pkRHYM423Dj3M49pGcoB",
+    "usage": {
+      "completion_tokens": 91,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6881
+    }
+  },
+  "received_at": "2026-12-09T18:25:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “Nadhani ungeniona...”",
+        "severity": "major",
+        "source_quote": "“the peas would pick themselves”",
+        "suggested_fix": "“njegere zingejichumwa zenyewe”",
+        "translation_quote": "“njegere zingejivuna zenyewe”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

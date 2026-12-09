@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem, line 7",
+      "severity": "minor",
+      "source_quote": "Of myself I am an empty vessel.",
+      "suggested_fix": "I mig själv är jag ett tomt kärl.",
+      "translation_quote": "Av mig själv är jag ett tomt kärl."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

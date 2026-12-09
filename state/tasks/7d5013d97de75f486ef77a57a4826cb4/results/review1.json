@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "40005dc8-a056-4c31-8249-494bf9cdf3d9",
+    "response_id": "chatcmpl-EtDi7N1TVYUKo5OLGz4q2eStqWhrR",
+    "usage": {
+      "completion_tokens": 513,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 402,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1835,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 732,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2348
+    }
+  },
+  "received_at": "2026-12-09T18:26:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poema, linha “Para que eu destrone...”",
+        "severity": "major",
+        "source_quote": "That I may dethrone self in my heart and make Him King,",
+        "suggested_fix": "Para que eu destrone o eu no meu coração e faça de Cristo o Rei,",
+        "translation_quote": "Para que eu destrone o eu no meu coração e o faça Rei,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

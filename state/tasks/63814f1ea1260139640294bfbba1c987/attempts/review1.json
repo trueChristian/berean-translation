@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo 5, anécdota del amigo\",\"severity\":\"minor\",\"source_quote\":\"the housemaid, who was brought to Jesus in my family\",\"suggested_fix\":\"la sirvienta, a quien mi familia llevó a Jesús\",\"translation_quote\":\"la sirvienta, que llegó a Jesús en mi hogar\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 335,
+    "content_evidence_truncated": false,
+    "content_sha256": "708955f03b41090fe62213b3bee67d535f641b3f29be6a419e9a18bf6f9ccb7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3603,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5319
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

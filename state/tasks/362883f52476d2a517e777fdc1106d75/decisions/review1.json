@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 3, final two lines",
+      "severity": "major",
+      "source_quote": "Never a mountain rocky and steep,\nNever a river turbid and deep.",
+      "suggested_fix": "וגם לא הבטיח הר סלעי ותלול,\nוגם לא הבטיח נהר עכור ועמוק.",
+      "translation_quote": "לעולם לא הר סלעי ותלול,\nלעולם לא נהר עכור ועמוק."
+    },
+    {
+      "location": "Refrain, line 4",
+      "severity": "minor",
+      "source_quote": "Unfailing sympathy, undying love.",
+      "suggested_fix": "חמלה שאינה פוסקת, אהבה שאינה מתה.",
+      "translation_quote": "הזדהות שאינה כושלת, אהבה שאינה מתה."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

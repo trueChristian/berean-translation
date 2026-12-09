@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "54b7fca1-afb3-4e3e-aa20-b7129f44969a",
+    "response_id": "chatcmpl-EtDiGAmfRLJUqhEgGKgLaodvHC85p",
+    "usage": {
+      "completion_tokens": 824,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7797,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6694,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8621
+    }
+  },
+  "received_at": "2026-12-09T18:25:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Finally, the town council ruled…”",
+        "severity": "major",
+        "source_quote": "“Georg Blaurock was burned at the stake.”",
+        "suggested_fix": "Replace «سولی پر جلا دیا گیا» with «کھمبے سے باندھ کر زندہ جلا دیا گیا» to convey death by burning at the stake.",
+        "translation_quote": "«گیورگ بلاراک کو سولی پر جلا دیا گیا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

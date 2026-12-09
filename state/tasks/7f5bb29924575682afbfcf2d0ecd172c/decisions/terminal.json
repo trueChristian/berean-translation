@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe avec Proverbes 31:30",
+      "severity": "minor",
+      "source_quote": "“Favor is deceitful, and beauty is vain”",
+      "suggested_fix": "« Le charme est trompeur, et la beauté est vaine »",
+      "translation_quote": "« La grâce est trompeuse, et la beauté est vaine »"
+    },
+    {
+      "location": "Poème final, ligne S",
+      "severity": "minor",
+      "source_quote": "Singing",
+      "suggested_fix": "Remplacer « Sonner » par « S’exprimer en chantant » pour conserver l’initiale S et le sens de la ligne.",
+      "translation_quote": "Sonner"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

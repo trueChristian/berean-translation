@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"The Preachers Confess!\",\"suggested_fix\":\"مناد اعتراف کرتے ہیں!\",\"translation_quote\":\"مناد توبہ کا اقرار کرتے ہیں!\"},{\"location\":\"خدا سے زیادہ عیش و عشرت کو عزیز رکھنا، پیراگراف 1\",\"severity\":\"minor\",\"source_quote\":\"Confession in secret much slighted, even of those things whereof we are convicted.\",\"suggested_fix\":\"خلوت میں اقرار کو بہت کم اہمیت دینا، حتیٰ کہ اُن باتوں کا بھی جن پر ہمیں ملامت کی گئی ہے۔\",\"translation_quote\":\"خلوت میں اقرار کو بہت کم اہمیت دینا، حتیٰ کہ ان باتوں کا بھی جن کے بارے میں ہمیں قائل کیا گیا ہے۔\"},{\"location\":\"مخالفین کے بارے میں رویہ، پیراگراف 4\",\"severity\":\"minor\",\"source_quote\":\"Not knowing how to speak with the tongue of the learned a word in season to the weary.\",\"suggested_fix\":\"تھکے ماندوں کے لیے وقت پر موزوں بات کہنے کا سلیقہ نہ ہونا۔\",\"translation_quote\":\"تھکے ماندوں سے بروقت بات کرنے کے لیے سیکھے ہوئے کی زبان سے موزوں بات کہنا نہیں جانتے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1371,
+    "content_evidence_truncated": false,
+    "content_sha256": "453fbe298f1c602228d5b803b90c2b6830953533fff196453894345680a78765",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1194,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 885,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17328,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16225,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18522
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

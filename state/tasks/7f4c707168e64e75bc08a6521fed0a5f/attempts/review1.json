@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"A rowboat silhouetted against a vivid red sunset\",\"suggested_fix\":\"चमकदार लाल सूर्यास्त की पृष्ठभूमि में छायाचित्र-सी दिखती एक पतवार वाली नाव\",\"translation_quote\":\"चमकदार लाल सूर्यास्त की पृष्ठभूमि में छायाचित्र-सी दिखती एक नाव\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 588,
+    "content_evidence_truncated": false,
+    "content_sha256": "87f1a6342a29f58792ff53a9bc11cf0218127afd49e7f514ab6e61624816adaa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8866,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10801
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

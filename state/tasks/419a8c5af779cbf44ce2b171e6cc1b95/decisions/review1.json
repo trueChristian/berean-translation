@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraf terakhir dalam daftar tentang istri yang tidak percaya, kutipan 2 Timotius 2:25–26",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "Terjemahkan kutipan sesuai makna yang tercetak, misalnya: “Dengan lemah lembut menuntun orang-orang yang menentang dirinya sendiri, dengan harapan mereka dapat sadar kembali dari jerat Iblis, yang telah menawan mereka untuk melakukan kehendaknya.”",
+      "translation_quote": "‘Dengan lemah lembut menuntun orang yang melawan, sebab mungkin Allah memberi mereka kesempatan untuk bertobat dan memimpin mereka sehingga mereka mengenal kebenaran, dan dengan demikian mereka menjadi sadar kembali, sebab terlepas dari jerat Iblis yang telah mengikat mereka dan membuat mereka tunduk kepada kehendaknya’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

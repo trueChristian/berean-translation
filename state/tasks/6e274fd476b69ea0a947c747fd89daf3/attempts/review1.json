@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"unlike so many other children overseas\",\"suggested_fix\":\"בניגוד לילדים רבים כל כך החיים מעבר לים\",\"translation_quote\":\"בניגוד לילדים רבים כל כך בארצות רחוקות\"},{\"location\":\"Paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"the brakes did not work as well as they should have, and they slipped easily\",\"suggested_fix\":\"הבלמים שלו לא פעלו כראוי והחליקו בקלות\",\"translation_quote\":\"הבלמים שלו לא פעלו כראוי והחליקו בקלות\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 671,
+    "content_evidence_truncated": false,
+    "content_sha256": "47885994725dc2b861c0cc7baa955cf6ab9c805a660e79f1377ea939d484c48a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 508,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3547,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2444,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4218
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

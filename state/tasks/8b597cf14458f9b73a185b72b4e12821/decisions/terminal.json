@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, paragraph beginning “I put on the shoes of peace!”",
+      "severity": "minor",
+      "source_quote": "May I stand firm in the good news of the gospel",
+      "suggested_fix": "הלוואי שאעמוד איתן בבשורה הטובה,",
+      "translation_quote": "הלוואי שאעמוד איתן בבשורת הבשורה,"
+    },
+    {
+      "location": "Poem, paragraph beginning “I take the shield of faith!”",
+      "severity": "minor",
+      "source_quote": "Of doubt, denial and deceit",
+      "suggested_fix": "ספק, הכחשה ורמייה,",
+      "translation_quote": "ספק, כפירה ורמייה,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

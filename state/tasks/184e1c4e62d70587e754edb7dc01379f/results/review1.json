@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d98c3d0-c54d-47ef-9628-b867d6767151",
+    "response_id": "chatcmpl-EtDiRKA52Npcfe04hi7ES0vmxRM7u",
+    "usage": {
+      "completion_tokens": 345,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 255,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1910,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 807,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2255
+    }
+  },
+  "received_at": "2026-12-09T18:25:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, ritornello, verso 4",
+        "severity": "minor",
+        "source_quote": "Unfailing sympathy, undying love.",
+        "suggested_fix": "compassione che non viene meno, amore eterno.",
+        "translation_quote": "comprensione che non viene meno, amore eterno."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

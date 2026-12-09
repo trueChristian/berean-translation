@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, deuxième strophe, quatrième vers\",\"severity\":\"minor\",\"source_quote\":\"The musical splash of the fountain’s fall;\",\"suggested_fix\":\"Le clapotis mélodieux de la fontaine ;\",\"translation_quote\":\"Le doux bruit musical de la chute de la fontaine ;\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 332,
+    "content_evidence_truncated": false,
+    "content_sha256": "eaae9aec5014f00a508c35b46c0c512fef34e292a1d2f4726e75f021d9b1661e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 542,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 2275
+      },
+      "total_tokens": 2820
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

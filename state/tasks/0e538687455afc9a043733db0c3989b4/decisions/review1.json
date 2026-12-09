@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, third poem stanza, final line",
+      "severity": "major",
+      "source_quote": "To those who seek them alone revealed?",
+      "suggested_fix": "اور صرف انہیں تلاش کرنے والوں پر آشکار ہوتی ہیں؟",
+      "translation_quote": "اور تنہا انہیں ڈھونڈنے والوں پر آشکار ہوتی ہیں؟"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

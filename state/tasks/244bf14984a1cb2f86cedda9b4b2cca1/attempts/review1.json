@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, refrain, final line\",\"severity\":\"minor\",\"source_quote\":\"Unfailing sympathy, undying love.\",\"suggested_fix\":\"অবিচল সহমর্মিতা, অবিনশ্বর ভালোবাসা।\",\"translation_quote\":\"অক্লান্ত সহমর্মিতা, অবিনশ্বর ভালোবাসা।\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 420,
+    "content_evidence_truncated": false,
+    "content_sha256": "098081c1b5d618602776c1cad81224c699ffbd79783d6f17268a7e38e181dc49",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 493,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 391,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2484
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

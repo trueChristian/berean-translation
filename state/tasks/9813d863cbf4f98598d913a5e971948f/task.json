@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -28,10 +27,66 @@
         },
         "total_tokens": 10341
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1262,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 661,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10671,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9568,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11933
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraph beginning “Take heed that you do not neglect family duties”",
+      "severity": "major",
+      "source_quote": "“Do not neglect family duties among them yourself; as, reading the word and prayer”",
+      "suggested_fix": "“היזהר שלא להזניח את קיום חובות המשפחה בקרבם, כגון קריאת דבר אלוהים ותפילה”",
+      "translation_quote": "“היזהר שלא להזניח בעצמך את חובות המשפחה כלפיהם, כגון קריאת דבר אלוהים ותפילה”"
+    },
+    {
+      "location": "Paragraph beginning “Take heed that you do not neglect family duties”",
+      "severity": "major",
+      "source_quote": "“you have both liberty to go to God through Christ, and also are at that time in a capacity of having the universal church join with you for the whole number of those that shall be saved”",
+      "suggested_fix": "“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם אפשרות שבאותה שעה תצטרף אליך הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”",
+      "translation_quote": "“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם באותה שעה אתה יכול להצטרף אל הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”"
+    },
+    {
+      "location": "Paragraph beginning “Christians, ‘The time is short’”",
+      "severity": "major",
+      "source_quote": "“and they that rejoice, as though they rejoiced not; and they that use this world, as not abusing it”",
+      "suggested_fix": "“והשמחים כאילו אינם שמחים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”",
+      "translation_quote": "“והשמחים כאילו אינם שמחים, והקונים כאילו אינם מחזיקים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”"
+    },
+    {
+      "location": "Paragraph beginning “Therefore, I say, ‘So ought men to love their wives’”",
+      "severity": "major",
+      "source_quote": "“(Eph 5:8, 29)”",
+      "suggested_fix": "“(אפסים ה׳:8, 29)”",
+      "translation_quote": "“(אפסים ה׳:28, 29)”"
+    },
+    {
+      "location": "Paragraph beginning “That it lies upon you to care for them”",
+      "severity": "major",
+      "source_quote": "“If any man provide not for his own, and specially for those of his own house”",
+      "suggested_fix": "“ואם אין אדם דואג לבני ביתו, ובייחוד לאלה שבביתו”",
+      "translation_quote": "“ואם אין אדם דואג לקרוביו, ובייחוד לבני ביתו”"
+    }
+  ],
   "id": "9813d863cbf4f98598d913a5e971948f",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "heb",
@@ -120,11 +175,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/84253079e49e8a2673852ea117adf61df972c770a49070ef91f5aa0263a56dd3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +195,7 @@
     "total_reserved_usd": 0.091065,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

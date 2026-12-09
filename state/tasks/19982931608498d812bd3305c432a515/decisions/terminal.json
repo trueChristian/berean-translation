@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 3",
+      "severity": "minor",
+      "source_quote": "I found myself putt-ing along on our small, Ford 8N tractor",
+      "suggested_fix": "saya mendapati diri sedang melaju perlahan dengan traktor kecil Ford 8N kami",
+      "translation_quote": "saya mendapati diri saya berjalan perlahan dengan traktor kecil Ford 8N kami"
+    },
+    {
+      "location": "Paragraf 9",
+      "severity": "minor",
+      "source_quote": "with almost no brakes",
+      "suggested_fix": "dengan rem yang hampir tidak pakem",
+      "translation_quote": "dengan rem yang hampir tidak berfungsi"
+    },
+    {
+      "location": "Paragraf 10",
+      "severity": "minor",
+      "source_quote": "I jabbed the starter button",
+      "suggested_fix": "Saya menekan tombol starter dengan cepat",
+      "translation_quote": "Saya menekan tombol starter"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b8a1585c07134f2998be76aa3a2ea7aa",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:49+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10100
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1190,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 855,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10454,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9351,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11644
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Laatste opsomming, citaat bij 2 Tim. 2:25-26",
+      "severity": "major",
+      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
+      "suggested_fix": "Vervang de aangehaalde tekst door een vertaling die alleen de gedrukte bron weergeeft, bijvoorbeeld: ‘en wijs hen met zachtmoedigheid terecht die zich verzetten, in de hoop dat zij tot zichzelf komen en ontsnappen uit de strik van de duivel, die hen gevangenhoudt om zijn wil te doen’.",
+      "translation_quote": "‘en wijs hen met zachtmoedigheid terecht die zich verzetten; misschien geeft God hun bekering, zodat zij tot kennis van de waarheid komen en zij weer mogen ontwaken uit de strik van de duivel, door wie zij gevangen zijn om zijn wil te doen’"
+    },
+    {
+      "location": "Deel ‘Ten tweede’, eerste alinea over levensonderhoud",
+      "severity": "major",
+      "source_quote": "“That it lies upon you to care for them that they have a convenient livelihood.”",
+      "suggested_fix": "‘Het is uw verantwoordelijkheid voor hen te zorgen, zodat zij in een passend levensonderhoud voorzien zijn.’",
+      "translation_quote": "“Het is uw verantwoordelijkheid ervoor te zorgen dat zij in hun levensonderhoud kunnen voorzien.”"
+    }
+  ],
   "id": "6862edab8f1713cacaf900ea37cfb3d4",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "nld",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/84253079e49e8a2673852ea117adf61df972c770a49070ef91f5aa0263a56dd3.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091055,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "abd8e569-86e6-4acb-8817-4624c306b6e7",
+    "response_id": "chatcmpl-EtEGjZw8f8UOkgEJxqfJSr1OOyCpq",
+    "usage": {
+      "completion_tokens": 598,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 470,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2070,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 967,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2668
+    }
+  },
+  "received_at": "2026-12-09T18:25:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 4",
+        "severity": "major",
+        "source_quote": "“Do you know the teacher?” he asked. She replied this time with a nod.",
+        "suggested_fix": "“Je, unamjua mwalimu?” akauliza. Safari hii alijibu kwa kuitikia kwa kichwa.",
+        "translation_quote": "“Je, unamjua mwalimu?” akauliza. Safari hii alijibu kwa kutikisa kichwa."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

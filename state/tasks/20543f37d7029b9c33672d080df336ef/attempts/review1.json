@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:25:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Liewe broeders,”\",\"severity\":\"minor\",\"source_quote\":\"those God has put in our path to disciple\",\"suggested_fix\":\"“wat God oor ons pad gebring het om dissipels van hulle te maak”\",\"translation_quote\":\"dié wat God oor ons pad gebring het om te dissipelskap\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "7f8f15a68bc8208f1eb61592e7e44b80accf0f0f7a6762b3fbcc9e5ed8a4ea4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 725,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4261,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4258
+      },
+      "total_tokens": 5094
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

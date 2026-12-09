@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Раздел «Слава», абзац об Исходе 33:17–23",
+      "severity": "major",
+      "source_quote": "“caused all His goodness to pass before him”",
+      "suggested_fix": "Заменить «провёл перед ним всё Своё благоволение» на «провёл перед ним всю Свою благость».",
+      "translation_quote": "«провёл перед ним всё Своё благоволение»"
+    },
+    {
+      "location": "Заголовок раздела перед абзацем «Наши отцы говорили…»",
+      "severity": "major",
+      "source_quote": "<h2>Refreshing</h2>",
+      "suggested_fix": "Заменить заголовок «Ободрение» на «Освежение» или «Отрада», чтобы передать смысл обновления сил и духовного подкрепления.",
+      "translation_quote": "<h2>Ободрение</h2>"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

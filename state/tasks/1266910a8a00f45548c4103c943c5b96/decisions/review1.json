@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, second stanza, line 9",
+      "severity": "minor",
+      "source_quote": "He then felt a tear, roll down his cheek,",
+      "suggested_fix": "तब उसे एक आँसू अपने गाल पर लुढ़कता महसूस हुआ,",
+      "translation_quote": "तब उसे एक आँसू अपनी गाल पर लुढ़कता महसूस हुआ,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

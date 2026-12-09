@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Παράγραφος για την Πεντηκοστή\",\"severity\":\"major\",\"source_quote\":\"On that day, 3,120 people were filled with the promise of the Father.\",\"suggested_fix\":\"Εκείνη την ημέρα, 3.120 άνθρωποι γέμισαν με την υπόσχεση του Πατέρα.\",\"translation_quote\":\"Εκείνη την ημέρα, 3.120 άνθρωποι γέμισαν με την υπόσχεση του Πατέρα.\"},{\"location\":\"Παράγραφος για τον Ιωάννη και τη Λαοδίκεια\",\"severity\":\"minor\",\"source_quote\":\"His counsel to them concerning their blindness was\",\"suggested_fix\":\"Η συμβουλή Του προς αυτούς σχετικά με την τύφλωσή τους ήταν:\",\"translation_quote\":\"Η συμβουλή Του σχετικά με την τύφλωσή τους ήταν:\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 941,
+    "content_evidence_truncated": false,
+    "content_sha256": "bead4ec18faa171202ca738fb6e1191fd81456481d6c5cdf4bebcd2ebbe96a47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 211,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8844,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7741,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9055
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

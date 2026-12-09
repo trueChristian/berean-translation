@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "What Gospel Are We Living?",
+      "suggested_fix": "Каким Евангелием мы живём?",
+      "translation_quote": "Какому Евангелию мы следуем?"
+    },
+    {
+      "location": "Opening quotation",
+      "severity": "minor",
+      "source_quote": "known and read of all men",
+      "suggested_fix": "известное и читаемое всеми",
+      "translation_quote": "узнаваемое и читаемое всеми"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

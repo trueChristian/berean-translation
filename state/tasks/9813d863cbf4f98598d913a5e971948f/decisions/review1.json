@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Take heed that you do not neglect family duties”",
+      "severity": "major",
+      "source_quote": "“Do not neglect family duties among them yourself; as, reading the word and prayer”",
+      "suggested_fix": "“היזהר שלא להזניח את קיום חובות המשפחה בקרבם, כגון קריאת דבר אלוהים ותפילה”",
+      "translation_quote": "“היזהר שלא להזניח בעצמך את חובות המשפחה כלפיהם, כגון קריאת דבר אלוהים ותפילה”"
+    },
+    {
+      "location": "Paragraph beginning “Take heed that you do not neglect family duties”",
+      "severity": "major",
+      "source_quote": "“you have both liberty to go to God through Christ, and also are at that time in a capacity of having the universal church join with you for the whole number of those that shall be saved”",
+      "suggested_fix": "“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם אפשרות שבאותה שעה תצטרף אליך הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”",
+      "translation_quote": "“יש לך חירות לבוא אל אלוהים דרך המשיח, וגם באותה שעה אתה יכול להצטרף אל הכנסייה האוניברסלית, הכוללת את כל העתידים להיוושע”"
+    },
+    {
+      "location": "Paragraph beginning “Christians, ‘The time is short’”",
+      "severity": "major",
+      "source_quote": "“and they that rejoice, as though they rejoiced not; and they that use this world, as not abusing it”",
+      "suggested_fix": "“והשמחים כאילו אינם שמחים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”",
+      "translation_quote": "“והשמחים כאילו אינם שמחים, והקונים כאילו אינם מחזיקים, והמשתמשים בעולם הזה כאילו אינם משתמשים בו לרעה”"
+    },
+    {
+      "location": "Paragraph beginning “Therefore, I say, ‘So ought men to love their wives’”",
+      "severity": "major",
+      "source_quote": "“(Eph 5:8, 29)”",
+      "suggested_fix": "“(אפסים ה׳:8, 29)”",
+      "translation_quote": "“(אפסים ה׳:28, 29)”"
+    },
+    {
+      "location": "Paragraph beginning “That it lies upon you to care for them”",
+      "severity": "major",
+      "source_quote": "“If any man provide not for his own, and specially for those of his own house”",
+      "suggested_fix": "“ואם אין אדם דואג לבני ביתו, ובייחוד לאלה שבביתו”",
+      "translation_quote": "“ואם אין אדם דואג לקרוביו, ובייחוד לבני ביתו”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

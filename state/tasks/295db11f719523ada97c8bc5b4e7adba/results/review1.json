@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e347db4d-9945-4e23-bc14-675b72c3b8b1",
+    "response_id": "chatcmpl-EtDi7diPYqPR3QkFAJoUQHpCQA4DQ",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 446,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2469,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1366,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3076
+    }
+  },
+  "received_at": "2026-12-09T18:25:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poème, première strophe, deuxième vers",
+        "severity": "minor",
+        "source_quote": "Not knowing exactly just what he might face.",
+        "suggested_fix": "Sans savoir exactement à quoi il pourrait être confronté.",
+        "translation_quote": "Sans savoir exactement ce qui pourrait lui faire face."
+      },
+      {
+        "location": "Poème, deuxième strophe, vers « If they only knew »",
+        "severity": "minor",
+        "source_quote": "If they only knew, then they too would seek.",
+        "suggested_fix": "S’ils le savaient, eux aussi se mettraient à chercher.",
+        "translation_quote": "S’ils le savaient seulement, eux aussi chercheraient."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

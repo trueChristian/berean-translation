@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph, opening quotation and reference",
+      "severity": "major",
+      "source_quote": "“Little children, keep yourselves from idols. Amen.” (John 5:21)",
+      "suggested_fix": "<p><em>Filhinhos, guardai-vos<br />dos ídolos. Amém.</em> (1 João 5:21)</p>",
+      "translation_quote": "“Filhinhos, guardai-vos dos ídolos. Amém.” (João 5:21)"
+    },
+    {
+      "location": "Final P.S. paragraph",
+      "severity": "major",
+      "source_quote": "“to love the Lord with all our might, heart, soul and strength”",
+      "suggested_fix": "“amar o Senhor com toda a nossa força, coração, alma e vigor”",
+      "translation_quote": "“amar o Senhor com toda a nossa força, coração, alma e entendimento”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

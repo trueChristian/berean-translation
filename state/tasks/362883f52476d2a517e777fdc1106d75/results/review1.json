@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a0a8d162-3538-47dc-ac1c-1f3b32af3d10",
+    "response_id": "chatcmpl-EtDhwfPcZkHduYoW2ycJZxT0KD1l9",
+    "usage": {
+      "completion_tokens": 581,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 389,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1903,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 800,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2484
+    }
+  },
+  "received_at": "2026-12-09T18:25:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 3, final two lines",
+        "severity": "major",
+        "source_quote": "Never a mountain rocky and steep,\nNever a river turbid and deep.",
+        "suggested_fix": "וגם לא הבטיח הר סלעי ותלול,\nוגם לא הבטיח נהר עכור ועמוק.",
+        "translation_quote": "לעולם לא הר סלעי ותלול,\nלעולם לא נהר עכור ועמוק."
+      },
+      {
+        "location": "Refrain, line 4",
+        "severity": "minor",
+        "source_quote": "Unfailing sympathy, undying love.",
+        "suggested_fix": "חמלה שאינה פוסקת, אהבה שאינה מתה.",
+        "translation_quote": "הזדהות שאינה כושלת, אהבה שאינה מתה."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

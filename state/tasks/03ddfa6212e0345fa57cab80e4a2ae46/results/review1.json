@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8ec3fbdf-26ed-4604-94d6-b2811672d159",
+    "response_id": "chatcmpl-EtDimQEVcav8cmWbXkpFeTA54fGbg",
+    "usage": {
+      "completion_tokens": 491,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 391,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1887,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 784,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2378
+    }
+  },
+  "received_at": "2026-12-09T18:24:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "A kneeling figure holding a staff before a standing king.",
+        "suggested_fix": "Een knielende figuur die een staf vasthoudt voor een staande koning.",
+        "translation_quote": "Een knielende figuur met een staf voor een staande koning."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

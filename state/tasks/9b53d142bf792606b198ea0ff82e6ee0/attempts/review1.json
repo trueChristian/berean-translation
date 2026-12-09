@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T18:26:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"“A campaign-style button”\",\"suggested_fix\":\"Change «Ένα κονκάρδα» to «Μια κονκάρδα».\",\"translation_quote\":\"«Ένα κονκάρδα προεκλογικού τύπου»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 331,
+    "content_evidence_truncated": false,
+    "content_sha256": "94840fca9f0d70e02dd56ad8521b1b8246f3ae0324157fb5a39fe8820b8e9e5e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 8873
+      },
+      "total_tokens": 9693
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
