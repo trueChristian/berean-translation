@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5537210b-c10b-4b52-9225-4ac6061d6732",
+    "response_id": "chatcmpl-Eszm3YqNasoQwOiFeWLXg2QFnKdBl",
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 781,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6280
+    }
+  },
+  "received_at": "2026-12-09T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning “Die artikel in die jongste uitgawe”",
+        "severity": "minor",
+        "source_quote": "“they get caught up by the spirit of homesteading or something similar”",
+        "suggested_fix": "Replace “die gees van selfvoorsiening op ’n plaas” with “die gees van plaas-selfvoorsiening” to retain the reference to homesteading as a lifestyle.",
+        "translation_quote": "“hulle raak vasgevang in die gees van selfvoorsiening op ’n plaas of iets soortgelyks”"
+      },
+      {
+        "location": "Editor’s reply, final sentence",
+        "severity": "minor",
+        "source_quote": "“We rejoice as He grafts His Word and teachings into our life.”",
+        "suggested_fix": "Replace “in ons lewe inent” with “in ons lewe inplant” for a more natural rendering of the metaphor.",
+        "translation_quote": "“Ons verheug ons wanneer Hy Sy Woord en leringe in ons lewe inent.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

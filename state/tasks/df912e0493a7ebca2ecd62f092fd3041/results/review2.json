@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "faf54902-6f0c-46e5-847c-4a1c4c467bf7",
+    "response_id": "chatcmpl-EszmBSsTKDbk592lGndpr88diG5cc",
+    "usage": {
+      "completion_tokens": 568,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 407,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5617,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4514,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6185
+    }
+  },
+  "received_at": "2026-12-09T00:31:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Questo mi fa pensare…”",
+        "severity": "minor",
+        "source_quote": "calling us to turn all our needy areas over to Him",
+        "suggested_fix": "«invitandoci ad affidargli tutte le aree della nostra vita in cui abbiamo bisogno di Lui»",
+        "translation_quote": "invitandoci ad affidargli tutte le nostre fragilità"
+      },
+      {
+        "location": "Paragraph beginning “Come possiamo aspettarci…”",
+        "severity": "minor",
+        "source_quote": "What a poor manifestation I am.",
+        "suggested_fix": "«Che misera testimonianza sono!»",
+        "translation_quote": "Che povera manifestazione sono io."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

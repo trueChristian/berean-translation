@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,67 +67,96 @@
         },
         "total_tokens": 19885
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 718,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12973,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11870,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13691
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
       "location": "المقدمة التحريرية، الفقرة الثالثة",
       "severity": "minor",
-      "source_quote": "“Is this message too pointed for today’s church?”",
-      "suggested_fix": "استبدلوا «حادة أكثر مما يلائم» بـ«مباشرة أكثر مما ينبغي» لتقريب معنى pointed في السياق.",
-      "translation_quote": "«هل هذه الرسالة حادة أكثر مما يلائم كنيسة اليوم؟»"
+      "source_quote": "reader be warned—Judson holds nothing back",
+      "suggested_fix": "أيها القارئ، فلتكن على حذر—جَدسون لا يحجب شيئًا.",
+      "translation_quote": "أيها القارئ، وأنت تتابع قراءة هذه الرسالة، فلتكن على حذر: جَدسون لا يحجب شيئًا."
     },
     {
-      "location": "المقدمة التحريرية، الفقرة الرابعة",
+      "location": "«١. الدوافع»",
       "severity": "minor",
-      "source_quote": "“Oh, fellow pastors, missionaries and brethren”",
-      "suggested_fix": "أضيفوا معنى النداء «أيها الإخوة» إلى جانب الرعاة والمبشرين.",
-      "translation_quote": "«أيها الرعاة والمبشرون والإخوة الأحباء»"
+      "source_quote": "the desire of setting off one’s person to the best advantage",
+      "suggested_fix": "الرغبة في إبراز المرء مظهره بأفضل صورة",
+      "translation_quote": "الرغبة في إبراز المرء شخصه بأفضل صورة"
     },
     {
-      "location": "المقال، الفقرة التي تبدأ «وفي هذه الأثناء، دُعيت إلى زيارة الكارين»",
+      "location": "«٢. الكتاب المقدس»",
       "severity": "major",
-      "source_quote": "“a wild people”",
-      "suggested_fix": "استبدلوا «شعب بدائي» بـ«شعب متوحش» أو صياغة تنقل وصف الكاتب التاريخي دون أن توحي بالتخلف الحضاري.",
-      "translation_quote": "«وهم شعب بدائي»"
+      "source_quote": "From that authority, shall we appeal to the prevailing usages and fashions of the age?",
+      "suggested_fix": "أفَنَستأنف من الأعراف والموضات السائدة في عصرنا إلى تلك السلطة؟",
+      "translation_quote": "وهل نستأنف إلى تلك السلطة من الأعراف والموضات السائدة في عصرنا؟"
     },
     {
-      "location": "المقال، الفقرة التي تبدأ «وسيطير الخبر المفرح»",
+      "location": "«٤. السعادة الآتية»",
       "severity": "major",
-      "source_quote": "“The Karenesses will reload their necks, and ears, and arms, and ankles.”",
-      "suggested_fix": "استبدلوا «ستعيد نساء الكارين تحميل أعناقهن وآذانهن وأذرعهن وكواحلهن بالحلي» بـ«ستعدن إلى تزيين أعناقهن وآذانهن وأذرعهن وكواحلهن بالحلي».",
-      "translation_quote": "«وستعيد نساء الكارين تحميل أعناقهن وآذانهن وأذرعهن وكواحلهن بالحلي»"
+      "source_quote": "You appear before the throne of Jehovah; the approving smile of Jesus fixes your everlasting happy destiny",
+      "suggested_fix": "تظهرن أمام عرش يهوه؛ وتحدد ابتسامة يسوع الراضية مصير سعادتكن الأبدية",
+      "translation_quote": "تقفن أمام عرش يهوه؛ وتحدد ابتسامة يسوع الراضية مصير سعادتكن الأبدية"
     },
     {
-      "location": "المقال، فقرة «١. الدوافع»",
-      "severity": "minor",
-      "source_quote": "“in the midst of company”",
-      "suggested_fix": "استبدلوا «في وسط الناس» بـ«في حضور الآخرين» لصياغة عربية أيسر.",
-      "translation_quote": "«في وسط الناس»"
-    },
-    {
-      "location": "المقال، فقرة «الحسم»، الفقرة الأولى",
+      "location": "«الحسم»، الفقرة الأولى",
       "severity": "major",
-      "source_quote": "“how many poor creatures have been pining in want!”",
-      "suggested_fix": "استبدلوا «ذوى جوعًا» بـ«كانوا يقاسون العوز»؛ فالأصل يذكر المعاناة من الحاجة لا الذبول جوعًا.",
-      "translation_quote": "«وكم من مخلوق فقير ذوى جوعًا»"
+      "source_quote": "how many poor creatures have been pining in want!",
+      "suggested_fix": "كم من مخلوقات فقيرة كانت تذوي من العوز!",
+      "translation_quote": "وكم من مخلوق فقير عانى طويلًا من العوز!"
     },
     {
-      "location": "المقال، فقرة «مبدآن»",
+      "location": "«الحسم»، الفقرة الأولى",
       "severity": "major",
-      "source_quote": "“if he can secure the minute units, the sum total will be his own.”",
-      "suggested_fix": "استبدلوا «أن يستحوذ على الوحدات الصغيرة» بـ«أن يضمن له الوحدات الصغيرة»؛ فالمقصود تأمين تلك الوحدات لا الاستحواذ عليها.",
-      "translation_quote": "«إن استطاع أن يستحوذ على الوحدات الصغيرة، فالمجموع كله سيصير ملكًا له»"
+      "source_quote": "how many have languished and groaned on beds of abject wretchedness!",
+      "suggested_fix": "كم من أناس ذبلوا وتأوهوا على أسرّة بؤس مدقع!",
+      "translation_quote": "وكم من إنسان عانى وتأوه على فراش بؤس مدقع!"
     },
     {
-      "location": "المقال، فقرة «التواضع الزائف»، الفقرة الأولى",
+      "location": "«مبدآن»",
       "severity": "major",
-      "source_quote": "“a climate extremely uncongenial to the growth of pride”",
-      "suggested_fix": "استبدلوا «مناخ لا يلائم نمو الكبرياء أشد الملاءمة» بـ«مناخًا شديد التعارض مع نمو الكبرياء».",
-      "translation_quote": "«مناخ لا يلائم نمو الكبرياء أشد الملاءمة»"
+      "source_quote": "the sum total will be his own",
+      "suggested_fix": "فسيكون المجموع الكلي من نصيبه.",
+      "translation_quote": "فالمجموع كله سيكون له."
+    },
+    {
+      "location": "«التواضع الزائف»",
+      "severity": "major",
+      "source_quote": "The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.",
+      "suggested_fix": "في كثير من الحالات، سيكون أهل اللهو والموضة آخر من يشرع في هذا العمل المقدس.",
+      "translation_quote": "وفي حالات كثيرة، سيكون المبتهجون وأتباع الموضة آخر من يشرع في هذا العمل المقدس."
+    },
+    {
+      "location": "«اليوم الأخير»",
+      "severity": "major",
+      "source_quote": "When placed before that awful bar",
+      "suggested_fix": "وعندما تمثلن أمام منصة القضاء المهيبة",
+      "translation_quote": "وعندما تقفن أمام ذلك المنبر المهيب"
     }
   ],
+  "finished_at": "2026-12-09T00:31:27+00:00",
   "id": "e597210979536f5de04b7d787b9dafd3",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ara",
@@ -217,7 +245,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -237,7 +265,7 @@
     "total_reserved_usd": 0.129181,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

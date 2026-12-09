@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 4",
+      "severity": "major",
+      "source_quote": "“May I help you?”",
+      "suggested_fix": "«هل يمكنني مساعدتك؟»",
+      "translation_quote": "«هل يمكنني مساعدتكما؟»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

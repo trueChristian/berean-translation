@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section « Le jeûne intermittent en pratique », dernier paragraphe",
+      "severity": "minor",
+      "source_quote": "for the time from 6 pm to 10 am ... between 10 am and 6 pm",
+      "suggested_fix": "Remplacer « De 6 pm à 10 am » par « De 18 h à 10 h » et « entre 10 am et 6 pm » par « entre 10 h et 18 h » pour employer une notation horaire idiomatique en français.",
+      "translation_quote": "De 6 pm à 10 am, elles ne boivent que de l’eau, du café noir ou du thé non sucré, puis elles peuvent manger entre 10 am et 6 pm."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

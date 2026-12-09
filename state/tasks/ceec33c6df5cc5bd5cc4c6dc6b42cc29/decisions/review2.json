@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 1, paragraph beginning “I paurosi”",
+      "severity": "major",
+      "source_quote": "“The fearful” (NKJV, cowardly)",
+      "suggested_fix": "Sostituire “ND” con “NKJV” oppure con il nome italiano corretto dell’edizione, mantenendo l’attribuzione alla stessa versione citata nella fonte.",
+      "translation_quote": "“I paurosi” (ND, i codardi)"
+    },
+    {
+      "location": "HTML, section 1, paragraph beginning “I fornicatori”",
+      "severity": "major",
+      "source_quote": "“The whoremongers” (NKJV, sexually immoral)",
+      "suggested_fix": "Sostituire “ND” con “NKJV” oppure con il nome italiano corretto dell’edizione, mantenendo l’attribuzione alla stessa versione citata nella fonte.",
+      "translation_quote": "“I fornicatori” (ND, gli immorali sessualmente)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

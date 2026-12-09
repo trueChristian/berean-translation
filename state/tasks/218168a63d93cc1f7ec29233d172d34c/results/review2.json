@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97064cc8-7e98-46eb-a58f-605819f134a5",
+    "response_id": "chatcmpl-EszoT9i4sJMIptFPKpNIFwuXIzzOt",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6158
+    }
+  },
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, quoted phrase before 1 Peter 3:3",
+        "severity": "major",
+        "source_quote": "“see if there be any wicked way in me”",
+        "suggested_fix": "“kyk of daar enige goddelose weg in my is”",
+        "translation_quote": "“kyk of daar by my ’n weg is wat smart bring”"
+      },
+      {
+        "location": "Paragraph beginning “Again, please don’t get me wrong”",
+        "severity": "major",
+        "source_quote": "“able to outshoot any cattle thief or Indian band”",
+        "suggested_fix": "“iemand wat enige veedief of groep Indiane met skietvernuf kan oortref”",
+        "translation_quote": "“iemand wat enige veedief of groep Indiane kan uitoorlê met sy skietvernuf”"
+      },
+      {
+        "location": "Paragraph beginning “So let us go back to the Biblical principles”",
+        "severity": "minor",
+        "source_quote": "“and more abundantly to you-ward”",
+        "suggested_fix": "“en des te meer teenoor julle”",
+        "translation_quote": "“en veral teenoor julle”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

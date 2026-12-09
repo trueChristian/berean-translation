@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1; paragraph beginning “אל תחשבי על המכתב הזה”",
+      "severity": "major",
+      "source_quote": "“how to disciple your daughters”; “Speak of Him as you disciple your daughter.”",
+      "suggested_fix": "Use wording that conveys guiding a daughter in faith and discipleship, for example: “כיצד להדריך את בנותייך באמונה”; later: “דברי עליו כשאת מדריכה את בתך באמונה.”",
+      "translation_quote": "“כיצד לחנך את בנותייך כתלמידות”; “דברי עליו כשאת מחנכת את בתך כתלמידה.”"
+    },
+    {
+      "location": "Paragraph beginning “כשבתך תהיה גדולה מספיק”",
+      "severity": "minor",
+      "source_quote": "“Or is it feeding a selfish and affluent lifestyle?”",
+      "suggested_fix": "Replace “מפונק” with wording that conveys affluence, such as “ראוותני” or “עתיר מותרות”: “או שהיא מממנת אורח חיים אנוכי ועתיר מותרות?”",
+      "translation_quote": "“או שהיא מממנת אורח חיים אנוכי ומפונק?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

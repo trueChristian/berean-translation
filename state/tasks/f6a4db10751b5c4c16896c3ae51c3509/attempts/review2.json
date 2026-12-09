@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “I hope you will not think it a hard saying”\",\"severity\":\"major\",\"source_quote\":\"“that vulgar spirit that guides snazzy-dressers and flirts”\",\"suggested_fix\":\"“לרוח ההמון המכוונת את המתלבשים בבגדים צעקניים ואת המפלרטטים”\",\"translation_quote\":\"“לרוח ההמונית המכוונת את המתלבשים בבגדים צעקניים ואת המתחנפים”\"},{\"location\":\"Paragraph beginning “This is the state of separation from the world”\",\"severity\":\"major\",\"source_quote\":\"“to which all orders of Christians are called”\",\"suggested_fix\":\"“שאליו נקראים הנוצרים מכל המעמדות”\",\"translation_quote\":\"“שאליו נקראים כל הזרמים הנוצריים”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 872,
+    "content_evidence_truncated": false,
+    "content_sha256": "b74c25580f0280fbd06e312ec5b6d56196f76273f5cc4d73eaf019f2092f5859",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11280,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

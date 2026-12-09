@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92650d47-55a2-4bb1-8457-423afbde24f9",
+    "response_id": "chatcmpl-EszmVqBQeMQdwsJMkffiVX6nFx0tg",
+    "usage": {
+      "completion_tokens": 602,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 441,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5004,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3901,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5606
+    }
+  },
+  "received_at": "2026-12-09T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Volvamos, pues, a los principios bíblicos…” (2 Co 1:12)",
+        "severity": "major",
+        "source_quote": "“we have had our conversation [whole way of life] in the world, and more abundantly to you-ward.”",
+        "suggested_fix": "Añadir al final de la cita: «y aún más con vosotros».",
+        "translation_quote": "«…nos hemos conducido en el mundo, y especialmente con vosotros, con sencillez y sinceridad piadosa, no con sabiduría carnal, sino por la gracia de Dios»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

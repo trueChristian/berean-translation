@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e149d54-06f2-4f76-a0ec-8b4605eccd00",
+    "response_id": "chatcmpl-EszmKsNNayG5Q2q8dYSkvnYEPnTJn",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3365,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2262,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4259
+    }
+  },
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "subtitle",
+        "severity": "minor",
+        "source_quote": "by Dean Taylor",
+        "suggested_fix": "Дин Тейлор",
+        "translation_quote": "Дина Тейлора"
+      },
+      {
+        "location": "figure 3 alt text and figcaption",
+        "severity": "minor",
+        "source_quote": "Rick and a companion hammering on the Berlin Wall; Rick and I hammering on the Berlin Wall",
+        "suggested_fix": "alt: «Рик и его спутник стучат кувалдами по Берлинской стене»; подпись: «Мы с Риком стучим кувалдами по Берлинской стене»",
+        "translation_quote": "Рик и его спутник кувалдами разбивают Берлинскую стену; Мы с Риком разбиваем Берлинскую стену"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

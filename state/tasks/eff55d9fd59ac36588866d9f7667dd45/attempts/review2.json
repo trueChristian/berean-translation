@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang jumlah umat dan pendeta pada akhir pelayanan Asbury\",\"severity\":\"major\",\"source_quote\":\"“there were over 200,000 Methodist believers and almost 8,000 ministers”\",\"suggested_fix\":\"Ganti “hampir 8.000 pelayan” dengan “hampir 8.000 pendeta” agar merujuk pada para pelayan agama, bukan pelayan secara umum.\",\"translation_quote\":\"“terdapat lebih dari 200.000 umat Metodis dan hampir 8.000 pelayan”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "7bcf691f35e576809facd481ea27b7d738a6c3be428363ed7ae3ce85db03cca2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 571,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 424,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6017,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4914,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6588
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c925dcfa-ff46-4211-b6c4-38f2d5214aa6",
+    "response_id": "chatcmpl-Eszm3tBOH77eX1K5HZ4659VF7mqJ4",
+    "usage": {
+      "completion_tokens": 1033,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 914,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12481,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11378,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13514
+    }
+  },
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Holiness paragraph, sentence beginning “Mungu alipatanishwa…”",
+        "severity": "major",
+        "source_quote": "“God became satisfied with man when restitution was made”",
+        "suggested_fix": "“Mungu aliridhika na mwanadamu upatanisho ulipofanywa”",
+        "translation_quote": "“Mungu alipatanishwa na mwanadamu upatanisho ulipofanywa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

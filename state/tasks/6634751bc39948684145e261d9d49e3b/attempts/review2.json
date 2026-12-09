@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদে নেতিবাচক বৈশিষ্ট্যের তালিকা, “frustrated”\",\"severity\":\"minor\",\"source_quote\":\"* frustrated\",\"suggested_fix\":\"* হতাশ বা বিরক্ত\",\"translation_quote\":\"* হতাশাগ্রস্ত\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 369,
+    "content_evidence_truncated": false,
+    "content_sha256": "596a2a8b7e004db697dad5cca4cfb25c530af504c80b3b534e0814d90a50c837",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6756
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

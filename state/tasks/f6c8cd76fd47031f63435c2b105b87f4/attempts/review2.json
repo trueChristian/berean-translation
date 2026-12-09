@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt 4, Absatz beginnend „Diejenigen, ‚die seine Gebote tun‘“\",\"severity\":\"major\",\"source_quote\":\"“because they have had their robes washed in the blood of Christ”\",\"suggested_fix\":\"„weil ihre Gewänder im Blut Christi gewaschen worden sind“\",\"translation_quote\":\"„weil sie ihre Gewänder im Blut Christi gewaschen haben“\"},{\"location\":\"Abschnitt 1, Absatz beginnend „Die Feigen“\",\"severity\":\"minor\",\"source_quote\":\"“The fearful (NKJV, cowardly)”\",\"suggested_fix\":\"„Die Furchtsamen (NKJV: die Feigen)“\",\"translation_quote\":\"„Die Feigen (NKJV: die Feigen)“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 677,
+    "content_evidence_truncated": false,
+    "content_sha256": "c7d2cf8f8c9e6f18fcabab0f666dc811692f6528e3900e18c93a50673f1beee1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11442
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b10d37ee-11ac-4bbd-a1a3-78164f0c7cac",
+    "response_id": "chatcmpl-EszmuObPoOdLChKBRfmMDhg0C7CTh",
+    "usage": {
+      "completion_tokens": 1109,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4191,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6403
+    }
+  },
+  "received_at": "2026-12-09T00:31:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "כותרת; פסקאות 7–8 (השאלות על רוח הבוקרים)",
+        "severity": "major",
+        "source_quote": "“The Cowboy Spirit”; “Should a Christian be portraying a cowboy spirit?”; “what is a cowboy spirit?”",
+        "suggested_fix": "החליפו את „רוח הבוקר” ואת „רוח של בוקר” ב„רוח הבוקרים” או „רוח של בוקרים”, לפי ההקשר, לרבות בכותרת: „רוח הבוקרים”.",
+        "translation_quote": "„רוח הבוקר”; „רוח של בוקר” (בכותרת ובשאלות המצוינות)"
+      },
+      {
+        "location": "הפסקה המתחילה „שוב, אנא אל תבינו אותי לא נכון”",
+        "severity": "major",
+        "source_quote": "“able to outshoot any cattle thief or Indian band.”",
+        "suggested_fix": "תקנו ל„מסוגלים לגבור בירי על כל גנב בקר או על כל להקת אינדיאנים” או לניסוח טבעי מקביל שמשמר את משמעות הירי.",
+        "translation_quote": "„הם מסוגלים לקלוע טוב יותר מכל גנב בקר או להקת אינדיאנים.”"
+      },
+      {
+        "location": "הפסקה המתחילה „שוב, אנא אל תבינו אותי לא נכון”",
+        "severity": "minor",
+        "source_quote": "“the attitude of ‘be your own man’”",
+        "suggested_fix": "החליפו את „היה עצמך” בניסוח שמשמר עצמאות ואי־תלות, למשל „היה אדון לעצמך”.",
+        "translation_quote": "„היה עצמך”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

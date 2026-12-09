@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,25 +67,53 @@
         },
         "total_tokens": 8358
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 868,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 559,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5642,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4539,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6510
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Галатам 5:22–26, цитата",
-      "severity": "major",
+      "location": "Galatians 5:22–23 quotation",
+      "severity": "minor",
       "source_quote": "“long-suffering, gentleness, goodness, faith, meekness, temperance”",
-      "suggested_fix": "Заменить соответствующий фрагмент цитаты на «долготерпение, кротость, благость, вера, кротость, воздержание»; точнее передать исходное перечисление, не заменяя gentleness на «милосердие».",
-      "translation_quote": "«долготерпение, благость, милосердие, вера, кротость, воздержание»"
+      "suggested_fix": "Differentiate the two source qualities, for example: «долготерпение, мягкость, благость, вера, кротость, воздержание»",
+      "translation_quote": "«долготерпение, кротость, благость, вера, кротость, воздержание»"
     },
     {
-      "location": "Исайя 30:18, цитата",
-      "severity": "major",
-      "source_quote": "“and therefore will he be exalted”",
-      "suggested_fix": "Заменить «и потому ещё удерживается, чтобы сжалиться над вами» на формулировку, передающую исходное значение: «и потому Он будет превознесён».",
-      "translation_quote": "«и потому ещё удерживается, чтобы сжалиться над вами»"
+      "location": "Paragraph beginning “That promise means so much to me”",
+      "severity": "minor",
+      "source_quote": "“When I have read my obituary and I do not like what I see”",
+      "suggested_fix": "Use a general or conditional construction rather than implying the reading has already happened: «Когда я читаю свой некролог и мне не нравится то, что я вижу…»",
+      "translation_quote": "«Когда я прочитала свой некролог и мне не понравилось увиденное»"
+    },
+    {
+      "location": "Paragraph beginning “This reminds me of a verse”",
+      "severity": "minor",
+      "source_quote": "“all our needy areas”",
+      "suggested_fix": "Clarify that these are areas of need: «все наши области нужды»",
+      "translation_quote": "«все наши нуждающиеся в помощи стороны»"
     }
   ],
+  "finished_at": "2026-12-09T00:31:17+00:00",
   "id": "b066d08623704582ccf76550be870df3",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "rus",
@@ -175,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +222,7 @@
     "total_reserved_usd": 0.088015,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "c94ff089afd6e587dff0fb6eac570867cd102d2e75dd88f41d74ce7bf40af4df",
   "translation_model_actual": "gpt-6-luna"

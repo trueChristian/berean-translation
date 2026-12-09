@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Artikkelen i det nyeste nummeret»\",\"severity\":\"minor\",\"source_quote\":\"“they get caught up by the spirit of homesteading or something similar”\",\"suggested_fix\":\"«eller så blir de grepet av homesteading-idealet eller noe lignende»\",\"translation_quote\":\"«eller så blir de grepet av gårdbrukerånden eller noe lignende»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 429,
+    "content_evidence_truncated": false,
+    "content_sha256": "db60e5d9c58508729719d2a62dc7cd6b2aca781d730071d81177be9e27aae37a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5739
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

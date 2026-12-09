@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, 애즈베리의 사역과 자기희생을 묘사하는 문단",
+      "severity": "minor",
+      "source_quote": "The demands he made were of himself.",
+      "suggested_fix": "그가 요구한 것은 자신에게 한 것이었습니다.",
+      "translation_quote": "그가 요구한 것은 자신에게서 나와야 했습니다."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

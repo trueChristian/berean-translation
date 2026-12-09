@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "402b2ac5-70e3-4728-b993-dff0d1b70408",
+    "response_id": "chatcmpl-Eszm5tqmmz7Kh1deMN01Jvln1BR96",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7061
+    }
+  },
+  "received_at": "2026-12-09T00:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf pembuka",
+        "severity": "minor",
+        "source_quote": "“Rising to only 5640’”",
+        "suggested_fix": "“Dengan ketinggian hanya 5640 kaki”",
+        "translation_quote": "“Dengan ketinggian hanya 5640’”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

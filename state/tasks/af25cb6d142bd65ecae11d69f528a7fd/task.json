@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,32 +67,68 @@
         },
         "total_tokens": 21875
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 495,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14270,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13167,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14765
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Editorial introduction, paragraph 4",
-      "severity": "minor",
-      "source_quote": "Oh, fellow pastors, missionaries and brethren",
-      "suggested_fix": "ওহ, সহকর্মী যাজক, মিশনারি ও ভাইয়েরা",
-      "translation_quote": "ওহ, সহকর্মী যাজক, মিশনারি ও ভাইয়েরা"
+      "location": "মূল চিঠি, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“allied by national consanguinity”",
+      "suggested_fix": "জাতীয় আত্মীয়তার বন্ধনে আবদ্ধ",
+      "translation_quote": "“জাতীয় আত্মীয়তায় ... আপনাদের সঙ্গে সম্পর্কিত আমি”"
     },
     {
-      "location": "Editorial introduction, paragraph 5",
+      "location": "মূল চিঠি, ‘মিশনক্ষেত্রে’ অংশ, কারেনদের অলংকারের বিবরণ",
       "severity": "major",
-      "source_quote": "~Bro. Dean Taylor",
-      "suggested_fix": "~ভ্রাতা ডিন টেলর",
-      "translation_quote": "~ভ্রাতা ডিন টেলর"
+      "source_quote": "“long instruments of some metal, perforating the lower part of the ear, by an immense aperture, and reaching nearly to the shoulders”",
+      "suggested_fix": "কানের নিচের অংশে বিশাল ছিদ্র করে পরানো ধাতুর লম্বা অলংকার, যা প্রায় কাঁধ পর্যন্ত পৌঁছত",
+      "translation_quote": "“বিশাল ছিদ্র করে কানের নিচের অংশে পরানো ধাতুর লম্বা অলংকার—যা প্রায় কাঁধ পর্যন্ত পৌঁছত”"
     },
     {
-      "location": "Paragraph beginning “আর এভাবেই”",
+      "location": "মূল চিঠি, ‘সিদ্ধান্ত’ অংশ, প্রথম অনুচ্ছেদ",
       "severity": "major",
-      "source_quote": "while you are sincerely and fervently praying",
-      "suggested_fix": "আন্তরিক ও উদ্দীপনার সঙ্গে প্রার্থনা করার সময়",
-      "translation_quote": "আন্তরিক ও ferventভাবে প্রার্থনা করার সময়"
+      "source_quote": "“enlighten the dark minded”",
+      "suggested_fix": "অন্ধকারাচ্ছন্ন মনকে আলোকিত করা",
+      "translation_quote": "“অন্ধকারে থাকা মনকে আলোকিত করা”"
+    },
+    {
+      "location": "মূল চিঠি, ‘মিথ্যা বিনয়’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“the disapprobation, the envy, the hatred, of one’s dearest friends”",
+      "suggested_fix": "নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া",
+      "translation_quote": "“নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া”"
+    },
+    {
+      "location": "মূল চিঠি, ‘শেষ দিন’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“what course will you wish you had taken?”",
+      "suggested_fix": "তখন আপনারা কোন পথ বেছে নেওয়া উচিত ছিল বলে কামনা করবেন?",
+      "translation_quote": "“তখন আপনারা কোন পথ বেছে নিয়েছিলেন বলে কামনা করবেন?”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:17+00:00",
   "id": "af25cb6d142bd65ecae11d69f528a7fd",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ben",
@@ -182,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +237,7 @@
     "total_reserved_usd": 0.129182,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

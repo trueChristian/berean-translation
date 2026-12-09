@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz unter „1. Der autoritäre Ansatz zur Eindämmung von Covid-19“\",\"severity\":\"minor\",\"source_quote\":\"“many countries shut down most public interactions for a time”\",\"suggested_fix\":\"„Viele Länder schränkten zeitweise die meisten öffentlichen Begegnungen ein.“\",\"translation_quote\":\"„Viele Länder zeitweise die meisten öffentlichen Begegnungsstätten.“\"},{\"location\":\"Metadaten: section\",\"severity\":\"minor\",\"source_quote\":\"Issues Facing the Church\",\"suggested_fix\":\"„Herausforderungen, vor denen die Kirche steht“\",\"translation_quote\":\"Fragen, vor denen die Kirche steht\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 679,
+    "content_evidence_truncated": false,
+    "content_sha256": "ec9f375a3a24b7f89ada77f4f2e8f401b4e9c67c662c5b37544448bd54bda43a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1029,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8733,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7630,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9762
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

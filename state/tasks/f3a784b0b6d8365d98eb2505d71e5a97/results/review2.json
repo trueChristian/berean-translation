@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7636355-d2b2-4a76-a60c-4cc6bfb17d61",
+    "response_id": "chatcmpl-Eszm4wT73PWaAjkfTiyRqxtWPsXUs",
+    "usage": {
+      "completion_tokens": 1003,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14324
+    }
+  },
+  "received_at": "2026-12-09T00:31:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside, final paragraph",
+        "severity": "minor",
+        "source_quote": "All that being said—regardless of your belief about the size of the end-time revivals, the prophecies of Zachariah and Isaiah still stand",
+        "suggested_fix": "Παρ’ όλα αυτά, ανεξάρτητα από το τι πιστεύετε για το μέγεθος των αναζωπυρώσεων των έσχατων καιρών, οι προφητείες του Ζαχαρία και του Ησαΐα εξακολουθούν να ισχύουν",
+        "translation_quote": "Όλα αυτά, ανεξάρτητα από το τι πιστεύετε για το μέγεθος των αναζωπυρώσεων των έσχατων καιρών, οι προφητείες του Ζαχαρία και του Ησαΐα εξακολουθούν να ισχύουν"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

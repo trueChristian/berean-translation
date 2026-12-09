@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"শেষ চিত্রের ক্যাপশন\",\"severity\":\"minor\",\"source_quote\":\"“a nonresistant and nonconformed people in Europe”\",\"suggested_fix\":\"“ইউরোপে অহিংস ও প্রচলিত সমাজের সঙ্গে আপস না করা জনগোষ্ঠী হিসেবে”\",\"translation_quote\":\"“ইউরোপে আমিশরা অহিংস ও অননুকরণশীল জনগোষ্ঠী হিসেবে আর টিকে থাকেনি”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 615,
+    "content_evidence_truncated": false,
+    "content_sha256": "5f28ebf52455b7a4e8808fe5a18b2a6f890f6b9e160a5bde3dd123ac751efc8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 797,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6890,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5787,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7687
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

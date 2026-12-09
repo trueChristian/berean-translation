@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf pembuka\",\"severity\":\"minor\",\"source_quote\":\"“Rising to only 5640’”\",\"suggested_fix\":\"“Dengan ketinggian hanya 5640 kaki”\",\"translation_quote\":\"“Dengan ketinggian hanya 5640’”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 279,
+    "content_evidence_truncated": false,
+    "content_sha256": "44338115c540fd4834a757d9129ec09d8210cf5ad15b070355d68c69b0ac7f48",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6271,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5168,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7061
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

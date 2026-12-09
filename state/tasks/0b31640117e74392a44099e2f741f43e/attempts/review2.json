@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph quoting Jeremiah 17:9\",\"severity\":\"major\",\"source_quote\":\"“desperately wicked”\",\"suggested_fix\":\"Change “hy is ongeneeslik” to wording that conveys moral wickedness, such as “hy is uiters verdorwe”.\" ,\"translation_quote\":\"“hy is ongeneeslik”\"},{\"location\":\"HTML, paragraph quoting Luke 5:34-35\",\"severity\":\"major\",\"source_quote\":\"“Can ye make the children of the bridechamber fast, while the bridegroom is with them?”\",\"suggested_fix\":\"Translate the question as asking whether the wedding guests can fast while the bridegroom is with them; for example, replace “treur” with “vas”.\" ,\"translation_quote\":\"“Kan die bruilofsgaste dan treur solank die bruidegom by hulle is?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 800,
+    "content_evidence_truncated": false,
+    "content_sha256": "d3e90ee79ef28539348a00efda618ce1b4fd82116944bd5359821985493b9919",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8890,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7787,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9613
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

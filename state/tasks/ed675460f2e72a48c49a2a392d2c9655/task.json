@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 6669
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 648,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 610,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4600,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3497,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5248
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph 8: title of the message",
-      "severity": "major",
-      "source_quote": "“Don’t Just Stand There, Put on Something,”",
-      "suggested_fix": "عنوان کو یوں درست کریں: ”وہیں کھڑے نہ رہو، کچھ پہن لو،“ → ”وہاں کھڑے نہ رہو، کچھ پہن لو،“",
-      "translation_quote": "”وہیں کھڑے نہ رہو، کچھ پہن لو،“"
-    },
-    {
-      "location": "HTML paragraph 8: introduction to Dr. Santiago",
-      "severity": "major",
-      "source_quote": "“It has been 35 years since I have seen that doctor—until this morning.”",
-      "suggested_fix": "ترجمہ کریں: ”اس صبح سے پہلے مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال گزر چکے تھے۔“ → ”مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال ہو چکے تھے—اس صبح تک۔“",
-      "translation_quote": "”اس صبح سے پہلے مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال گزر چکے تھے۔“"
-    },
-    {
-      "location": "HTML paragraph 10: hospital status",
-      "severity": "major",
-      "source_quote": "“since he had been in a Manila hospital for various physical problems.”",
-      "suggested_fix": "”وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں داخل رہے تھے“ کو یوں کریں: ”کیونکہ وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں زیرِ علاج تھے۔“",
-      "translation_quote": "وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں داخل رہے تھے۔"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T00:31:29+00:00",
   "id": "ed675460f2e72a48c49a2a392d2c9655",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "urd",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.087325,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0e785e287a365f9208aae7cd037e3736c480c79974044e0c8d2d6652a7fafef9",
   "translation_model_actual": "gpt-6-luna"

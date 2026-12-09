@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"诗歌第15节，第4行\",\"severity\":\"minor\",\"source_quote\":\"That “scar” won’t spoil, but take you higher.\",\"suggested_fix\":\"那道“伤痕”不会使你受损，反而会使你更加成长。\",\"translation_quote\":\"那道“伤痕”不会使你受损，反会使你升高。\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 363,
+    "content_evidence_truncated": false,
+    "content_sha256": "b637d62ca6344060bc499c1086e699f440de476135454e6511269eebcf41bb55",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 872,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5019
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

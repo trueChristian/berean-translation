@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c61aa16-5d4c-463d-b783-2deb5821bfce",
+    "response_id": "chatcmpl-EszmGKGUCtCtwo5VOveFVD5Gj05CL",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 581,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6754
+    }
+  },
+  "received_at": "2026-12-09T00:31:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Verse quotation, Deuteronomy 6:7",
+        "severity": "minor",
+        "source_quote": "And thou shalt teach them diligently unto thy children",
+        "suggested_fix": "اور تم ان باتوں کو اپنے بچوں کو دلجمعی سے سکھانا",
+        "translation_quote": "اور تم انہیں دل جمعی سے اپنے بچوں کو سکھانا"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

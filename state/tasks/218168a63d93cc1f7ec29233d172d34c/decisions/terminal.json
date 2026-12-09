@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, quoted phrase before 1 Peter 3:3",
+      "severity": "major",
+      "source_quote": "“see if there be any wicked way in me”",
+      "suggested_fix": "“kyk of daar enige goddelose weg in my is”",
+      "translation_quote": "“kyk of daar by my ’n weg is wat smart bring”"
+    },
+    {
+      "location": "Paragraph beginning “Again, please don’t get me wrong”",
+      "severity": "major",
+      "source_quote": "“able to outshoot any cattle thief or Indian band”",
+      "suggested_fix": "“iemand wat enige veedief of groep Indiane met skietvernuf kan oortref”",
+      "translation_quote": "“iemand wat enige veedief of groep Indiane kan uitoorlê met sy skietvernuf”"
+    },
+    {
+      "location": "Paragraph beginning “So let us go back to the Biblical principles”",
+      "severity": "minor",
+      "source_quote": "“and more abundantly to you-ward”",
+      "suggested_fix": "“en des te meer teenoor julle”",
+      "translation_quote": "“en veral teenoor julle”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

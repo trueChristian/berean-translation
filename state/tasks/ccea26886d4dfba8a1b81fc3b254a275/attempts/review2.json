@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 5\",\"severity\":\"minor\",\"source_quote\":\"We would like to begin offering our messages on regular CD.\",\"suggested_fix\":\"আমরা আমাদের বার্তাগুলো সাধারণ সিডিতে দেওয়া শুরু করতে চাই।\",\"translation_quote\":\"আমরা আমাদের বার্তাগুলো নিয়মিত সিডিতে দেওয়া শুরু করতে চাই।\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 556,
+    "content_evidence_truncated": false,
+    "content_sha256": "dfcec8ea4ab8c1c809891010854e7450407b96e5134c3c5a2a669958c1182778",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4683,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3580,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5286
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

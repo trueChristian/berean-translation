@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc6dd341-bf74-4642-a4eb-c8359eb962d9",
+    "response_id": "chatcmpl-EszmZ2sduuyQeizZqo61tEfJvH4o8",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8890,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7787,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9613
+    }
+  },
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph quoting Jeremiah 17:9",
+        "severity": "major",
+        "source_quote": "“desperately wicked”",
+        "suggested_fix": "Change “hy is ongeneeslik” to wording that conveys moral wickedness, such as “hy is uiters verdorwe”.",
+        "translation_quote": "“hy is ongeneeslik”"
+      },
+      {
+        "location": "HTML, paragraph quoting Luke 5:34-35",
+        "severity": "major",
+        "source_quote": "“Can ye make the children of the bridechamber fast, while the bridegroom is with them?”",
+        "suggested_fix": "Translate the question as asking whether the wedding guests can fast while the bridegroom is with them; for example, replace “treur” with “vas”.",
+        "translation_quote": "“Kan die bruilofsgaste dan treur solank die bruidegom by hulle is?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section “Vermijd eten in de avond”, first paragraph",
+      "severity": "minor",
+      "source_quote": "There are a number of problems with eating in the evenings.",
+      "suggested_fix": "Er kleven een aantal problemen aan eten in de avond.",
+      "translation_quote": "Avondeten brengt een aantal problemen met zich mee."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

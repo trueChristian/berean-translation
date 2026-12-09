@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f12fc9f3-280f-4576-941a-4eb7760552bb",
+    "response_id": "chatcmpl-Eszm7PNl0QjPHKYG66nPqfCbiNYXM",
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5568,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7452
+    }
+  },
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Nota 1",
+        "severity": "major",
+        "source_quote": "“sin boldly” and still not affect our standing with God",
+        "suggested_fix": "Martin Lutero sosteneva che noi cristiani potevamo «peccare con audacia» senza che ciò influisse sulla nostra posizione davanti a Dio, purché il nostro «cuore» fosse a posto.",
+        "translation_quote": "«peccare con audacia» senza che ciò influisse sul nostro rapporto con Dio"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

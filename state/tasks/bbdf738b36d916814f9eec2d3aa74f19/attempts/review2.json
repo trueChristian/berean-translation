@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Salah satu hal yang pernah saya katakan tentang ‘kemunduran rohani’”\",\"severity\":\"minor\",\"source_quote\":\"“Half of the people who backslide do so a quarter of an inch at a time.”\",\"suggested_fix\":\"“Separuh orang yang mengalami kemunduran rohani melakukannya seperempat inci demi seperempat inci.”\",\"translation_quote\":\"“Separuh orang yang mengalami kemunduran rohani melakukannya sedikit demi sedikit.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 528,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ca98ffe48d709f74a6f865b6e8303f38a0837396db48f9830d880743ddd98be",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 15932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16704
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

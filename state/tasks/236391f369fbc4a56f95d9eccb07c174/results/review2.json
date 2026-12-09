@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a058bf9a-a001-42b4-855f-14ac83617267",
+    "response_id": "chatcmpl-EszmLFJFc6iC5sG3b0gHGcR0Vs0j7",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 406,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6147,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5044,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6754
+    }
+  },
+  "received_at": "2026-12-09T00:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heinrich’s report, paragraph beginning “On Sunday”",
+        "severity": "major",
+        "source_quote": "“The worship service finished, those who have come from a distance are invited to the noon meal by those on neighboring farms, returning a favor the guests had at another time extended to them.”",
+        "suggested_fix": "„Nach dem Gottesdienst laden diejenigen auf den benachbarten Höfen die von weit her Gekommenen zum Mittagessen ein und erwidern damit eine Gastfreundschaft, die ihnen die Gäste ein andermal erwiesen hatten.“",
+        "translation_quote": "„Nach dem Gottesdienst laden diejenigen, die von weit her gekommen sind, bei den benachbarten Höfen zum Mittagessen ein und erwidern damit eine Gastfreundschaft, die ihnen die Gäste ein andermal erwiesen hatten.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bf76497c-c76a-4d08-a9df-744522c7e982",
+    "response_id": "chatcmpl-Eszm2ZOZMNycbl8MxwOGiG7wA7Uh0",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3136
+    }
+  },
+  "received_at": "2026-12-09T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the confusion of delusion—contented self-delusion”",
+        "suggested_fix": "Replace “בלבול של אשליה — אשליה עצמית נינוחה” with “בלבול של אשליה — אשליה עצמית שאננה” to better convey complacent self-delusion.",
+        "translation_quote": "“בלבול של אשליה — אשליה עצמית נינוחה”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

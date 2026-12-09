@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,95 +67,31 @@
         },
         "total_tokens": 14721
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 446,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 414,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9108,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8005,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9554
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 3; repeated throughout article where “conservative Anabaptists/Anabaptist” appears, including paragraphs 4–5, 9, 19, 22, 26, 29, 35, 38, and the final sidebar",
-      "severity": "major",
-      "source_quote": "“the conservative Anabaptists”; “Anabaptists have maintained”; “my Anabaptist brethren”",
-      "suggested_fix": "Replace “Waamishi wa Anabaptisti” with “Waabaptisti” (and adjust inflections as needed), reserving “Waamishi” only for source instances explicitly referring to Amish people. For example: “kundi la watu wanaoitwa Waabaptisti wahafidhina.”",
-      "translation_quote": "“kundi la watu wanaoitwa Waamishi wa Anabaptisti wahafidhina”; “Waamishi wa Anabaptisti wamedumisha”; “ndugu zangu Waamishi wa Anabaptisti”"
-    },
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“every weight that hinders and every sin that besets us”",
-      "suggested_fix": "Use wording conveying the burdens that hinder and the sins that entangle, such as “kila mzigo unaotuzuia na kila dhambi inayotuzinga.”",
-      "translation_quote": "“kila mzigo unaotuzuia na kila dhambi inayotuzinga”"
-    },
-    {
-      "location": "Paragraph 9",
-      "severity": "major",
-      "source_quote": "“Perhaps they will be led away by a false teacher, college professor, or cult leader who is passionate about whatever cause or philosophy he happens to be promoting.”",
-      "suggested_fix": "Change “anaitayarisha kuendeleza” to “anayotetea” or “anayoiendeleza,” preserving that the person is promoting a cause or philosophy.",
-      "translation_quote": "“mwenye shauku kwa jambo au falsafa yoyote anayoitayarisha kuendeleza”"
-    },
-    {
-      "location": "Paragraph 12",
-      "severity": "major",
-      "source_quote": "“The spiritual success or failure of virtually every person mentioned in Scripture was determined by whether or not he consistently humbled himself.”",
-      "suggested_fix": "Revise the final clause to convey whether the person consistently humbled himself or not, for example: “kuliamuliwa na kama alijinyenyekeza kwa uthabiti au la.”",
-      "translation_quote": "“kuliamuliwa na kama alijinyenyekeza daima au la”"
-    },
-    {
-      "location": "Paragraph 17",
-      "severity": "major",
-      "source_quote": "“The church in Thyatira had works, charity, service, faith, and patience.”",
-      "suggested_fix": "Replace “upendo” with “upendo wa dhati” or “upendo kwa wengine” to retain the source’s charity (acts of love/charity) rather than generic love.",
-      "translation_quote": "“Kanisa la Thiatira lilikuwa na matendo, upendo, huduma, imani na saburi.”"
-    },
-    {
-      "location": "Paragraph 18",
-      "severity": "major",
-      "source_quote": "“the vast array of occultic health-care practices”",
-      "suggested_fix": "Translate this as “mbinu nyingi za huduma ya afya zinazohusiana na uchawi/mazingaombwe,” not merely treatments associated with witchcraft.",
-      "translation_quote": "“aina nyingi za tiba za kiafya zinazohusiana na uchawi”"
-    },
-    {
-      "location": "First “Did you know?” sidebar after paragraph 19",
-      "severity": "major",
-      "source_quote": "“About 38% of the advertisements in The Sugarcreek Budget and Plain Interests (nationally-read newspapers published primarily for conservative Anabaptist people)”",
-      "suggested_fix": "Use “magazeti yanayosomwa kote nchini na kuchapishwa hasa kwa ajili ya Waabaptisti wahafidhina,” without adding Amish identity.",
-      "translation_quote": "“magazeti yanayosomwa kote nchini na kuchapishwa hasa kwa ajili ya Waamishi wa Anabaptisti wahafidhina”"
-    },
-    {
-      "location": "Paragraph 22",
-      "severity": "major",
-      "source_quote": "“the average conservative North-American Anabaptist ranks at the top 6% of wealth in the world.”",
-      "suggested_fix": "Correct “Muanabaptisti” to the standard form “Mwaabaptisti” and remove the added Amish identification: “Mwaabaptisti wa kawaida mwenye msimamo wa kihafidhina kutoka Amerika Kaskazini yuko katika asilimia 6 ya watu matajiri zaidi duniani.”",
-      "translation_quote": "“Muanabaptisti wa kawaida mwenye msimamo wa kihafidhina kutoka Amerika Kaskazini”"
-    },
-    {
-      "location": "Paragraph 22",
-      "severity": "major",
-      "source_quote": "“About half the world lives on less than $2/DAY.”",
-      "suggested_fix": "Translate as “Karibu nusu ya watu duniani wanaishi kwa chini ya dola 2 kwa siku,” rather than “less than two dollars a day” being rendered as a fraction/unspecified amount.",
-      "translation_quote": "“Karibu nusu ya watu duniani wanaishi kwa chini ya dola 2 kwa SIKU.”"
-    },
-    {
-      "location": "Paragraph 25",
-      "severity": "major",
-      "source_quote": "“Conservative Anabaptists, on the other hand, have typically put a lot more emphasis on the call to ‘teach obedience.’”",
-      "suggested_fix": "Use “Waabaptisti wahafidhina kwa kawaida wameweka mkazo mkubwa zaidi…” without adding “Waamishi.”",
-      "translation_quote": "“Waamishi wa Anabaptisti wahafidhina kwa kawaida wameweka mkazo mkubwa zaidi”"
-    },
-    {
-      "location": "Paragraph 29",
-      "severity": "major",
-      "source_quote": "“My prayer is that He will do it with us Anabaptist people.”",
-      "suggested_fix": "Render as “Ninaomba afanye hivyo pamoja nasi Waabaptisti,” without specifying Amish.",
-      "translation_quote": "“Ninaomba afanye hivyo pamoja nasi Waamishi wa Anabaptisti.”"
-    },
-    {
-      "location": "Final “Did you know?” sidebar",
-      "severity": "major",
-      "source_quote": "“An estimated 90% of all conservative Anabaptists live in North America.”",
-      "suggested_fix": "Render as “Inakadiriwa kwamba 90% ya Waabaptisti wote wahafidhina wanaishi Amerika Kaskazini,” without adding Amish identity.",
-      "translation_quote": "“Inakadiriwa kwamba 90% ya Waamishi wote wa Anabaptisti wahafidhina wanaishi Amerika Kaskazini.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T00:31:17+00:00",
   "id": "ae2ace52df05b841b839a7c18adce3c3",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "swa",
@@ -245,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 78,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -265,7 +200,7 @@
     "total_reserved_usd": 0.090309,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6a0c190370546776fdc063cf99a06716429b2150ec445247d32589f1a5cf8e01",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07ceeba1-d69b-4dd6-8ce8-1423670471cd",
+    "response_id": "chatcmpl-EsznUL2pobupm8p7zAXuRTvhV9MdN",
+    "usage": {
+      "completion_tokens": 733,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5426,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4323,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6159
+    }
+  },
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 부분, 베드로전서 3:3 인용 앞 문장",
+        "severity": "minor",
+        "source_quote": "“see if there be any wicked way in me”",
+        "suggested_fix": "“내 안에 악한 길이 있는지 살펴보소서”처럼 의문을 살려 표현할 수 있습니다.",
+        "translation_quote": "“내 안에 악한 길이 있나 보소서”"
+      },
+      {
+        "location": "카우보이의 미화된 묘사",
+        "severity": "minor",
+        "source_quote": "“They can outride the wildest bucking bronco.”",
+        "suggested_fix": "“가장 사나운 야생마도 능숙하게 탈 수 있습니다.”",
+        "translation_quote": "“가장 사나운 야생마도 앞지를 수 있습니다.”"
+      },
+      {
+        "location": "고린도후서 1:12 인용",
+        "severity": "minor",
+        "source_quote": "“we have had our conversation [whole way of life] in the world”",
+        "suggested_fix": "“세상에서 살아온 우리의 삶”처럼 대괄호 속 설명의 의미도 반영해 표현할 수 있습니다.",
+        "translation_quote": "“우리가 세상에서 … 행했다는 것입니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

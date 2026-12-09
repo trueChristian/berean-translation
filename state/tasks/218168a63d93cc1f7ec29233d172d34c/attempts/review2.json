@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, quoted phrase before 1 Peter 3:3\",\"severity\":\"major\",\"source_quote\":\"“see if there be any wicked way in me”\",\"suggested_fix\":\"“kyk of daar enige goddelose weg in my is”\",\"translation_quote\":\"“kyk of daar by my ’n weg is wat smart bring”\"},{\"location\":\"Paragraph beginning “Again, please don’t get me wrong”\",\"severity\":\"major\",\"source_quote\":\"“able to outshoot any cattle thief or Indian band”\",\"suggested_fix\":\"“iemand wat enige veedief of groep Indiane met skietvernuf kan oortref”\",\"translation_quote\":\"“iemand wat enige veedief of groep Indiane kan uitoorlê met sy skietvernuf”\"},{\"location\":\"Paragraph beginning “So let us go back to the Biblical principles”\",\"severity\":\"minor\",\"source_quote\":\"“and more abundantly to you-ward”\",\"suggested_fix\":\"“en des te meer teenoor julle”\",\"translation_quote\":\"“en veral teenoor julle”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 976,
+    "content_evidence_truncated": false,
+    "content_sha256": "3680446642aa4cd918849b1bff4a12b5e7f731e972b2e507b81d0d1c4c364008",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5264,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4161,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6158
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

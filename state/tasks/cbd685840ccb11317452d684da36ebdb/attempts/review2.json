@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا پیراگراف، تفتیش کار کا اقتباس\",\"severity\":\"minor\",\"source_quote\":\"“...a goat head the other day.”\",\"suggested_fix\":\"”...اور کچھ دن پہلے بکری کا سر بھی ملا۔“\",\"translation_quote\":\"”...اور دوسرے دن بکری کا سر بھی ملا۔“\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 394,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdf286b9061a27189edb72a89e3d20c4af0cc977f179cc84968676a9ab5fc0c5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5112
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

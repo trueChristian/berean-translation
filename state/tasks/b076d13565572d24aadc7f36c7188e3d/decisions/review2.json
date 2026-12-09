@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Hebrews 11:32–38 quotation",
+      "severity": "major",
+      "source_quote": "“They were stoned, they were sawn in two, were tempted, were slain with the sword.”",
+      "suggested_fix": "Replace „התפתו” with a rendering that conveys being tempted or put to the test without implying that they gave in, for example: „עמדו בניסיון”.",
+      "translation_quote": "„הם נסקלּו, נוסרו לשניים, התפתו, נהרגו בחרב.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8970dc59-48fd-400d-ac6e-2af8b448e47d",
+    "response_id": "chatcmpl-EszmBCMNfj1q0kjKt7qkSJCNRMaVe",
+    "usage": {
+      "completion_tokens": 981,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 851,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6916
+    }
+  },
+  "received_at": "2026-12-09T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 30:19 quotation",
+        "severity": "major",
+        "source_quote": "“when he shall hear it he shall answer thee.”",
+        "suggested_fix": "“तेरी दोहाई का शब्द सुनते ही वह निश्चय तुझे उत्तर देगा।”",
+        "translation_quote": "“तेरी दोहाई का शब्द सुनते ही वह निश्चय तुझ पर अनुग्रह करेगा; वह सुनते ही तेरी सुनेगा।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 8082
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 761,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 624,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5551,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4448,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6312
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[49]: source /article[1]/p[11]/em[1] ('start', 'em', ()); translation /article[1]/p[11] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Paragraph beginning “फिर कहूँगा…”",
+      "severity": "major",
+      "source_quote": "“able to outshoot any cattle thief or Indian band”",
+      "suggested_fix": "“किसी भी मवेशी चोर या अमेरिकी मूलनिवासी क़बीले के लोगों से बेहतर निशानेबाज़ी कर सके”",
+      "translation_quote": "“किसी भी मवेशी चोर या भारतीय गिरोह से बेहतर निशानेबाजी कर सके”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:22+00:00",
   "id": "cae6a8a27b41f5e1b2945c30484341b9",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "hin",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a599c1d474a0c9e34b44ea2f6c73894812d77af5e0eb12402a494c29eff53956.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.087855,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "feaf3e099cd5a953ca55906d194982b53d29cae994d6528df8661fbffa8f549c",
   "translation_model_actual": "gpt-6-luna"

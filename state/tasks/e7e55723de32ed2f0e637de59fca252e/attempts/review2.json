@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"पहला खंड, यिर्मयाह 17:9 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“The heart is deceitful above all things, and desperately wicked”\",\"suggested_fix\":\"उद्धरण के इस अंश को इस अर्थ में सुधारें: “मन सब वस्तुओं से अधिक धोखेबाज है, और अत्यन्त दुष्ट है”\",\"translation_quote\":\"“मन सब वस्तुओं से अधिक धोखेबाज होता है, और असाध्य रोग से ग्रस्त है”\"},{\"location\":\"“कैलोरी वाले पेय न पिएँ” के अंतर्गत पहला अनुच्छेद\",\"severity\":\"major\",\"source_quote\":\"“Drinking an excessive amount of water won’t make you lose weight, unless it is replacing drinks that have calories.”\",\"suggested_fix\":\"वाक्य को इस अर्थ में सुधारें: “बहुत अधिक पानी पीने से आपका वज़न कम नहीं होगा, जब तक कि आप उससे कैलोरी वाले पेयों की जगह पानी न पी रहे हों।”\",\"translation_quote\":\"“बहुत अधिक पानी पीने से आपका वज़न कम नहीं होगा, जब तक कि आप उसकी जगह कैलोरी वाले पेय न पी रहे हों।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1680,
+    "content_evidence_truncated": false,
+    "content_sha256": "2ff13f2104cbca78fbaa373438e4ee73542c8ffe8a8f21bbf2a4d1a03872552a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 379,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9300,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8197,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9961
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

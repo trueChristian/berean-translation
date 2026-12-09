@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "Beachy Amish minister Ken Miller",
+      "suggested_fix": "Replace „der mennonitische Beachy-Amish-Prediger Ken Miller“ with „der Beachy-Amish-Prediger Ken Miller“.",
+      "translation_quote": "der mennonitische Beachy-Amish-Prediger Ken Miller"
+    },
+    {
+      "location": "Paragraph 9",
+      "severity": "minor",
+      "source_quote": "the defeat of conquered countries",
+      "suggested_fix": "Replace „die Niederlage besetzter Länder“ with „die Niederlage eroberter Länder“.",
+      "translation_quote": "die Niederlage besetzter Länder"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

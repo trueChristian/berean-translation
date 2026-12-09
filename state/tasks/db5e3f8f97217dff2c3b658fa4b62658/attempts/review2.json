@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza 5, line 4\",\"severity\":\"minor\",\"source_quote\":\"Now seemed to add its earthen strain.\",\"suggested_fix\":\"اب مٹیالا ذائقہ دینے لگا تھا۔\",\"translation_quote\":\"اب مٹی کی بساند دینے لگا تھا۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 323,
+    "content_evidence_truncated": false,
+    "content_sha256": "6507dd30f305a4d70adf42a68fd8bed6052fedbefb97244cf1ba68df4702ac74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 782,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4191,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3088,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5072
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

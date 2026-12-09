@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5446219a-809d-4a72-8a7d-bb75c109ccb9",
+    "response_id": "chatcmpl-Eszm3SYySlEWqFUXztbk2ZVQOvLS2",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7027
+    }
+  },
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "코로나19와 백신 단락, 큰딸 소개",
+        "severity": "minor",
+        "source_quote": "“is going to nursing school to become an LPN”",
+        "suggested_fix": "“실무간호사(LPN)가 되기 위해 간호학교에 다니고 있습니다”",
+        "translation_quote": "“간호사가 되기 위해 간호학교에 다니고 있습니다”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

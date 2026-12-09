@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heinrichs rapport, stycke 2",
+      "severity": "minor",
+      "source_quote": "no night-revelers",
+      "suggested_fix": "inga nattliga festprissar",
+      "translation_quote": "inga nattfester"
+    },
+    {
+      "location": "Fotnotssektionens aria-label",
+      "severity": "minor",
+      "source_quote": "aria-label=\"Footnotes\"",
+      "suggested_fix": "aria-label=\"Fotnoter\"",
+      "translation_quote": "aria-label=\"Footnotes\""
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

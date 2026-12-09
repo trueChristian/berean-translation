@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e672b1a0-189f-40e4-adfe-36223be4f914",
+    "response_id": "chatcmpl-EszmoH154HsxpVak0Y6wq11fwia5W",
+    "usage": {
+      "completion_tokens": 1065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 893,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13853,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12750,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14918
+    }
+  },
+  "received_at": "2026-12-09T00:31:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ़: “आखिरकार वह बुराई…”",
+        "severity": "minor",
+        "source_quote": "“one of the great female teachers”",
+        "suggested_fix": "“प्रमुख महिला शिक्षकों में से एक”",
+        "translation_quote": "“एक बड़ी महिला शिक्षक”"
+      },
+      {
+        "location": "पैराग्राफ़: “बर्मा के मौलमीन पहुँचने…”",
+        "severity": "minor",
+        "source_quote": "“the patroness of the gold beads”",
+        "suggested_fix": "“सोने के मनकों की संरक्षिका बहन”",
+        "translation_quote": "“उस सोने के मनकों वाली बहन”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

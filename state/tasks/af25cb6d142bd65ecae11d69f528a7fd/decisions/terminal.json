@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "মূল চিঠি, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“allied by national consanguinity”",
+      "suggested_fix": "জাতীয় আত্মীয়তার বন্ধনে আবদ্ধ",
+      "translation_quote": "“জাতীয় আত্মীয়তায় ... আপনাদের সঙ্গে সম্পর্কিত আমি”"
+    },
+    {
+      "location": "মূল চিঠি, ‘মিশনক্ষেত্রে’ অংশ, কারেনদের অলংকারের বিবরণ",
+      "severity": "major",
+      "source_quote": "“long instruments of some metal, perforating the lower part of the ear, by an immense aperture, and reaching nearly to the shoulders”",
+      "suggested_fix": "কানের নিচের অংশে বিশাল ছিদ্র করে পরানো ধাতুর লম্বা অলংকার, যা প্রায় কাঁধ পর্যন্ত পৌঁছত",
+      "translation_quote": "“বিশাল ছিদ্র করে কানের নিচের অংশে পরানো ধাতুর লম্বা অলংকার—যা প্রায় কাঁধ পর্যন্ত পৌঁছত”"
+    },
+    {
+      "location": "মূল চিঠি, ‘সিদ্ধান্ত’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“enlighten the dark minded”",
+      "suggested_fix": "অন্ধকারাচ্ছন্ন মনকে আলোকিত করা",
+      "translation_quote": "“অন্ধকারে থাকা মনকে আলোকিত করা”"
+    },
+    {
+      "location": "মূল চিঠি, ‘মিথ্যা বিনয়’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“the disapprobation, the envy, the hatred, of one’s dearest friends”",
+      "suggested_fix": "নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া",
+      "translation_quote": "“নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া”"
+    },
+    {
+      "location": "মূল চিঠি, ‘শেষ দিন’ অংশ, প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“what course will you wish you had taken?”",
+      "suggested_fix": "তখন আপনারা কোন পথ বেছে নেওয়া উচিত ছিল বলে কামনা করবেন?",
+      "translation_quote": "“তখন আপনারা কোন পথ বেছে নিয়েছিলেন বলে কামনা করবেন?”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

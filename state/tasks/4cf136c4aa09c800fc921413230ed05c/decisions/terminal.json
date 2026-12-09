@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Заключительная примечание о публикации",
+      "severity": "major",
+      "source_quote": "It has been set to modern English and slightly abridged.",
+      "suggested_fix": "Заменить на: «Текст адаптирован на современный русский язык и слегка сокращен.»",
+      "translation_quote": "Текст переведен на современный английский и слегка сокращен."
+    },
+    {
+      "location": "Абзац о рождении со склонностью ко греху",
+      "severity": "major",
+      "source_quote": "which is as natural to us as self-love, and continually springs from it.",
+      "suggested_fix": "Заменить на: «столь же естественной для нас, как любовь к себе, и постоянно порождаемой ею.»",
+      "translation_quote": "столь же естественной для нас, как любовь к себе, и постоянно проистекающей из нее."
+    },
+    {
+      "location": "Абзац о положении христианства относительно мира",
+      "severity": "major",
+      "source_quote": "you do not belong to Christ, but by being out of the world just like He was out of it.",
+      "suggested_fix": "Заменить окончание на: «вы не принадлежите Христу, если не вышли из мира, как и Он вышел из него.»",
+      "translation_quote": "вы не принадлежите Христу, ибо принадлежать Ему можно лишь выйдя из мира, как вышел из него Он."
+    },
+    {
+      "location": "Абзац о возвращении обиды и прощении",
+      "severity": "major",
+      "source_quote": "Many a man would often drop a resentment and forgive an offense, except he is afraid that if he would do it, the world would look down upon him.",
+      "suggested_fix": "Заменить на: «Многие охотно оставили бы затаенную обиду и простили бы проступок, если бы не боялись, что мир станет смотреть на них свысока.»",
+      "translation_quote": "Многие охотно отказались бы от обиды и простили проступок, если бы не боялись, что мир станет смотреть на них свысока."
+    },
+    {
+      "location": "Абзац о смерти богатых, знатных и ученых",
+      "severity": "major",
+      "source_quote": "many of them died in your time, and yet they are sunk, and lost, and gone",
+      "suggested_fix": "Заменить на: «многие из них умерли при вашей жизни, но теперь забыты, затерялись и исчезли»",
+      "translation_quote": "многие из них умерли при вашей жизни, но теперь они канули в небытие, пропали и исчезли"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

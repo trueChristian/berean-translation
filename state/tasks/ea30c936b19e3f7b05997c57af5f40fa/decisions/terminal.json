@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza 2, final line",
+      "severity": "minor",
+      "source_quote": "If river, cistern, e’en sand pits.",
+      "suggested_fix": "Of dit nou riviere, wateropgaartenks of selfs sandgate is.",
+      "translation_quote": "Of dit nou riviere, waterputte of selfs sandgate is."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

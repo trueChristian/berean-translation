@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"অনুচ্ছেদ ৩\",\"severity\":\"minor\",\"source_quote\":\"Instead of the keenness of discernment\",\"suggested_fix\":\"বিচারবোধের তীক্ষ্ণতার বদলে\",\"translation_quote\":\"বিচক্ষণতার তীক্ষ্ণতার বদলে\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 373,
+    "content_evidence_truncated": false,
+    "content_sha256": "a52b4f3c2697094f7f952954354375b6f2c0ff61525e444c5bf4b634fb441603",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2601,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1498,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3349
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “When someone is truly born again…”; Dean’s reply\",\"severity\":\"major\",\"source_quote\":\"“the church and the parents don’t have to keep … priming the pump.”\",\"suggested_fix\":\"“গির্জা ও বাবা-মাকে বারবার … উৎসাহ জোগাতে হয় না।”\",\"translation_quote\":\"“গির্জা ও বাবা-মাকে বারবার … আগুন জ্বালিয়ে দিতে হয় না।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 595,
+    "content_evidence_truncated": false,
+    "content_sha256": "20a838d342e6e9681ecc2fccf276d8df4864c562a41cea67297021dac8a95731",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17293,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16190,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18020
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

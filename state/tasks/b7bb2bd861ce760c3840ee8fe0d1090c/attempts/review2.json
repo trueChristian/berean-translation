@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“This type of thinking is heresy and will lead to certain apostasy.”\",\"suggested_fix\":\"Badala ya “uasi wa hakika,” tumia “kuiacha imani kwa hakika” ili kueleza wazi maana ya kuasi imani.\",\"translation_quote\":\"“Aina hii ya fikra ni uzushi na itasababisha uasi wa hakika.”\"},{\"location\":\"HTML paragraph beginning “So, I wiggled my 53-foot trailer”\",\"severity\":\"minor\",\"source_quote\":\"“So, I wiggled my 53-foot trailer around the cobblestone streets”\",\"suggested_fix\":\"Badili “nikalisukuma trela langu” kuwa “nikalipitisha trela langu kwa shida” ili kuepuka kuashiria kwamba alilisukuma kwa nguvu za mwili.\",\"translation_quote\":\"“Basi nikalisukuma trela langu lenye urefu wa futi 53 kuzunguka mitaa ya mawe”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 874,
+    "content_evidence_truncated": false,
+    "content_sha256": "9a0bf6de22b00b683e998de5b3e0d0c9550ca03302bb8a617d52a8bb360921e2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1103,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7065,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9271
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

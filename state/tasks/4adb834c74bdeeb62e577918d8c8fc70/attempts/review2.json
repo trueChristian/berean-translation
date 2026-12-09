@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, parágrafo sobre a caixa de ofertas\",\"severity\":\"major\",\"source_quote\":\"“as a receptacle into which people threw pulp and other sinful articles.”\",\"suggested_fix\":\"“como recipiente no qual as pessoas jogavam polpa de madeira e outros artigos pecaminosos”\",\"translation_quote\":\"“como recipiente no qual as pessoas jogavam polpa e outros artigos pecaminosos”\"},{\"location\":\"HTML, citação de Willard Bergey\",\"severity\":\"major\",\"source_quote\":\"“I was dead in sin, and now I was alive.”\",\"suggested_fix\":\"“Eu estava morto em pecado e agora estava vivo.”\",\"translation_quote\":\"“Eu estava morto no pecado e agora vivia.”\"},{\"location\":\"HTML, parágrafo sobre as duas igrejas no Condado de Lancaster\",\"severity\":\"major\",\"source_quote\":\"“all coming into church on their horse and buggies.”\",\"suggested_fix\":\"“todas chegando à igreja em seus cavalos e carroças”\",\"translation_quote\":\"“todas chegando à igreja em carroças puxadas por cavalos”\"},{\"location\":\"HTML, citação de testemunha ocular, descrição do casal\",\"severity\":\"major\",\"source_quote\":\"“they were man and wife separated for months.”\",\"suggested_fix\":\"“eram marido e mulher que estavam separados havia meses”\",\"translation_quote\":\"“eram marido e mulher, separados havia meses”\"},{\"location\":\"HTML, citação de TIME Magazine\",\"severity\":\"major\",\"source_quote\":\"“105,000 during four weeks of steady preaching”\",\"suggested_fix\":\"“105.000 pessoas ao longo de quatro semanas de pregação contínua”\",\"translation_quote\":\"“105.000 pessoas ao longo de quatro semanas de pregação contínua”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1694,
+    "content_evidence_truncated": false,
+    "content_sha256": "e3bdf674c0b5b3587d97213f83ad442843cca155d63c103bbce850354227496d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 384,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22260
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

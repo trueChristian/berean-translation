@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "19642763-a9d4-444f-90a0-81fb30c13e4c",
+    "response_id": "chatcmpl-Eszmwb2VsTO1NzMWTHsdx8MctFxVf",
+    "usage": {
+      "completion_tokens": 607,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3552,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2449,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4159
+    }
+  },
+  "received_at": "2026-12-09T00:31:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Absatz 3",
+        "severity": "major",
+        "source_quote": "We have not learned that we are too far gone",
+        "suggested_fix": "Wir haben noch nicht erkannt, dass es mit uns schon zu weit gekommen ist",
+        "translation_quote": "Wir haben noch nicht erkannt, dass wir zu weit gegangen sind"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

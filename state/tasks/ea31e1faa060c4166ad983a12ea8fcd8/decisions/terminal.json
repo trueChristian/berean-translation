@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph under “Оружие нашего воинствования”",
+      "severity": "major",
+      "source_quote": "“through God we shall tread down our enemies.”",
+      "suggested_fix": "«С Богом мы попираем врагов наших»",
+      "translation_quote": "«С Богом мы окажем силу»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

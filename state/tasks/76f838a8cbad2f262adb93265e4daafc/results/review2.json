@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ce10e90-b45e-440c-a965-385b7e97198c",
+    "response_id": "chatcmpl-EszmBpX2p3JLmqa2aw7wBNjTaRT4g",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5605,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4502,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6451
+    }
+  },
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Further, the Bible teaches us…”; 1 Thessalonians 5:22",
+        "severity": "major",
+        "source_quote": "“abstain (stay away from) all appearance of evil”",
+        "suggested_fix": "“সব ধরনের মন্দ থেকে বিরত থাকতে (দূরে থাকতে)”",
+        "translation_quote": "“সব ধরনের মন্দের চেহারা থেকেও বিরত থাকতে (দূরে থাকতে)”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragrafo che inizia «Di recente ho ascoltato un messaggio…» e risposta successiva di DS",
+      "severity": "major",
+      "source_quote": "“the tail is wagging the dog, instead of the dog wagging the tail.” … “that is what you mean by the tail wagging the dog.”",
+      "suggested_fix": "Nel primo paragrafo: «la coda che scodinzola il cane, invece del cane che scodinzola la coda». Nella risposta di DS: «Immagino che sia questo che intendi con la coda che scodinzola il cane».",
+      "translation_quote": "«il cane che scodinzola la coda, invece della coda che scodinzola il cane» … «Immagino che sia questo che intendi con il cane che scodinzola la coda»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

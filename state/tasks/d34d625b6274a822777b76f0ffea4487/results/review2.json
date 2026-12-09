@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e61dc39e-b126-4a25-b806-684516991991",
+    "response_id": "chatcmpl-Eszm3w4AspkXuMHY4jTooeqcxbVpk",
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 481,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4894
+    }
+  },
+  "received_at": "2026-12-09T00:31:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 8",
+        "severity": "minor",
+        "source_quote": "“there was a high level of health and happiness.”",
+        "suggested_fix": "«helse- og lykkestandarden var høy»",
+        "translation_quote": "«helse- og lykkefølelsen var på et høyt nivå.»"
+      },
+      {
+        "location": "HTML, paragraph 13",
+        "severity": "minor",
+        "source_quote": "“my driver whispered hoarsely”",
+        "suggested_fix": "«sjåføren min hvisket hest»",
+        "translation_quote": "«sjåføren min hvisket hest og hest»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

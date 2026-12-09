@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c849fc79-d3b1-4f59-9c0e-5f0ddcf1fda1",
+    "response_id": "chatcmpl-Eszmk3ChRn3Nwp792PGg1qQegibtK",
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 409,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6376,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5273,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7076
+    }
+  },
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الصورة الثانية: النص البديل والتعليق",
+        "severity": "major",
+        "source_quote": "alt: “Swiss Anabaptist”; caption: “a ‘Swiss Anabaptist’”",
+        "suggested_fix": "استبدل «قائل معمودية سويسري» في النص البديل والتعليق بـ«أنابابتستي سويسري» أو «مسيحي معمداني سويسري»؛ فـAnabaptist اسم الجماعة، وليس شخصًا يقيم المعمودية.",
+        "translation_quote": "alt: «قائل معمودية سويسري»؛ caption: «قائل معمودية سويسري»"
+      },
+      {
+        "location": "تعليق الصورة الثالثة",
+        "severity": "major",
+        "source_quote": "“the Amish ceased to exist as a nonresistant and nonconformed people in Europe”",
+        "suggested_fix": "استبدل «شعبًا رافضًا للمقاومة وغير مندمج» بما يفيد أنهم لم يعودوا في أوروبا شعبًا لا يقاوم ولا يساير العالم، مثل: «شعبًا لا يقاوم ولا يساير العالم».",
+        "translation_quote": "«لم يعد الأميش في أوروبا شعبًا رافضًا للمقاومة وغير مندمج»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

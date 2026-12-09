@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3b3f55f8-7dfb-4309-b8ce-8953d6123a3a",
+    "response_id": "chatcmpl-Eszm36JhjLAnVP7bv5Gz7LCsHb2zn",
+    "usage": {
+      "completion_tokens": 375,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4910
+    }
+  },
+  "received_at": "2026-12-09T00:31:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "مضمون، پیراگراف 2",
+        "severity": "major",
+        "source_quote": "“I don’t get it. Seems we’re being welcomed as ‘fellow Christians’.”",
+        "suggested_fix": "’’میں ان کی بات نہیں سمجھ پا رہا۔ لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کے طور پر خیرمقدم کر رہے ہیں۔‘‘",
+        "translation_quote": "’’میں ان کی بات نہیں سمجھ پا رہا۔ لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کی حیثیت سے خیرمقدم کر رہے ہیں۔"
+      },
+      {
+        "location": "مضمون، پیراگراف 11",
+        "severity": "major",
+        "source_quote": "“Fairest Lord Jesus” and “All Hail the Power of Jesus’ Name”",
+        "suggested_fix": "حمدوں کے نام یوں ترجمہ کریں کہ پہلی کا مفہوم ’’اے خداوند یسوع، سب سے حسین‘‘ اور دوسری کا ’’یسوع کے نام کی قوت کو سلام‘‘ ہو۔",
+        "translation_quote": "’’خوب صورت ترین، خداوند یسوع‘‘ اور ’’یسوع کے نام کی قدرت کو سلام‘‘"
+      },
+      {
+        "location": "مضمون، پیراگراف 12",
+        "severity": "major",
+        "source_quote": "“So this is what comes out of only a Bible and a couple of old guys who wanted to live like Jesus!”",
+        "suggested_fix": "’’تو یہ نتیجہ ہے صرف ایک بائبل اور دو بوڑھوں کا، جو یسوع کی طرح جینا چاہتے تھے!‘‘",
+        "translation_quote": "’’تو یہ نتیجہ ہے صرف ایک بائبل اور چند بوڑھوں کا، جو یسوع کی طرح جینا چاہتے تھے!‘‘"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

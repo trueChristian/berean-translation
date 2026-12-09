@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14c83775-9b92-4ae0-a2de-97bc679ecfcf",
+    "response_id": "chatcmpl-EszmaGIJ8AGMZSsBGsr5BeOF6Aebd",
+    "usage": {
+      "completion_tokens": 158,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22707
+    }
+  },
+  "received_at": "2026-12-09T00:31:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "„Lehren aus der Erweckung in Lancaster – und aus allen Erweckungen“, erster Absatz",
+        "severity": "major",
+        "source_quote": "“problems can arise from two extremes: both focusing on the failures of revival and ignoring them.”",
+        "suggested_fix": "„Probleme können aus zwei Extremen entstehen: sowohl daraus, sich auf die Versäumnisse einer Erweckung zu konzentrieren, als auch daraus, sie zu ignorieren.“",
+        "translation_quote": "„zwei Extreme problematisch sein können: sich ausschließlich auf die Versäumnisse einer Erweckung zu konzentrieren und sie zu ignorieren.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

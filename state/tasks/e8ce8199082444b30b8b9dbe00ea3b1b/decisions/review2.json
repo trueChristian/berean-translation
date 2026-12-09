@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “We have been warned”",
+      "severity": "major",
+      "source_quote": "“nor are we to be led away from the true witnesses of Christ”",
+      "suggested_fix": "Replace “non dobbiamo essere sviati, in parte o del tutto, dai veri testimoni di Cristo” with “non dobbiamo essere allontanati, in parte o del tutto, dai veri testimoni di Cristo.”",
+      "translation_quote": "“non dobbiamo essere sviati, in parte o del tutto, dai veri testimoni di Cristo”"
+    },
+    {
+      "location": "Article, opening paragraph, Isaiah 53:4 quotation",
+      "severity": "minor",
+      "source_quote": "“Surely he hath borne our griefs”",
+      "suggested_fix": "Replace “Eppure egli ha portato i nostri dolori” with “Certamente egli ha portato i nostri dolori” to preserve the printed assertion rather than introduce a contrast.",
+      "translation_quote": "“Eppure egli ha portato i nostri dolori”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bagian “Apa arti ‘sebab’?”, paragraf pembuka\",\"severity\":\"major\",\"source_quote\":\"“My Webster’s Unabridged Dictionary gives no less than 27 meanings under ‘for.’”\",\"suggested_fix\":\"Ubah menjadi: “Kamus Webster’s Unabridged Dictionary saya mencantumkan tidak kurang dari 27 makna untuk kata bahasa Inggris ‘for’.”\",\"translation_quote\":\"“Webster’s Unabridged Dictionary saya mencantumkan tidak kurang dari 27 makna untuk kata ‘sebab’.”\"},{\"location\":\"Bagian “Anti berarti ...”, paragraf yang menyimpulkan terjemahan\",\"severity\":\"major\",\"source_quote\":\"“For that reason, ‘for’ is a good English translation, even though it is ambiguous in its meaning.”\",\"suggested_fix\":\"Ubah menjadi: “Karena itu, kata bahasa Inggris ‘for’ merupakan terjemahan yang baik, meskipun maknanya ambigu.”\",\"translation_quote\":\"“Karena itu, ‘sebab’ merupakan terjemahan yang baik, meskipun maknanya ambigu.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1027,
+    "content_evidence_truncated": false,
+    "content_sha256": "98cadfdb94628092dac5bd5bf59ac4f5bee1b8e19475d7fdb846b6b91321444c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1111,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 842,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13511
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

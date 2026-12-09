@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Wenn deine Tochter ein Handy braucht”",
+      "severity": "major",
+      "source_quote": "“Help her make those decisions and be her accountability.”",
+      "suggested_fix": "“Hilf ihr, diese Entscheidungen zu treffen, und fordere sie zur Rechenschaft.”",
+      "translation_quote": "“Hilf ihr, diese Entscheidungen zu treffen, und unterstütze sie dabei, Rechenschaft abzulegen.”"
+    },
+    {
+      "location": "Paragraph beginning “Erkläre deiner Tochter die grundlegenden Tatsachen des Lebens”",
+      "severity": "minor",
+      "source_quote": "“Teach her the beauty of God’s plan for marriage and raising a family”",
+      "suggested_fix": "“Erkläre ihr, wie schön Gottes Plan für die Ehe und die Erziehung einer Familie ist.”",
+      "translation_quote": "“Erkläre ihr in einfachen Worten, die sie verstehen kann, wie schön Gottes Plan für Ehe und Familie ist.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

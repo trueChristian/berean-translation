@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heinrichs beretning, første avsnitt\",\"severity\":\"major\",\"source_quote\":\"The Prince-Bishops of Basel, wiser and more tolerant than most Protestant authorities, received these persecuted disciples of Menno to their worldly realms.\",\"suggested_fix\":\"Basels fyrstbiskoper, som var klokere og mer tolerante enn de fleste protestantiske myndigheter, tok imot disse forfulgte disiplene av Menno i sine verdslige riker.\",\"translation_quote\":\"Basel-fyrstbiskopene, som var klokere og mer tolerante enn de fleste protestantiske myndigheter, tok imot disse forfulgte disiplene av Menno i sine verdslige riker.\"},{\"location\":\"Fotnote 9\",\"severity\":\"major\",\"source_quote\":\"The phrase “without bringing their religion into danger” probably means, “pushing the limits as far as they can without getting into trouble.”\",\"suggested_fix\":\"Uttrykket «uten å sette religionen sin i fare» betyr sannsynligvis «å tøye grensene så langt de kan uten å komme i trøbbel».\",\"translation_quote\":\"Uttrykket «uten å sette religionen sin i fare» betyr sannsynligvis «å tøye grensene så langt de kan uten å komme i trøbbel».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1202,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac81c839a85536729f63ef6249c67abc0cb5019aafce60020ac5cd927c75d640",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 305,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6651
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

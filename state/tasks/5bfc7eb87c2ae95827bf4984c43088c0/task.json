@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 7100
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1011,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 831,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5083,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3980,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6094
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[24]: source /article[1]/p[4] ('end', 'p'); translation /article[1]/p[4]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Editor’s note, quotation from Simpson",
+      "severity": "minor",
+      "source_quote": "“means ‘called out,’”",
+      "suggested_fix": "«означает „призванные“»",
+      "translation_quote": "«означает „вызванные“»"
+    },
+    {
+      "location": "Paragraph beginning “The article in the most recent Remnant”",
+      "severity": "minor",
+      "source_quote": "“they get caught up by the spirit of homesteading or something similar”",
+      "suggested_fix": "«или увлекаются идеей автономного хозяйства на своей земле либо чем-то подобным»",
+      "translation_quote": "«или увлекаются духом жизни на своей земле либо чем-то подобным»"
     }
   ],
+  "finished_at": "2026-12-09T00:31:12+00:00",
   "id": "5bfc7eb87c2ae95827bf4984c43088c0",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "rus",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e97b0b512f676ab0a1a78d1761fef61de0113266735bbe34c1c0515521505e54.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.087964,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "485e9ae29aeeb8a6ad0e132bc6ee6ccb4a85e9b0d139c94405d0a1aabcf8a4e6",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "O reino na história da igreja, parágrafo que começa “Interessante!”",
+      "severity": "major",
+      "source_quote": "“Neither the Apostles’ Creed nor any of those other major creeds after the first centuries say a single thing about the kingdom.”",
+      "suggested_fix": "“Nem o Credo dos Apóstolos nem qualquer um daqueles outros credos importantes dos séculos posteriores aos primeiros diz uma só palavra sobre o reino.”",
+      "translation_quote": "“Nem o Credo dos Apóstolos nem qualquer um daqueles outros credos importantes dos primeiros séculos diz uma só palavra sobre o reino.”"
+    },
+    {
+      "location": "Venha o reino!, parágrafo sobre Atos 28:23",
+      "severity": "major",
+      "source_quote": "“to whom he expounded and testified the kingdom of God.”",
+      "suggested_fix": "“aos quais expôs e testemunhou acerca do reino de Deus.”",
+      "translation_quote": "“aos quais declarava com bom testemunho o reino de Deus.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

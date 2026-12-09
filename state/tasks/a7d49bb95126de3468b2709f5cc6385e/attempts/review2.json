@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primeros dos párrafos\",\"severity\":\"minor\",\"source_quote\":\"“the question of covering the female head in public”; “the question of covering the female head came right at the same time”\",\"suggested_fix\":\"Cambiar «cubrirse la cabeza las mujeres» por «que las mujeres se cubrieran la cabeza» en ambas apariciones.\",\"translation_quote\":\"«la cuestión de cubrirse la cabeza las mujeres en público»; «la cuestión de cubrirse la cabeza las mujeres surgiera»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 547,
+    "content_evidence_truncated": false,
+    "content_sha256": "444c9808a089352dc3c4a5577ebc9f2983e30f46d80e5012c16b966f6e827830",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 792,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11932,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10829,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12724
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Absatz 3",
+      "severity": "major",
+      "source_quote": "We have not learned that we are too far gone",
+      "suggested_fix": "Wir haben noch nicht erkannt, dass es mit uns schon zu weit gekommen ist",
+      "translation_quote": "Wir haben noch nicht erkannt, dass wir zu weit gegangen sind"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

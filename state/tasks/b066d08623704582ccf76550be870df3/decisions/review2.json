@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Galatians 5:22–23 quotation",
+      "severity": "minor",
+      "source_quote": "“long-suffering, gentleness, goodness, faith, meekness, temperance”",
+      "suggested_fix": "Differentiate the two source qualities, for example: «долготерпение, мягкость, благость, вера, кротость, воздержание»",
+      "translation_quote": "«долготерпение, кротость, благость, вера, кротость, воздержание»"
+    },
+    {
+      "location": "Paragraph beginning “That promise means so much to me”",
+      "severity": "minor",
+      "source_quote": "“When I have read my obituary and I do not like what I see”",
+      "suggested_fix": "Use a general or conditional construction rather than implying the reading has already happened: «Когда я читаю свой некролог и мне не нравится то, что я вижу…»",
+      "translation_quote": "«Когда я прочитала свой некролог и мне не понравилось увиденное»"
+    },
+    {
+      "location": "Paragraph beginning “This reminds me of a verse”",
+      "severity": "minor",
+      "source_quote": "“all our needy areas”",
+      "suggested_fix": "Clarify that these are areas of need: «все наши области нужды»",
+      "translation_quote": "«все наши нуждающиеся в помощи стороны»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

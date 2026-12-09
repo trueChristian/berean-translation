@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"پہلا پیراگراف\",\"severity\":\"minor\",\"source_quote\":\"We thank God for the letters of counsel and encouragement we have received.\",\"suggested_fix\":\"ہم اُن نصیحت اور حوصلہ افزائی کے خطوط کے لیے خدا کا شکر ادا کرتے ہیں جو ہمیں موصول ہوئے ہیں۔\",\"translation_quote\":\"ہمیں نصیحت اور حوصلہ افزائی کے اُن خطوط کے لیے خدا کا شکر ادا کرتے ہیں جو ہمیں موصول ہوئے ہیں۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 591,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc847f3d83206d2f28312f10cac070f9b00533ceb16d902f3e29243cbfa972a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6501
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "subtitle",
+      "severity": "minor",
+      "source_quote": "by Dean Taylor",
+      "suggested_fix": "Дин Тейлор",
+      "translation_quote": "Дина Тейлора"
+    },
+    {
+      "location": "figure 3 alt text and figcaption",
+      "severity": "minor",
+      "source_quote": "Rick and a companion hammering on the Berlin Wall; Rick and I hammering on the Berlin Wall",
+      "suggested_fix": "alt: «Рик и его спутник стучат кувалдами по Берлинской стене»; подпись: «Мы с Риком стучим кувалдами по Берлинской стене»",
+      "translation_quote": "Рик и его спутник кувалдами разбивают Берлинскую стену; Мы с Риком разбиваем Берлинскую стену"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

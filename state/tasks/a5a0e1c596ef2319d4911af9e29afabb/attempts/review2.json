@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lijst van eigenschappen, item 11\",\"severity\":\"major\",\"source_quote\":\"were easily entreated\",\"suggested_fix\":\"waren inschikkelijk\",\"translation_quote\":\"zich gemakkelijk lieten overreden\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 265,
+    "content_evidence_truncated": false,
+    "content_sha256": "0fc8abc7fdd6ba415d23853bf215b926e539c3f9a07828c9829b20a4a66c7be8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 732,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6342
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -48,18 +47,82 @@
         },
         "total_tokens": 7809
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 635,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5545,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4442,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6180
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[80]: source /article[1]/p[15]/strong[1] ('start', 'strong', ()); translation /article[1]/p[15]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "الفقرة 1",
+      "severity": "major",
+      "source_quote": "“the merchant of death” because of his experiments with nitroglycerine explosives and dynamite",
+      "suggested_fix": "«تاجر الموت» بسبب تجاربه بمتفجرات النيتروغليسرين والديناميت",
+      "translation_quote": "«تاجر الموت» بسبب تجاربه بمتفجرات النيتروغليسرين والديناميت."
+    },
+    {
+      "location": "الفقرة 1",
+      "severity": "major",
+      "source_quote": "This led him to create a fund for the many millions of dollars he finally left when he died.",
+      "suggested_fix": "ودفعه ذلك إلى إنشاء صندوق خصص له ملايين الدولارات التي تركها في نهاية المطاف عند وفاته.",
+      "translation_quote": "ودفعه ذلك إلى إنشاء صندوق أودع فيه ملايين الدولارات التي تركها في نهاية المطاف عند وفاته."
+    },
+    {
+      "location": "الفقرة 9",
+      "severity": "major",
+      "source_quote": "and let God take out any cancer that is crippling our lives.",
+      "suggested_fix": "وندع الله يستأصل أي سرطان يشلّ حياتنا.",
+      "translation_quote": "وأن ندع الله يستأصل أي سرطان يشلّ حياتنا."
+    },
+    {
+      "location": "الفقرة 10",
+      "severity": "major",
+      "source_quote": "it would probably help us all to be better mothers and wives.",
+      "suggested_fix": "لربما ساعد ذلكنا جميعًا على أن نكون أمهات وزوجات أفضل.",
+      "translation_quote": "لربما ساعد ذلكنا جميعًا على أن نكون أمهات وزوجات أفضل."
+    },
+    {
+      "location": "الفقرة 11، اقتباس إشعياء 30:18",
+      "severity": "major",
+      "source_quote": "“Therefore will the Lord wait that he may be gracious unto thee, and therefore will he be exalted.”",
+      "suggested_fix": "«لذلك ينتظر الرب ليتراءف عليكم، ولذلك يتمجّد».",
+      "translation_quote": "«لذلك ينتظر الرب ليتراءف عليكم، ولذلك يقوم ليرحمكم»."
+    },
+    {
+      "location": "الفقرة 12، اقتباس يوحنا 10:10",
+      "severity": "major",
+      "source_quote": "“He died that I might have life and that I might have it more abundantly.”",
+      "suggested_fix": "«مات لكي تكون لي حياة، ولكي تكون لي حياة أوفر».",
+      "translation_quote": "«مات لكي تكون لي حياة، ولكي تكون لي حياة أوفر»."
+    },
+    {
+      "location": "الفقرة 13، اقتباس رومية 12:1",
+      "severity": "major",
+      "source_quote": "“a living sacrifice, wholly acceptable unto the Lord which is [my] reasonable service.”",
+      "suggested_fix": "«ذبيحة حية، مقدسة، مرضية عند الله، عبادتي العقلية».",
+      "translation_quote": "«ذبيحة حية، مقدسة، مرضية عند الله، عبادتي العقلية»."
     }
   ],
+  "finished_at": "2026-12-09T00:31:14+00:00",
   "id": "94fedff44faefe73c6c51d3a73b4237b",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ara",
@@ -148,9 +211,11 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ce96afe0c5a85981ef2aae5a0cc586382ce4cab54e5dfac5239ecd4d8d2e86f4.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +231,7 @@
     "total_reserved_usd": 0.08802,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c94ff089afd6e587dff0fb6eac570867cd102d2e75dd88f41d74ce7bf40af4df",
   "translation_model_actual": "gpt-6-luna"

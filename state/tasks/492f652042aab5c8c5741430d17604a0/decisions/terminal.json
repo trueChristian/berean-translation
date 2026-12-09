@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, quotation from 1 Peter 3:3",
+      "severity": "major",
+      "source_quote": "“putting on of apparel”",
+      "suggested_fix": "Replace «ντύνεστε με πολυτελή ρούχα» with «φοράτε ρούχα» (or another wording that does not add the meaning “luxurious”).",
+      "translation_quote": "«ντύνεστε με πολυτελή ρούχα»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

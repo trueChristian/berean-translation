@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Every day I’m more convinced…”",
+      "severity": "minor",
+      "source_quote": "“the simple, child-like acceptance of the teachings of Jesus”",
+      "suggested_fix": "“att enkelt och i barnslig tillit ta emot Jesu läror”",
+      "translation_quote": "“att enkelt och barnsligt ta emot Jesu läror”"
+    },
+    {
+      "location": "Article paragraph beginning “This case makes me feel…”",
+      "severity": "minor",
+      "source_quote": "“champions painful truth telling”",
+      "suggested_fix": "“står upp för att tala sanning, även när det är smärtsamt”",
+      "translation_quote": "“förespråkar smärtsamt sanningsenligt tal”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 4378
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 838,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 721,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3229,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2126,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4067
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, poem stanza beginning “There is One who has purchased our freedom”",
-      "severity": "major",
-      "source_quote": "Now our acceptance of this gift He does await.",
-      "suggested_fix": "اب وہ اس تحفے کو ہمارے قبول کرنے کا منتظر ہے۔",
-      "translation_quote": "اب وہ ہمارے اس تحفے کو قبول کرنے کا منتظر ہے۔"
-    },
-    {
-      "location": "HTML, opening Scripture quotation",
+      "location": "Poem, stanza 7, line 2",
       "severity": "minor",
-      "source_quote": "where the Spirit of the Lord is",
-      "suggested_fix": "جہاں خداوند کی روح ہے",
-      "translation_quote": "جہاں خداوند کا روح ہے"
+      "source_quote": "It is found where few men condescend to seek.",
+      "suggested_fix": "یہ وہاں ملتی ہے جہاں بہت کم لوگ فروتنی سے اسے تلاش کرنے آتے ہیں۔",
+      "translation_quote": "یہ وہاں ملتی ہے جہاں جانے کی چند ہی لوگ زحمت کرتے ہیں۔"
     }
   ],
+  "finished_at": "2026-12-09T00:31:20+00:00",
   "id": "c1bc1d4139af509b0f15d53fe0bcc23f",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "urd",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086525,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "da18041ba18201ffbc0de5796513c49ed250ac15df31c449fbe502401ef464ab",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 21236
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1003,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 790,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13321,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12218,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14324
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Section 2, paragraph beginning «Με λίγα λόγια»",
-      "severity": "major",
-      "source_quote": "“the promised restoration of the Church of God after the Babylonian captivity and the great apostasy occasioning it is called their ‘seeking God, and searching for Him;’ and God’s granting this promised revival and restoration called His being ‘found of them.’”",
-      "suggested_fix": "Αναδιατυπώστε το σημείο ώστε να λέει ότι η προσδοκία της αποκατάστασης ονομάζεται «αναζήτηση του Θεού και αναζήτησή Του» και ότι η εκπλήρωση της υπόσχεσης από τον Θεό ονομάζεται «να βρεθεί από αυτούς». Για παράδειγμα: «Με λίγα λόγια, φαίνεται εύλογο να καταλάβουμε ότι η φράση “αναζητώντας τον Κύριο των δυνάμεων” σημαίνει όχι απλώς να προσεύχονται στον Θεό, αλλά να προσδοκούν την υποσχεμένη αποκατάσταση της Εκκλησίας του Θεού μετά την αιχμαλωσία στη Βαβυλώνα. Η προσδοκία αυτή αποκαλείται “αναζήτηση του Θεού και αναζήτησή Του”, ενώ το ότι ο Θεός χαρίζει αυτή την υποσχεμένη αναζωπύρωση και αποκατάσταση αποκαλείται “να βρεθεί από αυτούς”.»",
-      "translation_quote": "«Η μεγάλη αποστασία που την προκάλεσε αποκαλείται “αναζήτηση του Θεού και αναζήτησή Του”»"
-    },
-    {
-      "location": "Section 2, quoted Psalm passage beginning «Θεέ, εσύ είσαι ο Θεός μου»",
+      "location": "Aside, final paragraph",
       "severity": "minor",
-      "source_quote": "“My flesh longeth for thee”",
-      "suggested_fix": "Αντικαταστήστε το «Η ψυχή μου διψάει για σένα» με «Η σάρκα μου λαχταρά για σένα», ώστε να διατηρείται το «flesh» του κειμένου.",
-      "translation_quote": "«Η ψυχή μου διψάει για σένα»"
+      "source_quote": "All that being said—regardless of your belief about the size of the end-time revivals, the prophecies of Zachariah and Isaiah still stand",
+      "suggested_fix": "Παρ’ όλα αυτά, ανεξάρτητα από το τι πιστεύετε για το μέγεθος των αναζωπυρώσεων των έσχατων καιρών, οι προφητείες του Ζαχαρία και του Ησαΐα εξακολουθούν να ισχύουν",
+      "translation_quote": "Όλα αυτά, ανεξάρτητα από το τι πιστεύετε για το μέγεθος των αναζωπυρώσεων των έσχατων καιρών, οι προφητείες του Ζαχαρία και του Ησαΐα εξακολουθούν να ισχύουν"
     }
   ],
+  "finished_at": "2026-12-09T00:31:30+00:00",
   "id": "f3a784b0b6d8365d98eb2505d71e5a97",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ell",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.091425,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
   "translation_model_actual": "gpt-6-luna"

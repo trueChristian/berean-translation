@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Quote under “Daglig bønn om vekkelse”",
+      "severity": "major",
+      "source_quote": "“the effectual fervent prayer of a righteous man availeth much” ... “confess your faults one to another”",
+      "suggested_fix": "Endre «den siste delen» til «den første delen» ved omtalen av bekjennelsen, og endre «den første delen» til «den siste delen» ved omtalen av bønnen, slik at rekkefølgen samsvarer med kildeteksten.",
+      "translation_quote": "«Så langt har vi på bønnemøtene lagt vekt på den siste delen av Jakob 5,16, at et rettferdig menneskes inderlige bønn har stor virkning. Jeg synes vi i morgen tidlig bør se på den første delen av Jakob 5,16, der det står: ‘Bekjenn derfor syndene for hverandre.’»"
+    },
+    {
+      "location": "Franconia-beretningen, avsnittet om jordet",
+      "severity": "major",
+      "source_quote": "“the 17-acre field one mile west of Souderton”",
+      "suggested_fix": "Skriv for eksempel «jordet på rundt 7 hektar, omtrent 1,6 kilometer vest for Souderton langs rute 113».",
+      "translation_quote": "«jordet på 17 mål, én mil vest for Souderton langs rute 113»"
+    },
+    {
+      "location": "Avsnittet om trekassen foran vekkelsesteltet",
+      "severity": "major",
+      "source_quote": "“as a receptacle into which people threw pulp and other sinful articles”",
+      "suggested_fix": "Erstatt «fruktkjøtt» med en konteksttilpasset oversettelse av «pulp», for eksempel «papirmasse», dersom det er dette materialet kilden viser til.",
+      "translation_quote": "«som en beholder der folk kastet fruktkjøtt og andre syndige gjenstander»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

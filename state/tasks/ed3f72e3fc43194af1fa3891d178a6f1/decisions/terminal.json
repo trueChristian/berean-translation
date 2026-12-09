@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Yet, in His mercy”",
+      "severity": "major",
+      "source_quote": "“while yet in my unregenerated state”",
+      "suggested_fix": "“আমার নতুন জন্ম না-হওয়া অবস্থাতেই”",
+      "translation_quote": "“আমার অনুতপ্ত ও নতুন জন্ম না-হওয়া অবস্থাতেই”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

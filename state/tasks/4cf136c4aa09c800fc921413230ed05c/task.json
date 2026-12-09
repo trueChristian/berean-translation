@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -48,18 +47,68 @@
         },
         "total_tokens": 18239
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 553,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12219,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11116,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12772
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[146]: source /article[1]/p[45]/em[1] ('start', 'em', ()); translation /article[1]/p[45] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Заключительная примечание о публикации",
+      "severity": "major",
+      "source_quote": "It has been set to modern English and slightly abridged.",
+      "suggested_fix": "Заменить на: «Текст адаптирован на современный русский язык и слегка сокращен.»",
+      "translation_quote": "Текст переведен на современный английский и слегка сокращен."
+    },
+    {
+      "location": "Абзац о рождении со склонностью ко греху",
+      "severity": "major",
+      "source_quote": "which is as natural to us as self-love, and continually springs from it.",
+      "suggested_fix": "Заменить на: «столь же естественной для нас, как любовь к себе, и постоянно порождаемой ею.»",
+      "translation_quote": "столь же естественной для нас, как любовь к себе, и постоянно проистекающей из нее."
+    },
+    {
+      "location": "Абзац о положении христианства относительно мира",
+      "severity": "major",
+      "source_quote": "you do not belong to Christ, but by being out of the world just like He was out of it.",
+      "suggested_fix": "Заменить окончание на: «вы не принадлежите Христу, если не вышли из мира, как и Он вышел из него.»",
+      "translation_quote": "вы не принадлежите Христу, ибо принадлежать Ему можно лишь выйдя из мира, как вышел из него Он."
+    },
+    {
+      "location": "Абзац о возвращении обиды и прощении",
+      "severity": "major",
+      "source_quote": "Many a man would often drop a resentment and forgive an offense, except he is afraid that if he would do it, the world would look down upon him.",
+      "suggested_fix": "Заменить на: «Многие охотно оставили бы затаенную обиду и простили бы проступок, если бы не боялись, что мир станет смотреть на них свысока.»",
+      "translation_quote": "Многие охотно отказались бы от обиды и простили проступок, если бы не боялись, что мир станет смотреть на них свысока."
+    },
+    {
+      "location": "Абзац о смерти богатых, знатных и ученых",
+      "severity": "major",
+      "source_quote": "many of them died in your time, and yet they are sunk, and lost, and gone",
+      "suggested_fix": "Заменить на: «многие из них умерли при вашей жизни, но теперь забыты, затерялись и исчезли»",
+      "translation_quote": "многие из них умерли при вашей жизни, но теперь они канули в небытие, пропали и исчезли"
     }
   ],
+  "finished_at": "2026-12-09T00:31:11+00:00",
   "id": "4cf136c4aa09c800fc921413230ed05c",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "rus",
@@ -148,9 +197,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ebd4dc0756843c81d899c0064f9f34b24f332b0553e8e0ede869d17b062a85a2.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +217,7 @@
     "total_reserved_usd": 0.12852,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "00ff92fa655e2f353031ee6fdd201b16cdeeae45104f2aa3faa5aa1faef5b1fb",
   "translation_model_actual": "gpt-6-luna"

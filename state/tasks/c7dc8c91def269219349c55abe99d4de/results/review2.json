@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8b498299-fc51-464b-87f9-4071b92a3b2c",
+    "response_id": "chatcmpl-Eszm3wlPNeIz7EpACy7GoGLH1Ejff",
+    "usage": {
+      "completion_tokens": 317,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5708,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4605,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6025
+    }
+  },
+  "received_at": "2026-12-09T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citatet från Galaterbrevet 5:22–26",
+        "severity": "major",
+        "source_quote": "“long-suffering, gentleness, goodness, faith, meekness, temperance”",
+        "suggested_fix": "Återge uppräkningen som ”tålamod, mildhet, godhet, tro, ödmjukhet och självbehärskning”; byt också ”De som tillhör Kristus Jesus” mot ”De som tillhör Kristus” och ”Om vi har liv genom Anden” mot ”Om vi lever i Anden” så att citatet inte tillför ”Jesus” eller ändrar villkoret.",
+        "translation_quote": "”tålamod, mildhet, godhet, trohet, ödmjukhet och självbehärskning. … De som tillhör Kristus Jesus … Om vi har liv genom Anden”"
+      },
+      {
+        "location": "Avslutande citat, Joh. 10:10",
+        "severity": "major",
+        "source_quote": "“He died that I might have life and that I might have it more abundantly.”",
+        "suggested_fix": "Översätt den tryckta formuleringen utan att lägga till ”ja”, exempelvis: ”Han dog för att jag skulle få liv och få det i ännu större överflöd.”",
+        "translation_quote": "”Han dog för att jag skulle få liv, ja, liv i överflöd.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

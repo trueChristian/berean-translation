@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e2901b8-51c2-4953-8dc7-58998abeaabd",
+    "response_id": "chatcmpl-EszmVEgpG15fj0XKa77TpEnnm2mG9",
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6712
+    }
+  },
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1; paragraph beginning “אל תחשבי על המכתב הזה”",
+        "severity": "major",
+        "source_quote": "“how to disciple your daughters”; “Speak of Him as you disciple your daughter.”",
+        "suggested_fix": "Use wording that conveys guiding a daughter in faith and discipleship, for example: “כיצד להדריך את בנותייך באמונה”; later: “דברי עליו כשאת מדריכה את בתך באמונה.”",
+        "translation_quote": "“כיצד לחנך את בנותייך כתלמידות”; “דברי עליו כשאת מחנכת את בתך כתלמידה.”"
+      },
+      {
+        "location": "Paragraph beginning “כשבתך תהיה גדולה מספיק”",
+        "severity": "minor",
+        "source_quote": "“Or is it feeding a selfish and affluent lifestyle?”",
+        "suggested_fix": "Replace “מפונק” with wording that conveys affluence, such as “ראוותני” or “עתיר מותרות”: “או שהיא מממנת אורח חיים אנוכי ועתיר מותרות?”",
+        "translation_quote": "“או שהיא מממנת אורח חיים אנוכי ומפונק?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Citatet från Galaterbrevet 5:22–26\",\"severity\":\"major\",\"source_quote\":\"“long-suffering, gentleness, goodness, faith, meekness, temperance”\",\"suggested_fix\":\"Återge uppräkningen som ”tålamod, mildhet, godhet, tro, ödmjukhet och självbehärskning”; byt också ”De som tillhör Kristus Jesus” mot ”De som tillhör Kristus” och ”Om vi har liv genom Anden” mot ”Om vi lever i Anden” så att citatet inte tillför ”Jesus” eller ändrar villkoret.\",\"translation_quote\":\"”tålamod, mildhet, godhet, trohet, ödmjukhet och självbehärskning. … De som tillhör Kristus Jesus … Om vi har liv genom Anden”\"},{\"location\":\"Avslutande citat, Joh. 10:10\",\"severity\":\"major\",\"source_quote\":\"“He died that I might have life and that I might have it more abundantly.”\",\"suggested_fix\":\"Översätt den tryckta formuleringen utan att lägga till ”ja”, exempelvis: ”Han dog för att jag skulle få liv och få det i ännu större överflöd.”\",\"translation_quote\":\"”Han dog för att jag skulle få liv, ja, liv i överflöd.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1145,
+    "content_evidence_truncated": false,
+    "content_sha256": "57a8e3c63ca3f1e251fe4c558ecaa441e1ae5503dfc266312c81e20432dd39b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 317,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5708,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4605,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6025
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

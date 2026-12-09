@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a9564ee1-8674-4fb4-a91b-a5cb0b33a4c6",
+    "response_id": "chatcmpl-EszmNTh6GXHRyVxepWS2BGuiek5fD",
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4997,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6694
+    }
+  },
+  "received_at": "2026-12-09T00:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML de la sección de referencias, atributo aria-label",
+        "severity": "minor",
+        "source_quote": "aria-label=\"Footnotes\"",
+        "suggested_fix": "aria-label=\"Notas al pie\"",
+        "translation_quote": "aria-label=\"Footnotes\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

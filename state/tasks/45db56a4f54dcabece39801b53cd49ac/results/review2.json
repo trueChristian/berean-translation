@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a00f4fcd-3423-49f0-9694-5afd5d361e5e",
+    "response_id": "chatcmpl-EsznU28FgXActnhxg52ttYoYyshcX",
+    "usage": {
+      "completion_tokens": 868,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9179
+    }
+  },
+  "received_at": "2026-12-09T00:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "3번 항목, 야곱과 요셉에 관한 문단",
+        "severity": "major",
+        "source_quote": "“the very sons that told him the original story now have a completely different report—he is yet alive!” ... “the coat of many colors—all torn and bloody.”",
+        "suggested_fix": "“처음에 그 이야기를 전한 바로 그 아들들이 이제는 완전히 다른 소식을 전합니다. 요셉이 아직 살아 있다는 것입니다! ... 여러 색깔의 옷이 온통 찢기고 피투성이가 된 채 아들들이 돌아왔던 날 무슨 일이 있었는지”",
+        "translation_quote": "“처음에 그 이야기를 전한 바로 그 아들들이 이제는 완전히 다른 소식을 전합니다. 요셉이 아직 살아 있다는 것입니다! ... 아들들이 여러 색깔의 옷을 온통 찢기고 피투성이가 된 채 돌아왔던 날 무슨 일이 있었는지”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

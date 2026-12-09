@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Closing paragraph\",\"severity\":\"minor\",\"source_quote\":\"May that love flame in you as you read this issue of <em>The Heartbeat of the Remnant!</em>\",\"suggested_fix\":\"<p>এই সংখ্যাটি পড়ার সময় <em>The Heartbeat of the Remnant</em>-এর সেই ভালোবাসার শিখা আপনার মধ্যে জ্বলে উঠুক! ~ভাই ডিন</p>\",\"translation_quote\":\"<em>এই সংখ্যাটি পড়ার সময় সেই ভালোবাসার শিখা আপনার মধ্যে জ্বলে উঠুক!</em> ~ভাই ডিন\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 716,
+    "content_evidence_truncated": false,
+    "content_sha256": "82828640dfc9d65a89bdd4997c0543cfe418b5aff8ade62b94af7afc8f02860c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6064,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8024
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

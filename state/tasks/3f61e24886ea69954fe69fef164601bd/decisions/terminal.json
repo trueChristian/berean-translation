@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, абзац о действии Духа в американской церкви",
+      "severity": "minor",
+      "source_quote": "the American church in the 21<sup>st</sup> century",
+      "suggested_fix": "Заменить на «в американской церкви XXI века».",
+      "translation_quote": "в американской церкви XXI<sup>го</sup> века"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

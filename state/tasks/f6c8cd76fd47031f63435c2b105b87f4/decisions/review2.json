@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Abschnitt 4, Absatz beginnend „Diejenigen, ‚die seine Gebote tun‘“",
+      "severity": "major",
+      "source_quote": "“because they have had their robes washed in the blood of Christ”",
+      "suggested_fix": "„weil ihre Gewänder im Blut Christi gewaschen worden sind“",
+      "translation_quote": "„weil sie ihre Gewänder im Blut Christi gewaschen haben“"
+    },
+    {
+      "location": "Abschnitt 1, Absatz beginnend „Die Feigen“",
+      "severity": "minor",
+      "source_quote": "“The fearful (NKJV, cowardly)”",
+      "suggested_fix": "„Die Furchtsamen (NKJV: die Feigen)“",
+      "translation_quote": "„Die Feigen (NKJV: die Feigen)“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,189 @@
+{
+  "findings": [
+    {
+      "location": "P2",
+      "severity": "major",
+      "source_quote": "“Not one fault can actually be found in the servant, save for the fact that he has delivered the whole kingdom from the oppression of the Philistines—if this be a fault.”",
+      "suggested_fix": "Replace “bwana wake” with “bwana wake” is not the issue; state that no fault was found in Daudi, except that he had delivered the kingdom from the Philistines, said ironically as a supposed fault. For example: “Kwa kweli, hakuna kosa lolote linaloweza kupatikana kwa mtumishi huyo, isipokuwa kwamba ameukomboa ufalme wote kutoka katika ukandamizaji wa Wafilisti—ikiwa hilo linaweza kuitwa kosa.”",
+      "translation_quote": "“Kwa kweli, hakuna kosa hata moja linaloweza kupatikana kwa mtumishi huyo, isipokuwa kwamba ameuokoa ufalme wote kutoka kwa ukandamizaji wa Wafilisti—kama hilo linaweza kuwa kosa.”"
+    },
+    {
+      "location": "P2",
+      "severity": "major",
+      "source_quote": "“the echoes of a javelin gouging into the wall near his head, the which was the intended target.”",
+      "suggested_fix": "Clarify that David’s head was the intended target: “Huenda bado masikioni mwa Daudi kunasikika mwangwi wa mkuki uliotoboa ukuta karibu na kichwa chake, ambacho ndicho kilichokuwa shabaha.”",
+      "translation_quote": "“mwangwi wa mkuki uliotoboa ukuta karibu na kichwa chake, ambapo kichwa chake ndicho kilicholengwa.”"
+    },
+    {
+      "location": "P3",
+      "severity": "major",
+      "source_quote": "“he can hate his enemy”",
+      "suggested_fix": "Replace “anaweza kumchukia adui yake” with “ana haki ya kumchukia adui yake,” preserving the point that he could claim this as a right under the Old Testament law.",
+      "translation_quote": "“anaweza kumchukia adui yake.”"
+    },
+    {
+      "location": "P3",
+      "severity": "major",
+      "source_quote": "“he only cuts the ‘skirt of his robe.’”",
+      "suggested_fix": "Translate the metaphor as the hem/edge of Saul’s garment, e.g. “anakata tu ‘pindo la vazi lake.’”",
+      "translation_quote": "“anakata tu ‘pindo la vazi lake.’”"
+    },
+    {
+      "location": "P4",
+      "severity": "major",
+      "source_quote": "“as proof of his love to the unlovable.”",
+      "suggested_fix": "Replace “yule asiyestahili kupendwa” with “yule asiyeweza kupendwa” or “yule ambaye ni vigumu kumpenda,” conveying that Saul was unlovable, not unworthy of love.",
+      "translation_quote": "“kipande cha vazi kinachothibitisha kwamba alimhurumia yule asiyestahili kupendwa.”"
+    },
+    {
+      "location": "P6",
+      "severity": "major",
+      "source_quote": "“after an emotionally-charged speech by some charity organization.”",
+      "suggested_fix": "Change “hotuba … ya shirika fulani la kutoa misaada” to make clear that the speech is delivered by someone representing a charity organization, e.g. “baada ya hotuba yenye hisia nyingi iliyotolewa na shirika fulani la kutoa misaada.”",
+      "translation_quote": "“baada ya hotuba yenye hisia nyingi ya shirika fulani la kutoa misaada.”"
+    },
+    {
+      "location": "P7",
+      "severity": "major",
+      "source_quote": "“Graven images (even in the house of the Lord itself), enchantments, abominations above all the Amorites did”",
+      "suggested_fix": "Translate “enchantments” as uchawi/ramli and render the comparison clearly: “Sanamu za kuchonga …, uchawi, na machukizo yaliyopita hata yale ya Waamori wote…”",
+      "translation_quote": "“Sanamu za kuchonga …, uchawi, machukizo yaliyopita yale ya Waamori wote…”"
+    },
+    {
+      "location": "P11",
+      "severity": "major",
+      "source_quote": "“He has preached, and not been heeded. He has been mocked and interrogated with intentions to make Him be the fool.”",
+      "suggested_fix": "The second sentence says they interrogated Jesus in order to make Him look foolish; retain that meaning, e.g. “Amemdhihaki na kumuuliza maswali kwa nia ya kumfanya aonekane mpumbavu.”",
+      "translation_quote": "“Amemdhihakiwa na kuhojiwa kwa nia ya kumfanya aonekane mjinga.”"
+    },
+    {
+      "location": "P15",
+      "severity": "major",
+      "source_quote": "“God is God and has power unknown to us humans. Jesus was God and man. Stephen was pure man, but a New Testament regenerated man”",
+      "suggested_fix": "Replace “mwanadamu tu” with “mwanadamu wa kawaida” or “mwanadamu tu” is already present; clarify the contrast as “Stefano alikuwa mwanadamu tu, lakini mwanadamu aliyezaliwa upya katika Agano Jipya” without implying impurity or diminished humanity.",
+      "translation_quote": "“Stefano alikuwa mwanadamu tu, lakini mwanadamu aliyezaliwa upya katika Agano Jipya.”"
+    },
+    {
+      "location": "P18",
+      "severity": "major",
+      "source_quote": "“You might as well tell a fish not to swim as to tell a truly Holy Ghost regenerated person not to have compassion.”",
+      "suggested_fix": "Render the comparison as an impossibility: “Ni sawa na kumwambia samaki asiogelee kumwambia mtu aliyezaliwa upya kweli na Roho Mtakatifu asiwe na huruma.”",
+      "translation_quote": "“Ni sawa na kumwambia samaki asiogelee kumwambia mtu aliyezaliwa upya kweli na Roho Mtakatifu asiwe na huruma.”"
+    },
+    {
+      "location": "P20",
+      "severity": "major",
+      "source_quote": "“Let them see you swallow the lump in your throat when you hear of another Catholic priest caught in fornication—they know that dad hurts inside.”",
+      "suggested_fix": "Translate the image of swallowing a lump in one’s throat as being moved/emotional, rather than literally swallowing a lump: “Waache wakuone ukimeza fundo kooni unapojisikia moyoni unaposikia…”",
+      "translation_quote": "“Waache wakuone ukimeza fundo la koo lako unaposikia kwamba kasisi mwingine Mkatoliki amekamatwa akifanya uasherati—wanajua kwamba baba anaumia moyoni.”"
+    },
+    {
+      "location": "P20",
+      "severity": "major",
+      "source_quote": "“Let them see and hear dad pray with a burden for the neighbors that mock—never letting a nasty word slip out.”",
+      "suggested_fix": "Make explicit that the father does not let a nasty word slip out: “Waache wakuone na kukusikia baba akiomba kwa mzigo moyoni kwa ajili ya majirani wanaomdhihaki—bila yeye kuacha neno baya litoke kinywani mwake.”",
+      "translation_quote": "“Waache wakuone na kukusikia baba akiomba kwa mzigo moyoni kwa ajili ya majirani wanaomdhihaki—bila kuacha neno baya litoke kinywani mwake.”"
+    },
+    {
+      "location": "P23",
+      "severity": "major",
+      "source_quote": "“But, look a little closer. In about every chapter or two, we find the message that God is still waiting for them to return, yea, He is pleading for them to do so!”",
+      "suggested_fix": "Clarify that God is pleading with them to return: “Karibu kila baada ya sura moja au mbili, tunapata ujumbe kwamba Mungu bado anangoja warudi; naam, anawasihi warudi!”",
+      "translation_quote": "“Karibu kila baada ya sura moja au mbili, tunapata ujumbe kwamba Mungu bado anangoja warudi; naam, anawasihi wafanye hivyo!”"
+    },
+    {
+      "location": "P24",
+      "severity": "major",
+      "source_quote": "“the great apostasy in which we are surrounded.”",
+      "suggested_fix": "Render the idea as the great apostasy surrounding us, e.g. “uasi mkuu unaotuzunguka.”",
+      "translation_quote": "“makosa ya uasi mkuu uliotuzunguka.”"
+    },
+    {
+      "location": "P25",
+      "severity": "major",
+      "source_quote": "“This is an attitude that does not feel with the accused or oppressed; for the basic meaning of compassion is ‘to feel with.’”",
+      "suggested_fix": "Clarify that condemnation lacks fellow-feeling for the accused or oppressed: “Huu ni mtazamo usiojihisi pamoja na mtuhumiwa au aliyekandamizwa…”",
+      "translation_quote": "“Huu ni mtazamo usiohisi pamoja na mtuhumiwa au aliyekandamizwa…”"
+    },
+    {
+      "location": "P27",
+      "severity": "major",
+      "source_quote": "“At dinnertime, pick up the topic and have ‘Mashed Methodist’ and ‘Sliced Seventh–Day Adventist.’ Supper can be filled in with ‘Chopped Church of Christ.’”",
+      "suggested_fix": "Keep the satirical food-preparation metaphors and identify each denomination as the target of the mock ‘meal,’ e.g. “‘Mmethodisti wa kusagwa’ na ‘MwAdventista wa Sabato wa kukatwa vipande vipande’; chakula cha jioni kikamilishwe kwa ‘Kanisa la Kristo lililokatwakatwa.’”",
+      "translation_quote": "“‘Mmethodisti wa kusagwa’ na ‘Mwadventista wa Sabato aliyekatwa vipande vipande.’ Chakula cha usiku kinaweza kukamilishwa kwa ‘Kanisa la Kristo lililokatwakatwa.’”"
+    },
+    {
+      "location": "P27",
+      "severity": "major",
+      "source_quote": "“Cook the Catholics in your family devotions, making sure you point out how awfully wrong the doctrines of transubstantiation and the worship of the Virgin Mary are.”",
+      "suggested_fix": "Clarify that the Catholics are the satirical object of the ‘cooking,’ while the doctrines are described as wrong: “Wapikie Wakatoliki katika ibada zenu za familia, mkihakikisha mnaonyesha…”",
+      "translation_quote": "“Wapike Wakatoliki wakati wa ibada za familia, ukihakikisha unaonyesha jinsi mafundisho ya mkate na divai kuwa mwili na damu ya Kristo na ibada ya Bikira Maria yalivyo makosa ya kutisha.”"
+    },
+    {
+      "location": "P28",
+      "severity": "major",
+      "source_quote": "“I know of faults in all of the above groups, organizations, and doctrines”",
+      "suggested_fix": "Use “makosa ninayoyajua”/“makosa yaliyopo” rather than “makosa yaliyomo” if needed; preserve that the author knows faults in all the listed groups, organizations, and doctrines.",
+      "translation_quote": "“Ninajua makosa yaliyomo katika makundi, mashirika, na mafundisho yote yaliyotajwa hapo juu.”"
+    },
+    {
+      "location": "P30",
+      "severity": "major",
+      "source_quote": "“if a child grows up in an atmosphere of condemnation towards others from the parents, he will grow up struggling with feelings of this towards his own heart.”",
+      "suggested_fix": "Translate the claim that the child internalizes condemnation toward themselves: “atakuwa akihangaika na hisia za kujihukumu moyoni mwake mwenyewe.”",
+      "translation_quote": "“atakua akihangaika na hisia hizo kuelekea moyo wake mwenyewe.”"
+    },
+    {
+      "location": "P32",
+      "severity": "major",
+      "source_quote": "“Saul knew the story. He had not forgotten the javelins.”",
+      "suggested_fix": "Keep the plural javelins: “Sauli aliijua hadithi. Hakuwa amesahau mikuki yake.”",
+      "translation_quote": "“Sauli aliijua hadithi. Hakuwa amesahau mikuki.”"
+    },
+    {
+      "location": "P33",
+      "severity": "critical",
+      "source_quote": "“‘Saul, the Lord judge between me and you; I am innocent. Whom do you pursue, a dead dog?”",
+      "suggested_fix": "Add the missing closing quotation mark at the end of the paragraph, preserving the separate quotation paragraph structure.",
+      "translation_quote": "“‘Sauli, BWANA na ahukumu kati yangu na wewe; mimi sina hatia. Unamfuatilia nani, mbwa mfu?”"
+    },
+    {
+      "location": "P35",
+      "severity": "major",
+      "source_quote": "“And with a shake of a fist and a curse, the story would continue as before.”",
+      "suggested_fix": "Translate “shake of a fist” as a gesture of shaking his fist, e.g. “Na kwa kutikisa ngumi yake na kulaani, hadithi ingeendelea kama hapo awali.”",
+      "translation_quote": "“Na kwa kutikisa ngumi na kulaani, hadithi ingeendelea kama hapo awali.”"
+    },
+    {
+      "location": "P39",
+      "severity": "major",
+      "source_quote": "“fresh baptisms of this compassion”",
+      "suggested_fix": "Retain the plural sense of repeated/fresh baptisms, e.g. “ubatizo mpya mpya wa huruma hii” or “mibaraka mipya ya kubatizwa katika huruma hii.”",
+      "translation_quote": "“nipokee ubatizo mpya wa huruma hii.”"
+    },
+    {
+      "location": "Aside P1",
+      "severity": "major",
+      "source_quote": "“After months of captivity, servitude, and abuse, she escaped…”",
+      "suggested_fix": "Translate “servitude” as servitude/bondage, not simply forced labor; for example: “Baada ya miezi kadhaa ya utumwa, hali ya kutumikishwa na manyanyaso…”",
+      "translation_quote": "“Baada ya miezi kadhaa ya utumwa, kazi ya kulazimishwa na manyanyaso…”"
+    },
+    {
+      "location": "Aside P2",
+      "severity": "major",
+      "source_quote": "“A long and difficult convalescence followed, with the man too ill to be aware of his surroundings.”",
+      "suggested_fix": "Clarify that the man’s long recovery followed and he was too ill to be aware of his surroundings: “Kisha akafuata kipindi kirefu na kigumu cha kupona…”",
+      "translation_quote": "“Alifuata kipindi kirefu na kigumu cha kupona, huku mtu huyo akiwa mgonjwa sana hata asijue mazingira yake.”"
+    },
+    {
+      "location": "Aside P4",
+      "severity": "major",
+      "source_quote": "“I’ve wanted days to ask you, we have met before, have we not?”",
+      "suggested_fix": "This source has an idiomatic/possibly misprinted “I’ve wanted days”; translate its evident intent that he had wanted for a long time to ask: “Kwa siku nyingi nimetaka kukuuliza, tumewahi kukutana, sivyo?”",
+      "translation_quote": "“Nimekuwa nikitaka siku nyingi kukuuliza, tumewahi kukutana, sivyo?”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

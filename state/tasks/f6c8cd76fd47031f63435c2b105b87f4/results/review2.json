@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6008d6f5-86cc-448f-a493-db706d6c8fc1",
+    "response_id": "chatcmpl-EszmIGIu46iDyH2Fc03h47rbv5erq",
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9505,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11442
+    }
+  },
+  "received_at": "2026-12-09T00:31:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt 4, Absatz beginnend „Diejenigen, ‚die seine Gebote tun‘“",
+        "severity": "major",
+        "source_quote": "“because they have had their robes washed in the blood of Christ”",
+        "suggested_fix": "„weil ihre Gewänder im Blut Christi gewaschen worden sind“",
+        "translation_quote": "„weil sie ihre Gewänder im Blut Christi gewaschen haben“"
+      },
+      {
+        "location": "Abschnitt 1, Absatz beginnend „Die Feigen“",
+        "severity": "minor",
+        "source_quote": "“The fearful (NKJV, cowardly)”",
+        "suggested_fix": "„Die Furchtsamen (NKJV: die Feigen)“",
+        "translation_quote": "„Die Feigen (NKJV: die Feigen)“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

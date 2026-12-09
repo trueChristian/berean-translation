@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 2",
+      "severity": "major",
+      "source_quote": "If we are not growing, we are, at best, dying.",
+      "suggested_fix": "Jika kita tidak bertumbuh, paling-paling kita sedang sekarat.",
+      "translation_quote": "Jika kita tidak bertumbuh, paling tidak kita sedang sekarat."
+    },
+    {
+      "location": "Paragraf 5, kutipan Amsal 11:13",
+      "severity": "major",
+      "source_quote": "A talebearer revealeth secrets",
+      "suggested_fix": "Orang yang menyebarkan kabar membuka rahasia",
+      "translation_quote": "Orang yang mengumpat membuka rahasia"
+    },
+    {
+      "location": "Puisi, baris pertama",
+      "severity": "minor",
+      "source_quote": "While pursuing things, not found on earth",
+      "suggested_fix": "Saat mengejar hal-hal yang tidak ditemukan di bumi",
+      "translation_quote": "Saat mengejar hal-hal yang bukan berasal dari bumi"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

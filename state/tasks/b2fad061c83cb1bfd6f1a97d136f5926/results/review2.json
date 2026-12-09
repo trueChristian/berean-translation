@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de89e5fa-7e7e-4122-9a26-25588df9168f",
+    "response_id": "chatcmpl-Eszn1g3rDYh80PkCK0naPw6eHSnOi",
+    "usage": {
+      "completion_tokens": 833,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6576,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5473,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7409
+    }
+  },
+  "received_at": "2026-12-09T00:31:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Philippians quotation, final sentence",
+        "severity": "minor",
+        "source_quote": "“I press toward the mark for the prize of the high calling of God in Christ Jesus.”",
+        "suggested_fix": "Replace “niifikie mede ya thawabu” with “niifikie shabaha ya thawabu” (or another natural rendering that distinguishes the mark from the prize).",
+        "translation_quote": "“nakaza mwendo niifikie mede ya thawabu ya mwito mkuu wa Mungu katika Kristo Yesu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

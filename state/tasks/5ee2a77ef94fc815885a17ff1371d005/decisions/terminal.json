@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Heinrichs beretning, første avsnitt",
+      "severity": "major",
+      "source_quote": "The Prince-Bishops of Basel, wiser and more tolerant than most Protestant authorities, received these persecuted disciples of Menno to their worldly realms.",
+      "suggested_fix": "Basels fyrstbiskoper, som var klokere og mer tolerante enn de fleste protestantiske myndigheter, tok imot disse forfulgte disiplene av Menno i sine verdslige riker.",
+      "translation_quote": "Basel-fyrstbiskopene, som var klokere og mer tolerante enn de fleste protestantiske myndigheter, tok imot disse forfulgte disiplene av Menno i sine verdslige riker."
+    },
+    {
+      "location": "Fotnote 9",
+      "severity": "major",
+      "source_quote": "The phrase “without bringing their religion into danger” probably means, “pushing the limits as far as they can without getting into trouble.”",
+      "suggested_fix": "Uttrykket «uten å sette religionen sin i fare» betyr sannsynligvis «å tøye grensene så langt de kan uten å komme i trøbbel».",
+      "translation_quote": "Uttrykket «uten å sette religionen sin i fare» betyr sannsynligvis «å tøye grensene så langt de kan uten å komme i trøbbel»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

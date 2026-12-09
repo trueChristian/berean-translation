@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d1655945-00ed-4c96-8bce-bef87f7d60f6",
+    "response_id": "chatcmpl-Eszmg7Eg3JMsVbODvHZdE19Zviwxs",
+    "usage": {
+      "completion_tokens": 830,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 663,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6463,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5360,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7293
+    }
+  },
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "Beachy Amish minister Ken Miller",
+        "suggested_fix": "Replace „der mennonitische Beachy-Amish-Prediger Ken Miller“ with „der Beachy-Amish-Prediger Ken Miller“.",
+        "translation_quote": "der mennonitische Beachy-Amish-Prediger Ken Miller"
+      },
+      {
+        "location": "Paragraph 9",
+        "severity": "minor",
+        "source_quote": "the defeat of conquered countries",
+        "suggested_fix": "Replace „die Niederlage besetzter Länder“ with „die Niederlage eroberter Länder“.",
+        "translation_quote": "die Niederlage besetzter Länder"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

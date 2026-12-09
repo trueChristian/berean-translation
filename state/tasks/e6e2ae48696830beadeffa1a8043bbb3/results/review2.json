@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eda62bee-24f7-468c-ad51-1e0b55ef1dcc",
+    "response_id": "chatcmpl-Eszmpqx1j6tTQPtFnto4jb6FysYn0",
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 657,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11046,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9943,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12081
+    }
+  },
+  "received_at": "2026-12-09T00:31:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "major",
+        "source_quote": "REVIVAL PRAYER",
+        "suggested_fix": "DOA UNTUK KEBA<UN>UNAN ROHANI",
+        "translation_quote": "DOA UNTUK KEBA<unk>UNAN ROHANI"
+      },
+      {
+        "location": "aside, paragraph beginning “Satu hal lagi…”",
+        "severity": "minor",
+        "source_quote": "“Rival historian, J. Edwin Orr took notice”",
+        "suggested_fix": "“Sejarawan kebangunan rohani, J. Edwin Orr, mencatat”",
+        "translation_quote": "“Sejarawan sezaman, J. Edwin Orr, mencatat”"
+      },
+      {
+        "location": "quote after “Demikianlah pemazmur menginginkan Allah…”",
+        "severity": "minor",
+        "source_quote": "“early will I seek thee. My flesh longeth for thee”",
+        "suggested_fix": "“pagi-pagi aku mencari Engkau. Tubuhku merindukan Engkau”",
+        "translation_quote": "“jiwaku haus kepada-Mu, tubuhku rindu kepada-Mu”"
+      },
+      {
+        "location": "quote from Yesaya 25:8-9",
+        "severity": "major",
+        "source_quote": "“Surely this is our God; we trusted in him, and he saved us. This is the Lord, we trusted in him”",
+        "suggested_fix": "“Sesungguhnya, inilah Allah kita; kita percaya kepada-Nya, dan Ia menyelamatkan kita. Inilah TUHAN, kita percaya kepada-Nya”",
+        "translation_quote": "“Sesungguhnya, inilah Allah kita, yang kita nanti-nantikan, supaya kita diselamatkan. Inilah TUHAN yang kita nanti-nantikan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

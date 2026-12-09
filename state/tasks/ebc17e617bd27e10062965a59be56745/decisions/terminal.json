@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Seção “O que significa ‘porque’?”; também no parágrafo anterior, na frase citada sobre o cabelo como cobertura",
+      "severity": "major",
+      "source_quote": "“The whole interpretation of 1 Corinthians 11:15 hinges on a single little word: for.”",
+      "suggested_fix": "Mantenha a palavra inglesa em discussão: “Toda a interpretação de 1 Coríntios 11:15 depende de uma palavrinha: <em>for</em>.” Ajuste também o título para “O que significa <em>for</em>?” e a frase anterior para preservar a ambiguidade de “for her hair is given her for a covering”, em vez de traduzi-la como “porque lhe foi dado o cabelo como cobertura”.",
+      "translation_quote": "“Toda a interpretação de 1 Coríntios 11:15 depende de uma palavrinha: <em>porque</em>.”; “O que significa ‘porque’?”; “o que significa ‘porque lhe foi dado o cabelo como cobertura’”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:14+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML de la sección de referencias, atributo aria-label\",\"severity\":\"minor\",\"source_quote\":\"aria-label=\\\"Footnotes\\\"\",\"suggested_fix\":\"aria-label=\\\"Notas al pie\\\"\",\"translation_quote\":\"aria-label=\\\"Footnotes\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 289,
+    "content_evidence_truncated": false,
+    "content_sha256": "5bb1e92da1da9138ef96978e2ffa1b80302b865d9cce055891377e0c104841f8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6100,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4997,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6694
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

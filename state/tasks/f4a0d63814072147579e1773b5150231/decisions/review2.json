@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz unter „1. Der autoritäre Ansatz zur Eindämmung von Covid-19“",
+      "severity": "minor",
+      "source_quote": "“many countries shut down most public interactions for a time”",
+      "suggested_fix": "„Viele Länder schränkten zeitweise die meisten öffentlichen Begegnungen ein.“",
+      "translation_quote": "„Viele Länder zeitweise die meisten öffentlichen Begegnungsstätten.“"
+    },
+    {
+      "location": "Metadaten: section",
+      "severity": "minor",
+      "source_quote": "Issues Facing the Church",
+      "suggested_fix": "„Herausforderungen, vor denen die Kirche steht“",
+      "translation_quote": "Fragen, vor denen die Kirche steht"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

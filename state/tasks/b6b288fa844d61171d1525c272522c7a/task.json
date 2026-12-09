@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 6517
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 890,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 492,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4707,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3604,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5597
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph quoting Ecclesiastes 2:11",
+      "location": "Абзац после заголовка «1. Соломон испробовал роскошь», цитата Екклесиаста 2:11",
       "severity": "major",
-      "source_quote": "“Then I looked on all the works that my hands had wrought, … and, behold, all was vanity…”",
-      "suggested_fix": "<em>И посмотрел я на все дела, которые сделали руки мои, … и вот, всё — суета и томление духа, и нет от них пользы под солнцем — Екклесиаст 2:11.</em>",
-      "translation_quote": "<em>И обратился я ко всем делам моим, которые сделали руки мои, и к труду, которым трудился я, делая их: и вот, всё — суета…</em>"
+      "source_quote": "“Then I looked on all the works that my hands had wrought, … and, behold, all was vanity”",
+      "suggested_fix": "Уберите добавленную часть, которой нет в напечатанной цитате источника: «и на труд, над которым я трудился, совершая их»; сохраните многоточие в соответствующем месте.",
+      "translation_quote": "«Тогда я взглянул на все дела, которые сотворили мои руки, и на труд, над которым я трудился, совершая их, — и вот, всё суета»"
+    },
+    {
+      "location": "Абзац после заголовка «4. Соломон предался похоти», цитата Екклесиаста 7:26",
+      "severity": "major",
+      "source_quote": "“the woman, whose heart is snares and nets, and her hands as bands [fetters]”",
+      "suggested_fix": "Сохраните соответствие частей цитаты оригиналу: сердце женщины — сети и силки, её руки — оковы. Например: «женщина, сердце которой — сети и силки, а руки — оковы».",
+      "translation_quote": "«горьнее смерти женщина, потому что она — сеть, и сердце её — силки, руки её — оковы»"
+    },
+    {
+      "location": "Последний абзац, контактная информация",
+      "severity": "minor",
+      "source_quote": "“Robert Lehigh, Editor”",
+      "suggested_fix": "Переведите должность, сохранив имя: «Robert Lehigh, редактор».",
+      "translation_quote": "«Robert Lehigh, Editor»"
     }
   ],
+  "finished_at": "2026-12-09T00:31:18+00:00",
   "id": "b6b288fa844d61171d1525c272522c7a",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "rus",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.087593,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "8c1c5a7d4d0b03e02f04972f0dfa06c4aea5d779cd7cd4b1c8160ddb0d9a46ff",
   "translation_model_actual": "gpt-6-luna"

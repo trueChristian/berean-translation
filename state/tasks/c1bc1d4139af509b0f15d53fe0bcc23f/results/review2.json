@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0ef99343-f8ec-4f25-bf99-77cfab951118",
+    "response_id": "chatcmpl-EsznFKzqEEzop9SH6ZVtc7B5e7ssr",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4067
+    }
+  },
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 7, line 2",
+        "severity": "minor",
+        "source_quote": "It is found where few men condescend to seek.",
+        "suggested_fix": "یہ وہاں ملتی ہے جہاں بہت کم لوگ فروتنی سے اسے تلاش کرنے آتے ہیں۔",
+        "translation_quote": "یہ وہاں ملتی ہے جہاں جانے کی چند ہی لوگ زحمت کرتے ہیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

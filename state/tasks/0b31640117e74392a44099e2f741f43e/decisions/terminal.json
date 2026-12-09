@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph quoting Jeremiah 17:9",
+      "severity": "major",
+      "source_quote": "“desperately wicked”",
+      "suggested_fix": "Change “hy is ongeneeslik” to wording that conveys moral wickedness, such as “hy is uiters verdorwe”.",
+      "translation_quote": "“hy is ongeneeslik”"
+    },
+    {
+      "location": "HTML, paragraph quoting Luke 5:34-35",
+      "severity": "major",
+      "source_quote": "“Can ye make the children of the bridechamber fast, while the bridegroom is with them?”",
+      "suggested_fix": "Translate the question as asking whether the wedding guests can fast while the bridegroom is with them; for example, replace “treur” with “vas”.",
+      "translation_quote": "“Kan die bruilofsgaste dan treur solank die bruidegom by hulle is?”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

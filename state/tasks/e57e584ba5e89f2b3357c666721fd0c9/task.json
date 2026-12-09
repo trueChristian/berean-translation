@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 18765
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 785,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 578,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12520,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11417,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13305
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Párrafo que comienza «Al llegar a Maulmein…»",
-      "severity": "major",
-      "source_quote": "“She enjoined it on me never to part with them as long as I lived, but to wear them as a memorial of her.”",
-      "suggested_fix": "Ajustar el sujeto y el destinatario para conservar que la madre había pedido a su hija que no se separara de las cuentas: «Su madre le había pedido que nunca se separara de ellas mientras viviera, sino que las llevara como recuerdo suyo».",
-      "translation_quote": "«Me había instado a no separarme nunca de ellas mientras viviera, sino a llevarlas como recuerdo suyo»."
+      "location": "Párrafo que comienza «At length the evil which I most dreaded…»",
+      "severity": "minor",
+      "source_quote": "“one of the great female teachers”",
+      "suggested_fix": "«una de las principales maestras»",
+      "translation_quote": "«una de las grandes maestras de mujeres»"
     },
     {
-      "location": "Sección «Decisión», desde «Gracias a Dios, las veo…» hasta el final del tercer párrafo de esta sección",
-      "severity": "major",
-      "source_quote": "«What shall we do next?—An important question, deserving serious consideration. The ornaments you are removing…»; el discurso citado continúa por los párrafos siguientes hasta «…having never heard of the true God and the only Savior!»",
-      "suggested_fix": "Conservar abierto el discurso directo después de «¿Qué haremos ahora?» y mantener dentro de las comillas el texto citado hasta «…sin haber oído jamás hablar del Dios verdadero y del único Salvador»; ajustar también el inicio del párrafo siguiente para que siga siendo parte de ese discurso.",
-      "translation_quote": "«¿Qué haremos ahora?». Una pregunta importante, que merece seria consideración. Los adornos que se están quitando…»"
+      "location": "Apartado «Falsa humildad», párrafo que comienza «The gay and fashionable…»",
+      "severity": "minor",
+      "source_quote": "“The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.”",
+      "suggested_fix": "«Las personas alegres y elegantes» → «Las personas elegantes y amantes de la moda»",
+      "translation_quote": "«Los alegres y los amantes de la moda serán, en muchos casos, los últimos en participar en esta santa empresa.»"
     }
   ],
+  "finished_at": "2026-12-09T00:31:27+00:00",
   "id": "e57e584ba5e89f2b3357c666721fd0c9",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "spa",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.129192,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

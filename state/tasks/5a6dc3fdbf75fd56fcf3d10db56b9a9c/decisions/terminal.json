@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "The laws that led to Ken’s convictions weren’t even laws five years ago.",
+      "suggested_fix": "والقوانين التي أدت إلى إدانة كين لم تكن قوانين حتى قبل خمس سنوات.",
+      "translation_quote": "والقوانين التي أدت إلى إدانة كين لم تكن قوانين قبل خمس سنوات فحسب."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

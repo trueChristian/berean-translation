@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 8",
+      "severity": "minor",
+      "source_quote": "“there was a high level of health and happiness.”",
+      "suggested_fix": "«helse- og lykkestandarden var høy»",
+      "translation_quote": "«helse- og lykkefølelsen var på et høyt nivå.»"
+    },
+    {
+      "location": "HTML, paragraph 13",
+      "severity": "minor",
+      "source_quote": "“my driver whispered hoarsely”",
+      "suggested_fix": "«sjåføren min hvisket hest»",
+      "translation_quote": "«sjåføren min hvisket hest og hest»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

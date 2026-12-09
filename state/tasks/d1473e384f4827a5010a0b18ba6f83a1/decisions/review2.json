@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first reference to the magazine title",
+      "severity": "minor",
+      "source_quote": "old issues of <em>The Heartbeat of the Remnant</em>",
+      "suggested_fix": "...παλιά τεύχη του περιοδικού <em>Ο παλμός του Υπολοίπου</em>.",
+      "translation_quote": "παλιά τεύχη του <em>Ο παλμός του Υπολοίπου</em>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

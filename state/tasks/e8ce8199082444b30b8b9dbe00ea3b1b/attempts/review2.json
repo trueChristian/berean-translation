@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “We have been warned”\",\"severity\":\"major\",\"source_quote\":\"“nor are we to be led away from the true witnesses of Christ”\",\"suggested_fix\":\"Replace “non dobbiamo essere sviati, in parte o del tutto, dai veri testimoni di Cristo” with “non dobbiamo essere allontanati, in parte o del tutto, dai veri testimoni di Cristo.”\",\"translation_quote\":\"“non dobbiamo essere sviati, in parte o del tutto, dai veri testimoni di Cristo”\"},{\"location\":\"Article, opening paragraph, Isaiah 53:4 quotation\",\"severity\":\"minor\",\"source_quote\":\"“Surely he hath borne our griefs”\",\"suggested_fix\":\"Replace “Eppure egli ha portato i nostri dolori” with “Certamente egli ha portato i nostri dolori” to preserve the printed assertion rather than introduce a contrast.\",\"translation_quote\":\"“Eppure egli ha portato i nostri dolori”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 950,
+    "content_evidence_truncated": false,
+    "content_sha256": "31d34ead0d6ed7f189d98bdd7e0f7378b51f7dedfbc80feff9560289ea785624",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1148,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 903,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12415,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11312,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13563
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

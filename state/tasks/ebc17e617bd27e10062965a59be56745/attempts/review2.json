@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Seção “O que significa ‘porque’?”; também no parágrafo anterior, na frase citada sobre o cabelo como cobertura\",\"severity\":\"major\",\"source_quote\":\"“The whole interpretation of 1 Corinthians 11:15 hinges on a single little word: for.”\",\"suggested_fix\":\"Mantenha a palavra inglesa em discussão: “Toda a interpretação de 1 Coríntios 11:15 depende de uma palavrinha: <em>for</em>.” Ajuste também o título para “O que significa <em>for</em>?” e a frase anterior para preservar a ambiguidade de “for her hair is given her for a covering”, em vez de traduzi-la como “porque lhe foi dado o cabelo como cobertura”.\",\"translation_quote\":\"“Toda a interpretação de 1 Coríntios 11:15 depende de uma palavrinha: <em>porque</em>.”; “O que significa ‘porque’?”; “o que significa ‘porque lhe foi dado o cabelo como cobertura’”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 951,
+    "content_evidence_truncated": false,
+    "content_sha256": "70642d237b9d6f77fd7566bfcfc4d0073e79859cf1f008cc248cc24efb145d41",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1075,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11904,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10801,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12979
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

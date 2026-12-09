@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "63e22d09-439d-40d8-b0a0-dba872e78b7d",
+    "response_id": "chatcmpl-EszmP2udSRo698bf0wRFhVq8xGQr3",
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5373
+    }
+  },
+  "received_at": "2026-12-09T00:31:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "minor",
+        "source_quote": "Such a ghastly report really sobered me.",
+        "suggested_fix": "Μια τόσο φρικτή αναφορά με συνετίσε πραγματικά.",
+        "translation_quote": "Μια τόσο φρικτή αναφορά με συνετίζει πραγματικά."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

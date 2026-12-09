@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Citatet från Galaterbrevet 5:22–26",
+      "severity": "major",
+      "source_quote": "“long-suffering, gentleness, goodness, faith, meekness, temperance”",
+      "suggested_fix": "Återge uppräkningen som ”tålamod, mildhet, godhet, tro, ödmjukhet och självbehärskning”; byt också ”De som tillhör Kristus Jesus” mot ”De som tillhör Kristus” och ”Om vi har liv genom Anden” mot ”Om vi lever i Anden” så att citatet inte tillför ”Jesus” eller ändrar villkoret.",
+      "translation_quote": "”tålamod, mildhet, godhet, trohet, ödmjukhet och självbehärskning. … De som tillhör Kristus Jesus … Om vi har liv genom Anden”"
+    },
+    {
+      "location": "Avslutande citat, Joh. 10:10",
+      "severity": "major",
+      "source_quote": "“He died that I might have life and that I might have it more abundantly.”",
+      "suggested_fix": "Översätt den tryckta formuleringen utan att lägga till ”ja”, exempelvis: ”Han dog för att jag skulle få liv och få det i ännu större överflöd.”",
+      "translation_quote": "”Han dog för att jag skulle få liv, ja, liv i överflöd.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

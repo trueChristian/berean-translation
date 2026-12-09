@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dfcae33e-6ec9-47b4-91ea-dfee02589ad9",
+    "response_id": "chatcmpl-EszmzpvO5NX6FNRGrVCdHmswRF97N",
+    "usage": {
+      "completion_tokens": 654,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3973
+    }
+  },
+  "received_at": "2026-12-09T00:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML aside, first ordering option",
+        "severity": "minor",
+        "source_quote": "Radical Reformation Books",
+        "suggested_fix": "Radical Reformation Books",
+        "translation_quote": "激进宗教改革图书"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

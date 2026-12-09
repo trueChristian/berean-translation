@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Galatia 5:22–26, kutipan\",\"severity\":\"major\",\"source_quote\":\"“Against such there is no law. And they that are Christ’s ... Let us not be desirous of vain glory, provoking one another, envying one another.”\",\"suggested_fix\":\"Pertahankan makna yang tercetak: misalnya, “tidak ada hukum yang menentang hal-hal demikian. Mereka yang adalah milik Kristus telah menyalibkan daging dengan segala hawa nafsu dan keinginannya. Jika kita hidup oleh Roh, baiklah kita juga berjalan menurut Roh. Janganlah kita mencari kemuliaan yang sia-sia, saling memancing amarah, dan saling mendengki.”\",\"translation_quote\":\"“tidak ada hukum yang menentang hal-hal demikian. Mereka yang adalah milik Kristus telah menyalibkan daging dengan segala hawa nafsu dan keinginannya. Jika kita hidup oleh Roh, baiklah kita juga berjalan menurut Roh. Janganlah kita gila hormat, saling menyakiti, dan saling mendengki.”\"},{\"location\":\"Galatia 5:22–26, kutipan\",\"severity\":\"major\",\"source_quote\":\"“the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness, faith, meekness, temperance”\",\"suggested_fix\":\"Bedakan kedua sifat yang dalam terjemahan kini sama-sama disebut “kelemahlembutan”; misalnya, gunakan “kemurahan” untuk “gentleness” dan “kelemahlembutan” untuk “meekness”, serta pertahankan “penguasaan diri” untuk “temperance”.\",\"translation_quote\":\"“buah Roh ialah kasih, sukacita, damai sejahtera, kesabaran, kelemahlembutan, kebaikan, kesetiaan, kelemahlembutan, penguasaan diri”\"},{\"location\":\"Yesaya 30:18, kutipan\",\"severity\":\"major\",\"source_quote\":\"“Therefore will the Lord wait that he may be gracious unto thee, and therefore will he be exalted.”\",\"suggested_fix\":\"Ubah bagian akhir agar menyatakan bahwa Tuhan akan ditinggikan, bukan bahwa Ia bangkit untuk mengasihani: “Sebab itu TUHAN menanti-nantikan saatnya untuk menunjukkan kasih karunia kepadamu, dan karena itu Ia akan ditinggikan.”\",\"translation_quote\":\"“Sebab itu TUHAN menanti-nantikan saatnya untuk menunjukkan kasih karunia kepadamu, dan karena itu Ia akan bangkit untuk mengasihani kamu.”\"},{\"location\":\"Paragraf setelah kutipan Yesaya 30:19\",\"severity\":\"minor\",\"source_quote\":\"“I am humbled.”\",\"suggested_fix\":\"Gunakan ungkapan yang menyatakan kerendahan hati, misalnya “Saya merasa rendah hati.”\",\"translation_quote\":\"“Saya merasa direndahkan.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2474,
+    "content_evidence_truncated": false,
+    "content_sha256": "b02c7e87658ca43f7000c9fb863b31e0b73fa61cade82429bddf0616c35fc499",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1229,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5637,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4534,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6866
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

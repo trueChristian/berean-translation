@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Wenn deine Tochter ein Handy braucht”\",\"severity\":\"major\",\"source_quote\":\"“Help her make those decisions and be her accountability.”\",\"suggested_fix\":\"“Hilf ihr, diese Entscheidungen zu treffen, und fordere sie zur Rechenschaft.”\",\"translation_quote\":\"“Hilf ihr, diese Entscheidungen zu treffen, und unterstütze sie dabei, Rechenschaft abzulegen.”\"},{\"location\":\"Paragraph beginning “Erkläre deiner Tochter die grundlegenden Tatsachen des Lebens”\",\"severity\":\"minor\",\"source_quote\":\"“Teach her the beauty of God’s plan for marriage and raising a family”\",\"suggested_fix\":\"“Erkläre ihr, wie schön Gottes Plan für die Ehe und die Erziehung einer Familie ist.”\",\"translation_quote\":\"“Erkläre ihr in einfachen Worten, die sie verstehen kann, wie schön Gottes Plan für Ehe und Familie ist.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 929,
+    "content_evidence_truncated": false,
+    "content_sha256": "6b3459509134b4faec15b61e3856d3b79caa31fd18c255de93a241dd089db2e1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6440
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

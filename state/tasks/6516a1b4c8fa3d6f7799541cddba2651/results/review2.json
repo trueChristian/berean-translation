@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7a5d888b-9a97-46e7-a689-4059ec0199f7",
+    "response_id": "chatcmpl-EszmdrH34ixGgLduwroQgKk1NK2jM",
+    "usage": {
+      "completion_tokens": 871,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6324,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5221,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7195
+    }
+  },
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heinrichs rapport, stycke 2",
+        "severity": "minor",
+        "source_quote": "no night-revelers",
+        "suggested_fix": "inga nattliga festprissar",
+        "translation_quote": "inga nattfester"
+      },
+      {
+        "location": "Fotnotssektionens aria-label",
+        "severity": "minor",
+        "source_quote": "aria-label=\"Footnotes\"",
+        "suggested_fix": "aria-label=\"Fotnoter\"",
+        "translation_quote": "aria-label=\"Footnotes\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

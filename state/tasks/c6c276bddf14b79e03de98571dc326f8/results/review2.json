@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8a8c9d6-389f-4bd4-8211-11fca3128d3d",
+    "response_id": "chatcmpl-Eszm3iZ0zz0BmbI9BbgCxfHKik3eI",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12026,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10923,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12848
+    }
+  },
+  "received_at": "2026-12-09T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "احبار 16:21 کے حوالے کی وضاحت، پیراگراف جو “اسی آیت میں آگے” سے شروع ہوتا ہے",
+        "severity": "major",
+        "source_quote": "“all their transgressions in all their sins”",
+        "suggested_fix": "“ان کی تمام تعدیاں اور ان کے سب گناہ”",
+        "translation_quote": "“ان کی ساری بدکرداریاں اور ان کے سب گناہ”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

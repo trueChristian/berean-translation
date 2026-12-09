@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة تحت العنوان الفرعي «5. ثم يمكننا ملاحظة الطريقة التي يتفقون بها على الصلاة»\",\"severity\":\"minor\",\"source_quote\":\"“in multiplying, I will multiply thy seed”\",\"suggested_fix\":\"«تكثيرًا أُكثِّر نسلك»\",\"translation_quote\":\"«تكثيرًا أكثر نسلك»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 432,
+    "content_evidence_truncated": false,
+    "content_sha256": "68c93ccac650dcfbecbb4cc14f9bd236383f2ffe68fba83020943646d6699c1d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 666,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10374,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9271,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11155
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

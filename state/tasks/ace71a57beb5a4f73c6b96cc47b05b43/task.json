@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:46+00:00",
   "events": [
@@ -68,25 +67,61 @@
         },
         "total_tokens": 16702
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf yang dimulai “Yohanes menjelaskan karya pendamaian Yesus...”",
-      "severity": "major",
-      "source_quote": "“Jesus came to this world to ‘justify’ our ‘injusticeness’; to ‘take away’ the sinfulness of our crooked and perverse hearts”",
-      "suggested_fix": "Ganti “membenarkan ‘ketidakadilan’ kita” dengan “membenarkan ‘ketidakbenaran’ kita” agar maknanya tetap tentang menghapus ketidakbenaran hati, bukan membenarkan ketidakadilan.",
-      "translation_quote": "“Yesus datang ke dunia ini untuk ‘membenarkan’ ‘ketidakadilan’ kita; untuk ‘menghapus’ keberdosaan hati kita yang bengkok dan menyimpang”"
     },
     {
-      "location": "Paragraf yang dimulai “Mungkin ada yang bertanya...”",
-      "severity": "minor",
-      "source_quote": "“God wanted to foreshadow both the death AND the resurrection of Jesus.”",
-      "suggested_fix": "Ganti “membayangkan sebelumnya kematian DAN kebangkitan Yesus” dengan “memberi gambaran sebelumnya tentang kematian DAN kebangkitan Yesus” atau “membayangkan terlebih dahulu kematian DAN kebangkitan Yesus sebagai bayangan”.",
-      "translation_quote": "“Allah ingin membayangkan sebelumnya kematian DAN kebangkitan Yesus.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 523,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11115,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10012,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11638
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraf tentang definisi “kambing pelarian”",
+      "severity": "major",
+      "source_quote": "“scapegoat”, derived from the idea of a goat that is habitually getting out of his fence or pen, and heading away from home. Since he is always “escaping”, such a goat was called a “scapegoat”",
+      "suggested_fix": "Ganti bagian ini dengan terjemahan yang mempertahankan penjelasan etimologis bahwa istilah itu berasal dari gagasan kambing yang terus-menerus lolos dari pagar/kandangnya dan menjauh dari rumah, sehingga disebut “kambing pelarian”; jangan mengganti istilah yang sedang dijelaskan menjadi “kambing hitam”.",
+      "translation_quote": "Kata yang digunakan para penerjemah KJV, “scapegoat”, berasal dari gagasan tentang kambing yang terbiasa keluar dari pagar atau kandangnya dan pergi menjauh dari rumah. Karena ia selalu “melarikan diri”, kambing seperti itu disebut “kambing pelarian”."
+    },
+    {
+      "location": "Paragraf tentang definisi “kambing pelarian”",
+      "severity": "major",
+      "source_quote": "“a person who takes the blame for somebody else”",
+      "suggested_fix": "Gunakan istilah Indonesia yang berarti “orang yang menanggung kesalahan orang lain”, dan jelaskan bahwa perubahan makna istilah Inggris scapegoat itu menyesatkan bila diterapkan pada pemikiran Ibrani.",
+      "translation_quote": "“orang yang menanggung kesalahan orang lain”"
+    },
+    {
+      "location": "Paragraf tentang dua cara berpikir keliru dalam Kekristenan modern",
+      "severity": "major",
+      "source_quote": "the modern, evolutionized definition of “scapegoat”",
+      "suggested_fix": "Terjemahkan sebagai “definisi modern yang telah berubah” atau “berkembang” dari istilah “kambing pelarian”; jangan gunakan “kambing hitam”, yang merupakan istilah Indonesia bagi orang yang dipersalahkan.",
+      "translation_quote": "definisi modern “kambing hitam”"
+    },
+    {
+      "location": "Paragraf tentang pembenaran dan kata dasar Latin",
+      "severity": "minor",
+      "source_quote": "“justus, ‘just, proper, exact or upright’”",
+      "suggested_fix": "Perbaiki salah ketik “ketidaklurusaan” menjadi “ketidaklurusan”.",
+      "translation_quote": "“ketidaklurusaan”"
+    }
+  ],
+  "finished_at": "2026-12-09T00:31:16+00:00",
   "id": "ace71a57beb5a4f73c6b96cc47b05b43",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ind",
@@ -175,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +230,7 @@
     "total_reserved_usd": 0.091355,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "5c2dedc1d52b8ef37d1ef6fe4247e695d7600d68ea2beeace0d62167d6e8707d",
   "translation_model_actual": "gpt-6-luna"

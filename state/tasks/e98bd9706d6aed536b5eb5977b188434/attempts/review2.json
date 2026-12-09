@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 2, paragraph beginning “If we do not learn to humble ourselves…”\",\"severity\":\"major\",\"source_quote\":\"“our graceless lives will quickly deteriorate into either dead formalism or else unchecked worldliness.”\",\"suggested_fix\":\"“våra liv utan nåd kommer snabbt att urarta till antingen död formalism eller ohämmad världslighet.”\",\"translation_quote\":\"“våra nådelösa liv snabbt att urarta till antingen död formalism eller ohämmad världslighet.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 558,
+    "content_evidence_truncated": false,
+    "content_sha256": "5064edbf67ff1666c1e093aef1cafe0be74faccf4e79cd41d85cd53e43c92e08",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1063,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 912,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10018
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

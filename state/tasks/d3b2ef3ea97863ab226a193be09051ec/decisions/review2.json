@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "section.references, aria-label attribute",
+      "severity": "minor",
+      "source_quote": "aria-label=\"Footnotes\"",
+      "suggested_fix": "aria-label=\"Notas de rodapé\"",
+      "translation_quote": "aria-label=\"Footnotes\""
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

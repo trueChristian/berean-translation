@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz „Ich ertappe mich noch immer …“",
+      "severity": "major",
+      "source_quote": "“there is yet so very much more that needs weeded out. So much more time that I yet need to redeem and stop wasting.”",
+      "suggested_fix": "„… gibt es noch sehr viel mehr, das ausgemerzt werden muss. Noch so viel mehr Zeit, die ich noch auskaufen und nicht länger verschwenden muss.“",
+      "translation_quote": "„… gibt es noch sehr viel mehr, das ausgemerzt werden muss. Noch so viel mehr Zeit, die ich auskaufen und nicht verschwenden muss.“"
+    },
+    {
+      "location": "Philipper 3:7–14, erster Versblock",
+      "severity": "major",
+      "source_quote": "“I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord”",
+      "suggested_fix": "„Ja, wahrlich, ich achte alles für Verlust um der alles überragenden Erkenntnis Christi Jesu, meines Herrn, willen“",
+      "translation_quote": "„Ja, wahrlich, ich achte alles für Verlust gegenüber der alles überragenden Erkenntnis Christi Jesu, meines Herrn“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

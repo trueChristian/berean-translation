@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:46+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 3235
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 645,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2491,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1388,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3136
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 1",
-      "severity": "major",
-      "source_quote": "“the Word gives us clear guidelines”",
-      "suggested_fix": "Replace ״הדבר נותן לנו הנחיות ברורות״ with ״דבר אלוהים נותן לנו הנחיות ברורות״ to preserve the reference to the Word of God.",
-      "translation_quote": "״שהדבר נותן לנו הנחיות ברורות״"
-    },
-    {
-      "location": "Paragraph 2; Paragraph 4",
-      "severity": "major",
-      "source_quote": "“suspiciously legalistic”; “legalistic”",
-      "suggested_fix": "Use language conveying legalism, such as ״חשודים בנטייה ללגליזם״ in paragraph 2 and ״לגליסטי״ in paragraph 4, rather than ״חוקיות יתר״ and ״חוקי מדי״.",
-      "translation_quote": "״חשודים בחוקיות יתר״; ״חוקי מדי״"
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“the confusion of delusion—contented self-delusion”",
+      "suggested_fix": "Replace “בלבול של אשליה — אשליה עצמית נינוחה” with “בלבול של אשליה — אשליה עצמית שאננה” to better convey complacent self-delusion.",
+      "translation_quote": "“בלבול של אשליה — אשליה עצמית נינוחה”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:21+00:00",
   "id": "c55c3b03550f01364400fb48aee7674a",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086345,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "89471b512274f3b3cdbe5c06401e4888a14cfe7408f961ad710aad2402fd6b70",
   "translation_model_actual": "gpt-6-luna"

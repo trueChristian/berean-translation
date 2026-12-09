@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section.references, aria-label attribute\",\"severity\":\"minor\",\"source_quote\":\"aria-label=\\\"Footnotes\\\"\",\"suggested_fix\":\"aria-label=\\\"Notas de rodapé\\\"\",\"translation_quote\":\"aria-label=\\\"Footnotes\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 278,
+    "content_evidence_truncated": false,
+    "content_sha256": "1a61d66e4f2893a9c1eabddcb84f1bd7ddf9e24f070a1ed42916daf6c7d31d78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6053,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4950,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6901
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

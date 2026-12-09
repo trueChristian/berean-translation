@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "abec5766-c807-4fdf-b3f6-22e37b814926",
+    "response_id": "chatcmpl-Eszn0TwigcE0cwWpVyHbvZj4qHhXR",
+    "usage": {
+      "completion_tokens": 953,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 729,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8879
+    }
+  },
+  "received_at": "2026-12-09T00:31:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2",
+        "severity": "major",
+        "source_quote": "If we are not growing, we are, at best, dying.",
+        "suggested_fix": "Jika kita tidak bertumbuh, paling-paling kita sedang sekarat.",
+        "translation_quote": "Jika kita tidak bertumbuh, paling tidak kita sedang sekarat."
+      },
+      {
+        "location": "Paragraf 5, kutipan Amsal 11:13",
+        "severity": "major",
+        "source_quote": "A talebearer revealeth secrets",
+        "suggested_fix": "Orang yang menyebarkan kabar membuka rahasia",
+        "translation_quote": "Orang yang mengumpat membuka rahasia"
+      },
+      {
+        "location": "Puisi, baris pertama",
+        "severity": "minor",
+        "source_quote": "While pursuing things, not found on earth",
+        "suggested_fix": "Saat mengejar hal-hal yang tidak ditemukan di bumi",
+        "translation_quote": "Saat mengejar hal-hal yang bukan berasal dari bumi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

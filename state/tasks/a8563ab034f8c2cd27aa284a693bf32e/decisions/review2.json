@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац «Падение человека», предложение 2",
+      "severity": "major",
+      "source_quote": "Eternal life has again been offered through the suffering and death of Jesus to all that accept Him",
+      "suggested_fix": "Восстановить указание на средство: «Вечная жизнь вновь предложена всем, кто принимает Иисуса, через Его страдания и смерть, и получает через Него ту же невинную плоть первого Адама…»",
+      "translation_quote": "Вечная жизнь вновь предложена всем, кто принимает Иисуса и через Него получает ту же невинную плоть первого Адама"
+    },
+    {
+      "location": "Абзац «Святость», предложение 1",
+      "severity": "major",
+      "source_quote": "God became satisfied with man when restitution was made",
+      "suggested_fix": "Передать именно удовлетворение Бога, а не примирение: «Бог остался удовлетворён человеком, когда было совершено возмещение…»",
+      "translation_quote": "Бог примирился с человеком, когда было совершено возмещение"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

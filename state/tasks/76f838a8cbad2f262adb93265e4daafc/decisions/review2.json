@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Further, the Bible teaches us…”; 1 Thessalonians 5:22",
+      "severity": "major",
+      "source_quote": "“abstain (stay away from) all appearance of evil”",
+      "suggested_fix": "“সব ধরনের মন্দ থেকে বিরত থাকতে (দূরে থাকতে)”",
+      "translation_quote": "“সব ধরনের মন্দের চেহারা থেকেও বিরত থাকতে (দূরে থাকতে)”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

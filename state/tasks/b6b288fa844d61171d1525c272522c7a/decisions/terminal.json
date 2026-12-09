@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Абзац после заголовка «1. Соломон испробовал роскошь», цитата Екклесиаста 2:11",
+      "severity": "major",
+      "source_quote": "“Then I looked on all the works that my hands had wrought, … and, behold, all was vanity”",
+      "suggested_fix": "Уберите добавленную часть, которой нет в напечатанной цитате источника: «и на труд, над которым я трудился, совершая их»; сохраните многоточие в соответствующем месте.",
+      "translation_quote": "«Тогда я взглянул на все дела, которые сотворили мои руки, и на труд, над которым я трудился, совершая их, — и вот, всё суета»"
+    },
+    {
+      "location": "Абзац после заголовка «4. Соломон предался похоти», цитата Екклесиаста 7:26",
+      "severity": "major",
+      "source_quote": "“the woman, whose heart is snares and nets, and her hands as bands [fetters]”",
+      "suggested_fix": "Сохраните соответствие частей цитаты оригиналу: сердце женщины — сети и силки, её руки — оковы. Например: «женщина, сердце которой — сети и силки, а руки — оковы».",
+      "translation_quote": "«горьнее смерти женщина, потому что она — сеть, и сердце её — силки, руки её — оковы»"
+    },
+    {
+      "location": "Последний абзац, контактная информация",
+      "severity": "minor",
+      "source_quote": "“Robert Lehigh, Editor”",
+      "suggested_fix": "Переведите должность, сохранив имя: «Robert Lehigh, редактор».",
+      "translation_quote": "«Robert Lehigh, Editor»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

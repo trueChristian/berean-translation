@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,39 +67,40 @@
         },
         "total_tokens": 10326
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 547,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 441,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6835,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5732,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7382
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML অনুচ্ছেদ: “প্রভু আমাকে পরিত্রাণ দেওয়ার…”",
+      "location": "HTML, paragraph beginning “Yet, in His mercy”",
       "severity": "major",
-      "source_quote": "“a couple years after the Lord saved me and I was born again”",
-      "suggested_fix": "“প্রভু আমাকে পরিত্রাণ দেওয়ার এবং আমার নতুন জন্ম লাভের কয়েক বছর পর”",
-      "translation_quote": "“প্রভু আমাকে পরিত্রাণ দেওয়ার এবং আমি নতুন জন্ম লাভ করার কয়েক বছর পর”"
-    },
-    {
-      "location": "HTML অনুচ্ছেদ: “প্রভু আমাকে পরিত্রাণ দেওয়ার…”",
-      "severity": "major",
-      "source_quote": "“as long as they were ‘Christian’ and had no bad language or immodesty”",
-      "suggested_fix": "“যদি সেগুলো ‘খ্রিস্টীয়’ হয় এবং তাতে অশ্লীল ভাষা বা অশালীনতা না থাকে”",
-      "translation_quote": "“যদি সেগুলো ‘খ্রিস্টীয়’ হয় এবং তাতে অশ্লীল ভাষা বা অশালীনতা না থাকে”"
-    },
-    {
-      "location": "HTML অনুচ্ছেদ: “প্রভু আমাকে বই পড়ে…”",
-      "severity": "major",
-      "source_quote": "“or that I was busy about my Father’s business, whether in prayer, meditation, study of His Word, learning from the lives of men and women who loved Him and were faithful to the end, and such things?”",
-      "suggested_fix": "“নাকি আমি আমার পিতার কাজে ব্যস্ত ছিলাম—প্রার্থনা, ধ্যান, তাঁর বাক্য অধ্যয়ন, তাঁকে ভালোবেসে শেষ পর্যন্ত বিশ্বস্ত থাকা নারী-পুরুষদের জীবন থেকে শেখা, এবং এ ধরনের কাজে?”",
-      "translation_quote": "“এটা, নাকি প্রার্থনা, ধ্যান, তাঁর বাক্য অধ্যয়ন, তাঁকে ভালোবেসে শেষ পর্যন্ত বিশ্বস্ত থাকা নারী-পুরুষদের জীবন থেকে শেখা, এবং এ ধরনের কাজে আমার পিতার কাজে ব্যস্ত ছিলাম—এটা?”"
-    },
-    {
-      "location": "HTML অনুচ্ছেদ: “এখনও অনেক সময় দেখি…”",
-      "severity": "major",
-      "source_quote": "“So much more time that I yet need to redeem and stop wasting.”",
-      "suggested_fix": "“আরও অনেক সময় আছে, যেটিকে আমার এখনও কাজে লাগাতে হবে এবং নষ্ট করা বন্ধ করতে হবে।”",
-      "translation_quote": "“আরও অনেক সময় আছে, যা আমার এখনও কাজে লাগানো ও নষ্ট করা বন্ধ করা দরকার।”"
+      "source_quote": "“while yet in my unregenerated state”",
+      "suggested_fix": "“আমার নতুন জন্ম না-হওয়া অবস্থাতেই”",
+      "translation_quote": "“আমার অনুতপ্ত ও নতুন জন্ম না-হওয়া অবস্থাতেই”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:29+00:00",
   "id": "ed3f72e3fc43194af1fa3891d178a6f1",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ben",
@@ -189,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +209,7 @@
     "total_reserved_usd": 0.088588,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1136a65236173376b89db6f27d98cfcea9894ce975c248aeb13bcd0c8b730ca8",
   "translation_model_actual": "gpt-6-luna"

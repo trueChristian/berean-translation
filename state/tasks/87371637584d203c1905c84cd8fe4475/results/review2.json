@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1f630ef-7920-4ecf-aaa7-8342092c12d0",
+    "response_id": "chatcmpl-Eszm7B34EP03pzGCs4ZIX3z8V11iR",
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17027
+    }
+  },
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo che inizia «Di recente ho ascoltato un messaggio…» e risposta successiva di DS",
+        "severity": "major",
+        "source_quote": "“the tail is wagging the dog, instead of the dog wagging the tail.” … “that is what you mean by the tail wagging the dog.”",
+        "suggested_fix": "Nel primo paragrafo: «la coda che scodinzola il cane, invece del cane che scodinzola la coda». Nella risposta di DS: «Immagino che sia questo che intendi con la coda che scodinzola il cane».",
+        "translation_quote": "«il cane che scodinzola la coda, invece della coda che scodinzola il cane» … «Immagino che sia questo che intendi con il cane che scodinzola la coda»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

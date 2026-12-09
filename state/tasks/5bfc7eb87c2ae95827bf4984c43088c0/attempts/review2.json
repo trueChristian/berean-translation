@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Editor’s note, quotation from Simpson\",\"severity\":\"minor\",\"source_quote\":\"“means ‘called out,’”\",\"suggested_fix\":\"«означает „призванные“»\",\"translation_quote\":\"«означает „вызванные“»\"},{\"location\":\"Paragraph beginning “The article in the most recent Remnant”\",\"severity\":\"minor\",\"source_quote\":\"“they get caught up by the spirit of homesteading or something similar”\",\"suggested_fix\":\"«или увлекаются идеей автономного хозяйства на своей земле либо чем-то подобным»\",\"translation_quote\":\"«или увлекаются духом жизни на своей земле либо чем-то подобным»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 820,
+    "content_evidence_truncated": false,
+    "content_sha256": "0a109d5b881ad65676dff02c9aab1944bef728b31833e6f6c98daaeea1bb7b86",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1011,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 831,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5083,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3980,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6094
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

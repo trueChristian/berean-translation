@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה 1\",\"severity\":\"major\",\"source_quote\":\"“churches, ministers, and faithful brethren”\",\"suggested_fix\":\"„כנסיות, אנשי כמורה ואחים נאמנים“\",\"translation_quote\":\"„כנסיות, שרים ואחים נאמנים“\"},{\"location\":\"פסקה 4\",\"severity\":\"major\",\"source_quote\":\"“Just walking into their worship service was such a comfort to us.”\",\"suggested_fix\":\"„עצם הכניסה לטקס התפילה שלהם הייתה לנו מנחמת כל כך.“\",\"translation_quote\":\"„עצם הכניסה לתפילה שלהם הייתה לנו מנחמת כל כך.“\"},{\"location\":\"פסקה 4\",\"severity\":\"major\",\"source_quote\":\"“Worshiping with them and experiencing their hospitality blessed us beyond words.”\",\"suggested_fix\":\"„השתתפות בפולחן איתם וחוויית הכנסת האורחים שלהם בירכו אותנו מעבר למילים.“\",\"translation_quote\":\"„ההשתתפות בתפילה איתם וחוויית הכנסת האורחים שלהם בירכו אותנו מעבר למילים.“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1159,
+    "content_evidence_truncated": false,
+    "content_sha256": "059848cff87ee3471cef9b1bb77295b851134126cdfdfe0ad09908a9574a6540",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 773,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4817
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

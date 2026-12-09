@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00d2909a-4358-4920-8bca-5509a612bbfa",
+    "response_id": "chatcmpl-Eszm3P9mmJeQGCXwQrqcbErz6NflW",
+    "usage": {
+      "completion_tokens": 857,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 696,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6064,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8024
+    }
+  },
+  "received_at": "2026-12-09T00:31:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Closing paragraph",
+        "severity": "minor",
+        "source_quote": "May that love flame in you as you read this issue of <em>The Heartbeat of the Remnant!</em>",
+        "suggested_fix": "<p>এই সংখ্যাটি পড়ার সময় <em>The Heartbeat of the Remnant</em>-এর সেই ভালোবাসার শিখা আপনার মধ্যে জ্বলে উঠুক! ~ভাই ডিন</p>",
+        "translation_quote": "<em>এই সংখ্যাটি পড়ার সময় সেই ভালোবাসার শিখা আপনার মধ্যে জ্বলে উঠুক!</em> ~ভাই ডিন"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

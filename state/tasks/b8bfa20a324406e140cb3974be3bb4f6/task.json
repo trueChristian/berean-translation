@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 9118
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 809,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 771,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6313,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5210,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7122
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Párrafo sobre las condenas de Ken Miller",
-      "severity": "major",
-      "source_quote": "The laws that led to Ken’s convictions weren’t even laws five years ago.",
-      "suggested_fix": "Las leyes que llevaron a las condenas de Ken ni siquiera eran leyes hace cinco años.",
-      "translation_quote": "Las leyes que llevaron a las condenas de Ken ni siquiera existían hace cinco años."
-    },
-    {
-      "location": "Párrafo sobre la detención de Bonhoeffer",
-      "severity": "major",
-      "source_quote": "Bonhoeffer was arrested and executed as a spy in a conspiracy attempt to kill Hitler.",
-      "suggested_fix": "Finalmente, Bonhoeffer fue arrestado y ejecutado como espía por su participación en una conspiración para matar a Hitler.",
-      "translation_quote": "Finalmente, Bonhoeffer fue arrestado y ejecutado por ser espía en una conspiración para matar a Hitler."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T00:31:18+00:00",
   "id": "b8bfa20a324406e140cb3974be3bb4f6",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "spa",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.08881,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b286ddc67f05c06d65f4b9727c3414f107a8fdd0ce62b42b56de0960ddeba500",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "09aaeca9-05a3-408a-88ae-7a4fb6ceb6f6",
+    "response_id": "chatcmpl-Eszm3t1AdKGjDVTTGwhILL8jHeT9e",
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 772,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8921,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7818,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9911
+    }
+  },
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «في الحب الحقيقي رقة…»",
+        "severity": "minor",
+        "source_quote": "the heavenly sacrament of wedded hearts",
+        "suggested_fix": "استبدل «في سرّ القلوب المتزوجة السماوي» بـ«في سرّ القلوب المتحدة برباط الزواج المقدس» لتوضيح صورة اتحاد الزوجين.",
+        "translation_quote": "في سرّ القلوب المتزوجة السماوي"
+      },
+      {
+        "location": "Paragraph beginning «في الحب الحقيقي رقة…»",
+        "severity": "minor",
+        "source_quote": "the minor chord in a great melody",
+        "suggested_fix": "استبدل «كالنغمة الصغرى في لحن عظيم» بـ«كالتآلف الموسيقي الصغير في لحن عظيم» لنقل المصطلح الموسيقي بدقة أكبر.",
+        "translation_quote": "كالنغمة الصغرى في لحن عظيم"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

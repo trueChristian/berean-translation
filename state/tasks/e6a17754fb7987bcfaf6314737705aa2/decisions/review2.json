@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "पैराग्राफ़: “आखिरकार वह बुराई…”",
+      "severity": "minor",
+      "source_quote": "“one of the great female teachers”",
+      "suggested_fix": "“प्रमुख महिला शिक्षकों में से एक”",
+      "translation_quote": "“एक बड़ी महिला शिक्षक”"
+    },
+    {
+      "location": "पैराग्राफ़: “बर्मा के मौलमीन पहुँचने…”",
+      "severity": "minor",
+      "source_quote": "“the patroness of the gold beads”",
+      "suggested_fix": "“सोने के मनकों की संरक्षिका बहन”",
+      "translation_quote": "“उस सोने के मनकों वाली बहन”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 2402
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 491,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 459,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1924,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 821,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2415
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, first paragraph",
-      "severity": "major",
-      "source_quote": "you shall not receive the truly existent Father",
-      "suggested_fix": "Byt «den sanne Fadern» mot «den verkligt existerande Fadern» för att bevara betydelsen av truly existent.",
-      "translation_quote": "ska ni inte ta emot den sanne Fadern"
-    },
-    {
-      "location": "HTML, andra stycket",
-      "severity": "minor",
-      "source_quote": "receives one to relate to him as a father",
-      "suggested_fix": "Ändra till «får någon som han kan betrakta som sin far» så att relationen uttrycks idiomatiskt på svenska.",
-      "translation_quote": "får någon som är honom som en far"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T00:31:19+00:00",
   "id": "be7e34c10ccff2d03402b278b0b7e0e7",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "swe",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.085983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5eee393f3e7be24fadb99b32b158d36a0fd0d646f128f314d18b4bb9fd3abe58",
   "translation_model_actual": "gpt-6-luna"

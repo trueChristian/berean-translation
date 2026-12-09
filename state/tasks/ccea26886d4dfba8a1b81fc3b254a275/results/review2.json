@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "81732933-864d-438e-8a69-c9852e8521e2",
+    "response_id": "chatcmpl-EszmKCMe1YAdeTKgI0ixjRfOtYiKw",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4683,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3580,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5286
+    }
+  },
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 5",
+        "severity": "minor",
+        "source_quote": "We would like to begin offering our messages on regular CD.",
+        "suggested_fix": "আমরা আমাদের বার্তাগুলো সাধারণ সিডিতে দেওয়া শুরু করতে চাই।",
+        "translation_quote": "আমরা আমাদের বার্তাগুলো নিয়মিত সিডিতে দেওয়া শুরু করতে চাই।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

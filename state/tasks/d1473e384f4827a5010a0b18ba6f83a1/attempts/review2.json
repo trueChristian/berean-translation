@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first reference to the magazine title\",\"severity\":\"minor\",\"source_quote\":\"old issues of <em>The Heartbeat of the Remnant</em>\",\"suggested_fix\":\"...παλιά τεύχη του περιοδικού <em>Ο παλμός του Υπολοίπου</em>.\",\"translation_quote\":\"παλιά τεύχη του <em>Ο παλμός του Υπολοίπου</em>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "c28917d8d5cc4f312a9679ef43c16c2c6426b21e6599668a6dc81f917156a87b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 949,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 819,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 19972
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

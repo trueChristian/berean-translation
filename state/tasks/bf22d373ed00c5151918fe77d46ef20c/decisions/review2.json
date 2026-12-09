@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraphe 1",
+      "severity": "major",
+      "source_quote": "“the rocky highlands are noted for raising fish, geese, horses, and cattle.”",
+      "suggested_fix": "« les hautes terres rocheuses sont réputées pour l’élevage des oies, des chevaux et des bovins »",
+      "translation_quote": "« les hautes terres rocheuses sont réputées pour l’élevage des poissons, des oies, des chevaux et des bovins »"
+    },
+    {
+      "location": "Article, paragraphe 2",
+      "severity": "minor",
+      "source_quote": "“a people who based their life on the teachings of Jesus and left a shining testimony of grace.”",
+      "suggested_fix": "« un peuple qui fondait sa vie sur les enseignements de Jésus et laissait un témoignage éclatant de la grâce »",
+      "translation_quote": "« un peuple qui fondait sa vie sur les enseignements de Jésus et rendait un témoignage éclatant de la grâce »"
+    },
+    {
+      "location": "Article, paragraphe 5",
+      "severity": "major",
+      "source_quote": "“The Prince-Bishops of Basel”",
+      "suggested_fix": "« Les princes-évêques de Bâle »",
+      "translation_quote": "« Les princes-évêques de Bâle »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

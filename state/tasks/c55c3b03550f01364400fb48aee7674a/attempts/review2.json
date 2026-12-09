@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“the confusion of delusion—contented self-delusion”\",\"suggested_fix\":\"Replace “בלבול של אשליה — אשליה עצמית נינוחה” with “בלבול של אשליה — אשליה עצמית שאננה” to better convey complacent self-delusion.\",\"translation_quote\":\"“בלבול של אשליה — אשליה עצמית נינוחה”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 495,
+    "content_evidence_truncated": false,
+    "content_sha256": "96d78b477f482aa0c748cd1642411e5c748f2a8e6e68ac227d14c0f3b322a025",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3136
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

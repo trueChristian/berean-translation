@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة التي تبدأ «إن المظهر المفتول العضلات...»؛ اقتباس 2بطرس 2:10\",\"severity\":\"major\",\"source_quote\":\"“But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous are they, self-willed, they are not afraid to speak evil of dignities.”\",\"suggested_fix\":\"«ولكن خصوصًا الذين يسيرون وراء الجسد في شهوة النجاسة ويستهينون بالسلطان. إنهم جسورون، معجبون بأنفسهم، لا يخافون أن يتكلموا بالسوء على ذوي المناصب»؛ مع الإبقاء على مرجع الآية 2بط 2:10.\",\"translation_quote\":\"«ولكن خصوصًا الذين يذهبون وراء الجسد في شهوة النجاسة، ويستهينون بالسيادة. جسورون، معجبون بأنفسهم، لا يخافون أن يفتروا على ذوي المجد».\"},{\"location\":\"الفقرة الأخيرة؛ اقتباس 1بطرس 3:3\",\"severity\":\"major\",\"source_quote\":\"“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel; but let it be the hidden man of the heart, in that which is not corruptible, even the ornament of a meek and quiet spirit, which is in the sight of God of great price.”\",\"suggested_fix\":\"ترجمة الاقتباس بما يحفظ معنى أن زينة المرأة لا تكون في المظهر الخارجي من ضفر الشعر ولبس الذهب وارتداء الثياب، بل في إنسان القلب الخفي غير الفاسد، أي زينة الروح الوديع الهادئ، الغالية جدًا في نظر الله؛ مثلًا: «ولا تكن زينتكن الزينة الخارجية من ضفر الشعر والتحلي بالذهب ولبس الثياب، بل إنسان القلب الخفي، في زينة الروح الوديع الهادئ غير الفاسد، الذي هو قدام الله كثير الثمن».\",\"translation_quote\":\"«ولا تكن زينتكن الزينة الخارجية من ضفر الشعر والتحلي بالذهب ولبس الثياب، بل إنسان القلب الخفي، في العديمة الفساد، زينة الروح الوديع الهادئ، الذي هو قدام الله كثير الثمن».\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2472,
+    "content_evidence_truncated": false,
+    "content_sha256": "fa250247a3067ae741c7f338d5836a932544d2f10f203f39620e16a9ffbef17d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 531,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5242,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5239,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5773
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

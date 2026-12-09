@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “DS: Well, I have always been very careful…”",
+      "severity": "major",
+      "source_quote": "“if they have surrendered their will”",
+      "suggested_fix": "Replace “amejisalimisha kwa mapenzi yake mwenyewe” with “amejisalimisha kwa Mungu” or “amemkabidhi Mungu mapenzi yake” to convey surrendering one’s will to God.",
+      "translation_quote": "“ikiwa amejisalimisha kwa mapenzi yake mwenyewe”"
+    },
+    {
+      "location": "Paragraphs beginning “Exactly! But this particular young lady…”; “To be honest, that is a great concern…”; and “I had some of those childhood experiences…”",
+      "severity": "major",
+      "source_quote": "“clearing one’s conscience—as this girl did by confessing a sin”; “when they clear their conscience of a bad deed”; “childhood experiences of clearing my conscience”",
+      "suggested_fix": "In each instance, replace “kutakasa dhamiri” with wording such as “kuondoa hatia moyoni” or “kutuliza dhamiri” to distinguish relief after confessing a sin from spiritual transformation.",
+      "translation_quote": "“kutakasa dhamiri ya mtu”; “kutakasa dhamiri zao baada ya tendo baya”; “kutakasa dhamiri yangu”"
+    },
+    {
+      "location": "Paragraphs beginning “Exactly! But this particular young lady…” and “To be honest, that is a great concern…”",
+      "severity": "major",
+      "source_quote": "“dying to self”; “die to self and take up the cross to follow Jesus”",
+      "suggested_fix": "Render “dying to self” as “kujikana nafsi” (and “die completely to self” as “kujikana nafsi kabisa”), rather than wording that suggests the soul itself dies.",
+      "translation_quote": "“kufa kwa nafsi”; “kufa kabisa kwa nafsi na kuuchukua msalaba ili kumfuata Yesu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 애즈베리의 사역과 자기희생을 묘사하는 문단\",\"severity\":\"minor\",\"source_quote\":\"The demands he made were of himself.\",\"suggested_fix\":\"그가 요구한 것은 자신에게 한 것이었습니다.\",\"translation_quote\":\"그가 요구한 것은 자신에게서 나와야 했습니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 387,
+    "content_evidence_truncated": false,
+    "content_sha256": "092fbdfff876a01d6642e9a6c6dbd761bcf14e66000d547199b60c7f4be61c08",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 616,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6876
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

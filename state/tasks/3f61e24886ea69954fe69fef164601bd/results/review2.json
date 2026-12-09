@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc25c91f-2f88-4b11-a525-e29996f69e25",
+    "response_id": "chatcmpl-EszmPfPYOekaxzsyffVXEgSoTxbHR",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8586,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7483,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9339
+    }
+  },
+  "received_at": "2026-12-09T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, абзац о действии Духа в американской церкви",
+        "severity": "minor",
+        "source_quote": "the American church in the 21<sup>st</sup> century",
+        "suggested_fix": "Заменить на «в американской церкви XXI века».",
+        "translation_quote": "в американской церкви XXI<sup>го</sup> века"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

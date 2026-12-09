@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "434c776a-7882-4fc0-879d-8970d6ebdb1e",
+    "response_id": "chatcmpl-Eszn7Itj4zXtsnjYFdk9DsaPDoeO6",
+    "usage": {
+      "completion_tokens": 355,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5955
+    }
+  },
+  "received_at": "2026-12-09T00:31:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraphe commençant « Transposons aujourd’hui… »",
+        "severity": "minor",
+        "source_quote": "Sometimes we lose our vision in the daily round of duties.",
+        "suggested_fix": "Parfois, le train-train quotidien des tâches nous fait perdre de vue notre objectif.",
+        "translation_quote": "Parfois, le train-train quotidien des tâches nous fait perdre de vue notre vision."
+      },
+      {
+        "location": "HTML, citation de Galates 5:22-26",
+        "severity": "minor",
+        "source_quote": "long-suffering, gentleness, goodness, faith, meekness, temperance",
+        "suggested_fix": "la patience, la douceur, la bonté, la fidélité, la douceur humble, la maîtrise de soi",
+        "translation_quote": "la patience, la douceur, la bonté, la foi, la mansuétude, la maîtrise de soi"
+      },
+      {
+        "location": "HTML, paragraphe « It would probably be a revelation… »",
+        "severity": "minor",
+        "source_quote": "Then we need to be willing to get up on the operating table",
+        "suggested_fix": "Ensuite, nous devons être prêtes à monter sur la table d’opération",
+        "translation_quote": "Ensuite, nous devons être prêtes à nous installer sur la table d’opération"
+      },
+      {
+        "location": "HTML, paragraphe final",
+        "severity": "minor",
+        "source_quote": "wholly acceptable unto the Lord which is [my] reasonable service.",
+        "suggested_fix": "entièrement agréable au Seigneur, ce qui est [mon] culte raisonnable.",
+        "translation_quote": "entièrement agréable au Seigneur, ce qui est [mon] culte raisonnable"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

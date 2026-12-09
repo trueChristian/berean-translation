@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"תשובת העורך, ציטוט ההתגלות כ״ב 17\",\"severity\":\"major\",\"source_quote\":\"And let him that heareth say, Come.\",\"suggested_fix\":\"והשומע יאמר: בוא!\",\"translation_quote\":\"והאומר: שמעתי, יאמר: בוא!\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 326,
+    "content_evidence_truncated": false,
+    "content_sha256": "bfaa976bccc4667e003aa64d903bcb91bf65a0c1ac626ce023447d21f9b05840",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 495,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5144,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4041,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5741
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b91c67bd-8351-4204-af22-d3d44e39f1a5",
+    "response_id": "chatcmpl-EszmUVXVjIUppuxTfzhJu7asiMeuu",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5266,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4163,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6202
+    }
+  },
+  "received_at": "2026-12-09T00:31:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Editor’s reply, final paragraph",
+        "severity": "minor",
+        "source_quote": "“freedom from the world’s fashions and pomp”",
+        "suggested_fix": "Replace “mitindo na majivuno ya ulimwengu” with “mitindo na maonyesho ya kujionyesha ya ulimwengu” to convey “pomp” as ostentation.",
+        "translation_quote": "“uhuru kutokana na mitindo na majivuno ya ulimwengu”"
+      },
+      {
+        "location": "Reader letter about marriage, first paragraph",
+        "severity": "minor",
+        "source_quote": "“the spirit of homesteading or something similar”",
+        "suggested_fix": "Use wording that conveys the homesteading movement or lifestyle, for example “mtazamo wa kuishi maisha ya kujitegemea nyumbani au jambo linalofanana na hilo.”",
+        "translation_quote": "“mtazamo wa kujitosheleza kwa kujenga makazi yao wenyewe au jambo linalofanana na hilo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 6089
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة 7، كلام الطبيب",
-      "severity": "major",
-      "source_quote": "“The Lord brought you to my country to serve my people in the name of Christ”",
-      "suggested_fix": "«لقد أحضرك الرب إلى بلدي لتخدم شعبي باسم المسيح»",
-      "translation_quote": "«لقد أحضر الربّك إلى بلدي لتخدم شعبي باسم المسيح»"
     },
     {
-      "location": "الفقرة 12",
-      "severity": "major",
-      "source_quote": "“God, in His gracious and sovereign will”",
-      "suggested_fix": "«شجّع الله، بمشيئته الصالحة والسيادية، أكثر من 2,000 شخص»",
-      "translation_quote": "«شجّع الله، بمشيئته الصالحة والسيدة، أكثر من 2,000 شخص»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 75,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4260,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3157,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4335
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "الفقرة 4",
+      "severity": "major",
+      "source_quote": "“May I help you?”",
+      "suggested_fix": "«هل يمكنني مساعدتك؟»",
+      "translation_quote": "«هل يمكنني مساعدتكما؟»"
+    }
+  ],
+  "finished_at": "2026-12-09T00:31:26+00:00",
   "id": "e29160f8a71a01df83946b4b3f2172fa",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ara",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087325,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0e785e287a365f9208aae7cd037e3736c480c79974044e0c8d2d6652a7fafef9",
   "translation_model_actual": "gpt-6-luna"

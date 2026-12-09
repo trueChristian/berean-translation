@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aba6691c-18b7-47c3-bc28-a29469470dbe",
+    "response_id": "chatcmpl-EszmGA7oZEeP4fXEFkd9V8uA66CXZ",
+    "usage": {
+      "completion_tokens": 925,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5558,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4455,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6483
+    }
+  },
+  "received_at": "2026-12-09T00:31:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Romans 12:1b quotation",
+        "severity": "minor",
+        "source_quote": "“a living sacrifice, wholly acceptable unto the Lord”",
+        "suggested_fix": "„ein lebendiges Opfer [zu sein], das dem Herrn ganz wohlgefällig ist“",
+        "translation_quote": "„ein lebendiges Opfer [zu sein], heilig und Gott wohlgefällig“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

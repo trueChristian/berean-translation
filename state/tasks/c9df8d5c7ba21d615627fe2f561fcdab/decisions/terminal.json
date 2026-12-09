@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문, “The Story of the Scapegoat,” 문단 7 (레위기 16:21 인용)",
+      "severity": "major",
+      "source_quote": "“all their transgressions in all their sins”",
+      "suggested_fix": "인용을 “그들의 모든 죄 가운데 있는 모든 범죄”처럼 옮겨 ‘범죄’와 ‘죄’의 구분을 보존하십시오.",
+      "translation_quote": "“그들의 모든 죄를 그 모든 죄악과 함께”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

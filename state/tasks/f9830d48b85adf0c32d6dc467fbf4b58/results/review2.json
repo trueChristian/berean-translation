@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9cd5931-8a98-4c1e-8597-a6cf26b7d96b",
+    "response_id": "chatcmpl-Eszn3pT6jroizInUPTOq4D6m5zlsC",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8500,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7397,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9325
+    }
+  },
+  "received_at": "2026-12-09T00:31:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section “Vermijd eten in de avond”, first paragraph",
+        "severity": "minor",
+        "source_quote": "There are a number of problems with eating in the evenings.",
+        "suggested_fix": "Er kleven een aantal problemen aan eten in de avond.",
+        "translation_quote": "Avondeten brengt een aantal problemen met zich mee."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

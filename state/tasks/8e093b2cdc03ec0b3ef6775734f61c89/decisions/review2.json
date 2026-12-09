@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 2, paragraph 1",
+      "severity": "major",
+      "source_quote": "“salvation is by grace through faith that works (notice it’s not faith plus works.)”",
+      "suggested_fix": "Οι Αναβαπτιστές τονίζουν ότι η σωτηρία είναι διά της χάρης, μέσω πίστης που ενεργεί (προσέξτε ότι δεν πρόκειται για πίστη συν έργα).",
+      "translation_quote": "«η σωτηρία είναι διά της χάρης, μέσω πίστης που ενεργεί (προσέξτε ότι δεν πρόκειται για πίστη όχι πίστη συν έργα.)»"
+    },
+    {
+      "location": "Section 1, item c",
+      "severity": "minor",
+      "source_quote": "“the observance of feet washing”",
+      "suggested_fix": "«την τήρηση της νίψης των ποδιών»",
+      "translation_quote": "«της τέλεσης […] του νιπτήρα των ποδιών»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

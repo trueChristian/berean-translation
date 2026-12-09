@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 14867
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 541,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 509,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10146,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9043,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10687
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning «تذهب تأملاتي»",
-      "severity": "major",
-      "source_quote": "I remember the account of unseen forces recorded in II Kings 6:8-17.",
-      "suggested_fix": "أتذكر إحدى الروايات المفضلة لدي عن القوى غير المنظورة، المسجلة في الملوك الثاني ٦:٨-١٧.",
-      "translation_quote": "أتذكر قصة القوى غير المنظورة المسجلة في الملوك الثاني ٦:٨-١٧."
-    },
-    {
-      "location": "Section «الأشرار من البشر»",
-      "severity": "major",
-      "source_quote": "Many wicked humans are used by these unseen hosts to attack and destroy God’s work and His people.",
-      "suggested_fix": "وتستخدم هذه الجموع غير المنظورة كثيرًا من البشر الأشرار لمهاجمة عمل الله وشعبه وتدميرهما.",
-      "translation_quote": "ويستخدم هذه الجموع غير المنظورة كثيرًا من البشر الأشرار لمهاجمة عمل الله وشعبه وتدميرهما."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T00:31:27+00:00",
   "id": "e6430f90051a47f0633ed2e8b3760fa0",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ara",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.091045,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "f2c3bb40c54c8d70e8e8b73dbc3c21e9010ac1a36eec513f1b6da7966eb02513",
   "translation_model_actual": "gpt-6-luna"

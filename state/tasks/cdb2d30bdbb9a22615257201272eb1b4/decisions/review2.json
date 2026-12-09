@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « Chaque jour, je suis davantage convaincu… »",
+      "severity": "minor",
+      "source_quote": "« reevaluate our trust in the words of Jesus—and then give them a try! »",
+      "suggested_fix": "« réévalue la confiance que nous plaçons dans les paroles de Jésus — puis les mette en pratique ! »",
+      "translation_quote": "« réévalue la confiance que nous plaçons dans les paroles de Jésus — puis les mette à l’épreuve ! »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

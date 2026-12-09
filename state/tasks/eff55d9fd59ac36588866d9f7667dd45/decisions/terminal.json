@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang jumlah umat dan pendeta pada akhir pelayanan Asbury",
+      "severity": "major",
+      "source_quote": "“there were over 200,000 Methodist believers and almost 8,000 ministers”",
+      "suggested_fix": "Ganti “hampir 8.000 pelayan” dengan “hampir 8.000 pendeta” agar merujuk pada para pelayan agama, bukan pelayan secara umum.",
+      "translation_quote": "“terdapat lebih dari 200.000 umat Metodis dan hampir 8.000 pelayan”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

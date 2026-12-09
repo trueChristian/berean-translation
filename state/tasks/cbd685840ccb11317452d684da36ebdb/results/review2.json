@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c8b0d669-dd90-4808-b1fa-ac8597e1d455",
+    "response_id": "chatcmpl-EszmSldUQyFdMiF6vu6EG5ecCF7ll",
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 755,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4246,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3143,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5112
+    }
+  },
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "پہلا پیراگراف، تفتیش کار کا اقتباس",
+        "severity": "minor",
+        "source_quote": "“...a goat head the other day.”",
+        "suggested_fix": "”...اور کچھ دن پہلے بکری کا سر بھی ملا۔“",
+        "translation_quote": "”...اور دوسرے دن بکری کا سر بھی ملا۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

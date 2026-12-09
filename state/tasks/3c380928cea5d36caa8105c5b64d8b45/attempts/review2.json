@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"h2, “Make Yourself Accountable”\",\"severity\":\"minor\",\"source_quote\":\"Make Yourself Accountable\",\"suggested_fix\":\"책임을 다하도록 도움을 받으라\",\"translation_quote\":\"책임을 나누라\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 280,
+    "content_evidence_truncated": false,
+    "content_sha256": "dfd37b675934a1241145c611fc3d1f28b90b057f0ce3614f58f07cb2ab4ebd0c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9657
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

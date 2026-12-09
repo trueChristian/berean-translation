@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cae2917-e18d-4ed9-8434-ca9beaaafcfe",
+    "response_id": "chatcmpl-EszmHGOyjoTEUxMAwLvm4Vfo0fAys",
+    "usage": {
+      "completion_tokens": 75,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4260,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3157,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4335
+    }
+  },
+  "received_at": "2026-12-09T00:31:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة 4",
+        "severity": "major",
+        "source_quote": "“May I help you?”",
+        "suggested_fix": "«هل يمكنني مساعدتك؟»",
+        "translation_quote": "«هل يمكنني مساعدتكما؟»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

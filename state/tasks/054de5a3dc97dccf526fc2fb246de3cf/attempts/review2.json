@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heinrich’s report, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“no night-revelers”\",\"suggested_fix\":\"Replace «νυχτοπερπατητές» with «γλεντοκόποι της νύχτας» to convey reveling rather than simply walking at night.\",\"translation_quote\":\"«νυχτοπερπατητές»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "59cc71e2efc37f9b2802920165ccb9ed742fd309de9aa78e3a180531ad139b43",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 893,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7451,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6348,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8344
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading: Cut Out Sugar and Refined Grains\",\"severity\":\"minor\",\"source_quote\":\"Cut Out Sugar and Refined Grains\",\"suggested_fix\":\"Αποφύγετε τη ζάχαρη και τα επεξεργασμένα δημητριακά\",\"translation_quote\":\"Περιορίστε τη ζάχαρη και τα επεξεργασμένα δημητριακά\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 426,
+    "content_evidence_truncated": false,
+    "content_sha256": "28354ba808e5e4b436aebf4464e541472eb3c10e94c7ba7bd1436fd405778dbe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 553,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10422,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9319,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11099
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

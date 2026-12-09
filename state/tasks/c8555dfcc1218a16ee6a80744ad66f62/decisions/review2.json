@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Die artikel in die jongste uitgawe”",
+      "severity": "minor",
+      "source_quote": "“they get caught up by the spirit of homesteading or something similar”",
+      "suggested_fix": "Replace “die gees van selfvoorsiening op ’n plaas” with “die gees van plaas-selfvoorsiening” to retain the reference to homesteading as a lifestyle.",
+      "translation_quote": "“hulle raak vasgevang in die gees van selfvoorsiening op ’n plaas of iets soortgelyks”"
+    },
+    {
+      "location": "Editor’s reply, final sentence",
+      "severity": "minor",
+      "source_quote": "“We rejoice as He grafts His Word and teachings into our life.”",
+      "suggested_fix": "Replace “in ons lewe inent” with “in ons lewe inplant” for a more natural rendering of the metaphor.",
+      "translation_quote": "“Ons verheug ons wanneer Hy Sy Woord en leringe in ons lewe inent.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

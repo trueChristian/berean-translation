@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primeros dos párrafos",
+      "severity": "minor",
+      "source_quote": "“the question of covering the female head in public”; “the question of covering the female head came right at the same time”",
+      "suggested_fix": "Cambiar «cubrirse la cabeza las mujeres» por «que las mujeres se cubrieran la cabeza» en ambas apariciones.",
+      "translation_quote": "«la cuestión de cubrirse la cabeza las mujeres en público»; «la cuestión de cubrirse la cabeza las mujeres surgiera»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

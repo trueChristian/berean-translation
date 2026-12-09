@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 1\",\"severity\":\"minor\",\"source_quote\":\"Such a ghastly report really sobered me.\",\"suggested_fix\":\"Μια τόσο φρικτή αναφορά με συνετίσε πραγματικά.\",\"translation_quote\":\"Μια τόσο φρικτή αναφορά με συνετίζει πραγματικά.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 391,
+    "content_evidence_truncated": false,
+    "content_sha256": "e7321b67c093a321b669f60c32f85db4a8634f423f39b34d8fedebc6a9e1ec8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 682,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 578,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4691,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3588,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5373
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

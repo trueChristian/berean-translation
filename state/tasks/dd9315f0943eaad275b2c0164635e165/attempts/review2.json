@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Absatz „Ich ertappe mich noch immer …“\",\"severity\":\"major\",\"source_quote\":\"“there is yet so very much more that needs weeded out. So much more time that I yet need to redeem and stop wasting.”\",\"suggested_fix\":\"„… gibt es noch sehr viel mehr, das ausgemerzt werden muss. Noch so viel mehr Zeit, die ich noch auskaufen und nicht länger verschwenden muss.“\",\"translation_quote\":\"„… gibt es noch sehr viel mehr, das ausgemerzt werden muss. Noch so viel mehr Zeit, die ich auskaufen und nicht verschwenden muss.“\"},{\"location\":\"Philipper 3:7–14, erster Versblock\",\"severity\":\"major\",\"source_quote\":\"“I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord”\",\"suggested_fix\":\"„Ja, wahrlich, ich achte alles für Verlust um der alles überragenden Erkenntnis Christi Jesu, meines Herrn, willen“\",\"translation_quote\":\"„Ja, wahrlich, ich achte alles für Verlust gegenüber der alles überragenden Erkenntnis Christi Jesu, meines Herrn“\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1078,
+    "content_evidence_truncated": false,
+    "content_sha256": "71ac928ed9356c5900fa69a8ce9d79a9502e027d523f8afabf7ec411728179a3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 262,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6532
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

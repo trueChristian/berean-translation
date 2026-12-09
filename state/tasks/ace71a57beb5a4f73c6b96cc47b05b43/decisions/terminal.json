@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf tentang definisi “kambing pelarian”",
+      "severity": "major",
+      "source_quote": "“scapegoat”, derived from the idea of a goat that is habitually getting out of his fence or pen, and heading away from home. Since he is always “escaping”, such a goat was called a “scapegoat”",
+      "suggested_fix": "Ganti bagian ini dengan terjemahan yang mempertahankan penjelasan etimologis bahwa istilah itu berasal dari gagasan kambing yang terus-menerus lolos dari pagar/kandangnya dan menjauh dari rumah, sehingga disebut “kambing pelarian”; jangan mengganti istilah yang sedang dijelaskan menjadi “kambing hitam”.",
+      "translation_quote": "Kata yang digunakan para penerjemah KJV, “scapegoat”, berasal dari gagasan tentang kambing yang terbiasa keluar dari pagar atau kandangnya dan pergi menjauh dari rumah. Karena ia selalu “melarikan diri”, kambing seperti itu disebut “kambing pelarian”."
+    },
+    {
+      "location": "Paragraf tentang definisi “kambing pelarian”",
+      "severity": "major",
+      "source_quote": "“a person who takes the blame for somebody else”",
+      "suggested_fix": "Gunakan istilah Indonesia yang berarti “orang yang menanggung kesalahan orang lain”, dan jelaskan bahwa perubahan makna istilah Inggris scapegoat itu menyesatkan bila diterapkan pada pemikiran Ibrani.",
+      "translation_quote": "“orang yang menanggung kesalahan orang lain”"
+    },
+    {
+      "location": "Paragraf tentang dua cara berpikir keliru dalam Kekristenan modern",
+      "severity": "major",
+      "source_quote": "the modern, evolutionized definition of “scapegoat”",
+      "suggested_fix": "Terjemahkan sebagai “definisi modern yang telah berubah” atau “berkembang” dari istilah “kambing pelarian”; jangan gunakan “kambing hitam”, yang merupakan istilah Indonesia bagi orang yang dipersalahkan.",
+      "translation_quote": "definisi modern “kambing hitam”"
+    },
+    {
+      "location": "Paragraf tentang pembenaran dan kata dasar Latin",
+      "severity": "minor",
+      "source_quote": "“justus, ‘just, proper, exact or upright’”",
+      "suggested_fix": "Perbaiki salah ketik “ketidaklurusaan” menjadi “ketidaklurusan”.",
+      "translation_quote": "“ketidaklurusaan”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

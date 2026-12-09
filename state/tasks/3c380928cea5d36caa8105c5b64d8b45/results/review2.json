@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "01167022-4c83-426a-be66-0d98dde9d3ce",
+    "response_id": "chatcmpl-EszmnBMCUHpBqjtavIDzuaworP3yP",
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8990,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7887,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9657
+    }
+  },
+  "received_at": "2026-12-09T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "h2, “Make Yourself Accountable”",
+        "severity": "minor",
+        "source_quote": "Make Yourself Accountable",
+        "suggested_fix": "책임을 다하도록 도움을 받으라",
+        "translation_quote": "책임을 나누라"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

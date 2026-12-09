@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fed1eca4-603e-4e44-8410-1cbaaffa3b5b",
+    "response_id": "chatcmpl-EszmJLAC8Rq9TbueE81k02Kv8cniH",
+    "usage": {
+      "completion_tokens": 342,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4751
+    }
+  },
+  "received_at": "2026-12-09T00:31:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aya ya 2",
+        "severity": "major",
+        "source_quote": "“That’s a Bible the older one has in his hand...”",
+        "suggested_fix": "“Huyo mzee zaidi ana Biblia mkononi...”",
+        "translation_quote": "“Huyo mzee aliyeshika Biblia mkononi...”"
+      },
+      {
+        "location": "Aya ya 7",
+        "severity": "minor",
+        "source_quote": "“They’d adopted the Ten Commandments as Shimabuku’s legal code”",
+        "suggested_fix": "“Walipitisha Amri Kumi kuwa kanuni za kisheria za Shimabuku”",
+        "translation_quote": "“Walipitisha Amri Kumi kuwa sheria za Shimabuku”"
+      },
+      {
+        "location": "Aya ya 12",
+        "severity": "major",
+        "source_quote": "“Then, with a glance at a shell-hole, he murmured”",
+        "suggested_fix": "“Kisha, alipotazama shimo la kombora, alinong’ona”",
+        "translation_quote": "“Kisha, alipotazama shimo la kombora, alinong’ona”"
+      },
+      {
+        "location": "Aya ya 12",
+        "severity": "minor",
+        "source_quote": "“So this is what comes out of only a Bible and a couple of old guys who wanted to live like Jesus!”",
+        "suggested_fix": "“Kwa hiyo, haya ndiyo yanayotokana na Biblia tu na wazee wawili waliotaka kuishi kama Yesu!”",
+        "translation_quote": "“Kwa hiyo hivi ndivyo vinavyoweza kutokana na Biblia tu na wazee wawili waliotaka kuishi kama Yesu!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

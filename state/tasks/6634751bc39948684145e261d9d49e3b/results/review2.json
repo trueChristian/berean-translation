@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f4860816-9bb3-4050-9506-7713b159bdae",
+    "response_id": "chatcmpl-Eszm6ft0Opzi5LjRTyWMxYj13WZ6Q",
+    "usage": {
+      "completion_tokens": 731,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 637,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6756
+    }
+  },
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "অনুচ্ছেদে নেতিবাচক বৈশিষ্ট্যের তালিকা, “frustrated”",
+        "severity": "minor",
+        "source_quote": "* frustrated",
+        "suggested_fix": "* হতাশ বা বিরক্ত",
+        "translation_quote": "* হতাশাগ্রস্ত"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 17736
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 938,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 786,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11610,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10507,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12548
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[77]: source /article[1]/h2[10]/br[1] ('start', 'br', ()); translation /article[1]/h2[10] ('end', 'h2')",
-      "translation_quote": ""
+      "location": "অনুচ্ছেদ: যিশুর করুণা; মন্দির পরিষ্কারের বর্ণনা",
+      "severity": "minor",
+      "source_quote": "“He returns to the city to finally cleanse the temple one more time”",
+      "suggested_fix": "“তিনি আবার শহরে ফিরে যান, আরও একবার মন্দির পরিষ্কার করতে, কিন্তু কাঁদতে কাঁদতে।”",
+      "translation_quote": "“তিনি আবার শহরে ফিরে যান, শেষবারের মতো মন্দির পরিষ্কার করতে, কিন্তু কাঁদতে কাঁদতে।”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:11+00:00",
   "id": "46a7496abb7b8c6f005651efbe048740",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ben",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/733c3c5e9fd6961c5eaee10d013d0bcec9b84317bc5dc0cae369d48a6a00d058.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.091184,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
   "translation_model_actual": "gpt-6-luna"

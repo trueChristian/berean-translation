@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “I hope you will not think it a hard saying”",
+      "severity": "major",
+      "source_quote": "“that vulgar spirit that guides snazzy-dressers and flirts”",
+      "suggested_fix": "“לרוח ההמון המכוונת את המתלבשים בבגדים צעקניים ואת המפלרטטים”",
+      "translation_quote": "“לרוח ההמונית המכוונת את המתלבשים בבגדים צעקניים ואת המתחנפים”"
+    },
+    {
+      "location": "Paragraph beginning “This is the state of separation from the world”",
+      "severity": "major",
+      "source_quote": "“to which all orders of Christians are called”",
+      "suggested_fix": "“שאליו נקראים הנוצרים מכל המעמדות”",
+      "translation_quote": "“שאליו נקראים כל הזרמים הנוצריים”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

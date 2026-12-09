@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:50+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 29840
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 949,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 819,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 19023,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 17920,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 19972
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning «Για παράδειγμα, σκέφτομαι…»",
-      "severity": "major",
-      "source_quote": "“a former New Order Amish couple I knew”",
-      "suggested_fix": "«ένα ζευγάρι πρώην Άμις της Νέας Τάξης που γνώριζα»",
-      "translation_quote": "«ένα πρώην ζευγάρι Άμις της Νέας Τάξης που γνώριζα»"
+      "location": "HTML, first reference to the magazine title",
+      "severity": "minor",
+      "source_quote": "old issues of <em>The Heartbeat of the Remnant</em>",
+      "suggested_fix": "...παλιά τεύχη του περιοδικού <em>Ο παλμός του Υπολοίπου</em>.",
+      "translation_quote": "παλιά τεύχη του <em>Ο παλμός του Υπολοίπου</em>"
     }
   ],
+  "finished_at": "2026-12-09T00:31:23+00:00",
   "id": "d1473e384f4827a5010a0b18ba6f83a1",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ell",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.131407,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "08c1e02575841e3a8c7274c189c725e3ed30985f1d0918a888f8df5119133511",
   "translation_model_actual": "gpt-6-luna"

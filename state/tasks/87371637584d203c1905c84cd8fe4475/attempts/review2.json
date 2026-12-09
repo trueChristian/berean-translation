@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafo che inizia «Di recente ho ascoltato un messaggio…» e risposta successiva di DS\",\"severity\":\"major\",\"source_quote\":\"“the tail is wagging the dog, instead of the dog wagging the tail.” … “that is what you mean by the tail wagging the dog.”\",\"suggested_fix\":\"Nel primo paragrafo: «la coda che scodinzola il cane, invece del cane che scodinzola la coda». Nella risposta di DS: «Immagino che sia questo che intendi con la coda che scodinzola il cane».\" ,\"translation_quote\":\"«il cane che scodinzola la coda, invece della coda che scodinzola il cane» … «Immagino che sia questo che intendi con il cane che scodinzola la coda»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 734,
+    "content_evidence_truncated": false,
+    "content_sha256": "f5ee47966eae4a485ec30eea5bf3142590f6565cc991d819f69d9375513366da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 840,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16187,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15084,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17027
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

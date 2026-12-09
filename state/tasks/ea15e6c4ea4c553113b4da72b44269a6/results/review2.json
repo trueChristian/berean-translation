@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "358a489a-83f2-4654-848e-71274c4afabb",
+    "response_id": "chatcmpl-Eszm39y7zupE4V8fs63Ldb6CCKueY",
+    "usage": {
+      "completion_tokens": 646,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5372,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4269,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6018
+    }
+  },
+  "received_at": "2026-12-09T00:31:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Makala, aya inayotaja 2 Kor 1:12",
+        "severity": "major",
+        "source_quote": "“in simplicity and godly sincerity”",
+        "suggested_fix": "Badilisha “katika unyofu na uaminifu wa kimungu” kuwa “katika usahili na uaminifu wa kimungu” ili kuhifadhi maana ya simplicity katika nukuu na hoja ya makala kuhusu kuishi kwa usahili.",
+        "translation_quote": "“katika unyofu na uaminifu wa kimungu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

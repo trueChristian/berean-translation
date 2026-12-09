@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 15280
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 781,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 666,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10374,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9271,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11155
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, section 2, paragraph beginning «وباختصار»",
-      "severity": "major",
-      "source_quote": "God’s granting this promised revival and restoration called His being ‘found of them.’",
-      "suggested_fix": "أن يُقال عن الله إنه «وُجِدَ منهم»",
-      "translation_quote": "وأن منح الله تلك النهضة والاستعادة الموعودتين دُعي أن يكون «موجودًا لهم»"
-    },
-    {
-      "location": "HTML, quotation of Isaiah 25:8–9",
-      "severity": "major",
-      "source_quote": "‘Surely this is our God; we trusted in him, and he saved us. This is the Lord, we trusted in him; let us rejoice and be glad in his salvation.’",
-      "suggested_fix": "«هوذا هذا إلهنا. وثقنا به فخلّصنا. هذا هو الرب، وثقنا به. نبتهج ونفرح بخلاصه.»",
-      "translation_quote": "«هوذا هذا إلهنا. انتظرناه فخلصنا. هذا هو الرب انتظرناه. نبتهج ونفرح بخلاصه.»"
+      "location": "الفقرة تحت العنوان الفرعي «5. ثم يمكننا ملاحظة الطريقة التي يتفقون بها على الصلاة»",
+      "severity": "minor",
+      "source_quote": "“in multiplying, I will multiply thy seed”",
+      "suggested_fix": "«تكثيرًا أُكثِّر نسلك»",
+      "translation_quote": "«تكثيرًا أكثر نسلك»"
     }
   ],
+  "finished_at": "2026-12-09T00:31:31+00:00",
   "id": "f600f9179e97a1f25f5e706a6ed07ef3",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ara",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.091424,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
   "translation_model_actual": "gpt-6-luna"

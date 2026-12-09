@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Sitat under «En åndelig krig»",
+      "severity": "major",
+      "source_quote": "“For though we walk in the flesh, we do not war after the flesh: (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)....” II Cor. 10:3-4",
+      "suggested_fix": "«For selv om vi lever i kjødet, kjemper vi ikke etter kjødet. For våpnene vi kjemper med, er ikke kjødelige, men har kraft i Gud til å rive ned festninger ...» 2. Kor 10,3–4",
+      "translation_quote": "«For selv om vi lever i verden, kjemper vi ikke på verdens vis. For våre våpen er ikke verdslige, men har kraft i Gud til å rive festninger ...» 2. Kor 10,3–4"
+    },
+    {
+      "location": "Avsnittet «Å tale med munnen»",
+      "severity": "major",
+      "source_quote": "“They overcame him by the word of their testimony.”",
+      "suggested_fix": "«De har seiret over ham ved sitt vitnesbyrds ord.»",
+      "translation_quote": "«De har seiret over ham ved Lammets blod og ved det ordet de vitnet.»"
+    },
+    {
+      "location": "Sitat under «Å tale med munnen»",
+      "severity": "major",
+      "source_quote": "“They overcame him by the word of their testimony.” Revelation chapter twelve also says",
+      "suggested_fix": "Kapittel tolv i Johannes' åpenbaring sier også: «De har seiret over ham ved sitt vitnesbyrds ord.»",
+      "translation_quote": "Kapittel tolv i Johannes' åpenbaring sier også: «De har seiret over ham ved Lammets blod og ved det ordet de vitnet.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

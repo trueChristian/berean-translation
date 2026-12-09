@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Redeemed, first paragraph",
+      "severity": "major",
+      "source_quote": "“Through sin and the strength of Satan we have been bound and through Jesus our Saviour (our resistance) our sin has been taken away.”",
+      "suggested_fix": "Replace ״(המתנגד שלנו)״ with a rendering that conveys “our resistance” as protection or defense, for example ״(מגיננו)״.",
+      "translation_quote": "״ובאמצעות ישוע מושיענו (המתנגד שלנו) הוסר חטאנו.״"
+    },
+    {
+      "location": "Redeemed, first paragraph",
+      "severity": "major",
+      "source_quote": "“So also was the Highest in the world judged and crucified”",
+      "suggested_fix": "Replace ״החזק בעולם״ with ״הנעלה בעולם״ to convey “the Highest,” not “the strongest.”",
+      "translation_quote": "״כך גם נשפט ונצלב החזק בעולם״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

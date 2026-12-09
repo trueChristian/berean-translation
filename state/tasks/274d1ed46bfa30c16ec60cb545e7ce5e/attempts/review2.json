@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Quoted testimony, “Daily Prayer for Revival”\",\"severity\":\"major\",\"source_quote\":\"“a meeting was called from 6:00 to 7:00 a.m.”\",\"suggested_fix\":\"“mkutano uliitishwa kuanzia saa kumi na mbili hadi saa moja asubuhi.”\",\"translation_quote\":\"“mkutano uliitishwa kuanzia saa 6:00 hadi 7:00 asubuhi.”\"},{\"location\":\"Quoted eyewitness account, paragraph beginning “There were calls for additional personal workers”\",\"severity\":\"major\",\"source_quote\":\"“The evening hour became late, 10:00 p.m.”\",\"suggested_fix\":\"“Usiku ulizidi kusonga, ilikuwa saa nne usiku (10:00 p.m.).”\",\"translation_quote\":\"“Ilikuwa usiku wa manane, saa 10:00”\"},{\"location\":\"“Since Then,” paragraph beginning “Since the 1950s”\",\"severity\":\"major\",\"source_quote\":\"“toleration with the new homosexual members”\",\"suggested_fix\":\"“kuwavumilia washiriki wapya walio mashoga.”\",\"translation_quote\":\"“kuwavumilia washiriki wapya wa jinsia moja.”\"},{\"location\":\"“On the Road—Spread to West of Philadelphia,” paragraph beginning “Shortly after the unprecedented outpouring”\",\"severity\":\"minor\",\"source_quote\":\"“on July 29th started a series of meetings”\",\"suggested_fix\":\"“na Julai 29 akaanzisha mfululizo wa mikutano”\",\"translation_quote\":\"“na Julai 29<sup>—</sup> wakaanzisha mfululizo wa mikutano”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1412,
+    "content_evidence_truncated": false,
+    "content_sha256": "63f56b4ed65358b985eee3342cc982e074fbfc15df5ae390feae999dada495e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1247,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23871,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22768,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 25507
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

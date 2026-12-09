@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,39 +67,96 @@
         },
         "total_tokens": 18138
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 676,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12345,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11242,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13021
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Introdução editorial, terceiro parágrafo",
-      "severity": "minor",
-      "source_quote": "“reader be warned—Judson holds nothing back”",
-      "suggested_fix": "«leitor, fica o aviso — Judson não poupa palavras»",
-      "translation_quote": "«leitor, fica o aviso —, saiba que Judson não poupa palavras»"
-    },
-    {
-      "location": "Introdução editorial, segundo parágrafo",
-      "severity": "minor",
-      "source_quote": "“like none other”",
-      "suggested_fix": "«como nenhum outro»",
-      "translation_quote": "«como nenhum outro»"
-    },
-    {
-      "location": "Carta, parágrafo iniciado «Ao estabelecer uma igreja»",
+      "location": "Introdução editorial, 2º parágrafo",
       "severity": "major",
-      "source_quote": "“one chief obstacle in that principle of vanity, that love of dress and display”",
-      "suggested_fix": "Substituir «naquele princípio de vaidade, naquele amor pela roupa e pela ostentação» por «no princípio da vaidade, no amor pela roupa e pela ostentação».",
-      "translation_quote": "«naquele princípio de vaidade, naquele amor pela roupa e pela ostentação»"
+      "source_quote": "“teach them all things.”",
+      "suggested_fix": "«ensinai-lhes todas as coisas»",
+      "translation_quote": "«ensinai-lhes todas as coisas»"
     },
     {
-      "location": "Carta, parágrafo iniciado «Ao chegar a Maulmein»",
+      "location": "Introdução editorial, 3º parágrafo",
+      "severity": "minor",
+      "source_quote": "“Certainly, somewhere—somehow—something has drastically changed.”",
+      "suggested_fix": "«Certamente, em algum lugar e de alguma forma, algo mudou drasticamente.»",
+      "translation_quote": "«Certamente, em algum lugar e de alguma forma, algo mudou drasticamente.»"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «In raising up a church...»",
       "severity": "major",
-      "source_quote": "“professors of religion”",
-      "suggested_fix": "Substituir «professoras de religião» por «mulheres que professam a religião».",
-      "translation_quote": "«a maioria das esposas de ministros e das professoras de religião em nossa terra natal»"
+      "source_quote": "“the love of dress and display ... which has ... been a ruling passion of the fair sex”",
+      "suggested_fix": "“o amor pela roupa e pela ostentação ... que ... tem sido uma paixão dominante do sexo feminino”",
+      "translation_quote": "“o amor pela roupa e pela ostentação ... que ... tem sido uma paixão dominante do belo sexo”"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «On arriving at Maulmein...»",
+      "severity": "major",
+      "source_quote": "“I related my adventures—to her commiseration, I commended my grief.”",
+      "suggested_fix": "“Contei-lhe minhas aventuras e confiei-lhe minha tristeza, esperando sua compaixão.”",
+      "translation_quote": "“A ela contei minhas aventuras e confiei minha tristeza à sua compaixão.”"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «The cheering news...»",
+      "severity": "major",
+      "source_quote": "“the ‘mantles and the wimples and the crisping pins’”",
+      "suggested_fix": "“os mantos, os véus e os grampos para encaracolar o cabelo”",
+      "translation_quote": "“os mantos, os véus e os enfeites de cabelo”"
+    },
+    {
+      "location": "Decisão, primeiro parágrafo",
+      "severity": "major",
+      "source_quote": "“enlighten the dark minded”",
+      "suggested_fix": "“iluminar os que vivem na escuridão”",
+      "translation_quote": "“iluminar os de mente obscurecida”"
+    },
+    {
+      "location": "Decisão, primeiro parágrafo",
+      "severity": "major",
+      "source_quote": "“with a lie in their right hand”",
+      "suggested_fix": "“com uma mentira na mão direita”",
+      "translation_quote": "“com uma mentira na mão direita”"
+    },
+    {
+      "location": "Decisão, terceiro parágrafo",
+      "severity": "major",
+      "source_quote": "“O Christian sisters, believers in God, in Christ, in an eternal heaven, and an eternal hell”",
+      "suggested_fix": "“Ó irmãs cristãs, que creem em Deus, em Cristo, num céu eterno e num inferno eterno”",
+      "translation_quote": "“Ó irmãs cristãs, que creem em Deus, em Cristo, num céu eterno e num inferno eterno”"
+    },
+    {
+      "location": "Dois princípios, segundo princípio",
+      "severity": "major",
+      "source_quote": "“the avails of such articles”",
+      "suggested_fix": "“o produto da venda desses artigos”",
+      "translation_quote": "“o produto da venda desses artigos”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:27+00:00",
   "id": "e719ff279c42746191b19e74d8dd8fc6",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "por",
@@ -189,7 +245,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +265,7 @@
     "total_reserved_usd": 0.129199,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

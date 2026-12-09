@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9473bacf-3ee0-45e5-8f4a-298b8f5af5a7",
+    "response_id": "chatcmpl-EszoT6q12kINNUkUPKuSeOZB0vMEM",
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5483,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4380,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6134
+    }
+  },
+  "received_at": "2026-12-09T00:31:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "संपादक का उत्तर; मत्ती 7:13–14 का उद्धरण",
+        "severity": "major",
+        "source_quote": "“Because strait is the gate, and narrow is the way, which leadeth unto life”",
+        "suggested_fix": "“क्योंकि सकेत है वह फाटक और संकरा है वह मार्ग, जो जीवन को पहुँचाता है”",
+        "translation_quote": "“क्योंकि सकेत है वह फाटक और कठिन है वह मार्ग, जो जीवन को पहुँचाता है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

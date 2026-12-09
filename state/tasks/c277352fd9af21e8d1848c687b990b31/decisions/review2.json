@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «في الحب الحقيقي رقة…»",
+      "severity": "minor",
+      "source_quote": "the heavenly sacrament of wedded hearts",
+      "suggested_fix": "استبدل «في سرّ القلوب المتزوجة السماوي» بـ«في سرّ القلوب المتحدة برباط الزواج المقدس» لتوضيح صورة اتحاد الزوجين.",
+      "translation_quote": "في سرّ القلوب المتزوجة السماوي"
+    },
+    {
+      "location": "Paragraph beginning «في الحب الحقيقي رقة…»",
+      "severity": "minor",
+      "source_quote": "the minor chord in a great melody",
+      "suggested_fix": "استبدل «كالنغمة الصغرى في لحن عظيم» بـ«كالتآلف الموسيقي الصغير في لحن عظيم» لنقل المصطلح الموسيقي بدقة أكبر.",
+      "translation_quote": "كالنغمة الصغرى في لحن عظيم"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

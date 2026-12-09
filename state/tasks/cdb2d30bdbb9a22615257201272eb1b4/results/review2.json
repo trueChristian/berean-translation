@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "232241d0-d663-4c85-8464-2738d803e753",
+    "response_id": "chatcmpl-EszmLj6BGgxn5mE54jsuiWD6TdkD2",
+    "usage": {
+      "completion_tokens": 785,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6542,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5439,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7327
+    }
+  },
+  "received_at": "2026-12-09T00:31:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « Chaque jour, je suis davantage convaincu… »",
+        "severity": "minor",
+        "source_quote": "« reevaluate our trust in the words of Jesus—and then give them a try! »",
+        "suggested_fix": "« réévalue la confiance que nous plaçons dans les paroles de Jésus — puis les mette en pratique ! »",
+        "translation_quote": "« réévalue la confiance que nous plaçons dans les paroles de Jésus — puis les mette à l’épreuve ! »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

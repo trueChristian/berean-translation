@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 18669
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1148,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 903,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12415,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11312,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13563
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[107]: source /article[1]/p[27]/sup[1] ('start', 'sup', ()); translation /article[1]/p[27] ('end', 'p')",
-      "translation_quote": ""
+      "location": "Article, paragraph beginning “We have been warned”",
+      "severity": "major",
+      "source_quote": "“nor are we to be led away from the true witnesses of Christ”",
+      "suggested_fix": "Replace “non dobbiamo essere sviati, in parte o del tutto, dai veri testimoni di Cristo” with “non dobbiamo essere allontanati, in parte o del tutto, dai veri testimoni di Cristo.”",
+      "translation_quote": "“non dobbiamo essere sviati, in parte o del tutto, dai veri testimoni di Cristo”"
+    },
+    {
+      "location": "Article, opening paragraph, Isaiah 53:4 quotation",
+      "severity": "minor",
+      "source_quote": "“Surely he hath borne our griefs”",
+      "suggested_fix": "Replace “Eppure egli ha portato i nostri dolori” with “Certamente egli ha portato i nostri dolori” to preserve the printed assertion rather than introduce a contrast.",
+      "translation_quote": "“Eppure egli ha portato i nostri dolori”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:28+00:00",
   "id": "e8ce8199082444b30b8b9dbe00ea3b1b",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ita",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/d69785503a228b3aca03089cc2acb0f9969a14e60f54768c7729e4f64ddaf97c.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.09203,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "0eb4cd65b0b374c15bab241ba97908d368a42309da6c97a25e385b4bc7d9295d",
   "translation_model_actual": "gpt-6-luna"

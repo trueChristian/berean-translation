@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "3번 항목, 야곱과 요셉에 관한 문단",
+      "severity": "major",
+      "source_quote": "“the very sons that told him the original story now have a completely different report—he is yet alive!” ... “the coat of many colors—all torn and bloody.”",
+      "suggested_fix": "“처음에 그 이야기를 전한 바로 그 아들들이 이제는 완전히 다른 소식을 전합니다. 요셉이 아직 살아 있다는 것입니다! ... 여러 색깔의 옷이 온통 찢기고 피투성이가 된 채 아들들이 돌아왔던 날 무슨 일이 있었는지”",
+      "translation_quote": "“처음에 그 이야기를 전한 바로 그 아들들이 이제는 완전히 다른 소식을 전합니다. 요셉이 아직 살아 있다는 것입니다! ... 아들들이 여러 색깔의 옷을 온통 찢기고 피투성이가 된 채 돌아왔던 날 무슨 일이 있었는지”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Editor’s note, quotation from Simpson",
+      "severity": "minor",
+      "source_quote": "“means ‘called out,’”",
+      "suggested_fix": "«означает „призванные“»",
+      "translation_quote": "«означает „вызванные“»"
+    },
+    {
+      "location": "Paragraph beginning “The article in the most recent Remnant”",
+      "severity": "minor",
+      "source_quote": "“they get caught up by the spirit of homesteading or something similar”",
+      "suggested_fix": "«или увлекаются идеей автономного хозяйства на своей земле либо чем-то подобным»",
+      "translation_quote": "«или увлекаются духом жизни на своей земле либо чем-то подобным»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

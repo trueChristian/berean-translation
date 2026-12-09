@@ -1,0 +1,70 @@
+{
+  "findings": [
+    {
+      "location": "Introdução editorial, 2º parágrafo",
+      "severity": "major",
+      "source_quote": "“teach them all things.”",
+      "suggested_fix": "«ensinai-lhes todas as coisas»",
+      "translation_quote": "«ensinai-lhes todas as coisas»"
+    },
+    {
+      "location": "Introdução editorial, 3º parágrafo",
+      "severity": "minor",
+      "source_quote": "“Certainly, somewhere—somehow—something has drastically changed.”",
+      "suggested_fix": "«Certamente, em algum lugar e de alguma forma, algo mudou drasticamente.»",
+      "translation_quote": "«Certamente, em algum lugar e de alguma forma, algo mudou drasticamente.»"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «In raising up a church...»",
+      "severity": "major",
+      "source_quote": "“the love of dress and display ... which has ... been a ruling passion of the fair sex”",
+      "suggested_fix": "“o amor pela roupa e pela ostentação ... que ... tem sido uma paixão dominante do sexo feminino”",
+      "translation_quote": "“o amor pela roupa e pela ostentação ... que ... tem sido uma paixão dominante do belo sexo”"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «On arriving at Maulmein...»",
+      "severity": "major",
+      "source_quote": "“I related my adventures—to her commiseration, I commended my grief.”",
+      "suggested_fix": "“Contei-lhe minhas aventuras e confiei-lhe minha tristeza, esperando sua compaixão.”",
+      "translation_quote": "“A ela contei minhas aventuras e confiei minha tristeza à sua compaixão.”"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «The cheering news...»",
+      "severity": "major",
+      "source_quote": "“the ‘mantles and the wimples and the crisping pins’”",
+      "suggested_fix": "“os mantos, os véus e os grampos para encaracolar o cabelo”",
+      "translation_quote": "“os mantos, os véus e os enfeites de cabelo”"
+    },
+    {
+      "location": "Decisão, primeiro parágrafo",
+      "severity": "major",
+      "source_quote": "“enlighten the dark minded”",
+      "suggested_fix": "“iluminar os que vivem na escuridão”",
+      "translation_quote": "“iluminar os de mente obscurecida”"
+    },
+    {
+      "location": "Decisão, primeiro parágrafo",
+      "severity": "major",
+      "source_quote": "“with a lie in their right hand”",
+      "suggested_fix": "“com uma mentira na mão direita”",
+      "translation_quote": "“com uma mentira na mão direita”"
+    },
+    {
+      "location": "Decisão, terceiro parágrafo",
+      "severity": "major",
+      "source_quote": "“O Christian sisters, believers in God, in Christ, in an eternal heaven, and an eternal hell”",
+      "suggested_fix": "“Ó irmãs cristãs, que creem em Deus, em Cristo, num céu eterno e num inferno eterno”",
+      "translation_quote": "“Ó irmãs cristãs, que creem em Deus, em Cristo, num céu eterno e num inferno eterno”"
+    },
+    {
+      "location": "Dois princípios, segundo princípio",
+      "severity": "major",
+      "source_quote": "“the avails of such articles”",
+      "suggested_fix": "“o produto da venda desses artigos”",
+      "translation_quote": "“o produto da venda desses artigos”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

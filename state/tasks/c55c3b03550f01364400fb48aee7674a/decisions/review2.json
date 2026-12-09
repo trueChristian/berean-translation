@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "minor",
+      "source_quote": "“the confusion of delusion—contented self-delusion”",
+      "suggested_fix": "Replace “בלבול של אשליה — אשליה עצמית נינוחה” with “בלבול של אשליה — אשליה עצמית שאננה” to better convey complacent self-delusion.",
+      "translation_quote": "“בלבול של אשליה — אשליה עצמית נינוחה”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

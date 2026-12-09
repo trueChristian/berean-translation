@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Redeemed, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“Through sin and the strength of Satan we have been bound and through Jesus our Saviour (our resistance) our sin has been taken away.”\",\"suggested_fix\":\"Replace ״(המתנגד שלנו)״ with a rendering that conveys “our resistance” as protection or defense, for example ״(מגיננו)״.\",\"translation_quote\":\"״ובאמצעות ישוע מושיענו (המתנגד שלנו) הוסר חטאנו.״\"},{\"location\":\"Redeemed, first paragraph\",\"severity\":\"major\",\"source_quote\":\"“So also was the Highest in the world judged and crucified”\",\"suggested_fix\":\"Replace ״החזק בעולם״ with ״הנעלה בעולם״ to convey “the Highest,” not “the strongest.”\",\"translation_quote\":\"״כך גם נשפט ונצלב החזק בעולם״\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 908,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f3a8087077da4394b2c28af66607e6f04bb4e4bd6b6d6568e0373cd63eb0ecd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1320,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1082,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12146,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11043,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13466
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

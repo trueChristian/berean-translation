@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sitat under «En åndelig krig»\",\"severity\":\"major\",\"source_quote\":\"“For though we walk in the flesh, we do not war after the flesh: (For the weapons of our warfare are not carnal, but mighty through God to the pulling down of strong holds;)....” II Cor. 10:3-4\",\"suggested_fix\":\"«For selv om vi lever i kjødet, kjemper vi ikke etter kjødet. For våpnene vi kjemper med, er ikke kjødelige, men har kraft i Gud til å rive ned festninger ...» 2. Kor 10,3–4\",\"translation_quote\":\"«For selv om vi lever i verden, kjemper vi ikke på verdens vis. For våre våpen er ikke verdslige, men har kraft i Gud til å rive festninger ...» 2. Kor 10,3–4\"},{\"location\":\"Avsnittet «Å tale med munnen»\",\"severity\":\"major\",\"source_quote\":\"“They overcame him by the word of their testimony.”\",\"suggested_fix\":\"«De har seiret over ham ved sitt vitnesbyrds ord.»\",\"translation_quote\":\"«De har seiret over ham ved Lammets blod og ved det ordet de vitnet.»\"},{\"location\":\"Sitat under «Å tale med munnen»\",\"severity\":\"major\",\"source_quote\":\"“They overcame him by the word of their testimony.” Revelation chapter twelve also says\",\"suggested_fix\":\"Kapittel tolv i Johannes' åpenbaring sier også: «De har seiret over ham ved sitt vitnesbyrds ord.»\",\"translation_quote\":\"Kapittel tolv i Johannes' åpenbaring sier også: «De har seiret over ham ved Lammets blod og ved det ordet de vitnet.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 1485,
+    "content_evidence_truncated": false,
+    "content_sha256": "af5535786322f4c982c633a2b4195e19f0bfca1bf279e3c6b79ec187b59de224",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 339,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10445,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9342,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11195
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

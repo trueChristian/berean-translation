@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"כותרת; פסקאות 7–8 (השאלות על רוח הבוקרים)\",\"severity\":\"major\",\"source_quote\":\"“The Cowboy Spirit”; “Should a Christian be portraying a cowboy spirit?”; “what is a cowboy spirit?”\",\"suggested_fix\":\"החליפו את „רוח הבוקר” ואת „רוח של בוקר” ב„רוח הבוקרים” או „רוח של בוקרים”, לפי ההקשר, לרבות בכותרת: „רוח הבוקרים”.\",\"translation_quote\":\"„רוח הבוקר”; „רוח של בוקר” (בכותרת ובשאלות המצוינות)\"} ,{\"location\":\"הפסקה המתחילה „שוב, אנא אל תבינו אותי לא נכון”\",\"severity\":\"major\",\"source_quote\":\"“able to outshoot any cattle thief or Indian band.”\",\"suggested_fix\":\"תקנו ל„מסוגלים לגבור בירי על כל גנב בקר או על כל להקת אינדיאנים” או לניסוח טבעי מקביל שמשמר את משמעות הירי.\",\"translation_quote\":\"„הם מסוגלים לקלוע טוב יותר מכל גנב בקר או להקת אינדיאנים.”\"},{\"location\":\"הפסקה המתחילה „שוב, אנא אל תבינו אותי לא נכון”\",\"severity\":\"minor\",\"source_quote\":\"“the attitude of ‘be your own man’”\",\"suggested_fix\":\"החליפו את „היה עצמך” בניסוח שמשמר עצמאות ואי־תלות, למשל „היה אדון לעצמך”.\",\"translation_quote\":\"„היה עצמך”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1576,
+    "content_evidence_truncated": false,
+    "content_sha256": "f6eb03bb3106f213582a558fe4f1f86c3afda262a54339d16452407cb63e99b8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1109,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4191,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6403
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

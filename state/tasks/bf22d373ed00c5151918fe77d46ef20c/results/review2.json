@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "87f83fb2-f645-4bd0-92dd-b5331204c6ff",
+    "response_id": "chatcmpl-Eszn8y0PNc5p0HIsu3y0k5Ncs6gCh",
+    "usage": {
+      "completion_tokens": 289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6217,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5114,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6506
+    }
+  },
+  "received_at": "2026-12-09T00:31:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraphe 1",
+        "severity": "major",
+        "source_quote": "“the rocky highlands are noted for raising fish, geese, horses, and cattle.”",
+        "suggested_fix": "« les hautes terres rocheuses sont réputées pour l’élevage des oies, des chevaux et des bovins »",
+        "translation_quote": "« les hautes terres rocheuses sont réputées pour l’élevage des poissons, des oies, des chevaux et des bovins »"
+      },
+      {
+        "location": "Article, paragraphe 2",
+        "severity": "minor",
+        "source_quote": "“a people who based their life on the teachings of Jesus and left a shining testimony of grace.”",
+        "suggested_fix": "« un peuple qui fondait sa vie sur les enseignements de Jésus et laissait un témoignage éclatant de la grâce »",
+        "translation_quote": "« un peuple qui fondait sa vie sur les enseignements de Jésus et rendait un témoignage éclatant de la grâce »"
+      },
+      {
+        "location": "Article, paragraphe 5",
+        "severity": "major",
+        "source_quote": "“The Prince-Bishops of Basel”",
+        "suggested_fix": "« Les princes-évêques de Bâle »",
+        "translation_quote": "« Les princes-évêques de Bâle »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

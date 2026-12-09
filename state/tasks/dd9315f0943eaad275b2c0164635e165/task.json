@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,32 +67,47 @@
         },
         "total_tokens": 9150
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 262,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6270,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5167,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6532
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Artikel, Absatz beginnend „Doch in seiner Barmherzigkeit …“",
+      "location": "Absatz „Ich ertappe mich noch immer …“",
       "severity": "major",
-      "source_quote": "“while yet in my unregenerated state”",
-      "suggested_fix": "„obwohl ich noch unerlöst war“",
-      "translation_quote": "„obwohl ich noch nicht wiedergeboren war“"
+      "source_quote": "“there is yet so very much more that needs weeded out. So much more time that I yet need to redeem and stop wasting.”",
+      "suggested_fix": "„… gibt es noch sehr viel mehr, das ausgemerzt werden muss. Noch so viel mehr Zeit, die ich noch auskaufen und nicht länger verschwenden muss.“",
+      "translation_quote": "„… gibt es noch sehr viel mehr, das ausgemerzt werden muss. Noch so viel mehr Zeit, die ich auskaufen und nicht verschwenden muss.“"
     },
     {
-      "location": "Artikel, Absatz beginnend „Doch das funktionierte nicht.“",
+      "location": "Philipper 3:7–14, erster Versblock",
       "severity": "major",
-      "source_quote": "“I would feel so condemned and empty.”",
-      "suggested_fix": "„Danach fühlte ich mich dann so verurteilt und leer.“",
-      "translation_quote": "„Danach fühlte ich mich dann so verdammt und leer.“"
-    },
-    {
-      "location": "Artikel, Absatz beginnend „Mir wurde klar, dass ich …“",
-      "severity": "major",
-      "source_quote": "“and thus to lose out in eternity”",
-      "suggested_fix": "„und dadurch die Ewigkeit zu verlieren.“",
-      "translation_quote": "„und so in der Ewigkeit leer auszugehen.“"
+      "source_quote": "“I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord”",
+      "suggested_fix": "„Ja, wahrlich, ich achte alles für Verlust um der alles überragenden Erkenntnis Christi Jesu, meines Herrn, willen“",
+      "translation_quote": "„Ja, wahrlich, ich achte alles für Verlust gegenüber der alles überragenden Erkenntnis Christi Jesu, meines Herrn“"
     }
   ],
+  "finished_at": "2026-12-09T00:31:25+00:00",
   "id": "dd9315f0943eaad275b2c0164635e165",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "deu",
@@ -182,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +216,7 @@
     "total_reserved_usd": 0.08858,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1136a65236173376b89db6f27d98cfcea9894ce975c248aeb13bcd0c8b730ca8",
   "translation_model_actual": "gpt-6-luna"

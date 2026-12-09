@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 7506
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5235,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4132,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5779
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz 9, Satz beginnend „Wenn ihr unheilige Wünsche…“",
-      "severity": "major",
-      "source_quote": "If you have unholy desires and attractions, pour out your heart in confession to God asking Him for cleansing by the Blood of Jesus.",
-      "suggested_fix": "Wenn ihr unheilige Wünsche und Anziehungen habt, schüttet im Bekenntnis euer Herz vor Gott aus und bittet ihn, euch durch das Blut Jesu zu reinigen.",
-      "translation_quote": "Wenn ihr unheilige Wünsche und Anziehungen habt, schüttet Gott euer Herz im Bekenntnis aus und bittet ihn, euch durch das Blut Jesu zu reinigen."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T00:31:18+00:00",
   "id": "b32c05802de846c3681b981d0bc0f10b",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.088003,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8e2c560a82979432d581a03eb0551f1a125aee36d09e3c1dc916526f566d59bc",
   "translation_model_actual": "gpt-6-luna"

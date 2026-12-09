@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Värdefulla brev från våra läsare",
+      "translation_quote": "Kära brev från våra läsare"
+    },
+    {
+      "location": "HTML, paragraph beginning “Artikeln i det senaste numret”",
+      "severity": "minor",
+      "source_quote": "they get caught up by the spirit of homesteading or something similar",
+      "suggested_fix": "de fångas upp av hemmanandans livsstil eller något liknande",
+      "translation_quote": "de fångas upp av hemmanandans anda eller något liknande"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

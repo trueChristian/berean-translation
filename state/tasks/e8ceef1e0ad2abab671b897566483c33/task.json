@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,39 +67,54 @@
         },
         "total_tokens": 11991
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 953,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 729,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7926,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6823,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8879
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, bagian 1, paragraf tentang bekerja dengan seorang pria",
+      "location": "Paragraf 2",
       "severity": "major",
-      "source_quote": "I explained to him that unless he changed this ugly pattern, it would be how his son would be, and possibly generations to come.",
-      "suggested_fix": "Ganti bagian terkait menjadi: “Saya menjelaskan kepadanya bahwa jika ia tidak mengubah pola buruk ini, anak laki-lakinya juga akan seperti itu, dan mungkin generasi-generasi berikutnya.”",
-      "translation_quote": "Saya menjelaskan kepadanya bahwa jika ia tidak mengubah pola buruk ini, anak laki-lakinya juga akan seperti itu, dan mungkin generasi-generasi setelahnya."
+      "source_quote": "If we are not growing, we are, at best, dying.",
+      "suggested_fix": "Jika kita tidak bertumbuh, paling-paling kita sedang sekarat.",
+      "translation_quote": "Jika kita tidak bertumbuh, paling tidak kita sedang sekarat."
     },
     {
-      "location": "HTML, bagian 3, paragraf tentang Yakub dan Yusuf",
+      "location": "Paragraf 5, kutipan Amsal 11:13",
       "severity": "major",
-      "source_quote": "After many years of thinking that animals mauled his beloved son",
-      "suggested_fix": "Ganti “binatang buas telah mencabik-cabik putra kesayangannya” dengan “binatang buas telah menyerang putra kesayangannya” untuk mempertahankan arti ‘mauled’ tanpa menambahkan rincian yang tidak dinyatakan sumber.",
-      "translation_quote": "Setelah bertahun-tahun berpikir bahwa binatang buas telah mencabik-cabik putra kesayangannya"
+      "source_quote": "A talebearer revealeth secrets",
+      "suggested_fix": "Orang yang menyebarkan kabar membuka rahasia",
+      "translation_quote": "Orang yang mengumpat membuka rahasia"
     },
     {
-      "location": "HTML, bagian puisi, baris 1–2",
-      "severity": "major",
-      "source_quote": "While pursuing things, not found on earth / One could certainly find, a brand new birth.",
-      "suggested_fix": "Terjemahkan gagasan baris ini sebagai mencari hal-hal yang bukan dari dunia ini dan menemukan kelahiran baru; misalnya: “Saat mengejar hal-hal yang bukan berasal dari bumi / Seseorang tentu dapat menemukan kelahiran baru.”",
-      "translation_quote": "Saat mengejar hal-hal yang bukan di bumi / Seseorang tentu dapat menemukan kelahiran baru."
-    },
-    {
-      "location": "HTML, bagian puisi, baris 13",
-      "severity": "major",
-      "source_quote": "Forgetting our lives is all that makes sense!",
-      "suggested_fix": "Ganti “Melupakan hidup kita saja yang masuk akal!” dengan terjemahan yang menyatakan bahwa melupakan hidup kita adalah satu-satunya hal yang masuk akal.",
-      "translation_quote": "Melupakan hidup kita saja yang masuk akal!"
+      "location": "Puisi, baris pertama",
+      "severity": "minor",
+      "source_quote": "While pursuing things, not found on earth",
+      "suggested_fix": "Saat mengejar hal-hal yang tidak ditemukan di bumi",
+      "translation_quote": "Saat mengejar hal-hal yang bukan berasal dari bumi"
     }
   ],
+  "finished_at": "2026-12-09T00:31:28+00:00",
   "id": "e8ceef1e0ad2abab671b897566483c33",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ind",
@@ -189,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +223,7 @@
     "total_reserved_usd": 0.08957,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6-luna"

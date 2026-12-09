@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84933505-7ed4-4a99-ab00-d69a201419f6",
+    "response_id": "chatcmpl-EszmGlxpQd2tHlbD7HWcDaGqCeN2Q",
+    "usage": {
+      "completion_tokens": 989,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12682
+    }
+  },
+  "received_at": "2026-12-09T00:31:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, “The Story of the Scapegoat,” 문단 7 (레위기 16:21 인용)",
+        "severity": "major",
+        "source_quote": "“all their transgressions in all their sins”",
+        "suggested_fix": "인용을 “그들의 모든 죄 가운데 있는 모든 범죄”처럼 옮겨 ‘범죄’와 ‘죄’의 구분을 보존하십시오.",
+        "translation_quote": "“그들의 모든 죄를 그 모든 죄악과 함께”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

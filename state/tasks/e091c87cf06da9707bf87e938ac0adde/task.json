@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -48,18 +47,75 @@
         },
         "total_tokens": 13491
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 545,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8362,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7259,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8907
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[36]: source /article[1]/p[4]/em[1] ('start', 'em', ()); translation /article[1]/p[4]/strong[2] ('start', 'strong', ())",
-      "translation_quote": ""
+      "location": "अनुच्छेद 3, पहली विशिष्ट मान्यता",
+      "severity": "major",
+      "source_quote": "their belief in nonresistance, which most Evangelicals do not hold",
+      "suggested_fix": "अहिंसक प्रतिरोध न करने में उनका विश्वास, जिसे अधिकांश इवेंजेलिकल नहीं मानते",
+      "translation_quote": "अहिंसक प्रतिरोध का उनका विश्वास, जिसे अधिकांश इवेंजेलिकल नहीं मानते"
+    },
+    {
+      "location": "खंड 1, बिंदु (b)",
+      "severity": "major",
+      "source_quote": "the New Testament takes precedence over the Old Testament",
+      "suggested_fix": "नया नियम पुराने नियम पर प्रधानता रखता है",
+      "translation_quote": "नया नियम पुराने नियम से अधिक महत्वपूर्ण है।"
+    },
+    {
+      "location": "खंड 2, उद्धार के वर्णन का पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "salvation is by grace through faith that works (notice it’s not faith plus works.)",
+      "suggested_fix": "उद्धार कर्म करने वाले विश्वास के द्वारा अनुग्रह से मिलता है (ध्यान दें, यह विश्वास के साथ कर्म जोड़ना नहीं है)।",
+      "translation_quote": "उद्धार विश्वास के द्वारा अनुग्रह से मिलता है—ऐसे विश्वास से जो कर्म करता है (ध्यान दें, यह सिर्फ़ विश्वास और कर्म का मेल नहीं है)।"
+    },
+    {
+      "location": "खंड 2, बच्चों की स्थिति वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "their children are safe and innocent until they reach the age of accountability",
+      "suggested_fix": "उनका विश्वास है कि जवाबदेही की उम्र तक पहुँचने से पहले उनके बच्चे सुरक्षित हैं और उन पर पाप का दोष नहीं है",
+      "translation_quote": "उनका विश्वास है कि जवाबदेही की उम्र तक पहुँचने तक उनके बच्चे सुरक्षित और निर्दोष हैं"
+    },
+    {
+      "location": "खंड 3, स्वर्गीय राज्य वाला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "the laws of Jesus’ kingdom, which he taught in the Sermon on the Mount",
+      "suggested_fix": "यीशु के राज्य के नियमों का—जिन्हें उसने पहाड़ी उपदेश में सिखाया—पालन करते हुए",
+      "translation_quote": "पहाड़ी उपदेश में यीशु द्वारा सिखाए गए उनके राज्य के नियमों का पालन करते हुए"
+    },
+    {
+      "location": "“क्या अनाबैपटिस्ट टिक पाएँगे?” पहला अनुच्छेद",
+      "severity": "major",
+      "source_quote": "during this time of geniality",
+      "suggested_fix": "इस सौहार्दपूर्ण समय में",
+      "translation_quote": "इस सद्भावना के दौर में"
     }
   ],
+  "finished_at": "2026-12-09T00:31:26+00:00",
   "id": "e091c87cf06da9707bf87e938ac0adde",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "hin",
@@ -148,9 +204,11 @@
     }
   },
   "protected": false,
+  "quality_score": 86,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0c4240d856567d726d222b251dc6cb4b7be7a9daee43cfa9e82e462dcf8a6684.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +224,7 @@
     "total_reserved_usd": 0.089645,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b81293dea8be7ab1cc793b5997be7a5f75f9cbeb5c2b5b44240a59048215a10f",
   "translation_model_actual": "gpt-6-luna"

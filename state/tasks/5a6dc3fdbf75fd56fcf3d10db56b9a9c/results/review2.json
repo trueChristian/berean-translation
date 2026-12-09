@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "637ab30d-c4f6-494f-8c81-4b1ac18565ba",
+    "response_id": "chatcmpl-Eszmc6u5uYyQdoUdvR33ucqeRo9Jg",
+    "usage": {
+      "completion_tokens": 800,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6632,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5529,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7432
+    }
+  },
+  "received_at": "2026-12-09T00:31:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "The laws that led to Ken’s convictions weren’t even laws five years ago.",
+        "suggested_fix": "والقوانين التي أدت إلى إدانة كين لم تكن قوانين حتى قبل خمس سنوات.",
+        "translation_quote": "والقوانين التي أدت إلى إدانة كين لم تكن قوانين قبل خمس سنوات فحسب."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

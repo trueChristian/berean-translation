@@ -1,0 +1,70 @@
+{
+  "findings": [
+    {
+      "location": "المقدمة التحريرية، الفقرة الثالثة",
+      "severity": "minor",
+      "source_quote": "reader be warned—Judson holds nothing back",
+      "suggested_fix": "أيها القارئ، فلتكن على حذر—جَدسون لا يحجب شيئًا.",
+      "translation_quote": "أيها القارئ، وأنت تتابع قراءة هذه الرسالة، فلتكن على حذر: جَدسون لا يحجب شيئًا."
+    },
+    {
+      "location": "«١. الدوافع»",
+      "severity": "minor",
+      "source_quote": "the desire of setting off one’s person to the best advantage",
+      "suggested_fix": "الرغبة في إبراز المرء مظهره بأفضل صورة",
+      "translation_quote": "الرغبة في إبراز المرء شخصه بأفضل صورة"
+    },
+    {
+      "location": "«٢. الكتاب المقدس»",
+      "severity": "major",
+      "source_quote": "From that authority, shall we appeal to the prevailing usages and fashions of the age?",
+      "suggested_fix": "أفَنَستأنف من الأعراف والموضات السائدة في عصرنا إلى تلك السلطة؟",
+      "translation_quote": "وهل نستأنف إلى تلك السلطة من الأعراف والموضات السائدة في عصرنا؟"
+    },
+    {
+      "location": "«٤. السعادة الآتية»",
+      "severity": "major",
+      "source_quote": "You appear before the throne of Jehovah; the approving smile of Jesus fixes your everlasting happy destiny",
+      "suggested_fix": "تظهرن أمام عرش يهوه؛ وتحدد ابتسامة يسوع الراضية مصير سعادتكن الأبدية",
+      "translation_quote": "تقفن أمام عرش يهوه؛ وتحدد ابتسامة يسوع الراضية مصير سعادتكن الأبدية"
+    },
+    {
+      "location": "«الحسم»، الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "how many poor creatures have been pining in want!",
+      "suggested_fix": "كم من مخلوقات فقيرة كانت تذوي من العوز!",
+      "translation_quote": "وكم من مخلوق فقير عانى طويلًا من العوز!"
+    },
+    {
+      "location": "«الحسم»، الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "how many have languished and groaned on beds of abject wretchedness!",
+      "suggested_fix": "كم من أناس ذبلوا وتأوهوا على أسرّة بؤس مدقع!",
+      "translation_quote": "وكم من إنسان عانى وتأوه على فراش بؤس مدقع!"
+    },
+    {
+      "location": "«مبدآن»",
+      "severity": "major",
+      "source_quote": "the sum total will be his own",
+      "suggested_fix": "فسيكون المجموع الكلي من نصيبه.",
+      "translation_quote": "فالمجموع كله سيكون له."
+    },
+    {
+      "location": "«التواضع الزائف»",
+      "severity": "major",
+      "source_quote": "The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.",
+      "suggested_fix": "في كثير من الحالات، سيكون أهل اللهو والموضة آخر من يشرع في هذا العمل المقدس.",
+      "translation_quote": "وفي حالات كثيرة، سيكون المبتهجون وأتباع الموضة آخر من يشرع في هذا العمل المقدس."
+    },
+    {
+      "location": "«اليوم الأخير»",
+      "severity": "major",
+      "source_quote": "When placed before that awful bar",
+      "suggested_fix": "وعندما تمثلن أمام منصة القضاء المهيبة",
+      "translation_quote": "وعندما تقفن أمام ذلك المنبر المهيب"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

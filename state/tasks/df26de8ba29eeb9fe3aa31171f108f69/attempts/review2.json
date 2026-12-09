@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"“Laat die koninkryk kom!”, paragraph beginning “Ek wil julle wys”\",\"severity\":\"major\",\"source_quote\":\"“My goal with this message is to make all of you passionate church builders.”\",\"suggested_fix\":\"Vervang “vurige kerkplanters” met “vurige kerkbouers” om die oproep tot die bou van die kerk, eerder as die plant van kerke, te behou.\",\"translation_quote\":\"“My doel met hierdie boodskap is om julle almal vurige kerkplanters te maak.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 537,
+    "content_evidence_truncated": false,
+    "content_sha256": "672a5982ef07774de83e0af0ebb516b00924971bac23950669bc67a5d86bc8c6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 659,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11623,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13536
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

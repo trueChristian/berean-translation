@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, « La Covid-19 et les vaccins », paragraphe sur la fille aînée\",\"severity\":\"minor\",\"source_quote\":\"“both of which are pushing the Covid vaccine”\",\"suggested_fix\":\"Remplacer « ces deux milieux poussant à la vaccination contre la Covid » par « ces deux activités la poussant à se faire vacciner contre la Covid » pour rattacher l’incitation à ses deux activités, comme dans la source.\",\"translation_quote\":\"« ces deux milieux poussant à la vaccination contre la Covid »\"},{\"location\":\"Article, « Brochure sur les vaccins », dernière phrase du paragraphe\",\"severity\":\"minor\",\"source_quote\":\"“who were anticipating these booklets by this time”\",\"suggested_fix\":\"Remplacer « qui espéraient recevoir ces brochures d’ici là » par « qui espéraient recevoir ces brochures à ce jour » afin de conserver le repère temporel de la source.\",\"translation_quote\":\"« qui espéraient recevoir ces brochures d’ici là »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1032,
+    "content_evidence_truncated": false,
+    "content_sha256": "93b2f10bd8d94d76d9ee533fa5d263334d1a79373e6ce351d2ce396399826686",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6351,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5248,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7179
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

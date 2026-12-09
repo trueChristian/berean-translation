@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa4398d4-d711-47c7-819b-aff57f78f1ff",
+    "response_id": "chatcmpl-EszmhXO0RnJcQnc630wQGMZp3DAcE",
+    "usage": {
+      "completion_tokens": 632,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5739
+    }
+  },
+  "received_at": "2026-12-09T00:31:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Artikkelen i det nyeste nummeret»",
+        "severity": "minor",
+        "source_quote": "“they get caught up by the spirit of homesteading or something similar”",
+        "suggested_fix": "«eller så blir de grepet av homesteading-idealet eller noe lignende»",
+        "translation_quote": "«eller så blir de grepet av gårdbrukerånden eller noe lignende»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

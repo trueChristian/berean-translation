@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "location": "Absatz beginnend „Das bringt uns wieder zu David zurück“",
+      "severity": "major",
+      "source_quote": "“Stephen was pure man, but a New Testament regenerated man, with the power of the Holy Spirit dwelling within.”",
+      "suggested_fix": "„Stephanus war ganz Mensch, aber ein durch die Wiedergeburt des Neuen Testaments erneuerter Mensch, in dem die Kraft des Heiligen Geistes wohnte.“",
+      "translation_quote": "„Stephanus war ganz Mensch, aber ein durch die Wiedergeburt des Neuen Testaments erneuerter Mensch, in dem die Kraft des Heiligen Geistes wohnte.“"
+    },
+    {
+      "location": "Absatz beginnend „Saul wacht auf“",
+      "severity": "major",
+      "source_quote": "“holding up the telltale piece of garment as proof of his love to the unlovable”",
+      "suggested_fix": "„David ruft ihm bald zu und hält das verräterische Gewandstück als Beweis seiner Liebe zu dem Unliebenswerten hoch.“",
+      "translation_quote": "„David ruft ihm bald zu und hält das verräterische Gewandstück als Beweis seiner Liebe zu dem Unliebenswerten hoch.“"
+    },
+    {
+      "location": "Absatz beginnend „Viele gute Bücher“",
+      "severity": "major",
+      "source_quote": "“Let them see you swallow the lump in your throat when you hear of another Catholic priest caught in fornication—they know that dad hurts inside.”",
+      "suggested_fix": "„Lasst sie sehen, wie ihr den Kloß im Hals hinunterschluckt, wenn ihr hört, dass ein weiterer katholischer Priester bei Unzucht ertappt wurde – sie wissen, dass Papa innerlich leidet.“",
+      "translation_quote": "„Lasst sie sehen, wie euch der Kloß im Hals sitzt, wenn ihr von einem weiteren katholischen Priester hört, der bei Unzucht ertappt wurde – sie wissen, dass Papa innerlich leidet.“"
+    },
+    {
+      "location": "Absatz beginnend „Der Mensch, der im Fleisch wandelt“",
+      "severity": "major",
+      "source_quote": "“the faults of the great apostasy in which we are surrounded”",
+      "suggested_fix": "„die Fehler des großen Abfalls, von dem wir umgeben sind“",
+      "translation_quote": "„die Fehler des großen Abfalls, von dem wir umgeben sind“"
+    },
+    {
+      "location": "Absatz beginnend „Man hat gesagt, dass ein Kind“",
+      "severity": "major",
+      "source_quote": "“And as said one prophet, if we sow to the wind, we shall reap the whirlwind. Thankfully the same is true in the positive, sow to the Spirit and you—and your children—shall reap of the same!”",
+      "suggested_fix": "„Und wie ein Prophet sagte: Wenn wir auf den Wind säen, werden wir den Sturm ernten. Zum Glück gilt dasselbe im Guten: Säe auf den Geist, und du – und deine Kinder – werdet ebenso ernten!“",
+      "translation_quote": "„Und wie ein Prophet sagte: Wenn wir auf den Wind säen, werden wir den Sturm ernten. Zum Glück gilt dasselbe im Guten: Säe auf den Geist, und du – und deine Kinder – wirst ebenso ernten!“"
+    },
+    {
+      "location": "Absatz beginnend „Wir ließen David zurück“",
+      "severity": "major",
+      "source_quote": "“Suppose now that David had tried to kill Saul in the cave. And suppose he somehow messed up, only wounding him, escaping finally out the entrance.”",
+      "suggested_fix": "„Nehmen wir nun an, David hätte in der Höhle versucht, Saul zu töten. Und nehmen wir an, er hätte es irgendwie vermasselt, Saul nur verwundet und wäre schließlich durch den Eingang geflohen.“",
+      "translation_quote": "„Nehmen wir nun an, dass er es irgendwie vermasselt und ihn nur verwundet hätte, bevor er schließlich zum Höhleneingang hinausgeflohen wäre.“"
+    },
+    {
+      "location": "Absatz beginnend „Mit dem Kommen des Heiligen Geistes“",
+      "severity": "minor",
+      "source_quote": "“compassion overpasses them all”",
+      "suggested_fix": "„Mitgefühl übertrifft sie alle.“",
+      "translation_quote": "„das Mitgefühl übertrifft sie alle.“"
+    },
+    {
+      "location": "Absatz beginnend „Zum Frühstück solltet ihr“",
+      "severity": "minor",
+      "source_quote": "“‘Boiled Baptist.’ At dinnertime … ‘Mashed Methodist’ and ‘Sliced Seventh–Day Adventist.’ Supper … ‘Chopped Church of Christ.’”",
+      "suggested_fix": "Die humorvoll-verfremdeten Speisenbezeichnungen näher am Wortlaut halten, etwa: „gekochte Baptisten“, „zerstampfte Methodisten“, „in Scheiben geschnittene Siebenten-Tags-Adventisten“ und „gehackte Mitglieder der Kirche Christi“ – wobei „Abendessen“ für „supper“ verwendet wird.",
+      "translation_quote": "„gekochten Baptisten“; „zerstampfte Methodisten“; „in Scheiben geschnittene Siebenten-Tags-Adventisten“; „gehackte Mitglieder der Kirche Christi“; „Zum Abendessen“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

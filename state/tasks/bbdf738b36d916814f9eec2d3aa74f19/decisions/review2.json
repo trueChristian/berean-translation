@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Salah satu hal yang pernah saya katakan tentang ‘kemunduran rohani’”",
+      "severity": "minor",
+      "source_quote": "“Half of the people who backslide do so a quarter of an inch at a time.”",
+      "suggested_fix": "“Separuh orang yang mengalami kemunduran rohani melakukannya seperempat inci demi seperempat inci.”",
+      "translation_quote": "“Separuh orang yang mengalami kemunduran rohani melakukannya sedikit demi sedikit.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

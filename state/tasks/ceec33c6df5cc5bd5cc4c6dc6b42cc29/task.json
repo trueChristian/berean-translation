@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 16130
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 928,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 697,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10841,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9738,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11769
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[48]: source /article[1]/p[15] ('end', 'p'); translation /article[1]/p[15]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "HTML, section 1, paragraph beginning “I paurosi”",
+      "severity": "major",
+      "source_quote": "“The fearful” (NKJV, cowardly)",
+      "suggested_fix": "Sostituire “ND” con “NKJV” oppure con il nome italiano corretto dell’edizione, mantenendo l’attribuzione alla stessa versione citata nella fonte.",
+      "translation_quote": "“I paurosi” (ND, i codardi)"
+    },
+    {
+      "location": "HTML, section 1, paragraph beginning “I fornicatori”",
+      "severity": "major",
+      "source_quote": "“The whoremongers” (NKJV, sexually immoral)",
+      "suggested_fix": "Sostituire “ND” con “NKJV” oppure con il nome italiano corretto dell’edizione, mantenendo l’attribuzione alla stessa versione citata nella fonte.",
+      "translation_quote": "“I fornicatori” (ND, gli immorali sessualmente)"
     }
   ],
+  "finished_at": "2026-12-09T00:31:23+00:00",
   "id": "ceec33c6df5cc5bd5cc4c6dc6b42cc29",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ita",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9c9c3ea23dbad3cb4b0fed783a0f3bbefb6b6c4f6d080868413288696609237e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.091239,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a139052e8782656d8916215a6a8293794d2364503fb001ff022ff98efc8291ab",
   "translation_model_actual": "gpt-6-luna"

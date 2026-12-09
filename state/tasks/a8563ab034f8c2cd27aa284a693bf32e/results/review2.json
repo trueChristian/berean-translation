@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ba093343-db00-45a1-894f-601aa60b9505",
+    "response_id": "chatcmpl-Eszn0VxP2XEGSbuF1qKdk0dpL5os9",
+    "usage": {
+      "completion_tokens": 1273,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1017,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12247,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11144,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13520
+    }
+  },
+  "received_at": "2026-12-09T00:31:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац «Падение человека», предложение 2",
+        "severity": "major",
+        "source_quote": "Eternal life has again been offered through the suffering and death of Jesus to all that accept Him",
+        "suggested_fix": "Восстановить указание на средство: «Вечная жизнь вновь предложена всем, кто принимает Иисуса, через Его страдания и смерть, и получает через Него ту же невинную плоть первого Адама…»",
+        "translation_quote": "Вечная жизнь вновь предложена всем, кто принимает Иисуса и через Него получает ту же невинную плоть первого Адама"
+      },
+      {
+        "location": "Абзац «Святость», предложение 1",
+        "severity": "major",
+        "source_quote": "God became satisfied with man when restitution was made",
+        "suggested_fix": "Передать именно удовлетворение Бога, а не примирение: «Бог остался удовлетворён человеком, когда было совершено возмещение…»",
+        "translation_quote": "Бог примирился с человеком, когда было совершено возмещение"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

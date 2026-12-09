@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Volvamos, pues, a los principios bíblicos…” (2 Co 1:12)",
+      "severity": "major",
+      "source_quote": "“we have had our conversation [whole way of life] in the world, and more abundantly to you-ward.”",
+      "suggested_fix": "Añadir al final de la cita: «y aún más con vosotros».",
+      "translation_quote": "«…nos hemos conducido en el mundo, y especialmente con vosotros, con sencillez y sinceridad piadosa, no con sabiduría carnal, sino por la gracia de Dios»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

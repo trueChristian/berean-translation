@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 1; paragraph beginning “אל תחשבי על המכתב הזה”\",\"severity\":\"major\",\"source_quote\":\"“how to disciple your daughters”; “Speak of Him as you disciple your daughter.”\",\"suggested_fix\":\"Use wording that conveys guiding a daughter in faith and discipleship, for example: “כיצד להדריך את בנותייך באמונה”; later: “דברי עליו כשאת מדריכה את בתך באמונה.”\",\"translation_quote\":\"“כיצד לחנך את בנותייך כתלמידות”; “דברי עליו כשאת מחנכת את בתך כתלמידה.”\"},{\"location\":\"Paragraph beginning “כשבתך תהיה גדולה מספיק”\",\"severity\":\"minor\",\"source_quote\":\"“Or is it feeding a selfish and affluent lifestyle?”\",\"suggested_fix\":\"Replace “מפונק” with wording that conveys affluence, such as “ראוותני” or “עתיר מותרות”: “או שהיא מממנת אורח חיים אנוכי ועתיר מותרות?”\",\"translation_quote\":\"“או שהיא מממנת אורח חיים אנוכי ומפונק?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1179,
+    "content_evidence_truncated": false,
+    "content_sha256": "8f724f0787d9c7487f277be019474e17a2ec530f463274eaae70bf26660251ab",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 947,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5765,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4662,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6712
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

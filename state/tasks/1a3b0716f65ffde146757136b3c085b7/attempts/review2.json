@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section « Le jeûne intermittent en pratique », dernier paragraphe\",\"severity\":\"minor\",\"source_quote\":\"for the time from 6 pm to 10 am ... between 10 am and 6 pm\",\"suggested_fix\":\"Remplacer « De 6 pm à 10 am » par « De 18 h à 10 h » et « entre 10 am et 6 pm » par « entre 10 h et 18 h » pour employer une notation horaire idiomatique en français.\",\"translation_quote\":\"De 6 pm à 10 am, elles ne boivent que de l’eau, du café noir ou du thé non sucré, puis elles peuvent manger entre 10 am et 6 pm.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 602,
+    "content_evidence_truncated": false,
+    "content_sha256": "61a7d9fd0098bd1befd3fff5c655e804c681addaebe3a1809e7c26faf14084b4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 631,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8759,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7656,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9582
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

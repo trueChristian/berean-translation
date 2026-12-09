@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 13120
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 990,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 772,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8921,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7818,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9911
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Section heading «…الإيمان» and the paragraph immediately following it",
-      "severity": "major",
-      "source_quote": "“we would lose… Faith Guarantee that our trials will end happily ever after, and our prayers will naturally go numb.”",
-      "suggested_fix": "Replace the imperative «اضمنوا» with a noun phrase that continues the preceding thought, for example: «…الإيمان: ضمانُ أن تنتهي محننا نهاية سعيدة، وأن تخبو صلواتنا بطبيعتها.»",
-      "translation_quote": "«لخسرنا…» followed by «اضمنوا أن محننا ستنتهي نهاية سعيدة، وأن صلواتنا ستخبو بطبيعتها.»"
+      "location": "Paragraph beginning «في الحب الحقيقي رقة…»",
+      "severity": "minor",
+      "source_quote": "the heavenly sacrament of wedded hearts",
+      "suggested_fix": "استبدل «في سرّ القلوب المتزوجة السماوي» بـ«في سرّ القلوب المتحدة برباط الزواج المقدس» لتوضيح صورة اتحاد الزوجين.",
+      "translation_quote": "في سرّ القلوب المتزوجة السماوي"
+    },
+    {
+      "location": "Paragraph beginning «في الحب الحقيقي رقة…»",
+      "severity": "minor",
+      "source_quote": "the minor chord in a great melody",
+      "suggested_fix": "استبدل «كالنغمة الصغرى في لحن عظيم» بـ«كالتآلف الموسيقي الصغير في لحن عظيم» لنقل المصطلح الموسيقي بدقة أكبر.",
+      "translation_quote": "كالنغمة الصغرى في لحن عظيم"
     }
   ],
+  "finished_at": "2026-12-09T00:31:20+00:00",
   "id": "c277352fd9af21e8d1848c687b990b31",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ara",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.09029,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "63b5280cd65e56cfac8a3dec95aa46166dd45e3c1923e05495762edc539d0463",
   "translation_model_actual": "gpt-6-luna"

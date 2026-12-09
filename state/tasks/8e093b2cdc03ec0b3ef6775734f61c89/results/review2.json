@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "76c7e36c-5a8d-45f5-b3b4-b6bf0c5ac3c5",
+    "response_id": "chatcmpl-EszmhGJcxBsqF4bo9aM66SKTM7DgU",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9253,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8150,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9993
+    }
+  },
+  "received_at": "2026-12-09T00:31:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 2, paragraph 1",
+        "severity": "major",
+        "source_quote": "“salvation is by grace through faith that works (notice it’s not faith plus works.)”",
+        "suggested_fix": "Οι Αναβαπτιστές τονίζουν ότι η σωτηρία είναι διά της χάρης, μέσω πίστης που ενεργεί (προσέξτε ότι δεν πρόκειται για πίστη συν έργα).",
+        "translation_quote": "«η σωτηρία είναι διά της χάρης, μέσω πίστης που ενεργεί (προσέξτε ότι δεν πρόκειται για πίστη όχι πίστη συν έργα.)»"
+      },
+      {
+        "location": "Section 1, item c",
+        "severity": "minor",
+        "source_quote": "“the observance of feet washing”",
+        "suggested_fix": "«την τήρηση της νίψης των ποδιών»",
+        "translation_quote": "«της τέλεσης […] του νιπτήρα των ποδιών»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

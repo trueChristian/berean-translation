@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section 1, paragraph beginning “I paurosi”\",\"severity\":\"major\",\"source_quote\":\"“The fearful” (NKJV, cowardly)\",\"suggested_fix\":\"Sostituire “ND” con “NKJV” oppure con il nome italiano corretto dell’edizione, mantenendo l’attribuzione alla stessa versione citata nella fonte.\",\"translation_quote\":\"“I paurosi” (ND, i codardi)\"},{\"location\":\"HTML, section 1, paragraph beginning “I fornicatori”\",\"severity\":\"major\",\"source_quote\":\"“The whoremongers” (NKJV, sexually immoral)\",\"suggested_fix\":\"Sostituire “ND” con “NKJV” oppure con il nome italiano corretto dell’edizione, mantenendo l’attribuzione alla stessa versione citata nella fonte.\",\"translation_quote\":\"“I fornicatori” (ND, gli immorali sessualmente)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 840,
+    "content_evidence_truncated": false,
+    "content_sha256": "09f6a38061d042c57a424d37dca7e22eaa266dd8ad819942b224f119a5f2ceee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 928,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11769
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Victory section, 1 Cor 15:55-57 quotation",
+      "severity": "major",
+      "source_quote": "“O death where is thy sting? O grave, where is thy victory?”",
+      "suggested_fix": "<em>”Död, var är din udd? Grav, var är din seger? Dödens udd är synden, och syndens makt kommer av lagen. Men Gud vare tack, som ger oss segern genom vår Herre Jesus Kristus.”</em>",
+      "translation_quote": "”Död, var är din seger? Död, var är din udd? Dödens udd är synden, och syndens makt kommer av lagen.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

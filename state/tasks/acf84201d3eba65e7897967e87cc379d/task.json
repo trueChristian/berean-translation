@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 2407
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 133,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1957,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 854,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2090
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, first paragraph",
-      "severity": "major",
-      "source_quote": "Not to be copyrighted.",
-      "suggested_fix": "इस पर कॉपीराइट नहीं होना चाहिए।",
-      "translation_quote": "इस पर कॉपीराइट नहीं है।"
-    },
-    {
-      "location": "HTML, paragraph 3",
+      "location": "HTML, अंतिम अनुच्छेद",
       "severity": "minor",
-      "source_quote": "went to do his chores in the barn",
-      "suggested_fix": "गोशाला में अपने काम करने गए",
-      "translation_quote": "खलिहान में अपने काम करने गए"
+      "source_quote": "Timothy’s brother John David and sister Edna helped with the notation and harmony.",
+      "suggested_fix": "टिमोथी के भाई जॉन डेविड और बहन एडना ने संगीत-लिपि और समस्वरता तैयार करने में मदद की।",
+      "translation_quote": "टिमोथी के भाई जॉन डेविड और बहन एडना ने स्वरलेखन और समस्वरता में मदद की।"
     }
   ],
+  "finished_at": "2026-12-09T00:31:16+00:00",
   "id": "acf84201d3eba65e7897967e87cc379d",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "hin",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.085945,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e23d322feb7814839fc0df263f4dbd71dd484013fc85f8af61eb999c38463c8c",
   "translation_model_actual": "gpt-6-luna"

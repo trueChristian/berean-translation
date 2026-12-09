@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Alinea 6",
+      "severity": "minor",
+      "source_quote": "A careful study of the book of Proverbs reveals the comprehensive reach of this man’s mind.",
+      "suggested_fix": "Een zorgvuldige bestudering van het boek Spreuken laat zien hoe breed de reikwijdte van de geest van deze man was.",
+      "translation_quote": "Een zorgvuldige bestudering van het boek Spreuken laat zien hoe breed de reikwijdte van deze man zijn geest was."
+    },
+    {
+      "location": "Laatste alinea",
+      "severity": "minor",
+      "source_quote": "Print copies of this tract may be obtained from:",
+      "suggested_fix": "Gedrukte exemplaren van dit traktaat kunnen worden aangevraagd bij:",
+      "translation_quote": "Gedrukte exemplaren van deze traktaat kunnen worden aangevraagd bij:"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

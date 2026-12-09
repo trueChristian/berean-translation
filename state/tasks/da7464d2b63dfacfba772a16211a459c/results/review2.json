@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "369f0738-6989-4398-b16d-1c075f9402e1",
+    "response_id": "chatcmpl-Eszm39ha3W5pka3BpLxyCdpdCXE5O",
+    "usage": {
+      "completion_tokens": 347,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4335,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3232,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4682
+    }
+  },
+  "received_at": "2026-12-09T00:31:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragrafo 2",
+        "severity": "minor",
+        "source_quote": "“When I woke them up at 2 a.m.”",
+        "suggested_fix": "«Quando li svegliai alle 2 del mattino»",
+        "translation_quote": "«Quando li svegliai alle 2 del mattino»"
+      },
+      {
+        "location": "HTML, paragrafo 9",
+        "severity": "major",
+        "source_quote": "“His daughters had heard that I was speaking that morning and had brought him from bed rest”",
+        "suggested_fix": "«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano fatto venire dal luogo in cui stava riposando a letto»",
+        "translation_quote": "«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano fatto alzare dal letto»"
+      },
+      {
+        "location": "HTML, paragrafo 11",
+        "severity": "major",
+        "source_quote": "“forbearance”",
+        "suggested_fix": "«tolleranza»",
+        "translation_quote": "«pazienza»"
+      },
+      {
+        "location": "HTML, paragrafo 12",
+        "severity": "major",
+        "source_quote": "“Your kindness so encouraged me in my walk with God that I have served Him for many years.”",
+        "suggested_fix": "«La tua gentilezza mi ha incoraggiato così tanto nel mio cammino con Dio che l’ho servito per molti anni»",
+        "translation_quote": "«La tua gentilezza mi ha incoraggiato così tanto nel mio cammino con Dio che l’ho servito per molti anni»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

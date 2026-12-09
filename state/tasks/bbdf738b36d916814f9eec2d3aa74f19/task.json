@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 23820
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 772,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 629,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15932,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14829,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16704
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[177]: source /article[1]/p[51]/em[1] ('start', 'em', ()); translation /article[1]/p[51] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML, paragraph beginning “Salah satu hal yang pernah saya katakan tentang ‘kemunduran rohani’”",
+      "severity": "minor",
+      "source_quote": "“Half of the people who backslide do so a quarter of an inch at a time.”",
+      "suggested_fix": "“Separuh orang yang mengalami kemunduran rohani melakukannya seperempat inci demi seperempat inci.”",
+      "translation_quote": "“Separuh orang yang mengalami kemunduran rohani melakukannya sedikit demi sedikit.”"
     }
   ],
+  "finished_at": "2026-12-09T00:31:19+00:00",
   "id": "bbdf738b36d916814f9eec2d3aa74f19",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ind",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/30da25821851c37cff0be3d35668f43841bd59e61a4e560b456703a78dbad08a.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.131397,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "08c1e02575841e3a8c7274c189c725e3ed30985f1d0918a888f8df5119133511",
   "translation_model_actual": "gpt-6-luna"

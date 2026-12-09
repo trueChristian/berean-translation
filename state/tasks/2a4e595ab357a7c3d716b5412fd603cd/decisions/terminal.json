@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 30:19 quotation",
+      "severity": "major",
+      "source_quote": "“when he shall hear it he shall answer thee.”",
+      "suggested_fix": "“तेरी दोहाई का शब्द सुनते ही वह निश्चय तुझे उत्तर देगा।”",
+      "translation_quote": "“तेरी दोहाई का शब्द सुनते ही वह निश्चय तुझ पर अनुग्रह करेगा; वह सुनते ही तेरी सुनेगा।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

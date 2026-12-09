@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8f502883-37da-473b-88ca-68dc11bd58b8",
+    "response_id": "chatcmpl-EszmAtwwk6lE3VDmn4AxywXp8sjlQ",
+    "usage": {
+      "completion_tokens": 121,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9481
+    }
+  },
+  "received_at": "2026-12-09T00:31:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "4항 첫 문단",
+        "severity": "major",
+        "source_quote": "but then have blindly given way to the horrible, hellish sin of witchcraft.",
+        "suggested_fix": "하지만 끔찍하고 지옥에 속한 죄인 주술에 눈먼 채 굴복해 왔습니다.",
+        "translation_quote": "하지만 끔찍하고 지옥에 속한 죄인 주술에는 눈먼 채 굴복해 왔습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

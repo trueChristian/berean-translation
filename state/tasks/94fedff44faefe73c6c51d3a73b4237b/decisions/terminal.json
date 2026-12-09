@@ -1,0 +1,56 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 1",
+      "severity": "major",
+      "source_quote": "“the merchant of death” because of his experiments with nitroglycerine explosives and dynamite",
+      "suggested_fix": "«تاجر الموت» بسبب تجاربه بمتفجرات النيتروغليسرين والديناميت",
+      "translation_quote": "«تاجر الموت» بسبب تجاربه بمتفجرات النيتروغليسرين والديناميت."
+    },
+    {
+      "location": "الفقرة 1",
+      "severity": "major",
+      "source_quote": "This led him to create a fund for the many millions of dollars he finally left when he died.",
+      "suggested_fix": "ودفعه ذلك إلى إنشاء صندوق خصص له ملايين الدولارات التي تركها في نهاية المطاف عند وفاته.",
+      "translation_quote": "ودفعه ذلك إلى إنشاء صندوق أودع فيه ملايين الدولارات التي تركها في نهاية المطاف عند وفاته."
+    },
+    {
+      "location": "الفقرة 9",
+      "severity": "major",
+      "source_quote": "and let God take out any cancer that is crippling our lives.",
+      "suggested_fix": "وندع الله يستأصل أي سرطان يشلّ حياتنا.",
+      "translation_quote": "وأن ندع الله يستأصل أي سرطان يشلّ حياتنا."
+    },
+    {
+      "location": "الفقرة 10",
+      "severity": "major",
+      "source_quote": "it would probably help us all to be better mothers and wives.",
+      "suggested_fix": "لربما ساعد ذلكنا جميعًا على أن نكون أمهات وزوجات أفضل.",
+      "translation_quote": "لربما ساعد ذلكنا جميعًا على أن نكون أمهات وزوجات أفضل."
+    },
+    {
+      "location": "الفقرة 11، اقتباس إشعياء 30:18",
+      "severity": "major",
+      "source_quote": "“Therefore will the Lord wait that he may be gracious unto thee, and therefore will he be exalted.”",
+      "suggested_fix": "«لذلك ينتظر الرب ليتراءف عليكم، ولذلك يتمجّد».",
+      "translation_quote": "«لذلك ينتظر الرب ليتراءف عليكم، ولذلك يقوم ليرحمكم»."
+    },
+    {
+      "location": "الفقرة 12، اقتباس يوحنا 10:10",
+      "severity": "major",
+      "source_quote": "“He died that I might have life and that I might have it more abundantly.”",
+      "suggested_fix": "«مات لكي تكون لي حياة، ولكي تكون لي حياة أوفر».",
+      "translation_quote": "«مات لكي تكون لي حياة، ولكي تكون لي حياة أوفر»."
+    },
+    {
+      "location": "الفقرة 13، اقتباس رومية 12:1",
+      "severity": "major",
+      "source_quote": "“a living sacrifice, wholly acceptable unto the Lord which is [my] reasonable service.”",
+      "suggested_fix": "«ذبيحة حية، مقدسة، مرضية عند الله، عبادتي العقلية».",
+      "translation_quote": "«ذبيحة حية، مقدسة، مرضية عند الله، عبادتي العقلية»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

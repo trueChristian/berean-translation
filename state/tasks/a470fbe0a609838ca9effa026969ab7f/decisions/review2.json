@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "כותרת; פסקאות 7–8 (השאלות על רוח הבוקרים)",
+      "severity": "major",
+      "source_quote": "“The Cowboy Spirit”; “Should a Christian be portraying a cowboy spirit?”; “what is a cowboy spirit?”",
+      "suggested_fix": "החליפו את „רוח הבוקר” ואת „רוח של בוקר” ב„רוח הבוקרים” או „רוח של בוקרים”, לפי ההקשר, לרבות בכותרת: „רוח הבוקרים”.",
+      "translation_quote": "„רוח הבוקר”; „רוח של בוקר” (בכותרת ובשאלות המצוינות)"
+    },
+    {
+      "location": "הפסקה המתחילה „שוב, אנא אל תבינו אותי לא נכון”",
+      "severity": "major",
+      "source_quote": "“able to outshoot any cattle thief or Indian band.”",
+      "suggested_fix": "תקנו ל„מסוגלים לגבור בירי על כל גנב בקר או על כל להקת אינדיאנים” או לניסוח טבעי מקביל שמשמר את משמעות הירי.",
+      "translation_quote": "„הם מסוגלים לקלוע טוב יותר מכל גנב בקר או להקת אינדיאנים.”"
+    },
+    {
+      "location": "הפסקה המתחילה „שוב, אנא אל תבינו אותי לא נכון”",
+      "severity": "minor",
+      "source_quote": "“the attitude of ‘be your own man’”",
+      "suggested_fix": "החליפו את „היה עצמך” בניסוח שמשמר עצמאות ואי־תלות, למשל „היה אדון לעצמך”.",
+      "translation_quote": "„היה עצמך”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

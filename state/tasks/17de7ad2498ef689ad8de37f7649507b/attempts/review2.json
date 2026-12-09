@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"section.references, aria-label\",\"severity\":\"minor\",\"source_quote\":\"aria-label=\\\"Footnotes\\\"\",\"suggested_fix\":\"aria-label=\\\"Note\\\"\",\"translation_quote\":\"aria-label=\\\"Footnotes\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 256,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc70541a796bac1ffe566a45040c7c261abadd94f1b42334d2f3d72e57268de8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 639,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6352,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5249,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7072
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

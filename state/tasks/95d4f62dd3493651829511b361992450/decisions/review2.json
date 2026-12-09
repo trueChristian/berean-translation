@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第4节，“你知道吗？”广告内容",
+      "severity": "major",
+      "source_quote": "About 38% of the advertisements in The Sugarcreek Budget and Plain Interests ... are for “alternative medicine” practices and remedies.",
+      "suggested_fix": "将“约38%的广告，宣传的是‘替代疗法’和疗方”改为“约38%的广告是关于‘替代医疗’做法和疗法的”。",
+      "translation_quote": "约38%的广告，宣传的是“替代疗法”和疗方。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

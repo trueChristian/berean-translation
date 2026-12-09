@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b2999e26-6fb6-4546-8c29-2a514ad683db",
+    "response_id": "chatcmpl-EszmzrnWB4Wu5V5vwdKB7GPzqRJnq",
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4545,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3442,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5222
+    }
+  },
+  "received_at": "2026-12-09T00:31:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 6",
+        "severity": "minor",
+        "source_quote": "A careful study of the book of Proverbs reveals the comprehensive reach of this man’s mind.",
+        "suggested_fix": "Een zorgvuldige bestudering van het boek Spreuken laat zien hoe breed de reikwijdte van de geest van deze man was.",
+        "translation_quote": "Een zorgvuldige bestudering van het boek Spreuken laat zien hoe breed de reikwijdte van deze man zijn geest was."
+      },
+      {
+        "location": "Laatste alinea",
+        "severity": "minor",
+        "source_quote": "Print copies of this tract may be obtained from:",
+        "suggested_fix": "Gedrukte exemplaren van dit traktaat kunnen worden aangevraagd bij:",
+        "translation_quote": "Gedrukte exemplaren van deze traktaat kunnen worden aangevraagd bij:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

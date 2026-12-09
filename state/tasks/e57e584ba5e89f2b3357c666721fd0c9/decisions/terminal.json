@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «At length the evil which I most dreaded…»",
+      "severity": "minor",
+      "source_quote": "“one of the great female teachers”",
+      "suggested_fix": "«una de las principales maestras»",
+      "translation_quote": "«una de las grandes maestras de mujeres»"
+    },
+    {
+      "location": "Apartado «Falsa humildad», párrafo que comienza «The gay and fashionable…»",
+      "severity": "minor",
+      "source_quote": "“The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.”",
+      "suggested_fix": "«Las personas alegres y elegantes» → «Las personas elegantes y amantes de la moda»",
+      "translation_quote": "«Los alegres y los amantes de la moda serán, en muchos casos, los últimos en participar en esta santa empresa.»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

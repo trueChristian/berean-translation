@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 14460
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 918,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 880,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9417,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8314,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10335
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "शीर्षक और लेख में “a shot across the bow” के सभी प्रयोग (प्रारंभिक अनुच्छेद, मुख्य पाठ का अनुच्छेद 2, 6, 25 और निष्कर्ष)",
-      "severity": "major",
-      "source_quote": "“A shot across the bow” … fire a ‘warning’ shot across the bow",
-      "suggested_fix": "जहाज़ के अग्रभाग के लिए “धनुष” के बजाय “जहाज़ का अगला हिस्सा/अग्रभाग” इस्तेमाल करें। उदाहरण: शीर्षक “जहाज़ के आगे चेतावनी की गोली”; अनुच्छेद में “जहाज़ के आगे चेतावनी स्वरूप गोली चलाना”। यह सुधार वाक्यांश के सभी प्रयोगों में करें।",
-      "translation_quote": "“धनुष के आगे चेतावनी की गोली चलाना” … उसके धनुष के आगे एक ‘चेतावनी’ की गोली चलाते थे।"
-    },
-    {
-      "location": "पश्चाताप की ओर मुड़ने वाला अनुच्छेद; 2 इतिहास 7:14 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“and will heal their land”",
-      "suggested_fix": "“और उनके देश को चंगा करूँगा” लिखें; “ज्यों का त्यों कर दूंगा” भूमि को चंगा करने के मूल अर्थ को व्यक्त नहीं करता।",
-      "translation_quote": "“और उनके देश को ज्यों का त्यों कर दूंगा”"
-    },
-    {
-      "location": "ट्रांसजेंडर आंदोलन वाला अनुच्छेद",
-      "severity": "minor",
-      "source_quote": "“they may see someone of the opposite gender perhaps partially undressed”",
-      "suggested_fix": "“विपरीत लिंग के किसी व्यक्ति को शायद आंशिक रूप से कपड़े पहने हुए देख सकते हैं” लिखें।",
-      "translation_quote": "“विपरीत लिंग के किसी व्यक्ति को शायद अधखुली अवस्था में देख सकते हैं”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T00:31:28+00:00",
   "id": "e857f3910fdb0637110a6e83c8bb066b",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "hin",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.09034,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d39e0b58f9112e45828104172951789c43b849befe41045cab490948328bfb2f",
   "translation_model_actual": "gpt-6-luna"

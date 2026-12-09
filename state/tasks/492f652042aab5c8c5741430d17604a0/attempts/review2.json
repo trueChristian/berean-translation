@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final paragraph, quotation from 1 Peter 3:3\",\"severity\":\"major\",\"source_quote\":\"“putting on of apparel”\",\"suggested_fix\":\"Replace «ντύνεστε με πολυτελή ρούχα» with «φοράτε ρούχα» (or another wording that does not add the meaning “luxurious”).\",\"translation_quote\":\"«ντύνεστε με πολυτελή ρούχα»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 445,
+    "content_evidence_truncated": false,
+    "content_sha256": "124d20cab1ed5b4f915500538e47d498685ca7a71288e52f3b80caada8c115cf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 609,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5992,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4889,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6601
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

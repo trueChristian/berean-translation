@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:31:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“Because when men really have this hope within them, they purify themselves—and that is revival.”\",\"suggested_fix\":\"Replace “—and dit is herlewing” with “—en dit is herlewing”.\",\"translation_quote\":\"“Omdat mense, wanneer hulle werklik hierdie hoop in hulle het, hulleself reinig—and dit is herlewing.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 459,
+    "content_evidence_truncated": false,
+    "content_sha256": "3323f5298bec817f1138f116119567251bc74f2f148a883d21074fb0995df157",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 636,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3583,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2480,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4219
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

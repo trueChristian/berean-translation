@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60d20540-c34b-43b5-a335-be8e4818bc3a",
+    "response_id": "chatcmpl-EszmEaRUJG6UkMeSomLI46y55eCFG",
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 896,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11741,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10638,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12792
+    }
+  },
+  "received_at": "2026-12-09T00:31:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "aside, paragraph 4; blockquote under “मसीह की कलीसिया की भावी महिमामय अवस्था”",
+        "severity": "minor",
+        "source_quote": "“their spears into pruning hooks”",
+        "suggested_fix": "जहाँ-जहाँ यह उद्धरण आता है, “अपने भालों को हँसिया बनाएँगे” को “अपने भालों को छाँटने के हँसिए बनाएँगे” करें।",
+        "translation_quote": "“अपने भालों को हँसिया बनाएँगे”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

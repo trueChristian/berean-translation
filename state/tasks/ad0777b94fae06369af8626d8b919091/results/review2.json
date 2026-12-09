@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b019dbae-7c56-4198-bfc0-68dc817cfefa",
+    "response_id": "chatcmpl-EszmlSOuerFXIgK2D3RCUNtg2vgmc",
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7044,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5941,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7848
+    }
+  },
+  "received_at": "2026-12-09T00:31:16+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "पैराग्राफ: “Things went quickly awry for Bonhoeffer” तथा फुटनोट 1",
+        "severity": "major",
+        "source_quote": "“he was ‘sinning boldly.’” / “we could ‘sin boldly’”",
+        "suggested_fix": "दोनों स्थानों पर “दृढ़ता से पाप” को “निडर होकर पाप” करें, ताकि “boldly” का अर्थ बना रहे।",
+        "translation_quote": "“वे ‘दृढ़ता से पाप कर रहे थे।’” / “हम ‘दृढ़ता से पाप’ कर सकते हैं”"
+      },
+      {
+        "location": "पैराग्राफ: “Things went quickly awry for Bonhoeffer”",
+        "severity": "major",
+        "source_quote": "“Eventually, Bonhoeffer was arrested and executed as a spy in a conspiracy attempt to kill Hitler.”",
+        "suggested_fix": "“अंततः, हिटलर की हत्या के षड्यंत्र में जासूस के रूप में बोनहोफ़र को गिरफ्तार करके फाँसी दे दी गई।”",
+        "translation_quote": "“अंततः, हिटलर की हत्या के षड्यंत्र में जासूस के रूप में बोनहोफ़र को गिरफ्तार करके मृत्युदंड दिया गया।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

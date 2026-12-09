@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7f141b2f-5f30-40d8-bc35-4926944344f7",
+    "response_id": "chatcmpl-EszmYWnHxp6PCWKrNKWZSo5vx3fmL",
+    "usage": {
+      "completion_tokens": 860,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11010,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12973
+    }
+  },
+  "received_at": "2026-12-09T00:31:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "‘Een koninkrijk van vrede’, fourth through seventh paragraphs",
+        "severity": "major",
+        "source_quote": "“the early church began to lose its practice of nonresistance”; “The most tragic compromise the church ever made was its compromise of nonresistance”; “If the church had never lost its stand on nonresistance”; “the most powerful testimony of the church has been its testimony of nonresistance”; “live together in peace without the sword”",
+        "suggested_fix": "Vervang in deze passages ‘geweldloos verzet’ door een term die het afzien van verzet en geweld uitdrukt, bijvoorbeeld ‘geweldloosheid en het afzien van verzet’. Bijvoorbeeld: ‘haar praktijk van geweldloosheid en het afzien van verzet’ en ‘haar standpunt van geweldloosheid en het afzien van verzet’.",
+        "translation_quote": "“haar praktijk van geweldloos verzet”; “haar compromis over geweldloos verzet”; “haar standpunt over geweldloos verzet”; “haar getuigenis van geweldloos verzet”; “in vrede samen kan leven zonder het zwaard”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

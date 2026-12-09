@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b839d994c4f3450195b57c8341c45088",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 9262
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 700,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 409,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6376,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5273,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7076
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[56]: source /article[1]/section[1] ('start', 'section', (('aria-label', 'Footnotes'), ('class', 'references'))); translation /article[1]/section[1] ('start', 'section', (('aria-label', 'الحواشي'), ('class', 'references')))",
-      "translation_quote": ""
+      "location": "الصورة الثانية: النص البديل والتعليق",
+      "severity": "major",
+      "source_quote": "alt: “Swiss Anabaptist”; caption: “a ‘Swiss Anabaptist’”",
+      "suggested_fix": "استبدل «قائل معمودية سويسري» في النص البديل والتعليق بـ«أنابابتستي سويسري» أو «مسيحي معمداني سويسري»؛ فـAnabaptist اسم الجماعة، وليس شخصًا يقيم المعمودية.",
+      "translation_quote": "alt: «قائل معمودية سويسري»؛ caption: «قائل معمودية سويسري»"
+    },
+    {
+      "location": "تعليق الصورة الثالثة",
+      "severity": "major",
+      "source_quote": "“the Amish ceased to exist as a nonresistant and nonconformed people in Europe”",
+      "suggested_fix": "استبدل «شعبًا رافضًا للمقاومة وغير مندمج» بما يفيد أنهم لم يعودوا في أوروبا شعبًا لا يقاوم ولا يساير العالم، مثل: «شعبًا لا يقاوم ولا يساير العالم».",
+      "translation_quote": "«لم يعد الأميش في أوروبا شعبًا رافضًا للمقاومة وغير مندمج»"
     }
   ],
+  "finished_at": "2026-12-09T00:31:13+00:00",
   "id": "69dcd3f2951928136120bb9bd9bb8f96",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ara",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/27ef5910200edfc1a2890eb17ea603c65564f998f9a4ddc827b534216ff347ec.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.088631,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "bcdd8484035480e296a64f732b8607ef905a5d176e208217c3b1df5a41e79ec9",
   "translation_model_actual": "gpt-6-luna"
