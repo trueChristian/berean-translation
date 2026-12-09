@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T11:36:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة 3\",\"severity\":\"minor\",\"source_quote\":\"being lifted up to touch the ceiling from his shoulders\",\"suggested_fix\":\"«كي يرفعني على كتفيه لألمس السقف»\",\"translation_quote\":\"كي يرفعني من كتفيه لألمس السقف\"},{\"location\":\"الفقرة 29\",\"severity\":\"minor\",\"source_quote\":\"Dad only considered one offer\",\"suggested_fix\":\"«لم ينظر أبي إلا في عرض واحد»\",\"translation_quote\":\"لم يدرس أبي إلا عرضًا واحدًا\"},{\"location\":\"الفقرة 34\",\"severity\":\"minor\",\"source_quote\":\"I didn’t make any more friends\",\"suggested_fix\":\"«لم أُكوِّن صداقات أخرى»\",\"translation_quote\":\"لم أكون صداقات أخرى\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 808,
+    "content_evidence_truncated": false,
+    "content_sha256": "75f26182066cf21ae305470802817749e4c08901ce0bbdbd1521d0e68b3d0740",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14772,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15769
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

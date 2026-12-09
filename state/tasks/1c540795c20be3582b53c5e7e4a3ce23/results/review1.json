@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9798bb96-2a73-40ca-b69e-9d0a9c14d1ea",
+    "response_id": "chatcmpl-EtACykfoUj0fXquCpsLzt5CAzqK5F",
+    "usage": {
+      "completion_tokens": 994,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14775,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14772,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15769
+    }
+  },
+  "received_at": "2026-12-09T11:36:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة 3",
+        "severity": "minor",
+        "source_quote": "being lifted up to touch the ceiling from his shoulders",
+        "suggested_fix": "«كي يرفعني على كتفيه لألمس السقف»",
+        "translation_quote": "كي يرفعني من كتفيه لألمس السقف"
+      },
+      {
+        "location": "الفقرة 29",
+        "severity": "minor",
+        "source_quote": "Dad only considered one offer",
+        "suggested_fix": "«لم ينظر أبي إلا في عرض واحد»",
+        "translation_quote": "لم يدرس أبي إلا عرضًا واحدًا"
+      },
+      {
+        "location": "الفقرة 34",
+        "severity": "minor",
+        "source_quote": "I didn’t make any more friends",
+        "suggested_fix": "«لم أُكوِّن صداقات أخرى»",
+        "translation_quote": "لم أكون صداقات أخرى"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

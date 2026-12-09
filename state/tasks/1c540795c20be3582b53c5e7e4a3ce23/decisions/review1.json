@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 3",
+      "severity": "minor",
+      "source_quote": "being lifted up to touch the ceiling from his shoulders",
+      "suggested_fix": "«كي يرفعني على كتفيه لألمس السقف»",
+      "translation_quote": "كي يرفعني من كتفيه لألمس السقف"
+    },
+    {
+      "location": "الفقرة 29",
+      "severity": "minor",
+      "source_quote": "Dad only considered one offer",
+      "suggested_fix": "«لم ينظر أبي إلا في عرض واحد»",
+      "translation_quote": "لم يدرس أبي إلا عرضًا واحدًا"
+    },
+    {
+      "location": "الفقرة 34",
+      "severity": "minor",
+      "source_quote": "I didn’t make any more friends",
+      "suggested_fix": "«لم أُكوِّن صداقات أخرى»",
+      "translation_quote": "لم أكون صداقات أخرى"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}
