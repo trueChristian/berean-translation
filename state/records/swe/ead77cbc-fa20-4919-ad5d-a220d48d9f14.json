@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Article UUID mismatch",
       "task": "cab18b226ad3717f18919daaef874c6a"
+    },
+    {
+      "at": "2026-12-09T00:24:57+00:00",
+      "campaign": "auto-0db835b487744ac43bb27d902490ca6fd0dea9e2f2a3f5def59557387ce79b9e",
+      "event": "automatic_requested",
+      "previous_task": "cab18b226ad3717f18919daaef874c6a",
+      "task": "5a78e8d360f23bd4f7ade47bc3cbfb6e"
     }
   ],
   "language": "swe",
-  "latest_task": "cab18b226ad3717f18919daaef874c6a",
+  "latest_task": "5a78e8d360f23bd4f7ade47bc3cbfb6e",
   "published": null
 }
