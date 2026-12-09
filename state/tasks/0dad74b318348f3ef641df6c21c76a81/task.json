@@ -5,11 +5,245 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "945334617fbe4a2d8f1ec41666928b7a",
   "campaign": "auto-59677af08f9926abff774eaac96d6a388bc3fac49714e2846570b8275d255a4a",
   "created_at": "2026-12-04T14:02:36+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 3626,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 83,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9574,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9571,
+          "cached_tokens": 0
+        },
+        "total_tokens": 13200
+      }
+    }
+  ],
+  "failure": "Review report is incomplete; all returned findings are retained for owner attention",
+  "failure_kind": "incomplete_review",
+  "findings": [
+    {
+      "location": "html, opening Scripture quotation and paragraph beginning “Mbona mnaogopa hivi?”",
+      "severity": "major",
+      "source_quote": "they awake him; Should they have awakened Him sooner?",
+      "suggested_fix": "Badili “wakamfufua” kuwa “wakamwamsha”, na “Je, wangemfufua mapema?” kuwa “Je, walipaswa kumwamsha mapema zaidi?”",
+      "translation_quote": "wakamfufua; Je, wangemfufua mapema?"
+    },
+    {
+      "location": "html, opening quotation and quotation of Mark 4:38",
+      "severity": "major",
+      "source_quote": "Master, carest thou not that we perish?",
+      "suggested_fix": "Katika sehemu zote mbili tumia: “Mwalimu, hujali kwamba tunaangamia?”",
+      "translation_quote": "Mwalimu, hujatunza kwamba tutaangamizwa?"
+    },
+    {
+      "location": "html, paragraph beginning “Mara nyingi”",
+      "severity": "major",
+      "source_quote": "He is Master of the wind and seas",
+      "suggested_fix": "Badili kuwa “Yeye ndiye Bwana wa upepo na bahari”.",
+      "translation_quote": "Yeye ndiye Mwana wa upepo na bahari"
+    },
+    {
+      "location": "html, final sentence of paragraph beginning “Mara nyingi”",
+      "severity": "major",
+      "source_quote": "our own walk through the troublesome pastures of life has produced nothing more noble than the harrowing bleating of the disciples",
+      "suggested_fix": "Badili kifungu hiki kuwa “safari yetu wenyewe katika malisho yenye taabu ya maisha haijazaa jambo lolote bora kuliko vilio vya wanafunzi vilivyojaa hofu”.",
+      "translation_quote": "kutembea kwetu kupitia malisho magumu ya maisha kumezaa tu kile kimewahi kuyumba ya mitume"
+    },
+    {
+      "location": "html, paragraph beginning “Mbona mnaogopa hivi?”",
+      "severity": "major",
+      "source_quote": "Did he expect them to quietly row on in confident assurance?",
+      "suggested_fix": "Tumia “Je, alitarajia waendelee kupiga makasia kimya kimya wakiwa na uhakika na tumaini?”",
+      "translation_quote": "Je, alitarajia waderedike kwa njia ya kuendelea kwa uhakika?"
+    },
+    {
+      "location": "html, Acts 27:23-24 quotation",
+      "severity": "major",
+      "source_quote": "there stood by me this night the angel of God, whose I am, and whom I serve, Saying, Fear not, Paul",
+      "suggested_fix": "Ndani ya em iliyopo tumia “...usiku huu malaika wa Mungu, ambaye mimi ni wake na ninayemtumikia, alisimama kando yangu, akisema, Usiogope, Paulo… –Matendo 27:23-24.”",
+      "translation_quote": "kulikuwa pambeni yangu usiku huo malaika wa Mungu, yake mimi niko, naye ninamtumikia, akasema, Usitake, Paulo"
+    },
+    {
+      "location": "html, conclusion of paragraph beginning “Dhoruba ni sehemu” and beginning of paragraph “Kuna ukali”",
+      "severity": "major",
+      "source_quote": "Paul was comforted and commended while the disciples received rebuke. / the shipmaster’s rebuke",
+      "suggested_fix": "Tumia “Paulo alifarijiwa na kusifiwa, huku wanafunzi wakikemewa.” Katika aya inayofuata tumia “Kuna ukali katika kemeo la nahodha”.",
+      "translation_quote": "Paulo alifasiriwa na kupewa faraja wakati mitume walipokea kibaraka. / kibaraka cha nahodha"
+    },
+    {
+      "location": "html, 2 Corinthians 1:8 quotation",
+      "severity": "major",
+      "source_quote": "pressed out of measure, above strength, insomuch that we despaired even of life",
+      "suggested_fix": "Tumia “...tulilemewa kupita kiasi, zaidi ya nguvu zetu, hata tukakata tamaa ya kuendelea kuishi –2 Wakorintho 1:8.” ndani ya em iliyopo.",
+      "translation_quote": "tumehukumiwa kupita maji, kupita nguvu, hata tukata tamaa hata ya uzima"
+    },
+    {
+      "location": "html, Psalm 107:25-30 quotation",
+      "severity": "major",
+      "source_quote": "For he commandeth ... they go down again to the depths ... stagger like a drunken man ... so he bringeth them unto their desired haven",
+      "suggested_fix": "Katika em iliyopo, badili “yeye ndiye anayemwamuru” kuwa “yeye huamuru”, “watoroke tena hadi kwa kina” kuwa “hushuka tena vilindini”, “wakateremka kama mlevi” kuwa “hupepesuka kama mlevi”, na “anawaita mpaka kwenye” kuwa “huwafikisha kwenye”. Hifadhi strong na rejeo.",
+      "translation_quote": "yeye ndiye anayemwamuru ... watoroke tena hadi kwa kina ... wakateremka kama mlevi ... anawaita mpaka kwenye"
+    },
+    {
+      "location": "html, paragraph under “Bandari Inayotakikana…”",
+      "severity": "major",
+      "source_quote": "the haven was not commodious to winter in",
+      "suggested_fix": "Badili kuwa “bandari haikufaa kukaa wakati wa majira ya baridi”.",
+      "translation_quote": "bandari haikuwa ya kutosha kufaulu baridi"
+    },
+    {
+      "location": "html, paragraph under “Bandari Inayotakikana…”",
+      "severity": "major",
+      "source_quote": "a harbor that is free from fretful fear and fledgling faith",
+      "suggested_fix": "Tumia “bandari isiyo na hofu inayosumbua wala imani changa isiyokomaa”.",
+      "translation_quote": "kisiwa cha meli ambacho hakina hofu kali na imani za kipusa"
+    },
+    {
+      "location": "html, paragraph beginning “Dhoruba kali za magumu”",
+      "severity": "major",
+      "source_quote": "Our central medulla gland unleashes a powerful hormone called adrenaline into our system, our muscles become tense",
+      "suggested_fix": "Tumia “Tezi yetu ya kati ya medula hutoa katika mfumo wa mwili wetu homoni yenye nguvu iitwayo adrenalini, na misuli yetu hukaza”.",
+      "translation_quote": "Glandu yetu ya medula kuu hutolewa homoni yenye nguvu inayoitwa adrenaline katika mfumo wetu, misuli yetu inatenteka"
+    },
+    {
+      "location": "html, paragraph beginning “Dhoruba kali za magumu”",
+      "severity": "major",
+      "source_quote": "We would expect that from worshippers of Baal, Buddha, and from backsliders.",
+      "suggested_fix": "Tumia “Tungetarajia hali hiyo kwa waabudu wa Baali na Buddha, na kwa waliorudi nyuma kiimani.”",
+      "translation_quote": "Hilo langu tungekulia kutoka kwa waabudu wa Baali, Buddha, na kutoka kwa waliotoroka imani."
+    },
+    {
+      "location": "html, paragraph beginning “Dhoruba kali za magumu”",
+      "severity": "major",
+      "source_quote": "people who are born again, attend church regularly",
+      "suggested_fix": "Badili “hawaenda kanisani mara kwa mara” kuwa “wanaohudhuria kanisa mara kwa mara”.",
+      "translation_quote": "watu waliozaliwa upya, hawaenda kanisani mara kwa mara"
+    },
+    {
+      "location": "html, paragraph beginning “Tunapofurahi”",
+      "severity": "major",
+      "source_quote": "This anxiety rides on the waves of unbelief",
+      "suggested_fix": "Badili kuwa “Wasiwasi huu husafiri juu ya mawimbi ya kutokuamini”.",
+      "translation_quote": "Wasiwasi huu unapanda juu ya mawimbi ya kutokukubali"
+    },
+    {
+      "location": "html, ordered list, first item",
+      "severity": "major",
+      "source_quote": "he has grossly overestimated his likelihood of falling",
+      "suggested_fix": "Badili kuwa “amekadiria uwezekano wake wa kuanguka kuwa mkubwa mno kuliko ulivyo”.",
+      "translation_quote": "amekadiria kupungua kwa nafasi yake ya kuanguka vibaya"
+    },
+    {
+      "location": "html, paragraph following ordered list",
+      "severity": "major",
+      "source_quote": "While most will excuse their personal glitch ... When we excuse and cater to the preservation of our person, fear is inevitable.",
+      "suggested_fix": "Tumia “Ingawa wengi hutetea udhaifu wao binafsi, ukweli unabaki kuwa wasiwasi huu hauna msingi. Tunapoutetea na kuutimizia kila dai msukumo wetu wa kujihifadhi, hofu haiwezi kuepukika.”",
+      "translation_quote": "Wengi watajichanganya kosa lao la kibinafsi ... Tunapomkosea na kumtunza mtu kwa ajili ya kuhifadhi nafsi yetu, hofu ni inevitabile."
+    },
+    {
+      "location": "html, Mark 8:35 quotation",
+      "severity": "major",
+      "source_quote": "whosoever shall lose his life for my sake and the gospel’s, the same shall save it",
+      "suggested_fix": "Badili “huyo naye ataokolewa” kuwa “huyo atayaokoa maisha yake”.",
+      "translation_quote": "kila atakayepoteza maisha yake kwa ajili yangu na injili, huyo naye ataokolewa"
+    },
+    {
+      "location": "html, paragraph under “…Kulinda Mali Yetu”",
+      "severity": "major",
+      "source_quote": "Foxes had their dens",
+      "suggested_fix": "Badili kuwa “Mbweha walikuwa na mapango yao”.",
+      "translation_quote": "Vipele vilikuwa na pango lao"
+    },
+    {
+      "location": "html, paragraph under “…Kulinda Mali Yetu”",
+      "severity": "major",
+      "source_quote": "He had no property to protect",
+      "suggested_fix": "Tumia “hakuwa na mali yoyote ya kuilinda”.",
+      "translation_quote": "hakukuwa na mali yoyote ya kumlinda"
+    },
+    {
+      "location": "html, Luke 12:13 quotation",
+      "severity": "major",
+      "source_quote": "speak to my brother, that he divide the inheritance with me",
+      "suggested_fix": "Badili kuwa “mwambie ndugu yangu agawane nami urithi”.",
+      "translation_quote": "mwambie ndugu yangu apatane nami katika urithi"
+    },
+    {
+      "location": "html, paragraph under “…Kulinda Mali Yetu”",
+      "severity": "major",
+      "source_quote": "Jesus refused to side with him.",
+      "suggested_fix": "Tumia “Yesu alikataa kumuunga mkono.”",
+      "translation_quote": "Yesu alikataa kumchagua."
+    },
+    {
+      "location": "html, paragraph under “…Kulinda Mali Yetu”",
+      "severity": "major",
+      "source_quote": "If He takes it, we do not need to feel anxiety.",
+      "suggested_fix": "Tumia “Ikiwa atauondoa utajiri huo, hatuhitaji kuwa na wasiwasi.”",
+      "translation_quote": "Ikiwa Yeye auachie, hatuhitaji kuhisi wasiwasi."
+    },
+    {
+      "location": "html, paragraph under “…Kulinda Mali Yetu”",
+      "severity": "major",
+      "source_quote": "healing balm to the bedraggled sailors",
+      "suggested_fix": "Badili “kwa waabiri walioruhusiwa” kuwa “kwa mabaharia waliochoka na kuchakazwa na dhoruba”.",
+      "translation_quote": "dawa ya uponyaji kwa waabiri walioruhusiwa"
+    },
+    {
+      "location": "html, paragraph under “…Kukamilisha Mpango Wetu”",
+      "severity": "major",
+      "source_quote": "We have launched out in faith and before we know it, we are struggling.",
+      "suggested_fix": "Tumia “Tumeanza safari kwa imani, na kabla hatujatambua, tunajikuta tukihangaika.”",
+      "translation_quote": "Tumetoa kwa imani na kabla hatujajua, tunapata kibaridi."
+    },
+    {
+      "location": "html, paragraph under “…Kukamilisha Mpango Wetu”",
+      "severity": "major",
+      "source_quote": "The winds and waves of ordinary life seem to be working against us.",
+      "suggested_fix": "Badili “vinaonekana kututetea” kuwa “vinaonekana kufanya kazi dhidi yetu”.",
+      "translation_quote": "Vipepo na mawimbi ya maisha ya kawaida vinaonekana kututetea."
+    },
+    {
+      "location": "html, paragraph under “…Kukamilisha Mpango Wetu”",
+      "severity": "major",
+      "source_quote": "Her complaint is no less accusing than the disciples’ while rowing in the sea.",
+      "suggested_fix": "Tumia “Malalamiko yake yana lawama zisizopungua zile za wanafunzi walipokuwa wakipiga makasia baharini.”",
+      "translation_quote": "Malalamiko yake hayakufaulu ya kumlaumu mitume walipokuwa wanaruka katika bahari."
+    },
+    {
+      "location": "html, conclusion of paragraph under “…Kukamilisha Mpango Wetu”",
+      "severity": "major",
+      "source_quote": "Christ is more concerned about faith-filled bosoms than water-filled boats.",
+      "suggested_fix": "Badili “matumbo yaliyojaa imani” kuwa “mioyo iliyojaa imani”.",
+      "translation_quote": "Kristo anajali zaidi kuhusu matumbo yaliyojaa imani kuliko meli zilizojaa maji."
+    },
+    {
+      "location": "html, paragraph under “…Kufurahisha Watu Wote”",
+      "severity": "major",
+      "source_quote": "many souls spend their waking hours seeking the approval of others",
+      "suggested_fix": "Badili “masaa yao ya uamsho” kuwa “saa zao zote wanazokuwa macho”.",
+      "translation_quote": "roho nyingi zinatumia masaa yao ya uamsho kutafuta idhini ya wengine"
+    },
+    {
+      "location": "html, Hebrews 4:9-11 quotation",
+      "severity": "major",
+      "source_quote": "There remaineth therefore a rest to the people of God. For he that is entered into his rest, he also hath ceased from his own works",
+      "suggested_fix": "Ndani ya em iliyopo tumia “Basi, bado yapo mapumziko kwa watu wa Mungu. Kwa maana aliyeingia katika mapumziko yake amepumzika pia kutoka katika kazi zake mwenyewe, kama Mungu alivyopumzika kutoka katika kazi zake. Kwa hiyo na tufanye bidii kuingia katika mapumziko hayo… –Waebrania 4:9-11.”",
+      "translation_quote": "Baki basi mapumziko kwa watu wa Mungu. Kwa yule aliyekuwa ameingia katika mapumziko yake, naye pia amesimama kutoka kwa kazi zake"
+    }
+  ],
+  "finished_at": "2026-12-09T07:56:09+00:00",
   "id": "0dad74b318348f3ef641df6c21c76a81",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "swa",
@@ -98,9 +332,11 @@
     }
   },
   "protected": false,
+  "quality_score": 43,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a5f80ad335a5578b489f5e1ff55175ab3c10942655de5c784af044af1c73c841.json",
   "stage": "review1",
   "stage_budget": {
@@ -115,7 +351,7 @@
     "total_reserved_usd": 0.765254,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 0,
   "translation_key": "6ba0f430c997b1ea3450b766c83b9abcf64dbdc84cdd47383ef0cebf9766d0dd",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
