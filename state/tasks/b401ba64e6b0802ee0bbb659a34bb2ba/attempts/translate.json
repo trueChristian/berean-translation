@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T11:50:13+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"cac00fd8-ab2b-4033-92c7-bef44b4341db\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/cac00fd8-ab2b-4033-92c7-bef44b4341db-1.jpg\\\" alt=\\\"Una nave a vela passa accanto a degli scogli vicino alla costa.\\\">\\n  </figure>\\n  <p>Una volta chiesero a un capitano se conoscesse tutti gli scogli lungo la costa. «No», rispose, «non è necessario conoscere tutti gli scogli, basta conoscere il canale sicuro».</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"TUTTI GLI SCOGLI\"}",
+    "content_bytes": 516,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c93773fdebac6dc131f3c9fdfb1ceba8354307c4ad12cb1ee0d68acdcc80b8b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 179,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1131
+    }
+  },
+  "review_attempts": 0,
+  "stage": "translate",
+  "translation_attempts": 1
+}
