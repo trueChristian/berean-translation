@@ -1,0 +1,142 @@
+{
+  "article_id": "50068373-cc3d-4587-a605-3f37fc05b3ad",
+  "automatic_previous_task": "88baa0ed16928837596156359dfe0ed3",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": "0450296fc47fa3b9e80df48146cc42797ca076656ee7b1f4a15269ebdbc7cc32",
+  "base_metadata_sha256": "586bbabddac5889771b267d59751060ed0e1f27aaea3911195fd2858d7f6fd66",
+  "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
+  "created_at": "2026-12-09T22:33:32+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Artikel, bagian “Perubahan Gaya Hidup untuk Mencegah Kanker”, paragraf tembakau",
+      "severity": "major",
+      "source_quote": "It also increases the risk of head cancer, neck cancers, esophageal cancer, stomach cancer, and cancers of the liver and bladder.",
+      "suggested_fix": "Tembakau juga meningkatkan risiko kanker kepala, kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih.",
+      "translation_quote": "Tembakau juga meningkatkan risiko kanker kepala dan kanker leher, kanker kerongkongan, kanker lambung, serta kanker hati dan kandung kemih."
+    },
+    {
+      "location": "Artikel, bagian “Kemoterapi”, paragraf efek samping",
+      "severity": "major",
+      "source_quote": "Nausea, vomiting, and blood count alterations (low white cell counts) are other common side effects.",
+      "suggested_fix": "Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya.",
+      "translation_quote": "Mual, muntah, dan perubahan hitung darah (jumlah sel darah putih yang rendah) adalah efek samping umum lainnya."
+    },
+    {
+      "location": "Artikel, bagian “Memilih dengan Bijaksana”, paragraf doa dan pengasuh medis",
+      "severity": "major",
+      "source_quote": "Prayers can be for healing. It can also be for caring, Christian, medical caregivers, and for wisdom in choosing the best treatments.",
+      "suggested_fix": "Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa bagi para tenaga medis yang penuh kepedulian dan beragama Kristen, serta memohon hikmat dalam memilih pengobatan terbaik.",
+      "translation_quote": "Kita dapat berdoa untuk kesembuhan. Kita juga dapat berdoa agar para tenaga medis yang merawat pasien bersikap penuh kepedulian dan beriman Kristen, serta memohon hikmat dalam memilih pengobatan terbaik."
+    }
+  ],
+  "id": "164a0967b2fff0131ac96994d5ca85af",
+  "issue_id": "82d196b3-f114-552a-93ea-c19fe8493a1c",
+  "language": "ind",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/99945c50594a39f7ca6f42aac7364e430a1e85f9be234f8b1f1c29570535043c.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.227785,
+      "review2": 0.377642
+    },
+    "total_reserved_usd": 0.605427,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "1cb3112fc6d1b492550fdf4a40c76572ed826e73d75209f1eacd0cc15b1cbc0b",
+  "translation_model_actual": "gpt-6-luna"
+}

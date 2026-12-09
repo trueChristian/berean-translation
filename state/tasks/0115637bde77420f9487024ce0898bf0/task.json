@@ -1,0 +1,177 @@
+{
+  "article_id": "bd0b23ac-be3e-45b5-8782-83679a911aba",
+  "automatic_previous_task": "918f3d87ea940b63a936a299032b0891",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
+  "created_at": "2026-12-09T22:33:30+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Picha 1, maandishi mbadala (alt)",
+      "severity": "major",
+      "source_quote": "alt=\"Four children in a small cart\"",
+      "suggested_fix": "alt=\"Watoto wanne wakiwa kwenye mkokoteni mdogo\"",
+      "translation_quote": "alt=\"Watoto wanne ndani ya mkokoteni mdogo\""
+    },
+    {
+      "location": "Aya ya 2",
+      "severity": "major",
+      "source_quote": "“to come back to Namibia and be ‘nobody.’”",
+      "suggested_fix": "“kurudi Namibia na kuwa ‘mtu asiye na cheo.’”",
+      "translation_quote": "“kurudi Namibia na kuwa ‘si mtu yeyote.’”"
+    },
+    {
+      "location": "Aya ya 8",
+      "severity": "major",
+      "source_quote": "“My coworker’s wife was completely out of place and I felt it my duty to correct him and his wife.”",
+      "suggested_fix": "“Mke wa mfanyakazi mwenzangu alikuwa amepotoka kabisa, nami nilihisi kuwa ni wajibu wangu kumrekebisha yeye na mke wake.”",
+      "translation_quote": "“Mke wa mfanyakazi mwenzangu hakuwa kabisa katika nafasi yake, nami nilihisi kuwa ni wajibu wangu kumrekebisha yeye na mke wake.”"
+    },
+    {
+      "location": "Aya ya 10",
+      "severity": "major",
+      "source_quote": "“The very next day we were asked to leave the church, or repent.”",
+      "suggested_fix": "“Siku iliyofuata tu tuliombwa kuliacha kanisa au kutubu.”",
+      "translation_quote": "“Siku iliyofuata tu tuliombwa kuliacha kanisa au kutubu.”"
+    },
+    {
+      "location": "Aya ya 11",
+      "severity": "major",
+      "source_quote": "“the called out ones in Windhoek, who will stand for the truth of God’s Word.”",
+      "suggested_fix": "“wale walioitwa kutoka ulimwenguni huko Windhoek, watakaosimama kutetea kweli ya Neno la Mungu.”",
+      "translation_quote": "“wale walioitwa kutoka ulimwenguni huko Windhoek, watakaosimama kuitetea kweli ya Neno la Mungu.”"
+    },
+    {
+      "location": "Aya ya 15",
+      "severity": "major",
+      "source_quote": "“The Lord had me just where He wanted me, for in death there is life.”",
+      "suggested_fix": "“Bwana alikuwa amenifikisha mahali hasa aliponitaka, kwa maana katika kifo kuna uzima.”",
+      "translation_quote": "“Bwana alikuwa amenifikisha mahali hasa aliponitaka, kwa maana katika kifo kuna uzima.”"
+    },
+    {
+      "location": "Aya ya 17",
+      "severity": "major",
+      "source_quote": "“During every eight weeks my father travels all over Namibia”",
+      "suggested_fix": "“Kila baada ya wiki nane baba yangu husafiri kote Namibia”",
+      "translation_quote": "“Kila baada ya wiki nane baba yangu husafiri kote Namibia”"
+    },
+    {
+      "location": "Aya ya 19",
+      "severity": "major",
+      "source_quote": "“Yet Brother Flyod and other mission projects are all happening due to God’s cry.”",
+      "suggested_fix": "“Hata hivyo, Ndugu Flyod na miradi mingine ya umisionari yote inaendelea kwa sababu ya kilio cha Mungu.”",
+      "translation_quote": "“Hata hivyo, Ndugu Flyod na miradi mingine ya umisionari inaendelea kwa sababu ya wito wa Mungu.”"
+    }
+  ],
+  "id": "0115637bde77420f9487024ce0898bf0",
+  "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
+  "language": "swa",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/d422ead759352d452824af94b236e6b892c10f446cc6f87ea6d9fad7dbe061ef.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.216775,
+      "review2": 0.371715
+    },
+    "total_reserved_usd": 0.58849,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
+  "translation_model_actual": "gpt-6-luna"
+}

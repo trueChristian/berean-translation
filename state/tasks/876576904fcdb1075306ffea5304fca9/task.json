@@ -1,0 +1,142 @@
+{
+  "article_id": "630e8881-4270-4204-8694-ba2353ac6ada",
+  "automatic_previous_task": "3f053b0634b0b5343ad8ea8f4dca65da",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
+  "created_at": "2026-12-09T22:33:34+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Romarbrevet-citatet efter stycket om Guds ord",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church ...” (Ro 13:23)",
+      "suggested_fix": "Byt hänvisningen till (Apg 14:23), som är versen som innehåller det citerade innehållet.",
+      "translation_quote": "”När de hade utsett äldste i varje församling ...” (Ro 13:23)"
+    },
+    {
+      "location": "Citatet under ”2. Mose mot Korach”, inledningen av Korachs tal",
+      "severity": "major",
+      "source_quote": "“Ye take too much upon you”",
+      "suggested_fix": "Återge anklagelsen om att Mose och Aron tar sig för mycket, till exempel: ”Ni tar er för mycket till” eller ”Ni har tagit er för stora friheter”.",
+      "translation_quote": "”Nu får det vara nog!”"
+    },
+    {
+      "location": "Hänvisningar till Bibelböcker genom artikeln",
+      "severity": "minor",
+      "source_quote": "Examples: “(Ro 13:1)”, “(1Ti 5:17)”, “(2Th 3:1)”, “(1 Cor 9:1–2)”",
+      "suggested_fix": "Använd vedertagna svenska bokförkortningar, exempelvis ”Rom”, ”1 Tim”, ”2 Thess” och ”1 Kor”, och gör motsvarande ändringar i övriga hänvisningar.",
+      "translation_quote": "Examples: “(Ro 13:1)”, “(1Ti 5:17)”, “(2Th 3:1)”, “(1 Cor 9:1–2)”"
+    }
+  ],
+  "id": "876576904fcdb1075306ffea5304fca9",
+  "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
+  "language": "swe",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/28d46eb18b3e48de69ab0ac6873346ebf2b5ab9b54603ef21de3027315cff247.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.224194,
+      "review2": 0.377057
+    },
+    "total_reserved_usd": 0.601251,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "74c457f5005601a5708420deaf12d8c74f6c06ebd62d74ee4b0a0d2931a3918e",
+  "translation_model_actual": "gpt-6-luna"
+}

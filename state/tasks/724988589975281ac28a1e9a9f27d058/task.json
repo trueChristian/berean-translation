@@ -1,0 +1,163 @@
+{
+  "article_id": "373da2b4-06f9-4195-9a00-050c1dc0b727",
+  "automatic_previous_task": "6c1dbba42085c3f4e850d97dbc1da6a6",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
+  "created_at": "2026-12-09T22:33:31+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "پیراگراف 6",
+      "severity": "major",
+      "source_quote": "a coveted position sitting in the city gate",
+      "suggested_fix": "شہر کے دروازے پر بیٹھنے کا ایک مطلوبہ عہدہ",
+      "translation_quote": "شہر کے دروازے پر بیٹھنے کا مطلوبہ منصب"
+    },
+    {
+      "location": "پیراگراف 11",
+      "severity": "major",
+      "source_quote": "He was spending a significant amount of time on his knees",
+      "suggested_fix": "وہ گھٹنوں کے بل بیٹھ کر خاصا وقت گزار رہا تھا",
+      "translation_quote": "وہ گھٹنوں پر جھک کر خاصا وقت ... گزار رہا تھا"
+    },
+    {
+      "location": "پیراگراف 12",
+      "severity": "major",
+      "source_quote": "with nothing but the clothes on his back and only part of his family",
+      "suggested_fix": "صرف اپنے بدن کے کپڑوں اور اپنے خاندان کے چند افراد کے ساتھ",
+      "translation_quote": "وہ صرف وہی کپڑے لے کر بچ نکلا جو اس کے تن پر تھے، اور اپنے خاندان کے بھی صرف کچھ افراد کے ساتھ"
+    },
+    {
+      "location": "پیراگراف 14",
+      "severity": "major",
+      "source_quote": "Let the sodomites have Sodom to themselves, or fight it out with the Mormons if they wish",
+      "suggested_fix": "سدومیوں کو سدوم اپنے پاس رکھنے دیں، یا اگر وہ چاہیں تو مورمنوں سے لڑتے رہیں",
+      "translation_quote": "ہم جنس پرستوں کو سدوم اپنے پاس رکھنے دیں، یا اگر چاہیں تو مورمنوں سے لڑتے رہیں"
+    },
+    {
+      "location": "پیراگراف 14",
+      "severity": "major",
+      "source_quote": "without us Christians sitting in the city gates making a nuisance of ourselves",
+      "suggested_fix": "اور ہم مسیحی شہر کے دروازوں پر بیٹھ کر خود کو ان کے لیے باعثِ زحمت نہ بنائیں",
+      "translation_quote": "ہم مسیحی شہر کے دروازوں پر بیٹھ کر خود کو ان کے لیے باعثِ زحمت نہ بنائیں"
+    },
+    {
+      "location": "پیراگراف 15",
+      "severity": "major",
+      "source_quote": "My kingdom is not of this world: if My kingdom were of this world, then would My servants fight....",
+      "suggested_fix": "’’میری بادشاہی اس دنیا کی نہیں؛ اگر میری بادشاہی اس دنیا کی ہوتی تو میرے خادم لڑتے....‘‘",
+      "translation_quote": "’’میری بادشاہی اس دنیا کی نہیں؛ اگر میری بادشاہی اس دنیا کی ہوتی تو میرے خادم لڑتے....‘‘"
+    }
+  ],
+  "id": "724988589975281ac28a1e9a9f27d058",
+  "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
+  "language": "urd",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/9218a400f5e5fc8ad7e4e5b9a50ee998da6aee20887075a47a3b98338ef59460.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.201082,
+      "review2": 0.3625
+    },
+    "total_reserved_usd": 0.563582,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "ece0fe536509454063962295d6248273ea1ae23ff90a12003b50f30eb0df9582",
+  "translation_model_actual": "gpt-6-luna"
+}

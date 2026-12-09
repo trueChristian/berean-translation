@@ -1,0 +1,135 @@
+{
+  "article_id": "9e00796d-c208-41a6-afd0-4873b7ac1393",
+  "automatic_previous_task": "51c5f953ae2e00e2fc1786bef49c59ef",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
+  "created_at": "2026-12-09T22:33:30+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "HTML, the three quotations in the list citing Hebrews 13:7, 13:17, and 13:24",
+      "severity": "major",
+      "source_quote": "“Remember them which have the rule over you”; “Obey them that have the rule over you”; “Salute all them that have the rule over you”",
+      "suggested_fix": "Translate each occurrence so it preserves the source’s explicit idea of ruling or exercising authority, for example: “Dink aan dié wat oor julle heers,” “Gehoorsaam dié wat oor julle heers,” and “Groet dié wat oor julle heers.”",
+      "translation_quote": "“Dink aan julle voorgangers”; “Gehoorsaam julle voorgangers”; “Groet al julle voorgangers”"
+    },
+    {
+      "location": "HTML, Scripture references throughout; specifically 1 Thess 5:12-13, 1 Tim 3:4-5, 1 Peter 5:2-3, Titus 1:5, Acts 1:20, Acts 20:28, Hebrews 13:7, 13:17, 13:24, Phil 4:3, Gal 1:8, 1 John 4:1, and 2 Peter 1:16",
+      "severity": "minor",
+      "source_quote": "Examples include “(1 Peter 5:2-3)” and “(Acts 20:28).”",
+      "suggested_fix": "Use conventional Afrikaans Bible-book names in these references while retaining the exact chapter and verse numbers and ranges; for example, “(1 Petrus 5:2-3)” and “(Handelinge 20:28).”",
+      "translation_quote": "Examples include “(1 Peter 5:2-3)” and “(Acts 20:28).”"
+    }
+  ],
+  "id": "65fc851e9b2a5541bb8a3b1d920457bc",
+  "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
+  "language": "afr",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/82d73805c4cd393793c28a5c7b747852dea682cf56475dc2597debc73a034b48.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.278449,
+      "review2": 0.78566
+    },
+    "total_reserved_usd": 1.064109,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "79ec4d101c7a338fce696b95a00376f1dc51b2a4dbf08f926df354684adda4a1",
+  "translation_model_actual": "gpt-6-luna"
+}

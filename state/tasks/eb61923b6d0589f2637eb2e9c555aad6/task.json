@@ -1,0 +1,177 @@
+{
+  "article_id": "59d2bf61-43b3-4ea7-b7de-517c32ffa956",
+  "automatic_previous_task": "e16f53aac5fa80f3865820deb4e75743",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-77be33ca9ed254b3dca277d714f0ef66aaf84061ff7e0a05c48792e051318cbb",
+  "created_at": "2026-12-09T22:33:37+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "Theolojia ya Baxter, quoted phrase “Mere Christianity”",
+      "severity": "major",
+      "source_quote": "“Mere Christianity.”",
+      "suggested_fix": "“Ukristo wa Kawaida”",
+      "translation_quote": "“Ukristo Halisi.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “He divides this topic”",
+      "severity": "major",
+      "source_quote": "“If fervency then is not also accompanied with reverence to God, it will have little effect on the hearers.”",
+      "suggested_fix": "“Basi, ikiwa bidii haiambatani pia na kumcha Mungu, haitakuwa na matokeo mengi kwa wasikilizaji.”",
+      "translation_quote": "“Basi, ikiwa bidii haiambatani pia na kumcha Mungu, haitakuwa na matokeo mengi kwa wasikilizaji.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “He warns”",
+      "severity": "major",
+      "source_quote": "“It is possible also that many a man has warned others not to come to that place of torment which they have hastened to themselves.”",
+      "suggested_fix": "“Inawezekana pia kwamba mtu fulani amewaonya wengine wasiende mahali pa mateso ambako yeye mwenyewe ameharakisha kwenda.”",
+      "translation_quote": "“Inawezekana pia kwamba watu wengi wamewaonya wengine wasiende mahali pa mateso ambako wao wenyewe wameharakisha kwenda.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “One of the biggest qualities”",
+      "severity": "major",
+      "source_quote": "“One of the biggest qualities that he said the pastor must work the most to maintain all through his life and ministry is was that of humility.”",
+      "suggested_fix": "“Mojawapo ya sifa kuu ambazo alisema mchungaji lazima ajitahidi zaidi kuzidumisha katika maisha na huduma yake yote ni unyenyekevu.”",
+      "translation_quote": "“Mojawapo ya sifa muhimu zaidi ambazo alisema mchungaji anapaswa kujitahidi sana kuzidumisha katika maisha na huduma yake yote ni unyenyekevu.”"
+    },
+    {
+      "location": "The Book, paragraph beginning “In the second part”",
+      "severity": "major",
+      "source_quote": "“the people-pleaser and the lukewarm”",
+      "suggested_fix": "“wanaotaka kuwapendeza watu na wale vuguvugu kiimani”",
+      "translation_quote": "“wanaotaka kuwapendeza watu na vuguvugu”"
+    },
+    {
+      "location": "The Book, paragraph beginning “Finally”",
+      "severity": "major",
+      "source_quote": "“Were they worthy of My blood, and yet they are not worthy of your labor?”",
+      "suggested_fix": "“Je, walistahili damu yangu, na bado hawastahili kazi yako?”",
+      "translation_quote": "“Walikuwa wanastahili damu yangu, lakini hawastahili kazi yako?”"
+    },
+    {
+      "location": "The Book, paragraph beginning “Judging from the quotes”",
+      "severity": "major",
+      "source_quote": "“Being a minister who did so faithfully, Baxter could justly be called a true ‘Reformed Pastor.’”",
+      "suggested_fix": "“Kwa kuwa Baxter alifanya hivyo kwa uaminifu, angeweza kuitwa kwa haki ‘Mchungaji Aliyefanywa Upya.’”",
+      "translation_quote": "“Kwa kuwa Baxter alikuwa mhudumu aliyetimiza hayo kwa uaminifu mkubwa, alistahili kuitwa ‘Mchungaji Aliyefanywa Upya.’”"
+    },
+    {
+      "location": "The Challenge, final sentence",
+      "severity": "major",
+      "source_quote": "“our good pastor and shepherd, Jesus Christ.”",
+      "suggested_fix": "“mchungaji na mzee wa kundi wetu mwema, Yesu Kristo.”",
+      "translation_quote": "“mchungaji na mchungaji mkuu wetu mwema, Yesu Kristo.”"
+    }
+  ],
+  "id": "eb61923b6d0589f2637eb2e9c555aad6",
+  "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
+  "language": "swa",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/88853a3c81086d33a889c68f552b8dccae68c4797a26090be288202d3405e259.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.210075,
+      "review2": 0.368648
+    },
+    "total_reserved_usd": 0.578723,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "0127c02b439c8630a93618c50f1387a8d454709d6510e1f9312710f924ea0c37",
+  "translation_model_actual": "gpt-6-luna"
+}
