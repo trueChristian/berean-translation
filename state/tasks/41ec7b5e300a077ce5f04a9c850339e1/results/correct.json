@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "eba6a514-11fc-4ca5-90c9-a472a40c602c",
+    "response_id": "chatcmpl-EtBRFZntHSR65kU1v9khGdExa8XsD",
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 398,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1574
+    }
+  },
+  "received_at": "2026-12-09T13:02:54+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Partitura musical de «Salve al Ungido del Señor» con ocho estrofas\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "SALMO 72",
+    "title": "Salve al Ungido del Señor"
+  }
+}

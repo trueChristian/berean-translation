@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "bac77b3f-6efe-486f-b177-badb80434061",
+    "response_id": "chatcmpl-EtBRM5COw3IfM5xkrr71WY7M6mbgn",
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 405,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1581
+    }
+  },
+  "received_at": "2026-12-09T13:02:54+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"《向主的受膏者欢呼》的乐谱，共八节\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "诗篇72篇",
+    "title": "向主的受膏者欢呼"
+  }
+}

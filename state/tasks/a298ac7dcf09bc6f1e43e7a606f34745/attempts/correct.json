@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T13:02:54+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"আটটি স্তবকসহ ‘প্রভুর অভিষিক্তকে বন্দনা’ গানের স্বরলিপি\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"গীতসংহিতা ৭২\",\"title\":\"প্রভুর অভিষিক্তকে বন্দনা\"}",
+    "content_bytes": 496,
+    "content_evidence_truncated": false,
+    "content_sha256": "7b696aecb5b78ff532897cf171c1fc6229f79409a6fc201a1bf423d0d8044fe0",
+    "finish_reason": "stop",
+    "model": "gpt-6-astra",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 154,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1446,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 411,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1600
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

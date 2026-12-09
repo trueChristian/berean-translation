@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "de8f110b-ee26-42c2-9be0-6eb723fe10c2",
+    "response_id": "chatcmpl-EtBRFPlo3NFEDKSz8ibXHt2vPq7Hk",
+    "usage": {
+      "completion_tokens": 173,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 17,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1437,
+        "cached_tokens": 0
+      },
+      "total_tokens": 1613
+    }
+  },
+  "received_at": "2026-12-09T13:02:54+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Noti za wimbo Salamu kwa Mpakwa Mafuta wa Bwana, wenye beti nane\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "ZABURI 72",
+    "title": "Salamu kwa Mpakwa Mafuta wa Bwana"
+  }
+}

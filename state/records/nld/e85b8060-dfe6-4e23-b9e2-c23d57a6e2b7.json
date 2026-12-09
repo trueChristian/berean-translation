@@ -59,6 +59,12 @@
       "event": "automatic_requested",
       "previous_task": "eec7cb108f6adade12ef9c6721b89286",
       "task": "f6480f94adf268c0db787138e1967f7e"
+    },
+    {
+      "at": "2026-12-09T13:02:54+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "f6480f94adf268c0db787138e1967f7e"
     }
   ],
   "language": "nld",

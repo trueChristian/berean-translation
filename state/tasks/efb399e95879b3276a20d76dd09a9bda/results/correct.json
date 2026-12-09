@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6-astra",
+    "request_id": "8d9d0192-f2b1-4c5e-a07b-46a22bb3ee34",
+    "response_id": "chatcmpl-EtBRM7B7MrItU6JGMYHClqL7CUOfZ",
+    "usage": {
+      "completion_tokens": 153,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 405,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1593
+    }
+  },
+  "received_at": "2026-12-09T13:02:54+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Ноты гимна «Славься, Помазанник Господень» с восемью строфами\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "ПСАЛОМ 72",
+    "title": "Славься, Помазанник Господень"
+  }
+}
