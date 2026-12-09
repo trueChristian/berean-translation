@@ -25,10 +25,17 @@
       "event": "not_ready",
       "reason": "Final review failed; a recovery continuation must pass admission",
       "task": "ecf4a35196a473cb9e6fc7185d361e03"
+    },
+    {
+      "at": "2026-12-09T22:56:54+00:00",
+      "campaign": "auto-eeeaf4a649f9bc9d62c60f408e64f6381326e3750eababbe127433cb36fada84",
+      "event": "automatic_requested",
+      "previous_task": "ecf4a35196a473cb9e6fc7185d361e03",
+      "task": "d00e6eae4fa10070f3b3ee7ed352d9a9"
     }
   ],
   "language": "fra",
-  "latest_task": "ecf4a35196a473cb9e6fc7185d361e03",
+  "latest_task": "d00e6eae4fa10070f3b3ee7ed352d9a9",
   "published": {
     "html_path": "content/fra/articles/97efa86c-46a8-499e-850a-d626dce2fd7c.html",
     "html_sha256": "a79fd62ce5ea4280f6dc11b938c100429bc7324204634ed6e7f83717b13673be",

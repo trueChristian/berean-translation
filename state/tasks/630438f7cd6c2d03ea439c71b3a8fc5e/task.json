@@ -1,0 +1,149 @@
+{
+  "article_id": "79ca2fbb-e8b9-49ad-a5b8-24a461cf1a8b",
+  "automatic_previous_task": "e565a1f1abdbbef7df99f9638bd57466",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-eeeaf4a649f9bc9d62c60f408e64f6381326e3750eababbe127433cb36fada84",
+  "created_at": "2026-12-09T22:56:54+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "الفقرة تحت عنوان «الصلاة الفعالة»",
+      "severity": "major",
+      "source_quote": "“But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.”",
+      "suggested_fix": "«ولكن بدون إيمان لا يمكن إرضاؤه، لأن الذي يأتي إلى الله يجب أن يؤمن بأنه موجود، وأنه يجازي الذين يطلبونه باجتهاد».",
+      "translation_quote": "«ولكن بدون إيمان لا يمكن إرضاؤه، لأنه يجب أن الذي يأتي إلى الله يؤمن بأنه موجود، وأنه يجازي الذين يطلبونه»."
+    },
+    {
+      "location": "الفقرة تحت عنوان «الصلاة الفعالة»",
+      "severity": "major",
+      "source_quote": "“The effectual fervent prayer of a righteous man availeth much.”",
+      "suggested_fix": "«طلبة البار المقتدرة تقتدر كثيرًا».",
+      "translation_quote": "«طلبة البار تقتدر كثيرًا في فعلها»."
+    },
+    {
+      "location": "الفقرة تحت عنوان «الصلاة المثابرة»",
+      "severity": "major",
+      "source_quote": "“Some people become tired at the end of ten minutes or half an hour of prayer.”",
+      "suggested_fix": "«يتعب بعض الناس بعد عشر دقائق أو نصف ساعة من الصلاة».",
+      "translation_quote": "«يتعب بعض الناس بعد عشر دقائق أو نصف ساعة من الصلاة»."
+    },
+    {
+      "location": "الفقرة تحت عنوان «التضحية بالوقت»",
+      "severity": "major",
+      "source_quote": "“It takes time for the fires to burn. It takes time for God to draw near and for us to know that He is there.”",
+      "suggested_fix": "«تحتاج النيران إلى وقت كي تشتعل. ويحتاج الأمر إلى وقت لكي يقترب الله ولكي نعرف أنه هناك».",
+      "translation_quote": "«فالحرائق تحتاج إلى وقت كي تشتعل. ويحتاج الله إلى وقت لكي يقترب، ونحتاج نحن إلى وقت لكي نعرف أنه هناك»."
+    }
+  ],
+  "id": "630438f7cd6c2d03ea439c71b3a8fc5e",
+  "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
+  "language": "ara",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/87ae4df4fbf2ff7ee4529416d7ed7ddfc11edcbe56d028bd5f03be2a644ca606.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.213442,
+      "review2": 0.368829
+    },
+    "total_reserved_usd": 0.582271,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
+  "translation_model_actual": "gpt-6-luna"
+}

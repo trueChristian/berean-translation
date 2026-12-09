@@ -1,0 +1,163 @@
+{
+  "article_id": "bd0b23ac-be3e-45b5-8782-83679a911aba",
+  "automatic_previous_task": "a83fa5c3945bd7c59d707b84efba6660",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-eeeaf4a649f9bc9d62c60f408e64f6381326e3750eababbe127433cb36fada84",
+  "created_at": "2026-12-09T22:56:52+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "अनुच्छेद 2",
+      "severity": "major",
+      "source_quote": "We lost everything for the second time around as we left YWAM in obedience to a call from God to come back to Namibia and be “nobody.”",
+      "suggested_fix": "हमने परमेश्वर की उस बुलाहट के आज्ञापालन में YWAM छोड़कर नामीबिया लौटने और “कोई न होने” के लिए दूसरी बार सब कुछ खो दिया।",
+      "translation_quote": "परमेश्वर की इस बुलाहट के आज्ञापालन में YWAM छोड़कर नामीबिया वापस आने और “कोई न होने” के लिए हमने दूसरी बार सब कुछ खो दिया।"
+    },
+    {
+      "location": "अनुच्छेद 6",
+      "severity": "major",
+      "source_quote": "I would cry to God as I was fixing our pickup and seeing the last fuel wasted because of a hole in the tank, and hear Him say, “Trust Me”.",
+      "suggested_fix": "जब मैं अपनी पिकअप गाड़ी ठीक कर रहा होता और टंकी के छेद से आखिरी ईंधन व्यर्थ बहता देखता, तब परमेश्वर से रोकर पुकारता और उसे कहते सुनता, “मुझ पर भरोसा रखो।”",
+      "translation_quote": "जब मैं अपनी पिकअप गाड़ी ठीक कर रहा था और टंकी के छेद से आखिरी ईंधन भी व्यर्थ बहता देख रहा था, तब मैं परमेश्वर को पुकारता और उसे कहते सुनता, “मुझ पर भरोसा रखो।”"
+    },
+    {
+      "location": "अनुच्छेद 9",
+      "severity": "major",
+      "source_quote": "My coworker’s wife was completely out of place and I felt it my duty to correct him and his wife.",
+      "suggested_fix": "मेरे सहकर्मी की पत्नी पूरी तरह अपनी जगह से बाहर थी और मुझे लगा कि मेरे सहकर्मी और उसकी पत्नी—दोनों को सुधारना मेरा कर्तव्य है।",
+      "translation_quote": "मेरे सहकर्मी की पत्नी पूरी तरह अपनी जगह से बाहर थी और मुझे लगा कि उसे और उसकी पत्नी को सुधारना मेरा कर्तव्य है।"
+    },
+    {
+      "location": "अनुच्छेद 10",
+      "severity": "major",
+      "source_quote": "My father Jaco van der Merwe, who had also by now found Christ Jesus",
+      "suggested_fix": "मेरे पिता जाको वान डर मर्वे, जिन्होंने अब तक मसीह यीशु को भी पा लिया था",
+      "translation_quote": "मेरे पिता जाको वान डर मर्वे, जिन्हें अब तक मसीह यीशु मिल चुके थे"
+    },
+    {
+      "location": "अनुच्छेद 10",
+      "severity": "major",
+      "source_quote": "The very next day we were asked to leave the church, or repent.",
+      "suggested_fix": "अगले ही दिन हमसे कहा गया कि हम चर्च छोड़ दें या पश्चाताप करें।",
+      "translation_quote": "अगले ही दिन हमसे चर्च छोड़ने या पश्चाताप करने को कहा गया।"
+    },
+    {
+      "location": "अनुच्छेद 16",
+      "severity": "major",
+      "source_quote": "We are trusting God to visit him some time in the near future.",
+      "suggested_fix": "हम भरोसा कर रहे हैं कि निकट भविष्य में परमेश्वर किसी समय उससे मिलने आएगा।",
+      "translation_quote": "हम परमेश्वर पर भरोसा कर रहे हैं कि वह निकट भविष्य में किसी समय उनसे मिलने जाएगा।"
+    }
+  ],
+  "id": "4232a2809fa48c116670d14408c06b68",
+  "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
+  "language": "hin",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/d422ead759352d452824af94b236e6b892c10f446cc6f87ea6d9fad7dbe061ef.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.243009,
+      "review2": 0.371742
+    },
+    "total_reserved_usd": 0.614751,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
+  "translation_model_actual": "gpt-6-luna"
+}
