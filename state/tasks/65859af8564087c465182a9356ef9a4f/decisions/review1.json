@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “We verhuisden uit Omaha…”",
+      "severity": "minor",
+      "source_quote": "“when I rode with him”",
+      "suggested_fix": "Vervang “als ik met hem meer reed” door “als ik met hem meereed”.",
+      "translation_quote": "“als ik met hem meer reed”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

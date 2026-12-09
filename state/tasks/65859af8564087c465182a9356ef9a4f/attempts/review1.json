@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T10:55:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “We verhuisden uit Omaha…”\",\"severity\":\"minor\",\"source_quote\":\"“when I rode with him”\",\"suggested_fix\":\"Vervang “als ik met hem meer reed” door “als ik met hem meereed”.\",\"translation_quote\":\"“als ik met hem meer reed”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 346,
+    "content_evidence_truncated": false,
+    "content_sha256": "a4a07a00057fc78e5f41910d49722e185c2a45e0340a18f89fa5389fed8de3f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 966,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14416,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 14413,
+        "cached_tokens": 0
+      },
+      "total_tokens": 15488
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
