@@ -5,11 +5,54 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "8d932dca9d0349c983b9dca0108eb5a1",
   "campaign": "auto-59235d616a4ab8000ef7d22fc620c028ab7825bfe05f633df48b623ea01f5fee",
   "created_at": "2026-12-07T08:48:29+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 533,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 80,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6139,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6136,
+          "cached_tokens": 0
+        },
+        "total_tokens": 6672
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "translation.html, aya ya pili, nukuu ya Wafilipi 4:11-13",
+      "severity": "major",
+      "source_quote": "I can do all things through Christ which strengtheneth me.",
+      "suggested_fix": "Badilisha sentensi hiyo kuwa: “Nayaweza mambo yote kwa njia ya Kristo anitiaye nguvu.”",
+      "translation_quote": "Nayaweza mambo yote katika yeye anitiaye nguvu."
+    },
+    {
+      "location": "translation.html, aya inayoanza “Kwa hiyo, mtazamo wetu”",
+      "severity": "minor",
+      "source_quote": "the reading material we absorbed ... and the peers we embraced throughout our lifetime",
+      "suggested_fix": "Badilisha “vitu tulivyosoma na kuvifanyia kazi” kuwa “maandishi tuliyosoma na kuyafyonza akilini”, na “wenzao tuliokubali kuwa karibu nao” kuwa “wenzetu tuliokubali kuwa karibu nao”. Hii inaondoa dhana iliyoongezwa ya kuyatekeleza maandishi na kurekebisha nafsi ya kiwakilishi.",
+      "translation_quote": "vitu tulivyosoma na kuvifanyia kazi ... na wenzao tuliokubali kuwa karibu nao"
+    },
+    {
+      "location": "translation.html, aya ya mwisho kabla ya jina la mwandishi",
+      "severity": "minor",
+      "source_quote": "May we ever keep our eyes fixed on our Father, our Saviour, and our eternal home.",
+      "suggested_fix": "Badilisha sentensi hiyo kuwa: “Daima tuendelee kuelekeza macho yetu kwa Baba yetu, Mwokozi wetu, na makao yetu ya milele.”",
+      "translation_quote": "Daima tuyatazame Baba yetu, Mwokozi wetu, na makao yetu ya milele."
+    }
+  ],
   "id": "b743e4533350e63ac362fbb0d6d21b32",
   "issue_id": "1933c1f0-be1f-561a-b470-79a5ced64c04",
   "language": "swa",
@@ -98,11 +141,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08023a05d53dc6bd22a9177fbda131edfdc7c55d1f65f9b60a5d0b2ca28e7dfc.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +160,7 @@
     "total_reserved_usd": 0.729136,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "638ffc8e59099baf2aea4d3ff147935b68127324804d36e99f77026b29a9def3",
   "translation_model_actual": "gpt-6-luna"

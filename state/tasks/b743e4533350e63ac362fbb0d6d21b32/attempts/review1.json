@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T05:46:00+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, aya ya pili, nukuu ya Wafilipi 4:11-13\",\n      \"severity\": \"major\",\n      \"source_quote\": \"I can do all things through Christ which strengtheneth me.\",\n      \"suggested_fix\": \"Badilisha sentensi hiyo kuwa: “Nayaweza mambo yote kwa njia ya Kristo anitiaye nguvu.”\",\n      \"translation_quote\": \"Nayaweza mambo yote katika yeye anitiaye nguvu.\"\n    },\n    {\n      \"location\": \"translation.html, aya inayoanza “Kwa hiyo, mtazamo wetu”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"the reading material we absorbed ... and the peers we embraced throughout our lifetime\",\n      \"suggested_fix\": \"Badilisha “vitu tulivyosoma na kuvifanyia kazi” kuwa “maandishi tuliyosoma na kuyafyonza akilini”, na “wenzao tuliokubali kuwa karibu nao” kuwa “wenzetu tuliokubali kuwa karibu nao”. Hii inaondoa dhana iliyoongezwa ya kuyatekeleza maandishi na kurekebisha nafsi ya kiwakilishi.\",\n      \"translation_quote\": \"vitu tulivyosoma na kuvifanyia kazi ... na wenzao tuliokubali kuwa karibu nao\"\n    },\n    {\n      \"location\": \"translation.html, aya ya mwisho kabla ya jina la mwandishi\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"May we ever keep our eyes fixed on our Father, our Saviour, and our eternal home.\",\n      \"suggested_fix\": \"Badilisha sentensi hiyo kuwa: “Daima tuendelee kuelekeza macho yetu kwa Baba yetu, Mwokozi wetu, na makao yetu ya milele.”\",\n      \"translation_quote\": \"Daima tuyatazame Baba yetu, Mwokozi wetu, na makao yetu ya milele.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": false,\n  \"score\": 94\n}",
+    "content_bytes": 1618,
+    "content_evidence_truncated": false,
+    "content_sha256": "efe2f2d399f7d529189b88eec8d874308890e0870939650b4197a6866c46b100",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 533,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 80,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6139,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6136,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6672
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 0
+}

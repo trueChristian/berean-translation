@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, aya ya pili, nukuu ya Wafilipi 4:11-13",
+      "severity": "major",
+      "source_quote": "I can do all things through Christ which strengtheneth me.",
+      "suggested_fix": "Badilisha sentensi hiyo kuwa: “Nayaweza mambo yote kwa njia ya Kristo anitiaye nguvu.”",
+      "translation_quote": "Nayaweza mambo yote katika yeye anitiaye nguvu."
+    },
+    {
+      "location": "translation.html, aya inayoanza “Kwa hiyo, mtazamo wetu”",
+      "severity": "minor",
+      "source_quote": "the reading material we absorbed ... and the peers we embraced throughout our lifetime",
+      "suggested_fix": "Badilisha “vitu tulivyosoma na kuvifanyia kazi” kuwa “maandishi tuliyosoma na kuyafyonza akilini”, na “wenzao tuliokubali kuwa karibu nao” kuwa “wenzetu tuliokubali kuwa karibu nao”. Hii inaondoa dhana iliyoongezwa ya kuyatekeleza maandishi na kurekebisha nafsi ya kiwakilishi.",
+      "translation_quote": "vitu tulivyosoma na kuvifanyia kazi ... na wenzao tuliokubali kuwa karibu nao"
+    },
+    {
+      "location": "translation.html, aya ya mwisho kabla ya jina la mwandishi",
+      "severity": "minor",
+      "source_quote": "May we ever keep our eyes fixed on our Father, our Saviour, and our eternal home.",
+      "suggested_fix": "Badilisha sentensi hiyo kuwa: “Daima tuendelee kuelekeza macho yetu kwa Baba yetu, Mwokozi wetu, na makao yetu ya milele.”",
+      "translation_quote": "Daima tuyatazame Baba yetu, Mwokozi wetu, na makao yetu ya milele."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
