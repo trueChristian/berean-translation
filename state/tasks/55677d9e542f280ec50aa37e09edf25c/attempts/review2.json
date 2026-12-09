@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnittet under «Jesu medfølelse» om kvinnen grepet i ekteskapsbrudd\",\"severity\":\"major\",\"source_quote\":\"We find Him telling an adulteress, caught in the very act, that he does not condemn her.\",\"suggested_fix\":\"«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har hun all grunn til å bli fordømt.»\",\"translation_quote\":\"«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har han all rett til å gjøre det.»\"},{\"location\":\"Avsnittet om Stefanus\",\"severity\":\"minor\",\"source_quote\":\"He followed the example left by his Master, dying for no reason at the hands of jealous hypocrites.\",\"suggested_fix\":\"«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hånden til sjalu hyklere.»\",\"translation_quote\":\"«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hendene til sjalu hyklere.»\"},{\"location\":\"Avsnittet «Hvordan sørge for at barna dine …», om bibelske kirkesamfunn\",\"severity\":\"minor\",\"source_quote\":\"“Boiled Baptist.” … “Mashed Methodist” and “Sliced Seventh–Day Adventist.” Supper can be filled in with “Chopped Church of Christ.”\",\"suggested_fix\":\"Behold den satiriske matmetaforen, men oversett kirkesamfunnsnavnene: «kokt baptist», «most metodist», «skivet syvendedagsadventist» og «hakket Kristi kirke».\",\"translation_quote\":\"«kokt baptist» … «most metodist» og «skivet syvendedags-adventist» … «hakket Kristi kirke».\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1676,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c7af449ac3e2f88ae7f8da525d0a448156a49f2ccf4a2c3653fac6e4a128956",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 460,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10760,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9657,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11220
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

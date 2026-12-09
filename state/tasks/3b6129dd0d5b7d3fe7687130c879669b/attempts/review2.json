@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ik hoop dat u het geen harde uitspraak vindt”\",\"severity\":\"minor\",\"source_quote\":\"“that vulgar spirit that guides snazzy-dressers and flirts”\",\"suggested_fix\":\"Replace “pronkzuchtige kleedsters” with “pronkerig geklede mensen” (or another Dutch phrase for ostentatiously dressed people).\",\"translation_quote\":\"“die vulgaire geest die pronkzuchtige kleedsters en flirtende mensen leidt”\"},{\"location\":\"Scripture references throughout the article\",\"severity\":\"minor\",\"source_quote\":\"Examples: “Ro. 8:9”; “1 Jo. 5:4”; “Co. 3:2-3”; “Ga. 1:4”; “2 Ti. 2:12”\",\"suggested_fix\":\"Use conventional Dutch book-name forms in the references, for example “Rom. 8:9”, “1 Joh. 5:4”, “Kol. 3:2-3”, “Gal. 1:4” and “2 Tim. 2:12”, preserving all chapter and verse numbers.\",\"translation_quote\":\"The same English-style abbreviations are retained, including “Ro. 8:9”; “1 Jo. 5:4”; “Co. 3:2-3”; “Ga. 1:4”; “2 Ti. 2:12”.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1077,
+    "content_evidence_truncated": false,
+    "content_sha256": "14acb0b328fbb679381a8b758a3cd6dbf3bec365be691b3025a050e842d78373",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1195,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 863,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12116,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11013,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13311
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

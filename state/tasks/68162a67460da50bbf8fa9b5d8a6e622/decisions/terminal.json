@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“some new art or science”",
+      "suggested_fix": "“کسی نئے فن یا علم”",
+      "translation_quote": "“کوئی نئی صنعت یا علم”"
+    },
+    {
+      "location": "List item: being above fellow creatures",
+      "severity": "minor",
+      "source_quote": "“to command the bows and respect of other people”",
+      "suggested_fix": "“دوسرے لوگوں سے تعظیم کے لیے جھکنے اور احترام کا مطالبہ کرنا”",
+      "translation_quote": "“دوسرے لوگوں سے تعظیم اور احترام پانا”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

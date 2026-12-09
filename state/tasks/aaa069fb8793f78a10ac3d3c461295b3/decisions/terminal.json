@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Image alt text",
+      "severity": "minor",
+      "source_quote": "A revival notice painted on a storefront window",
+      "suggested_fix": "店铺橱窗上绘制的复兴告示",
+      "translation_quote": "店铺橱窗上绘制的复兴布道会告示"
+    },
+    {
+      "location": "Paragraph 7",
+      "severity": "minor",
+      "source_quote": "the pastor who shepherds and feeds the flock is filling a place in the church which is second to none",
+      "suggested_fix": "例如，牧养并喂养羊群的牧者，在教会中所承担的职分不亚于任何其他职分。",
+      "translation_quote": "例如，牧养并喂养羊群的牧者，在教会中所承担的职分至关重要。"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

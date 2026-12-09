@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, list of traits, item “were easily entreated”",
+      "severity": "major",
+      "source_quote": "* were easily entreated",
+      "suggested_fix": "* eram receptivas a apelos",
+      "translation_quote": "* eram fáceis de persuadir"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

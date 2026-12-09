@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Scripture quotation in the second promise (Psalms 103:13–18)",
+      "severity": "major",
+      "source_quote": "“Like as a father pitieth his children … –Psalms 103:13 – 18.”",
+      "suggested_fix": "В конце цитаты укажите ссылку «Псалтирь 103:13–18», сохранив номера главы и стихов оригинала.",
+      "translation_quote": "«Как отец милует сынов…» — Псалтирь 102:13–18."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

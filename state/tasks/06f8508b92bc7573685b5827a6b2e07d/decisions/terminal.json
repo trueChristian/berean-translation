@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+      "suggested_fix": "Är jag självmedveten, självömkande eller självrättfärdigande?",
+      "translation_quote": "Är jag självmedveten, självömkande eller själv rättfärdigande?"
+    },
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "minor",
+      "source_quote": "Am I a slave to dress, friends, work or habits?",
+      "suggested_fix": "Är jag slav under kläder, vänner, arbete eller vanor?",
+      "translation_quote": "Är jag slav under klädsel, vänner, arbete eller vanor?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

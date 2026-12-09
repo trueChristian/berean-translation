@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cfd155f5-ba0a-4480-8a99-0be884f1836f",
+    "response_id": "chatcmpl-Et0xGHKP8DmrG6SRuzFJenGzZpQfM",
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 829,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6382,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5279,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7450
+    }
+  },
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnittet ”Covid-19 och vacciner”, stycket som börjar ”Vi (The Berean Voice)…”",
+        "severity": "minor",
+        "source_quote": "“vaccines (as they were originally designed) are valid and important”",
+        "suggested_fix": "Byt ”giltiga och viktiga” mot ”legitima och viktiga” i meningen.",
+        "translation_quote": "”vacciner i stort sett (så som de ursprungligen utformades) är giltiga och viktiga”"
+      },
+      {
+        "location": "Avsnittet ”Covid-19 och vacciner”, stycket som börjar ”Det har framförts många påståenden…”",
+        "severity": "minor",
+        "source_quote": "“before making the decision of giving in to this push”",
+        "suggested_fix": "Byt ”denna pådrivning” mot exempelvis ”detta tryck”.",
+        "translation_quote": "”innan de beslutar sig för att ge efter för denna pådrivning”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

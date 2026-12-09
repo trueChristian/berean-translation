@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"And back to David again, paragraph 6\",\"severity\":\"major\",\"source_quote\":\"“the demon-oppressed, hate-filled, jealous king”\",\"suggested_fix\":\"«ο βασιλιάς, καταπιεσμένος από δαιμόνια, γεμάτος μίσος και ζηλοφθονία»\",\"translation_quote\":\"«ο δαιμονισμένος, γεμάτος μίσος και ζηλοφθονία βασιλιάς»\"},{\"location\":\"Opening blockquote; also paragraph 4 and “And back to David again,” paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"“mine eye spared thee”; “mine eye spared thee”; “David’s eye did spare Saul.”\",\"suggested_fix\":\"Preserve the source’s image of David’s eye sparing Saul, for example: «το μάτι μου σε λυπήθηκε»; «Το μάτι του Δαβίδ πράγματι λυπήθηκε τον Σαούλ.»\",\"translation_quote\":\"«όμως δεν σε σκότωσα»; «Ο Δαβίδ δεν σκότωσε τον Σαούλ.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1061,
+    "content_evidence_truncated": false,
+    "content_sha256": "a94abbf135d532da9fb023b13037b4605211747e72c5074f39038397ffd4fae8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12934,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11831,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13829
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

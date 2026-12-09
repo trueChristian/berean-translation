@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a1d749b8-a2f8-469d-a54b-8918936f8c3a",
+    "response_id": "chatcmpl-Et0yFSt1sgj7pyyZ3nxpUOXnCD5Yc",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 652,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10728,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 11628
+    }
+  },
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Strategies of the Enemy > He Uses Humans",
+        "severity": "major",
+        "source_quote": "“wear out the saints.”",
+        "suggested_fix": "“atawachosha watakatifu.”",
+        "translation_quote": "“atawatesa watakatifu.”"
+      },
+      {
+        "location": "Strategies in the War > The Power of Love",
+        "severity": "major",
+        "source_quote": "“He openeth not the house of his prisoners.”",
+        "suggested_fix": "“Hawaachi wafungwa wake huru.”",
+        "translation_quote": "“Hafungui nyumba ya wafungwa wake.”"
+      },
+      {
+        "location": "Strategies in the War > The Power of Love",
+        "severity": "major",
+        "source_quote": "“how many executors were converted because they looked into the face of a martyr”",
+        "suggested_fix": "“ni wauaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni”",
+        "translation_quote": "“ni watesaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

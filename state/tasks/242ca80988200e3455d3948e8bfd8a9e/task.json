@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,68 @@
         },
         "total_tokens": 11764
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1082,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 624,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8039,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6936,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9121
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Article body, James 3:5–6 quotation",
+      "location": "Poem, lines 5–6",
       "severity": "major",
-      "source_quote": "“Behold, how great a matter a little fire kindleth!”",
-      "suggested_fix": "Replace the forest image with wording that conveys the printed source: “Se, hur stor skog en liten eld kan sätta i brand!” This retains the source’s meaning that a small fire can kindle a great matter.",
-      "translation_quote": "“Se, hur liten eld kan sätta en stor skog i brand!”"
+      "source_quote": "Concern for self, pleasure and toy. / Is replaced by peace, love and joy.",
+      "suggested_fix": "Omsorgen om jaget, njutning och leksaker / ersätts av frid, kärlek och glädje.",
+      "translation_quote": "Omsorgen om jaget, njutning och leksak / ersätts av frid, kärlek och glädje i vår sak."
+    },
+    {
+      "location": "Poem, lines 11–12",
+      "severity": "major",
+      "source_quote": "Can wisdom speak, and give its defense? / Forgetting our lives is all that makes sense!",
+      "suggested_fix": "Kan visheten tala och försvara sig? / Att glömma våra liv är det enda som är förnuftigt!",
+      "translation_quote": "Kan visheten tala och sitt försvar lägga fram? / Att glömma våra liv är det enda förnuftiga ibland!"
+    },
+    {
+      "location": "Poem, lines 15–16",
+      "severity": "minor",
+      "source_quote": "Come unto me, the great Master speaks. / And all will find rest, yes each who seeks!",
+      "suggested_fix": "Kom till mig, säger den store Mästaren. / Och alla ska finna vila, ja, var och en som söker!",
+      "translation_quote": "Kom till mig, säger den store Mästaren milt. / Och alla som söker ska finna vila till sist!"
+    },
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "We are constantly being changed and perfected into the image of Jesus Christ.",
+      "suggested_fix": "Vi förändras ständigt och fullkomnas till Jesu Kristi avbild.",
+      "translation_quote": "Vi förändras ständigt och formas alltmer till Jesu Kristi avbild."
+    },
+    {
+      "location": "Heading 1; paragraph following the truck-driving story; final challenge",
+      "severity": "minor",
+      "source_quote": "Be slow to speak.",
+      "suggested_fix": "Var sen att tala.",
+      "translation_quote": "Var sen till att tala."
     }
   ],
+  "finished_at": "2026-12-09T02:38:22+00:00",
   "id": "242ca80988200e3455d3948e8bfd8a9e",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swe",
@@ -168,7 +217,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +237,7 @@
     "total_reserved_usd": 0.08957,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6-luna"

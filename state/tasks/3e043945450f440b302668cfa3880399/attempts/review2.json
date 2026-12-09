@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “Selama beberapa malam”\",\"severity\":\"major\",\"source_quote\":\"“Can I refrain from enforcing the prohibition of the apostle? Not without betraying the trust which I have received.”\",\"suggested_fix\":\"“Dapatkah saya tidak menegakkan larangan sang rasul? Saya tidak dapat berbuat demikian tanpa mengkhianati kepercayaan yang telah diberikan kepada saya.”\",\"translation_quote\":\"“Dapatkah saya tidak menegakkan larangan sang rasul? Tidak, tanpa mengkhianati kepercayaan yang telah diberikan kepada saya.”\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"“A DESPERATE APPEAL FOR MODESTY”\",\"suggested_fix\":\"“SERUAN MENDESAK UNTUK BERPAKAIAN SOPAN”\",\"translation_quote\":\"“SERUAN MENDESAK UNTUK HIDUP SEDERHANA”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 850,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ad9436c5773e6186a69d13345e29acc056994f73569166401d4e5264186722b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1056,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 826,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13167,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12064,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14223
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

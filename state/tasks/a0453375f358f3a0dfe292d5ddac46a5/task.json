@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12018
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 621,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 583,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8420,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 8417
+        },
+        "total_tokens": 9041
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Section 2, paragraph beginning “If we do not learn to humble ourselves”",
-      "severity": "major",
-      "source_quote": "“our graceless lives will quickly deteriorate into either dead formalism or else unchecked worldliness”",
-      "suggested_fix": "Replace “nossas vidas sem graça” with “nossas vidas desprovidas da graça de Deus”.",
-      "translation_quote": "“nossas vidas sem graça logo se deteriorarão, tornando-se formalismo morto ou mundanismo sem freios”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:39+00:00",
   "id": "a0453375f358f3a0dfe292d5ddac46a5",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "por",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.09033,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6a0c190370546776fdc063cf99a06716429b2150ec445247d32589f1a5cf8e01",
   "translation_model_actual": "gpt-6-luna"

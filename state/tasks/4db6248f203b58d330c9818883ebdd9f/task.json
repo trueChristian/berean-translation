@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 17816
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 709,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12058,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10955,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12767
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Abschnitt „Der große Paradigmenwechsel“, Absatz 2",
-      "severity": "major",
-      "source_quote": "“And during the last century Anabaptism swallowed it also”",
-      "suggested_fix": "Auch das Täufertum verlor dieses Evangelium im vergangenen Jahrhundert, und wir fragen uns, warum es heute so viel Individualismus gibt.",
-      "translation_quote": "„Auch das Täufertum übernahm es im vergangenen Jahrhundert“"
-    },
-    {
-      "location": "Abschnitt „Die ursprüngliche Evangeliumsbotschaft“, Absatz 2",
+      "location": "Abschnitt „Ein Reich des Friedens“, Absatz beginnend „Und deshalb sind wir hier“; außerdem die folgenden drei Absätze und der Absatz beginnend „Ich muss euch sagen“",
       "severity": "minor",
-      "source_quote": "“Blessed are the poor in spirit; for theirs is the kingdom of God.”",
-      "suggested_fix": "„Selig sind, die arm sind im Geist; denn ihrer ist das Reich Gottes.“",
-      "translation_quote": "„Selig sind, die geistlich arm sind; denn ihrer ist das Reich Gottes.“"
-    },
-    {
-      "location": "Abschnitt „Ein Reich des Friedens“, Absatz 4",
-      "severity": "minor",
-      "source_quote": "“who for 500 years has been able to live together in peace without the sword”",
-      "suggested_fix": "… die seit 500 Jahren in Frieden und ohne das Schwert miteinander leben konnten …",
-      "translation_quote": "… die seit 500 Jahren in Frieden und ohne Schwert miteinander leben kann …"
+      "source_quote": "“nonresistance” / “its practice of nonresistance”",
+      "suggested_fix": "Die wiederkehrende Wendung „Widerstandsverzicht“ idiomatischer als „Gewaltlosigkeit“ oder „Nichtwiderstand“ wiedergeben, zum Beispiel: „ihre Praxis des Nichtwiderstands aufzugeben“ und „ihre Haltung des Nichtwiderstands“ beibehalten.",
+      "translation_quote": "„ihre Praxis des Widerstandsverzichts aufzugeben“; „der Verzicht auf ihre Haltung des Widerstandsverzichts“"
     }
   ],
+  "finished_at": "2026-12-09T02:38:28+00:00",
   "id": "4db6248f203b58d330c9818883ebdd9f",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "deu",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.092033,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ebcc84cf21c2f05317d26a47c8c29ab6e8ad1dcd59a50b917818c96d71f38325",
   "translation_model_actual": "gpt-6-luna"

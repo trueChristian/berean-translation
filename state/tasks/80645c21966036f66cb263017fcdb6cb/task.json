@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 13220
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 691,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 653,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8594,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7491,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9285
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "প্রথম অংশের প্রথম উপশিরোনামের পরের অনুচ্ছেদ; শেষের আগের অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“their belief in nonresistance” and “dress and nonresistance”",
-      "suggested_fix": "দুই স্থানেই “অহিংস প্রতিরোধ” বদলে “অপ্রতিরোধ” করুন, যাতে সক্রিয় প্রতিরোধের ধারণা না আসে।",
-      "translation_quote": "“অহিংস প্রতিরোধের বিশ্বাস” এবং “পোশাক ও অহিংস প্রতিরোধের বাইরেও”"
-    },
-    {
-      "location": "২. পরিত্রাণ সম্পর্কে স্বতন্ত্র দৃষ্টিভঙ্গি—প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“salvation is by grace through faith that works (notice it’s not faith plus works.)”",
-      "suggested_fix": "বন্ধনীর অংশটি এভাবে সংশোধন করুন: “লক্ষ করুন, এটি কর্মশীল বিশ্বাস—বিশ্বাসের সঙ্গে আলাদা করে কর্ম যোগ করা নয়।”",
-      "translation_quote": "“লক্ষ করুন, এটি বিশ্বাস ও কর্ম নয়, বিশ্বাসের সঙ্গে কর্ম নয়।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:35+00:00",
   "id": "80645c21966036f66cb263017fcdb6cb",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ben",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.089649,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b81293dea8be7ab1cc793b5997be7a5f75f9cbeb5c2b5b44240a59048215a10f",
   "translation_model_actual": "gpt-6-luna"

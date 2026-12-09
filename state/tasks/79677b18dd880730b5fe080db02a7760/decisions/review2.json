@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML list, Matthew 18:12 quotation",
+      "severity": "major",
+      "source_quote": "“doth he not leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”",
+      "suggested_fix": "«lar han ikke de nittini være igjen og går opp i fjellene for å lete etter den som har gått seg bort?»",
+      "translation_quote": "«lar han ikke de nittini være igjen oppe i fjellene og går for å lete etter den som har gått seg bort?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة التي تبدأ «نشرنا نحن...»",
+      "severity": "major",
+      "source_quote": "“not only not effective, but also dangerous”",
+      "suggested_fix": "استبدل «لم يكن فعالًا فحسب، بل كان خطيرًا أيضًا» بـ«لم يكن غير فعّال فحسب، بل كان خطيرًا أيضًا» أو «لم يكن فعالًا، بل كان خطيرًا أيضًا»؛ فالمصدر ينفي الفعالية.",
+      "translation_quote": "«للقول إن أحد هذه الأدوية لم يكن فعالًا فحسب، بل كان خطيرًا أيضًا»"
+    },
+    {
+      "location": "الفقرة التي تبدأ «تعمل ابنتنا الكبرى...»",
+      "severity": "major",
+      "source_quote": "“Our (Curvin and Eileen's) oldest daughter is working part-time in a nursing home”",
+      "suggested_fix": "استبدل «تعمل ابنتنا الكبرى أنا وإيلين (كرفن وإيلين) بدوام جزئي» بـ«تعمل ابنتنا الكبرى (ابنة كرفن وإيلين) بدوام جزئي في دار رعاية للمسنين».",
+      "translation_quote": "«تعمل ابنتنا الكبرى أنا وإيلين (كرفن وإيلين) بدوام جزئي في دار رعاية للمسنين»"
+    },
+    {
+      "location": "الفقرة التي تبدأ «صدرت ادعاءات عديدة...»",
+      "severity": "major",
+      "source_quote": "“It is now openly admitted that the vaccines are known to cause some people to develop heart problems after receiving it.”",
+      "suggested_fix": "استبدل «قد تسبب مشكلات قلبية» بصياغة تفيد أن هذه اللقاحات معروف أنها تسبب مشكلات قلبية لدى بعض الأشخاص بعد تلقيها، مثل «معروف الآن أن هذه اللقاحات تسبب مشكلات قلبية لدى بعض الأشخاص بعد تلقيها».",
+      "translation_quote": "«وأُقرّ الآن علنًا بأن هذه اللقاحات قد تسبب مشكلات قلبية لدى بعض الأشخاص بعد تلقيها»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

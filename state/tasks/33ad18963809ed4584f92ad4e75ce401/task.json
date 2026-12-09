@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 5024
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 9",
-      "severity": "major",
-      "source_quote": "“many unsaved souls”",
-      "suggested_fix": "“পরিত্রাণ না-পাওয়া বহু মানুষের”",
-      "translation_quote": "“বহু অরক্ষিত আত্মার”"
     },
     {
-      "location": "Paragraph 2",
-      "severity": "minor",
-      "source_quote": "“Spirit-filled preaching of the Word of God”",
-      "suggested_fix": "“ঈশ্বরের বাক্যের আত্মায় পরিপূর্ণ প্রচার” বদলে “পবিত্র আত্মায় পরিপূর্ণ ঈশ্বরের বাক্যের প্রচার” লিখুন, যাতে স্পষ্ট হয় প্রচারটি পবিত্র আত্মায় পরিপূর্ণ।",
-      "translation_quote": "“ঈশ্বরের বাক্যের আত্মায় পরিপূর্ণ প্রচার”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 95,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3560,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2457,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3655
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“not-more-than-one week” variety",
+      "suggested_fix": "“এক সপ্তাহের বেশি নয়” ধরনের উপর-উপরের, গতানুগতিক পুনর্জাগরণের ধরন",
+      "translation_quote": "“এক সপ্তাহের বেশি নয়” ধরনের সভা"
+    }
+  ],
+  "finished_at": "2026-12-09T02:38:24+00:00",
   "id": "33ad18963809ed4584f92ad4e75ce401",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ben",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08684,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "83d675e7900bf173410d770b9bc943d611ca8ea0df415bad799b1e59e0ec12a7",
   "translation_model_actual": "gpt-6-luna"

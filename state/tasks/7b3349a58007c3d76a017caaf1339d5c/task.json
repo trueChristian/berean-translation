@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 9536
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1068,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 829,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6382,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5279,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7450
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, stycke 13 (”Covid-19 och vacciner”)",
-      "severity": "major",
-      "source_quote": "“Any vaccine manufactured using mRNA technology, by definition, is an experimental drug, in that it has not been proven using the standard procedures of safety and efficacy trials.”",
-      "suggested_fix": "Ändra till: ”Varje vaccin som framställs med mRNA-teknik är per definition ett experimentellt läkemedel, eftersom dess säkerhet och effekt inte har bevisats genom de etablerade prövningsförfarandena.”",
-      "translation_quote": "“...eftersom det inte har bevisats säkert och effektivt genom de etablerade prövningsförfarandena.”"
+      "location": "Avsnittet ”Covid-19 och vacciner”, stycket som börjar ”Vi (The Berean Voice)…”",
+      "severity": "minor",
+      "source_quote": "“vaccines (as they were originally designed) are valid and important”",
+      "suggested_fix": "Byt ”giltiga och viktiga” mot ”legitima och viktiga” i meningen.",
+      "translation_quote": "”vacciner i stort sett (så som de ursprungligen utformades) är giltiga och viktiga”"
     },
     {
-      "location": "HTML, stycke 15 (”Covid-19 och vacciner”)",
-      "severity": "major",
-      "source_quote": "“It is now openly admitted that the vaccines are known to cause some people to develop heart problems after receiving it.”",
-      "suggested_fix": "Ändra till: ”Nu medges öppet att vaccinerna är kända för att orsaka hjärtproblem hos vissa efter vaccination.”",
-      "translation_quote": "“Nu medges öppet att vaccinerna kan orsaka hjärtproblem hos vissa efter vaccination.”"
-    },
-    {
-      "location": "HTML, stycke 16 (”Covid-19 och vacciner”)",
-      "severity": "major",
-      "source_quote": "“We tal[k] about discovering a pathogen then introducing a weakened form of that ‘naturally-occurring’ pathogen to the body...”",
-      "suggested_fix": "Ändra ”en smittämne” till ”ett smittämne” och återge resten exempelvis: ”Vi talar inte längre om att upptäcka ett smittämne och sedan tillföra en försvagad form av detta ’naturligt förekommande’ smittämne till kroppen...”",
-      "translation_quote": "“Vi talar inte längre om att upptäcka en smittämne och sedan tillföra en försvagad form av detta ’naturligt förekommande’ smittämne till kroppen...”"
+      "location": "Avsnittet ”Covid-19 och vacciner”, stycket som börjar ”Det har framförts många påståenden…”",
+      "severity": "minor",
+      "source_quote": "“before making the decision of giving in to this push”",
+      "suggested_fix": "Byt ”denna pådrivning” mot exempelvis ”detta tryck”.",
+      "translation_quote": "”innan de beslutar sig för att ge efter för denna pådrivning”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:34+00:00",
   "id": "7b3349a58007c3d76a017caaf1339d5c",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swe",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.088865,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e0effce062fe75428b812f6d0c5a0071090728cb3e42dc56f3020fd0219249f1",
   "translation_model_actual": "gpt-6-luna"

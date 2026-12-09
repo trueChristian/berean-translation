@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Jeg gikk til rommet jeg bodde på”",
+      "severity": "minor",
+      "source_quote": "I would have told myself that I had had plenty of opportunities and now I had sealed my choice.",
+      "suggested_fix": "Jeg ville ha sagt til meg selv at jeg hadde hatt rikelig med muligheter, og at jeg nå hadde beseglet valget mitt.",
+      "translation_quote": "Jeg ville ha sagt til meg selv at jeg hadde fått nok av muligheter, og at jeg nå hadde beseglet valget mitt."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

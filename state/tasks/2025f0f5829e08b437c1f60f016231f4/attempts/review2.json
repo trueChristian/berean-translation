@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «ويعلن يوحنا هذه المخالفة للعالم»; quotation of 1 John 5:19\",\"severity\":\"major\",\"source_quote\":\"“the whole world lieth in wickedness.” 1 Jo. 5:19\",\"suggested_fix\":\"Replace «والعالم كله قد وُضع في الشرير» with «والعالم كله يكمن في الشر» to preserve the printed meaning that the world lies in wickedness.\",\"translation_quote\":\"«أننا نحن من الله، والعالم كله قد وُضع في الشرير.» 1 يو. 5:19\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 610,
+    "content_evidence_truncated": false,
+    "content_sha256": "642e062b3d367c92b7d79a87f8dd4768ae0b06138b5e7779bf693c08e1dee9d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1115,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 950,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11989,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10886,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13104
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

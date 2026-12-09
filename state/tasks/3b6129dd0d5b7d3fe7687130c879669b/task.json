@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 17722
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1195,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 863,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12116,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11013,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13311
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “We verliezen gemakkelijk de ware betekenis...”",
-      "severity": "major",
-      "source_quote": "“the world will always love its own, and none but its own”",
-      "suggested_fix": "Vervang “de wereld altijd de haren zal liefhebben, en niemand anders dan de haren” door “de wereld altijd degenen zal liefhebben die bij haar horen, en niemand anders dan hen”.",
-      "translation_quote": "“de wereld altijd de haren zal liefhebben, en niemand anders dan de haren”"
+      "location": "Paragraph beginning “Ik hoop dat u het geen harde uitspraak vindt”",
+      "severity": "minor",
+      "source_quote": "“that vulgar spirit that guides snazzy-dressers and flirts”",
+      "suggested_fix": "Replace “pronkzuchtige kleedsters” with “pronkerig geklede mensen” (or another Dutch phrase for ostentatiously dressed people).",
+      "translation_quote": "“die vulgaire geest die pronkzuchtige kleedsters en flirtende mensen leidt”"
+    },
+    {
+      "location": "Scripture references throughout the article",
+      "severity": "minor",
+      "source_quote": "Examples: “Ro. 8:9”; “1 Jo. 5:4”; “Co. 3:2-3”; “Ga. 1:4”; “2 Ti. 2:12”",
+      "suggested_fix": "Use conventional Dutch book-name forms in the references, for example “Rom. 8:9”, “1 Joh. 5:4”, “Kol. 3:2-3”, “Gal. 1:4” and “2 Tim. 2:12”, preserving all chapter and verse numbers.",
+      "translation_quote": "The same English-style abbreviations are retained, including “Ro. 8:9”; “1 Jo. 5:4”; “Co. 3:2-3”; “Ga. 1:4”; “2 Ti. 2:12”."
     }
   ],
+  "finished_at": "2026-12-09T02:38:26+00:00",
   "id": "3b6129dd0d5b7d3fe7687130c879669b",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "nld",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.128517,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "00ff92fa655e2f353031ee6fdd201b16cdeeae45104f2aa3faa5aa1faef5b1fb",
   "translation_model_actual": "gpt-6-luna"

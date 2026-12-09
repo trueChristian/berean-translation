@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «بالضبط! لكن تلك الشابة بعينها»\",\"severity\":\"minor\",\"source_quote\":\"She never got past “being pretty.”\",\"suggested_fix\":\"ولم تتجاوز قط كونها جميلة المظهر.\",\"translation_quote\":\"ولم تتجاوز قط «الاهتمام بمظهرها».\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 395,
+    "content_evidence_truncated": false,
+    "content_sha256": "5b6dcc7781dfd18a250c95b2c28c4c4f9901f0d6ff16caa3df832624d86cf648",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16919
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

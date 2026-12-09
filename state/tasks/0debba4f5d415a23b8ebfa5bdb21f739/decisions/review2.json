@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraphe 2 (« 1. Salomon a essayé le luxe »)",
+      "severity": "minor",
+      "source_quote": "“His household was huge.”",
+      "suggested_fix": "Remplacer « sa maisonnée très nombreuse » par « sa maison était immense » ou « son train de maison était considérable », afin de rendre l’idée de grandeur du foyer/domestiques.",
+      "translation_quote": "« sa maisonnée très nombreuse »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

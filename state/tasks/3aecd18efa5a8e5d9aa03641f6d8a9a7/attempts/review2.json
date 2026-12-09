@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf tentang air mata (bagian 2, Gambaran Yerusalem Baru)\",\"severity\":\"minor\",\"source_quote\":\"only God can stop the fountain of tears\",\"suggested_fix\":\"ganti “menghentikan mata air air mata” menjadi “menghentikan aliran air mata”\",\"translation_quote\":\"hanya Allah yang dapat menghentikan mata air air mata\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "607389a616c46f1f60a6218f648d02a6b15a34802fecccc473b10d53f37cdf5c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11383
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

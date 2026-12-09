@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Somehow, we have come to believe…”",
+      "severity": "major",
+      "source_quote": "“It was Elijah’s day in the sun while speaking on Mt. Carmel.”",
+      "suggested_fix": "“कर्मेल पर्वत पर बोलते समय एलिय्याह की विजय का दिन था।”",
+      "translation_quote": "“कर्मेल पर्वत पर बोलते समय एलिय्याह का दिन धूप में था।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

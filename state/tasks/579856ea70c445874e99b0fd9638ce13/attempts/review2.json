@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Han skjuler sitt trones ansikt»\",\"severity\":\"minor\",\"source_quote\":\"He holdeth back the face of his throne\",\"suggested_fix\":\"Han skjuler ansiktet på sin trone\",\"translation_quote\":\"Han skjuler sitt trones ansikt\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 315,
+    "content_evidence_truncated": false,
+    "content_sha256": "c563e89e6c74a41b012296e20b945701ea6f4d17f97b161b7dad4ac67778ba21",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8073,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10163
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

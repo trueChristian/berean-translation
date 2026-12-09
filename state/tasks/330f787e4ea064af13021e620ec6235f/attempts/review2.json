@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"“with its testimony-weakening paraphernalia”\",\"suggested_fix\":\"«med dens verdslige gjenstander som svekker vitnesbyrdet»\",\"translation_quote\":\"«dens utstyr som svekker vitnesbyrdet»\"},{\"location\":\"HTML, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“realize the lateness of the hour”\",\"suggested_fix\":\"«innse hvor sent det er»\",\"translation_quote\":\"«innse hvor langt det er kommet på timen»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 547,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c27b6ea8118ae8db8fca87e7dbbe8d47ad3b1c493b1de4c4e57f715222a72de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2227,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3934
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

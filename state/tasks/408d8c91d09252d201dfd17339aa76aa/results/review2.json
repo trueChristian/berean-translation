@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "714370af-21d4-4309-8ae0-2d66633240b7",
+    "response_id": "chatcmpl-Et0xFvI2oCZwtf3kNw5xVBv417i4F",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 751,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10561,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9458,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11392
+    }
+  },
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside heading « Compassion defined! »",
+        "severity": "minor",
+        "source_quote": "Compassion defined!",
+        "suggested_fix": "La compassion définie !",
+        "translation_quote": "La compassion en exemple !"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

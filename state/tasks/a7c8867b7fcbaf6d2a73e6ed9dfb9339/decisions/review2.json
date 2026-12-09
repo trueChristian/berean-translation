@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 2, paragraph beginning «Hvis vi ikke lærer å ydmyke oss»",
+      "severity": "major",
+      "source_quote": "“our graceless lives will quickly deteriorate”",
+      "suggested_fix": "«livene våre uten nåde vil raskt forfalle»",
+      "translation_quote": "«våre nådeløse liv raskt forfalle»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

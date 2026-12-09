@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4166bcb5-fe2b-4182-86d1-941aede7cbb7",
+    "response_id": "chatcmpl-Et0xfcjCfuf0BwwcClRayvQ3Alf0q",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9552
+    }
+  },
+  "received_at": "2026-12-09T02:38:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section 2, paragraph beginning «Hvis vi ikke lærer å ydmyke oss»",
+        "severity": "major",
+        "source_quote": "“our graceless lives will quickly deteriorate”",
+        "suggested_fix": "«livene våre uten nåde vil raskt forfalle»",
+        "translation_quote": "«våre nådeløse liv raskt forfalle»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

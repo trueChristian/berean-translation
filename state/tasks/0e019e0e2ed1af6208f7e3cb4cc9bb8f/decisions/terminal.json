@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Последний абзац",
+      "severity": "major",
+      "source_quote": "I am praying that God will cause us to return to the faith of our fathers and will fulfill Jeremiah 3:15 and give us shepherds after His own heart…",
+      "suggested_fix": "«Я молюсь, чтобы Бог побудил нас вернуться к вере наших отцов и исполнил обещанное в Иеремии 3:15 — дал нам пастырей по Своему сердцу…»",
+      "translation_quote": "Я молюсь, чтобы Бог побудил нас вернуться к вере наших отцов и исполнил Иеремию 3:15, даровав нам пастырей по Своему сердцу… таких, как возлюбленный Фрэнсис Асбери, смиренный служитель Бога."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

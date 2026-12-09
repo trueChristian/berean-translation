@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7deedbf6-0862-4448-8e00-a7c8f0e174ea",
+    "response_id": "chatcmpl-Et0xaEqpq6w7oKwykEmdWvs4JmeNV",
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9014,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7911,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9726
+    }
+  },
+  "received_at": "2026-12-09T02:38:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “The Bible was given to point us to Jesus”",
+        "severity": "major",
+        "source_quote": "“The Bible was given to point us to Jesus.”",
+        "suggested_fix": "התנ״ך ניתן כדי להצביע לנו על ישוע.",
+        "translation_quote": "„התנ״ך ניתן כדי להצביע לנו על ישוע.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

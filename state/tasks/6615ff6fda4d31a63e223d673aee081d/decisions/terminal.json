@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Galatians 5:22–26 quotation",
+      "severity": "major",
+      "source_quote": "“the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness, faith, meekness, temperance”",
+      "suggested_fix": "Replace “uaminifu” with “imani” to render “faith” accurately.",
+      "translation_quote": "“tunda la Roho ni upendo, furaha, amani, uvumilivu, utu wema, wema, uaminifu, upole, kiasi”"
+    },
+    {
+      "location": "Isaiah 30:19 quotation",
+      "severity": "major",
+      "source_quote": "“He will be very gracious unto thee at the voice of thy cry; when he shall hear it he shall answer thee.”",
+      "suggested_fix": "Change the clause to “Atakufadhili sana unaposikia sauti ya kilio chako; atakapokisikia atakujibu,” preserving that God hears the cry and answers.",
+      "translation_quote": "“atakufadhili sana utakaposikia kilio chako; akisikia atakujibu.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

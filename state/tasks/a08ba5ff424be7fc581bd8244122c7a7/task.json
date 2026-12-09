@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,39 +67,40 @@
         },
         "total_tokens": 13718
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 712,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 602,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9014,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7911,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9726
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "פסקה 1",
-      "severity": "minor",
-      "source_quote": "Soul winners in America today face a perplexing dilemma.",
-      "suggested_fix": "מבשרי נפשות באמריקה כיום ניצבים בפני דילמה קשה.",
-      "translation_quote": "מבשרי הבשורה באמריקה כיום ניצבים בפני דילמה מבלבלת."
-    },
-    {
-      "location": "סעיף 1, פסקה אחרונה",
+      "location": "Paragraph beginning “The Bible was given to point us to Jesus”",
       "severity": "major",
-      "source_quote": "offer our children a real relationship with Him Who is worthy to receive our praise, devotion, obedience, and love.",
-      "suggested_fix": "ונציע לילדינו קשר אמיתי עם מי שראוי לקבל את תהילתנו, מסירותנו, ציותנו ואהבתנו.",
-      "translation_quote": "ונציע לילדינו קשר אמיתי איתו, הראוי לקבל את תהילתנו, מסירותנו, ציותנו ואהבתנו."
-    },
-    {
-      "location": "סעיף 4, תיבת „הידעתם?”",
-      "severity": "major",
-      "source_quote": "“snake oils” of every sort",
-      "suggested_fix": "„תרופות־אליל” מכל הסוגים",
-      "translation_quote": "„תרופות פלא” מכל הסוגים"
-    },
-    {
-      "location": "סעיף 6, פסקה 2",
-      "severity": "major",
-      "source_quote": "We have been called to win those we can, for God is not willing that any should perish, but that all should come to repentance.",
-      "suggested_fix": "נקראנו לזכות באנשים ככל יכולתנו, כי אלוהים אינו רוצה שאיש יאבד, אלא שכולם יבואו לידי תשובה.",
-      "translation_quote": "נקראנו לזכות באנשים ככל יכולתנו, כי אלוהים אינו רוצה שמישהו יאבד, אלא שכולם יבואו לידי תשובה."
+      "source_quote": "“The Bible was given to point us to Jesus.”",
+      "suggested_fix": "התנ״ך ניתן כדי להצביע לנו על ישוע.",
+      "translation_quote": "„התנ״ך ניתן כדי להצביע לנו על ישוע.”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:39+00:00",
   "id": "a08ba5ff424be7fc581bd8244122c7a7",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "heb",
@@ -209,7 +209,7 @@
     "total_reserved_usd": 0.09032,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "6a0c190370546776fdc063cf99a06716429b2150ec445247d32589f1a5cf8e01",
   "translation_model_actual": "gpt-6-luna"

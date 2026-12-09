@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "פסקאות 2–3",
+      "severity": "major",
+      "source_quote": "“the last days will be marked by worldliness” / “Certainly we have today the worldliness”",
+      "suggested_fix": "החליפו את ״חיי העולם הזה״ ב״ארציות״ בשני המקומות, כדי לשמר את המשמעות של נטייה לערכי העולם ולא של חיים בעולם הזה.",
+      "translation_quote": "״אחרית הימים תתאפיין בחיי העולם הזה״ / ״אכן, יש לנו כיום חיי עולם הזה״"
+    },
+    {
+      "location": "פסקה 4",
+      "severity": "major",
+      "source_quote": "“members that have been ‘starched and ironed but not washed.’”",
+      "suggested_fix": "החליפו את ״שעומלנו וגוהצו, אך לא כובסו״ ב״שעברו עמילון וגיהוץ, אך לא כובסו״.",
+      "translation_quote": "״אנשים ש׳עומלנו וגוהצו, אך לא כובסו׳״"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

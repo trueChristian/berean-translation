@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "baa65e8f-31d1-49d4-83df-cc24b78cb85b",
+    "response_id": "chatcmpl-Et0y2kg6e2TKalJBrErO1V3ibYQxo",
+    "usage": {
+      "completion_tokens": 892,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6327,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5224,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7219
+    }
+  },
+  "received_at": "2026-12-09T02:38:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة التي تبدأ «نشرنا نحن...»",
+        "severity": "major",
+        "source_quote": "“not only not effective, but also dangerous”",
+        "suggested_fix": "استبدل «لم يكن فعالًا فحسب، بل كان خطيرًا أيضًا» بـ«لم يكن غير فعّال فحسب، بل كان خطيرًا أيضًا» أو «لم يكن فعالًا، بل كان خطيرًا أيضًا»؛ فالمصدر ينفي الفعالية.",
+        "translation_quote": "«للقول إن أحد هذه الأدوية لم يكن فعالًا فحسب، بل كان خطيرًا أيضًا»"
+      },
+      {
+        "location": "الفقرة التي تبدأ «تعمل ابنتنا الكبرى...»",
+        "severity": "major",
+        "source_quote": "“Our (Curvin and Eileen's) oldest daughter is working part-time in a nursing home”",
+        "suggested_fix": "استبدل «تعمل ابنتنا الكبرى أنا وإيلين (كرفن وإيلين) بدوام جزئي» بـ«تعمل ابنتنا الكبرى (ابنة كرفن وإيلين) بدوام جزئي في دار رعاية للمسنين».",
+        "translation_quote": "«تعمل ابنتنا الكبرى أنا وإيلين (كرفن وإيلين) بدوام جزئي في دار رعاية للمسنين»"
+      },
+      {
+        "location": "الفقرة التي تبدأ «صدرت ادعاءات عديدة...»",
+        "severity": "major",
+        "source_quote": "“It is now openly admitted that the vaccines are known to cause some people to develop heart problems after receiving it.”",
+        "suggested_fix": "استبدل «قد تسبب مشكلات قلبية» بصياغة تفيد أن هذه اللقاحات معروف أنها تسبب مشكلات قلبية لدى بعض الأشخاص بعد تلقيها، مثل «معروف الآن أن هذه اللقاحات تسبب مشكلات قلبية لدى بعض الأشخاص بعد تلقيها».",
+        "translation_quote": "«وأُقرّ الآن علنًا بأن هذه اللقاحات قد تسبب مشكلات قلبية لدى بعض الأشخاص بعد تلقيها»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

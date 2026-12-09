@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2952979e-a77d-493c-aea4-3582d45e6d0d",
+    "response_id": "chatcmpl-Et0xFQf5KE7rYUtiDw0343RVkdvoJ",
+    "usage": {
+      "completion_tokens": 987,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 889,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9176,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8073,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10163
+    }
+  },
+  "received_at": "2026-12-09T02:38:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Han skjuler sitt trones ansikt»",
+        "severity": "minor",
+        "source_quote": "He holdeth back the face of his throne",
+        "suggested_fix": "Han skjuler ansiktet på sin trone",
+        "translation_quote": "Han skjuler sitt trones ansikt"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,46 +67,40 @@
         },
         "total_tokens": 9361
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 199,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6081,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4978,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6280
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Основной текст, абзац о жизни и служении Асбери",
+      "location": "Последний абзац",
       "severity": "major",
-      "source_quote": "“When truly unable to travel, he would mount his horse and ride for 8 hours or more…”",
-      "suggested_fix": "Заменить «Даже когда путешествовать было по-настоящему невыносимо» на «Даже когда он действительно не мог путешествовать»; например: «Даже когда он действительно не мог путешествовать, он садился на лошадь и ехал восемь часов или дольше…»",
-      "translation_quote": "«Даже когда путешествовать было по-настоящему невыносимо, он садился на лошадь и ехал восемь часов или дольше…»"
-    },
-    {
-      "location": "Основной текст, абзац о смерти Асбери",
-      "severity": "major",
-      "source_quote": "“He made it as far as Spotsylvania twenty miles north of Richmond.”",
-      "suggested_fix": "Исправить «в двадцати милях» на «в двадцати милях»? Источник указывает расстояние именно в двадцать миль к северу от Ричмонда; сохранить его, но уточнить синтаксис: «Он добрался до Спотсильвании, расположенной в двадцати милях к северу от Ричмонда».",
-      "translation_quote": "«Он добрался до Спотсильвании, в двадцати милях к северу от Ричмонда.»"
-    },
-    {
-      "location": "Основной текст, абзац о смерти Асбери",
-      "severity": "major",
-      "source_quote": "“Do you feel Jesus precious?”",
-      "suggested_fix": "Передать вопрос о том, дорог ли собеседнику Иисус, например: «Чувствуешь ли ты, как дорог Иисус?»",
-      "translation_quote": "«Дорог ли тебе Иисус?»"
-    },
-    {
-      "location": "Цитата из Послания к Евреям, 11:32–38",
-      "severity": "major",
-      "source_quote": "“They were stoned, they were sawn in two, were tempted, were slain with the sword.”",
-      "suggested_fix": "Исправить «искушали» на «подвергали испытаниям» или «испытывали», сохранив последовательность действий в цитате.",
-      "translation_quote": "«Их побивали камнями, распиливали, искушали, умерщвляли мечом.»"
-    },
-    {
-      "location": "Цитата из Послания к Евреям, 11:32–38",
-      "severity": "major",
-      "source_quote": "“they wandered in deserts, and mountains, in dens and caves of the earth...”",
-      "suggested_fix": "Заменить «ущельям земли» на «пещерам земли» или «земным пещерам»: “dens” здесь означает убежища/логова, а не ущелья.",
-      "translation_quote": "«блуждали по пустыням и горам, по пещерам и ущельям земли…»"
+      "source_quote": "I am praying that God will cause us to return to the faith of our fathers and will fulfill Jeremiah 3:15 and give us shepherds after His own heart…",
+      "suggested_fix": "«Я молюсь, чтобы Бог побудил нас вернуться к вере наших отцов и исполнил обещанное в Иеремии 3:15 — дал нам пастырей по Своему сердцу…»",
+      "translation_quote": "Я молюсь, чтобы Бог побудил нас вернуться к вере наших отцов и исполнил Иеремию 3:15, даровав нам пастырей по Своему сердцу… таких, как возлюбленный Фрэнсис Асбери, смиренный служитель Бога."
     }
   ],
+  "finished_at": "2026-12-09T02:38:19+00:00",
   "id": "0e019e0e2ed1af6208f7e3cb4cc9bb8f",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "rus",
@@ -196,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +209,7 @@
     "total_reserved_usd": 0.08827,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3fadaf678f932b347cc3eb559b138cf7642087e400721f36d5038b4d5110eb58",
   "translation_model_actual": "gpt-6-luna"

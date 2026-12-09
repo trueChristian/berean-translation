@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraf 2\",\"severity\":\"minor\",\"source_quote\":\"“Lawlessness is on the rise”\",\"suggested_fix\":\"“Pelanggaran hukum semakin meningkat”\",\"translation_quote\":\"“Kejahatan semakin meningkat”\"},{\"location\":\"Paragraf tentang cara kerja vaksin tradisional\",\"severity\":\"minor\",\"source_quote\":\"“for all intents and purposes, immune against that disease”\",\"suggested_fix\":\"“dengan kata lain, kebal terhadap penyakit itu”\",\"translation_quote\":\"“untuk semua maksud dan tujuan, ia kebal terhadap penyakit itu”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 597,
+    "content_evidence_truncated": false,
+    "content_sha256": "22624837cf080b05ae804477b264879cfd59485026bcd8a250e68e5f98ae91fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6904
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

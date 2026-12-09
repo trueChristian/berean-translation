@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 1",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "„ein kürzlich erfolgter Grabräuberfall am Grab eines Kindes“",
+      "translation_quote": "„bei dem kürzlich das Grab eines Kindes geschändet worden war“"
+    },
+    {
+      "location": "Absatz 5",
+      "severity": "minor",
+      "source_quote": "“a full gourmet breakfast”",
+      "suggested_fix": "„ein üppiges Gourmetfrühstück“",
+      "translation_quote": "„mit einem vollständigen Gourmetfrühstück“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

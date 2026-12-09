@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 2",
+      "severity": "major",
+      "source_quote": "While the Great Avenger tarries, the great adversary besets the widowed Church.",
+      "suggested_fix": "وبينما يتريّث المنتقم العظيم، يطوّق الخصم العظيم الكنيسة الأرملة.",
+      "translation_quote": "وبينما يتريّث المنتقم العظيم، يضايق الخصم العظيم الكنيسة الأرملة."
+    },
+    {
+      "location": "الفقرة 4",
+      "severity": "major",
+      "source_quote": "We need to be “shipwrecked on God.”",
+      "suggested_fix": "نحن بحاجة إلى أن «نُحطَّم على صخرة الله».",
+      "translation_quote": "نحن بحاجة إلى أن «تتحطم سفينتنا على الله»."
+    },
+    {
+      "location": "الفقرة 6",
+      "severity": "major",
+      "source_quote": "...recovers the prayer, “Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "...تستعيد هذه الصلاة: «نعم، تعال أيها الرب يسوع؛ أنصفني من خصمي».",
+      "translation_quote": "...تستعيد هذه الصلاة: «نعم، تعال أيها الرب يسوع؛ انتقم لي من خصمي»."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

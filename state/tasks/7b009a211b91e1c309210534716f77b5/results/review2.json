@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "af6bfd8b-ee09-9249-8e8b-037bb37557c5",
+    "response_id": "chatcmpl-Et0yInBNBGpu6EWaTjAxq0C8OLFIP",
+    "usage": {
+      "completion_tokens": 480,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 342,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3321,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2218,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3801
+    }
+  },
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 4",
+        "severity": "major",
+        "source_quote": "“I climbed up and walked over to the side where it was further down to the ground.”",
+        "suggested_fix": "Replace “upande ambao paa lilikuwa juu zaidi kutoka ardhini” with “upande ambao paa lilikuwa karibu zaidi na ardhi” to preserve that he went to the side lower to the ground.",
+        "translation_quote": "“Nilipanda juu na kutembea hadi upande ambao paa lilikuwa juu zaidi kutoka ardhini.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

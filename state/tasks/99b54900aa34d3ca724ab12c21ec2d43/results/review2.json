@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "21fb8d86-167f-4df4-a7d9-17d8fc099970",
+    "response_id": "chatcmpl-Et0xGmLOROqOUnpWvtdRUWtHh2Gr8",
+    "usage": {
+      "completion_tokens": 1025,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 895,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11718
+    }
+  },
+  "received_at": "2026-12-09T02:38:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside, paragraph 2",
+        "severity": "minor",
+        "source_quote": "It was her captor and abuser, the murderer of her parents, the Turkish officer.",
+        "suggested_fix": "Itu adalah penawan dan penganiayanya, pembunuh orang tuanya, perwira Turki itu.",
+        "translation_quote": "Orang itu adalah penculik dan penganiayanya, pembunuh orang tuanya, perwira Turki itu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

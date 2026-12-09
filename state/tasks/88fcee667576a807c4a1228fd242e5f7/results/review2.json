@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "55f6edda-4d8a-4c1d-afe5-338ce398718d",
+    "response_id": "chatcmpl-Et0xGtWeKVDvdJ75Ej2kd2sSqnbZ0",
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3577,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2474,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4627
+    }
+  },
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "פסקאות 2–3",
+        "severity": "major",
+        "source_quote": "“the last days will be marked by worldliness” / “Certainly we have today the worldliness”",
+        "suggested_fix": "החליפו את ״חיי העולם הזה״ ב״ארציות״ בשני המקומות, כדי לשמר את המשמעות של נטייה לערכי העולם ולא של חיים בעולם הזה.",
+        "translation_quote": "״אחרית הימים תתאפיין בחיי העולם הזה״ / ״אכן, יש לנו כיום חיי עולם הזה״"
+      },
+      {
+        "location": "פסקה 4",
+        "severity": "major",
+        "source_quote": "“members that have been ‘starched and ironed but not washed.’”",
+        "suggested_fix": "החליפו את ״שעומלנו וגוהצו, אך לא כובסו״ ב״שעברו עמילון וגיהוץ, אך לא כובסו״.",
+        "translation_quote": "״אנשים ש׳עומלנו וגוהצו, אך לא כובסו׳״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet ”Covid-19 och vacciner”, stycket som börjar ”Vi (The Berean Voice)…”",
+      "severity": "minor",
+      "source_quote": "“vaccines (as they were originally designed) are valid and important”",
+      "suggested_fix": "Byt ”giltiga och viktiga” mot ”legitima och viktiga” i meningen.",
+      "translation_quote": "”vacciner i stort sett (så som de ursprungligen utformades) är giltiga och viktiga”"
+    },
+    {
+      "location": "Avsnittet ”Covid-19 och vacciner”, stycket som börjar ”Det har framförts många påståenden…”",
+      "severity": "minor",
+      "source_quote": "“before making the decision of giving in to this push”",
+      "suggested_fix": "Byt ”denna pådrivning” mot exempelvis ”detta tryck”.",
+      "translation_quote": "”innan de beslutar sig för att ge efter för denna pådrivning”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

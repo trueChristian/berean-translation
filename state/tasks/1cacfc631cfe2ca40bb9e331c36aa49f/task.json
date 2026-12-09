@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 20222
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 423,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13195,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12092,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13618
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Main article, paragraph beginning “Ursäkta att jag vänder mig till er offentligt”",
+      "location": "Beslut, första stycket",
       "severity": "major",
-      "source_quote": "“allied by national consanguinity”",
-      "suggested_fix": "Replace “genom vår gemensamma nationalitet” with “genom vårt gemensamma släktskap till nationen” to retain the source’s kinship idea.",
-      "translation_quote": "“ni som är förenade med mig genom vår gemensamma nationalitet”"
+      "source_quote": "“The ornaments you are removing, though useless, and worse than useless, in their present state, can be so disposed of as to feed the hungry, clothe the naked, relieve the sick, enlighten the dark minded, disseminate the Holy Scriptures, spread the glorious gospel throughout the world.”",
+      "suggested_fix": "De prydnader ni tar av er kan, fastän de är värdelösa och i sitt nuvarande skick värre än värdelösa, säljas eller på annat sätt omsättas så att de kan ge mat åt hungriga, kläder åt nakna, lindring åt sjuka och upplysning åt de okunniga, samt bidra till att sprida den heliga Skrift och det härliga evangeliet över hela världen.",
+      "translation_quote": "“De prydnader ni tar av er kan, fastän de är värdelösa och i sitt nuvarande skick värre än värdelösa, användas till att ge mat åt hungriga, kläder åt nakna, lindring åt sjuka, upplysning åt de okunniga, sprida den heliga Skrift och föra det härliga evangeliet ut över världen.”"
     },
     {
-      "location": "Main article, paragraph beginning “Under tiden kallades jag att besöka karenerna”",
+      "location": "Falsk ödmjukhet, första stycket",
       "severity": "major",
-      "source_quote": "“long instruments of some metal, perforating the lower part of the ear, by an immense aperture”",
-      "suggested_fix": "Replace “långa metallföremål som trängde genom örsnibbens nedre del genom ett väldigt hål” with wording that specifies the metal ornaments were inserted through an enormous opening in the lower ear.",
-      "translation_quote": "“långa metallföremål som trängde genom örsnibbens nedre del genom ett väldigt hål”"
-    },
-    {
-      "location": "Main article, paragraph beginning “Några av dessa eländen hade kunnat lindras”",
-      "severity": "major",
-      "source_quote": "“some widow’s heart been made to sing for joy”",
-      "suggested_fix": "Replace “någon änkas hjärta hade kunnat fyllas av glädje” with “någon änkas hjärta hade kunnat få sjunga av glädje” or equivalent, preserving the source’s image.",
-      "translation_quote": "“någon änkas hjärta hade kunnat fyllas av glädje”"
-    },
-    {
-      "location": "Main article, paragraph beginning “Akta er för ett annat förslag”",
-      "severity": "major",
-      "source_quote": "“there is more danger of being proud of plain dress and other modes of self-denial, than of fashionable attire and self-indulgence”",
-      "suggested_fix": "Replace “det är farligare att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförhävelse” with “det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse”.",
-      "translation_quote": "“det är farligare att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförhävelse”"
+      "source_quote": "“there is more danger of being proud of plain dress and other modes of self-denial, than of fashionable attire and self-indulgence.”",
+      "suggested_fix": "…att det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse.",
+      "translation_quote": "…att det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse."
     }
   ],
+  "finished_at": "2026-12-09T02:38:21+00:00",
   "id": "1cacfc631cfe2ca40bb9e331c36aa49f",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "swe",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.129174,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

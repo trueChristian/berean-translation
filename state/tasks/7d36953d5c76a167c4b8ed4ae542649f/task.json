@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 16429
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Текст под заголовком «Будущее славное состояние Церкви Христовой», абзац 3",
-      "severity": "major",
-      "source_quote": "It’s fulfillment can only be in the calling of the Gentiles during and following apostolic times, or in the future, glorious enlargement of God’s Church in the end times",
-      "suggested_fix": "Replace «Оно могло исполниться только» with «Его исполнение может относиться только» to preserve the source’s present modal claim, rather than turning it into a past possibility.",
-      "translation_quote": "Оно могло исполниться только в призвании язычников во время апостолов и после него либо в будущем славном расширении Церкви Божьей в последние времена"
     },
     {
-      "location": "Текст под заголовком «Сила молитвы», раздел 2, абзац 2",
-      "severity": "major",
-      "source_quote": "The good that they seek for is ‘The Lord of Hosts,’ Himself.",
-      "suggested_fix": "Replace «То, чего они ищут, — это „Господь Саваоф“, Он Сам» with «То благо, которого они ищут, — Сам Господь Саваоф».",
-      "translation_quote": "То, чего они ищут, — это «Господь Саваоф», Он Сам."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1221,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 995,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10943,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9840,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12164
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "aside, paragraph 1",
+      "severity": "major",
+      "source_quote": "“this work was one of the very things that inspired him to the mission field”",
+      "suggested_fix": "«эта работа была одной из причин, побудивших его отправиться на миссионерское служение»",
+      "translation_quote": "«именно эта работа вдохновила его отправиться на миссионерское служение»"
+    },
+    {
+      "location": "Section 2, quotation beginning «Боже! Ты Бог мой»",
+      "severity": "major",
+      "source_quote": "“Whom have I in heaven but thee? And there is none upon earth that I desire besides thee.”",
+      "suggested_fix": "«Кто мне на небе, кроме Тебя? И на земле я не желаю никого, кроме Тебя»",
+      "translation_quote": "«Кто мне на небе? и с Тобою ничего не хочу на земле»"
+    }
+  ],
+  "finished_at": "2026-12-09T02:38:35+00:00",
   "id": "7d36953d5c76a167c4b8ed4ae542649f",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "rus",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.091419,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 18056
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 959,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 921,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12247,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11144,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13206
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Avsnittene som begynner «Nei, slett ikke!» og «Dette var altså grunnen til at han roste seg av Kristi kors»",
-      "severity": "major",
-      "source_quote": "“...the honor of suffering with Christ, and of dying to the world under reproach and contempt...” / “...the exact same state of death and crucifixion to the world.”",
-      "suggested_fix": "Endre «lide med Kristus og dø for verden» til «lide med Kristus og dø bort fra verden». Endre «den samme tilstanden av død og korsfestelse for verden» til «den samme tilstanden av å være død for verden og korsfestet for den».",
-      "translation_quote": "«...den ære å lide med Kristus og dø for verden under hån og forakt...» / «...nøyaktig den samme tilstanden av død og korsfestelse for verden.»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:30+00:00",
   "id": "562b254b3e0685777d34e4fea48573b5",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "nob",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.128531,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "00ff92fa655e2f353031ee6fdd201b16cdeeae45104f2aa3faa5aa1faef5b1fb",
   "translation_model_actual": "gpt-6-luna"

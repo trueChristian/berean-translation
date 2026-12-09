@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Comparison list, first column, fourth item\",\"severity\":\"minor\",\"source_quote\":\"Drew souls into the Kingdom of God\",\"suggested_fix\":\"Aliwavuta nafsi za watu kwenye Ufalme wa Mungu\",\"translation_quote\":\"Aliwavuta watu kwenye Ufalme wa Mungu\"},{\"location\":\"Comparison list, first column, fifth item\",\"severity\":\"minor\",\"source_quote\":\"Demanded of himself\",\"suggested_fix\":\"Alijidai mengi\",\"translation_quote\":\"Alijitwisha mengi\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 504,
+    "content_evidence_truncated": false,
+    "content_sha256": "6fa68207ef94538c5da401d42a28176681593cb4c147dc39fc057f0686f2c4fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 879,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6276,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5173,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7155
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

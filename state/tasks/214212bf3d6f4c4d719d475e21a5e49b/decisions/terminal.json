@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 4",
+      "severity": "minor",
+      "source_quote": "“starched and ironed but not washed.”",
+      "suggested_fix": "“waliopakwa wanga na kupigwa pasi lakini hawajafuliwa.”",
+      "translation_quote": "“waliokunjwa na kupigwa pasi lakini hawajafuliwa.”"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Desperation and Revival",
+      "suggested_fix": "Hali ya Kukata Tamaa na Uamsho",
+      "translation_quote": "Hali ya Dharura na Uamsho"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

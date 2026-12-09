@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section 2, paragraph beginning «Hvis vi ikke lærer å ydmyke oss»\",\"severity\":\"major\",\"source_quote\":\"“our graceless lives will quickly deteriorate”\",\"suggested_fix\":\"«livene våre uten nåde vil raskt forfalle»\",\"translation_quote\":\"«våre nådeløse liv raskt forfalle»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 369,
+    "content_evidence_truncated": false,
+    "content_sha256": "9e7e170543abbab138cb4424e7bd4a3264b86b7f8074f9338aaf4c5dcb891775",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8864,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7761,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9552
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

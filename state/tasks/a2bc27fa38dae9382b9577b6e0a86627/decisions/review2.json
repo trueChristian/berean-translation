@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Την επόμενη μέρα»",
+      "severity": "minor",
+      "source_quote": "“a speaking driver”",
+      "suggested_fix": "«έναν οδηγό που μιλούσε»",
+      "translation_quote": "«έναν ομιλητικό οδηγό»"
+    },
+    {
+      "location": "Paragraphs beginning «Ακούστηκε τραγούδι» and «Παρασυρμένοι από το πνεύμα»",
+      "severity": "minor",
+      "source_quote": "“All Hail the Power of Jesus’ Name”",
+      "suggested_fix": "Use a Greek rendering that conveys acclaiming or praising the power of Jesus’ name, consistently in both instances; for example, «Υμνήστε τη δύναμη του ονόματος του Ιησού».",
+      "translation_quote": "«Χαίρετε τη δύναμη του ονόματος του Ιησού»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

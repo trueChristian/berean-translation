@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"تصویر 3، alt متن\",\"severity\":\"minor\",\"source_quote\":\"A parent kneels to pray with two children\",\"suggested_fix\":\"ایک والد اپنے دو بچوں کے ساتھ گھٹنوں کے بل بیٹھ کر دعا کر رہا ہے\",\"translation_quote\":\"ایک والدین گھٹنوں کے بل جھک کر دو بچوں کے ساتھ دعا کر رہا ہے\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 444,
+    "content_evidence_truncated": false,
+    "content_sha256": "53b40ecf81af314fed69b55eb7979fb8756e6353c0273f2742b6183ecd019acf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 684,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11584,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10481,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12380
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

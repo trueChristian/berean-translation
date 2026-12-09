@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9726c1f-2a94-4785-bb81-b4478c119fbe",
+    "response_id": "chatcmpl-Et1VQDskZi5i7iGZyYKLjw15XIgkz",
+    "usage": {
+      "completion_tokens": 289,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3809
+    }
+  },
+  "received_at": "2026-12-09T02:38:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة 2",
+        "severity": "major",
+        "source_quote": "While the Great Avenger tarries, the great adversary besets the widowed Church.",
+        "suggested_fix": "وبينما يتريّث المنتقم العظيم، يطوّق الخصم العظيم الكنيسة الأرملة.",
+        "translation_quote": "وبينما يتريّث المنتقم العظيم، يضايق الخصم العظيم الكنيسة الأرملة."
+      },
+      {
+        "location": "الفقرة 4",
+        "severity": "major",
+        "source_quote": "We need to be “shipwrecked on God.”",
+        "suggested_fix": "نحن بحاجة إلى أن «نُحطَّم على صخرة الله».",
+        "translation_quote": "نحن بحاجة إلى أن «تتحطم سفينتنا على الله»."
+      },
+      {
+        "location": "الفقرة 6",
+        "severity": "major",
+        "source_quote": "...recovers the prayer, “Even so, come, Lord Jesus; avenge me of mine adversary.”",
+        "suggested_fix": "...تستعيد هذه الصلاة: «نعم، تعال أيها الرب يسوع؛ أنصفني من خصمي».",
+        "translation_quote": "...تستعيد هذه الصلاة: «نعم، تعال أيها الرب يسوع؛ انتقم لي من خصمي»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "כותרת התיבה הצדדית ופסקאות 1, 3, 5 (כל מופעי “legalism”)",
+      "severity": "major",
+      "source_quote": "“How to Free Yourself from Legalism”; “complain of ‘legalism’”; “what is often called ‘legalism’ is really just a matter of affection.”",
+      "suggested_fix": "החליפו את „חוקיות” במונח שמבטא דתיות פורמליסטית או הקפדה על כללים דתיים, למשל „פורמליזם דתי”, בכותרת ובכל המופעים בתיבה.",
+      "translation_quote": "„איך להשתחרר מחוקיות”; „מתלונן על ‘חוקיות’”; „מה שמכונה לעיתים קרובות ‘חוקיות’ הוא למעשה עניין של חיבה.”"
+    },
+    {
+      "location": "הפסקה הראשונה והשנייה על ציות “מתוך חובה” ו“מרצון”",
+      "severity": "minor",
+      "source_quote": "“The ‘want to’ rejoices in the chastisement of the Father”; “The ‘have to’ wishes to be without chastisement”",
+      "suggested_fix": "שקלו לתרגם את “chastisement” כ„משמעת” או „ייסור” במקום „תוכחה”, כדי לשמר את משמעות ההטלה או הקבלה של עונש ומשמעת.",
+      "translation_quote": "„מי שמציית ‘מרצון’ שמח בתוכחת האב”; „מי שמציית ‘מתוך חובה’ מבקש שלא לקבל תוכחה”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

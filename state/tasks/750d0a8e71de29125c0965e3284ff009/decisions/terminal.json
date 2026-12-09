@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo sulla possibilità di uccidere Saul nella grotta",
+      "severity": "major",
+      "source_quote": "“But when the knife is drawn, and Saul still sleeps, he only cuts the ‘skirt of his robe.’”",
+      "suggested_fix": "«Ma quando estrae il coltello e Saul dorme ancora, si limita a tagliare “il lembo del suo mantello”»",
+      "translation_quote": "«Ma quando estrae il coltello e Saul dorme ancora, si limita a tagliare “il lembo del suo mantello”»"
+    },
+    {
+      "location": "HTML, immagine 2, testo alternativo",
+      "severity": "minor",
+      "source_quote": "“A cloaked figure kneels under a large saw”",
+      "suggested_fix": "«Una figura ammantata è inginocchiata sotto una grande sega»",
+      "translation_quote": "«Una figura ammantata è inginocchiata sotto una grande sega»"
+    },
+    {
+      "location": "HTML, paragrafo «E ancora Davide», ipotesi di inseguimento",
+      "severity": "major",
+      "source_quote": "“Suppose now that David had tried to kill Saul in the cave. And suppose he somehow messed up, only wounding him, escaping finally out the entrance.”",
+      "suggested_fix": "«Supponiamo ora che Davide avesse cercato di uccidere Saul nella caverna. E supponiamo che in qualche modo avesse fallito, ferendolo soltanto e riuscendo infine a fuggire dall’imboccatura.»",
+      "translation_quote": "«Supponiamo ora che Davide avesse cercato di uccidere Saul nella caverna. E supponiamo che in qualche modo avesse fallito, ferendolo soltanto e riuscendo infine a fuggire dall’imboccatura.»"
+    },
+    {
+      "location": "HTML, paragrafo della supplica finale dell’ufficiale",
+      "severity": "minor",
+      "source_quote": "“I’ve wanted days to ask you, we have met before, have we not?”",
+      "suggested_fix": "«È da giorni che volevo chiedertelo: ci siamo già incontrati, vero?»",
+      "translation_quote": "«Da giorni volevo chiedertelo: ci siamo già incontrati, vero?»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

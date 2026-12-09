@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,53 +67,61 @@
         },
         "total_tokens": 18072
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 502,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11486,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10383,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11988
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "शीर्षक; पहले उद्धरण में भी यही पद",
-      "severity": "minor",
-      "source_quote": "But Mine Eye Spared Thee",
-      "suggested_fix": "शीर्षक को उद्धरण के अनुकूल करें, जैसे: “परन्तु मेरी आँख ने तुझ पर तरस खाया”।",
-      "translation_quote": "परन्तु मेरी आँख ने तुझ पर तरस खाया"
+      "location": "अनुच्छेद 2",
+      "severity": "major",
+      "source_quote": "“Probably still ringing in the ears of David are the echoes of a javelin gouging into the wall near his head, the which was the intended target.”",
+      "suggested_fix": "दाऊद के सिर के पास दीवार में धँसे उस भाले की गूँज शायद अब भी उसके कानों में बज रही थी—भाला जिसका असली निशाना वही था।",
+      "translation_quote": "“शायद दाऊद के कानों में अब भी भाले के दीवार में धँसने की गूँज सुनाई दे रही थी, जबकि निशाना उसका सिर था।”"
     },
     {
-      "location": "पहला उद्धरण",
+      "location": "अनुच्छेद 3",
       "severity": "major",
-      "source_quote": "1 Sa. 24:10",
-      "suggested_fix": "संदर्भ को “1 शमू. 24:10” करें; यह शमूएल की पहली पुस्तक का संदर्भ है, शमूएल की दूसरी पुस्तक का नहीं।",
-      "translation_quote": "1 शमू. 24:10"
+      "source_quote": "“But when the knife is drawn, and Saul still sleeps, he only cuts the ‘skirt of his robe.’”",
+      "suggested_fix": "“लेकिन जब वह चाकू निकालता है और शाऊल अब भी सो रहा होता है, तो वह केवल ‘उसके वस्त्र का कोना’ काटता है।”",
+      "translation_quote": "“लेकिन जब वह चाकू निकालता है और शाऊल अब भी सो रहा होता है, तो वह केवल ‘उसके वस्त्र का कोना’ काटता है।”"
     },
     {
-      "location": "अनुभाग “करुणा”; अनुच्छेद 1",
+      "location": "शीर्षक",
       "severity": "major",
-      "source_quote": "“The ability to communicate truths to others is an ability that some have as a natural gift”",
-      "suggested_fix": "वाक्यांश को “दूसरों तक सत्य पहुँचाने की क्षमता कुछ लोगों को स्वाभाविक वरदान के रूप में मिली होती है” करें।",
-      "translation_quote": "“दूसरों तक सत्य पहुँचाने की क्षमता कुछ लोगों को स्वाभाविक रूप से मिली होती है”"
+      "source_quote": "“But Mine Eye Spared Thee”",
+      "suggested_fix": "“परन्तु मेरी आँख ने तुझ पर तरस खाया” शीर्षक का अनुवाद मूल शीर्षक के अर्थ—“परन्तु मेरी आँख ने तुझे छोड़ दिया”—के अनुरूप करें।",
+      "translation_quote": "“परन्तु मेरी आँख ने तुझ पर तरस खाया”"
     },
     {
-      "location": "अनुभाग “परमेश्वर की करुणा”; अनुच्छेद 1",
+      "location": "अनुच्छेद 7",
       "severity": "major",
-      "source_quote": "“passing his son through the fire”",
-      "suggested_fix": "“अपने बेटे को आग में से निकालना” को “अपने बेटे को आग में से पार कराना” या “आग में बलि चढ़ाना” करें; मौजूदा अनुवाद में इस कृत्य का अर्थ बदल गया है।",
-      "translation_quote": "“अपने बेटे को आग में से निकालना”"
-    },
-    {
-      "location": "अनुभाग “बच्चों का पालन-पोषण”; अनुच्छेद 1",
-      "severity": "major",
-      "source_quote": "“Let them see you swallow the lump in your throat when you hear of another Catholic priest caught in fornication”",
-      "suggested_fix": "“जब आप सुनें कि एक और कैथोलिक पादरी व्यभिचार में पकड़ा गया है, तो उन्हें आपका गले में उठी गाँठ निगलना देखने दें” करें; मौजूदा वाक्य में बच्चों को खबर सुनने वाला बना दिया गया है।",
-      "translation_quote": "“जब वे किसी और कैथोलिक पादरी को व्यभिचार में पकड़े जाने की खबर सुनते हैं, तो आप गले में उठी गाँठ को निगलते हैं”"
-    },
-    {
-      "location": "अनुभाग “और फिर से दाऊद के पास”; अंतिम अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“that I may receive fresh baptisms of this compassion”",
-      "suggested_fix": "“कि मुझे इस करुणा के नए बपतिस्मे मिलें” के बजाय “कि मैं इस करुणा के नए बपतिस्मों से भर जाऊँ” करें; स्रोत में ‘मैं’ को बपतिस्मे प्राप्त करने वाला बताया गया है।",
-      "translation_quote": "“कि मुझे इस करुणा के नए बपतिस्मे मिलें”"
+      "source_quote": "“Here we find God Himself hearing the supplication of this most wicked man. He is returned to his kingdom…”",
+      "suggested_fix": "“यहाँ हम पाते हैं कि परमेश्वर स्वयं इस सबसे दुष्ट व्यक्ति की विनती सुनते हैं। उसे उसके राज्य में लौटा दिया जाता है…”",
+      "translation_quote": "“यहाँ हम पाते हैं कि परमेश्वर स्वयं इस सबसे दुष्ट व्यक्ति की विनती सुनते हैं। उसे उसके राज्य में वापस लौटा दिया जाता है…”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:27+00:00",
   "id": "3e924bff2555e3f81fe3083f9e41aa87",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "hin",
@@ -203,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -223,7 +230,7 @@
     "total_reserved_usd": 0.09118,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
   "translation_model_actual": "gpt-6-luna"

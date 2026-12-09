@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Editorial introduction, paragraph 2",
+      "severity": "major",
+      "source_quote": "Adoniram Judson was a pioneering, cross-cultural missionary like none other.",
+      "suggested_fix": "Adoniram Judson alikuwa mmishonari mwanzilishi aliyefanya kazi katika tamaduni tofauti, kama hakuna mwingine.",
+      "translation_quote": "Adoniram Judson alikuwa mmishonari wa utangulizi, aliyefanya kazi katika tamaduni tofauti, kama hakuna mwingine."
+    },
+    {
+      "location": "Decision paragraph",
+      "severity": "minor",
+      "source_quote": "tearing away your ribbons, and ruffles, and superfluities of headdress",
+      "suggested_fix": "mkizirarua riboni na mikunjo ya mapambo ya mavazi, na kuondoa mapambo ya ziada ya kichwani",
+      "translation_quote": "mkizirarua riboni, mapambo ya mikono na vitu vya ziada vya mapambo ya kichwani"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

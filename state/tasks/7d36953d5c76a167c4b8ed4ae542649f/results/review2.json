@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cd5b15c7-0686-4232-a48a-783e4079e0c7",
+    "response_id": "chatcmpl-Et0xcSTC66lRC3iSdA5aAwpL7K2dt",
+    "usage": {
+      "completion_tokens": 1221,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 995,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9840,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12164
+    }
+  },
+  "received_at": "2026-12-09T02:38:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "aside, paragraph 1",
+        "severity": "major",
+        "source_quote": "“this work was one of the very things that inspired him to the mission field”",
+        "suggested_fix": "«эта работа была одной из причин, побудивших его отправиться на миссионерское служение»",
+        "translation_quote": "«именно эта работа вдохновила его отправиться на миссионерское служение»"
+      },
+      {
+        "location": "Section 2, quotation beginning «Боже! Ты Бог мой»",
+        "severity": "major",
+        "source_quote": "“Whom have I in heaven but thee? And there is none upon earth that I desire besides thee.”",
+        "suggested_fix": "«Кто мне на небе, кроме Тебя? И на земле я не желаю никого, кроме Тебя»",
+        "translation_quote": "«Кто мне на небе? и с Тобою ничего не хочу на земле»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

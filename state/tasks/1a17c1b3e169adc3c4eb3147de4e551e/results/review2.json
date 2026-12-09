@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2cb33a30-f65d-4ede-82e9-cece28632100",
+    "response_id": "chatcmpl-Et0yzbTOCU29E5kA2Uv52SWbLJDVv",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 715,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8714,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7611,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9570
+    }
+  },
+  "received_at": "2026-12-09T02:38:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt 2, Absatz 3",
+        "severity": "major",
+        "source_quote": "“our graceless lives will quickly deteriorate into either dead formalism or else unchecked worldliness.”",
+        "suggested_fix": "„unsere Leben ohne Gnade werden rasch entweder in tote Formalität oder in ungezügelte Weltlichkeit abgleiten.“",
+        "translation_quote": "„unsere gnadenlosen Leben rasch entweder in tote Formalität oder in ungezügelte Weltlichkeit abgleiten“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

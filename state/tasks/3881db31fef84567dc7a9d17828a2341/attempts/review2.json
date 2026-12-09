@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragrafi 7–8 e 10; titolo del punto 4\",\"severity\":\"minor\",\"source_quote\":\"“If it is natural to be a tale bearer”; “The definition of a tale bearer is”; “avoid being a talebearer”; “Correct idle talk.”\",\"suggested_fix\":\"Per evitare l’idea di fare la spia alle autorità, rendi il concetto in modo coerente con «pettegolezzo» o «maldicenza»: per esempio «Se è naturale spettegolare…», «La definizione di pettegolo è…», «evitare di spettegolare» e «Correggi le chiacchiere oziose».\",\"translation_quote\":\"«Se è naturale fare la spia»; «La definizione di chi fa la spia è»; «evitare di fare la spia»; «Correggi le chiacchiere oziose»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 757,
+    "content_evidence_truncated": false,
+    "content_sha256": "e1b23cbf892921ecec55fc72e73d2944277957cc06d81b75e819a0a6cf5aca87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 668,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8056,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6953,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8963
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

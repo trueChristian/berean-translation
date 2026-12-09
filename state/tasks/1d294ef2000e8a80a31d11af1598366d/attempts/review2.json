@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Every day I’m more convinced”\",\"severity\":\"minor\",\"source_quote\":\"“the simple, child-like acceptance of the teachings of Jesus”\",\"suggested_fix\":\"Replace “קבלה פשוטה, ילדותית, של תורתו של ישוע” with “קבלה פשוטה ותמימה כשל ילד של תורתו של ישוע” to avoid the possible negative connotation of “ילדותית.”\",\"translation_quote\":\"“קבלה פשוטה, ילדותית, של תורתו של ישוע”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 588,
+    "content_evidence_truncated": false,
+    "content_sha256": "1584869ae567242c43ff4be32df55a44d5747f68f7fbb40fbb03e7cbdcfed0c4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 872,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 720,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6799,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5696,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7671
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

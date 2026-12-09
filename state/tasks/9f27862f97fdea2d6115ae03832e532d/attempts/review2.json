@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Första stycket under rubriken ”PD”\",\"severity\":\"major\",\"source_quote\":\"I had struggled and failed in allowing my heart and mind to be infatuated with thoughts about girls in my younger years\",\"suggested_fix\":\"Under mina yngre år hade jag kämpat men misslyckats med att hindra mitt hjärta och mina tankar från att förtrollas av tankar på flickor.\",\"translation_quote\":\"Under mina yngre år hade jag kämpat och misslyckats med att låta mitt hjärta och mina tankar förtrollas av tankar på flickor\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 590,
+    "content_evidence_truncated": false,
+    "content_sha256": "6da6b57fbcb8aebbb7d2f5dbf67e3c272b1b44d96fa411ee1aa42a49c6830db7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11193,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10090,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11928
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

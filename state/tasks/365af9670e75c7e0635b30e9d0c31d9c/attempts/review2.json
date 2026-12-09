@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 3\",\"severity\":\"major\",\"source_quote\":\"“little infrastructure such as roads, decent housing, few hotels and restaurants”\",\"suggested_fix\":\"Replace the list with: «υπήρχαν λίγοι δρόμοι, ελάχιστα αξιοπρεπή καταλύματα και λίγα ξενοδοχεία και εστιατόρια»\",\"translation_quote\":\"«υπήρχαν λίγοι δρόμοι, αξιοπρεπή καταλύματα, ξενοδοχεία και εστιατόρια»\"},{\"location\":\"Paragraph 10\",\"severity\":\"minor\",\"source_quote\":\"“almost 8,000 ministers”\",\"suggested_fix\":\"Replace «ιερείς» with «κληρικοί» to avoid implying a specifically priestly role.\",\"translation_quote\":\"«σχεδόν 8.000 ιερείς»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 845,
+    "content_evidence_truncated": false,
+    "content_sha256": "522f2326aacb58aa5f6d5f5058bfe0900922ba18a383e60b4c843eb7d8251578",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1335,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1116,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5986,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8424
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

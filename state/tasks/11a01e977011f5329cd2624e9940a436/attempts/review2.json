@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraf 2\",\"severity\":\"major\",\"source_quote\":\"“Vindicate me against my adversary,” says a new translation.\",\"suggested_fix\":\"“Belalah aku terhadap lawanku,” demikian bunyi sebuah terjemahan baru.\",\"translation_quote\":\"“Belalah aku terhadap lawanku,” demikian bunyi terjemahan baru.\"},{\"location\":\"HTML, paragraf 4\",\"severity\":\"major\",\"source_quote\":\"“dumb dogs [that] cannot bark.” (Isa. 56:10)\",\"suggested_fix\":\"“anjing-anjing bisu yang tidak dapat menggonggong” (Yes. 56:10).\",\"translation_quote\":\"“anjing-anjing bisu yang tidak dapat menggonggong” (Yes. 56:10).\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 676,
+    "content_evidence_truncated": false,
+    "content_sha256": "c6ceb875935f55e2dbda14d6665833cc60db4370c156c86abaae43c6f5a94119",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 188,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3567,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2464,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3755
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "96f49214-4ad9-41b1-99af-8a4e6cf5f0b1",
+    "response_id": "chatcmpl-Et0xFY0ZjYMczOgA9g5FKvn4GNLgH",
+    "usage": {
+      "completion_tokens": 1072,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 811,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10186
+    }
+  },
+  "received_at": "2026-12-09T02:38:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “בזמנים האלה אנו” (Job 5:14 quotation)",
+        "severity": "major",
+        "source_quote": "“grope in the noonday as in the night”",
+        "suggested_fix": "Replace “וימששו בצהריים כיום” with “וימששו בצהריים כבלילה” to preserve the comparison to night.",
+        "translation_quote": "“וימששו בצהריים כיום”"
+      },
+      {
+        "location": "Paragraph beginning “כשחזונו אפוף ענן” (1 Kings 19:11–13 quotation)",
+        "severity": "major",
+        "source_quote": "“and after the wind an earthquake; but the LORD was not in the earthquake”",
+        "suggested_fix": "Replace “ואחרי הרוח רעש; לא ברעש יהוה” with “ואחרי הרוח רעידת אדמה; אך יהוה לא היה ברעידת האדמה” (and make the corresponding change in the next occurrence of “ואחרי הרעש”).",
+        "translation_quote": "“ואחרי הרוח רעש; לא ברעש יהוה. ואחרי הרעש אש”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee9ed04e-b189-41a7-a48a-f75cc9b36bdc",
+    "response_id": "chatcmpl-Et0xZlORYX07E11C7CU5ILKPb8oDV",
+    "usage": {
+      "completion_tokens": 631,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 496,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2920
+    }
+  },
+  "received_at": "2026-12-09T02:38:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, vraag 19",
+        "severity": "major",
+        "source_quote": "Do I thank God that I am not as other people, especially as the Pharisee who despised the publican?",
+        "suggested_fix": "Dank ik God dat ik niet ben zoals andere mensen, vooral zoals de farizeeër die de tollenaar verachtte?",
+        "translation_quote": "Dank ik God dat ik niet ben zoals andere mensen, vooral niet zoals de farizeeër die de tollenaar verachtte?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -7,9 +7,32 @@
       "event": "automatic_requested",
       "previous_task": null,
       "task": "2fe77354cf2476448e02c50cae3681c0"
+    },
+    {
+      "at": "2026-12-09T02:38:24+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "2fe77354cf2476448e02c50cae3681c0"
     }
   ],
   "language": "rus",
   "latest_task": "2fe77354cf2476448e02c50cae3681c0",
-  "published": null
+  "published": {
+    "html_path": "content/rus/articles/a5ae3b35-c647-41fe-a111-e60a56aa0fab.html",
+    "html_sha256": "bc657526424e2cae204167a16582757c817b9ab0baa14d7e594a86a3c10844b2",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
+    "metadata_path": "content/rus/articles/a5ae3b35-c647-41fe-a111-e60a56aa0fab.json",
+    "metadata_sha256": "67a824c0300dd7b3f1703c7a8c0fcc5b83164b1b076d46253066cc2354eb5eed",
+    "model": "gpt-6-luna",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"ru\" dir=\"ltr\" role=\"note\">\n  <p>Эта статья переведена с помощью искусственного интеллекта OpenAI (модель: gpt-6-luna) и ещё не проверена человеком. Английский оригинал является авторитетной версией. При сомнениях в смысле обращайтесь к английскому оригиналу. <a href=\"/en/articles/a5ae3b35-c647-41fe-a111-e60a56aa0fab/\" data-source-article-id=\"a5ae3b35-c647-41fe-a111-e60a56aa0fab\" hreflang=\"en\">Английский оригинал</a></p>\n</aside>",
+    "published_at": "2026-12-09T02:38:24+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6-luna",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/3d2c6528e69af125943503a37529e5cc7cc59a5011b284e1d77546fd03d08fec.json",
+    "task": "2fe77354cf2476448e02c50cae3681c0",
+    "translation_key": "e0effce062fe75428b812f6d0c5a0071090728cb3e42dc56f3020fd0219249f1"
+  }
 }

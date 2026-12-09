@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,39 +67,60 @@
         },
         "total_tokens": 16240
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 492,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10737,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9634,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11229
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragrafo su Manasse",
+      "location": "HTML, paragrafo sulla possibilità di uccidere Saul nella grotta",
       "severity": "major",
-      "source_quote": "“abominations above all the Amorites did”",
-      "suggested_fix": "«abominazioni peggiori di quelle commesse da tutti gli Amorrei»",
-      "translation_quote": "«abominazioni peggiori di quelle di tutti gli Amorrei»"
+      "source_quote": "“But when the knife is drawn, and Saul still sleeps, he only cuts the ‘skirt of his robe.’”",
+      "suggested_fix": "«Ma quando estrae il coltello e Saul dorme ancora, si limita a tagliare “il lembo del suo mantello”»",
+      "translation_quote": "«Ma quando estrae il coltello e Saul dorme ancora, si limita a tagliare “il lembo del suo mantello”»"
     },
     {
-      "location": "HTML, paragrafo su Geremia e i profeti",
-      "severity": "major",
-      "source_quote": "“In about every chapter or two, we find the message that God is still waiting for them to return, yea, He is pleading for them to do so!”",
-      "suggested_fix": "«In quasi ogni capitolo, o ogni due capitoli, troviamo il messaggio che Dio aspetta ancora che ritornino; anzi, li supplica di farlo!»",
-      "translation_quote": "«In quasi ogni capitolo, o ogni due capitoli, troviamo il messaggio che Dio aspetta ancora che ritornino; anzi, li supplica di farlo!»"
+      "location": "HTML, immagine 2, testo alternativo",
+      "severity": "minor",
+      "source_quote": "“A cloaked figure kneels under a large saw”",
+      "suggested_fix": "«Una figura ammantata è inginocchiata sotto una grande sega»",
+      "translation_quote": "«Una figura ammantata è inginocchiata sotto una grande sega»"
     },
     {
-      "location": "HTML, paragrafo ipotetico su Davide e Saul",
+      "location": "HTML, paragrafo «E ancora Davide», ipotesi di inseguimento",
       "severity": "major",
-      "source_quote": "“After a short run to the other side of the canyon”",
-      "suggested_fix": "«Dopo una breve corsa fino all’altro lato del canyon»",
-      "translation_quote": "«Dopo aver corso fino all’altro lato del canyon»"
+      "source_quote": "“Suppose now that David had tried to kill Saul in the cave. And suppose he somehow messed up, only wounding him, escaping finally out the entrance.”",
+      "suggested_fix": "«Supponiamo ora che Davide avesse cercato di uccidere Saul nella caverna. E supponiamo che in qualche modo avesse fallito, ferendolo soltanto e riuscendo infine a fuggire dall’imboccatura.»",
+      "translation_quote": "«Supponiamo ora che Davide avesse cercato di uccidere Saul nella caverna. E supponiamo che in qualche modo avesse fallito, ferendolo soltanto e riuscendo infine a fuggire dall’imboccatura.»"
     },
     {
-      "location": "HTML, paragrafo finale della narrazione di Davide",
-      "severity": "major",
-      "source_quote": "“the kingdom of Israel shall be established in thine hand.”",
-      "suggested_fix": "«il regno d’Israele sarà stabilito nelle tue mani»",
-      "translation_quote": "«il regno d’Israele sarà stabilito nelle tue mani»"
+      "location": "HTML, paragrafo della supplica finale dell’ufficiale",
+      "severity": "minor",
+      "source_quote": "“I’ve wanted days to ask you, we have met before, have we not?”",
+      "suggested_fix": "«È da giorni che volevo chiedertelo: ci siamo già incontrati, vero?»",
+      "translation_quote": "«Da giorni volevo chiedertelo: ci siamo già incontrati, vero?»"
     }
   ],
+  "finished_at": "2026-12-09T02:38:34+00:00",
   "id": "750d0a8e71de29125c0965e3284ff009",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ita",
@@ -189,7 +209,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +229,7 @@
     "total_reserved_usd": 0.091178,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
   "translation_model_actual": "gpt-6-luna"

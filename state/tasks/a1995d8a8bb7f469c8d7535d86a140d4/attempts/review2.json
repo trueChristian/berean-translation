@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о серии «Благочестивый дом» на DVD\",\"severity\":\"minor\",\"source_quote\":\"“with the advantage of having visual stimulation as well”\",\"suggested_fix\":\"«Это прекрасная возможность прослушать эту серию и одновременно получить визуальное впечатление»\",\"translation_quote\":\"«Это прекрасная возможность прослушать эту серию, дополненная наглядными материалами»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 634,
+    "content_evidence_truncated": false,
+    "content_sha256": "0a932982abb37600b32f77c33755dc1ba1150274e427af4d855e1a9307ffff89",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 465,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 347,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4464,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4461
+      },
+      "total_tokens": 4929
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

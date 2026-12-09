@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, secondo paragrafo",
+      "severity": "major",
+      "source_quote": "“and receives one to relate to him as a father”",
+      "suggested_fix": "Sostituire con «e riceve qualcuno da considerare come padre»",
+      "translation_quote": "“e accoglie qualcuno che lo riconosca come padre”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

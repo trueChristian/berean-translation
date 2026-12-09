@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f73fc49-b8b1-4cb8-8af7-2eb5982b496c",
+    "response_id": "chatcmpl-Et0xGvPUhOP1JjduroLZh7bq24L7u",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6059,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8020
+    }
+  },
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "“The ‘want to’ is never able to do enough for Him”",
+        "suggested_fix": "“Ketaatan ‘karena ingin’ tidak pernah mampu berbuat cukup bagi-Nya”",
+        "translation_quote": "“Ketaatan ‘karena ingin’ tidak pernah merasa cukup berbuat bagi-Nya”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

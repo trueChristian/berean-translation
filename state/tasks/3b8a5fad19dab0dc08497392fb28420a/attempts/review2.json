@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"راستبازی کے واعظ بنیں؛ رومیوں 10:13-15 کا اقتباس\",\"severity\":\"major\",\"source_quote\":\"“How then shall they call on him in whom they have not believed?”\",\"suggested_fix\":\"«پس جس پر وہ ایمان نہیں لائے، اسے کیسے پکاریں گے؟»\",\"translation_quote\":\"«پس جس پر وہ ایمان نہیں لائے اس سے کیوں کر دعا کریں گے؟»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 499,
+    "content_evidence_truncated": false,
+    "content_sha256": "8bfbe78a93d4b206fc9b8519ccf72249ec26aaf2c7c29c548b6322aa12fcbb71",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 634,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 507,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9652,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8549,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10286
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

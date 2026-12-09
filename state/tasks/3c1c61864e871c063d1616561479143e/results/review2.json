@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d0e7680a-6314-465d-88e2-7a7d5c02fb91",
+    "response_id": "chatcmpl-Et0xFMZXJPzDozHl2wFXg4ooaZWRF",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2484
+    }
+  },
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first stanza, line 3",
+        "severity": "minor",
+        "source_quote": "I pant for the light of thy face,",
+        "suggested_fix": "אני כמה לאור פניך,",
+        "translation_quote": "אני נכסף לאור פניך,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

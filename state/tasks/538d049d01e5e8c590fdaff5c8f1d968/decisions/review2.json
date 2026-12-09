@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "第二段",
+      "severity": "major",
+      "source_quote": "“receives one to relate to him as a father”",
+      "suggested_fix": "将“并有人称他为父亲”改为“并得到一位父亲”或“并有一位被立为他的父亲”，以表达他获得一位与自己有父子关系的人。",
+      "translation_quote": "“并有人称他为父亲”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

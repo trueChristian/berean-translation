@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“not-more-than-one week” variety\",\"suggested_fix\":\"“এক সপ্তাহের বেশি নয়” ধরনের উপর-উপরের, গতানুগতিক পুনর্জাগরণের ধরন\",\"translation_quote\":\"“এক সপ্তাহের বেশি নয়” ধরনের সভা\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 500,
+    "content_evidence_truncated": false,
+    "content_sha256": "f0b05f8707049aada5079f4a437cc491f3bef4230714e3891c480f50d40454d8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 95,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3560,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2457,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3655
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

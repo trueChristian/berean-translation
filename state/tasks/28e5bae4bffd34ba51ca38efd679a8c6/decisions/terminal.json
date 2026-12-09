@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Voetnoot 1",
+      "severity": "major",
+      "source_quote": "“by an infusion of the Holy Ghost in his heart”",
+      "suggested_fix": "Vervang “deur ’n uitstorting van die Heilige Gees in sy hart” met “deur die instorting van die Heilige Gees in sy hart”.",
+      "translation_quote": "“deur ’n uitstorting van die Heilige Gees in sy hart”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

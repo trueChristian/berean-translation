@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 19324
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12661,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11558,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13205
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Ujumbe wa awali wa injili, paragraph beginning “Angalieni Matendo 19:8”",
-      "severity": "major",
-      "source_quote": "“The kingdom of God was Paul’s message; it was not a ‘save ME gospel.’”",
-      "suggested_fix": "Replace “haukuwa <em>sio</em>” with “<em>sio</em>” so the sentence reads: “Ufalme wa Mungu ndio ulikuwa ujumbe wa Paulo; <em>sio</em> ‘injili ya niokoe MIMI.’”",
-      "translation_quote": "“Ufalme wa Mungu ndio ulikuwa ujumbe wa Paulo; haukuwa <em>sio</em> ‘injili ya niokoe MIMI.’”"
-    },
-    {
-      "location": "Ufalme katika historia ya kanisa, paragraph beginning “Hilo ndilo jambo kuu la Ukristo”",
-      "severity": "minor",
-      "source_quote": "“when she saw Solomon’s court”",
-      "suggested_fix": "Change “nyumba ya Sulemani” to “ua wa Sulemani” to retain the reference to Solomon’s court.",
-      "translation_quote": "“alipoiona nyumba ya Sulemani”"
-    },
-    {
-      "location": "Kwa nini Yesu aliuelekeza ujumbe Wake kwenye ufalme wa Mungu?, paragraph beginning “Matumizi ya kwanza”",
-      "severity": "minor",
-      "source_quote": "“We are mediating God’s rule on earth.”",
-      "suggested_fix": "Replace “Tunapatanisha utawala wa Mungu duniani” with “Tunawakilisha utawala wa Mungu duniani” for a clearer rendering of mediating God’s rule.",
-      "translation_quote": "“Tunapatanisha utawala wa Mungu duniani.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:33+00:00",
   "id": "74343f7ee09fa044145153b794ead236",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "swa",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.09203,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ebcc84cf21c2f05317d26a47c8c29ab6e8ad1dcd59a50b917818c96d71f38325",
   "translation_model_actual": "gpt-6-luna"

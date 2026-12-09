@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Det har kommet en rekke påstander»",
+      "severity": "major",
+      "source_quote": "“It is now openly admitted that the vaccines are known to cause some people to develop heart problems after receiving it.”",
+      "suggested_fix": "Replace «kan føre til at noen utvikler hjerteproblemer» with «er kjent for å føre til at noen utvikler hjerteproblemer» to preserve the source’s assertion of known effects.",
+      "translation_quote": "«Nå er det åpent erkjent at vaksinene kan føre til at noen utvikler hjerteproblemer etter å ha fått dem.»"
+    },
+    {
+      "location": "HTML, paragraph beginning «For å si det enkelt»",
+      "severity": "minor",
+      "source_quote": "“New Testament Bible-believing Christians”",
+      "suggested_fix": "Use «kristne som tror på Bibelen og Det nye testamente» to avoid suggesting Christians living in the New Testament era.",
+      "translation_quote": "«bibeltro kristne i Det nye testamente»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

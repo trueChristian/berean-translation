@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"“The ‘want to’ is never able to do enough for Him”\",\"suggested_fix\":\"“Ketaatan ‘karena ingin’ tidak pernah mampu berbuat cukup bagi-Nya”\",\"translation_quote\":\"“Ketaatan ‘karena ingin’ tidak pernah merasa cukup berbuat bagi-Nya”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "1274b1db984f6afbfc9abe900ddddf5ace42be96f5b797d9c7ddef2567bac8ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7162,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6059,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8020
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,67 +67,96 @@
         },
         "total_tokens": 11963
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1207,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7548,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 7545
+        },
+        "total_tokens": 8755
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML، پہلا پیراگراف",
+      "location": "مضمون کا پہلا پیراگراف",
       "severity": "major",
-      "source_quote": "“Want to” obedience always does as much as possible, without needing to be told to.",
-      "suggested_fix": "’’دل کی چاہت‘‘ سے کی جانے والی اطاعت ہمیشہ جہاں تک ممکن ہو اتنا کرتی ہے، اسے کہنے کی ضرورت نہیں پڑتی۔",
-      "translation_quote": "’’دل کی چاہت‘‘ سے کی جانے والی اطاعت ہمیشہ اپنی پوری کوشش کرتی ہے، اسے کہنے کی ضرورت نہیں پڑتی۔"
+      "source_quote": "“The ‘want to’ has its source in the love of the Father, even though no other reward should follow, yea even if the Father should desire to destroy His child.”",
+      "suggested_fix": "آخر میں باپ کے اپنے بچے کو ہلاک کرنے کی خواہش کے امکان کو واضح طور پر برقرار رکھیں، مثلاً: ’’بلکہ اگر باپ اپنے بچے کو ہلاک کرنا چاہے تب بھی۔‘‘",
+      "translation_quote": "’’دل کی چاہت‘‘ کی بنیاد باپ کی محبت ہے، خواہ اس کے عوض کوئی اور اجر نہ ملے، بلکہ اگر باپ اپنے بچے کو ہلاک کرنا چاہے تب بھی۔"
     },
     {
-      "location": "HTML، ’’موسوی شریعت کی وجہ‘‘ کے تحت دوسرا پیراگراف",
-      "severity": "major",
-      "source_quote": "Therefore as one (having to do something) administers death, the other (wanting to do something) administers life.",
-      "suggested_fix": "پس ایک (جسے کچھ کرنا پڑتا ہے) موت دیتا ہے، اور دوسرا (جو کچھ کرنا چاہتا ہے) زندگی دیتا ہے۔",
-      "translation_quote": "پس ایک چیز (کچھ کرنے کی مجبوری) موت کا کام کرتی ہے، اور دوسری (کچھ کرنے کی چاہت) زندگی کا۔"
+      "location": "مضمون کا دوسرا پیراگراف",
+      "severity": "minor",
+      "source_quote": "“The ‘want to’ rejoices in the chastisement of the Father”",
+      "suggested_fix": "’’تنبیہ‘‘ کی جگہ ’’تادیب‘‘ یا ’’سزا‘‘ استعمال کریں، تاکہ باپ کی اصلاحی سزا کا مفہوم واضح ہو۔",
+      "translation_quote": "’’دل کی چاہت‘‘ والا باپ کی تنبیہ سے خوش ہوتا ہے"
     },
     {
-      "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت پہلا پیراگراف",
-      "severity": "major",
-      "source_quote": "According to the Old Testament, only he who murdered was guilty of judgment; but in the New, he also who is angry with his brother.",
-      "suggested_fix": "عہدِ عتیق کے مطابق صرف وہی شخص سزا کا مستحق تھا جس نے قتل کیا تھا؛ لیکن عہدِ جدید میں وہ بھی سزا کا مستحق ہے جو اپنے بھائی سے ناراض ہو۔",
-      "translation_quote": "عہدِ عتیق کے مطابق صرف وہی شخص سزا کا مستحق تھا جس نے قتل کیا تھا؛ لیکن عہدِ جدید میں وہ بھی جو اپنے بھائی سے ناراض ہے۔"
+      "location": "“‘Want to’ obedience” کی تعریف والا پیراگراف",
+      "severity": "minor",
+      "source_quote": "“‘Want to’ obedience always does as much as possible”",
+      "suggested_fix": "’’جہاں تک ممکن ہو، اتنا کرتی ہے‘‘ کو ’’زیادہ سے زیادہ کرتی ہے‘‘ سے بدلیں، تاکہ اصل کے ’’جتنا ممکن ہو اتنا‘‘ کا مفہوم فطری طور پر آئے۔",
+      "translation_quote": "’’دل کی چاہت‘‘ سے کی جانے والی اطاعت ہمیشہ جہاں تک ممکن ہو، اتنا کرتی ہے"
     },
     {
-      "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت پہلا پیراگراف",
+      "location": "“‘Want to’ vs. ‘have to’” کے تحت پہلا پیراگراف",
       "severity": "major",
-      "source_quote": "The Old has its stipulated punishment, but the New does not resist the evil.",
-      "suggested_fix": "عہدِ عتیق میں مقررہ سزا ہے، لیکن عہدِ جدید بدی کی مزاحمت نہیں کرتا۔",
-      "translation_quote": "عہدِ عتیق میں مقررہ سزا ہے، لیکن عہدِ جدید بدی کا مقابلہ نہیں کرتا۔"
+      "source_quote": "“only he who murdered was guilty of judgment; but in the New, he also who is angry with his brother.”",
+      "suggested_fix": "’’ناراض ہو‘‘ کو ’’غصہ کرے‘‘ سے بدلیں، تاکہ نئے عہد میں بھائی پر غضب ناک ہونے کا اصل مفہوم محفوظ رہے۔",
+      "translation_quote": "لیکن عہدِ جدید میں وہ بھی سزا کا مستحق ہے جو اپنے بھائی سے ناراض ہو۔"
     },
     {
-      "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت تیسرا پیراگراف",
+      "location": "اسی حصے کا دوسرا پیراگراف",
       "severity": "major",
-      "source_quote": "It is like good salt that does not become tasteless, being pleasing not to man, but to God alone.",
-      "suggested_fix": "وہ اچھے نمک جیسا ہے جو بے ذائقہ نہیں ہوتا؛ وہ انسان کو نہیں بلکہ صرف خدا کو خوش کرتا ہے۔",
-      "translation_quote": "وہ اچھے نمک جیسا ہے جو بے ذائقہ نہیں ہوتا؛ وہ انسان کو نہیں بلکہ صرف خدا کو پسند آتا ہے۔"
+      "source_quote": "“The Old permitted hatred for the enemy; the New loves him who hates, blesses him who curses, and prays for those who wish one evil.”",
+      "suggested_fix": "اسے یوں درست کریں: ’’عہدِ جدید اس سے محبت کرتا ہے جو اس سے نفرت کرتا ہے، اس کے لیے برکت مانگتا ہے جو اسے بددعا دیتا ہے، اور اس کے لیے دعا کرتا ہے جو اس کا برا چاہتا ہے۔‘‘",
+      "translation_quote": "عہدِ جدید اُس سے محبت کرتا ہے جو نفرت کرتا ہے، اُس کے لیے برکت مانگتا ہے جو لعنت کرتا ہے، اور اُن کے لیے دعا کرتا ہے جو اُس کا برا چاہتے ہیں۔"
     },
     {
-      "location": "HTML، ’’دل کی چاہت‘‘ بمقابلہ ’’مجبوری‘‘ کے تحت چوتھا پیراگراف",
+      "location": "اسی حصے کا تیسرا پیراگراف",
       "severity": "major",
-      "source_quote": "It seeks, asks, and knocks; finding, receiving, and having the door opened for him.",
-      "suggested_fix": "وہ ڈھونڈتا، مانگتا اور کھٹکھٹاتا ہے؛ پاتا، وصول کرتا اور اس کے لیے دروازہ کھولا جاتا ہے۔",
-      "translation_quote": "وہ مانگتا، ڈھونڈتا اور کھٹکھٹاتا ہے؛ پاتا، وصول کرتا اور اپنے لیے دروازہ کھلوا لیتا ہے۔"
+      "source_quote": "“The New is like a light which is set on a candlestick and lightens everyone in the house.”",
+      "suggested_fix": "چراغ کے گھر میں ہر ایک کو روشن کرنے کا مفہوم یوں واضح کریں: ’’جو شمعدان پر رکھا جاتا ہے اور گھر کے سب لوگوں کو روشنی دیتا ہے۔‘‘",
+      "translation_quote": "عہدِ جدید اُس چراغ کی مانند ہے جو شمعدان پر رکھا جائے اور گھر کے سب لوگوں کو روشنی دے۔"
     },
     {
-      "location": "HTML، ’’قانون پرستی سے خود کو کیسے آزاد کریں‘‘، آخری پیراگراف",
+      "location": "اسی حصے کا چوتھا پیراگراف",
       "severity": "major",
-      "source_quote": "Do you “have to” live holy, or do you “get to”?",
-      "suggested_fix": "کیا آپ کو پاکیزہ زندگی گزارنی ’’ہی پڑتی ہے‘‘، یا آپ کو پاکیزہ زندگی گزارنے کا ’’موقع ملتا ہے‘‘؟",
-      "translation_quote": "کیا آپ کو پاک زندگی گزارنی ’’ہی پڑتی ہے‘‘، یا آپ کو اس کا ’’موقع ملتا ہے‘‘؟"
+      "source_quote": "“It enters through the narrow way and the small gate, and guards himself from the Pharisees and scribes as from false prophets.”",
+      "suggested_fix": "فریسیوں اور فقیہوں سے جھوٹے نبیوں کی طرح خبردار رہنے کے بجائے، یہ واضح کریں کہ ان سے جھوٹے نبیوں سے بچنے کی طرح بچاؤ کیا جاتا ہے۔",
+      "translation_quote": "وہ تنگ راستے اور چھوٹے دروازے سے داخل ہوتا ہے، اور فریسیوں اور فقیہوں سے جھوٹے نبیوں کی طرح خبردار رہتا ہے۔"
     },
     {
-      "location": "HTML، حاشیہ 2",
+      "location": "آخری بڑے پیراگراف، مکاشفہ 21:3 کے اقتباس کے بعد",
       "severity": "major",
-      "source_quote": "Here the author is probably referring to the Catholics (Pharisees) with their ceremonialism, and to the Protestants (scribes) with their sophisticated theological emphasis.",
-      "suggested_fix": "یہاں غالباً مصنف کیتھولک (فریسیوں) کی رسم پرستی اور پروٹسٹنٹوں (فقیہوں) کے پیچیدہ الٰہیاتی زور کا ذکر کر رہا ہے۔",
-      "translation_quote": "یہاں غالباً مصنف اپنے رسم پرستی کے ساتھ کیتھولک (فریسیوں) اور اپنے پیچیدہ الٰہیاتی زور کے ساتھ پروٹسٹنٹوں (فقیہوں) کا ذکر کر رہا ہے۔"
+      "source_quote": "“But of the house of the Pharisees and scribes ... it shall be said, ‘Babylon the great is fallen, is fallen, and is become the habitation of devils’”",
+      "suggested_fix": "یہاں اصل کے مطابق ’’بابلِ عظیم‘‘ کے گرنے کا بیان رکھیں؛ موجودہ ’’گر پڑا‘‘ کی جگہ ’’گر گیا‘‘ یا ’’گر چکا‘‘ استعمال کریں۔",
+      "translation_quote": "’’بابلِ عظیم گر پڑا، گر پڑا، اور وہ شیاطین کا مسکن۔۔۔ بن گیا،‘‘"
+    },
+    {
+      "location": "ذیلی مضمون، پہلا پیراگراف",
+      "severity": "major",
+      "source_quote": "“if suddenly a law would be made that everyone must partake of biking”",
+      "suggested_fix": "اسے اس مفہوم سے درست کریں کہ قانون ہر شخص کو سائیکل چلانے میں حصہ لینے یا سائیکل چلانے کا پابند کرے؛ موجودہ سوال میں لازمی ہونے کا پہلو کمزور پڑتا ہے۔",
+      "translation_quote": "اگر اچانک ایک قانون بن جائے کہ ہر ایک کو سائیکل چلانی ہوگی؟"
     }
   ],
+  "finished_at": "2026-12-09T02:38:24+00:00",
   "id": "30f14c17232c5f5a21ea8574a08ee79d",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "urd",
@@ -217,7 +245,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -237,7 +265,7 @@
     "total_reserved_usd": 0.088985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3e558ba9c3900a013989d0740099a40d71caa9f26e27b8265f46c400a17a3321",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5058bfbf-4796-4e70-8f16-6f817fc46893",
+    "response_id": "chatcmpl-Et1JkHmUid3n2zDZNpOAGw9Fch9t6",
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6497,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 6494
+      },
+      "total_tokens": 7306
+    }
+  },
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph beginning “Dit is ’n verskriklike pad om te loop.”",
+        "severity": "major",
+        "source_quote": "“I fear lest I become a castaway in turning my heart away from Him”",
+        "suggested_fix": "Vervang “dat ek ’n verwerplike mag word” met “dat ek verwerp word” of “dat ek ’n verwerpeling word” om te verwys na die spreker as iemand wat verwerp word, nie na ’n mag nie.",
+        "translation_quote": "“ek vrees dat ek ’n verwerplike mag word as ek my hart van Hom afwend”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf4e9c7f-e6b7-47a3-96b0-344a2a6a806e",
+    "response_id": "chatcmpl-Et1WW9THOOE2FumThbyUXx63qC39j",
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 653,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2343,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1240,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3121
+    }
+  },
+  "received_at": "2026-12-09T02:38:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, question 6",
+        "severity": "minor",
+        "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+        "suggested_fix": "هل أشغل نفسي كثيرًا بذاتي، أو أشفق على نفسي، أو أبرر لنفسي؟",
+        "translation_quote": "هل أفرط في الوعي بذاتي، أو أشفق على نفسي، أو أبرر نفسي؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

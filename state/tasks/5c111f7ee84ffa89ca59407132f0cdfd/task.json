@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 24086
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 996,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 958,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 15973,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 14870,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 16969
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Абзац, начинающийся «А анабаптисты в некотором смысле противоположны им»",
-      "severity": "major",
-      "source_quote": "Originally, the Anabaptists were real soul winners, bringing in tens of thousands into the movement.",
-      "suggested_fix": "Изначально анабаптисты действительно успешно приводили в движение десятки тысяч людей.",
-      "translation_quote": "Изначально анабаптисты действительно хорошо приобретали души, приводя в движение десятки тысяч людей."
-    },
-    {
-      "location": "Цитата 2 Петра 1:8",
-      "severity": "minor",
-      "source_quote": "they make you that ye shall neither be barren nor unfruitful in the knowledge of our Lord Jesus Christ.",
-      "suggested_fix": "они сделают вас не праздными и бесплодными в познании Господа нашего Иисуса Христа.",
-      "translation_quote": "то вы не останетесь без успеха и плода в познании Господа нашего Иисуса Христа."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:31+00:00",
   "id": "5c111f7ee84ffa89ca59407132f0cdfd",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "rus",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.131397,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "08c1e02575841e3a8c7274c189c725e3ed30985f1d0918a888f8df5119133511",
   "translation_model_actual": "gpt-6-luna"

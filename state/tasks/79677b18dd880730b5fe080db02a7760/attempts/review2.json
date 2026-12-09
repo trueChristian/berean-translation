@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML list, Matthew 18:12 quotation\",\"severity\":\"major\",\"source_quote\":\"“doth he not leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”\",\"suggested_fix\":\"«lar han ikke de nittini være igjen og går opp i fjellene for å lete etter den som har gått seg bort?»\",\"translation_quote\":\"«lar han ikke de nittini være igjen oppe i fjellene og går for å lete etter den som har gått seg bort?»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 524,
+    "content_evidence_truncated": false,
+    "content_sha256": "a32c41523170a29cf2a792acc53d35e7e456ee48dfd572d9d05192460736dea5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11500,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10397,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12161
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

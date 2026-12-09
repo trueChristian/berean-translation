@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poema, estrofa que comienza «The pot got scrubbed»\",\"severity\":\"minor\",\"source_quote\":\"“The pot got scrubbed and bleached again”\",\"suggested_fix\":\"«Volví a fregar y a desinfectar la vasija con lejía»\",\"translation_quote\":\"«Volví a fregar y a blanquear la vasija»\"},{\"location\":\"Poema, estrofa que comienza «My li’l mtungi»\",\"severity\":\"minor\",\"source_quote\":\"“Your life, my living water pure / Must bear, prepare”\",\"suggested_fix\":\"«Tu vida debe llevar mi agua viva y pura, y prepararla, fresca y agradable»\",\"translation_quote\":\"«tu vida, mi agua viva y pura, / debe llevar y preparar; fresca y agradable»\"},{\"location\":\"Poema, estrofa que comienza «My li’l mtungi»\",\"severity\":\"minor\",\"source_quote\":\"La estrofa presenta las palabras de Dios sin comillas.\",\"suggested_fix\":\"Retirar la comilla angular inicial o añadir la comilla de cierre al final de la estrofa, manteniendo una puntuación coherente.\",\"translation_quote\":\"«Mi pequeño mtungi, hijo, eso eres tú: … que mi pequeño mtungi les ofreció.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1120,
+    "content_evidence_truncated": false,
+    "content_sha256": "8813e1206cd050854e593b679d66a0036024a3ba93c5048d0f8c89ffa2707a74",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1064,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3841,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2738,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4905
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

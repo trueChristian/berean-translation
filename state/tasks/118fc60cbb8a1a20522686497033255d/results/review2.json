@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6dd678a8-4b1c-4158-bc9e-4b1b0475dada",
+    "response_id": "chatcmpl-Et0xwIZ7aHn3vkwaXjZMZnqRvakAA",
+    "usage": {
+      "completion_tokens": 1062,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 742,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12455,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11352,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13517
+    }
+  },
+  "received_at": "2026-12-09T02:38:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Our blessed Lord Himself...”",
+        "severity": "major",
+        "source_quote": "“If you are not thus out of—and contrary to—the world, you lack the distinguishing mark of Christianity; you do not belong to Christ, but by being out of the world just like He was out of it.”",
+        "suggested_fix": "”Om du inte på detta sätt står utanför världen – och i strid med den – saknar du kristendomens särskiljande kännetecken; du tillhör Kristus endast genom att stå utanför världen, precis som han stod utanför den.”",
+        "translation_quote": "”Om du inte på detta sätt står utanför världen – och i strid med den – saknar du kristendomens särskiljande kännetecken; du tillhör inte Kristus, eftersom du måste stå utanför världen, precis som han stod utanför den.”"
+      },
+      {
+        "location": "Paragraph beginning “This is the state of separation from the world...”",
+        "severity": "major",
+        "source_quote": "“This is the state of separation from the world, to which all orders of Christians are called.”",
+        "suggested_fix": "”Detta är den separation från världen som kristna i alla stånd och livssituationer kallas till.”",
+        "translation_quote": "”Detta är den separation från världen som alla kristna kallas till, oavsett samfund.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "58dde026-6997-4300-a2db-fceb9ef098ed",
+    "response_id": "chatcmpl-Et0xR6HkbpDK4XObsvPP052WVpIVw",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11489,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10386,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12163
+    }
+  },
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "PD section, paragraph beginning “It wasn’t long until my parents…”",
+        "severity": "major",
+        "source_quote": "“my parents felt clear to proceed”",
+        "suggested_fix": "Replace “wazazi wangu hawakuhisi tena wasiwasi kuhusu kuendelea” with “wazazi wangu waliona wazi kwamba tunaweza kuendelea” to convey their clear decision to proceed.",
+        "translation_quote": "“wazazi wangu hawakuhisi tena wasiwasi kuhusu kuendelea”"
+      },
+      {
+        "location": "Eileen section, paragraph beginning “I distinctly remember one week…”, sentence about waking",
+        "severity": "minor",
+        "source_quote": "“One morning I awoke at 5am”",
+        "suggested_fix": "Render the time as “saa 11 alfajiri” to preserve the source’s 5 a.m. time in standard Kiswahili clock notation.",
+        "translation_quote": "“Asubuhi moja niliamka saa 5:00”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML: first paragraph, first occurrence of the book title; also the later paragraphs beginning «Μεγάλο μέρος», «Το … εμπλουτίζεται» and the first paragraph inside <aside>\",\"severity\":\"minor\",\"source_quote\":\"<em>A Change of Allegiance</em>\",\"suggested_fix\":\"Use the feminine article to agree with «Αλλαγή»: «η <em>Αλλαγή αφοσίωσης</em>» at each occurrence.\",\"translation_quote\":\"το <em>Αλλαγή αφοσίωσης</em>\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 561,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c58113833b064a4c825384ca9ef5776b55171bd371eb9b37ab0d88781b89c28",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2623,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4323
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

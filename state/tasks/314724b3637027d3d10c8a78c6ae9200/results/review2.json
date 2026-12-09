@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d9f9ffd9-fb3e-483d-ac95-59fdfcdc25d4",
+    "response_id": "chatcmpl-Et0xZlLBbXPyZCGQCejxKC0kUadhs",
+    "usage": {
+      "completion_tokens": 523,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 419,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3279,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2176,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3802
+    }
+  },
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, párrafo sobre la guía de referencia",
+        "severity": "minor",
+        "source_quote": "“is convicted to apply for a conscientious objector discharge”",
+        "suggested_fix": "“esté convencido de solicitar la baja como objetor de conciencia”",
+        "translation_quote": "“se sienta llamado a solicitar la baja como objetor de conciencia”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2249
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 273,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 241,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1907,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 804,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2180
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“For this is the firstborn church, composed of many good children”",
-      "suggested_fix": "Ибо это Церковь первенцев, состоящая из многих добрых детей;",
-      "translation_quote": "«Ибо это первородная Церковь, состоящая из многих добрых детей»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:42+00:00",
   "id": "ab8675bcf34e575bd49c7ed07245ae8e",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "rus",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.085983,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5eee393f3e7be24fadb99b32b158d36a0fd0d646f128f314d18b4bb9fd3abe58",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:29+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “अगले दिन युद्ध की लहर…”\",\"severity\":\"minor\",\"source_quote\":\"I requisitioned a jeep and a speaking driver\",\"suggested_fix\":\"मैंने एक जीप और बातचीत कर सकने वाला चालक माँगा\",\"translation_quote\":\"मैंने एक जीप और बोल सकने वाला चालक माँगा\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 516,
+    "content_evidence_truncated": false,
+    "content_sha256": "8c1f0a5a14aa1772525d487eab1dd8614d2e42f8f6621ef0d8bb67b888845a59",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 739,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4434,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3331,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5282
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

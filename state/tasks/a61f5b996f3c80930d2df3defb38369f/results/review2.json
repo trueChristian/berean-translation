@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ceda4aa7-d0de-4696-96c7-fc2642f96619",
+    "response_id": "chatcmpl-Et0xq9neJqnssApxdSPakLrLdPHYO",
+    "usage": {
+      "completion_tokens": 628,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11496,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10393,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12124
+    }
+  },
+  "received_at": "2026-12-09T02:38:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Eileen section, paragraph beginning “’n Paar dae nadat ek…”",
+        "severity": "minor",
+        "source_quote": "“Our first times of sharing together were so sweet”",
+        "suggested_fix": "“Ons eerste tye waarin ons dinge met mekaar gedeel het, was so kosbaar”",
+        "translation_quote": "“Ons eerste kere waarin ons met mekaar gedeel het, was so kosbaar”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Avsnittet under «Jesu medfølelse» om kvinnen grepet i ekteskapsbrudd",
+      "severity": "major",
+      "source_quote": "We find Him telling an adulteress, caught in the very act, that he does not condemn her.",
+      "suggested_fix": "«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har hun all grunn til å bli fordømt.»",
+      "translation_quote": "«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har han all rett til å gjøre det.»"
+    },
+    {
+      "location": "Avsnittet om Stefanus",
+      "severity": "minor",
+      "source_quote": "He followed the example left by his Master, dying for no reason at the hands of jealous hypocrites.",
+      "suggested_fix": "«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hånden til sjalu hyklere.»",
+      "translation_quote": "«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hendene til sjalu hyklere.»"
+    },
+    {
+      "location": "Avsnittet «Hvordan sørge for at barna dine …», om bibelske kirkesamfunn",
+      "severity": "minor",
+      "source_quote": "“Boiled Baptist.” … “Mashed Methodist” and “Sliced Seventh–Day Adventist.” Supper can be filled in with “Chopped Church of Christ.”",
+      "suggested_fix": "Behold den satiriske matmetaforen, men oversett kirkesamfunnsnavnene: «kokt baptist», «most metodist», «skivet syvendedagsadventist» og «hakket Kristi kirke».",
+      "translation_quote": "«kokt baptist» … «most metodist» og «skivet syvendedags-adventist» … «hakket Kristi kirke»."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

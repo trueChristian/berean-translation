@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c90c2741-e44b-4de8-95ab-015e59789c90",
+    "response_id": "chatcmpl-Et0xFyRy69Zf2sPaUQOVBrVUms3hm",
+    "usage": {
+      "completion_tokens": 869,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 714,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3591,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2488,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4460
+    }
+  },
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 6, quoted prayer",
+        "severity": "major",
+        "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+        "suggested_fix": "Заменить «воздай мне за противника моего» на «отомсти за меня моему противнику» (или на близкую по смыслу формулировку о защите/оправдании перед противником).",
+        "translation_quote": "„Итак, гряди, Господи Иисусе; воздай мне за противника моего“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

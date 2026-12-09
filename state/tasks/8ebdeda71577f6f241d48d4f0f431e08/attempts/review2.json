@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"1 Tim. 2:9 quotation; repeated in section “2. De Schrift”\",\"severity\":\"minor\",\"source_quote\":\"“with shamefacedness and sobriety”\",\"suggested_fix\":\"Vervang “met schaamte en ingetogenheid” door bijvoorbeeld “met zedigheid en ingetogenheid” in beide citaten.\",\"translation_quote\":\"“met schaamte en ingetogenheid”\"},{\"location\":\"Closing signature\",\"severity\":\"minor\",\"source_quote\":\"“Dear Sisters, your affectionate brother in Christ,”\",\"suggested_fix\":\"Vervang “uw u liefhebbende broeder in Christus” door “uw liefhebbende broeder in Christus”.\",\"translation_quote\":\"“Geliefde zusters, uw u liefhebbende broeder in Christus,”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 738,
+    "content_evidence_truncated": false,
+    "content_sha256": "825a3b4fef9a11c675cd36f362bb4f15f6e235ff346201a13e6815d1f27c02ba",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 790,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13748
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 5, quoted prayer\",\"severity\":\"major\",\"source_quote\":\"“Even so, come, Lord Jesus; avenge me of mine adversary.”\",\"suggested_fix\":\"«Ja, kom, Herre Jesus; gi meg rett mot min motstander.»\",\"translation_quote\":\"«Ja, kom, Herre Jesus; hevn meg på min motstander.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 358,
+    "content_evidence_truncated": false,
+    "content_sha256": "73b9c7a294f736e057777b155cb415f2731905adb90c94fe57dd779643e7304b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4278
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

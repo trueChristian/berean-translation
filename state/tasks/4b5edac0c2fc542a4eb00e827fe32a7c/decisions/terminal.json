@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stycket som börjar ”Johannes beskriver Jesu försoningsverk på liknande sätt”",
+      "severity": "minor",
+      "source_quote": "“These are not really words in English”",
+      "suggested_fix": "Ändra till ”Det är inga riktiga ord på svenska” så att kommentaren stämmer med de svenska nybildningarna i meningen.",
+      "translation_quote": "”Det är inga riktiga ord på engelska”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

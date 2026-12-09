@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 16075
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1007,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 733,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10830,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9727,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11837
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Section 1, paragraphs defining “The fearful” and “The whoremongers”",
-      "severity": "major",
-      "source_quote": "“The fearful” (NKJV, cowardly) ... “The whoremongers” (NKJV, sexually immoral)",
-      "suggested_fix": "Replace both instances of “B2000” with “NKJV”, preserving the Swedish glosses: “De fega (NKJV, de räddhågade)” and “De otuktiga (NKJV, sexuellt omoraliska)”.",
-      "translation_quote": "“De fega” (B2000, de räddhågade) ... “De otuktiga” (B2000, sexuellt omoraliska)"
+      "location": "HTML, section 2, city dimensions and capacity estimate",
+      "severity": "minor",
+      "source_quote": "“1,500 miles long, 1,500 miles wide, and 1,500 miles high” and “a private 75-acre mansion”",
+      "suggested_fix": "Use Swedish metric equivalents while preserving the values: “cirka 2 414 km lång, 2 414 km bred och 2 414 km hög” and “en privat herrgård på cirka 30 hektar.”",
+      "translation_quote": "“1 500 miles lång, 1 500 miles bred och 1 500 miles hög” and “en privat herrgård på 75 acres”"
+    },
+    {
+      "location": "HTML, section 1, paragraph beginning “The murderers”",
+      "severity": "minor",
+      "source_quote": "“sticking a knife into another person in order to snuff out his life”",
+      "suggested_fix": "Replace “hennes liv” with the gender-neutral “personens liv” to avoid specifying that the person is female.",
+      "translation_quote": "“sticka en kniv i en annan människa för att släcka hennes liv”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:40+00:00",
   "id": "a429ed7ae172fa247de1d22d168d1b01",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swe",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 96,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.091239,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a139052e8782656d8916215a6a8293794d2364503fb001ff022ff98efc8291ab",
   "translation_model_actual": "gpt-6-luna"

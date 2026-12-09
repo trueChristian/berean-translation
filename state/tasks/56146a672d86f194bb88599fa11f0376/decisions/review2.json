@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, paragraph beginning « Les lâches »",
+      "severity": "major",
+      "source_quote": "“(NKJV, cowardly)”",
+      "suggested_fix": "Remplacer « (NKJV, “cowardly”) » par « (NKJV, « lâches ») ».",
+      "translation_quote": "« (NKJV, « cowardly ») »"
+    },
+    {
+      "location": "Section 1, paragraph beginning « Les débauchés »",
+      "severity": "major",
+      "source_quote": "“(NKJV, sexually immoral)”",
+      "suggested_fix": "Remplacer « (NKJV, “sexually immoral”) » par « (NKJV, « sexuellement immoraux ») ».",
+      "translation_quote": "« (NKJV, « sexually immoral ») »"
+    },
+    {
+      "location": "Section 1, paragraphe commençant par « Les êtres abominables »",
+      "severity": "minor",
+      "source_quote": "“The abominable speaks of those who are polluted”",
+      "suggested_fix": "Corriger l’accord : « Les êtres abominables désignent ceux qui sont souillés »",
+      "translation_quote": "« Les êtres abominables désigne ceux qui sont souillés »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

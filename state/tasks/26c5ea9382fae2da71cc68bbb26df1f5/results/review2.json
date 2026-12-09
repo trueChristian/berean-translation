@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4ef470b9-2b67-4322-91ba-c2b0775a8ae8",
+    "response_id": "chatcmpl-Et0xFw7G6Gan59CG2eCvaV7w05e0Y",
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5423,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4320,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6075
+    }
+  },
+  "received_at": "2026-12-09T02:38:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, list of traits, item “were easily entreated”",
+        "severity": "major",
+        "source_quote": "* were easily entreated",
+        "suggested_fix": "* eram receptivas a apelos",
+        "translation_quote": "* eram fáceis de persuadir"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

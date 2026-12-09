@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:41+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"publication-note\",\"severity\":\"minor\",\"source_quote\":\"This article ... has been set to modern English and slightly abridged.\",\"suggested_fix\":\"Makala hii ni sura ya 17 ya kitabu cha Law, <em>A Serious Call to a Devout and Holy Life</em>. Imewekwa katika Kiingereza cha kisasa na kufupishwa kidogo.\",\"translation_quote\":\"Toleo la Kiingereza limewekwa katika Kiingereza cha kisasa na kufupishwa kidogo.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 479,
+    "content_evidence_truncated": false,
+    "content_sha256": "020a1c69b8da1af30a1e7bdc2f881e0b5da6d6c79640924ddc14a8a4cc733ced",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13699
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

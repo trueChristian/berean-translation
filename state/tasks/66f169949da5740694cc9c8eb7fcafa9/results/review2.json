@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "703dfd72-8411-4894-bb2d-f2e8b480f8f5",
+    "response_id": "chatcmpl-Et0xMgZnyE5h90RHUsKuOtAM0D8va",
+    "usage": {
+      "completion_tokens": 415,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12947,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11844,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13362
+    }
+  },
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section « Sur le champ de mission », paragraphe décrivant les Karenes",
+        "severity": "major",
+        "source_quote": "“fancifully constructed bags, enclosing the hair, and suspended from the back part of the head”",
+        "suggested_fix": "Remplacer « des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête » par « des sacs ouvragés contenant les cheveux et suspendus à l’arrière de la tête » afin de ne pas suggérer des sacs imaginaires.",
+        "translation_quote": "« des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête »"
+      },
+      {
+        "location": "HTML, « Décision », paragraphe commençant « Assurément, vous ne pouvez plus tenir »",
+        "severity": "major",
+        "source_quote": "“The ornaments you are removing, though useless, and worse than useless, in their present state”",
+        "suggested_fix": "Remplacer « bien qu’inutiles, et même nuisibles, dans leur état actuel » par « bien qu’inutiles, et même pires qu’inutiles, dans leur état actuel » : le texte source souligne qu’ils sont plus que simplement nuisibles.",
+        "translation_quote": "« Les ornements que vous enlevez, bien qu’inutiles, et même nuisibles, dans leur état actuel »"
+      },
+      {
+        "location": "HTML, « Fausse humilité », second paragraphe",
+        "severity": "major",
+        "source_quote": "“The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.”",
+        "suggested_fix": "Remplacer « Les personnes enjouées et à la mode » par « Les personnes mondaines et à la mode » ; ici, “gay” désigne les personnes attachées aux plaisirs mondains, non des personnes enjouées.",
+        "translation_quote": "« Les personnes enjouées et à la mode »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

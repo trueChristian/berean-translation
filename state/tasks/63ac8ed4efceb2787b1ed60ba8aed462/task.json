@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,39 +67,47 @@
         },
         "total_tokens": 10573
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1079,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 712,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7078,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5975,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8157
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "הפסקה על „החדש” — תיאור המלח",
+      "location": "כותרת התיבה הצדדית ופסקאות 1, 3, 5 (כל מופעי “legalism”)",
       "severity": "major",
-      "source_quote": "“It is like good salt that does not become tasteless, being pleasing not to man, but to God alone.”",
-      "suggested_fix": "תקנו את התיאור כך שיאמר שהמלח טוב ומוצא חן לא בעיני בני אדם אלא בעיני אלוהים לבדו, בלי לייחס את „אינו מאבד את טעמו” ל„ערכו”. למשל: „היא דומה למלח טוב שאינו מאבד את טעמו, שאינו מוצא חן בעיני אדם אלא בעיני אלוהים לבדו.”",
-      "translation_quote": "„היא דומה למלח טוב שאינו מאבד את טעמו, ושערכו אינו מוצא חן בעיני אדם אלא בעיני אלוהים לבדו.”"
+      "source_quote": "“How to Free Yourself from Legalism”; “complain of ‘legalism’”; “what is often called ‘legalism’ is really just a matter of affection.”",
+      "suggested_fix": "החליפו את „חוקיות” במונח שמבטא דתיות פורמליסטית או הקפדה על כללים דתיים, למשל „פורמליזם דתי”, בכותרת ובכל המופעים בתיבה.",
+      "translation_quote": "„איך להשתחרר מחוקיות”; „מתלונן על ‘חוקיות’”; „מה שמכונה לעיתים קרובות ‘חוקיות’ הוא למעשה עניין של חיבה.”"
     },
     {
-      "location": "הפסקה „מרצון” לעומת „מתוך חובה” — ההיתר להישבע",
-      "severity": "major",
-      "source_quote": "“The Old permitted swearing if one swore truly, but the New will know of no swearing.”",
-      "suggested_fix": "החליפו את „אינה מתירה שום שבועה” בניסוח שמשמר את „לא תדע שום שבועה”, למשל: „אך החדשה אינה מכירה בשבועות כלל.”",
-      "translation_quote": "„אך החדשה אינה מתירה שום שבועה.”"
-    },
-    {
-      "location": "כותרת המשנה",
+      "location": "הפסקה הראשונה והשנייה על ציות “מתוך חובה” ו“מרצון”",
       "severity": "minor",
-      "source_quote": "“An early Anabaptist tract on obedience, commonly attributed to Michael Sattler”",
-      "suggested_fix": "אפשר לדייק את „חיבור” ל„מסכת” או „חיבור פולמוסי” אם זה מתאים להקשר; התרגום הנוכחי משמר את הייחוס ואת התוכן העיקרי.",
-      "translation_quote": "„חיבור אנאבפטיסטי מוקדם על ציות, המיוחס בדרך כלל למיכאל זאטלר”"
-    },
-    {
-      "location": "כותרת",
-      "severity": "minor",
-      "source_quote": "“Do You ‘Have to’ or ‘Want to’?”",
-      "suggested_fix": "הסירו את הרווח המיותר בסוף הכותרת.",
-      "translation_quote": "„האם אתם „חייבים” או „רוצים”? ”"
+      "source_quote": "“The ‘want to’ rejoices in the chastisement of the Father”; “The ‘have to’ wishes to be without chastisement”",
+      "suggested_fix": "שקלו לתרגם את “chastisement” כ„משמעת” או „ייסור” במקום „תוכחה”, כדי לשמר את משמעות ההטלה או הקבלה של עונש ומשמעת.",
+      "translation_quote": "„מי שמציית ‘מרצון’ שמח בתוכחת האב”; „מי שמציית ‘מתוך חובה’ מבקש שלא לקבל תוכחה”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:31+00:00",
   "id": "63ac8ed4efceb2787b1ed60ba8aed462",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "heb",
@@ -189,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +216,7 @@
     "total_reserved_usd": 0.08899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3e558ba9c3900a013989d0740099a40d71caa9f26e27b8265f46c400a17a3321",
   "translation_model_actual": "gpt-6-luna"

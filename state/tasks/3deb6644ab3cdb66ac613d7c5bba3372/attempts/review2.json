@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Το Γαλάτες 5:22-26…»\",\"severity\":\"minor\",\"source_quote\":\"Galatians 5:22-26 gives us a good idea\",\"suggested_fix\":\"Η προς Γαλάτας επιστολή 5:22-26 μάς δίνει μια καλή εικόνα\",\"translation_quote\":\"Το Γαλάτες 5:22-26 μάς δίνει μια καλή εικόνα\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 423,
+    "content_evidence_truncated": false,
+    "content_sha256": "91d0d74179de861d2fd672b7f97ff8f8b9d955b375e4835bba8e8e18027f92f1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 649,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6438,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5335,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7220
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

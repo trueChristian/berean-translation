@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "698d756b-177a-4b3a-b54a-02001a55c145",
+    "response_id": "chatcmpl-Et0xVsW7AQKaEgnbuOReOKyYhdseY",
+    "usage": {
+      "completion_tokens": 1085,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11757
+    }
+  },
+  "received_at": "2026-12-09T02:38:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 1, paragraph beginning « Les lâches »",
+        "severity": "major",
+        "source_quote": "“(NKJV, cowardly)”",
+        "suggested_fix": "Remplacer « (NKJV, “cowardly”) » par « (NKJV, « lâches ») ».",
+        "translation_quote": "« (NKJV, « cowardly ») »"
+      },
+      {
+        "location": "Section 1, paragraph beginning « Les débauchés »",
+        "severity": "major",
+        "source_quote": "“(NKJV, sexually immoral)”",
+        "suggested_fix": "Remplacer « (NKJV, “sexually immoral”) » par « (NKJV, « sexuellement immoraux ») ».",
+        "translation_quote": "« (NKJV, « sexually immoral ») »"
+      },
+      {
+        "location": "Section 1, paragraphe commençant par « Les êtres abominables »",
+        "severity": "minor",
+        "source_quote": "“The abominable speaks of those who are polluted”",
+        "suggested_fix": "Corriger l’accord : « Les êtres abominables désignent ceux qui sont souillés »",
+        "translation_quote": "« Les êtres abominables désigne ceux qui sont souillés »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

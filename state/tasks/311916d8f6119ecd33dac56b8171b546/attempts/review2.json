@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"James 3:5–6 quotation\",\"severity\":\"major\",\"source_quote\":\"“and setteth on fire the course of nature”\",\"suggested_fix\":\"החליפו את „מַעְגַּל הַחַיִּים” ב„מַהֲלַךְ הַטֶּבַע” כדי לשמר את משמעות הביטוי „the course of nature”.\",\"translation_quote\":\"„וּמַצִּיתָה אֶת מַעְגַּל הַחַיִּים”\"},{\"location\":\"Poem, line 9\",\"severity\":\"major\",\"source_quote\":\"“For what is your life, the disciples say?”\",\"suggested_fix\":\"החליפו את „אומר הכתוב” ב„אומרים התלמידים” כדי לשמר את הייחוס לתלמידים שבמקור.\",\"translation_quote\":\"„״כי מה הם חייכם?״, אומר הכתוב.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 834,
+    "content_evidence_truncated": false,
+    "content_sha256": "97985c6325076f4cddd90d731836baba8984bb8bd5b18242611acbe1e9a35e63",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 919,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7103,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9125
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

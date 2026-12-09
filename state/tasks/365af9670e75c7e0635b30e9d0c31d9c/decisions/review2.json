@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“little infrastructure such as roads, decent housing, few hotels and restaurants”",
+      "suggested_fix": "Replace the list with: «υπήρχαν λίγοι δρόμοι, ελάχιστα αξιοπρεπή καταλύματα και λίγα ξενοδοχεία και εστιατόρια»",
+      "translation_quote": "«υπήρχαν λίγοι δρόμοι, αξιοπρεπή καταλύματα, ξενοδοχεία και εστιατόρια»"
+    },
+    {
+      "location": "Paragraph 10",
+      "severity": "minor",
+      "source_quote": "“almost 8,000 ministers”",
+      "suggested_fix": "Replace «ιερείς» with «κληρικοί» to avoid implying a specifically priestly role.",
+      "translation_quote": "«σχεδόν 8.000 ιερείς»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

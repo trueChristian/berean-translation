@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, question 6",
+      "severity": "major",
+      "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+      "suggested_fix": "Bin ich übermäßig auf mich selbst fixiert, selbstmitleidig oder selbstgerecht?",
+      "translation_quote": "Bin ich selbstbezogen, selbstmitleidig oder selbstgerecht?"
+    },
+    {
+      "location": "HTML, question 13",
+      "severity": "minor",
+      "source_quote": "Do I disobey God in anything?",
+      "suggested_fix": "Ungehorsam ich Gott in irgendeiner Sache? → Gehorche ich Gott in irgendeiner Sache nicht?",
+      "translation_quote": "Ungehorsam ich Gott in irgendeiner Sache?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: first paragraph, first occurrence of the book title; also the later paragraphs beginning «Μεγάλο μέρος», «Το … εμπλουτίζεται» and the first paragraph inside <aside>",
+      "severity": "minor",
+      "source_quote": "<em>A Change of Allegiance</em>",
+      "suggested_fix": "Use the feminine article to agree with «Αλλαγή»: «η <em>Αλλαγή αφοσίωσης</em>» at each occurrence.",
+      "translation_quote": "το <em>Αλλαγή αφοσίωσης</em>"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

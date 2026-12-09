@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ccbb18a-792b-45f3-ac7f-2c995a7c4c42",
+    "response_id": "chatcmpl-Et0xTRX5eJTHXWhGKubY0chPrhJos",
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5882,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4779,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6501
+    }
+  },
+  "received_at": "2026-12-09T02:38:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第8段，里士满以北地点",
+        "severity": "minor",
+        "source_quote": "“Spotsylvania”",
+        "suggested_fix": "将地名改为规范的简体中文音译，例如“斯波茨ylvania”改为“斯波茨维尔”（或采用一致的规范译名）。",
+        "translation_quote": "“斯波茨ylvania”"
+      },
+      {
+        "location": "对照列表第二栏，第5项",
+        "severity": "minor",
+        "source_quote": "“Commanded a price”",
+        "suggested_fix": "将“索取高价”改为“开价”或“索要报酬”，避免加入原文没有明确表达的“高价”。",
+        "translation_quote": "“索取高价”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

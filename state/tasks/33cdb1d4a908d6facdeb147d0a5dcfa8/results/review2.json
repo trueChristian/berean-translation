@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5893d25b-0dc7-4c87-8a50-1ddc35b5167e",
+    "response_id": "chatcmpl-Et0xSz6iGJAEtPdDITebiqqoiiuCg",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 633,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8826,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7723,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9579
+    }
+  },
+  "received_at": "2026-12-09T02:38:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "الفقرة تحت عنوان «1. النهج السلطوي في احتواء كوفيد-19»",
+        "severity": "minor",
+        "source_quote": "“exhort one another”",
+        "suggested_fix": "استبدل «وعضدوا بعضكم بعضًا» بـ«وحثّوا بعضكم بعضًا».",
+        "translation_quote": "«وعضدوا بعضكم بعضًا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

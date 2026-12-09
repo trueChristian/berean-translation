@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7d14629b-92e0-4d4b-b1fc-5e38d4db9113",
+    "response_id": "chatcmpl-Et0yV9NnfmwzaMYt53QIwtChpktyr",
+    "usage": {
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 572,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6175,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5072,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6904
+    }
+  },
+  "received_at": "2026-12-09T02:38:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 2",
+        "severity": "minor",
+        "source_quote": "“Lawlessness is on the rise”",
+        "suggested_fix": "“Pelanggaran hukum semakin meningkat”",
+        "translation_quote": "“Kejahatan semakin meningkat”"
+      },
+      {
+        "location": "Paragraf tentang cara kerja vaksin tradisional",
+        "severity": "minor",
+        "source_quote": "“for all intents and purposes, immune against that disease”",
+        "suggested_fix": "“dengan kata lain, kebal terhadap penyakit itu”",
+        "translation_quote": "“untuk semua maksud dan tujuan, ia kebal terhadap penyakit itu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

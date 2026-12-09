@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 8254
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 619,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 433,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5882,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4779,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6501
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "末段，关于耶利米书3:15",
-      "severity": "major",
-      "source_quote": "“give us shepherds after His own heart”",
-      "suggested_fix": "将“赐给我们合祂心意的牧者”改为“赐给我们合祂心意的牧者”并确保对应英文“after His own heart”指神的心意，而非牧者自己的心意。",
-      "translation_quote": "赐给我们合祂心意的牧者"
+      "location": "第8段，里士满以北地点",
+      "severity": "minor",
+      "source_quote": "“Spotsylvania”",
+      "suggested_fix": "将地名改为规范的简体中文音译，例如“斯波茨ylvania”改为“斯波茨维尔”（或采用一致的规范译名）。",
+      "translation_quote": "“斯波茨ylvania”"
+    },
+    {
+      "location": "对照列表第二栏，第5项",
+      "severity": "minor",
+      "source_quote": "“Commanded a price”",
+      "suggested_fix": "将“索取高价”改为“开价”或“索要报酬”，避免加入原文没有明确表达的“高价”。",
+      "translation_quote": "“索取高价”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:39+00:00",
   "id": "a0f85fb901d70b37000d796ab2a15a06",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "cmn",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088285,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3fadaf678f932b347cc3eb559b138cf7642087e400721f36d5038b4d5110eb58",
   "translation_model_actual": "gpt-6-luna"

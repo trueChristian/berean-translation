@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "05ecc040-7ee3-48e3-b3a4-00b06a966da6",
+    "response_id": "chatcmpl-Et1Q69c28nFvkdCk0gmVvAcKTCz2R",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 5343
+      },
+      "total_tokens": 6120
+    }
+  },
+  "received_at": "2026-12-09T02:38:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 8, kutipan Filipi 4:6",
+        "severity": "minor",
+        "source_quote": "let your requests be made known unto God",
+        "suggested_fix": "Ganti “nyatakanlah dalam segala hal keinginanmu kepada Allah” menjadi “nyatakanlah permintaanmu kepada Allah dalam segala hal”.",
+        "translation_quote": "nyatakanlah dalam segala hal keinginanmu kepada Allah"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

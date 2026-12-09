@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 16829
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1015,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 862,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11383,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 11380
+        },
+        "total_tokens": 12398
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, quoted Scripture in the third list item (Matthew 18:12)",
+      "location": "HTML, Scripture quotation in the second promise (Psalms 103:13–18)",
       "severity": "major",
-      "source_quote": "“leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray”",
-      "suggested_fix": "«не оставит ли он девяносто девять и не пойдет ли в горы искать заблудившуюся?» — Матфея 18:12.",
-      "translation_quote": "«не оставит ли он девяносто девять в горах и не пойдет искать заблудившуюся?»"
+      "source_quote": "“Like as a father pitieth his children … –Psalms 103:13 – 18.”",
+      "suggested_fix": "В конце цитаты укажите ссылку «Псалтирь 103:13–18», сохранив номера главы и стихов оригинала.",
+      "translation_quote": "«Как отец милует сынов…» — Псалтирь 102:13–18."
     }
   ],
+  "finished_at": "2026-12-09T02:38:38+00:00",
   "id": "987f69042cb7be4c942e61bb0c94908a",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "rus",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.091679,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1defad87cd59a363fb8563bd826aada862f9b39257e9bb8099910b6163d72843",
   "translation_model_actual": "gpt-6-luna"

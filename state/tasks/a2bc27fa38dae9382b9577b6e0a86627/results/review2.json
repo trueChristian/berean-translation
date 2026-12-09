@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "957bfec8-7b9b-493e-a057-f134b0a093d9",
+    "response_id": "chatcmpl-Et0xVd6oP3SBmKluMiaO1XgNM6wt0",
+    "usage": {
+      "completion_tokens": 929,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 712,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5022,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3919,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5951
+    }
+  },
+  "received_at": "2026-12-09T02:38:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Την επόμενη μέρα»",
+        "severity": "minor",
+        "source_quote": "“a speaking driver”",
+        "suggested_fix": "«έναν οδηγό που μιλούσε»",
+        "translation_quote": "«έναν ομιλητικό οδηγό»"
+      },
+      {
+        "location": "Paragraphs beginning «Ακούστηκε τραγούδι» and «Παρασυρμένοι από το πνεύμα»",
+        "severity": "minor",
+        "source_quote": "“All Hail the Power of Jesus’ Name”",
+        "suggested_fix": "Use a Greek rendering that conveys acclaiming or praising the power of Jesus’ name, consistently in both instances; for example, «Υμνήστε τη δύναμη του ονόματος του Ιησού».",
+        "translation_quote": "«Χαίρετε τη δύναμη του ονόματος του Ιησού»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

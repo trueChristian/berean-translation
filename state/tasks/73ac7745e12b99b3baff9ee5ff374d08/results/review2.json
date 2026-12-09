@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "77ee3c87-02be-470a-96cc-ed6293cbcea6",
+    "response_id": "chatcmpl-Et0y3lmnbVhizxIUyMb8JUUo7PFI5",
+    "usage": {
+      "completion_tokens": 812,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 706,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16107,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15004,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16919
+    }
+  },
+  "received_at": "2026-12-09T02:38:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «بالضبط! لكن تلك الشابة بعينها»",
+        "severity": "minor",
+        "source_quote": "She never got past “being pretty.”",
+        "suggested_fix": "ولم تتجاوز قط كونها جميلة المظهر.",
+        "translation_quote": "ولم تتجاوز قط «الاهتمام بمظهرها»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section 2, city dimensions and capacity estimate\",\"severity\":\"minor\",\"source_quote\":\"“1,500 miles long, 1,500 miles wide, and 1,500 miles high” and “a private 75-acre mansion”\",\"suggested_fix\":\"Use Swedish metric equivalents while preserving the values: “cirka 2 414 km lång, 2 414 km bred och 2 414 km hög” and “en privat herrgård på cirka 30 hektar.”\",\"translation_quote\":\"“1 500 miles lång, 1 500 miles bred och 1 500 miles hög” and “en privat herrgård på 75 acres”\"},{\"location\":\"HTML, section 1, paragraph beginning “The murderers”\",\"severity\":\"minor\",\"source_quote\":\"“sticking a knife into another person in order to snuff out his life”\",\"suggested_fix\":\"Replace “hennes liv” with the gender-neutral “personens liv” to avoid specifying that the person is female.\",\"translation_quote\":\"“sticka en kniv i en annan människa för att släcka hennes liv”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 994,
+    "content_evidence_truncated": false,
+    "content_sha256": "43319a7480ce348c66d80d56baae003b26061cc5f75e74fd4ccc4b13cde6c149",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1007,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 733,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11837
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"«Vil» mot «må», paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“prays for those who wish one evil”\",\"suggested_fix\":\"«ber for dem som ønsker dem ondt»\",\"translation_quote\":\"«ber for dem som ønsker en vondt»\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 302,
+    "content_evidence_truncated": false,
+    "content_sha256": "f37d2b2aa8d5d57070f0e302d6d3984f7b96f51171b72120eed1f598bfc69983",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 601,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6994,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5891,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7694
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

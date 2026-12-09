@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "In the opening editorial note; quoted prophecy about swords and war",
+      "severity": "major",
+      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
+      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
+      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
+    },
+    {
+      "location": "Quoted passages after Isaiah 60:2-4; final quotation",
+      "severity": "major",
+      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
+      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
+      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
+    },
+    {
+      "location": "Section 2, paragraph beginning “Kortom”",
+      "severity": "minor",
+      "source_quote": "“the great apostasy occasioning it”",
+      "suggested_fix": "Herformuleer ‘De grote afval die daarop volgde’ zodat de causale relatie uit de bron behouden blijft, bijvoorbeeld ‘de grote afval die daartoe aanleiding gaf’.",
+      "translation_quote": "‘De grote afval die daarop volgde’"
+    },
+    {
+      "location": "Opening editorial note, paragraph about the early revivals",
+      "severity": "minor",
+      "source_quote": "“the progress in the early revivals of the 1900s”",
+      "suggested_fix": "Gebruik ‘de vooruitgang van de vroege opwekkingen in de twintigste eeuw’ als hier de vroege opwekkingen van de 20e eeuw worden bedoeld.",
+      "translation_quote": "‘de vooruitgang van de vroege opwekkingen in de jaren 1900’"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

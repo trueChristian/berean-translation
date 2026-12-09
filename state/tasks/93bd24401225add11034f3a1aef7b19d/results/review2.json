@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "14fddf0b-feb3-4b3e-93c1-c908da88d04a",
+    "response_id": "chatcmpl-Et0xGAePaG4mX6JnTqWHJTyG3dAe0",
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7405,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6302,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8118
+    }
+  },
+  "received_at": "2026-12-09T02:38:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Voetnoot 1",
+        "severity": "minor",
+        "source_quote": "“by an infusion of the Holy Ghost in his heart”",
+        "suggested_fix": "“door de inwerking van de Heilige Geest in zijn hart”",
+        "translation_quote": "“door een uitstorting van de Heilige Geest in zijn hart”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

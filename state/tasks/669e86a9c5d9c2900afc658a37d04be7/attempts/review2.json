@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “1. Salomone provò il lusso”\",\"severity\":\"minor\",\"source_quote\":\"“His household was huge.”\",\"suggested_fix\":\"“La sua servitù era numerosa.”\",\"translation_quote\":\"“la sua casa numerosa.”\"},{\"location\":\"Contact block, after the final paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Robert Lehigh, Editor”\",\"suggested_fix\":\"“Robert Lehigh, Direttore”\",\"translation_quote\":\"“Robert Lehigh, Editor”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 518,
+    "content_evidence_truncated": false,
+    "content_sha256": "75860796b779f988033d5d1348b5a16efb52acb253db262e1a6d112bf30b5c81",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 744,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 599,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5434
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

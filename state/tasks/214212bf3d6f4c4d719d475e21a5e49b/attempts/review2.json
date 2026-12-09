@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:22+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"“starched and ironed but not washed.”\",\"suggested_fix\":\"“waliopakwa wanga na kupigwa pasi lakini hawajafuliwa.”\",\"translation_quote\":\"“waliokunjwa na kupigwa pasi lakini hawajafuliwa.”\"},{\"location\":\"Title\",\"severity\":\"minor\",\"source_quote\":\"Desperation and Revival\",\"suggested_fix\":\"Hali ya Kukata Tamaa na Uamsho\",\"translation_quote\":\"Hali ya Dharura na Uamsho\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 508,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8851f1a8072a1ae82a95654981dcc3167fdfa82e842cf9c94767c2557e5a271",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3657,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2554,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4438
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

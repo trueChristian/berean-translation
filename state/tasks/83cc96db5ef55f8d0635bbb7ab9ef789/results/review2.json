@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4dffa8ff-f909-4dc1-a736-7df0da8799f0",
+    "response_id": "chatcmpl-Et0y028DIKehzYhXWPicCc3PXTSLr",
+    "usage": {
+      "completion_tokens": 1064,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 955,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8572,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7469,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9636
+    }
+  },
+  "received_at": "2026-12-09T02:38:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "If we are not growing, we are, at best, dying.",
+        "suggested_fix": "اگر ہم ترقی نہیں کر رہے تو بہترین صورت میں بھی ہم مر رہے ہیں۔",
+        "translation_quote": "اگر ہم ترقی نہیں کر رہے تو زیادہ سے زیادہ یہی ہے کہ ہم مر رہے ہیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

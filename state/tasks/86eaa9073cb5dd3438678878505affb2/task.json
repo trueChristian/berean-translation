@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,54 @@
         },
         "total_tokens": 16100
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "H2 “Silaha za Mkristo,” aya",
-      "severity": "major",
-      "source_quote": "“The devil is playing for keeps.”",
-      "suggested_fix": "Badilisha “Ibilisi anapigania ushindi wa kweli” kuwa “Ibilisi anapigana kwa nia ya kushinda kabisa” au usemi mwingine unaohifadhi maana kwamba Shetani anachukulia vita hivi kwa uzito na hatarudi nyuma.",
-      "translation_quote": "“Ibilisi anapigania ushindi wa kweli.”"
     },
     {
-      "location": "H2 “Nguvu ya Upendo,” aya",
-      "severity": "major",
-      "source_quote": "“I wonder how many executors were converted because they looked into the face of a martyr and saw love shining back at him.”",
-      "suggested_fix": "Rekebisha “watekelezaji” ili kumaanisha watesaji/wauaji waliotekeleza hukumu, kwa mfano: “Nashangaa ni watesaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni na kuona upendo ukimwangazia.”",
-      "translation_quote": "“Nashangaa ni watekelezaji wangapi waliokubali imani baada ya kumtazama shahidi wa imani usoni na kuona upendo ukimwangazia.”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 900,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 652,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10728,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 11628
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Strategies of the Enemy > He Uses Humans",
+      "severity": "major",
+      "source_quote": "“wear out the saints.”",
+      "suggested_fix": "“atawachosha watakatifu.”",
+      "translation_quote": "“atawatesa watakatifu.”"
+    },
+    {
+      "location": "Strategies in the War > The Power of Love",
+      "severity": "major",
+      "source_quote": "“He openeth not the house of his prisoners.”",
+      "suggested_fix": "“Hawaachi wafungwa wake huru.”",
+      "translation_quote": "“Hafungui nyumba ya wafungwa wake.”"
+    },
+    {
+      "location": "Strategies in the War > The Power of Love",
+      "severity": "major",
+      "source_quote": "“how many executors were converted because they looked into the face of a martyr”",
+      "suggested_fix": "“ni wauaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni”",
+      "translation_quote": "“ni watesaji wangapi waliobadili imani baada ya kumtazama shahidi wa imani usoni”"
+    }
+  ],
+  "finished_at": "2026-12-09T02:38:36+00:00",
   "id": "86eaa9073cb5dd3438678878505affb2",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "swa",
@@ -175,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +223,7 @@
     "total_reserved_usd": 0.091035,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f2c3bb40c54c8d70e8e8b73dbc3c21e9010ac1a36eec513f1b6da7966eb02513",
   "translation_model_actual": "gpt-6-luna"

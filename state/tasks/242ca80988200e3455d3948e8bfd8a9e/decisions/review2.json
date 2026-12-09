@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Poem, lines 5–6",
+      "severity": "major",
+      "source_quote": "Concern for self, pleasure and toy. / Is replaced by peace, love and joy.",
+      "suggested_fix": "Omsorgen om jaget, njutning och leksaker / ersätts av frid, kärlek och glädje.",
+      "translation_quote": "Omsorgen om jaget, njutning och leksak / ersätts av frid, kärlek och glädje i vår sak."
+    },
+    {
+      "location": "Poem, lines 11–12",
+      "severity": "major",
+      "source_quote": "Can wisdom speak, and give its defense? / Forgetting our lives is all that makes sense!",
+      "suggested_fix": "Kan visheten tala och försvara sig? / Att glömma våra liv är det enda som är förnuftigt!",
+      "translation_quote": "Kan visheten tala och sitt försvar lägga fram? / Att glömma våra liv är det enda förnuftiga ibland!"
+    },
+    {
+      "location": "Poem, lines 15–16",
+      "severity": "minor",
+      "source_quote": "Come unto me, the great Master speaks. / And all will find rest, yes each who seeks!",
+      "suggested_fix": "Kom till mig, säger den store Mästaren. / Och alla ska finna vila, ja, var och en som söker!",
+      "translation_quote": "Kom till mig, säger den store Mästaren milt. / Och alla som söker ska finna vila till sist!"
+    },
+    {
+      "location": "Paragraph 1",
+      "severity": "minor",
+      "source_quote": "We are constantly being changed and perfected into the image of Jesus Christ.",
+      "suggested_fix": "Vi förändras ständigt och fullkomnas till Jesu Kristi avbild.",
+      "translation_quote": "Vi förändras ständigt och formas alltmer till Jesu Kristi avbild."
+    },
+    {
+      "location": "Heading 1; paragraph following the truck-driving story; final challenge",
+      "severity": "minor",
+      "source_quote": "Be slow to speak.",
+      "suggested_fix": "Var sen att tala.",
+      "translation_quote": "Var sen till att tala."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

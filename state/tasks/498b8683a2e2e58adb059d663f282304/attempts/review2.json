@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section 3, quotation of Proverbs 20:1\",\"severity\":\"major\",\"source_quote\":\"“strong drink is raging”\",\"suggested_fix\":\"το δυνατό ποτό προκαλεί ταραχή\",\"translation_quote\":\"«το δυνατό ποτό θορυβώδες»\"},{\"location\":\"HTML, section 2, paragraph beginning “Solomon became…”\",\"severity\":\"minor\",\"source_quote\":\"“Solomon became a prolific student.”\",\"suggested_fix\":\"Ο Σολομών έγινε πολυμαθής μελετητής.\",\"translation_quote\":\"«Ο Σολομών έγινε ακούραστος μελετητής.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 671,
+    "content_evidence_truncated": false,
+    "content_sha256": "54c2532b6f9b7f6a12638ad84ec0cfa77c2402a2dfca31e017f7656d486256bb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 796,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5460,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4357,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6256
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

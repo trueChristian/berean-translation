@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0565e810-3d2c-4999-8250-310d55c96651",
+    "response_id": "chatcmpl-Et0xFzepq2j7x7Lbz6b0YhiiaBWgU",
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10915
+    }
+  },
+  "received_at": "2026-12-09T02:38:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraphs under section 1, beginning “The Bible was given...” and “Far too often believers...”",
+        "severity": "minor",
+        "source_quote": "“He will also become our passion”; “A man can have many interests, but he can only have one passion”; “Christ is merely an interest rather than our passion.”",
+        "suggested_fix": "Replace “একান্ত আরাধ্য” / “একান্ত আরাধ্য বিষয়” in these passages with wording such as “গভীর অনুরাগ” / “গভীর অনুরাগের বিষয়,” preserving the contrast between an interest and a passion without implying an object of worship.",
+        "translation_quote": "“তিনি আমাদের একান্ত আরাধ্যও হয়ে উঠবেন”; “তার একটিই কেবল একান্ত আরাধ্য বিষয় হতে পারে”; “খ্রিষ্ট আমাদের একান্ত আরাধ্য নন, কেবল বহু আগ্রহের একটি”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

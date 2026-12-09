@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 2558
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 410,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 292,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2219,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1116,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2629
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML paragraph 2",
-      "severity": "major",
-      "source_quote": "the teachings of Christ have taken a remarkably minor perspective",
-      "suggested_fix": "Kristi undervisning har fått en anmärkningsvärt undanskymd plats",
-      "translation_quote": "har Kristi undervisning fått ett anmärkningsvärt litet perspektiv"
+      "location": "Sista stycket",
+      "severity": "minor",
+      "source_quote": "turn your binoculars around, and by grace through faith allow the way of Jesus to change your life!",
+      "suggested_fix": "vänd på kikaren och låt Jesu väg förändra ditt liv genom nåden och tron!",
+      "translation_quote": "vänd på kikaren och låt genom nåden, genom tron, Jesu väg förändra ditt liv!"
     }
   ],
+  "finished_at": "2026-12-09T02:38:34+00:00",
   "id": "7b2b14eb3d35f0f05a8ee6c220587611",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "swe",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086174,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0954a3b18b65c0e755033549ac5f63d8fe826a1092bb8ca1c827c86de618feb9",
   "translation_model_actual": "gpt-6-luna"

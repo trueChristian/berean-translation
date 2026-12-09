@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 8, Scripture quotation, Deuteronomy 6:7\",\"severity\":\"major\",\"source_quote\":\"“when thou risest up”\",\"suggested_fix\":\"Replace “uondokapo” with “uamkapo” so the phrase conveys rising/getting up.\",\"translation_quote\":\"“na uondokapo”\"},{\"location\":\"Paragraph 6, advice about the daughter’s friends\",\"severity\":\"major\",\"source_quote\":\"“Associations are powerful, so know who your daughter’s friends are.”\",\"suggested_fix\":\"Replace “Mashirika yana ushawishi mkubwa” with “Ushirika na watu una ushawishi mkubwa” (or another natural rendering that refers to social company/relationships).\",\"translation_quote\":\"“Mashirika yana ushawishi mkubwa, kwa hiyo wajue marafiki wa binti yako ni nani.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 810,
+    "content_evidence_truncated": false,
+    "content_sha256": "70b291a1c810e1909f32f40df6ba6320927fe08cefdc9bfb2b0734861d405f62",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 810,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5830,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4727,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6640
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

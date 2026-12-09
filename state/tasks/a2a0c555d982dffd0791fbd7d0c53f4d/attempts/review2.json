@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 4, Proverbs 13:15 quotation\",\"severity\":\"minor\",\"source_quote\":\"the way of transgressors is hard\",\"suggested_fix\":\"the way of transgressors is hard\",\"translation_quote\":\"die weg van ontroues is hard\"},{\"location\":\"HTML, paragraph 8, Matthew 7:7–8 quotation\",\"severity\":\"minor\",\"source_quote\":\"For every one that asketh receiveth\",\"suggested_fix\":\"Want elkeen wat vra, ontvang\",\"translation_quote\":\"Want elkeen wat bid, ontvang\"},{\"location\":\"HTML, paragraph 8, Philippians 4:6 quotation\",\"severity\":\"minor\",\"source_quote\":\"let your requests be made known unto God\",\"suggested_fix\":\"laat julle versoeke in alles deur gebed en smeking met danksegging aan God bekend word\",\"translation_quote\":\"laat julle begeertes in alles deur gebed en smeking met danksegging aan God bekend word\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 876,
+    "content_evidence_truncated": false,
+    "content_sha256": "323abd93e429890510b1e2a020e1fc97623a774ed2d750101deeefd531ce4296",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 850,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5437,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4334,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6287
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

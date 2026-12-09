@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph beginning “Jeg gikk til rommet jeg bodde på”\",\"severity\":\"minor\",\"source_quote\":\"I would have told myself that I had had plenty of opportunities and now I had sealed my choice.\",\"suggested_fix\":\"Jeg ville ha sagt til meg selv at jeg hadde hatt rikelig med muligheter, og at jeg nå hadde beseglet valget mitt.\",\"translation_quote\":\"Jeg ville ha sagt til meg selv at jeg hadde fått nok av muligheter, og at jeg nå hadde beseglet valget mitt.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 542,
+    "content_evidence_truncated": false,
+    "content_sha256": "ff9a898fc241640fdd944f08a923d4643fe20d99e92176ef04f2ce5281dee4d0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1082,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 933,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6332,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5229,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7414
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

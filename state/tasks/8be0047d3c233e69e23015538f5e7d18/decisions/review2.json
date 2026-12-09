@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "PD section, paragraph beginning “It wasn’t long until my parents…”",
+      "severity": "major",
+      "source_quote": "“my parents felt clear to proceed”",
+      "suggested_fix": "Replace “wazazi wangu hawakuhisi tena wasiwasi kuhusu kuendelea” with “wazazi wangu waliona wazi kwamba tunaweza kuendelea” to convey their clear decision to proceed.",
+      "translation_quote": "“wazazi wangu hawakuhisi tena wasiwasi kuhusu kuendelea”"
+    },
+    {
+      "location": "Eileen section, paragraph beginning “I distinctly remember one week…”, sentence about waking",
+      "severity": "minor",
+      "source_quote": "“One morning I awoke at 5am”",
+      "suggested_fix": "Render the time as “saa 11 alfajiri” to preserve the source’s 5 a.m. time in standard Kiswahili clock notation.",
+      "translation_quote": "“Asubuhi moja niliamka saa 5:00”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

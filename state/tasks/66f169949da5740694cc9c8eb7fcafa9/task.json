@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,53 +67,54 @@
         },
         "total_tokens": 19686
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 415,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12947,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11844,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13362
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Introduction éditoriale, 2e paragraphe",
+      "location": "HTML, section « Sur le champ de mission », paragraphe décrivant les Karenes",
       "severity": "major",
-      "source_quote": "« teach them all things »",
-      "suggested_fix": "Remplacer la citation par une traduction fidèle, par exemple « leur enseigner toutes choses » ; ne pas ajouter « que je vous ai prescrit », absent de la citation source.",
-      "translation_quote": "« leur enseigner tout ce que je vous ai prescrit »"
+      "source_quote": "“fancifully constructed bags, enclosing the hair, and suspended from the back part of the head”",
+      "suggested_fix": "Remplacer « des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête » par « des sacs ouvragés contenant les cheveux et suspendus à l’arrière de la tête » afin de ne pas suggérer des sacs imaginaires.",
+      "translation_quote": "« des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête »"
     },
     {
-      "location": "Corps, paragraphe commençant par « At length the evil »",
+      "location": "HTML, « Décision », paragraphe commençant « Assurément, vous ne pouvez plus tenir »",
       "severity": "major",
-      "source_quote": "« wearing a string of gold beads around her neck »",
-      "suggested_fix": "Remplacer « un collier de perles d’or » par « un collier de perles en or » ou « un rang de perles d’or » : il s’agit de perles, non de perles fines.",
-      "translation_quote": "« porter un collier de perles d’or autour du cou »"
+      "source_quote": "“The ornaments you are removing, though useless, and worse than useless, in their present state”",
+      "suggested_fix": "Remplacer « bien qu’inutiles, et même nuisibles, dans leur état actuel » par « bien qu’inutiles, et même pires qu’inutiles, dans leur état actuel » : le texte source souligne qu’ils sont plus que simplement nuisibles.",
+      "translation_quote": "« Les ornements que vous enlevez, bien qu’inutiles, et même nuisibles, dans leur état actuel »"
     },
     {
-      "location": "Corps, paragraphe commençant par « On arriving at Maulmein »",
+      "location": "HTML, « Fausse humilité », second paragraphe",
       "severity": "major",
-      "source_quote": "« the patroness of the gold beads »",
-      "suggested_fix": "Remplacer « la protectrice des perles d’or » par « la propriétaire des perles d’or » ou « celle qui portait les perles d’or » ; « patroness » désigne ici la femme qui les portait, et non une protectrice.",
-      "translation_quote": "« la protectrice des perles d’or »"
-    },
-    {
-      "location": "Corps, paragraphe commençant par « On arriving at Maulmein »",
-      "severity": "major",
-      "source_quote": "« She enjoined it on me never to part with them as long as I lived »",
-      "suggested_fix": "Traduire l’obligation adressée à Judson : « Elle m’avait enjoint de ne jamais m’en séparer tant que je vivrais » (ou « Elle m’avait demandé de ne jamais m’en séparer »).",
-      "translation_quote": "« Elle m’avait fait promettre de ne jamais m’en séparer tant que je vivrais »"
-    },
-    {
-      "location": "Corps, section « Decision », paragraphe commençant par « Surely, you can hold out no longer »",
-      "severity": "minor",
-      "source_quote": "« how many poor creatures have been pining in want! »",
-      "suggested_fix": "Corriger la coquille « languí » en « langui » dans cette phrase.",
-      "translation_quote": "« combien de pauvres êtres ont languí dans le besoin ! »"
-    },
-    {
-      "location": "Corps, section « The Final Day », dernier paragraphe",
-      "severity": "major",
-      "source_quote": "« taken up the cross daily and followed him »",
-      "suggested_fix": "Rétablir l’idée de suivre le Christ après avoir pris sa croix chaque jour : « pris chaque jour votre croix et l’avoir suivi » devient « pris chaque jour votre croix et l’avoir suivi, lui » ou « pris chaque jour votre croix et l’avoir suivi, le Christ ».",
-      "translation_quote": "« pris chaque jour votre croix et l’avoir suivi »"
+      "source_quote": "“The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.”",
+      "suggested_fix": "Remplacer « Les personnes enjouées et à la mode » par « Les personnes mondaines et à la mode » ; ici, “gay” désigne les personnes attachées aux plaisirs mondains, non des personnes enjouées.",
+      "translation_quote": "« Les personnes enjouées et à la mode »"
     }
   ],
+  "finished_at": "2026-12-09T02:38:32+00:00",
   "id": "66f169949da5740694cc9c8eb7fcafa9",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "fra",
@@ -203,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -223,7 +223,7 @@
     "total_reserved_usd": 0.129179,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

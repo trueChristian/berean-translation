@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt „Ein Reich des Friedens“, Absatz beginnend „Und deshalb sind wir hier“; außerdem die folgenden drei Absätze und der Absatz beginnend „Ich muss euch sagen“\",\"severity\":\"minor\",\"source_quote\":\"“nonresistance” / “its practice of nonresistance”\",\"suggested_fix\":\"Die wiederkehrende Wendung „Widerstandsverzicht“ idiomatischer als „Gewaltlosigkeit“ oder „Nichtwiderstand“ wiedergeben, zum Beispiel: „ihre Praxis des Nichtwiderstands aufzugeben“ und „ihre Haltung des Nichtwiderstands“ beibehalten.\",\"translation_quote\":\"„ihre Praxis des Widerstandsverzichts aufzugeben“; „der Verzicht auf ihre Haltung des Widerstandsverzichts“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 762,
+    "content_evidence_truncated": false,
+    "content_sha256": "952985ab59ebd73f15342b2c33d572dd22be4808dc1ed3ca28d97aa2ce171f3a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 709,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12767
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

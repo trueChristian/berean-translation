@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “The Bible was given to point us to Jesus”\",\"severity\":\"major\",\"source_quote\":\"“The Bible was given to point us to Jesus.”\",\"suggested_fix\":\"התנ״ך ניתן כדי להצביע לנו על ישוע.\",\"translation_quote\":\"„התנ״ך ניתן כדי להצביע לנו על ישוע.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 401,
+    "content_evidence_truncated": false,
+    "content_sha256": "8ed9b38da5282846ea8ee3649f24c04fb8863e82e78785daf0617a38bcfeff04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 712,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9014,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7911,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9726
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

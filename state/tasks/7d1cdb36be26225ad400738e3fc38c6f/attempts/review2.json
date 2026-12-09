@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Somehow, we have come to believe…”\",\"severity\":\"major\",\"source_quote\":\"“It was Elijah’s day in the sun while speaking on Mt. Carmel.”\",\"suggested_fix\":\"“कर्मेल पर्वत पर बोलते समय एलिय्याह की विजय का दिन था।”\",\"translation_quote\":\"“कर्मेल पर्वत पर बोलते समय एलिय्याह का दिन धूप में था।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 579,
+    "content_evidence_truncated": false,
+    "content_sha256": "3579191adf8458eaa3fedb60c12281a2997471d4af42a70747b27dc425797ca4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 818,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9710,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8607,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10656
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

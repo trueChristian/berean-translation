@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"minor\",\"source_quote\":\"Not to be copyrighted.\",\"suggested_fix\":\"Να μην κατοχυρωθεί με πνευματικά δικαιώματα.\",\"translation_quote\":\"Να μη κατοχυρωθεί με πνευματικά δικαιώματα.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 364,
+    "content_evidence_truncated": false,
+    "content_sha256": "95748a8ba10cb46fca0c8a1454075ae4739fd6a45b7823968045eb994c4eb8eb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2671
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

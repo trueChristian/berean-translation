@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 8, Scripture quotation, Deuteronomy 6:7",
+      "severity": "major",
+      "source_quote": "“when thou risest up”",
+      "suggested_fix": "Replace “uondokapo” with “uamkapo” so the phrase conveys rising/getting up.",
+      "translation_quote": "“na uondokapo”"
+    },
+    {
+      "location": "Paragraph 6, advice about the daughter’s friends",
+      "severity": "major",
+      "source_quote": "“Associations are powerful, so know who your daughter’s friends are.”",
+      "suggested_fix": "Replace “Mashirika yana ushawishi mkubwa” with “Ushirika na watu una ushawishi mkubwa” (or another natural rendering that refers to social company/relationships).",
+      "translation_quote": "“Mashirika yana ushawishi mkubwa, kwa hiyo wajue marafiki wa binti yako ni nani.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

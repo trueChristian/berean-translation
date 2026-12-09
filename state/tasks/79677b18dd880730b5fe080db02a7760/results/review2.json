@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1e05320a-6eed-47cc-9dbf-24b575697914",
+    "response_id": "chatcmpl-Et0xF8loFieS9ToOSR7mqGV1nV64g",
+    "usage": {
+      "completion_tokens": 661,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11500,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10397,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12161
+    }
+  },
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML list, Matthew 18:12 quotation",
+        "severity": "major",
+        "source_quote": "“doth he not leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”",
+        "suggested_fix": "«lar han ikke de nittini være igjen og går opp i fjellene for å lete etter den som har gått seg bort?»",
+        "translation_quote": "«lar han ikke de nittini være igjen oppe i fjellene og går for å lete etter den som har gått seg bort?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

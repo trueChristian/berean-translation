@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "And back to David again, paragraph 6",
+      "severity": "major",
+      "source_quote": "“the demon-oppressed, hate-filled, jealous king”",
+      "suggested_fix": "«ο βασιλιάς, καταπιεσμένος από δαιμόνια, γεμάτος μίσος και ζηλοφθονία»",
+      "translation_quote": "«ο δαιμονισμένος, γεμάτος μίσος και ζηλοφθονία βασιλιάς»"
+    },
+    {
+      "location": "Opening blockquote; also paragraph 4 and “And back to David again,” paragraph 6",
+      "severity": "minor",
+      "source_quote": "“mine eye spared thee”; “mine eye spared thee”; “David’s eye did spare Saul.”",
+      "suggested_fix": "Preserve the source’s image of David’s eye sparing Saul, for example: «το μάτι μου σε λυπήθηκε»; «Το μάτι του Δαβίδ πράγματι λυπήθηκε τον Σαούλ.»",
+      "translation_quote": "«όμως δεν σε σκότωσα»; «Ο Δαβίδ δεν σκότωσε τον Σαούλ.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

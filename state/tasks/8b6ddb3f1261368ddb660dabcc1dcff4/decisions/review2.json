@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph beginning “Dit is ’n verskriklike pad om te loop.”",
+      "severity": "major",
+      "source_quote": "“I fear lest I become a castaway in turning my heart away from Him”",
+      "suggested_fix": "Vervang “dat ek ’n verwerplike mag word” met “dat ek verwerp word” of “dat ek ’n verwerpeling word” om te verwys na die spreker as iemand wat verwerp word, nie na ’n mag nie.",
+      "translation_quote": "“ek vrees dat ek ’n verwerplike mag word as ek my hart van Hom afwend”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

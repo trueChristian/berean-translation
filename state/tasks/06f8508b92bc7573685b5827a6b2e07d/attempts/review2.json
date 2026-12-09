@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:18+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"Am I self-conscious, self-pitying, or self-justifying?\",\"suggested_fix\":\"Är jag självmedveten, självömkande eller självrättfärdigande?\",\"translation_quote\":\"Är jag självmedveten, självömkande eller själv rättfärdigande?\"},{\"location\":\"HTML, paragraph 6\",\"severity\":\"minor\",\"source_quote\":\"Am I a slave to dress, friends, work or habits?\",\"suggested_fix\":\"Är jag slav under kläder, vänner, arbete eller vanor?\",\"translation_quote\":\"Är jag slav under klädsel, vänner, arbete eller vanor?\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 639,
+    "content_evidence_truncated": false,
+    "content_sha256": "2dcab2b5d61fb2d51c3237ca0a6e4dc5210907f91b6597f01f400ee2d06bdd78",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 619,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 433,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2306,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1203,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2925
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

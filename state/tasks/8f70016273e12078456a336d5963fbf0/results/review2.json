@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f681d9a-c1e4-42d6-8938-9a41fbc6ae1e",
+    "response_id": "chatcmpl-Et0yWSjBGo7CPk8mDtTQ3qxLAPQWZ",
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4575
+    }
+  },
+  "received_at": "2026-12-09T02:38:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alinea 6",
+        "severity": "major",
+        "source_quote": "“We have since been on a bit of a sabbatical.”",
+        "suggested_fix": "“Sindsdien hebben we een korte sabbatical gehad.”",
+        "translation_quote": "“Sindsdien heb ik een korte sabbatical gehad.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

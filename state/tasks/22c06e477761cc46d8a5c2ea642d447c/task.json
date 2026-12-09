@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 17054
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 710,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 672,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11489,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10386,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12199
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, daftar ayat, Matius 18:12",
-      "severity": "major",
-      "source_quote": "“doth he not leave the ninety and nine, and goeth into the mountains, and seeketh that which is gone astray?”",
-      "suggested_fix": "Ganti bagian tersebut menjadi: “bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor, lalu pergi ke pegunungan untuk mencari yang tersesat itu?”",
-      "translation_quote": "“bukankah ia akan meninggalkan yang sembilan puluh sembilan ekor di pegunungan, lalu pergi mencari yang tersesat itu?”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:22+00:00",
   "id": "22c06e477761cc46d8a5c2ea642d447c",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ind",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.091678,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1defad87cd59a363fb8563bd826aada862f9b39257e9bb8099910b6163d72843",
   "translation_model_actual": "gpt-6-luna"

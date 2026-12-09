@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,46 +67,31 @@
         },
         "total_tokens": 18067
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 689,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 651,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11513,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10410,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12202
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "It will be exciting to explore the heavenly realms which will be the final abode of God’s people.",
-      "suggested_fix": "ঈশ্বরের লোকদের চূড়ান্ত আবাস হতে চলেছে যে স্বর্গীয় জগৎ, তা অন্বেষণ করা রোমাঞ্চকর হবে।",
-      "translation_quote": "ঈশ্বরের লোকদের চিরস্থায়ী আবাস হতে চলেছে যে স্বর্গীয় জগৎ, তা অন্বেষণ করা হবে উত্তেজনাপূর্ণ।"
-    },
-    {
-      "location": "‘মায়াবীরা’ অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "Sorcery includes magic, spiritism, witchcraft, and demon worship. The Greek word is pharmakeia, meaning “the use of drugs.”",
-      "suggested_fix": "মায়াবিদ্যার মধ্যে আছে জাদু, আত্মাবাদ, জাদুবিদ্যা ও দানবপূজা। গ্রিক শব্দটি হলো ফার্মাকেয়া (pharmakeia), যার অর্থ “মাদকদ্রব্যের ব্যবহার।”",
-      "translation_quote": "মায়াবিদ্যার মধ্যে আছে জাদু, আত্মাবাদ, জাদুবিদ্যা ও demon worship। গ্রিক শব্দটি হলো pharmakeia, যার অর্থ “মাদকদ্রব্যের ব্যবহার”।"
-    },
-    {
-      "location": "নতুন জেরুজালেমের পরিমাপের অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "One Bible student estimates that 20 billion people could live in a cube this large, with each person able to have a private 75-acre mansion.",
-      "suggested_fix": "একজন বাইবেল-অধ্যয়নকারীর অনুমান, এই আকারের একটি ঘনকে ২০ বিলিয়ন মানুষ বাস করতে পারবে, প্রত্যেকের জন্য ব্যক্তিগত ৭৫ একর আয়তনের প্রাসাদসহ।",
-      "translation_quote": "একজন বাইবেল-অধ্যয়নকারী অনুমান করেন, এই আকারের একটি ঘনকে ২০ বিলিয়ন মানুষ বাস করতে পারবে, এবং প্রত্যেকের জন্য ৭৫ একর জায়গার ব্যক্তিগত প্রাসাদ থাকবে।"
-    },
-    {
-      "location": "‘ঈশ্বরের মুখ দেখা’ অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "There will be activity as we go about our duties. There will be the delight of knowledge which will be complete and full.",
-      "suggested_fix": "আমরা আমাদের কর্তব্য পালন করতে গিয়ে সক্রিয় থাকব। জ্ঞান সম্পূর্ণ ও পূর্ণ হবে—এটাই হবে আনন্দের বিষয়।",
-      "translation_quote": "আমরা আমাদের কর্তব্য পালন করতে গিয়ে সক্রিয় থাকব। জ্ঞান সম্পূর্ণ ও পূর্ণ হওয়ার আনন্দও থাকবে।"
-    },
-    {
-      "location": "শেষ অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "May each brother and sister in Christ who reads this article persevere in the faith until the day dawns and the Bright and Morning Star appears!",
-      "suggested_fix": "এই প্রবন্ধের পাঠক খ্রিষ্টের প্রত্যেক ভাই ও বোন যেন বিশ্বাসে অবিচল থাকেন, যতদিন না দিন উদিত হয় এবং উজ্জ্বল প্রভাতী তারা আবির্ভূত হন!",
-      "translation_quote": "এই প্রবন্ধের পাঠক খ্রিষ্টের প্রত্যেক ভাই ও বোন যেন বিশ্বাসে অবিচল থাকেন, যতদিন না ভোর হয় এবং উজ্জ্বল প্রভাতী তারা প্রকাশিত হন!"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:31+00:00",
   "id": "5d72bd6a2f72481474d5a6f186551572",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ben",
@@ -196,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +200,7 @@
     "total_reserved_usd": 0.091244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a139052e8782656d8916215a6a8293794d2364503fb001ff022ff98efc8291ab",
   "translation_model_actual": "gpt-6-luna"

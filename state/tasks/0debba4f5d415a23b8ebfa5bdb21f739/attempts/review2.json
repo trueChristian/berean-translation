@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraphe 2 (« 1. Salomon a essayé le luxe »)\",\"severity\":\"minor\",\"source_quote\":\"“His household was huge.”\",\"suggested_fix\":\"Remplacer « sa maisonnée très nombreuse » par « sa maison était immense » ou « son train de maison était considérable », afin de rendre l’idée de grandeur du foyer/domestiques.\",\"translation_quote\":\"« sa maisonnée très nombreuse »\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 468,
+    "content_evidence_truncated": false,
+    "content_sha256": "f1e7c0a69f55c657d7c7d0e66b8d485fc62c97b692ad32c173dfbbe685162d2e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 119,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4600,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3497,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4719
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

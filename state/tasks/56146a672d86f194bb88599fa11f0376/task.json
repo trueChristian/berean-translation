@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 15720
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1085,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 808,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10672,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9569,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11757
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Section 4, paragraph beginning « Ceux qui gardent ses commandements »",
+      "location": "Section 1, paragraph beginning « Les lâches »",
       "severity": "major",
-      "source_quote": "“because they have had their robes washed in the blood of Christ”",
-      "suggested_fix": "Remplacer « parce qu’ils ont lavé leurs robes dans le sang de Christ » par « parce que leurs robes ont été lavées dans le sang de Christ » afin de préserver la formulation passive de la source.",
-      "translation_quote": "« parce qu’ils ont lavé leurs robes dans le sang de Christ »"
+      "source_quote": "“(NKJV, cowardly)”",
+      "suggested_fix": "Remplacer « (NKJV, “cowardly”) » par « (NKJV, « lâches ») ».",
+      "translation_quote": "« (NKJV, « cowardly ») »"
+    },
+    {
+      "location": "Section 1, paragraph beginning « Les débauchés »",
+      "severity": "major",
+      "source_quote": "“(NKJV, sexually immoral)”",
+      "suggested_fix": "Remplacer « (NKJV, “sexually immoral”) » par « (NKJV, « sexuellement immoraux ») ».",
+      "translation_quote": "« (NKJV, « sexually immoral ») »"
+    },
+    {
+      "location": "Section 1, paragraphe commençant par « Les êtres abominables »",
+      "severity": "minor",
+      "source_quote": "“The abominable speaks of those who are polluted”",
+      "suggested_fix": "Corriger l’accord : « Les êtres abominables désignent ceux qui sont souillés »",
+      "translation_quote": "« Les êtres abominables désigne ceux qui sont souillés »"
     }
   ],
+  "finished_at": "2026-12-09T02:38:30+00:00",
   "id": "56146a672d86f194bb88599fa11f0376",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "fra",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.091244,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a139052e8782656d8916215a6a8293794d2364503fb001ff022ff98efc8291ab",
   "translation_model_actual": "gpt-6-luna"

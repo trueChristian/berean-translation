@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f074ef6-3067-4347-8607-3a62a7a22d6f",
+    "response_id": "chatcmpl-Et0xFOUdTZyLMLtaIURjYLWpDDLmZ",
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3958,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2855,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4776
+    }
+  },
+  "received_at": "2026-12-09T02:38:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Puisi, bait 8",
+        "severity": "minor",
+        "source_quote": "“The pot got scrubbed and bleached again”",
+        "suggested_fix": "“Kendi itu disikat dan dibersihkan dengan pemutih lagi,”",
+        "translation_quote": "“Kendi itu disikat dan diputihkan lagi,”"
+      },
+      {
+        "location": "Puisi, bait 9",
+        "severity": "minor",
+        "source_quote": "“I drew again. What did I find?”",
+        "suggested_fix": "“Kuambil air lagi. Apa yang kutemukan?”",
+        "translation_quote": "“Kutuang lagi. Apa yang kutemukan?”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

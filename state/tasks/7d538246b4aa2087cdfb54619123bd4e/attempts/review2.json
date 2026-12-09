@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:35+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"«Сострадание Бога», первый абзац\",\"severity\":\"major\",\"source_quote\":\"“2 Kings 21”\",\"suggested_fix\":\"Заменить «во 2-й книге Царств, 21-й главе» на «в 4-й книге Царств, 21-й главе».\",\"translation_quote\":\"«во 2-й книге Царств, 21-й главе»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 423,
+    "content_evidence_truncated": false,
+    "content_sha256": "7421bfa9ac6d2234d517be8a0739bb3a348c918288f4f7730c6ae1c942369900",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11524
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

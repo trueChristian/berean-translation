@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Parágrafo iniciado “One thing that I have said in reference to ‘backsliding’”",
+      "severity": "major",
+      "source_quote": "“Half of the people who backslide do so a quarter of an inch at a time.”",
+      "suggested_fix": "«Metade das pessoas que se desviam o fazem um quarto de polegada de cada vez.»",
+      "translation_quote": "“Metade das pessoas que se desviam o fazem um quarto de polegada de cada vez.”"
+    },
+    {
+      "location": "Parágrafo iniciado “Those are some great examples for us North Americans.”",
+      "severity": "major",
+      "source_quote": "“The deceitfulness of riches has caused thousands and thousands to drift away”",
+      "suggested_fix": "«O engano das riquezas fez milhares e milhares se desviarem»",
+      "translation_quote": "“O engano das riquezas fez milhares e milhares se desviarem”"
+    },
+    {
+      "location": "Parágrafo iniciado “Back to corporate drift, you mentioned something that I have pondered for years.”",
+      "severity": "major",
+      "source_quote": "“they lose about 80-90% of their youth it seems”",
+      "suggested_fix": "«parece que elas perdem cerca de 80 a 90% dos seus jovens»",
+      "translation_quote": "“parece que elas perdem cerca de 80 a 90% dos jovens”"
+    },
+    {
+      "location": "Parágrafo iniciado “I am thinking in particular of those who came from church groups”",
+      "severity": "major",
+      "source_quote": "“they must still be alive today”",
+      "suggested_fix": "«então esse testemunho deve continuar vivo hoje»",
+      "translation_quote": "“então a pessoa ainda deve estar viva hoje”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

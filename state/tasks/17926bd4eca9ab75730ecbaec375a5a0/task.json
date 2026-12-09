@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 15022
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1041,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 817,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9874,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8771,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10915
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, section 1, paragraph 3",
-      "severity": "major",
-      "source_quote": "He is merely one of many Bible doctrines, rather than our life, as the apostle Paul testified.",
-      "suggested_fix": "প্রেরিত পৌল যেমন সাক্ষ্য দিয়েছিলেন, খ্রিষ্ট আমাদের জীবন—তিনি বহু বাইবেলীয় মতবাদের মধ্যে কেবল একটি নন।",
-      "translation_quote": "প্রেরিত পৌল যেমন সাক্ষ্য দিয়েছিলেন, তিনি আমাদের জীবন নন; বরং বহু বাইবেলীয় মতবাদের মধ্যে কেবল একটি।"
+      "location": "HTML paragraphs under section 1, beginning “The Bible was given...” and “Far too often believers...”",
+      "severity": "minor",
+      "source_quote": "“He will also become our passion”; “A man can have many interests, but he can only have one passion”; “Christ is merely an interest rather than our passion.”",
+      "suggested_fix": "Replace “একান্ত আরাধ্য” / “একান্ত আরাধ্য বিষয়” in these passages with wording such as “গভীর অনুরাগ” / “গভীর অনুরাগের বিষয়,” preserving the contrast between an interest and a passion without implying an object of worship.",
+      "translation_quote": "“তিনি আমাদের একান্ত আরাধ্যও হয়ে উঠবেন”; “তার একটিই কেবল একান্ত আরাধ্য বিষয় হতে পারে”; “খ্রিষ্ট আমাদের একান্ত আরাধ্য নন, কেবল বহু আগ্রহের একটি”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:20+00:00",
   "id": "17926bd4eca9ab75730ecbaec375a5a0",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ben",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.090318,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6a0c190370546776fdc063cf99a06716429b2150ec445247d32589f1a5cf8e01",
   "translation_model_actual": "gpt-6-luna"

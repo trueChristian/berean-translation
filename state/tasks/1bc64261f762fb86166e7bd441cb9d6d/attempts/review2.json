@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקה תחת הכותרת „קורונה וחיסונים”, המשפט על שינוי הגדרת החיסון\",\"severity\":\"minor\",\"source_quote\":\"the CDC changed the definition of a vaccine\",\"suggested_fix\":\"בספטמבר 2021 שינו המרכזים לבקרת מחלות ומניעתן (CDC) את הגדרת החיסון\",\"translation_quote\":\"בספטמבר 2021 שינה המרכזים לבקרת מחלות ומניעתן (CDC) את הגדרת החיסון\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 548,
+    "content_evidence_truncated": false,
+    "content_sha256": "7d187ea2aecb9a1d1e8c3ec949efc52c9317ba2c8104b68bf63a181f8be726c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 809,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7483
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

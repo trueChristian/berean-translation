@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 16265
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 831,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 793,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10879,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9776,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11710
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "الفقرة الأولى، سيرة بي دي",
-      "severity": "major",
-      "source_quote": "I had struggled and failed in allowing my heart and mind to be infatuated with thoughts about girls in my younger years",
-      "suggested_fix": "استبدل العبارة بـ«كنت قد جاهدت، لكنني أخفقت في منع قلبي وعقلي من الاستغراق في أفكار الافتتان بالفتيات في سنوات صباي» لتوضيح أنه أخفق في منع ذلك، لا أنه أخفق في السماح به.",
-      "translation_quote": "كنت قد صرعت وفشلت في السماح لقلبي وعقلي بأن يستغرقا في أفكار الافتتان بالفتيات في سنوات صباي"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:31+00:00",
   "id": "5c7d88fea453c1226c1c5b1d1201b0a5",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ara",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.0918,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3088204b8d71f15b57bf93f29cdb2a8b3f5075e98685515abe70238d9ae9123e",
   "translation_model_actual": "gpt-6-luna"

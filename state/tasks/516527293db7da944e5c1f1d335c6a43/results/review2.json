@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7ba997f-aea8-4fe2-aa3a-a5272a60ed91",
+    "response_id": "chatcmpl-Et0y6GPHn0O1k1nG3wzEMcqM6jrd9",
+    "usage": {
+      "completion_tokens": 775,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7928,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6825,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8703
+    }
+  },
+  "received_at": "2026-12-09T02:38:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphs beginning “If it is natural to be a tale bearer…” and “The definition of a tale bearer is…”",
+        "severity": "minor",
+        "source_quote": "“If it is natural to be a tale bearer…”; “one who runs from house to house tattling and telling news, an idle tattler.”",
+        "suggested_fix": "Use wording centered on gossip or tattling, such as „Klatsch verbreiten“ and „Klatschtante/Klatschmaul“ or „Schwätzer“, rather than „andere anschwärzen“ and „Verleumder“, which suggest slander.",
+        "translation_quote": "„Wenn es natürlich ist, andere anzuschwärzen …“; „Ein Verleumder ist jemand, der von Haus zu Haus läuft, um zu petzen und Neuigkeiten zu erzählen; ein müßiger Schwätzer.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

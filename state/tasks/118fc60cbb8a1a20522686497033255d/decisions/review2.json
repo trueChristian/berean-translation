@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Our blessed Lord Himself...”",
+      "severity": "major",
+      "source_quote": "“If you are not thus out of—and contrary to—the world, you lack the distinguishing mark of Christianity; you do not belong to Christ, but by being out of the world just like He was out of it.”",
+      "suggested_fix": "”Om du inte på detta sätt står utanför världen – och i strid med den – saknar du kristendomens särskiljande kännetecken; du tillhör Kristus endast genom att stå utanför världen, precis som han stod utanför den.”",
+      "translation_quote": "”Om du inte på detta sätt står utanför världen – och i strid med den – saknar du kristendomens särskiljande kännetecken; du tillhör inte Kristus, eftersom du måste stå utanför världen, precis som han stod utanför den.”"
+    },
+    {
+      "location": "Paragraph beginning “This is the state of separation from the world...”",
+      "severity": "major",
+      "source_quote": "“This is the state of separation from the world, to which all orders of Christians are called.”",
+      "suggested_fix": "”Detta är den separation från världen som kristna i alla stånd och livssituationer kallas till.”",
+      "translation_quote": "”Detta är den separation från världen som alla kristna kallas till, oavsett samfund.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Иакова 3:5–6, цитата\",\"severity\":\"major\",\"source_quote\":\"“Even so the tongue is a little member, and boasteth great things.”\",\"suggested_fix\":\"Передайте мысль о хвастливости языка, например: «Так и язык — небольшой член, но хвалится великим»; сохраните также последующие части цитаты.\",\"translation_quote\":\"«Так и язык — небольшой член, но много делает.»\"},{\"location\":\"Стихотворение, предпоследняя строка\",\"severity\":\"minor\",\"source_quote\":\"“Come unto me, the great Master speaks.”\",\"suggested_fix\":\"Замените «Великий Царь» на «Великий Учитель» или другое соответствующее контексту обозначение Master.\",\"translation_quote\":\"«Придите ко Мне», — говорит Великий Царь.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1074,
+    "content_evidence_truncated": false,
+    "content_sha256": "c78f26d023531bd36da15f6ba795ac783134d52ebd76dfe76b55816bc1955c94",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 449,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7863,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6760,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8530
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

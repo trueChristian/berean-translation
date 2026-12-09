@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Section 1, paragraph beginning “Die lafhartiges”",
+      "severity": "minor",
+      "source_quote": "“cowardly”",
+      "suggested_fix": "“lafhartiges”",
+      "translation_quote": "“cowardly”"
+    },
+    {
+      "location": "Section 1, paragraph beginning “Die hoereerders”",
+      "severity": "minor",
+      "source_quote": "“whoredom” ... “harlotry”",
+      "suggested_fix": "Translate the two source terms distinctly, for example: “hoerery” ... “hoerery” is already used for “fornication”; use a distinct fitting Afrikaans term for each of the remaining source terms.",
+      "translation_quote": "“prostitusie” ... “prostitusie”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

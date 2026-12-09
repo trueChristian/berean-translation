@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "aside, paragraph 1",
+      "severity": "major",
+      "source_quote": "“this work was one of the very things that inspired him to the mission field”",
+      "suggested_fix": "«эта работа была одной из причин, побудивших его отправиться на миссионерское служение»",
+      "translation_quote": "«именно эта работа вдохновила его отправиться на миссионерское служение»"
+    },
+    {
+      "location": "Section 2, quotation beginning «Боже! Ты Бог мой»",
+      "severity": "major",
+      "source_quote": "“Whom have I in heaven but thee? And there is none upon earth that I desire besides thee.”",
+      "suggested_fix": "«Кто мне на небе, кроме Тебя? И на земле я не желаю никого, кроме Тебя»",
+      "translation_quote": "«Кто мне на небе? и с Тобою ничего не хочу на земле»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

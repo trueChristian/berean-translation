@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Scripture quotation in the final list, Acts 2:39",
+      "severity": "major",
+      "source_quote": "“For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call”",
+      "suggested_fix": "«لأن الموعد هو لكم ولأولادكم ولكل الذين على بُعد، كل من يدعوهم الرب إلهنا»",
+      "translation_quote": "«لأن الموعد هو لكم ولأولادكم ولكل الذين على بُعد، كل من يدعوه الرب إلهنا»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

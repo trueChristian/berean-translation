@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Artikel, stycket om Rebecka, David och Abraham",
+      "severity": "major",
+      "source_quote": "Abraham’s son Ishmael mocked his other son Isaac; this was painful for him.",
+      "suggested_fix": "Abrahams son Ismael hånade hans andre son Isak; det var smärtsamt för Abraham.",
+      "translation_quote": "Abrahams son Ismael hånade hans andre son Isak; det var smärtsamt för honom."
+    },
+    {
+      "location": "Artikel, stycket om Jesu löfte om en paraklet",
+      "severity": "major",
+      "source_quote": "The paraclete is similar to a lawyer in a court in defense of the condemned, to make sure that help is available.",
+      "suggested_fix": "Parakleten liknar en advokat i en domstol som försvarar den dömde och ser till att hjälp finns tillgänglig.",
+      "translation_quote": "Parakleten liknar en advokat i en domstol som försvarar den dömde och ser till att hjälp finns tillgänglig."
+    },
+    {
+      "location": "Artikel, stycket om löftet i Malaki 4:6",
+      "severity": "major",
+      "source_quote": "lest I come and smite the earth with a curse",
+      "suggested_fix": "så att jag inte kommer och slår landet med en förbannelse",
+      "translation_quote": "så att jag inte kommer och slår landet med tillspillogivning"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

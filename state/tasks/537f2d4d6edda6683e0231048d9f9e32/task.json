@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 10124
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 601,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6750,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 6747
+        },
+        "total_tokens": 7351
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “फिर भी, अपनी दया में”",
-      "severity": "major",
-      "source_quote": "“the Lord delivered me from the powers of entertainment for a time”",
-      "suggested_fix": "“प्रभु ने कुछ समय के लिए मनोरंजन की शक्ति से मुझे छुड़ाया”",
-      "translation_quote": "“प्रभु ने कुछ समय के लिए मनोरंजन की शक्तियों से मुझे छुड़ाया”"
-    },
-    {
-      "location": "HTML, paragraph beginning “फिर थैंक्सगिविंग की एक छुट्टी”",
-      "severity": "major",
-      "source_quote": "“they watched a few movies, and I kind of watched from the background”",
-      "suggested_fix": "“उन्होंने कुछ फ़िल्में देखीं, और मैं कुछ दूर से उन्हें देखता रहा”",
-      "translation_quote": "“उन्होंने कुछ फ़िल्में देखीं, और मैं कुछ दूर से देखता रहा”"
-    },
-    {
-      "location": "HTML, paragraph beginning “मैं अब भी बहुत बार”",
-      "severity": "major",
-      "source_quote": "“So much more time that I yet need to redeem and stop wasting.”",
-      "suggested_fix": "“अभी बहुत अधिक समय है जिसका मुझे सदुपयोग करना और उसे व्यर्थ करना बंद करना है” को “अभी मुझे और भी बहुत समय का सदुपयोग करना है और उसे व्यर्थ करना बंद करना है” करें।",
-      "translation_quote": "“अभी बहुत अधिक समय है जिसका मुझे सदुपयोग करना और उसे व्यर्थ करना बंद करना है।”"
+      "location": "Paragraph beginning “फिर भी, अपनी दया में…”",
+      "severity": "minor",
+      "source_quote": "while yet in my unregenerated state",
+      "suggested_fix": "मेरे नया जन्म पाने से पहले ही",
+      "translation_quote": "मेरे पुनर्जन्म से पहले ही"
     }
   ],
+  "finished_at": "2026-12-09T02:38:29+00:00",
   "id": "537f2d4d6edda6683e0231048d9f9e32",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "hin",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.088585,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1136a65236173376b89db6f27d98cfcea9894ce975c248aeb13bcd0c8b730ca8",
   "translation_model_actual": "gpt-6-luna"

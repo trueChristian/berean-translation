@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,61 @@
         },
         "total_tokens": 16115
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Inleiding, citaat uit Jesaja 1:9",
-      "severity": "major",
-      "source_quote": "“Except the Lord of hosts had left unto us a very small remnant, we should have been as Sodom”",
-      "suggested_fix": "Vertaal dit als een zeer klein overblijfsel dat de HEER heeft nagelaten, bijvoorbeeld: ‘Als de HEER van de hemelse machten ons geen klein overblijfsel had gelaten, dan waren wij als Sodom geworden…’",
-      "translation_quote": "‘Als de HEER van de hemelse machten ons geen enkele overlevende had gelaten, dan waren wij als Sodom geworden…’"
     },
     {
-      "location": "Citaat uit Jesaja 25:8-9",
-      "severity": "major",
-      "source_quote": "“Surely this is our God; we trusted in him, and he saved us. This is the Lord, we trusted in him”",
-      "suggested_fix": "Herstel het vertrouwen en de redding als voltooide handeling, bijvoorbeeld: ‘Dit is onze God! Wij vertrouwden op Hem en Hij heeft ons gered. Dit is de HEER, op Hem vertrouwden wij.’",
-      "translation_quote": "‘Hij is onze God! Hij was onze hoop: Hij zou ons redden. Hij is de HEER, Hij was onze hoop.’"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1116,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 648,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10784,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9681,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11900
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "In the opening editorial note; quoted prophecy about swords and war",
+      "severity": "major",
+      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
+      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
+      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
+    },
+    {
+      "location": "Quoted passages after Isaiah 60:2-4; final quotation",
+      "severity": "major",
+      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
+      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
+      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
+    },
+    {
+      "location": "Section 2, paragraph beginning “Kortom”",
+      "severity": "minor",
+      "source_quote": "“the great apostasy occasioning it”",
+      "suggested_fix": "Herformuleer ‘De grote afval die daarop volgde’ zodat de causale relatie uit de bron behouden blijft, bijvoorbeeld ‘de grote afval die daartoe aanleiding gaf’.",
+      "translation_quote": "‘De grote afval die daarop volgde’"
+    },
+    {
+      "location": "Opening editorial note, paragraph about the early revivals",
+      "severity": "minor",
+      "source_quote": "“the progress in the early revivals of the 1900s”",
+      "suggested_fix": "Gebruik ‘de vooruitgang van de vroege opwekkingen in de twintigste eeuw’ als hier de vroege opwekkingen van de 20e eeuw worden bedoeld.",
+      "translation_quote": "‘de vooruitgang van de vroege opwekkingen in de jaren 1900’"
+    }
+  ],
+  "finished_at": "2026-12-09T02:38:24+00:00",
   "id": "31ffebe7de69cea19bda508c2a17453f",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "nld",
@@ -175,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +230,7 @@
     "total_reserved_usd": 0.091418,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
   "translation_model_actual": "gpt-6-luna"

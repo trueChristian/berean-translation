@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fd09b5f6-afb3-4c9d-9c30-575c9b4c5941",
+    "response_id": "chatcmpl-Et1NdAB8q8Xb8ljMdk4jcS8KmVtTE",
+    "usage": {
+      "completion_tokens": 601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6750,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 6747
+      },
+      "total_tokens": 7351
+    }
+  },
+  "received_at": "2026-12-09T02:38:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “फिर भी, अपनी दया में…”",
+        "severity": "minor",
+        "source_quote": "while yet in my unregenerated state",
+        "suggested_fix": "मेरे नया जन्म पाने से पहले ही",
+        "translation_quote": "मेरे पुनर्जन्म से पहले ही"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Puisi, bait 8",
+      "severity": "minor",
+      "source_quote": "“The pot got scrubbed and bleached again”",
+      "suggested_fix": "“Kendi itu disikat dan dibersihkan dengan pemutih lagi,”",
+      "translation_quote": "“Kendi itu disikat dan diputihkan lagi,”"
+    },
+    {
+      "location": "Puisi, bait 9",
+      "severity": "minor",
+      "source_quote": "“I drew again. What did I find?”",
+      "suggested_fix": "“Kuambil air lagi. Apa yang kutemukan?”",
+      "translation_quote": "“Kutuang lagi. Apa yang kutemukan?”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

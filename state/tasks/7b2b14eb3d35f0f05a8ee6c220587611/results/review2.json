@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47b7be58-08a4-41d1-ac3d-b06159ea0b48",
+    "response_id": "chatcmpl-Et0xFtX6y2nMO3jrorLHnyRGtEXrN",
+    "usage": {
+      "completion_tokens": 410,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 292,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2219,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1116,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2629
+    }
+  },
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sista stycket",
+        "severity": "minor",
+        "source_quote": "turn your binoculars around, and by grace through faith allow the way of Jesus to change your life!",
+        "suggested_fix": "vänd på kikaren och låt Jesu väg förändra ditt liv genom nåden och tron!",
+        "translation_quote": "vänd på kikaren och låt genom nåden, genom tron, Jesu väg förändra ditt liv!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, list of traits, item “were easily entreated”\",\"severity\":\"major\",\"source_quote\":\"* were easily entreated\",\"suggested_fix\":\"* eram receptivas a apelos\",\"translation_quote\":\"* eram fáceis de persuadir\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 290,
+    "content_evidence_truncated": false,
+    "content_sha256": "96de98af241b9e77156a259e951832a564129416beeeef1dc9d309e7b2022acc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 652,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 561,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5423,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4320,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6075
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

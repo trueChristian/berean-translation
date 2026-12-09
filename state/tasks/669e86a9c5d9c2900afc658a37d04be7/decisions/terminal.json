@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph under “1. Salomone provò il lusso”",
+      "severity": "minor",
+      "source_quote": "“His household was huge.”",
+      "suggested_fix": "“La sua servitù era numerosa.”",
+      "translation_quote": "“la sua casa numerosa.”"
+    },
+    {
+      "location": "Contact block, after the final paragraph",
+      "severity": "minor",
+      "source_quote": "“Robert Lehigh, Editor”",
+      "suggested_fix": "“Robert Lehigh, Direttore”",
+      "translation_quote": "“Robert Lehigh, Editor”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

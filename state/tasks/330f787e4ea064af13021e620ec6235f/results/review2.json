@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b39774a7-a320-4cb0-a97e-f572b14e12ad",
+    "response_id": "chatcmpl-Et0xO50AvgCAHJhLNbD6nWg36XBak",
+    "usage": {
+      "completion_tokens": 604,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 450,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3330,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2227,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3934
+    }
+  },
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "“with its testimony-weakening paraphernalia”",
+        "suggested_fix": "«med dens verdslige gjenstander som svekker vitnesbyrdet»",
+        "translation_quote": "«dens utstyr som svekker vitnesbyrdet»"
+      },
+      {
+        "location": "HTML, final paragraph",
+        "severity": "minor",
+        "source_quote": "“realize the lateness of the hour”",
+        "suggested_fix": "«innse hvor sent det er»",
+        "translation_quote": "«innse hvor langt det er kommet på timen»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

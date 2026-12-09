@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"source.html, paragraph 4; Scripture quotation Job 36:32\",\"severity\":\"major\",\"source_quote\":\"“and commandeth it not to shine by the cloud that cometh betwixt”\",\"suggested_fix\":\"<em>Huzuia nuru kwa mawingu, na huamuru ising’ae kwa sababu ya wingu linalokuja kati –Ayubu 36:32.</em>\",\"translation_quote\":\"“wala haiamuru iangaze, kwa sababu ya wingu linalokuja kati”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 455,
+    "content_evidence_truncated": false,
+    "content_sha256": "b4b827c03fc8391bd972404d72c0d7ae56d8a4a2adba11206d357fca72df9afe",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 590,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9526,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8423,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10268
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

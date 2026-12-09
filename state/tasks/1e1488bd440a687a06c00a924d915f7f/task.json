@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6208
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 536,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 504,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4317,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3214,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4853
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 2",
-      "severity": "major",
-      "source_quote": "“When they let me borrow their scooter, I wrapped Margaret up and put her on the back.”",
-      "suggested_fix": "Replace “het ek Margaret toegedraai en agterop gesit” with “het ek Margaret toegedraai en haar agterop die bromponie gesit” so Margaret—not the narrator—is clearly placed on the back of the scooter.",
-      "translation_quote": "“Toe hulle my hul bromponie laat leen het, het ek Margaret toegedraai en agterop gesit.”"
-    },
-    {
-      "location": "Paragraph 8",
-      "severity": "major",
-      "source_quote": "“the people He had called us to serve.”",
-      "suggested_fix": "Change “die mense wat Hy geroep het om ons te dien” to “die mense wat Hy ons geroep het om te dien.”",
-      "translation_quote": "“die mense wat Hy geroep het om ons te dien.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:21+00:00",
   "id": "1e1488bd440a687a06c00a924d915f7f",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "afr",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087321,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "0e785e287a365f9208aae7cd037e3736c480c79974044e0c8d2d6652a7fafef9",
   "translation_model_actual": "gpt-6-luna"

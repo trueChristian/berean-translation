@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "32cea240-74f8-4bb4-80a0-7594d05f8b0b",
+    "response_id": "chatcmpl-Et0zEbmOKNkxuZMtFXowKkJjMw6nA",
+    "usage": {
+      "completion_tokens": 748,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4278
+    }
+  },
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 5, quoted prayer",
+        "severity": "major",
+        "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+        "suggested_fix": "«Ja, kom, Herre Jesus; gi meg rett mot min motstander.»",
+        "translation_quote": "«Ja, kom, Herre Jesus; hevn meg på min motstander.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

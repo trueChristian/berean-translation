@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "54747f59-efaf-454b-a483-de414a39cf67",
+    "response_id": "chatcmpl-Et0xF5aD4OmXSObi0gwmh1iVOASEb",
+    "usage": {
+      "completion_tokens": 844,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 579,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5731,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4628,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6575
+    }
+  },
+  "received_at": "2026-12-09T02:38:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Galatians 5:22–26 quotation",
+        "severity": "major",
+        "source_quote": "“the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness, faith, meekness, temperance”",
+        "suggested_fix": "Replace “uaminifu” with “imani” to render “faith” accurately.",
+        "translation_quote": "“tunda la Roho ni upendo, furaha, amani, uvumilivu, utu wema, wema, uaminifu, upole, kiasi”"
+      },
+      {
+        "location": "Isaiah 30:19 quotation",
+        "severity": "major",
+        "source_quote": "“He will be very gracious unto thee at the voice of thy cry; when he shall hear it he shall answer thee.”",
+        "suggested_fix": "Change the clause to “Atakufadhili sana unaposikia sauti ya kilio chako; atakapokisikia atakujibu,” preserving that God hears the cry and answers.",
+        "translation_quote": "“atakufadhili sana utakaposikia kilio chako; akisikia atakujibu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

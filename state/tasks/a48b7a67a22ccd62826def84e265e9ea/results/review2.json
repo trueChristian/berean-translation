@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4bca08b-0190-4154-84b6-4cff2370bf77",
+    "response_id": "chatcmpl-Et0xa8NAlxk8VADsF2DGBdcvW4Ai5",
+    "usage": {
+      "completion_tokens": 710,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 556,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4586
+    }
+  },
+  "received_at": "2026-12-09T02:38:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 1",
+        "severity": "major",
+        "source_quote": "“a recent grave robbery of a child”",
+        "suggested_fix": "„ein kürzlich erfolgter Grabräuberfall am Grab eines Kindes“",
+        "translation_quote": "„bei dem kürzlich das Grab eines Kindes geschändet worden war“"
+      },
+      {
+        "location": "Absatz 5",
+        "severity": "minor",
+        "source_quote": "“a full gourmet breakfast”",
+        "suggested_fix": "„ein üppiges Gourmetfrühstück“",
+        "translation_quote": "„mit einem vollständigen Gourmetfrühstück“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

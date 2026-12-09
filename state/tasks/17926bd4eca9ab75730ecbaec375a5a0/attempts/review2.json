@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:20+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraphs under section 1, beginning “The Bible was given...” and “Far too often believers...”\",\"severity\":\"minor\",\"source_quote\":\"“He will also become our passion”; “A man can have many interests, but he can only have one passion”; “Christ is merely an interest rather than our passion.”\",\"suggested_fix\":\"Replace “একান্ত আরাধ্য” / “একান্ত আরাধ্য বিষয়” in these passages with wording such as “গভীর অনুরাগ” / “গভীর অনুরাগের বিষয়,” preserving the contrast between an interest and a passion without implying an object of worship.\",\"translation_quote\":\"“তিনি আমাদের একান্ত আরাধ্যও হয়ে উঠবেন”; “তার একটিই কেবল একান্ত আরাধ্য বিষয় হতে পারে”; “খ্রিষ্ট আমাদের একান্ত আরাধ্য নন, কেবল বহু আগ্রহের একটি”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1168,
+    "content_evidence_truncated": false,
+    "content_sha256": "59c552079fea0e70aa1ecf3752f4ee79f552c0903b529363e8d0748a21e297b6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1041,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9874,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8771,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10915
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

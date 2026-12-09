@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"פסקאות 2–3\",\"severity\":\"major\",\"source_quote\":\"“the last days will be marked by worldliness” / “Certainly we have today the worldliness”\",\"suggested_fix\":\"החליפו את ״חיי העולם הזה״ ב״ארציות״ בשני המקומות, כדי לשמר את המשמעות של נטייה לערכי העולם ולא של חיים בעולם הזה.\",\"translation_quote\":\"״אחרית הימים תתאפיין בחיי העולם הזה״ / ״אכן, יש לנו כיום חיי עולם הזה״\"},{\"location\":\"פסקה 4\",\"severity\":\"major\",\"source_quote\":\"“members that have been ‘starched and ironed but not washed.’”\",\"suggested_fix\":\"החליפו את ״שעומלנו וגוהצו, אך לא כובסו״ ב״שעברו עמילון וגיהוץ, אך לא כובסו״.\",\"translation_quote\":\"״אנשים ש׳עומלנו וגוהצו, אך לא כובסו׳״\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 984,
+    "content_evidence_truncated": false,
+    "content_sha256": "ac1fd422ce210a5e74cf153e660cb82aeb321599cc4aadf1390f403080a607aa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1050,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 794,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3577,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2474,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4627
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

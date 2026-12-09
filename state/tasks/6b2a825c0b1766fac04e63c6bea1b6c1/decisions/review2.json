@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Poema, estrofa que comienza «The pot got scrubbed»",
+      "severity": "minor",
+      "source_quote": "“The pot got scrubbed and bleached again”",
+      "suggested_fix": "«Volví a fregar y a desinfectar la vasija con lejía»",
+      "translation_quote": "«Volví a fregar y a blanquear la vasija»"
+    },
+    {
+      "location": "Poema, estrofa que comienza «My li’l mtungi»",
+      "severity": "minor",
+      "source_quote": "“Your life, my living water pure / Must bear, prepare”",
+      "suggested_fix": "«Tu vida debe llevar mi agua viva y pura, y prepararla, fresca y agradable»",
+      "translation_quote": "«tu vida, mi agua viva y pura, / debe llevar y preparar; fresca y agradable»"
+    },
+    {
+      "location": "Poema, estrofa que comienza «My li’l mtungi»",
+      "severity": "minor",
+      "source_quote": "La estrofa presenta las palabras de Dios sin comillas.",
+      "suggested_fix": "Retirar la comilla angular inicial o añadir la comilla de cierre al final de la estrofa, manteniendo una puntuación coherente.",
+      "translation_quote": "«Mi pequeño mtungi, hijo, eso eres tú: … que mi pequeño mtungi les ofreció.»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "da85e63e-9657-432e-84a1-5ea494bf2252",
+    "response_id": "chatcmpl-Et0xFsKFmSZDF2M5BoJO3KqquYEE8",
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 913,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11349,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10246,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12366
+    }
+  },
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Definire il capro espiatorio, paragrafo sulla traduzione letterale",
+        "severity": "minor",
+        "source_quote": "“the entire-removal goat”",
+        "suggested_fix": "«il capro della rimozione completa»",
+        "translation_quote": "«il capro che rimuove completamente»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"“some new art or science”\",\"suggested_fix\":\"“کسی نئے فن یا علم”\",\"translation_quote\":\"“کوئی نئی صنعت یا علم”\"},{\"location\":\"List item: being above fellow creatures\",\"severity\":\"minor\",\"source_quote\":\"“to command the bows and respect of other people”\",\"suggested_fix\":\"“دوسرے لوگوں سے تعظیم کے لیے جھکنے اور احترام کا مطالبہ کرنا”\",\"translation_quote\":\"“دوسرے لوگوں سے تعظیم اور احترام پانا”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 649,
+    "content_evidence_truncated": false,
+    "content_sha256": "adc1cf1d424c0bc624a99656c80627ed6a982ceef1a390804cbe3686e4a9b13b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 921,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14065
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

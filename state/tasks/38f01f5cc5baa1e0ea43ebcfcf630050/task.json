@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 3805
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 434,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 402,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2883,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1780,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3317
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 9",
-      "severity": "major",
-      "source_quote": "“a sleeping church which refuses to be aroused”",
-      "suggested_fix": "„eine schlafende Kirche, die sich weigert, aufwecken zu lassen“",
-      "translation_quote": "„eine schlafende Kirche, die sich weigert, aufzuwecken“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T02:38:26+00:00",
   "id": "38f01f5cc5baa1e0ea43ebcfcf630050",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "deu",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086625,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a5ffc3848cc84aaa47677ad95fe11619c1fa88241b8ed02466694c432dfb9f07",
   "translation_model_actual": "gpt-6-luna"

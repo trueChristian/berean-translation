@@ -1,0 +1,94 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ba0adab-8f3e-48ad-834c-1498ff61c35a",
+    "response_id": "chatcmpl-Et1LnwoTqsZbU3zbcocYb6d69uBKG",
+    "usage": {
+      "completion_tokens": 1207,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 7545
+      },
+      "total_tokens": 8755
+    }
+  },
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "مضمون کا پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "“The ‘want to’ has its source in the love of the Father, even though no other reward should follow, yea even if the Father should desire to destroy His child.”",
+        "suggested_fix": "آخر میں باپ کے اپنے بچے کو ہلاک کرنے کی خواہش کے امکان کو واضح طور پر برقرار رکھیں، مثلاً: ’’بلکہ اگر باپ اپنے بچے کو ہلاک کرنا چاہے تب بھی۔‘‘",
+        "translation_quote": "’’دل کی چاہت‘‘ کی بنیاد باپ کی محبت ہے، خواہ اس کے عوض کوئی اور اجر نہ ملے، بلکہ اگر باپ اپنے بچے کو ہلاک کرنا چاہے تب بھی۔"
+      },
+      {
+        "location": "مضمون کا دوسرا پیراگراف",
+        "severity": "minor",
+        "source_quote": "“The ‘want to’ rejoices in the chastisement of the Father”",
+        "suggested_fix": "’’تنبیہ‘‘ کی جگہ ’’تادیب‘‘ یا ’’سزا‘‘ استعمال کریں، تاکہ باپ کی اصلاحی سزا کا مفہوم واضح ہو۔",
+        "translation_quote": "’’دل کی چاہت‘‘ والا باپ کی تنبیہ سے خوش ہوتا ہے"
+      },
+      {
+        "location": "“‘Want to’ obedience” کی تعریف والا پیراگراف",
+        "severity": "minor",
+        "source_quote": "“‘Want to’ obedience always does as much as possible”",
+        "suggested_fix": "’’جہاں تک ممکن ہو، اتنا کرتی ہے‘‘ کو ’’زیادہ سے زیادہ کرتی ہے‘‘ سے بدلیں، تاکہ اصل کے ’’جتنا ممکن ہو اتنا‘‘ کا مفہوم فطری طور پر آئے۔",
+        "translation_quote": "’’دل کی چاہت‘‘ سے کی جانے والی اطاعت ہمیشہ جہاں تک ممکن ہو، اتنا کرتی ہے"
+      },
+      {
+        "location": "“‘Want to’ vs. ‘have to’” کے تحت پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "“only he who murdered was guilty of judgment; but in the New, he also who is angry with his brother.”",
+        "suggested_fix": "’’ناراض ہو‘‘ کو ’’غصہ کرے‘‘ سے بدلیں، تاکہ نئے عہد میں بھائی پر غضب ناک ہونے کا اصل مفہوم محفوظ رہے۔",
+        "translation_quote": "لیکن عہدِ جدید میں وہ بھی سزا کا مستحق ہے جو اپنے بھائی سے ناراض ہو۔"
+      },
+      {
+        "location": "اسی حصے کا دوسرا پیراگراف",
+        "severity": "major",
+        "source_quote": "“The Old permitted hatred for the enemy; the New loves him who hates, blesses him who curses, and prays for those who wish one evil.”",
+        "suggested_fix": "اسے یوں درست کریں: ’’عہدِ جدید اس سے محبت کرتا ہے جو اس سے نفرت کرتا ہے، اس کے لیے برکت مانگتا ہے جو اسے بددعا دیتا ہے، اور اس کے لیے دعا کرتا ہے جو اس کا برا چاہتا ہے۔‘‘",
+        "translation_quote": "عہدِ جدید اُس سے محبت کرتا ہے جو نفرت کرتا ہے، اُس کے لیے برکت مانگتا ہے جو لعنت کرتا ہے، اور اُن کے لیے دعا کرتا ہے جو اُس کا برا چاہتے ہیں۔"
+      },
+      {
+        "location": "اسی حصے کا تیسرا پیراگراف",
+        "severity": "major",
+        "source_quote": "“The New is like a light which is set on a candlestick and lightens everyone in the house.”",
+        "suggested_fix": "چراغ کے گھر میں ہر ایک کو روشن کرنے کا مفہوم یوں واضح کریں: ’’جو شمعدان پر رکھا جاتا ہے اور گھر کے سب لوگوں کو روشنی دیتا ہے۔‘‘",
+        "translation_quote": "عہدِ جدید اُس چراغ کی مانند ہے جو شمعدان پر رکھا جائے اور گھر کے سب لوگوں کو روشنی دے۔"
+      },
+      {
+        "location": "اسی حصے کا چوتھا پیراگراف",
+        "severity": "major",
+        "source_quote": "“It enters through the narrow way and the small gate, and guards himself from the Pharisees and scribes as from false prophets.”",
+        "suggested_fix": "فریسیوں اور فقیہوں سے جھوٹے نبیوں کی طرح خبردار رہنے کے بجائے، یہ واضح کریں کہ ان سے جھوٹے نبیوں سے بچنے کی طرح بچاؤ کیا جاتا ہے۔",
+        "translation_quote": "وہ تنگ راستے اور چھوٹے دروازے سے داخل ہوتا ہے، اور فریسیوں اور فقیہوں سے جھوٹے نبیوں کی طرح خبردار رہتا ہے۔"
+      },
+      {
+        "location": "آخری بڑے پیراگراف، مکاشفہ 21:3 کے اقتباس کے بعد",
+        "severity": "major",
+        "source_quote": "“But of the house of the Pharisees and scribes ... it shall be said, ‘Babylon the great is fallen, is fallen, and is become the habitation of devils’”",
+        "suggested_fix": "یہاں اصل کے مطابق ’’بابلِ عظیم‘‘ کے گرنے کا بیان رکھیں؛ موجودہ ’’گر پڑا‘‘ کی جگہ ’’گر گیا‘‘ یا ’’گر چکا‘‘ استعمال کریں۔",
+        "translation_quote": "’’بابلِ عظیم گر پڑا، گر پڑا، اور وہ شیاطین کا مسکن۔۔۔ بن گیا،‘‘"
+      },
+      {
+        "location": "ذیلی مضمون، پہلا پیراگراف",
+        "severity": "major",
+        "source_quote": "“if suddenly a law would be made that everyone must partake of biking”",
+        "suggested_fix": "اسے اس مفہوم سے درست کریں کہ قانون ہر شخص کو سائیکل چلانے میں حصہ لینے یا سائیکل چلانے کا پابند کرے؛ موجودہ سوال میں لازمی ہونے کا پہلو کمزور پڑتا ہے۔",
+        "translation_quote": "اگر اچانک ایک قانون بن جائے کہ ہر ایک کو سائیکل چلانی ہوگی؟"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

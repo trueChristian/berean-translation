@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,18 +67,46 @@
         },
         "total_tokens": 8981
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 879,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 739,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6276,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5173,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7155
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
+      "location": "Comparison list, first column, fourth item",
+      "severity": "minor",
+      "source_quote": "Drew souls into the Kingdom of God",
+      "suggested_fix": "Aliwavuta nafsi za watu kwenye Ufalme wa Mungu",
+      "translation_quote": "Aliwavuta watu kwenye Ufalme wa Mungu"
+    },
+    {
       "location": "Comparison list, first column, fifth item",
-      "severity": "major",
+      "severity": "minor",
       "source_quote": "Demanded of himself",
-      "suggested_fix": "Alijitwika mengi",
-      "translation_quote": "Alijidai yeye mwenyewe"
+      "suggested_fix": "Alijidai mengi",
+      "translation_quote": "Alijitwisha mengi"
     }
   ],
+  "finished_at": "2026-12-09T02:38:33+00:00",
   "id": "6f3be9b30196d773b46ede6923ff0f28",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "swa",
@@ -168,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +215,7 @@
     "total_reserved_usd": 0.088268,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3fadaf678f932b347cc3eb559b138cf7642087e400721f36d5038b4d5110eb58",
   "translation_model_actual": "gpt-6-luna"

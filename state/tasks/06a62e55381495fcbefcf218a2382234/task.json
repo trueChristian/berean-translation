@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 17584
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 796,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 684,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11584,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10481,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12380
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "پہلا پیراگراف، داؤد کے تعاقب کا بیان",
-      "severity": "major",
-      "source_quote": "A man, an Old Testament man under the Law of Moses (and not New Testament grace), is being pursued by his enemy.",
-      "suggested_fix": "ایک آدمی، موسیٰ کی شریعت کے تحت عہدِ عتیق کا ایک آدمی (نہ کہ عہدِ جدید کے فضل کے تحت)، اپنے دشمن کے تعاقب کا نشانہ بن رہا ہے۔",
-      "translation_quote": "ایک آدمی، موسیٰ کی شریعت کے تحت عہدِ عتیق کا ایک آدمی (نہ کہ عہدِ جدید کے فضل کے تحت)، اپنے دشمن کے تعاقب میں ہے۔"
+      "location": "تصویر 3، alt متن",
+      "severity": "minor",
+      "source_quote": "A parent kneels to pray with two children",
+      "suggested_fix": "ایک والد اپنے دو بچوں کے ساتھ گھٹنوں کے بل بیٹھ کر دعا کر رہا ہے",
+      "translation_quote": "ایک والدین گھٹنوں کے بل جھک کر دو بچوں کے ساتھ دعا کر رہا ہے"
     }
   ],
+  "finished_at": "2026-12-09T02:38:18+00:00",
   "id": "06a62e55381495fcbefcf218a2382234",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "urd",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.091184,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
   "translation_model_actual": "gpt-6-luna"

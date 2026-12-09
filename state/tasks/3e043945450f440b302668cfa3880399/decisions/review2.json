@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “Selama beberapa malam”",
+      "severity": "major",
+      "source_quote": "“Can I refrain from enforcing the prohibition of the apostle? Not without betraying the trust which I have received.”",
+      "suggested_fix": "“Dapatkah saya tidak menegakkan larangan sang rasul? Saya tidak dapat berbuat demikian tanpa mengkhianati kepercayaan yang telah diberikan kepada saya.”",
+      "translation_quote": "“Dapatkah saya tidak menegakkan larangan sang rasul? Tidak, tanpa mengkhianati kepercayaan yang telah diberikan kepada saya.”"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "“A DESPERATE APPEAL FOR MODESTY”",
+      "suggested_fix": "“SERUAN MENDESAK UNTUK BERPAKAIAN SOPAN”",
+      "translation_quote": "“SERUAN MENDESAK UNTUK HIDUP SEDERHANA”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

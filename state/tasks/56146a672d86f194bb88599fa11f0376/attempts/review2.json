@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 1, paragraph beginning « Les lâches »\",\"severity\":\"major\",\"source_quote\":\"“(NKJV, cowardly)”\",\"suggested_fix\":\"Remplacer « (NKJV, “cowardly”) » par « (NKJV, « lâches ») ».\",\"translation_quote\":\"« (NKJV, « cowardly ») »\"},{\"location\":\"Section 1, paragraph beginning « Les débauchés »\",\"severity\":\"major\",\"source_quote\":\"“(NKJV, sexually immoral)”\",\"suggested_fix\":\"Remplacer « (NKJV, “sexually immoral”) » par « (NKJV, « sexuellement immoraux ») ».\",\"translation_quote\":\"« (NKJV, « sexually immoral ») »\"},{\"location\":\"Section 1, paragraphe commençant par « Les êtres abominables »\",\"severity\":\"minor\",\"source_quote\":\"“The abominable speaks of those who are polluted”\",\"suggested_fix\":\"Corriger l’accord : « Les êtres abominables désignent ceux qui sont souillés »\",\"translation_quote\":\"« Les êtres abominables désigne ceux qui sont souillés »\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 995,
+    "content_evidence_truncated": false,
+    "content_sha256": "746d9a3833f3778caa33c3baa7db778b24e5d824b2765af4f4b698e0453e5270",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1085,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 808,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11757
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

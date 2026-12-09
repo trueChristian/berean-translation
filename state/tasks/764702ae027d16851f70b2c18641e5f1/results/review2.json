@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b622c9d-9352-47e2-95ed-7a34f23df00a",
+    "response_id": "chatcmpl-Et0yB2bLksHX5w6BnYRXGvLCLGG0u",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 730,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7199
+    }
+  },
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“old wells of revival”",
+        "suggested_fix": "“आध्यात्मिक जागृति के पुराने स्रोतों”",
+        "translation_quote": "“पुनरुत्थान के पुराने कुओं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

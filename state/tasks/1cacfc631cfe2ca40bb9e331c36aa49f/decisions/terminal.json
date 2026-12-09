@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Beslut, första stycket",
+      "severity": "major",
+      "source_quote": "“The ornaments you are removing, though useless, and worse than useless, in their present state, can be so disposed of as to feed the hungry, clothe the naked, relieve the sick, enlighten the dark minded, disseminate the Holy Scriptures, spread the glorious gospel throughout the world.”",
+      "suggested_fix": "De prydnader ni tar av er kan, fastän de är värdelösa och i sitt nuvarande skick värre än värdelösa, säljas eller på annat sätt omsättas så att de kan ge mat åt hungriga, kläder åt nakna, lindring åt sjuka och upplysning åt de okunniga, samt bidra till att sprida den heliga Skrift och det härliga evangeliet över hela världen.",
+      "translation_quote": "“De prydnader ni tar av er kan, fastän de är värdelösa och i sitt nuvarande skick värre än värdelösa, användas till att ge mat åt hungriga, kläder åt nakna, lindring åt sjuka, upplysning åt de okunniga, sprida den heliga Skrift och föra det härliga evangeliet ut över världen.”"
+    },
+    {
+      "location": "Falsk ödmjukhet, första stycket",
+      "severity": "major",
+      "source_quote": "“there is more danger of being proud of plain dress and other modes of self-denial, than of fashionable attire and self-indulgence.”",
+      "suggested_fix": "…att det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse.",
+      "translation_quote": "…att det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

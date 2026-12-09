@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 4",
+      "severity": "major",
+      "source_quote": "“I climbed up and walked over to the side where it was further down to the ground.”",
+      "suggested_fix": "Replace “upande ambao paa lilikuwa juu zaidi kutoka ardhini” with “upande ambao paa lilikuwa karibu zaidi na ardhi” to preserve that he went to the side lower to the ground.",
+      "translation_quote": "“Nilipanda juu na kutembea hadi upande ambao paa lilikuwa juu zaidi kutoka ardhini.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

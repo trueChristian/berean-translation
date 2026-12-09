@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c7c34d7-c3cf-4378-9039-a869e83a2855",
+    "response_id": "chatcmpl-Et0xml79DPG1dLogttruwqRBHNRb3",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4143,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3040,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4917
+    }
+  },
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 12",
+        "severity": "minor",
+        "source_quote": "its pages stained and dog-eared from 30 years’ constant use",
+        "suggested_fix": "de bladzijden waren bevlekt en zaten vol ezelsoren na dertig jaar onafgebroken gebruik",
+        "translation_quote": "de bladzijden waren bevlekt en ezelsoren hadden ze getekend na dertig jaar onafgebroken gebruik"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

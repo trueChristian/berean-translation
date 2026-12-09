@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "272a77c2-fb58-4ca7-b578-6b92b871acb2",
+    "response_id": "chatcmpl-Et0yBhcJAkWAAwpQy8RtmgyPdXqiC",
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 455,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2461
+    }
+  },
+  "received_at": "2026-12-09T02:38:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二段",
+        "severity": "major",
+        "source_quote": "“receives one to relate to him as a father”",
+        "suggested_fix": "将“并有人称他为父亲”改为“并得到一位父亲”或“并有一位被立为他的父亲”，以表达他获得一位与自己有父子关系的人。",
+        "translation_quote": "“并有人称他为父亲”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

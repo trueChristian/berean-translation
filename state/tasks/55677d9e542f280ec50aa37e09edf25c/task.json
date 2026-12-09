@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -68,18 +67,54 @@
         },
         "total_tokens": 15898
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 460,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10760,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9657,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11220
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Section “Og David, igjen,” paragraph beginning “Dette fører oss tilbake til David.”",
+      "location": "Avsnittet under «Jesu medfølelse» om kvinnen grepet i ekteskapsbrudd",
       "severity": "major",
-      "source_quote": "“But David? This is an example of nothing less than pure compassion, doubtlessly a gift from God”",
-      "suggested_fix": "Erstatt «Dette er et eksempel på noe annet enn ren medfølelse» med «Dette er et eksempel på intet mindre enn ren medfølelse».",
-      "translation_quote": "“Men David? Dette er et eksempel på noe annet enn ren medfølelse, uten tvil en gave fra Gud”"
+      "source_quote": "We find Him telling an adulteress, caught in the very act, that he does not condemn her.",
+      "suggested_fix": "«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har hun all grunn til å bli fordømt.»",
+      "translation_quote": "«Vi finner ham si til en kvinne som er grepet på fersk gjerning i ekteskapsbrudd, at han ikke fordømmer henne. I menneskers øyne har han all rett til å gjøre det.»"
+    },
+    {
+      "location": "Avsnittet om Stefanus",
+      "severity": "minor",
+      "source_quote": "He followed the example left by his Master, dying for no reason at the hands of jealous hypocrites.",
+      "suggested_fix": "«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hånden til sjalu hyklere.»",
+      "translation_quote": "«Han fulgte eksemplet Mesteren hadde etterlatt seg og døde uten grunn for hendene til sjalu hyklere.»"
+    },
+    {
+      "location": "Avsnittet «Hvordan sørge for at barna dine …», om bibelske kirkesamfunn",
+      "severity": "minor",
+      "source_quote": "“Boiled Baptist.” … “Mashed Methodist” and “Sliced Seventh–Day Adventist.” Supper can be filled in with “Chopped Church of Christ.”",
+      "suggested_fix": "Behold den satiriske matmetaforen, men oversett kirkesamfunnsnavnene: «kokt baptist», «most metodist», «skivet syvendedagsadventist» og «hakket Kristi kirke».",
+      "translation_quote": "«kokt baptist» … «most metodist» og «skivet syvendedags-adventist» … «hakket Kristi kirke»."
     }
   ],
+  "finished_at": "2026-12-09T02:38:30+00:00",
   "id": "55677d9e542f280ec50aa37e09edf25c",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "nob",
@@ -168,7 +203,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +223,7 @@
     "total_reserved_usd": 0.091185,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
   "translation_model_actual": "gpt-6-luna"

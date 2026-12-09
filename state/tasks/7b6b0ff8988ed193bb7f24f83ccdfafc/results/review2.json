@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d6039562-96b8-4e22-a252-da4a9ba49a4f",
+    "response_id": "chatcmpl-Et0xiT2jI9qyjHRU7C9WyBLyCCcnE",
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7219
+    }
+  },
+  "received_at": "2026-12-09T02:38:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Det har kommet en rekke påstander»",
+        "severity": "major",
+        "source_quote": "“It is now openly admitted that the vaccines are known to cause some people to develop heart problems after receiving it.”",
+        "suggested_fix": "Replace «kan føre til at noen utvikler hjerteproblemer» with «er kjent for å føre til at noen utvikler hjerteproblemer» to preserve the source’s assertion of known effects.",
+        "translation_quote": "«Nå er det åpent erkjent at vaksinene kan føre til at noen utvikler hjerteproblemer etter å ha fått dem.»"
+      },
+      {
+        "location": "HTML, paragraph beginning «For å si det enkelt»",
+        "severity": "minor",
+        "source_quote": "“New Testament Bible-believing Christians”",
+        "suggested_fix": "Use «kristne som tror på Bibelen og Det nye testamente» to avoid suggesting Christians living in the New Testament era.",
+        "translation_quote": "«bibeltro kristne i Det nye testamente»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

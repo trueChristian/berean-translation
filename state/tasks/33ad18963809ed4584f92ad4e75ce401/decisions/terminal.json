@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "প্রথম অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“not-more-than-one week” variety",
+      "suggested_fix": "“এক সপ্তাহের বেশি নয়” ধরনের উপর-উপরের, গতানুগতিক পুনর্জাগরণের ধরন",
+      "translation_quote": "“এক সপ্তাহের বেশি নয়” ধরনের সভা"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

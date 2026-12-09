@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ffc1e16d-b9a9-4fea-aa6e-4768cd485647",
+    "response_id": "chatcmpl-Et0xFynvbS6nkTCBy3YE864MC6hSJ",
+    "usage": {
+      "completion_tokens": 613,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1912,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 809,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2525
+    }
+  },
+  "received_at": "2026-12-09T02:38:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, secondo paragrafo",
+        "severity": "major",
+        "source_quote": "“and receives one to relate to him as a father”",
+        "suggested_fix": "Sostituire con «e riceve qualcuno da considerare come padre»",
+        "translation_quote": "“e accoglie qualcuno che lo riconosca come padre”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

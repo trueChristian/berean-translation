@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ac4c7f2-ea69-409f-8893-0aca3598f0a0",
+    "response_id": "chatcmpl-Et0xqx4DUbVgKWPTq6pg86ke7mooJ",
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8597
+    }
+  },
+  "received_at": "2026-12-09T02:38:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Voetnoot 1",
+        "severity": "major",
+        "source_quote": "“by an infusion of the Holy Ghost in his heart”",
+        "suggested_fix": "Vervang “deur ’n uitstorting van die Heilige Gees in sy hart” met “deur die instorting van die Heilige Gees in sy hart”.",
+        "translation_quote": "“deur ’n uitstorting van die Heilige Gees in sy hart”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

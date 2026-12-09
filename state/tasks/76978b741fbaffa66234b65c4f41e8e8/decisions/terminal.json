@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6, quoted prayer",
+      "severity": "major",
+      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "Заменить «воздай мне за противника моего» на «отомсти за меня моему противнику» (или на близкую по смыслу формулировку о защите/оправдании перед противником).",
+      "translation_quote": "„Итак, гряди, Господи Иисусе; воздай мне за противника моего“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea 6\",\"severity\":\"major\",\"source_quote\":\"“We have since been on a bit of a sabbatical.”\",\"suggested_fix\":\"“Sindsdien hebben we een korte sabbatical gehad.”\",\"translation_quote\":\"“Sindsdien heb ik een korte sabbatical gehad.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 321,
+    "content_evidence_truncated": false,
+    "content_sha256": "7ccd078c0cc093545b83f48b43d8e29ec24a9b9eee10f6abcd56fc08a93a7578",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3848,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2745,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4575
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

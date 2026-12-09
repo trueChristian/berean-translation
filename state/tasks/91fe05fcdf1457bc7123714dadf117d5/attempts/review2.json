@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"लेख का अनुच्छेद 3\",\"severity\":\"major\",\"source_quote\":\"“We have confused evangelism with revival and added numbers to churches already loaded down with members...”\",\"suggested_fix\":\"“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और पहले से ही सदस्यों से भरी कलीसियाओं में और सदस्य जोड़ दिए हैं...”\",\"translation_quote\":\"“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और उन कलीसियाओं की संख्या बढ़ाई है जो पहले ही ऐसे सदस्यों से भरी हैं...”\"},{\"location\":\"लेख का अनुच्छेद 5\",\"severity\":\"major\",\"source_quote\":\"“Even so, come, Lord Jesus; avenge me of mine adversary.”\",\"suggested_fix\":\"“ऐसा ही हो, प्रभु यीशु, आइए; मेरे विरोधी के विरुद्ध मुझे न्याय दिलाइए।”\",\"translation_quote\":\"“हाँ, प्रभु यीशु, आइए; मेरे विरोधी से मेरा प्रतिशोध लीजिए।”\"},{\"location\":\"लेख का अनुच्छेद 3; शीर्षक\",\"severity\":\"minor\",\"source_quote\":\"“We have not come experientially to holy desperation, the extremity which is God’s opportunity.”; “Desperation and Revival”\",\"suggested_fix\":\"“हम अनुभव के स्तर पर उस पवित्र विकटता तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “विकटता और आध्यात्मिक जागृति”\",\"translation_quote\":\"“हम अनुभव के स्तर पर उस पवित्र निराशा तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “निराशा और आध्यात्मिक जागृति”\"},{\"location\":\"लेख का अनुच्छेद 7\",\"severity\":\"minor\",\"source_quote\":\"“When the saints become as desperate as the situation, something will happen!”\",\"suggested_fix\":\"“जब संत परिस्थिति जितने ही विकट हालात में पहुँच जाएँगे, तब कुछ होगा!”\",\"translation_quote\":\"“जब संत परिस्थिति जितने ही हताश हो जाएँगे, तब कुछ होगा!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 3096,
+    "content_evidence_truncated": false,
+    "content_sha256": "a572bff7cc324bfe4e9be14a27fd688f68d1b904efe3cec5ce9282032b908f68",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1093,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 576,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3791,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2688,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4884
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

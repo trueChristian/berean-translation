@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시 3연\",\"severity\":\"major\",\"source_quote\":\"But during the filter’s vital cleanse, / Our drinking water always tends / To lose the cool, refreshing temps; / For heat our tin-roofed shelter lends.\",\"suggested_fix\":\"하지만 정수기가 꼭 필요한 정수 과정을 거치는 동안, / 우리가 마시는 물은 늘 / 시원하고 상쾌한 온기를 잃고 마네. / 양철 지붕 집이 열기를 더하니 말일세.\",\"translation_quote\":\"하지만 정수기가 물을 깨끗이 거르는 동안, / 우리가 마시는 물은 늘 / 시원하고 상쾌한 기운을 잃고 마네. / 양철 지붕 집이 열기를 더하니 말일세.\"},{\"location\":\"시 4연\",\"severity\":\"major\",\"source_quote\":\"An old clay pot, filled, covered, left, / In record time the need is met.\",\"suggested_fix\":\"낡은 흙항아리에 물을 채우고 덮어 두면, / 단시간에 필요한 시원함을 되찾네.\",\"translation_quote\":\"낡은 흙항아리에 물을 채우고 덮어 두면, / 필요한 시원함이 이내 돌아왔네.\"},{\"location\":\"시 6연\",\"severity\":\"major\",\"source_quote\":\"It wasn’t long, till rendered thus, / That water’s flavor hindered us\",\"suggested_fix\":\"얼마 지나지 않아 그 물맛이 / 우리가 마시는 데 방해가 되었네.\",\"translation_quote\":\"그 맛이 오래 남자, / 물맛은 우리가 건강을 위해\"},{\"location\":\"시 10연\",\"severity\":\"major\",\"source_quote\":\"No ancient, moldy, earthy trace.\",\"suggested_fix\":\"오래되고 곰팡내 나는 흙내는 없었지.\",\"translation_quote\":\"오래되고 곰팡내 나는 흙맛은 없었지.\"},{\"location\":\"시 14연\",\"severity\":\"major\",\"source_quote\":\"So let Me gently add some bleach / To strip away, but then I’ll reach / Inside your life with My Own hand / Take all away but what I planned.\",\"suggested_fix\":\"그러니 내가 부드럽게 표백제를 조금 더해 / 불순한 것을 벗겨 내고, 그런 다음 / 내 손으로 네 삶의 안쪽에 닿아 / 내가 계획한 것만 남기고 모두 거두어 가마.\",\"translation_quote\":\"그러니 내가 부드럽게 표백제를 조금 더해 / 불순한 것을 벗겨 내고, 그런 다음 / 내 손으로 네 삶의 안쪽에 닿아 / 내가 계획한 것만 남기고 모두 거두어 가마.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 2327,
+    "content_evidence_truncated": false,
+    "content_sha256": "f18ff6d4a3a69ff94c158bc7747fbb19aef82cb6cc4aa1cda0d6495cb0a30de8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4164,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3061,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4769
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

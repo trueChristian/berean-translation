@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -68,60 +67,46 @@
         },
         "total_tokens": 13528
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 917,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 691,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8667,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7564,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9584
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Alinea over de geschiedenis van waarschuwing van schepen",
-      "severity": "major",
-      "source_quote": "if a ship wasn’t flying its colors, other ships [...] would fire a ‘warning’ shot across the bow",
-      "suggested_fix": "Vertaal het afvuren als een waarschuwingsschot: ‘vuurden andere schepen [...] een waarschuwingsschot vóór de boeg af’.",
-      "translation_quote": "vuurden andere schepen [...] een ‘waarschuwingsschot voor de boeg’ af"
+      "location": "Alinea over de verhouding tussen kerk en overheid",
+      "severity": "minor",
+      "source_quote": "“Many churches tried to find their way on a fine line between the separation of church and state and submitting themselves to the civil authorities out of respect.”",
+      "suggested_fix": "“Veel kerken probeerden een precair evenwicht te vinden tussen de scheiding van kerk en staat en onderwerping aan de burgerlijke overheid uit respect.”",
+      "translation_quote": "“Veel kerken probeerden een precair evenwicht te vinden tussen de scheiding van kerk en staat en het uit respect onderwerpen aan de burgerlijke overheid.”"
     },
     {
-      "location": "Alinea over vervolging tijdens de Eerste Wereldoorlog",
-      "severity": "major",
-      "source_quote": "many young Mennonite men gave up their faith and joined the army, including around 2,000 Mennonites in Germany",
-      "suggested_fix": "Behoud dat de ongeveer 2.000 mennonieten in Duitsland eveneens hun geloof opgaven en dienstnamen: ‘... gaven veel jonge mennonitische mannen hun geloof op en sloten zich aan bij het leger; ook ongeveer 2.000 mennonieten in Duitsland deden dat.’",
-      "translation_quote": "gaven veel jonge mennonitische mannen hun geloof op en sloten zich aan bij het leger, onder wie ongeveer 2.000 mennonieten in Duitsland"
-    },
-    {
-      "location": "Alinea over de scheiding van kerk en staat",
-      "severity": "major",
-      "source_quote": "one-anothering commands in God’s Word—pray for one another, exhort one another",
-      "suggested_fix": "Vertaal ‘one-anothering commands’ als de geboden om elkaar lief te hebben en te dienen (of vergelijkbare bewoording), en behoud afzonderlijk ‘exhort one another’ als ‘bemoedig/vermaan elkaar’.",
-      "translation_quote": "alle geboden in Gods Woord om elkaar lief te hebben en te dienen: bid voor elkaar, bemoedig elkaar"
-    },
-    {
-      "location": "Alinea over recente misdaad en anarchie",
-      "severity": "major",
-      "source_quote": "several cities have precincts that have depreciated into complete anarchy",
-      "suggested_fix": "Herstel dat het om politiedistricten of -posten gaat die in anarchie zijn vervallen, niet om wijken: ‘... en in verschillende steden zijn politiedistricten volledig in anarchie vervallen.’",
-      "translation_quote": "in verschillende steden zijn wijken volledig in anarchie vervallen"
-    },
-    {
-      "location": "Alinea over de geestelijke oorlog en de toestand van gemeenten",
-      "severity": "major",
-      "source_quote": "The strength of these attacks by the enemy of our souls are such that the church has not experienced in decades.",
-      "suggested_fix": "Behoud de vergelijking met de kracht van de aanvallen: ‘De aanvallen van de vijand van onze zielen zijn zo krachtig als de kerk in tientallen jaren niet heeft meegemaakt.’",
-      "translation_quote": "De kerk heeft in tientallen jaren niet te maken gehad met aanvallen van de vijand van onze zielen van deze omvang."
-    },
-    {
-      "location": "Alinea over discipelen maken van alle volken",
-      "severity": "major",
-      "source_quote": "Most surnames are of Mennonite and Amish familiarity and have been for centuries.",
-      "suggested_fix": "Behoud de betekenis dat de achternamen al eeuwenlang vertrouwd/kenmerkend mennonitisch en amish zijn, bijvoorbeeld: ‘De meeste achternamen zijn al eeuwenlang vertrouwd binnen mennonitische en amish kringen.’",
-      "translation_quote": "De meeste achternamen zijn al eeuwenlang typisch mennonitisch en amish."
-    },
-    {
-      "location": "Eindnoot 1",
-      "severity": "major",
-      "source_quote": "the various congregations, conferences, and denominations who adhere to the teachings of Jesus and the apostles in the New Testament and were reaffirmed in faith and practice by the Anabaptist reformers of the 1500’s",
-      "suggested_fix": "Herstel de verwijzing naar de gemeenten, conferenties en denominaties (meervoud) en de wederbevestiging van hun geloof en praktijk door de hervormers: ‘... die vasthouden aan de leer van Jezus en de apostelen in het Nieuwe Testament en wier geloof en praktijk opnieuw werden bevestigd door de anabaptistische hervormers van de 16e eeuw.’",
-      "translation_quote": "... die vasthouden aan de leer van Jezus en de apostelen in het Nieuwe Testament, en die in geloof en praktijk opnieuw werd bevestigd door de anabaptistische hervormers van de 16e eeuw."
+      "location": "Alinea over de geboden om elkaar lief te hebben en te dienen",
+      "severity": "minor",
+      "source_quote": "“confess your faults one to another”",
+      "suggested_fix": "“elkaar je fouten belijden”",
+      "translation_quote": "“elkaar uw zonden te belijden”"
     }
   ],
+  "finished_at": "2026-12-09T02:38:33+00:00",
   "id": "73327d4372e6d71f4a517a9a0823934b",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "nld",
@@ -210,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +215,7 @@
     "total_reserved_usd": 0.090338,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "d39e0b58f9112e45828104172951789c43b849befe41045cab490948328bfb2f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9d32d72-b3dd-46df-b83e-08fcc2b5a042",
+    "response_id": "chatcmpl-Et0xF5gED1aHZQhEMxTq33fqNAPEz",
+    "usage": {
+      "completion_tokens": 688,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11383
+    }
+  },
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang air mata (bagian 2, Gambaran Yerusalem Baru)",
+        "severity": "minor",
+        "source_quote": "only God can stop the fountain of tears",
+        "suggested_fix": "ganti “menghentikan mata air air mata” menjadi “menghentikan aliran air mata”",
+        "translation_quote": "hanya Allah yang dapat menghentikan mata air air mata"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

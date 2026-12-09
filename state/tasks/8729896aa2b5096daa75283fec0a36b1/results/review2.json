@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "356023aa-194d-4a0a-986b-1dca1ebe630d",
+    "response_id": "chatcmpl-Et0xFmRXg5FVMCEdYaR9X4SttxH72",
+    "usage": {
+      "completion_tokens": 723,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 601,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10753,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9650,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11476
+    }
+  },
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sorcerers paragraph",
+        "severity": "minor",
+        "source_quote": "The Greek word is pharmakeia, meaning “the use of drugs.”",
+        "suggested_fix": "Replace «bruk av narkotika» with «bruk av rusmidler» to avoid narrowing the meaning to narcotics.",
+        "translation_quote": "Det greske ordet er pharmakeia, som betyr «bruk av narkotika»."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

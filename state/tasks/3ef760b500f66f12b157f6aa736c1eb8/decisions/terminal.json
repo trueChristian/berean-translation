@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Иакова 3:5–6, цитата",
+      "severity": "major",
+      "source_quote": "“Even so the tongue is a little member, and boasteth great things.”",
+      "suggested_fix": "Передайте мысль о хвастливости языка, например: «Так и язык — небольшой член, но хвалится великим»; сохраните также последующие части цитаты.",
+      "translation_quote": "«Так и язык — небольшой член, но много делает.»"
+    },
+    {
+      "location": "Стихотворение, предпоследняя строка",
+      "severity": "minor",
+      "source_quote": "“Come unto me, the great Master speaks.”",
+      "suggested_fix": "Замените «Великий Царь» на «Великий Учитель» или другое соответствующее контексту обозначение Master.",
+      "translation_quote": "«Придите ко Мне», — говорит Великий Царь."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

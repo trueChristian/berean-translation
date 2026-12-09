@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Definire il capro espiatorio, paragrafo sulla traduzione letterale\",\"severity\":\"minor\",\"source_quote\":\"“the entire-removal goat”\",\"suggested_fix\":\"«il capro della rimozione completa»\",\"translation_quote\":\"«il capro che rimuove completamente»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 329,
+    "content_evidence_truncated": false,
+    "content_sha256": "40372032a025a80b05ca61aa6351ba02db2b2e857070ccc85b8fd5642a8aa302",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1017,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 913,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11349,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10246,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12366
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

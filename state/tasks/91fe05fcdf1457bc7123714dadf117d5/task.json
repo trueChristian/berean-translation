@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "c6c27c9305bf43a890ec9b5077b3086b",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -68,25 +67,61 @@
         },
         "total_tokens": 5623
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पाँचवाँ अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“We have confused evangelism with revival” and “We have imagined that we had a revival every time a church paid out of debt.”",
-      "suggested_fix": "दोनों जगह “पुनरुत्थान” के बदले “आध्यात्मिक जागृति” लिखें; उदाहरण: “हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है” और “हमने कल्पना की है कि हर बार जब कोई कलीसिया अपना कर्ज़ चुका देती है, तो आध्यात्मिक जागृति आ गई।”",
-      "translation_quote": "“हमने सुसमाचार-प्रचार को पुनरुत्थान समझ लिया है” और “हमने कल्पना की है कि हर बार जब कोई कलीसिया अपना कर्ज़ चुका देती है, तो पुनरुत्थान हो गया।”"
     },
     {
-      "location": "सातवाँ अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“But how could such a prayer produce revival?” and “—and that is revival.”",
-      "suggested_fix": "दोनों जगह “पुनरुत्थान” के बदले “आध्यात्मिक जागृति” लिखें; उदाहरण: “लेकिन ऐसी प्रार्थना से आध्यात्मिक जागृति कैसे आ सकती है?” और “—और यही आध्यात्मिक जागृति है।”",
-      "translation_quote": "“लेकिन ऐसी प्रार्थना से पुनरुत्थान कैसे हो सकता है?” और “—और यही पुनरुत्थान है।”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1093,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 576,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3791,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2688,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4884
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "लेख का अनुच्छेद 3",
+      "severity": "major",
+      "source_quote": "“We have confused evangelism with revival and added numbers to churches already loaded down with members...”",
+      "suggested_fix": "“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और पहले से ही सदस्यों से भरी कलीसियाओं में और सदस्य जोड़ दिए हैं...”",
+      "translation_quote": "“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और उन कलीसियाओं की संख्या बढ़ाई है जो पहले ही ऐसे सदस्यों से भरी हैं...”"
+    },
+    {
+      "location": "लेख का अनुच्छेद 5",
+      "severity": "major",
+      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "“ऐसा ही हो, प्रभु यीशु, आइए; मेरे विरोधी के विरुद्ध मुझे न्याय दिलाइए।”",
+      "translation_quote": "“हाँ, प्रभु यीशु, आइए; मेरे विरोधी से मेरा प्रतिशोध लीजिए।”"
+    },
+    {
+      "location": "लेख का अनुच्छेद 3; शीर्षक",
+      "severity": "minor",
+      "source_quote": "“We have not come experientially to holy desperation, the extremity which is God’s opportunity.”; “Desperation and Revival”",
+      "suggested_fix": "“हम अनुभव के स्तर पर उस पवित्र विकटता तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “विकटता और आध्यात्मिक जागृति”",
+      "translation_quote": "“हम अनुभव के स्तर पर उस पवित्र निराशा तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “निराशा और आध्यात्मिक जागृति”"
+    },
+    {
+      "location": "लेख का अनुच्छेद 7",
+      "severity": "minor",
+      "source_quote": "“When the saints become as desperate as the situation, something will happen!”",
+      "suggested_fix": "“जब संत परिस्थिति जितने ही विकट हालात में पहुँच जाएँगे, तब कुछ होगा!”",
+      "translation_quote": "“जब संत परिस्थिति जितने ही हताश हो जाएँगे, तब कुछ होगा!”"
+    }
+  ],
+  "finished_at": "2026-12-09T02:38:38+00:00",
   "id": "91fe05fcdf1457bc7123714dadf117d5",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "hin",
@@ -175,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +230,7 @@
     "total_reserved_usd": 0.086953,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "877d8e837b153e930f330ee74d650fe2ce78c79898d4f15236077ca1a17ffb8e",
   "translation_model_actual": "gpt-6-luna"

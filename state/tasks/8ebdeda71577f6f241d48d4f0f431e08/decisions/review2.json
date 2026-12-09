@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "1 Tim. 2:9 quotation; repeated in section “2. De Schrift”",
+      "severity": "minor",
+      "source_quote": "“with shamefacedness and sobriety”",
+      "suggested_fix": "Vervang “met schaamte en ingetogenheid” door bijvoorbeeld “met zedigheid en ingetogenheid” in beide citaten.",
+      "translation_quote": "“met schaamte en ingetogenheid”"
+    },
+    {
+      "location": "Closing signature",
+      "severity": "minor",
+      "source_quote": "“Dear Sisters, your affectionate brother in Christ,”",
+      "suggested_fix": "Vervang “uw u liefhebbende broeder in Christus” door “uw liefhebbende broeder in Christus”.",
+      "translation_quote": "“Geliefde zusters, uw u liefhebbende broeder in Christus,”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

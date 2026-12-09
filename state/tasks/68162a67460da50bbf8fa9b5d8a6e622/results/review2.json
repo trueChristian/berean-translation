@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cba5adb1-282f-49bb-a9a4-75fe5d909138",
+    "response_id": "chatcmpl-Et0xQT5qxXrR7JcOKDAAi4gfxuTCe",
+    "usage": {
+      "completion_tokens": 1079,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 921,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12986,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11883,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14065
+    }
+  },
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "minor",
+        "source_quote": "“some new art or science”",
+        "suggested_fix": "“کسی نئے فن یا علم”",
+        "translation_quote": "“کوئی نئی صنعت یا علم”"
+      },
+      {
+        "location": "List item: being above fellow creatures",
+        "severity": "minor",
+        "source_quote": "“to command the bows and respect of other people”",
+        "suggested_fix": "“دوسرے لوگوں سے تعظیم کے لیے جھکنے اور احترام کا مطالبہ کرنا”",
+        "translation_quote": "“دوسرے لوگوں سے تعظیم اور احترام پانا”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:25+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 4문단\",\"severity\":\"major\",\"source_quote\":\"“We have acted as though we felt better about our religion every time a scientist spoke favorably of it, instead of letting God be true if Science never spoke in His behalf.”\",\"suggested_fix\":\"“과학자가 우리 신앙을 호의적으로 말할 때마다 종교를 더 편하게 여기는 듯 행동했습니다. 과학이 하나님을 대변하지 않더라도 하나님은 참되시다고 여겼어야 했습니다.”\",\"translation_quote\":\"“과학자가 우리 신앙을 호의적으로 말할 때마다 종교를 더 편하게 여기는 듯 행동했고, 과학이 하나님을 대변하지 않더라도 하나님은 참되시다고 믿도록 맡기지 않았습니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 818,
+    "content_evidence_truncated": false,
+    "content_sha256": "f72d5c9e2281a4705389a8ed63a0b86aae67c499757440ff571979666ba1ba3a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3647,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2544,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4304
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

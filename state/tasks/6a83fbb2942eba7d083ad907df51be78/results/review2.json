@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10bc8e49-27b8-47d2-8433-5a1cb878bb85",
+    "response_id": "chatcmpl-Et0xZONckvNOdt1HvjlYwVpexJxnJ",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 511,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2671
+    }
+  },
+  "received_at": "2026-12-09T02:38:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "minor",
+        "source_quote": "Not to be copyrighted.",
+        "suggested_fix": "Να μην κατοχυρωθεί με πνευματικά δικαιώματα.",
+        "translation_quote": "Να μη κατοχυρωθεί με πνευματικά δικαιώματα."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

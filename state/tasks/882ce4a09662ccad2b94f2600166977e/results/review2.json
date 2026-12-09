@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ba4312be-d8dc-46a5-b799-8bb76bf09e76",
+    "response_id": "chatcmpl-Et1SMjV3yliqpcM8ctibsOpe02YJ3",
+    "usage": {
+      "completion_tokens": 698,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 573,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5687,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4584,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6385
+    }
+  },
+  "received_at": "2026-12-09T02:38:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Educate your daughter…”",
+        "severity": "minor",
+        "source_quote": "“Teach her the beauty of God’s plan for marriage and raising a family”",
+        "suggested_fix": "“Lær henne om skjønnheten i Guds plan for ekteskap og det å stifte familie”",
+        "translation_quote": "“Lær henne om skjønnheten i Guds plan for ekteskap og familie”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

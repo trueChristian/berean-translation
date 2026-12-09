@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"In the opening editorial note; quoted prophecy about swords and war\",\"severity\":\"major\",\"source_quote\":\"“Nation will not take up sword against nation, nor will they train for war anymore.”\",\"suggested_fix\":\"Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’\",\"translation_quote\":\"‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’\"},{\"location\":\"Quoted passages after Isaiah 60:2-4; final quotation\",\"severity\":\"major\",\"source_quote\":\"“Nation will not take up sword against nation, nor will they train for war anymore.”\",\"suggested_fix\":\"Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’\",\"translation_quote\":\"‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’\"},{\"location\":\"Section 2, paragraph beginning “Kortom”\",\"severity\":\"minor\",\"source_quote\":\"“the great apostasy occasioning it”\",\"suggested_fix\":\"Herformuleer ‘De grote afval die daarop volgde’ zodat de causale relatie uit de bron behouden blijft, bijvoorbeeld ‘de grote afval die daartoe aanleiding gaf’.\",\"translation_quote\":\"‘De grote afval die daarop volgde’\"},{\"location\":\"Opening editorial note, paragraph about the early revivals\",\"severity\":\"minor\",\"source_quote\":\"“the progress in the early revivals of the 1900s”\",\"suggested_fix\":\"Gebruik ‘de vooruitgang van de vroege opwekkingen in de twintigste eeuw’ als hier de vroege opwekkingen van de 20e eeuw worden bedoeld.\",\"translation_quote\":\"‘de vooruitgang van de vroege opwekkingen in de jaren 1900’\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2006,
+    "content_evidence_truncated": false,
+    "content_sha256": "d061bbaf44e68b651693dd98fb87ddd64cecefc6107623fc810962cbf2eb682b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1116,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 648,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10784,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9681,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11900
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

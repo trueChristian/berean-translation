@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea over de verhouding tussen kerk en overheid\",\"severity\":\"minor\",\"source_quote\":\"“Many churches tried to find their way on a fine line between the separation of church and state and submitting themselves to the civil authorities out of respect.”\",\"suggested_fix\":\"“Veel kerken probeerden een precair evenwicht te vinden tussen de scheiding van kerk en staat en onderwerping aan de burgerlijke overheid uit respect.”\",\"translation_quote\":\"“Veel kerken probeerden een precair evenwicht te vinden tussen de scheiding van kerk en staat en het uit respect onderwerpen aan de burgerlijke overheid.”\"},{\"location\":\"Alinea over de geboden om elkaar lief te hebben en te dienen\",\"severity\":\"minor\",\"source_quote\":\"“confess your faults one to another”\",\"suggested_fix\":\"“elkaar je fouten belijden”\",\"translation_quote\":\"“elkaar uw zonden te belijden”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 949,
+    "content_evidence_truncated": false,
+    "content_sha256": "58c7a46bd98f149fbd908e06dc1a219bdb5445f1847654f019ba88c93d8f3bbf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 917,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8667,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7564,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9584
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

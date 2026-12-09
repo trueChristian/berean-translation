@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "minor",
+      "source_quote": "Not to be copyrighted.",
+      "suggested_fix": "Να μην κατοχυρωθεί με πνευματικά δικαιώματα.",
+      "translation_quote": "Να μη κατοχυρωθεί με πνευματικά δικαιώματα."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

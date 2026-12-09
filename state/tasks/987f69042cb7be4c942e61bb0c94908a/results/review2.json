@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a897841e-c9c8-49db-99a7-600629901665",
+    "response_id": "chatcmpl-Et1R7B39H1EP6uOjXrZHshUrdp8ij",
+    "usage": {
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 862,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11383,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 11380
+      },
+      "total_tokens": 12398
+    }
+  },
+  "received_at": "2026-12-09T02:38:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Scripture quotation in the second promise (Psalms 103:13–18)",
+        "severity": "major",
+        "source_quote": "“Like as a father pitieth his children … –Psalms 103:13 – 18.”",
+        "suggested_fix": "В конце цитаты укажите ссылку «Псалтирь 103:13–18», сохранив номера главы и стихов оригинала.",
+        "translation_quote": "«Как отец милует сынов…» — Псалтирь 102:13–18."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

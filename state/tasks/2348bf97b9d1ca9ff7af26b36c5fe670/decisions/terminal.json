@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning «Το δοχείο τρίφτηκε»",
+      "severity": "major",
+      "source_quote": "The pot got scrubbed and bleached again,",
+      "suggested_fix": "Το δοχείο τρίφτηκε και καθαρίστηκε ξανά με χλωρίνη,",
+      "translation_quote": "Το δοχείο τρίφτηκε και ξαναλευκάνθηκε,"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

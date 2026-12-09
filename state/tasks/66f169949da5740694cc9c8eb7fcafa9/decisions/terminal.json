@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section « Sur le champ de mission », paragraphe décrivant les Karenes",
+      "severity": "major",
+      "source_quote": "“fancifully constructed bags, enclosing the hair, and suspended from the back part of the head”",
+      "suggested_fix": "Remplacer « des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête » par « des sacs ouvragés contenant les cheveux et suspendus à l’arrière de la tête » afin de ne pas suggérer des sacs imaginaires.",
+      "translation_quote": "« des sacs de fantaisie contenant les cheveux et suspendus à l’arrière de la tête »"
+    },
+    {
+      "location": "HTML, « Décision », paragraphe commençant « Assurément, vous ne pouvez plus tenir »",
+      "severity": "major",
+      "source_quote": "“The ornaments you are removing, though useless, and worse than useless, in their present state”",
+      "suggested_fix": "Remplacer « bien qu’inutiles, et même nuisibles, dans leur état actuel » par « bien qu’inutiles, et même pires qu’inutiles, dans leur état actuel » : le texte source souligne qu’ils sont plus que simplement nuisibles.",
+      "translation_quote": "« Les ornements que vous enlevez, bien qu’inutiles, et même nuisibles, dans leur état actuel »"
+    },
+    {
+      "location": "HTML, « Fausse humilité », second paragraphe",
+      "severity": "major",
+      "source_quote": "“The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.”",
+      "suggested_fix": "Remplacer « Les personnes enjouées et à la mode » par « Les personnes mondaines et à la mode » ; ici, “gay” désigne les personnes attachées aux plaisirs mondains, non des personnes enjouées.",
+      "translation_quote": "« Les personnes enjouées et à la mode »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

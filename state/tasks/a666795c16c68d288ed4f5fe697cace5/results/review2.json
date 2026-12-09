@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0843d570-1839-4eeb-b59b-4fb373c573fb",
+    "response_id": "chatcmpl-Et0xSgQiO9Qc1k7FY0JSqqmpfusmE",
+    "usage": {
+      "completion_tokens": 880,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12819,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11716,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13699
+    }
+  },
+  "received_at": "2026-12-09T02:38:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "publication-note",
+        "severity": "minor",
+        "source_quote": "This article ... has been set to modern English and slightly abridged.",
+        "suggested_fix": "Makala hii ni sura ya 17 ya kitabu cha Law, <em>A Serious Call to a Devout and Holy Life</em>. Imewekwa katika Kiingereza cha kisasa na kufupishwa kidogo.",
+        "translation_quote": "Toleo la Kiingereza limewekwa katika Kiingereza cha kisasa na kufupishwa kidogo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

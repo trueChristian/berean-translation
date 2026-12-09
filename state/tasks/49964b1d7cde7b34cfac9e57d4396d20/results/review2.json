@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cf2e41fe-94f6-41e6-9b35-607b65b11e07",
+    "response_id": "chatcmpl-Et0xZPuQQWHR6H2XRLTg9swJZ1RUZ",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 447,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3726,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2623,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4323
+    }
+  },
+  "received_at": "2026-12-09T02:38:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: first paragraph, first occurrence of the book title; also the later paragraphs beginning «Μεγάλο μέρος», «Το … εμπλουτίζεται» and the first paragraph inside <aside>",
+        "severity": "minor",
+        "source_quote": "<em>A Change of Allegiance</em>",
+        "suggested_fix": "Use the feminine article to agree with «Αλλαγή»: «η <em>Αλλαγή αφοσίωσης</em>» at each occurrence.",
+        "translation_quote": "το <em>Αλλαγή αφοσίωσης</em>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

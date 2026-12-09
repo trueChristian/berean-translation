@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:28+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stycket som börjar ”Johannes beskriver Jesu försoningsverk på liknande sätt”\",\"severity\":\"minor\",\"source_quote\":\"“These are not really words in English”\",\"suggested_fix\":\"Ändra till ”Det är inga riktiga ord på svenska” så att kommentaren stämmer med de svenska nybildningarna i meningen.\",\"translation_quote\":\"”Det är inga riktiga ord på engelska”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 454,
+    "content_evidence_truncated": false,
+    "content_sha256": "a5c69bdf2dde3b11768e3267b78a2ac6070766175f4a8a84a5f91eb54621b486",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 609,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11209,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10106,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11946
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

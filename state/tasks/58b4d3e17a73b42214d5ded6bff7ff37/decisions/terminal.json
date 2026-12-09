@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “בזמנים האלה אנו” (Job 5:14 quotation)",
+      "severity": "major",
+      "source_quote": "“grope in the noonday as in the night”",
+      "suggested_fix": "Replace “וימששו בצהריים כיום” with “וימששו בצהריים כבלילה” to preserve the comparison to night.",
+      "translation_quote": "“וימששו בצהריים כיום”"
+    },
+    {
+      "location": "Paragraph beginning “כשחזונו אפוף ענן” (1 Kings 19:11–13 quotation)",
+      "severity": "major",
+      "source_quote": "“and after the wind an earthquake; but the LORD was not in the earthquake”",
+      "suggested_fix": "Replace “ואחרי הרוח רעש; לא ברעש יהוה” with “ואחרי הרוח רעידת אדמה; אך יהוה לא היה ברעידת האדמה” (and make the corresponding change in the next occurrence of “ואחרי הרעש”).",
+      "translation_quote": "“ואחרי הרוח רעש; לא ברעש יהוה. ואחרי הרעש אש”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

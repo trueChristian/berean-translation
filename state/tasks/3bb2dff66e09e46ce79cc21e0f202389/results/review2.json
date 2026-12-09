@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "42b71081-f333-4d18-8e15-def7fbc34b42",
+    "response_id": "chatcmpl-Et1P5kkfYDjYWYmKSJ96NAsdeIc53",
+    "usage": {
+      "completion_tokens": 831,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10954,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 10951
+      },
+      "total_tokens": 11785
+    }
+  },
+  "received_at": "2026-12-09T02:38:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section « 2. Le bien que la prière apportera », quotation about those who seek God",
+        "severity": "minor",
+        "source_quote": "“Your heart shall live that seek God”",
+        "suggested_fix": "« Que votre cœur vive, vous qui cherchez Dieu »",
+        "translation_quote": "« Que votre cœur vive à toujours ! Vous qui cherchez l’Éternel »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

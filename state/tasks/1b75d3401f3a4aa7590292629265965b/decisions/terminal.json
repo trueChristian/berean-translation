@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 5, quoted prayer",
+      "severity": "major",
+      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "«Ja, kom, Herre Jesus; gi meg rett mot min motstander.»",
+      "translation_quote": "«Ja, kom, Herre Jesus; hevn meg på min motstander.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

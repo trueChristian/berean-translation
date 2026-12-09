@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Comparison list, first column, fourth item",
+      "severity": "minor",
+      "source_quote": "Drew souls into the Kingdom of God",
+      "suggested_fix": "Aliwavuta nafsi za watu kwenye Ufalme wa Mungu",
+      "translation_quote": "Aliwavuta watu kwenye Ufalme wa Mungu"
+    },
+    {
+      "location": "Comparison list, first column, fifth item",
+      "severity": "minor",
+      "source_quote": "Demanded of himself",
+      "suggested_fix": "Alijidai mengi",
+      "translation_quote": "Alijitwisha mengi"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "07a14d2b-d9b0-40ee-8a5c-a89a64419c7b",
+    "response_id": "chatcmpl-Et0xOmHVTEaEqdNRIACdIslyffjd4",
+    "usage": {
+      "completion_tokens": 664,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 552,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4098,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2995,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4762
+    }
+  },
+  "received_at": "2026-12-09T02:38:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "“the two other families who were visiting while we were there”",
+        "suggested_fix": "“die twee ander gesinne wat ook daar gekuier het terwyl ons daar was”",
+        "translation_quote": "“die twee ander gesinne was wat ons besoek het terwyl ons daar was”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

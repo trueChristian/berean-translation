@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e313a9f2-8894-4f49-9108-fb23ff63776b",
+    "response_id": "chatcmpl-Et0xt7DHwUyQjeos4KdT6gjducQyb",
+    "usage": {
+      "completion_tokens": 999,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 813,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5690,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4587,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6689
+    }
+  },
+  "received_at": "2026-12-09T02:38:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, sentence beginning “Paul cautions young Timothy…”",
+        "severity": "major",
+        "source_quote": "Paul cautions young Timothy concerning worldly gain calling it …hurtful lusts, which drown men in destruction and perdition",
+        "suggested_fix": "פאולוס מזהיר את טימותיאוס הצעיר מפני רווח עולמי, ומכנה אותו …תאוות מזיקות, המטביעות את בני האדם בהרס ובאבדון",
+        "translation_quote": "פאולוס מזהיר את טימותיאוס הצעיר מפני רווח עולמי, וקורא לו לכך …תאוות מזיקות, המטביעות את בני האדם בהרס ובאבדון"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

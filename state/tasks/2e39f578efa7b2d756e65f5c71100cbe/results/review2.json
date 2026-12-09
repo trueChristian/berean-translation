@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "078a78cb-4af6-4522-b4d2-019189dc1b0e",
+    "response_id": "chatcmpl-Et0xQ5FSF9TW77d3usiFuGm2xDUUp",
+    "usage": {
+      "completion_tokens": 540,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 366,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2286,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1183,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2826
+    }
+  },
+  "received_at": "2026-12-09T02:38:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, question 6",
+        "severity": "major",
+        "source_quote": "Am I self-conscious, self-pitying, or self-justifying?",
+        "suggested_fix": "Bin ich übermäßig auf mich selbst fixiert, selbstmitleidig oder selbstgerecht?",
+        "translation_quote": "Bin ich selbstbezogen, selbstmitleidig oder selbstgerecht?"
+      },
+      {
+        "location": "HTML, question 13",
+        "severity": "minor",
+        "source_quote": "Do I disobey God in anything?",
+        "suggested_fix": "Ungehorsam ich Gott in irgendeiner Sache? → Gehorche ich Gott in irgendeiner Sache nicht?",
+        "translation_quote": "Ungehorsam ich Gott in irgendeiner Sache?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

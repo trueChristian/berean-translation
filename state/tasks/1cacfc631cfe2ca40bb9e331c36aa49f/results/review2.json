@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fcb3d0e8-99d1-496a-b950-495d2aadd096",
+    "response_id": "chatcmpl-Et10eYSjWRXFLGbNQrIbKLoIYnuBH",
+    "usage": {
+      "completion_tokens": 423,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13195,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12092,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13618
+    }
+  },
+  "received_at": "2026-12-09T02:38:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Beslut, första stycket",
+        "severity": "major",
+        "source_quote": "“The ornaments you are removing, though useless, and worse than useless, in their present state, can be so disposed of as to feed the hungry, clothe the naked, relieve the sick, enlighten the dark minded, disseminate the Holy Scriptures, spread the glorious gospel throughout the world.”",
+        "suggested_fix": "De prydnader ni tar av er kan, fastän de är värdelösa och i sitt nuvarande skick värre än värdelösa, säljas eller på annat sätt omsättas så att de kan ge mat åt hungriga, kläder åt nakna, lindring åt sjuka och upplysning åt de okunniga, samt bidra till att sprida den heliga Skrift och det härliga evangeliet över hela världen.",
+        "translation_quote": "“De prydnader ni tar av er kan, fastän de är värdelösa och i sitt nuvarande skick värre än värdelösa, användas till att ge mat åt hungriga, kläder åt nakna, lindring åt sjuka, upplysning åt de okunniga, sprida den heliga Skrift och föra det härliga evangeliet ut över världen.”"
+      },
+      {
+        "location": "Falsk ödmjukhet, första stycket",
+        "severity": "major",
+        "source_quote": "“there is more danger of being proud of plain dress and other modes of self-denial, than of fashionable attire and self-indulgence.”",
+        "suggested_fix": "…att det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse.",
+        "translation_quote": "…att det är större risk att bli högmodig över enkel klädsel och andra former av självförsakelse än över moderiktiga kläder och självförsakelse."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

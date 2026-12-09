@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"الفقرة السادسة\",\"severity\":\"minor\",\"source_quote\":\"We have since been on a bit of a sabbatical.\",\"suggested_fix\":\"ومنذ ذلك الحين ونحن في إجازة تفرغ قصيرة.\",\"translation_quote\":\"ومنذ ذلك الحين ونحن في فترة استراحة قصيرة.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 378,
+    "content_evidence_truncated": false,
+    "content_sha256": "5950ea7564fe80f3d97cc8c8570e62b26ca15cdd81db88cebe8caaa7628ad11c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 608,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 4000
+      },
+      "total_tokens": 4611
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

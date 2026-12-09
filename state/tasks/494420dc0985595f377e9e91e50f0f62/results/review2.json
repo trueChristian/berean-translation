@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "82c5ecf6-2aaf-4c8e-9ac2-d3515415ac55",
+    "response_id": "chatcmpl-Et0xXJML2I92uh0M0gA5xDMtPSdlr",
+    "usage": {
+      "completion_tokens": 886,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11230,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10127,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12116
+    }
+  },
+  "received_at": "2026-12-09T02:38:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Scripture quotation in the final list, Acts 2:39",
+        "severity": "major",
+        "source_quote": "“For the promise is unto you, and to your children, and to all that are afar off, even as many as the Lord our God shall call”",
+        "suggested_fix": "«لأن الموعد هو لكم ولأولادكم ولكل الذين على بُعد، كل من يدعوهم الرب إلهنا»",
+        "translation_quote": "«لأن الموعد هو لكم ولأولادكم ولكل الذين على بُعد، كل من يدعوه الرب إلهنا»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

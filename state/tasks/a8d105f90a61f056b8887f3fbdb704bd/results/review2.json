@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4aa096cc-a176-4615-b7d3-78e1eb52b798",
+    "response_id": "chatcmpl-Et0xwqc5salXhWIbUzOG1DL4wNnPu",
+    "usage": {
+      "completion_tokens": 1095,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 911,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12332
+    }
+  },
+  "received_at": "2026-12-09T02:38:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Blood of Jesus Christ; To Speak with Our Mouth (Revelation 12 quotations)",
+        "severity": "minor",
+        "source_quote": "“They overcame him by the blood of the Lamb.” / “They overcame him by the word of their testimony.”",
+        "suggested_fix": "For grammatical agreement, use «وہ برّے کے خون کے وسیلے سے اس پر غالب آئے» and «وہ اپنی گواہی کے کلام کے وسیلے سے اس پر غالب آئے» in the two quotations.",
+        "translation_quote": "”انہوں نے برّے کے خون کے وسیلے سے اس پر غالب آئے۔“ / ”انہوں نے اپنی گواہی کے کلام کے وسیلے سے اس پر غالب آئے۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

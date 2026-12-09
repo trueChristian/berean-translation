@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7eed2b5-910c-475f-b889-c8aeb2daf5be",
+    "response_id": "chatcmpl-Et1U0NCE4baSemtxFysK1ntI293Ru",
+    "usage": {
+      "completion_tokens": 1129,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 849,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13829,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12726,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14958
+    }
+  },
+  "received_at": "2026-12-09T02:38:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "مشن کے میدان میں، 1 تیمتھیس 2:9 کا اقتباس؛ یہی عبارت دوبارہ «2. صحیفہ» میں بھی آتی ہے",
+        "severity": "major",
+        "source_quote": "“not with broidered hair, or gold, or pearls, or costly array.”",
+        "suggested_fix": "دونوں مقامات پر «گندھے ہوئے بالوں» کو «گندھی ہوئی چوٹیوں» یا «آراستہ بالوں» سے بدلیں، تاکہ عبارت کے معنی «broidered hair» کے مطابق ہوں۔",
+        "translation_quote": "«نہ کہ گندھے ہوئے بالوں، سونے، موتیوں یا قیمتی لباس سے۔»"
+      },
+      {
+        "location": "عنوان",
+        "severity": "minor",
+        "source_quote": "A DESPERATE APPEAL FOR MODESTY",
+        "suggested_fix": "«حیا کے لیے ایک پُر زور اپیل» کو «حیا کے لیے ایک بے تابانہ اپیل» یا اسی مفہوم کی عبارت سے بدلیں، تاکہ «desperate» کا مفہوم بھی آئے۔",
+        "translation_quote": "حیا کے لیے ایک پُر زور اپیل"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d0d77a27-1ee8-4faf-8279-147137735c5e",
+    "response_id": "chatcmpl-Et109QRwFylNfPcMhbFQQoqGct7Fd",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 693,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13655,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12552,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14575
+    }
+  },
+  "received_at": "2026-12-09T02:38:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Editorial introduction, paragraph 2",
+        "severity": "major",
+        "source_quote": "Adoniram Judson was a pioneering, cross-cultural missionary like none other.",
+        "suggested_fix": "Adoniram Judson alikuwa mmishonari mwanzilishi aliyefanya kazi katika tamaduni tofauti, kama hakuna mwingine.",
+        "translation_quote": "Adoniram Judson alikuwa mmishonari wa utangulizi, aliyefanya kazi katika tamaduni tofauti, kama hakuna mwingine."
+      },
+      {
+        "location": "Decision paragraph",
+        "severity": "minor",
+        "source_quote": "tearing away your ribbons, and ruffles, and superfluities of headdress",
+        "suggested_fix": "mkizirarua riboni na mikunjo ya mapambo ya mavazi, na kuondoa mapambo ya ziada ya kichwani",
+        "translation_quote": "mkizirarua riboni, mapambo ya mikono na vitu vya ziada vya mapambo ya kichwani"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}
