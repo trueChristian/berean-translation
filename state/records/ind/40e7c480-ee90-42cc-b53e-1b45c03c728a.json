@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Review report is incomplete; all returned findings are retained for owner attention",
       "task": "b88b8b72c6019777d3e9586d4a1a72a3"
+    },
+    {
+      "at": "2026-12-09T19:56:15+00:00",
+      "campaign": "auto-183b7097d9ded3eefaf9b3749c1017916361efaa1d296c8a15d9ed4e109ca0b3",
+      "event": "automatic_requested",
+      "previous_task": "b88b8b72c6019777d3e9586d4a1a72a3",
+      "task": "5136927102f65114c71cf7d049bd59f0"
     }
   ],
   "language": "ind",
-  "latest_task": "b88b8b72c6019777d3e9586d4a1a72a3",
+  "latest_task": "5136927102f65114c71cf7d049bd59f0",
   "published": null
 }
