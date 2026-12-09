@@ -5,11 +5,82 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "30e289597b524808a397d6e48706308f",
   "campaign": "auto-6cce31bfca39d323f6546db1534ae3506da144e02dd7162386cca6f51d5689b9",
   "created_at": "2026-12-04T12:58:49+00:00",
-  "events": [],
-  "findings": [],
+  "events": [
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1177,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 107,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5937,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4834,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7114
+      }
+    }
+  ],
+  "failure_kind": "structured_response",
+  "findings": [
+    {
+      "location": "html, avsnittet om Emmaus, sitatet fra Lukas 24:28–29",
+      "severity": "major",
+      "source_quote": "Jesus …made as though he would have gone further.",
+      "suggested_fix": "Erstatt «…skjønte han som om han ville gå videre» med «…lot Jesus som om han ville gå videre».",
+      "translation_quote": "…skjønte han som om han ville gå videre."
+    },
+    {
+      "location": "html, sjette salmevers, linje 2",
+      "severity": "major",
+      "source_quote": "What but Thy grace can foil the tempter’s power?",
+      "suggested_fix": "Endre linjen til «Hva annet enn Din nåde kan slå tilbake fristerens makt?»",
+      "translation_quote": "Hva annet enn Din nåde kan slå tilbake fristelsens makt?"
+    },
+    {
+      "location": "html, åttende salmevers, linje 3",
+      "severity": "major",
+      "source_quote": "Heaven’s morning breaks, and earth’s vain shadows flee:",
+      "suggested_fix": "Endre linjen til «Himmelens morgen bryter frem, og jordens tomme skygger flykter:». «Vain» betyr her tomme eller forgjengelige, ikke troløse.",
+      "translation_quote": "Himmelen morgen bryter frem, og jordens troløse skygger flykter:"
+    },
+    {
+      "location": "html, avsnittet om prekenen 4. september 1847",
+      "severity": "minor",
+      "source_quote": "if I may hope to impress it upon you ... by a timely appreciation and dependance on the death of Christ",
+      "suggested_fix": "Erstatt «hvis jeg kan håpe å få trykke det på dere» med «om jeg kan håpe å innprente dette hos dere», og «ved en rettidig erkjennelse og avhengighet av Kristi død» med «ved i tide å erkjenne betydningen av Kristi død og sette deres lit til den».",
+      "translation_quote": "hvis jeg kan håpe å få trykke det på dere ... ved en rettidig erkjennelse og avhengighet av Kristi død"
+    },
+    {
+      "location": "html, tredje salmevers, linje 3",
+      "severity": "minor",
+      "source_quote": "Familiar, condescending, patient, free,",
+      "suggested_fix": "Erstatt «kjærlig, nedbøyd» med «fortrolig, som bøyer Deg ned til oss» for å uttrykke nærhet og villighet til å møte menneskene, snarere enn nedtrykthet.",
+      "translation_quote": "kjærlig, nedbøyd, tålmodig, fri,"
+    },
+    {
+      "location": "html, biografiske avsnitt og sjuende og åttende salmevers",
+      "severity": "minor",
+      "source_quote": "was in comparative poverty; toiling as a pastor; tears no bitterness; Where is death’s sting?; Shine through the gloom",
+      "suggested_fix": "Rett «levde i forholdsvis fattigdom» til «levde i relativ fattigdom»; «tilbrakte de siste 23 årene av sitt liv, slitsomt virke som pastor» til «tilbrakte de siste 23 årene av sitt liv i hardt arbeid som pastor»; «tårer ingen bitre smak» til «tårer ingen bitter smak»; «Hvor er døden brodd?» til «Hvor er dødens brodd?»; og «Skinne gjennom mørket» til «Skinn gjennom mørket».",
+      "translation_quote": "levde i forholdsvis fattigdom; tilbrakte de siste 23 årene av sitt liv, slitsomt virke som pastor; tårer ingen bitre smak; Hvor er døden brodd?; Skinne gjennom mørket"
+    },
+    {
+      "location": "html, siste oppsummerende avsnitt",
+      "severity": "minor",
+      "source_quote": "to touch and minister the Gospel to those poor people among whom he lived",
+      "suggested_fix": "Erstatt «som rørte ved og tjente evangeliet til de fattige menneskene han levde blant» med «som berørte de fattige menneskene han levde blant, og tjente dem med evangeliet».",
+      "translation_quote": "som rørte ved og tjente evangeliet til de fattige menneskene han levde blant"
+    }
+  ],
   "id": "9cfe4a375823c9f5a180e11fa25a2c1e",
   "issue_id": "1a7070c9-fd4f-546b-a220-f267ddb8cf5f",
   "language": "nob",
@@ -98,11 +169,13 @@
     }
   },
   "protected": false,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/4edc62ec40603cbb629a5274f380a8df79d2ef113be92eb5013535a57f3d95a9.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "review1",
     "max_candidate_bytes": 120000,
@@ -115,7 +188,7 @@
     "total_reserved_usd": 0.722478,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 0,
   "translation_key": "79b5e55e7fb97aab3761e2459a9fb23bb81c9f448b930a8dba60f876efb6606b",
   "translation_model_actual": "gpt-5-mini-2025-08-07"
