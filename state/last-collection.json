@@ -1,18 +1,18 @@
 {
   "collection": {
-    "batches_collected": 0,
-    "batches_submitted": 2,
+    "batches_collected": 2,
+    "batches_submitted": 1,
     "discover_source": false,
     "poll_interval_seconds": 60,
     "stop_reason": "wait_budget_exhausted",
-    "submitted_batches": 8,
-    "tasks_created": 79,
+    "submitted_batches": 7,
+    "tasks_created": 0,
     "ticks": 3,
-    "translations_published": 0,
+    "translations_published": 113,
     "wait_budget_seconds": 600
   },
-  "completed_at": "2026-12-09T17:38:46+00:00",
-  "newly_published": 0,
+  "completed_at": "2026-12-09T18:03:18+00:00",
+  "newly_published": 113,
   "operation": "collect",
-  "started_at": "2026-12-09T17:28:38+00:00"
+  "started_at": "2026-12-09T17:53:09+00:00"
 }
