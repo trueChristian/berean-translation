@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 9514
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 579,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 497,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6624,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5521,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7203
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Orodha ya kwanza, aya ya pili",
-      "severity": "major",
-      "source_quote": "Jas. 1: 2627",
-      "suggested_fix": "Badilisha rejea iwe “Yak. 1:26–27”.",
-      "translation_quote": "Yak. 1: 2627"
-    },
-    {
-      "location": "Orodha ya pili, aya ya pili",
-      "severity": "major",
-      "source_quote": "Matt. 111 :29",
-      "suggested_fix": "Badilisha rejea iwe “Mt. 11:29”.",
-      "translation_quote": "Mt. 111 :29"
-    },
-    {
-      "location": "Orodha ya tatu, aya ya tatu",
-      "severity": "major",
-      "source_quote": "11 Cor. 3:3",
-      "suggested_fix": "Badilisha rejea iwe “2 Kor. 3:3”.",
-      "translation_quote": "11 Kor. 3:3"
+      "location": "Conclusion, final paragraph",
+      "severity": "minor",
+      "source_quote": "though they have and do all those things",
+      "suggested_fix": "hata wawe na kufanya mambo hayo yote",
+      "translation_quote": "hata wawe na na kufanya mambo hayo yote"
     }
   ],
+  "finished_at": "2026-12-09T22:52:48+00:00",
   "id": "d5ea9ece241e863d74a4ae5fc61a5d5b",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swa",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.088815,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

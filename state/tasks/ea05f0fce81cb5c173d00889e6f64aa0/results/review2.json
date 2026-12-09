@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "88e7a4d2-ec7d-41a6-b2ae-34a5b1c84bee",
+    "response_id": "chatcmpl-EtKXorayntuB5R2X2CJYvRCvTqG91",
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4312
+    }
+  },
+  "received_at": "2026-12-09T22:52:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sista stycket",
+        "severity": "major",
+        "source_quote": "“Let the drunkard to whom the dramatic entertainment has been God’s link in the chain of the conversion, stand up!”",
+        "suggested_fix": "“Låt drinkaren, för vilken den dramatiska underhållningen har varit Guds länk i omvändelsens kedja, träda fram!”",
+        "translation_quote": "“Låt drinkaren, för vilken den dramatiska underhållningen blev en länk i omvändelsens kedja, träda fram!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

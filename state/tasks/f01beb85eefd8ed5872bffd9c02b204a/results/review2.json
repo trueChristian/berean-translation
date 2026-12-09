@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "85163127-bf39-4d29-a4b9-2a399e409f0e",
+    "response_id": "chatcmpl-EtKXe61lSk9lCwSbGk9VB4rgAHjKD",
+    "usage": {
+      "completion_tokens": 561,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 445,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4711,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3608,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5272
+    }
+  },
+  "received_at": "2026-12-09T22:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "Yet we are commanded to “grow in the grace and knowledge of the Lord Jesus Christ.”",
+        "suggested_fix": "No entanto, somos ordenados a “crescer na graça e no conhecimento do Senhor Jesus Cristo”.",
+        "translation_quote": "No entanto, somos exortados a “crescer na graça e no conhecimento do Senhor Jesus Cristo”."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

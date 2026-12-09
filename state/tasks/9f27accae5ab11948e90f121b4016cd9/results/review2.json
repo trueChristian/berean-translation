@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "12a82078-423f-4c82-bdec-345cf54b8a2a",
+    "response_id": "chatcmpl-EtKXCvbGd610MHDuyeqwLin86I0Qy",
+    "usage": {
+      "completion_tokens": 988,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 858,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7006,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5903,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7994
+    }
+  },
+  "received_at": "2026-12-09T22:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Λίγο μετά από αυτό το περιστατικό”, Bunyan’s quoted account",
+        "severity": "minor",
+        "source_quote": "“I was nothing but a poor painted hypocrite”",
+        "suggested_fix": "«Δεν ήμουν παρά ένας φτωχός, επιχρισμένος υποκριτής»",
+        "translation_quote": "«Δεν ήμουν παρά ένας φτωχός, καλοβαμμένος υποκριτής»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

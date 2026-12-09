@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lyrics, stanza 9, line 1",
+      "severity": "major",
+      "source_quote": "Ten thousand thousand precious gifts",
+      "suggested_fix": "Centinaia di milioni di doni preziosi",
+      "translation_quote": "Dieci milioni di doni preziosi"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

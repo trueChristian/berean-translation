@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6827
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 620,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 582,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4976,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3873,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5596
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “De apostel geeft de remedie”, sentence listing Christ’s roles",
-      "severity": "major",
-      "source_quote": "He is the Author and Finisher of our faith.",
-      "suggested_fix": "Hij is de Grondlegger en Voleinder van ons geloof.",
-      "translation_quote": "Hij is de Voleinder en Voleinder van ons geloof."
-    },
-    {
-      "location": "Paragraph beginning “De apostel geeft de remedie”, sentence describing Christ as the Reward",
-      "severity": "minor",
-      "source_quote": "The Reward to Whom we look for all things that were done through Him and unto Him.",
-      "suggested_fix": "De Beloning op wie wij zien voor alles wat door Hem en tot Hem is gedaan.",
-      "translation_quote": "De Beloning van wie wij alles verwachten wat door Hem en voor Hem is gedaan."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:50+00:00",
   "id": "dd7762642d05b3402ed578d26f6e2fec",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "nld",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087925,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

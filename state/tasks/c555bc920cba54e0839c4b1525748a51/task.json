@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 9388
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 650,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 612,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6482,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5379,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7132
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, section «Святость — это соответствие Божьим законам и заповедям», paragraph beginning «Когда все Божьи законы…»",
-      "severity": "major",
-      "source_quote": "“in Psalm 119”",
-      "suggested_fix": "Заменить «в Псалме 118» на «в Псалме 119», сохранив номер ссылки из оригинала.",
-      "translation_quote": "«в Псалме 118»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:46+00:00",
   "id": "c555bc920cba54e0839c4b1525748a51",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "rus",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08882,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ade166e650fc9b4b66967e9e913f120b38037c8abd1be4aaf86919d7db82891f",
   "translation_model_actual": "gpt-6-luna"

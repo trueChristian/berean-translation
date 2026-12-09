@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2; quoted statement by Mr. Robe (both occurrences)",
+      "severity": "major",
+      "source_quote": "“they would be damned” ... “must either be prevailed with or be damned”",
+      "suggested_fix": "Replace both instances of “binasa” with wording that conveys being damned, such as “dihukum di neraka,” preserving the sentence structure.",
+      "translation_quote": "“mereka akan binasa” ... “harus berhasil diyakinkan atau binasa”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

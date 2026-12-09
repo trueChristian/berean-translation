@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que comienza «Lo hemos aprendido a través de experiencias difíciles»\",\"severity\":\"major\",\"source_quote\":\"My own heart was very sad because of a child that was straying.\",\"suggested_fix\":\"Mi propio corazón estaba muy triste porque un niño se estaba descarriando.\",\"translation_quote\":\"Mi propio corazón estaba muy triste porque uno de mis hijos se estaba descarriando.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 464,
+    "content_evidence_truncated": false,
+    "content_sha256": "b39ca1b788d9a9e1bf47d117e04bd647c14c3200740f6428c740f72539d6be7f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9639,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8536,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10373
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

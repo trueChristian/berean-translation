@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"“an engineer in America”\",\"suggested_fix\":\"«ενός μηχανοδηγού στην Αμερική»\",\"translation_quote\":\"«ενός μηχανικού στην Αμερική»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 316,
+    "content_evidence_truncated": false,
+    "content_sha256": "d43058dbf4109061bc544bb6eb8fd0aceb0b140f36e9df2c0f86f8fa69821d4c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2972
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 9367
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 717,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 630,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6386,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5283,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7103
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "অনুচ্ছেদ: “এ থেকে আমরা কী শিখতে পারি?”",
-      "severity": "major",
-      "source_quote": "“Jehu took no heed to walk in the law of the LORD God of Israel with all his heart.”",
-      "suggested_fix": "“যিহূ ইস্রায়েলের ঈশ্বর সদাপ্রভুর ব্যবস্থায় সমস্ত হৃদয় দিয়ে চলতে মনোযোগ দেননি।”",
-      "translation_quote": "“যিহূদার রাজা যিহূ ইস্রায়েলের ঈশ্বর সদাপ্রভুর ব্যবস্থায় সমস্ত হৃদয় দিয়ে চলতে মনোযোগ দেননি।”"
+      "location": "Section “Zeal is Good, But…”, first paragraph",
+      "severity": "minor",
+      "source_quote": "Zeal is not charity",
+      "suggested_fix": "উদ্যম প্রেম নয়",
+      "translation_quote": "উদ্যম দয়া নয়"
     }
   ],
+  "finished_at": "2026-12-09T22:52:44+00:00",
   "id": "b94f5cd943bef1a1ea23c5378d9d8548",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ben",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08821,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8284333926370de64cb36eeb7cc7d55f38026242019002da5f5d31a818981b4e",
   "translation_model_actual": "gpt-6-luna"

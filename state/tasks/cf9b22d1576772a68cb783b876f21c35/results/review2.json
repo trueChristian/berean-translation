@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4eb407d-1aa4-4f02-b619-c7bd8d95c3b4",
+    "response_id": "chatcmpl-EtKXV4COEKY8X7H1tmrUv91Ma0naH",
+    "usage": {
+      "completion_tokens": 532,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 453,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3391,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2288,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3923
+    }
+  },
+  "received_at": "2026-12-09T22:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "lots of good hymn-singing!",
+        "suggested_fix": "heel veel prachtige samenzang!",
+        "translation_quote": "heel veel prachtig samenzang!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

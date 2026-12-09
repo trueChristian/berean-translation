@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second image alt text\",\"severity\":\"minor\",\"source_quote\":\"Evan Roberts seated with an open book\",\"suggested_fix\":\"אוון רוברטס יושב עם ספר פתוח\",\"translation_quote\":\"איוון רוברטס יושב עם ספר פתוח\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 321,
+    "content_evidence_truncated": false,
+    "content_sha256": "c5b832f38a7ac42c6bd934089ff70258decdad55c81f9f0664e957fe526866e8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4023
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

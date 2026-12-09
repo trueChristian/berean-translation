@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “... watu wamewekewa kufa mara moja...” (2 Wakorintho 5:10)",
+      "severity": "major",
+      "source_quote": "“that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing”",
+      "suggested_fix": "Replace “ili kila mtu apokee ijara ya mambo aliyotenda kwa mwili, kadiri alivyotenda, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila neno lililofichwa” with “ili kila mtu apokee sawasawa na mambo aliyotenda kwa mwili, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila jambo la siri”",
+      "translation_quote": "“ili kila mtu apokee ijara ya mambo aliyotenda kwa mwili, kadiri alivyotenda, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila neno lililofichwa”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

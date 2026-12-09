@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Seção “Sra. Atrapalhada”, parágrafo sobre obediência imediata\",\"severity\":\"minor\",\"source_quote\":\"“A child who has been taught to obey his daddy and mother implicitly”\",\"suggested_fix\":\"“Uma criança ensinada a obedecer sem questionar ao pai e à mãe”\",\"translation_quote\":\"“Uma criança ensinada a obedecer implicitamente ao pai e à mãe”\"},{\"location\":\"Cena da Senhora Perfeição, pensamento de Vovó\",\"severity\":\"minor\",\"source_quote\":\"“That wasn’t the first time his ears were boxed!”\",\"suggested_fix\":\"“Não foi a primeira vez que ele levou tapas nas orelhas!”\",\"translation_quote\":\"“Não foi a primeira vez que ele levou uma surra!”\"},{\"location\":\"Cena da Senhora Perfeição, descrição dos filhos sentados ao lado dela\",\"severity\":\"minor\",\"source_quote\":\"“with her little ‘statues’ all in order”\",\"suggested_fix\":\"“com suas pequenas ‘estátuas’ todas em ordem”\",\"translation_quote\":\"“com seus pequenos ‘estátuas’ todos em ordem”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1079,
+    "content_evidence_truncated": false,
+    "content_sha256": "2dff5d11f30c8c2ad1f067ebb761367c85a96c48befe4e9503a00802162420fc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1114,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 844,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12676,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11573,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13790
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

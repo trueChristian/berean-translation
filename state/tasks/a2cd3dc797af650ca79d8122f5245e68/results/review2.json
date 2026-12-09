@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e888c6fe-74b6-4d33-a1bc-f10e51c19faf",
+    "response_id": "chatcmpl-EtKWyrc7rcRDF1KeuM3KdX2m8pJVm",
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12925
+    }
+  },
+  "received_at": "2026-12-09T22:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 1 alt text",
+        "severity": "minor",
+        "source_quote": "A crowded battle scene in a valley",
+        "suggested_fix": "Une scène de bataille bondée dans une vallée",
+        "translation_quote": "Une scène de bataille animée dans une vallée"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

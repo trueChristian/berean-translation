@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 6585
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 561,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 445,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4711,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3608,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5272
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 9, quotation beginning “Embora conhecessem a Deus”",
-      "severity": "major",
-      "source_quote": "“Though they knew God, they would not have God in their thoughts.”",
-      "suggested_fix": "“Embora conhecessem a Deus, não o quiseram ter em seus pensamentos.”",
-      "translation_quote": "“Embora conhecessem a Deus, não o glorificaram como Deus.”"
-    },
-    {
-      "location": "Paragraph 6, quotation about growing in grace and knowledge",
+      "location": "Paragraph 6",
       "severity": "minor",
-      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
-      "suggested_fix": "“crescer na graça e no conhecimento de nosso Senhor Jesus Cristo”",
-      "translation_quote": "“crescer na graça e no conhecimento de nosso Senhor e Salvador Jesus Cristo”"
-    },
-    {
-      "location": "Paragraph 12, final paragraph",
-      "severity": "minor",
-      "source_quote": "“the God of the facts”",
-      "suggested_fix": "“o Deus dos fatos”",
-      "translation_quote": "“o Deus por trás dos fatos”"
+      "source_quote": "Yet we are commanded to “grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "No entanto, somos ordenados a “crescer na graça e no conhecimento do Senhor Jesus Cristo”.",
+      "translation_quote": "No entanto, somos exortados a “crescer na graça e no conhecimento do Senhor Jesus Cristo”."
     }
   ],
+  "finished_at": "2026-12-09T22:52:54+00:00",
   "id": "f01beb85eefd8ed5872bffd9c02b204a",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "por",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.087865,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

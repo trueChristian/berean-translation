@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"正文：贝德福德街头谈话段\",\"severity\":\"minor\",\"source_quote\":\"Although he had by this time become a great talker on sacred subjects\",\"suggested_fix\":\"此时他虽已很喜欢谈论属灵事物\",\"translation_quote\":\"此时他虽已成了谈论属灵事物的行家\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 354,
+    "content_evidence_truncated": false,
+    "content_sha256": "3fdb93c7256c1f9177e8010cc451f0be96ea7afafdc6a836533c4eaf83899faf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6688
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

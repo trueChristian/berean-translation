@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4494
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 926,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 800,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3347,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2244,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4273
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "subtitle",
-      "severity": "major",
-      "source_quote": "“early Anabaptist martyr, Michael Sattler”",
-      "suggested_fix": "الإيمان والأعمال كما رآهما الشهيد المبكر من أتباع حركة تجديد المعمودية، مايكل ساتلر، عام 1527",
-      "translation_quote": "“الشهيد المينونايت المبكر مايكل ساتلر”"
+      "location": "HTML, list under “Pharisees”",
+      "severity": "minor",
+      "source_quote": "“all their works are lime plums”",
+      "suggested_fix": "«فتكون جميع أعمالهم برقوقًا أخضر حامضًا، أي طقوسًا بلا إيمان.»",
+      "translation_quote": "«فتكون جميع أعمالهم برقوقًا حامضًا، أي طقوسًا بلا إيمان.»"
     }
   ],
+  "finished_at": "2026-12-09T22:52:39+00:00",
   "id": "a01705bfeae2acc1413e3e2e37298826",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ara",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08677,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2bcbf2b19332da78dee75d596ee52f345dc6c351d93715ac21d7ec942d4c9ef8",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 4403
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 798,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 694,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3373,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2270,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4171
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "第4段，引用以弗所书4:11-12",
+      "location": "Article, paragraph 7",
       "severity": "major",
-      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
-      "suggested_fix": "将引文后半句改为忠实表达原文，例如：“……为要从事事奉的工作”。",
-      "translation_quote": "“祂所赐的，有使徒，有先知，有传福音的，有牧师和教师……为要成全圣徒，各尽其职”"
+      "source_quote": "“Come out, keep out, keep clean out!”",
+      "suggested_fix": "“出来，留在外面，彻底与之隔绝！”",
+      "translation_quote": "“出来，留在外面，彻底保持洁净！”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:54+00:00",
   "id": "f06fcbc07e617161a610dd8428a55c1b",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "cmn",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086938,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

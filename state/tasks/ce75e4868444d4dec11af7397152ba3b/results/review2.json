@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1c24f9b8-51db-4c8f-88d1-5309c9380720",
+    "response_id": "chatcmpl-EtKXLIoakjFAreIuqwifhvOzPmvy1",
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8281,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7178,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9164
+    }
+  },
+  "received_at": "2026-12-09T22:52:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "关于刚果民主共和国宣教工作的段落",
+        "severity": "minor",
+        "source_quote": "“deception has millions to prey on”",
+        "suggested_fix": "再加上他们自身的罪性和权力欲，欺骗便有数百万人可供吞噬。",
+        "translation_quote": "“欺骗者便有数百万人可供掠食”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

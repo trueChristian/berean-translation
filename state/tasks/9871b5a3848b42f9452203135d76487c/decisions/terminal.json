@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Sezione “La signora Sfinita”, paragrafo sull’obbedienza immediata",
+      "severity": "minor",
+      "source_quote": "“A child who has been taught to obey his daddy and mother implicitly, will obey his God the same way.”",
+      "suggested_fix": "«Un bambino a cui è stato insegnato a obbedire senza riserve al padre e alla madre obbedirà allo stesso modo al suo Dio.»",
+      "translation_quote": "«Un bambino a cui è stato insegnato a obbedire implicitamente al padre e alla madre obbedirà allo stesso modo al suo Dio.»"
+    },
+    {
+      "location": "Scena della signora Perfezione nella nursery",
+      "severity": "minor",
+      "source_quote": "“That wasn’t the first time his ears were boxed!”",
+      "suggested_fix": "«Non era la prima volta che gli davano uno schiaffo sulle orecchie!»",
+      "translation_quote": "«Non era la prima volta che gli tiravano le orecchie!»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

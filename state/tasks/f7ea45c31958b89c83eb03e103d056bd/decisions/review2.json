@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe 10",
+      "severity": "minor",
+      "source_quote": "“Exactly the same thing that will happen if you don’t leave,”",
+      "suggested_fix": "« Exactement la même chose que s’il vous ne partez pas » → « Exactement la même chose que si vous ne partez pas »",
+      "translation_quote": "« Exactement la même chose que s’il vous ne partez pas »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

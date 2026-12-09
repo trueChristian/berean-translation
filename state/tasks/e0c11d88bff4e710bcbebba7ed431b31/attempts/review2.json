@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, section 4, paragraph beginning «Λυπήσου ειλικρινά…»\",\"severity\":\"minor\",\"source_quote\":\"God already knows all about your sins and wants to hear you confess them from the heart to Him\",\"suggested_fix\":\"Ο Θεός γνωρίζει ήδη τα πάντα για τις αμαρτίες σου και θέλει να τις ομολογήσεις ενώπιόν Του από καρδιάς\",\"translation_quote\":\"Ο Θεός γνωρίζει ήδη τα πάντα για τις αμαρτίες σου και θέλει να Τις ομολογήσεις ενώπιόν Του από καρδιάς\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 702,
+    "content_evidence_truncated": false,
+    "content_sha256": "1aec304c76d1246a92eb9d85f88ee34746f3c7261c5d4f9034269a1fc4a74254",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 841,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 674,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10628,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9525,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11469
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

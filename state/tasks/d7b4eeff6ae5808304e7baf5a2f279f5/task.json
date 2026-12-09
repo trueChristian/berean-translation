@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,68 @@
         },
         "total_tokens": 4961
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 2",
-      "severity": "major",
-      "source_quote": "“orange and grapefruit trees”",
-      "suggested_fix": "Replace “miti ya machungwa na zabibu” with “miti ya machungwa na balungi” to name grapefruit rather than grapes.",
-      "translation_quote": "“miti ya machungwa na zabibu”"
     },
     {
-      "location": "HTML, paragraph 5",
-      "severity": "major",
-      "source_quote": "“early Christian trials and martyrs”",
-      "suggested_fix": "Replace “majaribu na mashahidi wa Kikristo wa mwanzo” with “mateso na wafia-imani wa Kikristo wa mwanzo” to convey the reference to martyrs.",
-      "translation_quote": "“majaribu na mashahidi wa Kikristo wa mwanzo”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 972,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 645,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3580,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2477,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4552
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“The meetings at the Tourist Mennonite Church”",
+      "suggested_fix": "“Mikutano katika Kanisa la Mennonite la Tourist”",
+      "translation_quote": "“Mikutano katika Kanisa la Mennonite la Watalii”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“palm trees of every variety”",
+      "suggested_fix": "“mitende ya kila aina”",
+      "translation_quote": "“minazi ya kila aina”"
+    },
+    {
+      "location": "Paragraph 3; title of submitted article",
+      "severity": "minor",
+      "source_quote": "“Will the Real Pagan Please Stand Up?”",
+      "suggested_fix": "“Tafadhali, Mpagani Halisi Simama!”",
+      "translation_quote": "“Je, Mpagani Halisi Atasimama?”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“Starting out as an outreach newsletter”",
+      "suggested_fix": "“Lilipoanza kama jarida la habari za uinjilisti”",
+      "translation_quote": "“The Heartbeat of the Remnant lilipoanza kama jarida la uinjilisti”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“revival preachers and histories”",
+      "suggested_fix": "“wahubiri wa uamsho na historia”",
+      "translation_quote": "“wahubiri wa uamsho na vitabu vya historia”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:49+00:00",
   "id": "d7b4eeff6ae5808304e7baf5a2f279f5",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swa",
@@ -195,7 +237,7 @@
     "total_reserved_usd": 0.086995,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a1ab4e3c72d7caf55b92f52f5506205494ba34148d6989decd8edc40ddcb1849",
   "translation_model_actual": "gpt-6-luna"

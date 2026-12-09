@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, stycke 2",
+      "severity": "major",
+      "source_quote": "“His father and uncle saw that he was given a good education in the nearby village of Bern.”",
+      "suggested_fix": "Ändra «staden Bern» till «byn Bern» för att bevara källans uppgift om platsens storlek.",
+      "translation_quote": "«hans far och farbror såg till att han fick en god utbildning i den närbelägna staden Bern»"
+    },
+    {
+      "location": "HTML, stycke 3",
+      "severity": "major",
+      "source_quote": "“His fiery denunciations of this trade across the pulpit was not received very well from the members of his parish who were involved.”",
+      "suggested_fix": "Ändra «eldeniga fördömanden»—nej, formulera i stället meningen så att det framgår att församlingens medlemmar som var inblandade inte tog hans fördömanden väl emot.",
+      "translation_quote": "«Hans eldiga fördömanden av denna handel från predikstolen togs inte väl emot av de församlingsmedlemmar som var inblandade.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

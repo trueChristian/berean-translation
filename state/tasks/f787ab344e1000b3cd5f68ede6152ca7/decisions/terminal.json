@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "آرٹیکل کا پیراگراف جو سیموئیل برینگل کے اقتباس کے بعد آتا ہے",
+      "severity": "major",
+      "source_quote": "“Oh he ruined his knees for God, he died to his ambitions to be the next sport athlete or marathon runner.”",
+      "suggested_fix": "آہ، اُنہوں نے خدا کے لیے اپنے گھٹنے برباد کر دیے؛ اگلے کھیلوں کے کھلاڑی یا میراتھن کے دوڑنے والے بننے کے اپنے عزائم سے دست بردار ہو گئے۔",
+      "translation_quote": "آہ، اُنہوں نے خدا کے لیے اپنے گھٹنے برباد کر دیے؛ اگلے کھیلوں کے کھلاڑی یا میراتھن کے دوڑنے والے بننے کے اپنے عزائم کے لیے وہ مر گئے۔"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,81 +67,39 @@
         },
         "total_tokens": 20556
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 748,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13236,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12133,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14130
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, chapeau introductif",
-      "severity": "major",
-      "source_quote": "“Each mother is a composite of many of us.”",
-      "suggested_fix": "« Chaque mère est un personnage composite, constitué de plusieurs d’entre nous. »",
-      "translation_quote": "« Chaque mère est un mélange de plusieurs d’entre nous. »"
-    },
-    {
-      "location": "HTML, paragraphe sur Maman Je-m’en-foutiste",
-      "severity": "major",
-      "source_quote": "“The little one squealed”",
-      "suggested_fix": "Remplacer « Le petit gazouilla » par « Le petit poussa un cri » ou « Le petit cria ».",
-      "translation_quote": "« Le petit gazouilla »"
-    },
-    {
-      "location": "HTML, Madame Perfection",
-      "severity": "major",
-      "source_quote": "“She should not fear his mother.”",
-      "suggested_fix": "« Il ne devrait pas avoir peur de sa mère. »",
-      "translation_quote": "« Il ne devrait pas avoir peur de sa mère. »"
-    },
-    {
-      "location": "HTML, Mlle Éreintée, paragraphe sur l’obéissance",
-      "severity": "major",
-      "source_quote": "“A child who has been taught to obey his daddy and mother implicitly, will obey his God the same way.”",
-      "suggested_fix": "« Un enfant à qui l’on a appris à obéir sans réserve à son père et à sa mère obéira de la même manière à son Dieu. »",
-      "translation_quote": "« Un enfant à qui l’on a appris à obéir implicitement à son père et à sa mère obéira de la même manière à son Dieu. »"
-    },
-    {
-      "location": "HTML, Mlle Éreintée, même paragraphe",
-      "severity": "major",
-      "source_quote": "“the boy who has been told to give up something to his daddy and yields it up promptly and sweetly”",
-      "suggested_fix": "« le garçon à qui l’on a demandé de céder quelque chose à son père et qui le cède promptement et de bon gré »",
-      "translation_quote": "« le garçon à qui l’on a demandé de céder quelque chose à son père et qui le lui donne promptement et de bon gré »"
-    },
-    {
-      "location": "HTML, Maman Je-m’en-foutiste, description",
-      "severity": "major",
-      "source_quote": "“It availeth her nothing”",
-      "suggested_fix": "« cela ne lui sert à rien »",
-      "translation_quote": "« cela ne lui sert à rien »"
-    },
-    {
-      "location": "HTML, Maman Je-m’en-foutiste, description",
-      "severity": "major",
-      "source_quote": "“They are ours to teach and to train and to mold, to use for a bit and then to give back to God.”",
-      "suggested_fix": "« Ils nous sont confiés pour que nous les instruisions, les formions et les façonnions, que nous les gardions un temps, puis les rendions à Dieu. »",
-      "translation_quote": "« Ils nous appartiennent pour que nous les instruisions, les éduquions et les façonnions, les gardions un peu, puis les rendions à Dieu. »"
-    },
-    {
-      "location": "HTML, Maman Je-m’en-foutiste, description",
-      "severity": "major",
-      "source_quote": "“a great cost”",
-      "suggested_fix": "« un grand prix » ou « de grands sacrifices »",
-      "translation_quote": "« un coût élevé »"
-    },
-    {
-      "location": "HTML, Maman Joyeuse, paragraphe sur ses enfants",
-      "severity": "major",
-      "source_quote": "“She is growing in respecting her husband and loving him at all times.”",
-      "suggested_fix": "« Elle apprend à respecter davantage son mari et à l’aimer en tout temps. »",
-      "translation_quote": "« Maman Joyeuse apprend à respecter davantage son mari et à l’aimer en tout temps. »"
-    },
-    {
-      "location": "HTML, Maman Joyeuse, paragraphe final",
-      "severity": "major",
-      "source_quote": "“Fix your eyes on the Master and stay focused on Him.”",
-      "suggested_fix": "« Fixez les yeux sur le Maître et restez concentrée sur lui. »",
-      "translation_quote": "« Fixez les yeux sur le Maître et gardez-les sur lui. »"
+      "location": "Section « Maman Joyeuse », paragraphe commençant par « Cette maman existe vraiment »",
+      "severity": "minor",
+      "source_quote": "“her little ones, her middle ones and her older ones”",
+      "suggested_fix": "Remplacer « ses tout-petits, ses enfants d’âge moyen et ses plus grands » par « ses tout-petits, ses enfants du milieu et ses plus grands ».",
+      "translation_quote": "« ses tout-petits, ses enfants d’âge moyen et ses plus grands »"
     }
   ],
+  "finished_at": "2026-12-09T22:52:52+00:00",
   "id": "e9192485a3df363e2d506fdb97d6444d",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "fra",
@@ -231,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -251,7 +208,7 @@
     "total_reserved_usd": 0.129529,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

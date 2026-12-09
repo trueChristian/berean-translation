@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "9aadc9afe9edf8e603cbd3820294308d1a7940e89f963373c2ec8db3cfb86e0d",
   "base_metadata_sha256": "e7578870f113e250afc6b0d91bd66a6bd52d451975e908053116d8115bd518da",
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 8590
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 983,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 894,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6118,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5015,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7101
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Om het leven en de levensgeschiedenis…”; quoted marriage account",
+      "location": "Lyrics, stanza 9",
       "severity": "major",
-      "source_quote": "“the marriage, if uncontradicted report can be credited, made no addition to his happiness; it neither found them nor made them equal.”",
-      "suggested_fix": "Vervang het slot van het citaat door: ‘het huwelijk, als we een niet weersproken bericht mogen geloven, droeg niet bij aan zijn geluk; het trof hen niet als gelijken en maakte hen evenmin gelijk.’",
-      "translation_quote": "‘Het huwelijk, als we een niet weersproken bericht mogen geloven, droeg niet bij aan zijn geluk; het trof hen niet gelukkig en maakte hen evenmin gelukkig.’"
+      "source_quote": "“Ten thousand thousand precious gifts”",
+      "suggested_fix": "“Tien miljoen kostbare gaven”",
+      "translation_quote": "“Tienduizenden kostbare gaven”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:41+00:00",
   "id": "ab5f7c7c13c52bce04a3b78d8e1908b5",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "nld",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.088399,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

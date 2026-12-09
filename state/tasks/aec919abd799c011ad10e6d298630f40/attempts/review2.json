@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Återigen utmanade Herren mig”\",\"severity\":\"minor\",\"source_quote\":\"My wife covered her head and changed her clothes.\",\"suggested_fix\":\"Min hustru täckte sitt huvud och bytte kläder.\",\"translation_quote\":\"Min hustru började täcka sitt huvud och bytte kläder.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 367,
+    "content_evidence_truncated": false,
+    "content_sha256": "89eb412b7374fb3bbac5686909c3f1070091b30c40a87481345a86a60c51673e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 993,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 887,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8464,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7361,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9457
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

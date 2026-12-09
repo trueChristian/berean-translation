@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "It works havoc among young converts.",
+      "suggested_fix": "Προκαλεί όλεθρο στους νεοφώτιστους.",
+      "translation_quote": "Προκαλεί όλεθρο στους νεαρούς πιστούς."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

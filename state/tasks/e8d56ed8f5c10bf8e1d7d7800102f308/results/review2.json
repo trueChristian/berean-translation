@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3860e8f7-394f-45e3-ae7f-4a53f1cf05ca",
+    "response_id": "chatcmpl-EtKX8oMha90MyW0tWMU7Zom7umnVF",
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 897,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10926,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9823,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11994
+    }
+  },
+  "received_at": "2026-12-09T22:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second Scripture quotation after the paragraph beginning “Ek weet hierdie vers verwys”",
+        "severity": "major",
+        "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.” (Ro 13:23)",
+        "suggested_fix": "Change the reference to (Hand 14:23), the passage that contains this quotation.",
+        "translation_quote": "“En nadat hulle in elke gemeente ouderlinge aangestel het en met vas gebid het, het hulle hulle opgedra aan die Here in wie hulle geglo het.” (Rom 13:23)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

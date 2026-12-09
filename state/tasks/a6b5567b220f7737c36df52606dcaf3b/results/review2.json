@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f61b1586-84a1-4cf1-bfab-7797912b6a4e",
+    "response_id": "chatcmpl-EtKXLj5cxGZ5ExWnVvvOzhXNWctLE",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 615,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9639,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8536,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10373
+    }
+  },
+  "received_at": "2026-12-09T22:52:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «Lo hemos aprendido a través de experiencias difíciles»",
+        "severity": "major",
+        "source_quote": "My own heart was very sad because of a child that was straying.",
+        "suggested_fix": "Mi propio corazón estaba muy triste porque un niño se estaba descarriando.",
+        "translation_quote": "Mi propio corazón estaba muy triste porque uno de mis hijos se estaba descarriando."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

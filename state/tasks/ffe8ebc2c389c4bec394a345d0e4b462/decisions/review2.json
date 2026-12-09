@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Mstari wa 3 wa ubeti wa 6",
+      "severity": "major",
+      "source_quote": "“And through the pleasing snares of vice, / More to be feared than they.”",
+      "suggested_fix": "“Na kupitia mitego ya kupendeza ya uovu, / ambayo inapaswa kuogopwa zaidi kuliko mitego hiyo.”",
+      "translation_quote": "“Na kupitia mitego ya kupendeza ya uovu, / Ambayo inapaswa kuogopwa kuliko hatari hizo.”"
+    },
+    {
+      "location": "Mstari wa 2–4 wa ubeti wa 9",
+      "severity": "major",
+      "source_quote": "“My daily thanks employ; / Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "“Huzifanya shukrani zangu za kila siku ziwe nyingi; / Wala zawadi ya mwisho si moyo wenye furaha / unaozionja zawadi hizo kwa shangwe.”",
+      "translation_quote": "“Huchochea shukrani zangu za kila siku; / Wala moyo wenye furaha si zawadi ya mwisho, / Moyo unaozionja zawadi hizo kwa shangwe.”"
+    },
+    {
+      "location": "Ubeti wa 13",
+      "severity": "major",
+      "source_quote": "“Through all eternity to Thee / A joyful song I’ll raise;”",
+      "suggested_fix": "“Katika umilele wote nitakuimbia / wimbo wa furaha;”",
+      "translation_quote": "“Katika umilele wote nitakuimbia, / Wimbo wa furaha;”"
+    },
+    {
+      "location": "Aya inayoanza “One last note”",
+      "severity": "major",
+      "source_quote": "“rough and loose in character”",
+      "suggested_fix": "“mwenye tabia mbaya na asiye na maadili”",
+      "translation_quote": "“mwenye tabia mbaya na ya ulegevu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

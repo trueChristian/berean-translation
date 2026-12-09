@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Andiamo a cantare per gli altri»\",\"severity\":\"minor\",\"source_quote\":\"“They are nice, a cappella music but more entertaining and perfect than inspiring.”\",\"suggested_fix\":\"«Sono belle musiche a cappella, ma più d’intrattenimento e perfette che ispiratrici.»\",\"translation_quote\":\"«Sono belle musiche a cappella, ma più curate e perfette che ispiratrici.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 468,
+    "content_evidence_truncated": false,
+    "content_sha256": "440ad41f4a8da376870fb209f6316c46d74cc8c20e889335f836f30665c5d049",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11010
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

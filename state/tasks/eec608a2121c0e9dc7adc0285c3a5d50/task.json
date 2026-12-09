@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 6204
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 412,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 380,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4411,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3308,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4823
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf terakhir sebelum kutipan Alkitab (kalimat “Let the sodomites…”).",
-      "severity": "major",
-      "source_quote": "Let the sodomites have Sodom to themselves",
-      "suggested_fix": "Biarlah kaum homoseksual memiliki Sodom untuk diri mereka sendiri",
-      "translation_quote": "Biarlah kaum Sodom memiliki Sodom untuk diri mereka sendiri"
-    },
-    {
-      "location": "Kutipan Ibrani 12:28.",
-      "severity": "major",
-      "source_quote": "let us have grace, whereby we may serve God acceptably with reverence and godly fear",
-      "suggested_fix": "marilah kita menerima kasih karunia, yang dengannya kita dapat beribadah kepada Allah dengan cara yang berkenan kepada-Nya, dengan hormat dan takut akan Allah",
-      "translation_quote": "marilah kita mengucap syukur dan beribadah kepada Allah menurut cara yang berkenan kepada-Nya, dengan hormat dan takut"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:53+00:00",
   "id": "eec608a2121c0e9dc7adc0285c3a5d50",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ind",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087565,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ece0fe536509454063962295d6248273ea1ae23ff90a12003b50f30eb0df9582",
   "translation_model_actual": "gpt-6-luna"

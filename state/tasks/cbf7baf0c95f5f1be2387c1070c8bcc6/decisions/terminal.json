@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Who are we? paragraph, sentence beginning “With roots…”",
+      "severity": "minor",
+      "source_quote": "“a genuine heart-cry for revival and radical Christian living”",
+      "suggested_fix": "Replace «et ekte hjertelig rop om vekkelse» with «et oppriktig rop om vekkelse».",
+      "translation_quote": "«et ekte hjertelig rop om vekkelse og et radikalt kristent liv»"
+    },
+    {
+      "location": "Final article paragraph, sentence beginning “We frequently reprint…”",
+      "severity": "minor",
+      "source_quote": "“We frequently reprint articles from revival preachers and histories”",
+      "suggested_fix": "Replace «artikler av vekkelsesforkynnere og historieskrivere» with «artikler av vekkelsesforkynnere og historiske framstillinger».",
+      "translation_quote": "«Vi trykker ofte på nytt artikler av vekkelsesforkynnere og historieskrivere»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

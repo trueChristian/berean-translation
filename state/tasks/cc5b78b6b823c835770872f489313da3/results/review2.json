@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "174c21d6-280e-4a8a-994b-b72a537a0f9d",
+    "response_id": "chatcmpl-EtKXjjRZCyHYSqBWE8psWbD7Acer2",
+    "usage": {
+      "completion_tokens": 817,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4816,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3713,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5633
+    }
+  },
+  "received_at": "2026-12-09T22:52:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第5段；彼得后书3:18引文",
+        "severity": "minor",
+        "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+        "suggested_fix": "“在我们主耶稣基督的恩典和知识上有长进”",
+        "translation_quote": "“在我们主救主耶稣基督的恩典和知识上有长进”"
+      },
+      {
+        "location": "正文第8段",
+        "severity": "minor",
+        "source_quote": "Only to the degree that there is knowledge of God in the land will there be truth or mercy.",
+        "suggested_fix": "只有这地存在多少对上帝的认识，才会有相应程度的诚实或慈爱。",
+        "translation_quote": "只有这地有多少人认识上帝，才会有相应程度的诚实或慈爱。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57eddc5b-0c8c-4fb7-bddb-365d82e44b28",
+    "response_id": "chatcmpl-EtKXdY57b5b7FJQwIz4YOo7CoHnoo",
+    "usage": {
+      "completion_tokens": 1031,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 815,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8930,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7827,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9961
+    }
+  },
+  "received_at": "2026-12-09T22:52:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Such persons are often quick…”",
+        "severity": "minor",
+        "source_quote": "“good subjects of the Queen”",
+        "suggested_fix": "“ملکہ کی وفادار رعایا”",
+        "translation_quote": "“ملکہ کے اچھے وفادار رعایا”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Come is a word of merciful invitation”",
+        "severity": "minor",
+        "source_quote": "“My long-suffering waits for more of the children of men to come to the mercy seat”",
+        "suggested_fix": "“میرا صبر اس انتظار میں ہے کہ بنی آدم میں سے مزید لوگ رحم کے تخت کے پاس آئیں”",
+        "translation_quote": "“میری دیر برداشت اس لیے مہلت دیتی ہے کہ آخری نرسنگا پھونکے جانے سے پہلے بنی آدم میں سے اور لوگ رحم کے تخت کے پاس آئیں”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “Earnestly seek Me”",
+      "severity": "minor",
+      "source_quote": "“Earnestly seek Me, and thou wilt find, / Knock, and the door shall be opened”",
+      "suggested_fix": "״חפש אותי בשקידה ותמצא אותי,",
+      "translation_quote": "״בקש אותי ברצינות ותמצא אותי,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

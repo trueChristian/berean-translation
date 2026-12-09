@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb08ad56-4bac-4641-94b1-755c1c6a0103",
+    "response_id": "chatcmpl-EtKX7JNOXwvTlP3KBi408DLIcZ7OF",
+    "usage": {
+      "completion_tokens": 1070,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 795,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9041,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7938,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10111
+    }
+  },
+  "received_at": "2026-12-09T22:52:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “... watu wamewekewa kufa mara moja...” (2 Wakorintho 5:10)",
+        "severity": "major",
+        "source_quote": "“that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing”",
+        "suggested_fix": "Replace “ili kila mtu apokee ijara ya mambo aliyotenda kwa mwili, kadiri alivyotenda, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila neno lililofichwa” with “ili kila mtu apokee sawasawa na mambo aliyotenda kwa mwili, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila jambo la siri”",
+        "translation_quote": "“ili kila mtu apokee ijara ya mambo aliyotenda kwa mwili, kadiri alivyotenda, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila neno lililofichwa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

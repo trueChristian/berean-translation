@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,47 @@
         },
         "total_tokens": 10102
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, stycke 4",
-      "severity": "major",
-      "source_quote": "He realized they taught and practiced some things differently than what his church fathers had taught him.",
-      "suggested_fix": "Han insåg att de lärde ut och praktiserade en del saker annorlunda än vad kyrkofäderna hade lärt honom.",
-      "translation_quote": "Han insåg att de lärde ut och praktiserade en del saker annorlunda än vad hans kyrkofäder hade lärt honom."
     },
     {
-      "location": "HTML, stycke 18",
-      "severity": "major",
-      "source_quote": "He portrayed them as proud, pernicious troublemakers, sons of Satan.",
-      "suggested_fix": "Han framställde dem som stolta, fördärvliga bråkmakare, Satans söner.",
-      "translation_quote": "Han framställde dem som stolta, fördärvliga bråkmakare, Satans söner."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 268,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6987,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5884,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7255
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, stycke 2",
+      "severity": "major",
+      "source_quote": "“His father and uncle saw that he was given a good education in the nearby village of Bern.”",
+      "suggested_fix": "Ändra «staden Bern» till «byn Bern» för att bevara källans uppgift om platsens storlek.",
+      "translation_quote": "«hans far och farbror såg till att han fick en god utbildning i den närbelägna staden Bern»"
+    },
+    {
+      "location": "HTML, stycke 3",
+      "severity": "major",
+      "source_quote": "“His fiery denunciations of this trade across the pulpit was not received very well from the members of his parish who were involved.”",
+      "suggested_fix": "Ändra «eldeniga fördömanden»—nej, formulera i stället meningen så att det framgår att församlingens medlemmar som var inblandade inte tog hans fördömanden väl emot.",
+      "translation_quote": "«Hans eldiga fördömanden av denna handel från predikstolen togs inte väl emot av de församlingsmedlemmar som var inblandade.»"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:40+00:00",
   "id": "a4a2b8fbc5cd430b1bd429448b2f2db4",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swe",
@@ -175,7 +196,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +216,7 @@
     "total_reserved_usd": 0.089169,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "908041dcc27145988db042327f2b95c5d1e44fa3b84c19d810fef22974bafac7",
   "translation_model_actual": "gpt-6-luna"

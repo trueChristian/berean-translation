@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "دوسرا پیراگراف، مسٹر روبے کے اقتباس میں دونوں مقامات: ”they would be damned“ اور ”either be prevailed with or be damned“",
+      "severity": "major",
+      "source_quote": "“they would be damned”; “my hearers must either be prevailed with or be damned”",
+      "suggested_fix": "دونوں مقامات پر ”ہلاک“ کے بجائے ابدی سزا اور دوزخ میں ڈالے جانے کا مفہوم واضح کریں، مثلاً ”وہ دوزخ میں ڈالے جائیں گے“ اور ”میرے سامعین کو یا تو قائل ہونا ہوگا یا دوزخ میں ڈالے جانا ہوگا“۔",
+      "translation_quote": "”وہ ہلاک کیے جائیں گے“؛ ”میرے سامعین کو یا تو قائل ہونا ہوگا یا ہلاک ہونا ہوگا“"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

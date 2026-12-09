@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5a338129-ea72-48ab-8f4b-1c7e1b8a2372",
+    "response_id": "chatcmpl-EtKXFeruRQsXJj0mgMohV0edHzzIK",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3729
+    }
+  },
+  "received_at": "2026-12-09T22:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title; paragraph 2, emphasized phrase",
+        "severity": "minor",
+        "source_quote": "“Monsters of Cruelty” / “we are monsters of cruelty!”",
+        "suggested_fix": "Use “Majitu ya Ukatili” in the title and “sisi ni majitu ya ukatili!” in paragraph 2 to preserve the source’s image of monsters.",
+        "translation_quote": "“Wanyama wa Ukatili” / “sisi ni wanyama wa ukatili!”"
+      },
+      {
+        "location": "paragraph 1",
+        "severity": "minor",
+        "source_quote": "“the brink of a rapid torrent”",
+        "suggested_fix": "Consider “ukingo wa mto wenye mkondo mkali” to convey the force of a torrent rather than a small stream.",
+        "translation_quote": "“ukingo wa kijito chenye mkondo wa kasi”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

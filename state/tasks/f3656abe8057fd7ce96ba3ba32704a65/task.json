@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 7237
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 639,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 601,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5170,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4067,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5809
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph beginning “Many evangelists work hard”",
-      "severity": "major",
-      "source_quote": "“Every branch that beareth fruit, he cleanseth it, that it may bring forth more fruit.”",
-      "suggested_fix": "«Ogni tralcio che porta frutto, egli lo purifica, affinché porti ancora più frutto»",
-      "translation_quote": "«Ogni tralcio che porta frutto, egli lo pota, affinché ne porti ancora di più»"
-    },
-    {
-      "location": "HTML, paragraph beginning “In a revival”",
-      "severity": "major",
-      "source_quote": "(Matt.15-18,19)",
-      "suggested_fix": "(Matteo 15:18-19)",
-      "translation_quote": "(Matteo 15-18,19)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:54+00:00",
   "id": "f3656abe8057fd7ce96ba3ba32704a65",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ita",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 100,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.087963,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9b40fe7894c030fbb6b3bfd37ae92260436ee4eb813586220ecec3b3837af94c",
   "translation_model_actual": "gpt-6-luna"

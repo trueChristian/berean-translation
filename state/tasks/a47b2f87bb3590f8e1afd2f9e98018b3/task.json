@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 13565
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “Ukijibu ndiyo...” — Genesis 6:5-6 quotation",
-      "severity": "major",
-      "source_quote": "“And GOD saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.., and it grieved him at his heart.”",
-      "suggested_fix": "Remove the added clause “BWANA akaghairi kwa kuwa amemfanya mwanadamu duniani,” so the quotation conveys only the prose printed in the source.",
-      "translation_quote": "“BWANA akaona ya kuwa maovu ya mwanadamu ni makubwa duniani, na kwamba kila kusudi analowaza moyoni mwake ni baya tu sikuzote... BWANA akaghairi kwa kuwa amemfanya mwanadamu duniani, akahuzunika moyo.”"
     },
     {
-      "location": "Paragraph beginning “Mungu anataka tuwe watu safi...” — Romans reference",
-      "severity": "major",
-      "source_quote": "“There is none righteous, no, not one!” (Romans 33:10)",
-      "suggested_fix": "Change “(Warumi 3:10)” to “(Warumi 33:10)” to preserve the reference number printed in the source.",
-      "translation_quote": "“Hakuna mwenye haki, hakuna hata mmoja!” (Warumi 3:10)"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1070,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 795,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9041,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7938,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10111
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Paragraph beginning “... watu wamewekewa kufa mara moja...” (2 Wakorintho 5:10)",
+      "severity": "major",
+      "source_quote": "“that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing”",
+      "suggested_fix": "Replace “ili kila mtu apokee ijara ya mambo aliyotenda kwa mwili, kadiri alivyotenda, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila neno lililofichwa” with “ili kila mtu apokee sawasawa na mambo aliyotenda kwa mwili, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila jambo la siri”",
+      "translation_quote": "“ili kila mtu apokee ijara ya mambo aliyotenda kwa mwili, kadiri alivyotenda, kwamba ni mema au mabaya. Kwa maana Mungu ataleta kila kazi hukumuni, pamoja na kila neno lililofichwa”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:40+00:00",
   "id": "a47b2f87bb3590f8e1afd2f9e98018b3",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "swa",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.089899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

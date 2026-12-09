@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,53 +67,31 @@
         },
         "total_tokens": 16261
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 812,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 774,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10588,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9485,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11400
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Абзац о Десяти заповедях",
-      "severity": "major",
-      "source_quote": "The last commandment, “Thou shalt not covet,” deals entirely with inward dispositions",
-      "suggested_fix": "«Последняя заповедь „Не пожелай жены ближнего твоего…“» не требуется; сохраните краткую форму цитаты, но замените «пожелал чужого» далее на «был алчен»/«предавался алчности», поскольку источник говорит о завистливой алчности, а не только о желании чужой собственности.",
-      "translation_quote": "«Не пожелай»… «Если да, значит, я пожелал чужого»"
-    },
-    {
-      "location": "Абзац о видимой церкви и Константине",
-      "severity": "major",
-      "source_quote": "It allowed itself to be mixed in increasing measure with wrong doctrines and wrong practices.",
-      "suggested_fix": "«Она позволяла все больше смешиваться с ложными учениями и неправильной практикой».",
-      "translation_quote": "«Церковь позволила все больше смешивать себя с ложными учениями и порочными практиками»"
-    },
-    {
-      "location": "Абзац о церковной дисциплине",
-      "severity": "major",
-      "source_quote": "or failing in that, to step outside the camp to start anew",
-      "suggested_fix": "«или, если этого не удается, выйти за стан, чтобы начать заново»",
-      "translation_quote": "«а если этого не происходит — выходить за стан, чтобы начать заново»"
-    },
-    {
-      "location": "Раздел «Не просто доброжелательность или доброта», абзац о плодах праведности",
-      "severity": "major",
-      "source_quote": "Philippians 1:11 reads, “Being filled with the fruits of righteousness, which are by Jesus Christ, unto the glory and praise of God.”",
-      "suggested_fix": "«Послание к Филиппийцам 1:11 гласит: „будучи исполнены плодов праведности, которые через Иисуса Христа, к славе и похвале Бога“».",
-      "translation_quote": "«Будучи исполнены плодов праведности, которые Иисусом Христом, в славу и похвалу Божию»"
-    },
-    {
-      "location": "Раздел «Не просто доброжелательность или доброта», следующий абзац о Ефесской церкви",
-      "severity": "major",
-      "source_quote": "It was a church of patience—patience apparently in the midst of persecution for Christ’s sake.",
-      "suggested_fix": "«Это была церковь терпения — по-видимому, проявлявшая терпение среди гонений за Христа».",
-      "translation_quote": "«Она была терпелива — по-видимому, терпела гонения за Христа»"
-    },
-    {
-      "location": "Раздел «Не просто доброжелательность или доброта», абзац о Ефесской церкви",
-      "severity": "major",
-      "source_quote": "He would take away their candlestick. That is, He would remove their testimony.",
-      "suggested_fix": "«Он уберет их светильник. То есть лишит их свидетельства».",
-      "translation_quote": "«Он сдвинет светильник их. То есть Он отнимет у них свидетельство»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:51+00:00",
   "id": "e64c3e38f93af60cc898cc0c19d71c15",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "rus",
@@ -203,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -223,7 +200,7 @@
     "total_reserved_usd": 0.091443,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6f3594246b035643bf9b0d7230b6844641a9c9b9f355ae5c5698a396a29780e0",
   "translation_model_actual": "gpt-6-luna"

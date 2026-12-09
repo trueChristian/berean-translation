@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 12504
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 666,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 628,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8479,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7376,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9145
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraphs beginning “These people do not see the sinfulness of sin,” “These people do not see their need of a Saviour,” “These people do not see the necessity of holiness,” and “Worst of all, these people do not appear to feel their danger”",
-      "severity": "major",
-      "source_quote": "“Surely they are asleep.” / “Surely they are asleep!”",
-      "suggested_fix": "В каждом из этих четырёх мест замените «Неужели они не <strong>спят</strong>?/!» на «Конечно, они <strong>спят</strong>.» или «Конечно, они <strong>спят</strong>!»",
-      "translation_quote": "«Неужели они не <strong>спят</strong>?» / «Неужели они не <strong>спят</strong>!» (в четырёх указанных абзацах)"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:38+00:00",
   "id": "9d2349e1a4bc89c3015ddfe714be8a80",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "rus",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08976,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6034e88578b801bcf99fab28c0e7f99e855a7ebd084ebc0ba2f64af0ddeebfbd",
   "translation_model_actual": "gpt-6-luna"

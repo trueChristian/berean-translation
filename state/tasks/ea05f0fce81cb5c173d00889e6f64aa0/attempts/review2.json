@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sista stycket\",\"severity\":\"major\",\"source_quote\":\"“Let the drunkard to whom the dramatic entertainment has been God’s link in the chain of the conversion, stand up!”\",\"suggested_fix\":\"“Låt drinkaren, för vilken den dramatiska underhållningen har varit Guds länk i omvändelsens kedja, träda fram!”\",\"translation_quote\":\"“Låt drinkaren, för vilken den dramatiska underhållningen blev en länk i omvändelsens kedja, träda fram!”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 531,
+    "content_evidence_truncated": false,
+    "content_sha256": "864d2ebe274bf68bb9d76fe9d6c2f721e22d524bb3a3b500df567a07cf9f3056",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 910,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3402,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2299,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4312
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

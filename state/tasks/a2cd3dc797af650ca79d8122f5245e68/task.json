@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 17877
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 944,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 855,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11981,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10878,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12925
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Isaiah quotation, paragraph beginning “Over 700 years prior…”",
-      "severity": "major",
-      "source_quote": "“For every battle of the warrior is with confused noise, and garments rolled in blood; but this shall be with burning and fuel of fire.”",
-      "suggested_fix": "Translate the printed wording faithfully, for example: « Car toute bataille du guerrier se fait dans le tumulte, et les vêtements roulés dans le sang ; mais cela sera livré aux flammes, au feu dévorant. » Keep the existing reference Ésaïe 9:5-7.",
-      "translation_quote": "« Car toute chaussure qu’on porte dans la mêlée, et tout vêtement roulé dans le sang, seront livrés aux flammes, pour être dévorés par le feu. »"
-    },
-    {
-      "location": "James 4:4-6 quotation, final paragraph",
-      "severity": "major",
-      "source_quote": "“The spirit that dwelleth in us lusteth to envy?”",
-      "suggested_fix": "Replace this sentence with a translation that preserves the printed meaning, such as « L’esprit qui habite en nous désire avec envie ? »",
-      "translation_quote": "« C’est avec jalousie que Dieu chérit l’esprit qu’il a fait habiter en nous. »"
+      "location": "Image 1 alt text",
+      "severity": "minor",
+      "source_quote": "A crowded battle scene in a valley",
+      "suggested_fix": "Une scène de bataille bondée dans une vallée",
+      "translation_quote": "Une scène de bataille animée dans une vallée"
     }
   ],
+  "finished_at": "2026-12-09T22:52:39+00:00",
   "id": "a2cd3dc797af650ca79d8122f5245e68",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "fra",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 89,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.092173,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "7c29b8d0de5ad1c38420586cd9dab6d5a2574d723151a4e81559a29c426d530e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ef934f2-1f6a-421e-b3cb-265a533f888f",
+    "response_id": "chatcmpl-EtKXOXfHYBXdu5ScYg5QnruiWy0Oq",
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10056
+    }
+  },
+  "received_at": "2026-12-09T22:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “I saw all my dreams...”",
+        "severity": "major",
+        "source_quote": "“We lack the numbers, experience and finances to really attempt frontier missions.”",
+        "suggested_fix": "“غیررسیدہ علاقوں میں مشن کے کام کی سنجیدہ کوشش کے لیے ہمارے پاس تعداد، تجربہ اور مالی وسائل نہیں ہیں۔”",
+        "translation_quote": "“سرحدی علاقوں میں مشن کے کام کی سنجیدہ کوشش کے لیے ہمارے پاس تعداد، تجربہ اور مالی وسائل نہیں ہیں۔”"
+      },
+      {
+        "location": "Paragraph beginning “God answered my heart’s cry”",
+        "severity": "major",
+        "source_quote": "“take the responsibility of the called out ones in Windhoek”",
+        "suggested_fix": "“ونڈہوک میں خدا کی بلاہٹ پر جمع ہونے والی جماعت کی ذمہ داری سنبھالو”",
+        "translation_quote": "“ونڈہوک میں اُن بلائے ہوئے لوگوں کی ذمہ داری سنبھالو”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

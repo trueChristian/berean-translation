@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Katika nyumba ya Kikristo…”",
+      "severity": "major",
+      "source_quote": "“If there is a tendency in fathers to be too strict and severe”",
+      "suggested_fix": "“Iwapo akina baba wana mwelekeo wa kuwa wakali na wenye masharti makali kupita kiasi”",
+      "translation_quote": "“Iwapo baba wana mwelekeo wa kuwa wakali na wenye ukali kupita kiasi”"
+    },
+    {
+      "location": "Article, paragraph beginning “Tatu, mafundisho…”",
+      "severity": "major",
+      "source_quote": "“No family can be properly brought up without household laws, which include reward and punishment”",
+      "suggested_fix": "“Hakuna familia inayoweza kulelewa ipasavyo bila sheria za nyumbani, zinazojumuisha thawabu na adhabu”",
+      "translation_quote": "“Hakuna familia inayoweza kulelewa ipasavyo bila sheria za nyumbani, zinazojumuisha thawabu na adhabu”"
+    },
+    {
+      "location": "Article, paragraph beginning “Nne, wajibu…”",
+      "severity": "major",
+      "source_quote": "“Of holy Job it is recorded concerning his sons and daughters that he ‘rose up early in the morning and offered burnt offerings according to the number of them all’”",
+      "suggested_fix": "“Kuhusu Ayubu mtakatifu, imeandikwa kwamba kwa ajili ya wanawe na binti zake ‘aliamka asubuhi na mapema, akatoa sadaka za kuteketezwa kulingana na hesabu yao wote’”",
+      "translation_quote": "“Kuhusu Ayubu mtakatifu, imeandikwa kwamba kwa ajili ya wanawe na binti zake ‘aliamka asubuhi na mapema, akatoa sadaka za kuteketezwa kulingana na hesabu yao wote’”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

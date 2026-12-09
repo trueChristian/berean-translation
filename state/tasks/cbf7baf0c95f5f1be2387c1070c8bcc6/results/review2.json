@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bc86e257-4512-4f83-bdb0-edbe2b49311f",
+    "response_id": "chatcmpl-EtKXAzPvcQWibyrZqpgqc57mJEDlX",
+    "usage": {
+      "completion_tokens": 863,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 630,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3487,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2384,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4350
+    }
+  },
+  "received_at": "2026-12-09T22:52:47+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Who are we? paragraph, sentence beginning “With roots…”",
+        "severity": "minor",
+        "source_quote": "“a genuine heart-cry for revival and radical Christian living”",
+        "suggested_fix": "Replace «et ekte hjertelig rop om vekkelse» with «et oppriktig rop om vekkelse».",
+        "translation_quote": "«et ekte hjertelig rop om vekkelse og et radikalt kristent liv»"
+      },
+      {
+        "location": "Final article paragraph, sentence beginning “We frequently reprint…”",
+        "severity": "minor",
+        "source_quote": "“We frequently reprint articles from revival preachers and histories”",
+        "suggested_fix": "Replace «artikler av vekkelsesforkynnere og historieskrivere» with «artikler av vekkelsesforkynnere og historiske framstillinger».",
+        "translation_quote": "«Vi trykker ofte på nytt artikler av vekkelsesforkynnere og historieskrivere»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d4b66c43-3d1f-483a-bfe0-20558b84ebb8",
+    "response_id": "chatcmpl-EtKX5NsdQlyg6fNokzxCpkR8Kdh6q",
+    "usage": {
+      "completion_tokens": 470,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 378,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2437
+    }
+  },
+  "received_at": "2026-12-09T22:52:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "alt text for second image",
+        "severity": "minor",
+        "source_quote": "A couple with an infant reading an open book",
+        "suggested_fix": "Sepasang orang dengan seorang bayi sedang membaca buku yang terbuka",
+        "translation_quote": "Sepasang suami istri dengan bayi membaca buku yang terbuka"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

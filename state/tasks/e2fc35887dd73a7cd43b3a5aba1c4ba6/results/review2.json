@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "843583f7-2dfa-4fd8-a8e9-4d7e0775ae66",
+    "response_id": "chatcmpl-EtKXMjkhXckaviveURqBGPXtzt16B",
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4064
+    }
+  },
+  "received_at": "2026-12-09T22:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "시 6연, 3행",
+        "severity": "minor",
+        "source_quote": "Whence all that sod would break and turn",
+        "suggested_fix": "그 도구로 땅을 깨뜨려 뒤집으면",
+        "translation_quote": "그 도구로 잔디밭을 깨뜨려 뒤집으면"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 11\",\"severity\":\"minor\",\"source_quote\":\"escaping with nothing but the clothes on his back and only part of his family\",\"suggested_fix\":\"akatoroka akiwa na mavazi aliyokuwa amevaa tu, pamoja na sehemu tu ya familia yake\",\"translation_quote\":\"akiwa ameondoka akiwa amevaa mavazi aliyokuwa nayo tu na sehemu tu ya familia yake\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7346897fe93c2435e17c239b1a9a03557580e89ea8e78e2ed5370e88727be53",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 618,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4524,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3421,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5142
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 7122
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraphe commençant « Considérons encore… »",
-      "severity": "major",
-      "source_quote": "“Their spiritual rulers.”",
-      "suggested_fix": "Remplacer « Leurs pasteurs » par « Leurs autorités spirituelles » ou « Leurs guides spirituels », pour préserver le sens général de « spiritual rulers ».",
-      "translation_quote": "« Leurs pasteurs. »"
     },
     {
-      "location": "HTML, dernier paragraphe",
-      "severity": "major",
-      "source_quote": "“The Master and Friend, Whom you are to serve and please.”",
-      "suggested_fix": "Remplacer « servir et satisfaire » par « servir et plaire », par exemple : « Le Maître et l’Ami que vous devez servir et à qui vous devez plaire. »",
-      "translation_quote": "« Le Maître et l’Ami que vous devez servir et satisfaire. »"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 899,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 778,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5119,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4016,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6018
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“Rivet yourself unto Himself to steady your soul and to guide you.”",
+      "suggested_fix": "« Attachez-vous fermement à Lui afin qu’Il affermisse votre âme et vous guide. »",
+      "translation_quote": "« Attachez-vous fermement à Lui afin d’affermir votre âme et de la guider. »"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:55+00:00",
   "id": "f7f9fc919d1abe86947b2fa8dc93b807",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "fra",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.087931,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cd7ec63c6b799c3e1b538f2829d42a57edd908f82be2872ff5c8fe03b4d1ceaa",
   "translation_model_actual": "gpt-6-luna"

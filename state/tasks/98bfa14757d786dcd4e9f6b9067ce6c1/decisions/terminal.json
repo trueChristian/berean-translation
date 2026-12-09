@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML，第 19 段",
+      "severity": "minor",
+      "source_quote": "Joseph Addison died at Holland House",
+      "suggested_fix": "将“荷兰府”改为能保留专名身份的译名，例如“霍兰德府”或“霍兰德庄园”。",
+      "translation_quote": "约瑟夫·艾迪生于 1719 年 6 月 17 日在荷兰府去世"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

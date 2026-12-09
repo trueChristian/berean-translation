@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12100
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 742,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 622,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8403,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7300,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9145
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Sista stycket",
-      "severity": "major",
-      "source_quote": "“Forsake not thy mercies.”",
-      "suggested_fix": "”Vänd dig inte bort från Guds nåd.”",
-      "translation_quote": "”Överge inte din barmhärtighet.”"
+      "location": "Paragraph beginning “’Kom’ är ett löftesord…”",
+      "severity": "minor",
+      "source_quote": "“a full fountain for the most unclean”",
+      "suggested_fix": "Replace “en full källa åt den mest orena” with “en överflödande källa åt den mest orena”.",
+      "translation_quote": "“en full källa åt den mest orena”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:40+00:00",
   "id": "a7a926709ac8bd0cbfd6a02523e760e4",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swe",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.08976,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6034e88578b801bcf99fab28c0e7f99e855a7ebd084ebc0ba2f64af0ddeebfbd",
   "translation_model_actual": "gpt-6-luna"

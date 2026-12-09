@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section « Maman Joyeuse », paragraphe commençant par « Cette maman existe vraiment »",
+      "severity": "minor",
+      "source_quote": "“her little ones, her middle ones and her older ones”",
+      "suggested_fix": "Remplacer « ses tout-petits, ses enfants d’âge moyen et ses plus grands » par « ses tout-petits, ses enfants du milieu et ses plus grands ».",
+      "translation_quote": "« ses tout-petits, ses enfants d’âge moyen et ses plus grands »"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

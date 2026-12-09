@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 12259
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 818,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8254,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7151,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9072
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Third paragraph, Romans citation",
-      "severity": "major",
-      "source_quote": "“Thou therefore which teachest another, teachest thou not thyself?” (Rom. 2:20).",
-      "suggested_fix": "Заменить ссылку «(Рим. 2:21)» на «(Рим. 2:20)».",
-      "translation_quote": "«Итак, уча другого, не учишь ли себя самого?» (Рим. 2:21)."
-    },
-    {
-      "location": "Third paragraph, 1 Timothy citation",
-      "severity": "major",
-      "source_quote": "“one that ruleth well his own house, having his children in subjection with all gravity. For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
-      "suggested_fix": "Заменить ссылку «(1 Тим. 3:4, 5)» на «(1 Тим. 3:5, 6)».",
-      "translation_quote": "«хорошо управляющим домом своим, детей содержащим в послушании со всякою честностью. Ибо, кто не умеет управлять собственным домом, тот будет ли пещись о Церкви Божией?» (1 Тим. 3:4, 5)."
+      "location": "Абзац, начинающийся «Учение Писания по этому вопросу совершенно ясно»; Прит. 13:24",
+      "severity": "minor",
+      "source_quote": "“he that loveth him chasteneth him betimes (speedily)”",
+      "suggested_fix": "«а кто любит, тот без промедления наказывает его»",
+      "translation_quote": "«а кто любит, тот с детства наказывает его»"
     }
   ],
+  "finished_at": "2026-12-09T22:52:47+00:00",
   "id": "c8fb4b984039cf6919bd06a4899bdd63",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.090129,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ae5bbad-6f43-4463-b2d3-80d0ae2aae14",
+    "response_id": "chatcmpl-EtKWyiHWnovZOsdcEWcsGL6htxM2V",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8352,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7249,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9246
+    }
+  },
+  "received_at": "2026-12-09T22:52:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 3",
+        "severity": "minor",
+        "source_quote": "They were closer to the truth than any we have found so far.",
+        "suggested_fix": "Mereka lebih dekat kepada kebenaran daripada gereja mana pun yang telah kami temukan sampai saat itu.",
+        "translation_quote": "Mereka lebih dekat kepada kebenaran daripada siapa pun yang kami temukan sampai saat itu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

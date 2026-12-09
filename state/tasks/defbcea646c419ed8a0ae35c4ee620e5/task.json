@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 3890
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 2, Mr. Robe quotation",
-      "severity": "major",
-      "source_quote": "“they were by nature the children of the Devil, while they were in the state of unbelief”",
-      "suggested_fix": "Replace “بے ایمانی کی حالت” with “بے اعتقادی کی حالت” (or another clear Urdu rendering of lack of faith), preserving the meaning of unbelief rather than dishonesty.",
-      "translation_quote": "“جب تک وہ بے ایمانی کی حالت میں ہیں، فطرتاً شیطان کے بچے ہیں”"
     },
     {
-      "location": "Title",
-      "severity": "major",
-      "source_quote": "“Dry-Eyed Teaching”",
-      "suggested_fix": "Translate the title to convey teaching or preaching without tears or visible emotion, for example: “بے آنسو تعلیم”۔",
-      "translation_quote": "“بے اثر تعلیم”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 858,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 644,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2966,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1863,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3824
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "دوسرا پیراگراف، مسٹر روبے کے اقتباس میں دونوں مقامات: ”they would be damned“ اور ”either be prevailed with or be damned“",
+      "severity": "major",
+      "source_quote": "“they would be damned”; “my hearers must either be prevailed with or be damned”",
+      "suggested_fix": "دونوں مقامات پر ”ہلاک“ کے بجائے ابدی سزا اور دوزخ میں ڈالے جانے کا مفہوم واضح کریں، مثلاً ”وہ دوزخ میں ڈالے جائیں گے“ اور ”میرے سامعین کو یا تو قائل ہونا ہوگا یا دوزخ میں ڈالے جانا ہوگا“۔",
+      "translation_quote": "”وہ ہلاک کیے جائیں گے“؛ ”میرے سامعین کو یا تو قائل ہونا ہوگا یا ہلاک ہونا ہوگا“"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:50+00:00",
   "id": "defbcea646c419ed8a0ae35c4ee620e5",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "urd",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.086545,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e788601bd8fc9c96f8ae17387f7dcea5e61b28de7e942ea2f9e9fefc228ff946",
   "translation_model_actual": "gpt-6-luna"

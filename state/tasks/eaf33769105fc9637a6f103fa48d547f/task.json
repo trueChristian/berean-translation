@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 11776
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 600,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 562,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8055,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6952,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8655
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 3; Romans quotation",
-      "severity": "major",
-      "source_quote": "“Thou therefore which teachest another, teachest thou not thyself?” (Rom. 2:20).",
-      "suggested_fix": "Cambiar la referencia a «(Ro. 2:20)»; conservar la cita traducida.",
-      "translation_quote": "«Tú, pues, que enseñas a otro, ¿no te enseñas a ti mismo?» (Ro. 2:21)."
-    },
-    {
-      "location": "HTML, paragraph 3; 1 Timothy quotation",
-      "severity": "major",
-      "source_quote": "“one that ruleth well his own house, having his children in subjection with all gravity. For if a man know not how to rule his own house, how shall he take care of the church of God?” (I Tim. 3:5, 6).",
-      "suggested_fix": "Cambiar la referencia a «(1 Ti. 3:5, 6)»; conservar la cita traducida.",
-      "translation_quote": "«uno que gobierne bien su casa, que tenga a sus hijos en sujeción con toda dignidad. Porque el que no sabe gobernar su propia casa, ¿cómo cuidará de la iglesia de Dios?» (1 Ti. 3:4, 5)."
-    },
-    {
-      "location": "HTML, paragraph 11; Proverbs 19:18 quotation",
-      "severity": "major",
-      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying” (Prov. 19:18).",
-      "suggested_fix": "Traducir la última parte con el sentido de no dejar de corregir al hijo por sus llantos, por ejemplo: «Corrige a tu hijo mientras hay esperanza, y no dejes de hacerlo por sus llantos» (Pr. 19:18).",
-      "translation_quote": "«Castiga a tu hijo en tanto que hay esperanza, mas no se apresure tu alma para destruirlo» (Pr. 19:18)."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:53+00:00",
   "id": "eaf33769105fc9637a6f103fa48d547f",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "spa",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.09014,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

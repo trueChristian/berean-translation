@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,32 +67,61 @@
         },
         "total_tokens": 13306
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 380,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8876,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7773,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9256
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "तीसरे अनुच्छेद, बिशप/प्राचीन के उल्लेख में",
+      "location": "तीसरा अनुच्छेद, उत्पत्ति 5:3 उद्धरण",
       "severity": "major",
-      "source_quote": "“Of the bishop, that is, elder or pastor”",
-      "suggested_fix": "“अध्यक्ष” को “बिशप” या “ओवरसियर” से बदलें, उदाहरणार्थ: “बिशप अर्थात् प्राचीन या पादरी के विषय में लिखा है…”",
-      "translation_quote": "“अध्यक्ष अर्थात् प्राचीन या पादरी के विषय में लिखा है”"
+      "source_quote": "“And Adam lived a hundred and thirty years and begat a son in his own likeness, after his image”",
+      "suggested_fix": "“और आदम एक सौ तीस वर्ष जीवित रहा, और अपने ही स्वरूप में, अपनी ही समानता के अनुसार, एक पुत्र उत्पन्न किया”",
+      "translation_quote": "“और आदम एक सौ तीस वर्ष जीवित रहा, और उसके स्वरूप में, उसकी समानता के अनुसार, उसका एक पुत्र उत्पन्न हुआ”"
     },
     {
-      "location": "शीर्षक “अपने बच्चों को शिक्षा दें” के बाद पहला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“We have space to mention but four of the principal duties devolving on parents.”",
-      "suggested_fix": "“माता-पिता पर आने वाले प्रमुख कर्तव्यों में से केवल चार का उल्लेख करने की ही हमारे पास जगह है।”",
-      "translation_quote": "“माता-पिता के चार प्रमुख कर्तव्यों में से केवल चार का उल्लेख करने का ही हमारे पास अवसर है।”"
+      "location": "शीर्षक",
+      "severity": "minor",
+      "source_quote": "A Word to Parents",
+      "suggested_fix": "माता-पिताओं के लिए कुछ बातें",
+      "translation_quote": "माता-पिताओं के लिए एक संदेश"
     },
     {
-      "location": "अनुशासन वाले खंड का पहला अनुच्छेद, इब्राहीम के उद्धरण के बाद",
-      "severity": "major",
+      "location": "“अपने बच्चों को अनुशासित करें” के अंतर्गत पहला अनुच्छेद",
+      "severity": "minor",
       "source_quote": "“No family can be properly brought up without household laws”",
-      "suggested_fix": "“घर के नियमों के बिना किसी परिवार का उचित ढंग से पालन-पोषण नहीं हो सकता”",
-      "translation_quote": "“घर के नियमों के बिना किसी परिवार का उचित पालन-पोषण नहीं हो सकता”"
+      "suggested_fix": "“घर के नियमों के बिना किसी परिवार का उचित ढंग से पालन-पोषण नहीं किया जा सकता”",
+      "translation_quote": "“घर के नियमों के बिना किसी परिवार का उचित ढंग से पालन-पोषण नहीं हो सकता”"
+    },
+    {
+      "location": "“अपने बच्चों के लिए प्रार्थना करें” के अंतर्गत अंतिम अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“the effectual fervent prayer of a righteous man availeth much”",
+      "suggested_fix": "“धर्मी जन की प्रभावशाली और उत्साहपूर्ण प्रार्थना बहुत कुछ कर सकती है”",
+      "translation_quote": "“धर्मी मनुष्य की उत्साहपूर्ण प्रार्थना बहुत प्रभावशाली होती है”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:40+00:00",
   "id": "a5ac4e97b0bd986267079b48a8ee6eba",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "hin",
@@ -182,7 +210,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +230,7 @@
     "total_reserved_usd": 0.09013,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

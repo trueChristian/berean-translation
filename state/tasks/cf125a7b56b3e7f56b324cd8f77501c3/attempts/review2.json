@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:47+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"9번째 문단\",\"severity\":\"major\",\"source_quote\":\"asserted that unbaptised children were not damned.\",\"suggested_fix\":\"세례받지 않은 아이들은 지옥에 떨어지지 않는다고 주장했습니다.\",\"translation_quote\":\"세례받지 않은 아이들이 저주받은 것은 아니라고 주장했습니다.\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 397,
+    "content_evidence_truncated": false,
+    "content_sha256": "aedf4a68589523f045a0806cb996504522cb4d784db05540e3b64a1b45ffca3b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7267,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6164,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7881
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML，第 19 段\",\"severity\":\"minor\",\"source_quote\":\"Joseph Addison died at Holland House\",\"suggested_fix\":\"将“荷兰府”改为能保留专名身份的译名，例如“霍兰德府”或“霍兰德庄园”。\",\"translation_quote\":\"约瑟夫·艾迪生于 1719 年 6 月 17 日在荷兰府去世\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 383,
+    "content_evidence_truncated": false,
+    "content_sha256": "6258764d6ac8c82c225e75d1ec7ff0e4011f4512d6a42d3db2618b3bae729d3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1053,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 924,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5191,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7347
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

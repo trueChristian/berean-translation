@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Mstari wa 3 wa ubeti wa 6\",\"severity\":\"major\",\"source_quote\":\"“And through the pleasing snares of vice, / More to be feared than they.”\",\"suggested_fix\":\"“Na kupitia mitego ya kupendeza ya uovu, / ambayo inapaswa kuogopwa zaidi kuliko mitego hiyo.”\",\"translation_quote\":\"“Na kupitia mitego ya kupendeza ya uovu, / Ambayo inapaswa kuogopwa kuliko hatari hizo.”\"},{\"location\":\"Mstari wa 2–4 wa ubeti wa 9\",\"severity\":\"major\",\"source_quote\":\"“My daily thanks employ; / Nor is the last a cheerful heart / That tastes those gifts with joy.”\",\"suggested_fix\":\"“Huzifanya shukrani zangu za kila siku ziwe nyingi; / Wala zawadi ya mwisho si moyo wenye furaha / unaozionja zawadi hizo kwa shangwe.”\",\"translation_quote\":\"“Huchochea shukrani zangu za kila siku; / Wala moyo wenye furaha si zawadi ya mwisho, / Moyo unaozionja zawadi hizo kwa shangwe.”\"},{\"location\":\"Ubeti wa 13\",\"severity\":\"major\",\"source_quote\":\"“Through all eternity to Thee / A joyful song I’ll raise;”\",\"suggested_fix\":\"“Katika umilele wote nitakuimbia / wimbo wa furaha;”\",\"translation_quote\":\"“Katika umilele wote nitakuimbia, / Wimbo wa furaha;”\"},{\"location\":\"Aya inayoanza “One last note”\",\"severity\":\"major\",\"source_quote\":\"“rough and loose in character”\",\"suggested_fix\":\"“mwenye tabia mbaya na asiye na maadili”\",\"translation_quote\":\"“mwenye tabia mbaya na ya ulegevu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1475,
+    "content_evidence_truncated": false,
+    "content_sha256": "9ebbaecf98d93fc48aafb4f910c1be18ac3524dade41727a0e8dcc4ed1616a1a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 420,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6454,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5351,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6874
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

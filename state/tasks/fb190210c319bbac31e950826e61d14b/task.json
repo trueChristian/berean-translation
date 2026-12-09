@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "7ed646af19a78a5c76d94807bea7735ed40f64e33317e3e0e3cdb4a0a1389677",
   "base_metadata_sha256": "d81711cbff6dfc857520ad7f2868658099f9e929740d2cb795bcfc3776b0f612",
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,39 +67,96 @@
         },
         "total_tokens": 21560
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 974,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14018,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12915,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14992
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "title; article-note, opening sentence",
+      "location": "HTML، <h3>”اپنی زندگی کے پہلوؤں کے لیے مر جائیں“ کے بعد والا پیراگراف",
       "severity": "major",
-      "source_quote": "“A Christ-Centered Courtship Series”; “A Christ-centered Courtship is a series of messages on godly courtship”",
-      "suggested_fix": "Use a phrase conveying courtship or the process of seeking a marriage partner, rather than engagement—for example, “مسیحی اصولوں کے مطابق شریکِ حیات کے انتخاب کا سلسلہ” in the title and “مسیحی اصولوں کے مطابق شریکِ حیات کے انتخاب کے بارے میں پیغامات کا ایک سلسلہ” in the note.",
-      "translation_quote": "“مسیح مرکز منگنی کا سلسلہ”; “مسیح مرکز منگنی، خدا ترس منگنی کے بارے میں پیغامات کا ایک سلسلہ ہے”"
+      "source_quote": "“You need to die to your flesh so you can have that germination come forth into newness of life.”",
+      "suggested_fix": "“آپ کو اپنی جسمانی خواہشات کے لیے مرنا ہوگا تاکہ نشوونما کے ذریعے نئی زندگی پھوٹ نکلے۔”",
+      "translation_quote": "“آپ کو اپنے جسمانی نفس کے لیے مرنا ہوگا تاکہ وہ نشوونما نئی زندگی کی صورت میں پھوٹ نکلے۔”"
     },
     {
-      "location": "paragraph beginning “پیدائش 2:20 میں آدم کو احساس ہوا”",
-      "severity": "minor",
-      "source_quote": "“if Eve tries to get his attention”",
-      "suggested_fix": "Change the masculine verb to feminine: “اگر حوا آدم کی توجہ حاصل کرنے کی کوشش کرے”",
-      "translation_quote": "“اگر وہ آدم کی توجہ حاصل کرنے کی کوشش کرے گا”"
+      "location": "HTML، دعا کے تحت پہلا پیراگراف، براہِ راست اقتباس کے اندر",
+      "severity": "major",
+      "source_quote": "“Lord, what are areas of need in my life? Take one or two of these areas, and seek God for grace to overcome them.”",
+      "suggested_fix": "“خداوند، میری زندگی میں کن پہلوؤں میں ضرورت ہے؟ ان میں سے ایک یا دو پہلو چنیں اور ان پر غالب آنے کے فضل کے لیے خدا سے دعا کریں۔”",
+      "translation_quote": "“خداوند، میری زندگی میں کن چیزوں کی ضرورت ہے؟ ان میں سے ایک یا دو باتیں لے کر، ان پر قابو پانے کے فضل کے لیے خدا کو تلاش کریں۔”"
     },
     {
-      "location": "Young men, first list item",
-      "severity": "minor",
-      "source_quote": "“washing them with the Word”",
-      "suggested_fix": "Translate the washing image more directly, such as “کلام کے وسیلے انہیں دھونے” (or an idiomatic equivalent that preserves the image).",
-      "translation_quote": "“کلام کے وسیلے انہیں پاک کرنے”"
+      "location": "HTML، <h3>”مسیح جیسا کردار پیدا کرنا“ کے بعد کردار کی صفات والی فہرست",
+      "severity": "major",
+      "source_quote": "“Do I have a loud spirit or a quiet spirit? A harsh spirit or a gentle spirit?”",
+      "suggested_fix": "“کیا میرا مزاج بلند آواز والا ہے یا خاموش؟ سخت ہے یا نرم؟”",
+      "translation_quote": "“کیا میرا مزاج تیز ہے یا نرم؟ سخت ہے یا ملائم؟”"
     },
     {
-      "location": "What kind of partner do I need?, list item 1",
-      "severity": "minor",
-      "source_quote": "“One with a vision.”",
-      "suggested_fix": "Use wording that conveys a purposeful vision or outlook, such as “جس کے پاس ایک واضح نصب العین ہو۔”",
-      "translation_quote": "“جس کے پاس ایک تصور ہو۔”"
+      "location": "HTML، <h3>”مسیح جیسا کردار پیدا کرنا“ کے بعد کردار کی صفات والی فہرست",
+      "severity": "major",
+      "source_quote": "“Tough or compassionate?”",
+      "suggested_fix": "“سخت مزاج ہوں یا ہمدرد؟”",
+      "translation_quote": "“سخت ہوں یا رحم دل؟”"
+    },
+    {
+      "location": "HTML، شادی کے لیے تیاری والے سوالات کی فہرست، سوال 3",
+      "severity": "major",
+      "source_quote": "“Are you willing to be compatible, like Ephesians 5:21 says about ‘submitting one to another’?”",
+      "suggested_fix": "“کیا آپ ایک دوسرے کے ساتھ موافقت رکھنے اور افسیوں 5:21 کے مطابق ’ایک دوسرے کے تابع‘ ہونے کے لیے تیار ہیں؟”",
+      "translation_quote": "“کیا آپ موافقت کے لیے تیار ہیں، جیسا کہ افسیوں 5:21 میں ’ایک دوسرے کے تابع‘ ہونے کی بات کی گئی ہے؟”"
+    },
+    {
+      "location": "HTML، نوجوان عورتوں کی فہرست، سوال 2",
+      "severity": "major",
+      "source_quote": "“Are you able to become someone’s helpmeet?”",
+      "suggested_fix": "“کیا آپ کسی کی مناسب مددگار بننے کے قابل ہیں؟”",
+      "translation_quote": "“کیا آپ کسی کی مددگار بننے کے قابل ہیں؟”"
+    },
+    {
+      "location": "HTML، نوجوان عورتوں کی فہرست، سوال 3",
+      "severity": "major",
+      "source_quote": "“Are you willing to take on his identity, goals, and visions?”",
+      "suggested_fix": "“کیا آپ اس کے ساتھ اپنی شناخت وابستہ کرنے اور اس کے مقاصد اور نصب العین اپنانے کے لیے تیار ہیں؟”",
+      "translation_quote": "“کیا آپ اس کی شناخت، مقاصد اور تصورات اپنانے کے لیے تیار ہیں؟”"
+    },
+    {
+      "location": "HTML، خلاصے کے دوسرے پیراگراف میں لوقا 3:21–23 کا اقتباس",
+      "severity": "major",
+      "source_quote": "“Thou art my beloved Son; in thee I am well pleased.”",
+      "suggested_fix": "“تو میرا پیارا بیٹا ہے؛ تجھ سے میں خوش ہوں۔”",
+      "translation_quote": "“تو میرا پیارا بیٹا ہے، تجھ سے میں خوش ہوں۔”"
+    },
+    {
+      "location": "HTML، آخری پیراگراف",
+      "severity": "major",
+      "source_quote": "“God has a plan for each one of our lives.”",
+      "suggested_fix": "“خدا نے ہم میں سے ہر ایک کی زندگی کے لیے منصوبہ بنایا ہے۔”",
+      "translation_quote": "“خدا نے ہماری ہر ایک کی زندگی کے لیے منصوبہ بنایا ہے۔”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:56+00:00",
   "id": "fb190210c319bbac31e950826e61d14b",
   "issue_id": "81196f7a-e1f3-5653-ba8e-1ca6a2824470",
   "language": "urd",
@@ -189,7 +245,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 89,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +265,7 @@
     "total_reserved_usd": 0.12849,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "f3231b8d7f73f04ebeee0754e5499e7fea923d4fccd0f66e174ecd721bab068a",
   "translation_model_actual": "gpt-6-luna"

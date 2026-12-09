@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,31 @@
         },
         "total_tokens": 3939
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 381,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 349,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2931,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1828,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3312
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Dernier paragraphe",
-      "severity": "major",
-      "source_quote": "“Ralph and his wife traveled extensively in tract distribution”",
-      "suggested_fix": "Remplacer « pour distribuer des traités » par « pour distribuer des brochures religieuses » (ou « des tracts religieux »).",
-      "translation_quote": "« Ralph et son épouse parcoururent de nombreux endroits pour distribuer des traités »"
-    },
-    {
-      "location": "Troisième paragraphe",
-      "severity": "minor",
-      "source_quote": "“the words had smashed into his consciousness”",
-      "suggested_fix": "Remplacer « avaient fracassé sa conscience » par « avaient fait irruption dans son esprit » pour rendre ici l’idée de prise de conscience plutôt que celle de conscience morale.",
-      "translation_quote": "« ces mots avaient fracassé sa conscience »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:41+00:00",
   "id": "aa7d632c5673757cc8c0e85786e1232d",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "fra",
@@ -175,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +200,7 @@
     "total_reserved_usd": 0.086564,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "3bfca92a655227235f9252e7363558553805b01a8f33cc075af756e87681c264",
   "translation_model_actual": "gpt-6-luna"

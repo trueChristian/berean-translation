@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "566769d186ad7b1b1eddeff5a18468d30b97c3affc679c0274df7471ab324518",
   "base_metadata_sha256": "2f386df2f77f10326192786d1bb8b847638cf47c0775d68e9b8f9f8a43612e73",
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 9077
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Inno, strofa 9, primo verso",
-      "severity": "major",
-      "source_quote": "Ten thousand thousand precious gifts",
-      "suggested_fix": "Dieci milioni di doni preziosi",
-      "translation_quote": "Diecimila volte diecimila doni preziosi"
     },
     {
-      "location": "Secondo paragrafo",
-      "severity": "minor",
-      "source_quote": "the mercies of God toward him throughout his life",
-      "suggested_fix": "le misericordie che Dio gli ha mostrato nel corso della vita",
-      "translation_quote": "le misericordie che Dio gli ha usato nel corso della vita"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 707,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 616,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6278,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5175,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6985
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Lyrics, stanza 9, line 1",
+      "severity": "major",
+      "source_quote": "Ten thousand thousand precious gifts",
+      "suggested_fix": "Centinaia di milioni di doni preziosi",
+      "translation_quote": "Dieci milioni di doni preziosi"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:43+00:00",
   "id": "b80f2fb6451d8477071eb29e0542ee9f",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "ita",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088399,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

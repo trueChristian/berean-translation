@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 2400
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 397,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 365,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1925,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 822,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2322
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, poem paragraphs 1–4; repeated refrain in the first line of each paragraph",
-      "severity": "major",
-      "source_quote": "“Have Thine own way, Lord! Have Thine own way!”",
-      "suggested_fix": "Replace each refrain with a Russian rendering that conveys the Lord having His own way/will, for example: “Да будет воля Твоя, Господь! Да будет воля Твоя!”",
-      "translation_quote": "“Веди меня, Господь, Своим путём! Веди меня!”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:55+00:00",
   "id": "f63bc2c62d0ec7c1849ea09873c7d42e",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "rus",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.085895,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1ea52cfbf70cab3cd56abe103d0186e4a5195bf97f5504b173c2006a290fe251",
   "translation_model_actual": "gpt-6-luna"

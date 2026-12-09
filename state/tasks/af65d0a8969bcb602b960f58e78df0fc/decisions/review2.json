@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "末段，传记说明",
+      "severity": "major",
+      "source_quote": "Ralph Palmer, a missionary to America who lived from 1903 to 1976.",
+      "suggested_fix": "拉尔夫·帕尔默是一位在美国宣教的宣教士，生于1903年，卒于1976年。",
+      "translation_quote": "拉尔夫·帕尔默是一位赴美宣教士，生于1903年，卒于1976年。"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

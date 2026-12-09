@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Un’ultima cosa»",
+      "severity": "minor",
+      "source_quote": "All this is as a tinkling cymbal and sounding brass",
+      "suggested_fix": "Replace «cembalo tintinnante» with «cimbalo tintinnante» (or «cimbalo squillante»), preserving the reference to a cymbal.",
+      "translation_quote": "Tutto questo è come un cembalo tintinnante e un bronzo risonante"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

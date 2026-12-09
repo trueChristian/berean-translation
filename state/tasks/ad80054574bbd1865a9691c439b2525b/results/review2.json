@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d8d3488a-7c52-43f8-b60f-e81a09645e8b",
+    "response_id": "chatcmpl-EtKXcOlOWkIeZPXl7X8zRrHk9Etae",
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11364
+    }
+  },
+  "received_at": "2026-12-09T22:52:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Bildetekst under det andre bildet",
+        "severity": "major",
+        "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
+        "suggested_fix": "«For jeg kjenner ham: Han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a",
+        "translation_quote": "«For jeg har valgt ham ut, så han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 97
+  }
+}

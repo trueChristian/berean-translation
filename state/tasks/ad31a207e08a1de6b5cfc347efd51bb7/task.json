@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 4721
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 790,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 694,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3512,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2409,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4302
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "第三段，舍费尔文章的介绍",
-      "severity": "major",
-      "source_quote": "“the balance between patience and separation in a local fellowship”",
-      "suggested_fix": "将“地方团契中耐心与分别为圣之间如何保持平衡”改为“地方团契中耐心与分别（与世俗分别）之间如何保持平衡”。",
-      "translation_quote": "“地方团契中耐心与分别为圣之间如何保持平衡”"
+      "location": "末尾图片的 alt 文本",
+      "severity": "minor",
+      "source_quote": "Fellowship building with people and bicycles",
+      "suggested_fix": "有人的团契建筑物和自行车",
+      "translation_quote": "有众人和自行车的团契聚会场所"
     }
   ],
+  "finished_at": "2026-12-09T22:52:42+00:00",
   "id": "ad31a207e08a1de6b5cfc347efd51bb7",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "cmn",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.087011,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a1ab4e3c72d7caf55b92f52f5506205494ba34148d6989decd8edc40ddcb1849",
   "translation_model_actual": "gpt-6-luna"

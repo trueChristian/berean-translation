@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “ידידי, האם יש סיבה טובה...”",
+      "severity": "major",
+      "source_quote": "“Today is the day of salvation, now is the accepted time, if you hear His voice calling you, harden not your heart.”",
+      "suggested_fix": "הוסיפו בתחילת הציטוט את החלק שהושמט: ״היום הוא יום הישועה, עתה עת רצון״, ושמרו גם על המשך הציטוט שכבר תורגם.",
+      "translation_quote": "״הנה עתה עת רצון; הנה עתה יום ישועה״. אם אתם שומעים את קולו קורא לכם, אל תקשו את לבבכם."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

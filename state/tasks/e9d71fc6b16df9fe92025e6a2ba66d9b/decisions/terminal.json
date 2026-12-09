@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Lirik, bait 9, baris 3–4",
+      "severity": "major",
+      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "“Dan yang tak kalah berharga adalah hati yang gembira, / Yang mengecap anugerah itu dengan sukacita.”",
+      "translation_quote": "“Dan yang terakhir pun bukanlah hati yang gembira, / Yang mengecap anugerah itu dengan sukacita.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

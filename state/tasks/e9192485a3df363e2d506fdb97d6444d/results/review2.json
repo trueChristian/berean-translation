@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66150271-00e2-4dd6-85d1-fc5292e001b0",
+    "response_id": "chatcmpl-EtKXbUlcE3tkaZ8dC8va78ZPwQW49",
+    "usage": {
+      "completion_tokens": 894,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 748,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13236,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12133,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14130
+    }
+  },
+  "received_at": "2026-12-09T22:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section « Maman Joyeuse », paragraphe commençant par « Cette maman existe vraiment »",
+        "severity": "minor",
+        "source_quote": "“her little ones, her middle ones and her older ones”",
+        "suggested_fix": "Remplacer « ses tout-petits, ses enfants d’âge moyen et ses plus grands » par « ses tout-petits, ses enfants du milieu et ses plus grands ».",
+        "translation_quote": "« ses tout-petits, ses enfants d’âge moyen et ses plus grands »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

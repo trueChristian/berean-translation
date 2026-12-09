@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 9075
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1053,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 924,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6294,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5191,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7347
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "歌词第六节",
-      "severity": "major",
-      "source_quote": "“And through the pleasing snares of vice, / More to be feared than they.”",
-      "suggested_fix": "也带我穿过罪恶诱人的陷阱，\n    这些陷阱比那些危险更值得惧怕。",
-      "translation_quote": "“也带我穿过罪恶诱人的陷阱，/ 那些陷阱更当令人警惕。”"
+      "location": "HTML，第 19 段",
+      "severity": "minor",
+      "source_quote": "Joseph Addison died at Holland House",
+      "suggested_fix": "将“荷兰府”改为能保留专名身份的译名，例如“霍兰德府”或“霍兰德庄园”。",
+      "translation_quote": "约瑟夫·艾迪生于 1719 年 6 月 17 日在荷兰府去世"
     }
   ],
+  "finished_at": "2026-12-09T22:52:38+00:00",
   "id": "98bfa14757d786dcd4e9f6b9067ce6c1",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "cmn",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088414,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

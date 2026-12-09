@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "65f3bcc4-53d7-4200-a816-9d876e7c4e02",
+    "response_id": "chatcmpl-EtKXWP2VBYqTJTd99qIGNCerOwkXE",
+    "usage": {
+      "completion_tokens": 1091,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 923,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8111
+    }
+  },
+  "received_at": "2026-12-09T22:52:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The Book, paragraph beginning “The inspiration for the book”",
+        "severity": "major",
+        "source_quote": "“publicly repent for the sin of spiritual neglect of the Church of Christ”",
+        "suggested_fix": "Replace „ולהתוודות בפומבי על חטא הזנחתה הרוחנית של כנסיית המשיח” with „ולחזור בתשובה בפומבי על חטא ההזנחה הרוחנית של כנסיית המשיח”.",
+        "translation_quote": "„ולהתוודות בפומבי על חטא הזנחתה הרוחנית של כנסיית המשיח”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

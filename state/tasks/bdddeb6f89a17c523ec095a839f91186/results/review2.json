@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c7793325-681d-4f5d-8f78-b18fd4403338",
+    "response_id": "chatcmpl-EtKXQoiZ2CTyEu7rRwQq8mvDOZEf7",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 787,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9760
+    }
+  },
+  "received_at": "2026-12-09T22:52:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “ידידי, האם יש סיבה טובה...”",
+        "severity": "major",
+        "source_quote": "“Today is the day of salvation, now is the accepted time, if you hear His voice calling you, harden not your heart.”",
+        "suggested_fix": "הוסיפו בתחילת הציטוט את החלק שהושמט: ״היום הוא יום הישועה, עתה עת רצון״, ושמרו גם על המשך הציטוט שכבר תורגם.",
+        "translation_quote": "״הנה עתה עת רצון; הנה עתה יום ישועה״. אם אתם שומעים את קולו קורא לכם, אל תקשו את לבבכם."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

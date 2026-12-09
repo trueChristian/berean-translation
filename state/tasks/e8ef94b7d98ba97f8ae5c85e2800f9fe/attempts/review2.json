@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, paragraph beginning “Katika nyumba ya Kikristo…”\",\"severity\":\"major\",\"source_quote\":\"“If there is a tendency in fathers to be too strict and severe”\",\"suggested_fix\":\"“Iwapo akina baba wana mwelekeo wa kuwa wakali na wenye masharti makali kupita kiasi”\",\"translation_quote\":\"“Iwapo baba wana mwelekeo wa kuwa wakali na wenye ukali kupita kiasi”\"},{\"location\":\"Article, paragraph beginning “Tatu, mafundisho…”\",\"severity\":\"major\",\"source_quote\":\"“No family can be properly brought up without household laws, which include reward and punishment”\",\"suggested_fix\":\"“Hakuna familia inayoweza kulelewa ipasavyo bila sheria za nyumbani, zinazojumuisha thawabu na adhabu”\",\"translation_quote\":\"“Hakuna familia inayoweza kulelewa ipasavyo bila sheria za nyumbani, zinazojumuisha thawabu na adhabu”\"},{\"location\":\"Article, paragraph beginning “Nne, wajibu…”\",\"severity\":\"major\",\"source_quote\":\"“Of holy Job it is recorded concerning his sons and daughters that he ‘rose up early in the morning and offered burnt offerings according to the number of them all’”\",\"suggested_fix\":\"“Kuhusu Ayubu mtakatifu, imeandikwa kwamba kwa ajili ya wanawe na binti zake ‘aliamka asubuhi na mapema, akatoa sadaka za kuteketezwa kulingana na hesabu yao wote’”\",\"translation_quote\":\"“Kuhusu Ayubu mtakatifu, imeandikwa kwamba kwa ajili ya wanawe na binti zake ‘aliamka asubuhi na mapema, akatoa sadaka za kuteketezwa kulingana na hesabu yao wote’”\"}],\"findings_complete\":true,\"passed\":false,\"score\":95}",
+    "content_bytes": 1576,
+    "content_evidence_truncated": false,
+    "content_sha256": "cc843e5036b6a3b5141e8b76a7c60b4e34a74c03b1170f0ceec7a946706d06a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 396,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8693,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7590,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9089
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

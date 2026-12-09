@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cadf88e2-6b86-4615-be5a-456230c17cff",
+    "response_id": "chatcmpl-EtKX4vcVVWMeUI12FOqN7zwrhuwjD",
+    "usage": {
+      "completion_tokens": 798,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3373,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2270,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4171
+    }
+  },
+  "received_at": "2026-12-09T22:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 7",
+        "severity": "major",
+        "source_quote": "“Come out, keep out, keep clean out!”",
+        "suggested_fix": "“出来，留在外面，彻底与之隔绝！”",
+        "translation_quote": "“出来，留在外面，彻底保持洁净！”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

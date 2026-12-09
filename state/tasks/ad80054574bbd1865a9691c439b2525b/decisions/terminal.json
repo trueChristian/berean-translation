@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Bildetekst under det andre bildet",
+      "severity": "major",
+      "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
+      "suggested_fix": "«For jeg kjenner ham: Han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a",
+      "translation_quote": "«For jeg har valgt ham ut, så han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

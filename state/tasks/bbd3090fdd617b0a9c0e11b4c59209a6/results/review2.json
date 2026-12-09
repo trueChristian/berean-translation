@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "22933f39-ae38-4a86-bbb4-b0ca725fc373",
+    "response_id": "chatcmpl-EtKXUUPPujppQqWenChudl7ADwe0Z",
+    "usage": {
+      "completion_tokens": 927,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 814,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6688
+    }
+  },
+  "received_at": "2026-12-09T22:52:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文：贝德福德街头谈话段",
+        "severity": "minor",
+        "source_quote": "Although he had by this time become a great talker on sacred subjects",
+        "suggested_fix": "此时他虽已很喜欢谈论属灵事物",
+        "translation_quote": "此时他虽已成了谈论属灵事物的行家"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

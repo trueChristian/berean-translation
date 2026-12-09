@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 12992
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 970,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 787,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8790,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7687,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9760
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph beginning “״...נקבע לבני אדם למות פעם אחת...” (2 Corinthians 5:10)",
+      "location": "Paragraph beginning “ידידי, האם יש סיבה טובה...”",
       "severity": "major",
-      "source_quote": "“For we must all appear before the judgment seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad. For God shall bring every work into judgment, with every secret thing, whether it be good, or whether it be evil.”",
-      "suggested_fix": "הוסיפו לאחר הציטוט הקיים את החלק החסר: ״כי האלוהים יביא במשפט כל מעשה, על כל נעלם, אם טוב ואם רע״.",
-      "translation_quote": "״כי כולנו צריכים להיראות לפני כס המשפט של המשיח, כדי שכל אחד יקבל כגמולו על מה שעשה בעודו בגוף, אם טוב ואם רע״"
+      "source_quote": "“Today is the day of salvation, now is the accepted time, if you hear His voice calling you, harden not your heart.”",
+      "suggested_fix": "הוסיפו בתחילת הציטוט את החלק שהושמט: ״היום הוא יום הישועה, עתה עת רצון״, ושמרו גם על המשך הציטוט שכבר תורגם.",
+      "translation_quote": "״הנה עתה עת רצון; הנה עתה יום ישועה״. אם אתם שומעים את קולו קורא לכם, אל תקשו את לבבכם."
     }
   ],
+  "finished_at": "2026-12-09T22:52:44+00:00",
   "id": "bdddeb6f89a17c523ec095a839f91186",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "heb",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08991,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7c5479065c0fca8efe3e55327b163df2887675df949c2646061a8bedef8efedc",
   "translation_model_actual": "gpt-6-luna"

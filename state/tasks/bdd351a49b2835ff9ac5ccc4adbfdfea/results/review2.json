@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2a625395-a6f2-4a26-b384-fbdd859f3989",
+    "response_id": "chatcmpl-EtKX5u4XvIQ44NQtZk41mp1Oc7Z0G",
+    "usage": {
+      "completion_tokens": 1145,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 885,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5317,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4214,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6462
+    }
+  },
+  "received_at": "2026-12-09T22:52:44+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7, quotation from 2 Peter 3:1",
+        "severity": "minor",
+        "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+        "suggested_fix": "\"לגדול בחסד ובדעת אדוננו ישוע המשיח\"",
+        "translation_quote": "\"לגדול בחסד ובדעת אדוננו ומושיענו ישוע המשיח\""
+      },
+      {
+        "location": "Paragraph 8, sentence beginning “You wouldn’t give two cents”",
+        "severity": "minor",
+        "source_quote": "“You wouldn’t give two cents for anyone who said they wanted a relationship with you, but weren’t interested in who you were! And neither does God.”",
+        "suggested_fix": "\"לא הייתם נותנים אפילו שני סנטים למי שהיה אומר שהוא רוצה קשר איתכם, אבל אינו מתעניין במי שאתם! וגם אלוהים אינו עושה זאת.\"",
+        "translation_quote": "\"לא הייתם נותנים אפילו שני סנטים למי שהיה אומר שהוא רוצה קשר איתכם, אבל אינו מתעניין במי שאתם! וכך גם אלוהים.\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:42+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Bildetekst under det andre bildet\",\"severity\":\"major\",\"source_quote\":\"“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a\",\"suggested_fix\":\"«For jeg kjenner ham: Han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a\",\"translation_quote\":\"«For jeg har valgt ham ut, så han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a\"}],\"findings_complete\":true,\"passed\":false,\"score\":97}",
+    "content_bytes": 589,
+    "content_evidence_truncated": false,
+    "content_sha256": "53a43634d8e8ddfc15c708507ccb8d7fbd2f5e38f61dd88b63033a4c8c48c910",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 737,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 560,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11364
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

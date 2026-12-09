@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "00342bec-7ffe-488f-bc1c-d02e62b2c03c",
+    "response_id": "chatcmpl-EtKXpp6ZHJtLQmvKqDaLf6rV94HUk",
+    "usage": {
+      "completion_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 388,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4386,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3283,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4892
+    }
+  },
+  "received_at": "2026-12-09T22:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe 10",
+        "severity": "minor",
+        "source_quote": "“Exactly the same thing that will happen if you don’t leave,”",
+        "suggested_fix": "« Exactement la même chose que s’il vous ne partez pas » → « Exactement la même chose que si vous ne partez pas »",
+        "translation_quote": "« Exactement la même chose que s’il vous ne partez pas »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

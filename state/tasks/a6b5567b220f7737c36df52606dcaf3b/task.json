@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 13822
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 734,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 615,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9639,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8536,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10373
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Isaías 61:3 quotation",
+      "location": "Párrafo que comienza «Lo hemos aprendido a través de experiencias difíciles»",
       "severity": "major",
-      "source_quote": "“to give unto them beauty for ashes”",
-      "suggested_fix": "«para darles hermosura en lugar de ceniza»",
-      "translation_quote": "«para darles gloria en lugar de ceniza»"
+      "source_quote": "My own heart was very sad because of a child that was straying.",
+      "suggested_fix": "Mi propio corazón estaba muy triste porque un niño se estaba descarriando.",
+      "translation_quote": "Mi propio corazón estaba muy triste porque uno de mis hijos se estaba descarriando."
     }
   ],
+  "finished_at": "2026-12-09T22:52:40+00:00",
   "id": "a6b5567b220f7737c36df52606dcaf3b",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "spa",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.090859,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "cca3ef2199c89897618ac8ec50c5662eb64ef109ae4fd83c893764c56dc695a3",
   "translation_model_actual": "gpt-6-luna"

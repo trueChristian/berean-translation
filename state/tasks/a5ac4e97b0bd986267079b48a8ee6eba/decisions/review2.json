@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "तीसरा अनुच्छेद, उत्पत्ति 5:3 उद्धरण",
+      "severity": "major",
+      "source_quote": "“And Adam lived a hundred and thirty years and begat a son in his own likeness, after his image”",
+      "suggested_fix": "“और आदम एक सौ तीस वर्ष जीवित रहा, और अपने ही स्वरूप में, अपनी ही समानता के अनुसार, एक पुत्र उत्पन्न किया”",
+      "translation_quote": "“और आदम एक सौ तीस वर्ष जीवित रहा, और उसके स्वरूप में, उसकी समानता के अनुसार, उसका एक पुत्र उत्पन्न हुआ”"
+    },
+    {
+      "location": "शीर्षक",
+      "severity": "minor",
+      "source_quote": "A Word to Parents",
+      "suggested_fix": "माता-पिताओं के लिए कुछ बातें",
+      "translation_quote": "माता-पिताओं के लिए एक संदेश"
+    },
+    {
+      "location": "“अपने बच्चों को अनुशासित करें” के अंतर्गत पहला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“No family can be properly brought up without household laws”",
+      "suggested_fix": "“घर के नियमों के बिना किसी परिवार का उचित ढंग से पालन-पोषण नहीं किया जा सकता”",
+      "translation_quote": "“घर के नियमों के बिना किसी परिवार का उचित ढंग से पालन-पोषण नहीं हो सकता”"
+    },
+    {
+      "location": "“अपने बच्चों के लिए प्रार्थना करें” के अंतर्गत अंतिम अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "“the effectual fervent prayer of a righteous man availeth much”",
+      "suggested_fix": "“धर्मी जन की प्रभावशाली और उत्साहपूर्ण प्रार्थना बहुत कुछ कर सकती है”",
+      "translation_quote": "“धर्मी मनुष्य की उत्साहपूर्ण प्रार्थना बहुत प्रभावशाली होती है”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

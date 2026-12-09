@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 5902
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 606,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3974,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2871,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4580
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 7",
+      "location": "Final paragraph",
       "severity": "major",
-      "source_quote": "“Come out, keep out, keep clean out!”",
-      "suggested_fix": "«Βγείτε έξω, μείνετε έξω, μείνετε εντελώς έξω!»",
-      "translation_quote": "«Βγείτε έξω, μείνετε έξω, μείνετε εντελώς καθαροί!»"
+      "source_quote": "It works havoc among young converts.",
+      "suggested_fix": "Προκαλεί όλεθρο στους νεοφώτιστους.",
+      "translation_quote": "Προκαλεί όλεθρο στους νεαρούς πιστούς."
     }
   ],
+  "finished_at": "2026-12-09T22:52:46+00:00",
   "id": "c856668bf8d8a22e92171774a05294a3",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ell",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.08693,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

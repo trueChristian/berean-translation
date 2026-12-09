@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 3893
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 521,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 400,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2875,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1772,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3396
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Second paragraph, opening sentence",
-      "severity": "major",
-      "source_quote": "“a minister used in the 1742 revival in Kilsyth, Scotland”",
-      "suggested_fix": "“un ministro di cui Dio si servì durante il risveglio del 1742 a Kilsyth, in Scozia”",
-      "translation_quote": "“un ministro al servizio del quale Dio si servì durante il risveglio del 1742 a Kilsyth, in Scozia”"
-    },
-    {
-      "location": "Second paragraph, Robe quotation",
-      "severity": "major",
-      "source_quote": "“I resolved that I would cry aloud, and not spare”",
-      "suggested_fix": "“Decisi che avrei gridato ad alta voce e non mi sarei trattenuto”",
-      "translation_quote": "“Decisi che avrei gridato ad alta voce e non avrei risparmiato nessuno”"
+      "location": "Second paragraph, quotation from Mr. Robe",
+      "severity": "minor",
+      "source_quote": "“I feared to daub or deal slightly with my people”",
+      "suggested_fix": "«Temevo di edulcorare il messaggio o di trattare con leggerezza il mio popolo»",
+      "translation_quote": "«Temevo di imbiancare o trattare con leggerezza il mio popolo»"
     }
   ],
+  "finished_at": "2026-12-09T22:52:45+00:00",
   "id": "be4d98fb4a9546a311672d73c045343b",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ita",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08654,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e788601bd8fc9c96f8ae17387f7dcea5e61b28de7e942ea2f9e9fefc228ff946",
   "translation_model_actual": "gpt-6-luna"

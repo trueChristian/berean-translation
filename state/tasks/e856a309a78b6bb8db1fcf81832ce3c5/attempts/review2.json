@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image alt text\",\"severity\":\"minor\",\"source_quote\":\"Cover of David Bercot’s book Plain Speaking: How to Preach and Teach Effectively\",\"suggested_fix\":\"Omslaget till David Bercots bok Plain Speaking: Hur man predikar och undervisar effektivt\",\"translation_quote\":\"Omslaget till David Bercots bok Plain Speaking: How to Preach and Teach Effectively\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "41d64a535fd6b9653114e821f3bb7f2a9c220fa1befb7a9114ff93cde15b6a47",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 438,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 323,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4578
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

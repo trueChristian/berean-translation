@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "He would have been more popular when they went back, because of the searching nature of His teaching.",
+      "suggested_fix": "Han ville ha vært mer populær da de trakk seg tilbake, på grunn av den utfordrende karakteren ved undervisningen hans.",
+      "translation_quote": "ville han ha vært mer populær da folk vendte tilbake, på grunn av den utfordrende karakteren ved undervisningen hans."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

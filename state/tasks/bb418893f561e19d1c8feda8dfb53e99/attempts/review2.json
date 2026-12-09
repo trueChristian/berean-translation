@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:44+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sista punkten i listan med förslag\",\"severity\":\"minor\",\"source_quote\":\"“the basic rudiments of singing”\",\"suggested_fix\":\"”sångens grunder”\",\"translation_quote\":\"”sångens grundläggande grunder”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 289,
+    "content_evidence_truncated": false,
+    "content_sha256": "21f3cc68854180b9ce827570bbe952a0534586db7bf8ec81aecbfa598480e945",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 832,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 738,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10169,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9066,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11001
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

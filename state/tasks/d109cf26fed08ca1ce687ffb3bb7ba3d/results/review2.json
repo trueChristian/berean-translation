@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "83dc0139-8469-41f2-aea5-e6716e9cdc19",
+    "response_id": "chatcmpl-EtKXR0OsTtbXFFUxRMLQxvxOvZKuo",
+    "usage": {
+      "completion_tokens": 734,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2854,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1751,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3588
+    }
+  },
+  "received_at": "2026-12-09T22:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2; quoted statement by Mr. Robe (both occurrences)",
+        "severity": "major",
+        "source_quote": "“they would be damned” ... “must either be prevailed with or be damned”",
+        "suggested_fix": "Replace both instances of “binasa” with wording that conveys being damned, such as “dihukum di neraka,” preserving the sentence structure.",
+        "translation_quote": "“mereka akan binasa” ... “harus berhasil diyakinkan atau binasa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

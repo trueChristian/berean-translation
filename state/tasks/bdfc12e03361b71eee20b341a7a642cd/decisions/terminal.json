@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Such persons are often quick…”",
+      "severity": "minor",
+      "source_quote": "“good subjects of the Queen”",
+      "suggested_fix": "“ملکہ کی وفادار رعایا”",
+      "translation_quote": "“ملکہ کے اچھے وفادار رعایا”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Come is a word of merciful invitation”",
+      "severity": "minor",
+      "source_quote": "“My long-suffering waits for more of the children of men to come to the mercy seat”",
+      "suggested_fix": "“میرا صبر اس انتظار میں ہے کہ بنی آدم میں سے مزید لوگ رحم کے تخت کے پاس آئیں”",
+      "translation_quote": "“میری دیر برداشت اس لیے مہلت دیتی ہے کہ آخری نرسنگا پھونکے جانے سے پہلے بنی آدم میں سے اور لوگ رحم کے تخت کے پاس آئیں”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

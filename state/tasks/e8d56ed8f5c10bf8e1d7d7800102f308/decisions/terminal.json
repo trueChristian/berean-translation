@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Second Scripture quotation after the paragraph beginning “Ek weet hierdie vers verwys”",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.” (Ro 13:23)",
+      "suggested_fix": "Change the reference to (Hand 14:23), the passage that contains this quotation.",
+      "translation_quote": "“En nadat hulle in elke gemeente ouderlinge aangestel het en met vas gebid het, het hulle hulle opgedra aan die Here in wie hulle geglo het.” (Rom 13:23)"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

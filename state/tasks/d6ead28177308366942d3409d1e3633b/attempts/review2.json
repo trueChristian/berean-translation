@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The Book, paragraph beginning “The inspiration for the book”\",\"severity\":\"major\",\"source_quote\":\"“publicly repent for the sin of spiritual neglect of the Church of Christ”\",\"suggested_fix\":\"Replace „ולהתוודות בפומבי על חטא הזנחתה הרוחנית של כנסיית המשיח” with „ולחזור בתשובה בפומבי על חטא ההזנחה הרוחנית של כנסיית המשיח”.\" ,\"translation_quote\":\"„ולהתוודות בפומבי על חטא הזנחתה הרוחנית של כנסיית המשיח”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 643,
+    "content_evidence_truncated": false,
+    "content_sha256": "4cafefda178dca169601d2f1b05aa9c4a4b53b5694d243ff768d3365d1819daf",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1091,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 923,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7020,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5917,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8111
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

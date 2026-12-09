@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 12295
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 993,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 887,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8464,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7361,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9457
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, paragraph beginning “Herren sände också broder Flyod tillbaka”",
-      "severity": "major",
-      "source_quote": "We are trusting God to visit him some time in the near future.",
-      "suggested_fix": "Vi litar på att Gud ska besöka honom någon gång inom en nära framtid.",
-      "translation_quote": "Vi litar på att Gud ska låta oss besöka honom någon gång inom en nära framtid."
+      "location": "Paragraph beginning “Återigen utmanade Herren mig”",
+      "severity": "minor",
+      "source_quote": "My wife covered her head and changed her clothes.",
+      "suggested_fix": "Min hustru täckte sitt huvud och bytte kläder.",
+      "translation_quote": "Min hustru började täcka sitt huvud och bytte kläder."
     }
   ],
+  "finished_at": "2026-12-09T22:52:42+00:00",
   "id": "aec919abd799c011ad10e6d298630f40",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swe",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.089879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
   "translation_model_actual": "gpt-6-luna"

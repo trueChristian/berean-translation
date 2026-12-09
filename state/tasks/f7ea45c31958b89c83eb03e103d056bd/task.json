@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 6223
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 506,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 388,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4386,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3283,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4892
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Colossiens 1:12-13, citation en bloc",
-      "severity": "major",
-      "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light”",
-      "suggested_fix": "Remplacer « qui vous a rendus capables » par « qui nous a rendus capables » pour conserver le référent « us » du texte source.",
-      "translation_quote": "« Rend[e]z grâces au Père, qui vous a rendus capables d’avoir part à l’héritage des saints dans la lumière »"
-    },
-    {
-      "location": "Hébreux 12:28, citation en bloc",
-      "severity": "major",
-      "source_quote": "“let us have grace, whereby we may serve God acceptably with reverence and godly fear”",
-      "suggested_fix": "Remplacer « soyons reconnaissants, et rendons à Dieu un culte qui lui soit agréable » par une formulation qui conserve l’idée de recevoir la grâce nécessaire pour servir Dieu de manière agréable, avec révérence et crainte pieuse.",
-      "translation_quote": "« soyons reconnaissants, et rendons à Dieu un culte qui lui soit agréable, avec piété et avec crainte »"
+      "location": "Paragraphe 10",
+      "severity": "minor",
+      "source_quote": "“Exactly the same thing that will happen if you don’t leave,”",
+      "suggested_fix": "« Exactement la même chose que s’il vous ne partez pas » → « Exactement la même chose que si vous ne partez pas »",
+      "translation_quote": "« Exactement la même chose que s’il vous ne partez pas »"
     }
   ],
+  "finished_at": "2026-12-09T22:52:55+00:00",
   "id": "f7ea45c31958b89c83eb03e103d056bd",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "fra",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.08757,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "ece0fe536509454063962295d6248273ea1ae23ff90a12003b50f30eb0df9582",
   "translation_model_actual": "gpt-6-luna"

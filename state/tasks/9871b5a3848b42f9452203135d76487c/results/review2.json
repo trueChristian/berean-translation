@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d746829c-2901-47a4-853c-a02db4973894",
+    "response_id": "chatcmpl-EtKXJrRmPRXSolGysUlbAVrdpaV4f",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14443
+    }
+  },
+  "received_at": "2026-12-09T22:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Sezione “La signora Sfinita”, paragrafo sull’obbedienza immediata",
+        "severity": "minor",
+        "source_quote": "“A child who has been taught to obey his daddy and mother implicitly, will obey his God the same way.”",
+        "suggested_fix": "«Un bambino a cui è stato insegnato a obbedire senza riserve al padre e alla madre obbedirà allo stesso modo al suo Dio.»",
+        "translation_quote": "«Un bambino a cui è stato insegnato a obbedire implicitamente al padre e alla madre obbedirà allo stesso modo al suo Dio.»"
+      },
+      {
+        "location": "Scena della signora Perfezione nella nursery",
+        "severity": "minor",
+        "source_quote": "“That wasn’t the first time his ears were boxed!”",
+        "suggested_fix": "«Non era la prima volta che gli davano uno schiaffo sulle orecchie!»",
+        "translation_quote": "«Non era la prima volta che gli tiravano le orecchie!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

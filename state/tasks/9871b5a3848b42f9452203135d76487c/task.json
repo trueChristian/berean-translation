@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,46 @@
         },
         "total_tokens": 20035
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1034,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 793,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13409,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12306,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14443
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragrafo sulla signora Sfinita, episodio del bambino che scende dal divano",
-      "severity": "major",
-      "source_quote": "She administered a quick crack on the leg",
-      "suggested_fix": "Gli diede una rapida sculacciata sulla gamba",
-      "translation_quote": "Gli diede un rapido colpetto sulla gamba"
+      "location": "Sezione “La signora Sfinita”, paragrafo sull’obbedienza immediata",
+      "severity": "minor",
+      "source_quote": "“A child who has been taught to obey his daddy and mother implicitly, will obey his God the same way.”",
+      "suggested_fix": "«Un bambino a cui è stato insegnato a obbedire senza riserve al padre e alla madre obbedirà allo stesso modo al suo Dio.»",
+      "translation_quote": "«Un bambino a cui è stato insegnato a obbedire implicitamente al padre e alla madre obbedirà allo stesso modo al suo Dio.»"
     },
     {
-      "location": "Sezione «La signora Tensione», primo paragrafo",
-      "severity": "major",
-      "source_quote": "a husband that is not toeing the line",
-      "suggested_fix": "un marito che non si comporta come dovrebbe",
-      "translation_quote": "un marito che non righetta"
+      "location": "Scena della signora Perfezione nella nursery",
+      "severity": "minor",
+      "source_quote": "“That wasn’t the first time his ears were boxed!”",
+      "suggested_fix": "«Non era la prima volta che gli davano uno schiaffo sulle orecchie!»",
+      "translation_quote": "«Non era la prima volta che gli tiravano le orecchie!»"
     }
   ],
+  "finished_at": "2026-12-09T22:52:38+00:00",
   "id": "9871b5a3848b42f9452203135d76487c",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "ita",
@@ -175,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +215,7 @@
     "total_reserved_usd": 0.129524,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

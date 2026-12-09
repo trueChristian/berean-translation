@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,61 @@
         },
         "total_tokens": 9890
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 448,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6929,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5826,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7377
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Second paragraph, final quoted clause",
+      "location": "الفقرة تحت عنوان «الصلاة الفعالة»",
       "severity": "major",
-      "source_quote": "“as they stoned Stephen, calling upon God.”",
-      "suggested_fix": "«وهم يرجمون استفانوس، داعين الله»",
-      "translation_quote": "«وهم يرجمون استفانوس، وهو يدعو ويقول: أيها الرب يسوع اقبل روحي»"
+      "source_quote": "“But without faith it is impossible to please him: for he that cometh to God must believe that he is, and that he is a rewarder of them that diligently seek him.”",
+      "suggested_fix": "«ولكن بدون إيمان لا يمكن إرضاؤه، لأن الذي يأتي إلى الله يجب أن يؤمن بأنه موجود، وأنه يجازي الذين يطلبونه باجتهاد».",
+      "translation_quote": "«ولكن بدون إيمان لا يمكن إرضاؤه، لأنه يجب أن الذي يأتي إلى الله يؤمن بأنه موجود، وأنه يجازي الذين يطلبونه»."
+    },
+    {
+      "location": "الفقرة تحت عنوان «الصلاة الفعالة»",
+      "severity": "major",
+      "source_quote": "“The effectual fervent prayer of a righteous man availeth much.”",
+      "suggested_fix": "«طلبة البار المقتدرة تقتدر كثيرًا».",
+      "translation_quote": "«طلبة البار تقتدر كثيرًا في فعلها»."
+    },
+    {
+      "location": "الفقرة تحت عنوان «الصلاة المثابرة»",
+      "severity": "major",
+      "source_quote": "“Some people become tired at the end of ten minutes or half an hour of prayer.”",
+      "suggested_fix": "«يتعب بعض الناس بعد عشر دقائق أو نصف ساعة من الصلاة».",
+      "translation_quote": "«يتعب بعض الناس بعد عشر دقائق أو نصف ساعة من الصلاة»."
+    },
+    {
+      "location": "الفقرة تحت عنوان «التضحية بالوقت»",
+      "severity": "major",
+      "source_quote": "“It takes time for the fires to burn. It takes time for God to draw near and for us to know that He is there.”",
+      "suggested_fix": "«تحتاج النيران إلى وقت كي تشتعل. ويحتاج الأمر إلى وقت لكي يقترب الله ولكي نعرف أنه هناك».",
+      "translation_quote": "«فالحرائق تحتاج إلى وقت كي تشتعل. ويحتاج الله إلى وقت لكي يقترب، ونحتاج نحن إلى وقت لكي نعرف أنه هناك»."
     }
   ],
+  "finished_at": "2026-12-09T22:52:51+00:00",
   "id": "e565a1f1abdbbef7df99f9638bd57466",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "ara",
@@ -188,7 +230,7 @@
     "total_reserved_usd": 0.089154,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "9f079850f0841a8fd5aa89977b0f1e910e517cc1fe9d4eefee2a32489f025d5a",
   "translation_model_actual": "gpt-6-luna"

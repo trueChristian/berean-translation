@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 4227
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1074,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 961,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3114,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2011,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4188
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Poem, stanza beginning “In My bosom thou wilt find”",
-      "severity": "major",
-      "source_quote": "I am thy Shelter in the time of storm.",
-      "suggested_fix": "אני מחסה לך בעת סערה.",
-      "translation_quote": "אני מחסך בעת סערה."
-    },
-    {
-      "location": "Poem, stanza beginning “Art thou crushed beneath a grief”",
+      "location": "Poem, stanza beginning “Earnestly seek Me”",
       "severity": "minor",
-      "source_quote": "Art thou crushed beneath a grief,",
-      "suggested_fix": "האם אתה כורע תחת צער כבד,",
-      "translation_quote": "האם אתה כרוך תחת צער כבד,"
-    },
-    {
-      "location": "Poem, stanza beginning “Hast thou been wounded, hurt, dismayed”",
-      "severity": "minor",
-      "source_quote": "Hast thou been wounded, hurt, dismayed,",
-      "suggested_fix": "האם נפצעת, נפגעת ואיבדת את רוחך,",
-      "translation_quote": "האם נפצעת, נפגעת ונמלאת תדהמה,"
+      "source_quote": "“Earnestly seek Me, and thou wilt find, / Knock, and the door shall be opened”",
+      "suggested_fix": "״חפש אותי בשקידה ותמצא אותי,",
+      "translation_quote": "״בקש אותי ברצינות ותמצא אותי,"
     }
   ],
+  "finished_at": "2026-12-09T22:52:38+00:00",
   "id": "9898a3a83b39c7f9df26572092ec0f63",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "heb",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086584,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b14d825f1e0f8f55867ba75eebff747eedf2de151b23c913e112e811715db61d",
   "translation_model_actual": "gpt-6-luna"

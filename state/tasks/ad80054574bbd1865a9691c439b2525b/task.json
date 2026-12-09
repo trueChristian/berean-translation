@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:34+00:00",
   "events": [
@@ -68,32 +67,40 @@
         },
         "total_tokens": 15755
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 737,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 560,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10627,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9524,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11364
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Avsnittet som begynner «Kristne, ‘tiden er kort’»",
+      "location": "Bildetekst under det andre bildet",
       "severity": "major",
-      "source_quote": "“and they that use this world, as not abusing it”",
-      "suggested_fix": "«og de som bruker denne verden, som om de ikke misbrukte den»",
-      "translation_quote": "«og de som bruker verden, som om de ikke gjorde det»"
-    },
-    {
-      "location": "Siste punkt i listen om den vantro hustruen",
-      "severity": "major",
-      "source_quote": "“In meekness instructing those that oppose themselves, if—peradventure they may recover themselves out of the snare of the devil, who are taken captive by him at his will”",
-      "suggested_fix": "«Med mildhet skal du vise til rette dem som står imot, om de kanskje kan komme til seg selv igjen og ut av djevelens snare, de som er fanget av ham etter hans vilje»",
-      "translation_quote": "«Med mildhet skal du vise til rette dem som står imot, om Gud kanskje vil gi dem omvendelse, så de lærer sannheten å kjenne og kan komme til seg selv igjen ut av djevelens snare, de som er fanget av ham så de må gjøre hans vilje»"
-    },
-    {
-      "location": "Første avsnitt om familiens åndelige tilstand, Fil 4:8-sitatet",
-      "severity": "minor",
-      "source_quote": "“Whatsoever things are honest, whatsoever things are just, pure, lovely, and of good report”",
-      "suggested_fix": "«alt som er verdig, alt som er rett, rent, verd å elske og har godt ord på seg»",
-      "translation_quote": "«alt som er sant, alt som er verdig, alt som er rett, alt som er rent, alt som er verd å elske, alt som fortjener ros»"
+      "source_quote": "“For I know him, that he will command his children and his household after him, and they shall keep the way of the LORD....” Gen 18:19a",
+      "suggested_fix": "«For jeg kjenner ham: Han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a",
+      "translation_quote": "«For jeg har valgt ham ut, så han skal pålegge sine barn og sin husstand etter seg å holde seg til Herrens vei....» 1 Mos 18:19a"
     }
   ],
+  "finished_at": "2026-12-09T22:52:42+00:00",
   "id": "ad80054574bbd1865a9691c439b2525b",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "nob",
@@ -182,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +209,7 @@
     "total_reserved_usd": 0.091065,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "63775849a21547210c5bc755f78d73436e7efe40d456da00031e53cfba6cbb60",
   "translation_model_actual": "gpt-6-luna"

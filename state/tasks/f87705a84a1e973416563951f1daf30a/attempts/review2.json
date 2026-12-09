@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Un’ultima cosa»\",\"severity\":\"minor\",\"source_quote\":\"All this is as a tinkling cymbal and sounding brass\",\"suggested_fix\":\"Replace «cembalo tintinnante» with «cimbalo tintinnante» (or «cimbalo squillante»), preserving the reference to a cymbal.\",\"translation_quote\":\"Tutto questo è come un cembalo tintinnante e un bronzo risonante\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 448,
+    "content_evidence_truncated": false,
+    "content_sha256": "60e50e9f12ae0c65fa911da37585b35421457fe582d2c8cbf486dfef1bddda4e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 711,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10672,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9569,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11518
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

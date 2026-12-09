@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4805
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 766,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 728,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3501,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2398,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4267
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph 9, sentence beginning “The need of the hour”",
-      "severity": "major",
-      "source_quote": "“The need of the hour for today’s ministry is believing scholarship joined with earnest spirituality”",
-      "suggested_fix": "“Mahitaji ya huduma ya leo ni usomi unaoongozwa na imani, ukiunganishwa na hali ya kiroho yenye bidii”",
-      "translation_quote": "“Mahitaji ya huduma ya leo ni elimu yenye imani, ikiunganishwa na hali ya kiroho yenye bidii”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:47+00:00",
   "id": "c9dbc69f001681a1058fd2c5b8376b45",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.08692,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

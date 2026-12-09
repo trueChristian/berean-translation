@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Colossians 1:12–13 quotation",
+      "severity": "major",
+      "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light”",
+      "suggested_fix": "Change “julle geskik gemaak het” to “ons geskik gemaak het” to preserve the source’s first-person plural.",
+      "translation_quote": "“Terwyl julle die Vader dank wat julle geskik gemaak het om deel te hê aan die erfenis van die heiliges in die lig”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

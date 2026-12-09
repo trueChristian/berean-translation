@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b31cfccc-7dc6-48eb-b9f6-66a7f8843eb1",
+    "response_id": "chatcmpl-EtKXR8sGFPy9AwfgKOrTn1yfyOsCa",
+    "usage": {
+      "completion_tokens": 923,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 760,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2377,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1274,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3300
+    }
+  },
+  "received_at": "2026-12-09T22:52:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "마지막 문단, “Today He is as truly available…”",
+        "severity": "minor",
+        "source_quote": "“Today He is as truly available, and as mighty in power, as He was on the day of Pentecost.”",
+        "suggested_fix": "“오늘날에도 성령께서는 오순절 날과 마찬가지로 참으로 우리에게 임재하시며, 권능이 크십니다.”",
+        "translation_quote": "“오늘날에도 성령께서는 오순절 날과 마찬가지로 참으로 우리에게 임하실 수 있으며, 권능이 크십니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

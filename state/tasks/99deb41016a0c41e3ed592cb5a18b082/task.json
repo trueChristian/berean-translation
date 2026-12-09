@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 3298
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 923,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 760,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2377,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1274,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3300
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, third paragraph, sentence beginning “Today He is…”",
-      "severity": "major",
+      "location": "마지막 문단, “Today He is as truly available…”",
+      "severity": "minor",
       "source_quote": "“Today He is as truly available, and as mighty in power, as He was on the day of Pentecost.”",
-      "suggested_fix": "“오늘날에도 성령께서는 오순절 날과 마찬가지로 참으로 우리에게 임하실 수 있으며, 권능이 크십니다.”",
-      "translation_quote": "“오늘날에도 성령께서는 오순절 날과 마찬가지로 참으로 우리와 함께하시며 강력한 권능을 나타내십니다.”"
+      "suggested_fix": "“오늘날에도 성령께서는 오순절 날과 마찬가지로 참으로 우리에게 임재하시며, 권능이 크십니다.”",
+      "translation_quote": "“오늘날에도 성령께서는 오순절 날과 마찬가지로 참으로 우리에게 임하실 수 있으며, 권능이 크십니다.”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:38+00:00",
   "id": "99deb41016a0c41e3ed592cb5a18b082",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "kor",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.086214,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2d2397445dc020d729388784bdbdef401b46eac540820cdc67b3b60af6cd84d3",
   "translation_model_actual": "gpt-6-luna"

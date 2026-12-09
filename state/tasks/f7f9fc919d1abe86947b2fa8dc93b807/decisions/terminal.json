@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph",
+      "severity": "major",
+      "source_quote": "“Rivet yourself unto Himself to steady your soul and to guide you.”",
+      "suggested_fix": "« Attachez-vous fermement à Lui afin qu’Il affermisse votre âme et vous guide. »",
+      "translation_quote": "« Attachez-vous fermement à Lui afin d’affermir votre âme et de la guider. »"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

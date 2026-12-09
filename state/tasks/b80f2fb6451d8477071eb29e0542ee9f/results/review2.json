@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "908021bf-1d59-4e09-9e9a-d4dcd2c4a8c4",
+    "response_id": "chatcmpl-EtKXHzkjF1uPMiL435GvOijYNthbJ",
+    "usage": {
+      "completion_tokens": 707,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 616,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6278,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5175,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6985
+    }
+  },
+  "received_at": "2026-12-09T22:52:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, stanza 9, line 1",
+        "severity": "major",
+        "source_quote": "Ten thousand thousand precious gifts",
+        "suggested_fix": "Centinaia di milioni di doni preziosi",
+        "translation_quote": "Dieci milioni di doni preziosi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 15189
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 970,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 932,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 10144,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9041,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11114
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraph beginning “God is a wonderful God”",
-      "severity": "major",
-      "source_quote": "“Lucifer the archangel was a beautiful music maker, singer perhaps.”",
-      "suggested_fix": "״המלאך הראשי לוציפר היה יוצר מוזיקה יפה, אולי גם זמר.״",
-      "translation_quote": "״המלאך הראשי לוציפר היה מוזיקאי יפהפה, אולי גם זמר.״"
-    },
-    {
-      "location": "Heading “What Does The Bible Say About The Use Of Song?”",
-      "severity": "minor",
-      "source_quote": "“What Does The Bible Say”",
-      "suggested_fix": "מה אומר התנ״ך על שירה?",
-      "translation_quote": "מה אומרת<br>התנ״ך על שירה?"
-    },
-    {
-      "location": "Second item in the opening list",
-      "severity": "minor",
-      "source_quote": "“as he worked he heard a lovely harmony coming from the window over his head”",
-      "suggested_fix": "״בזמן שעבד שמע הרמוניה נעימה שבקעה מהחלון שמעל ראשו.״",
-      "translation_quote": "״תוך כדי עבודתו, שמע הרמוניה נעימה שבקעה מהחלון שמעל ראשו. בתוך הבית, ליד החלון, שרו שתי ילדות צעירות בזמן שהדיחו כלים של ארוחת הבוקר.״"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:49+00:00",
   "id": "d65dd522aa482da4fb5310db67d80e93",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "heb",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.090855,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cca3ef2199c89897618ac8ec50c5662eb64ef109ae4fd83c893764c56dc695a3",
   "translation_model_actual": "gpt-6-luna"

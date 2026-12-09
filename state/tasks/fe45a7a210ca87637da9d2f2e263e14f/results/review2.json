@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6c58df84-861f-46e8-a045-de3a02488331",
+    "response_id": "chatcmpl-EtKXRvGiYemeqcpB4OZZnjqyNw5JH",
+    "usage": {
+      "completion_tokens": 702,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 611,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2270,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1167,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2972
+    }
+  },
+  "received_at": "2026-12-09T22:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "“an engineer in America”",
+        "suggested_fix": "«ενός μηχανοδηγού στην Αμερική»",
+        "translation_quote": "«ενός μηχανικού στην Αμερική»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

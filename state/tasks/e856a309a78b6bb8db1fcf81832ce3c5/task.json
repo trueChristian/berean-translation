@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,46 +67,39 @@
         },
         "total_tokens": 6076
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 438,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 323,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4140,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3037,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4578
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Första stycket",
-      "severity": "major",
-      "source_quote": "the Holy Spirit can use ordinary Christian men today to preach and teach—just as He did back in the first century.",
-      "suggested_fix": "... kan den helige Ande använda vanliga kristna män i dag till att predika och undervisa – precis som han gjorde under det första århundradet.",
-      "translation_quote": "... kan den helige Ande använda vanliga kristna män i dag till att predika och undervisa – precis som han gjorde under det första århundradet."
-    },
-    {
-      "location": "Stycket som börjar ”Bercot uppmuntrar läsaren”",
-      "severity": "major",
-      "source_quote": "implore Him to enable us to master each of the basic components of preaching.",
-      "suggested_fix": "... vädja till honom om att göra det möjligt för dem att behärska predikans alla grundläggande delar.",
-      "translation_quote": "... vädja till honom om att göra det möjligt för oss att behärska predikans alla grundläggande delar."
-    },
-    {
-      "location": "Rubriken före stycket om vissa kristnas inställning till utbildning",
+      "location": "Image alt text",
       "severity": "minor",
-      "source_quote": "Is It “Unspiritual” to Train?",
-      "suggested_fix": "Är det ”oandligt” att utbilda sig?",
-      "translation_quote": "Är det ”oandligt” att öva?"
-    },
-    {
-      "location": "Stycket som börjar ”Bercot tar upp”",
-      "severity": "minor",
-      "source_quote": "some Christians have the notion that it is somehow “unspiritual” to train as preachers and teachers.",
-      "suggested_fix": "... att det på något sätt är ”oandligt” att utbilda sig till predikant och lärare.",
-      "translation_quote": "... att det på något sätt är ”oandligt” att utbilda sig till predikant och lärare."
-    },
-    {
-      "location": "Stycket som börjar ”En stor del av Plain Speaking”",
-      "severity": "minor",
-      "source_quote": "sets forth the nuts and bolts of preaching and teaching.",
-      "suggested_fix": "En stor del av Plain Speaking går igenom de praktiska grunderna i predikan och undervisning.",
-      "translation_quote": "En stor del av Plain Speaking går igenom predikans och undervisningens grunder."
+      "source_quote": "Cover of David Bercot’s book Plain Speaking: How to Preach and Teach Effectively",
+      "suggested_fix": "Omslaget till David Bercots bok Plain Speaking: Hur man predikar och undervisar effektivt",
+      "translation_quote": "Omslaget till David Bercots bok Plain Speaking: How to Preach and Teach Effectively"
     }
   ],
+  "finished_at": "2026-12-09T22:52:52+00:00",
   "id": "e856a309a78b6bb8db1fcf81832ce3c5",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swe",
@@ -196,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -216,7 +208,7 @@
     "total_reserved_usd": 0.087274,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "e01b53e3adf07985766757cc9bc4c639c27e6c1d2df7acbcbe9cf4bc4876afe3",
   "translation_model_actual": "gpt-6-luna"

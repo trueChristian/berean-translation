@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "abc949f3-40f7-44b8-9af0-2a05185269e1",
+    "response_id": "chatcmpl-EtKXVIzeBErLyF8xOli066PJL2fbO",
+    "usage": {
+      "completion_tokens": 825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 665,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3410,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2307,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4235
+    }
+  },
+  "received_at": "2026-12-09T22:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "Amusing Goats?",
+        "suggested_fix": "Schafe weiden oder Ziegen belustigen?",
+        "translation_quote": "Ziegen unterhalten?"
+      },
+      {
+        "location": "html, final paragraph",
+        "severity": "minor",
+        "source_quote": "Let the heavy laden who found peace through the concert not keep silent!",
+        "suggested_fix": "Mögen die schwer Beladenen, die durch das Konzert Frieden gefunden haben, nicht schweigen!",
+        "translation_quote": "Möge der Schwerbeladene, der durch das Konzert Frieden gefunden hat, nicht schweigen!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

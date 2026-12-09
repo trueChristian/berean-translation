@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, δεύτερη παράγραφος, αρχή του αποσπάσματος του Ρομπ\",\"severity\":\"major\",\"source_quote\":\"“I feared to daub or deal slightly with my people”\",\"suggested_fix\":\"«Φοβόμουν μήπως χαϊδέψω τα αυτιά των ανθρώπων μου ή τους αντιμετωπίσω επιπόλαια»\",\"translation_quote\":\"«Φοβόμουν μήπως καλλωπίσω την αλήθεια ή φερθώ επιπόλαια στους ανθρώπους μου»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 604,
+    "content_evidence_truncated": false,
+    "content_sha256": "82f3589301b6994d1c72d18e0e4e90c6d677444d4aa018f5baacb2e8aa95acf5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 726,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3234,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2131,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3960
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

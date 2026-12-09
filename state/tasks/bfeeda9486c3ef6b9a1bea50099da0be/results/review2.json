@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ae794506-279f-44e0-a44a-8c8330ef1a3f",
+    "response_id": "chatcmpl-EtKWsp966p1V9K3PBG0mmvVeMaIOE",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 607,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4540,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3437,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5297
+    }
+  },
+  "received_at": "2026-12-09T22:52:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Colossians 1:12–13 quotation",
+        "severity": "major",
+        "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light”",
+        "suggested_fix": "Change “julle geskik gemaak het” to “ons geskik gemaak het” to preserve the source’s first-person plural.",
+        "translation_quote": "“Terwyl julle die Vader dank wat julle geskik gemaak het om deel te hê aan die erfenis van die heiliges in die lig”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

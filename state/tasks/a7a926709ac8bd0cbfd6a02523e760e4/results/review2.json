@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e8c10f85-37d8-4b7b-9a87-968a08e98208",
+    "response_id": "chatcmpl-EtKXV5PcF8SWKaR5NFYPB1QTA1DJM",
+    "usage": {
+      "completion_tokens": 742,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 622,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9145
+    }
+  },
+  "received_at": "2026-12-09T22:52:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “’Kom’ är ett löftesord…”",
+        "severity": "minor",
+        "source_quote": "“a full fountain for the most unclean”",
+        "suggested_fix": "Replace “en full källa åt den mest orena” with “en överflödande källa åt den mest orena”.",
+        "translation_quote": "“en full källa åt den mest orena”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

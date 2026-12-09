@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,39 @@
         },
         "total_tokens": 10891
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 988,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 858,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7006,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5903,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7994
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Vision quotation, final sentence",
-      "severity": "major",
-      "source_quote": "“It showed me that none could enter into life but those who were in downright earnest, and unless they left that wicked world behind them”",
-      "suggested_fix": "Replace «και αν δεν αφήσει εκείνον τον ασεβή κόσμο» with «και μόνο αν άφηνε εκείνον τον ασεβή κόσμο πίσω του», ώστε να αποδίδεται ότι έπρεπε να αφήσουν πίσω τον ασεβή κόσμο.",
-      "translation_quote": "«Αυτό μου έδειξε πως κανείς δεν μπορεί να εισέλθει στη ζωή παρά μόνο αν είναι απολύτως αποφασισμένος, και αν δεν αφήσει πίσω του εκείνον τον ασεβή κόσμο»"
+      "location": "Paragraph beginning “Λίγο μετά από αυτό το περιστατικό”, Bunyan’s quoted account",
+      "severity": "minor",
+      "source_quote": "“I was nothing but a poor painted hypocrite”",
+      "suggested_fix": "«Δεν ήμουν παρά ένας φτωχός, επιχρισμένος υποκριτής»",
+      "translation_quote": "«Δεν ήμουν παρά ένας φτωχός, καλοβαμμένος υποκριτής»"
     }
   ],
+  "finished_at": "2026-12-09T22:52:39+00:00",
   "id": "9f27accae5ab11948e90f121b4016cd9",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "ell",
@@ -168,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +208,7 @@
     "total_reserved_usd": 0.088444,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5bcd2d714371e5f30b3c969f46720d7d92eda732dde6bef9bf3505d243867da7",
   "translation_model_actual": "gpt-6-luna"

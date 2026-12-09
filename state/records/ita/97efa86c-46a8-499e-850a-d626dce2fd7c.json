@@ -19,6 +19,12 @@
       "event": "automatic_requested",
       "previous_task": "a7107e46490d5fbfb887fc2597ea5211",
       "task": "b80f2fb6451d8477071eb29e0542ee9f"
+    },
+    {
+      "at": "2026-12-09T22:52:43+00:00",
+      "event": "not_ready",
+      "reason": "Final review failed; a recovery continuation must pass admission",
+      "task": "b80f2fb6451d8477071eb29e0542ee9f"
     }
   ],
   "language": "ita",

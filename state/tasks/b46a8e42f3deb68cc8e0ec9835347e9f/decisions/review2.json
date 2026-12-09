@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, reference after the quotation about appointing elders in every church",
+      "severity": "major",
+      "source_quote": "“And when they had ordained them elders in every church...” (Ro 13:23)",
+      "suggested_fix": "Use «(Apg 14:23)»; the quoted passage is Acts 14:23, not Romans 13:23.",
+      "translation_quote": "«Og de innsatte eldste i hver menighet ...» (Rom 13:23)"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

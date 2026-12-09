@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 3879
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 1, opening sentence",
-      "severity": "minor",
-      "source_quote": "PASTOR, IF YOU ARE SHARING",
-      "suggested_fix": "PENDETA, JIKA ANDA BERBAGI",
-      "translation_quote": "PENGKHOTBAH, JIKA ANDA HANYA BERBAGI"
     },
     {
-      "location": "HTML, paragraph 2, Robe quotation (both occurrences)",
-      "severity": "major",
-      "source_quote": "“they would be damned” … “must either be prevailed with or be damned”",
-      "suggested_fix": "Ganti kedua terjemahan “dihukum” dengan ungkapan yang menyatakan kebinasaan atau kutukan kekal, misalnya “binasa” atau “dikutuk untuk binasa,” agar makna damnation tetap jelas.",
-      "translation_quote": "“mereka akan dihukum” … “harus diyakinkan atau dihukum”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 734,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 595,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2854,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1751,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3588
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraph 2; quoted statement by Mr. Robe (both occurrences)",
+      "severity": "major",
+      "source_quote": "“they would be damned” ... “must either be prevailed with or be damned”",
+      "suggested_fix": "Replace both instances of “binasa” with wording that conveys being damned, such as “dihukum di neraka,” preserving the sentence structure.",
+      "translation_quote": "“mereka akan binasa” ... “harus berhasil diyakinkan atau binasa”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:48+00:00",
   "id": "d109cf26fed08ca1ce687ffb3bb7ba3d",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ind",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08654,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e788601bd8fc9c96f8ae17387f7dcea5e61b28de7e942ea2f9e9fefc228ff946",
   "translation_model_actual": "gpt-6-luna"

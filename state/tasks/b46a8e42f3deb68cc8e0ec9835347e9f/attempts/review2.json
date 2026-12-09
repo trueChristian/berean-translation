@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:43+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, reference after the quotation about appointing elders in every church\",\"severity\":\"major\",\"source_quote\":\"“And when they had ordained them elders in every church...” (Ro 13:23)\",\"suggested_fix\":\"Use «(Apg 14:23)»; the quoted passage is Acts 14:23, not Romans 13:23.\",\"translation_quote\":\"«Og de innsatte eldste i hver menighet ...» (Rom 13:23)\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 438,
+    "content_evidence_truncated": false,
+    "content_sha256": "73c30abe509ea39f0d5fb77e1a7cdec63463529e5ea40c745fb73e1089867b04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 638,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 505,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10610,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9507,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11248
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

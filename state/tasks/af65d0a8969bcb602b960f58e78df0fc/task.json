@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 3874
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 130,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2935,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1832,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3065
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "第7段，耶利米引语",
+      "location": "末段，传记说明",
       "severity": "major",
-      "source_quote": "“Is not my word... like a hammer that breaketh the rock in pieces?”",
-      "suggested_fix": "改为：“我的话……岂不像能打碎磐石的大锤吗？”以保留原文省略号，不添加原文未包含的引语内容。",
-      "translation_quote": "“我的话岂不像火，又像能打碎磐石的大锤吗？”"
+      "source_quote": "Ralph Palmer, a missionary to America who lived from 1903 to 1976.",
+      "suggested_fix": "拉尔夫·帕尔默是一位在美国宣教的宣教士，生于1903年，卒于1976年。",
+      "translation_quote": "拉尔夫·帕尔默是一位赴美宣教士，生于1903年，卒于1976年。"
     }
   ],
+  "finished_at": "2026-12-09T22:52:42+00:00",
   "id": "af65d0a8969bcb602b960f58e78df0fc",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "cmn",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086574,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "3bfca92a655227235f9252e7363558553805b01a8f33cc075af756e87681c264",
   "translation_model_actual": "gpt-6-luna"

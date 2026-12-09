@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ca7817a-a9f5-4694-bb3a-5c52a2d6d71d",
+    "response_id": "chatcmpl-EtKXZvEYqhFLehmGIHFU4etVHUs5E",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 638,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7529,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6426,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8375
+    }
+  },
+  "received_at": "2026-12-09T22:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آرٹیکل کا پیراگراف جو سیموئیل برینگل کے اقتباس کے بعد آتا ہے",
+        "severity": "major",
+        "source_quote": "“Oh he ruined his knees for God, he died to his ambitions to be the next sport athlete or marathon runner.”",
+        "suggested_fix": "آہ، اُنہوں نے خدا کے لیے اپنے گھٹنے برباد کر دیے؛ اگلے کھیلوں کے کھلاڑی یا میراتھن کے دوڑنے والے بننے کے اپنے عزائم سے دست بردار ہو گئے۔",
+        "translation_quote": "آہ، اُنہوں نے خدا کے لیے اپنے گھٹنے برباد کر دیے؛ اگلے کھیلوں کے کھلاڑی یا میراتھن کے دوڑنے والے بننے کے اپنے عزائم کے لیے وہ مر گئے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

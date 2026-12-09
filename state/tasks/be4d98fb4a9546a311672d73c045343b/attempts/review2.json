@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second paragraph, quotation from Mr. Robe\",\"severity\":\"minor\",\"source_quote\":\"“I feared to daub or deal slightly with my people”\",\"suggested_fix\":\"«Temevo di edulcorare il messaggio o di trattare con leggerezza il mio popolo»\",\"translation_quote\":\"«Temevo di imbiancare o trattare con leggerezza il mio popolo»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 398,
+    "content_evidence_truncated": false,
+    "content_sha256": "39ecb99294c130867345c9d81ba5296fb2086eeb9e7c28535dcd7a2e858e9021",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 521,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 400,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2875,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1772,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3396
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

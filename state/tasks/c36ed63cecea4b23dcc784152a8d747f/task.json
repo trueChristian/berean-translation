@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 3852
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 982,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 801,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 2891,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 1788,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 3873
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Paragraph 2, Mr. Robe quotation; also the closing question in paragraph 2",
+      "location": "Paragraph 2, Mr. Robe quotation (both occurrences)",
       "severity": "major",
-      "source_quote": "“they would be damned”; “my hearers must either be prevailed with or be damned”",
-      "suggested_fix": "Replace “wangehukumiwa” with “wangehukumiwa adhabuni” and “wahukumiwe” with “wahukumiwe adhabuni” to preserve the meaning of eternal condemnation in both places.",
-      "translation_quote": "“wangehukumiwa”; “washawishike au wahukumiwe”"
+      "source_quote": "“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned” and “my hearers must either be prevailed with or be damned”",
+      "suggested_fix": "Replace both instances of “wangehukumiwa adhabuni” with “wangehukumiwa kwenda jehanamu” to convey the source’s specific meaning of damnation.",
+      "translation_quote": "“wangeendelea hivyo hadi mwisho…wangehukumiwa adhabuni” and “wasikilizaji wake washawishike au wahukumiwe adhabuni”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:45+00:00",
   "id": "c36ed63cecea4b23dcc784152a8d747f",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "swa",
@@ -168,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.086539,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "e788601bd8fc9c96f8ae17387f7dcea5e61b28de7e942ea2f9e9fefc228ff946",
   "translation_model_actual": "gpt-6-luna"

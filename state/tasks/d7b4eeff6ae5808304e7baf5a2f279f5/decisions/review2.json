@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "“The meetings at the Tourist Mennonite Church”",
+      "suggested_fix": "“Mikutano katika Kanisa la Mennonite la Tourist”",
+      "translation_quote": "“Mikutano katika Kanisa la Mennonite la Watalii”"
+    },
+    {
+      "location": "Paragraph 2",
+      "severity": "minor",
+      "source_quote": "“palm trees of every variety”",
+      "suggested_fix": "“mitende ya kila aina”",
+      "translation_quote": "“minazi ya kila aina”"
+    },
+    {
+      "location": "Paragraph 3; title of submitted article",
+      "severity": "minor",
+      "source_quote": "“Will the Real Pagan Please Stand Up?”",
+      "suggested_fix": "“Tafadhali, Mpagani Halisi Simama!”",
+      "translation_quote": "“Je, Mpagani Halisi Atasimama?”"
+    },
+    {
+      "location": "Paragraph 5",
+      "severity": "minor",
+      "source_quote": "“Starting out as an outreach newsletter”",
+      "suggested_fix": "“Lilipoanza kama jarida la habari za uinjilisti”",
+      "translation_quote": "“The Heartbeat of the Remnant lilipoanza kama jarida la uinjilisti”"
+    },
+    {
+      "location": "Paragraph 6",
+      "severity": "minor",
+      "source_quote": "“revival preachers and histories”",
+      "suggested_fix": "“wahubiri wa uamsho na historia”",
+      "translation_quote": "“wahubiri wa uamsho na vitabu vya historia”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

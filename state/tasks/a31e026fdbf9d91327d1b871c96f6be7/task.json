@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4592
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 957,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 919,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3342,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2239,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4299
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 4 (Ephesians 4:11–12 quotation)",
-      "severity": "major",
-      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
-      "suggested_fix": "Vervang de uitgebreide formulering door een vertaling van alleen de geciteerde woorden, bijvoorbeeld: ‘En Hij heeft sommigen gegeven als apostelen, anderen als profeten, anderen als evangelisten, anderen als herders en leraars ... voor het werk van de bediening’.",
-      "translation_quote": "‘En Hij heeft sommigen gegeven als apostelen, anderen als profeten, anderen als evangelisten, anderen als herders en leraars ... om de heiligen toe te rusten tot het werk van dienstbetoon’"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:39+00:00",
   "id": "a31e026fdbf9d91327d1b871c96f6be7",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "nld",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086923,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

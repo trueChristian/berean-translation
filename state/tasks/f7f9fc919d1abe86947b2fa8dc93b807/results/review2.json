@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5ff09819-f320-4a84-9a94-6abc73f302df",
+    "response_id": "chatcmpl-EtKX706jjnryh31hqouGi0ulVsaRu",
+    "usage": {
+      "completion_tokens": 899,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5119,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4016,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6018
+    }
+  },
+  "received_at": "2026-12-09T22:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "“Rivet yourself unto Himself to steady your soul and to guide you.”",
+        "suggested_fix": "« Attachez-vous fermement à Lui afin qu’Il affermisse votre âme et vous guide. »",
+        "translation_quote": "« Attachez-vous fermement à Lui afin d’affermir votre âme et de la guider. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

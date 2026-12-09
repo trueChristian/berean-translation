@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 6862
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 512,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 480,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4989,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3886,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5501
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "“圣灵的殿”小节，引用“我们既有这等应许”处",
-      "severity": "major",
-      "source_quote": "“let us cleanse ourselves from all filthiness of the flesh.”",
-      "suggested_fix": "将引文改为“就当洁净自己，除去肉体一切的污秽。”",
-      "translation_quote": "“就当洁净自己，除去身体和灵魂一切的污秽。”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:54+00:00",
   "id": "f156e4951f5afeb812c5ae738dad5e32",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "cmn",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.087975,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "9b40fe7894c030fbb6b3bfd37ae92260436ee4eb813586220ecec3b3837af94c",
   "translation_model_actual": "gpt-6-luna"

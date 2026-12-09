@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "13f8de46-5339-42e2-9cb3-b2f587abd55e",
+    "response_id": "chatcmpl-EtKX5aRkMlOUWRqVoyBbh1W57fx3l",
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8967,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7864,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9685
+    }
+  },
+  "received_at": "2026-12-09T22:52:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "अनुच्छेद 2",
+        "severity": "major",
+        "source_quote": "We lost everything for the second time around as we left YWAM in obedience to a call from God to come back to Namibia and be “nobody.”",
+        "suggested_fix": "हमने परमेश्वर की उस बुलाहट के आज्ञापालन में YWAM छोड़कर नामीबिया लौटने और “कोई न होने” के लिए दूसरी बार सब कुछ खो दिया।",
+        "translation_quote": "परमेश्वर की इस बुलाहट के आज्ञापालन में YWAM छोड़कर नामीबिया वापस आने और “कोई न होने” के लिए हमने दूसरी बार सब कुछ खो दिया।"
+      },
+      {
+        "location": "अनुच्छेद 6",
+        "severity": "major",
+        "source_quote": "I would cry to God as I was fixing our pickup and seeing the last fuel wasted because of a hole in the tank, and hear Him say, “Trust Me”.",
+        "suggested_fix": "जब मैं अपनी पिकअप गाड़ी ठीक कर रहा होता और टंकी के छेद से आखिरी ईंधन व्यर्थ बहता देखता, तब परमेश्वर से रोकर पुकारता और उसे कहते सुनता, “मुझ पर भरोसा रखो।”",
+        "translation_quote": "जब मैं अपनी पिकअप गाड़ी ठीक कर रहा था और टंकी के छेद से आखिरी ईंधन भी व्यर्थ बहता देख रहा था, तब मैं परमेश्वर को पुकारता और उसे कहते सुनता, “मुझ पर भरोसा रखो।”"
+      },
+      {
+        "location": "अनुच्छेद 9",
+        "severity": "major",
+        "source_quote": "My coworker’s wife was completely out of place and I felt it my duty to correct him and his wife.",
+        "suggested_fix": "मेरे सहकर्मी की पत्नी पूरी तरह अपनी जगह से बाहर थी और मुझे लगा कि मेरे सहकर्मी और उसकी पत्नी—दोनों को सुधारना मेरा कर्तव्य है।",
+        "translation_quote": "मेरे सहकर्मी की पत्नी पूरी तरह अपनी जगह से बाहर थी और मुझे लगा कि उसे और उसकी पत्नी को सुधारना मेरा कर्तव्य है।"
+      },
+      {
+        "location": "अनुच्छेद 10",
+        "severity": "major",
+        "source_quote": "My father Jaco van der Merwe, who had also by now found Christ Jesus",
+        "suggested_fix": "मेरे पिता जाको वान डर मर्वे, जिन्होंने अब तक मसीह यीशु को भी पा लिया था",
+        "translation_quote": "मेरे पिता जाको वान डर मर्वे, जिन्हें अब तक मसीह यीशु मिल चुके थे"
+      },
+      {
+        "location": "अनुच्छेद 10",
+        "severity": "major",
+        "source_quote": "The very next day we were asked to leave the church, or repent.",
+        "suggested_fix": "अगले ही दिन हमसे कहा गया कि हम चर्च छोड़ दें या पश्चाताप करें।",
+        "translation_quote": "अगले ही दिन हमसे चर्च छोड़ने या पश्चाताप करने को कहा गया।"
+      },
+      {
+        "location": "अनुच्छेद 16",
+        "severity": "major",
+        "source_quote": "We are trusting God to visit him some time in the near future.",
+        "suggested_fix": "हम भरोसा कर रहे हैं कि निकट भविष्य में परमेश्वर किसी समय उससे मिलने आएगा।",
+        "translation_quote": "हम परमेश्वर पर भरोसा कर रहे हैं कि वह निकट भविष्य में किसी समय उनसे मिलने जाएगा।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

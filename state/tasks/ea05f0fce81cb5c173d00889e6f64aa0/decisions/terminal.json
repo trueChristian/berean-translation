@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Sista stycket",
+      "severity": "major",
+      "source_quote": "“Let the drunkard to whom the dramatic entertainment has been God’s link in the chain of the conversion, stand up!”",
+      "suggested_fix": "“Låt drinkaren, för vilken den dramatiska underhållningen har varit Guds länk i omvändelsens kedja, träda fram!”",
+      "translation_quote": "“Låt drinkaren, för vilken den dramatiska underhållningen blev en länk i omvändelsens kedja, träda fram!”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

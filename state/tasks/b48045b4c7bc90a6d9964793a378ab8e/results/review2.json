@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "119925ee-b5c0-4862-b26e-d331fefa170f",
+    "response_id": "chatcmpl-EtKWrRls8dHYJXJxXnR6nUEVZMncT",
+    "usage": {
+      "completion_tokens": 804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4798,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3695,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5602
+    }
+  },
+  "received_at": "2026-12-09T22:52:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 6",
+        "severity": "minor",
+        "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+        "suggested_fix": "«ننمو في النعمة ومعرفة ربنا يسوع المسيح»",
+        "translation_quote": "«ننمو في النعمة ومعرفة ربنا ومخلصنا يسوع المسيح»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

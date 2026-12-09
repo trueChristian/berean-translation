@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, Mr. Robe quotation (both occurrences)",
+      "severity": "major",
+      "source_quote": "“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned” and “my hearers must either be prevailed with or be damned”",
+      "suggested_fix": "Replace both instances of “wangehukumiwa adhabuni” with “wangehukumiwa kwenda jehanamu” to convey the source’s specific meaning of damnation.",
+      "translation_quote": "“wangeendelea hivyo hadi mwisho…wangehukumiwa adhabuni” and “wasikilizaji wake washawishike au wahukumiwe adhabuni”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

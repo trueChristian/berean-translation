@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b545354b-43d7-49b6-9e64-231b2c1de743",
+    "response_id": "chatcmpl-EtKWp9UQv5kfYceK5ebuFsUjz2dPz",
+    "usage": {
+      "completion_tokens": 599,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3424,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2321,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4023
+    }
+  },
+  "received_at": "2026-12-09T22:52:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Second image alt text",
+        "severity": "minor",
+        "source_quote": "Evan Roberts seated with an open book",
+        "suggested_fix": "אוון רוברטס יושב עם ספר פתוח",
+        "translation_quote": "איוון רוברטס יושב עם ספר פתוח"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

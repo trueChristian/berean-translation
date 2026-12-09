@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title; paragraph 2, emphasized phrase",
+      "severity": "minor",
+      "source_quote": "“Monsters of Cruelty” / “we are monsters of cruelty!”",
+      "suggested_fix": "Use “Majitu ya Ukatili” in the title and “sisi ni majitu ya ukatili!” in paragraph 2 to preserve the source’s image of monsters.",
+      "translation_quote": "“Wanyama wa Ukatili” / “sisi ni wanyama wa ukatili!”"
+    },
+    {
+      "location": "paragraph 1",
+      "severity": "minor",
+      "source_quote": "“the brink of a rapid torrent”",
+      "suggested_fix": "Consider “ukingo wa mto wenye mkondo mkali” to convey the force of a torrent rather than a small stream.",
+      "translation_quote": "“ukingo wa kijito chenye mkondo wa kasi”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

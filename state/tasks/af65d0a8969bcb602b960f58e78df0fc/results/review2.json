@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7fc7596a-6918-4b4e-bc3f-62cbff3f2233",
+    "response_id": "chatcmpl-EtKWuxT6CdmxtH3U6g32qYaS21mbZ",
+    "usage": {
+      "completion_tokens": 130,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2935,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1832,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3065
+    }
+  },
+  "received_at": "2026-12-09T22:52:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "末段，传记说明",
+        "severity": "major",
+        "source_quote": "Ralph Palmer, a missionary to America who lived from 1903 to 1976.",
+        "suggested_fix": "拉尔夫·帕尔默是一位在美国宣教的宣教士，生于1903年，卒于1976年。",
+        "translation_quote": "拉尔夫·帕尔默是一位赴美宣教士，生于1903年，卒于1976年。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

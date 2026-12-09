@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 7",
+      "severity": "major",
+      "source_quote": "“Come out, keep out, keep clean out!”",
+      "suggested_fix": "“出来，留在外面，彻底与之隔绝！”",
+      "translation_quote": "“出来，留在外面，彻底保持洁净！”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

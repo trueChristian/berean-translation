@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 11419
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Discipline Your Children, paragraph beginning “The teaching of Scripture…”",
-      "severity": "major",
-      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying” (Prov. 19:18).",
-      "suggested_fix": "Replace the quotation with: “Castiga a teu filho enquanto há esperança, e não o poupes por causa do seu choro” (Pv 19:18).",
-      "translation_quote": "“Castiga a teu filho enquanto há esperança, mas não te excedas a ponto de matá-lo” (Pv 19:18)."
     },
     {
-      "location": "Discipline Your Children, paragraph beginning “Third, instruction and example…”",
-      "severity": "major",
-      "source_quote": "“For I know him, that he will command his children and his household after him…” (Gen. 18:19).",
-      "suggested_fix": "Change “Porque o escolhi” to “Pois o conheço” so the quotation preserves the source’s assertion that God knows Abraham.",
-      "translation_quote": "“Porque o escolhi, para que ordene a seus filhos e à sua casa depois dele…” (Gn 18:19)."
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 583,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 460,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7968,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6865,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8551
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Proverbs 19:18 quotation",
+      "severity": "major",
+      "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
+      "suggested_fix": "“Castiga teu filho enquanto há esperança, e não o poupes por causa do seu choro.”",
+      "translation_quote": "“Castiga teu filho enquanto há esperança, e não poupes tua alma por causa de seu choro”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:55+00:00",
   "id": "f789783a6f40bcd81c5823dac34b8d49",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "por",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.090145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "2aeaff0d1a5b14ab5a1aefeef9df3211fff299203a3314e31e034f0cd92f2966",
   "translation_model_actual": "gpt-6-luna"

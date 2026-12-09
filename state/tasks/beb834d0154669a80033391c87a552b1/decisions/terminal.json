@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Павел хорошо говорит…»",
+      "severity": "minor",
+      "source_quote": "Paul says it well in Hebrews 12:11:",
+      "suggested_fix": "Павел хорошо говорит об этом в Послании к Евреям 12:11:",
+      "translation_quote": "Павел хорошо говорит об этом в Евреям 12:11:"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

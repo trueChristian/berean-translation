@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 4775
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article, paragraph 4, quotation from Eph. 4:11–12",
-      "severity": "major",
-      "source_quote": "“He gave some, apostles; and some, prophets; and some evangelists; and some pastors and teachers...for the work of the ministry”",
-      "suggested_fix": "Replace the added wording with a translation of the printed source: “Han gav några till apostlar, andra till profeter, andra till evangelister, andra till herdar och lärare … för tjänstearbetet.”",
-      "translation_quote": "”Han gav några till apostlar, andra till profeter, andra till evangelister, andra till herdar och lärare … för att utrusta de heliga till att utföra sin tjänst”"
     },
     {
-      "location": "Article, paragraph 7, quoted message",
-      "severity": "major",
-      "source_quote": "“Come out, keep out, keep clean out!”",
-      "suggested_fix": "Translate the final imperative as remaining entirely separate, for example: “Gå ut, håll er utanför, håll er helt borta!”",
-      "translation_quote": "”Gå ut, håll er utanför, håll er helt rena!”"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 910,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 758,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3402,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2299,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4312
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Sista stycket",
+      "severity": "major",
+      "source_quote": "“Let the drunkard to whom the dramatic entertainment has been God’s link in the chain of the conversion, stand up!”",
+      "suggested_fix": "“Låt drinkaren, för vilken den dramatiska underhållningen har varit Guds länk i omvändelsens kedja, träda fram!”",
+      "translation_quote": "“Låt drinkaren, för vilken den dramatiska underhållningen blev en länk i omvändelsens kedja, träda fram!”"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:53+00:00",
   "id": "ea05f0fce81cb5c173d00889e6f64aa0",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "swe",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.086924,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

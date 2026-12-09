@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «Lo hemos aprendido a través de experiencias difíciles»",
+      "severity": "major",
+      "source_quote": "My own heart was very sad because of a child that was straying.",
+      "suggested_fix": "Mi propio corazón estaba muy triste porque un niño se estaba descarriando.",
+      "translation_quote": "Mi propio corazón estaba muy triste porque uno de mis hijos se estaba descarriando."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

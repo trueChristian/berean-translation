@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Amusing Goats?",
+      "suggested_fix": "Schafe weiden oder Ziegen belustigen?",
+      "translation_quote": "Ziegen unterhalten?"
+    },
+    {
+      "location": "html, final paragraph",
+      "severity": "minor",
+      "source_quote": "Let the heavy laden who found peace through the concert not keep silent!",
+      "suggested_fix": "Mögen die schwer Beladenen, die durch das Konzert Frieden gefunden haben, nicht schweigen!",
+      "translation_quote": "Möge der Schwerbeladene, der durch das Konzert Frieden gefunden hat, nicht schweigen!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

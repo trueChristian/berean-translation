@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0d7a61f3-4dbb-48c0-8d62-2f87751022ca",
+    "response_id": "chatcmpl-EtKWtHahpLMaj0rJDBb8toqAl4ruX",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 460,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7968,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6865,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8551
+    }
+  },
+  "received_at": "2026-12-09T22:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Proverbs 19:18 quotation",
+        "severity": "major",
+        "source_quote": "“Chasten thy son while there is hope, and let not thy soul spare for his crying”",
+        "suggested_fix": "“Castiga teu filho enquanto há esperança, e não o poupes por causa do seu choro.”",
+        "translation_quote": "“Castiga teu filho enquanto há esperança, e não poupes tua alma por causa de seu choro”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

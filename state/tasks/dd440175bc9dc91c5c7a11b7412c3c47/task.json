@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,31 @@
         },
         "total_tokens": 4987
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 463,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 431,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3671,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2568,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4134
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Main paragraph, sentence about finding examples of faith",
-      "severity": "major",
-      "source_quote": "“those examples of radical faith and pure worship around us”",
-      "suggested_fix": "Replace “imani yenye msimamo mkali” with “imani ya kujitoa kwa dhati” to convey wholehearted, radical faith without implying extremism.",
-      "translation_quote": "“mifano ya imani yenye msimamo mkali na ibada safi miongoni mwetu”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:50+00:00",
   "id": "dd440175bc9dc91c5c7a11b7412c3c47",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "swa",
@@ -168,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -188,7 +200,7 @@
     "total_reserved_usd": 0.086789,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "2fdbb8f51ef5b241daf54ec2cf8ea5f73a974a7641036b021c8c4dfb42583e15",
   "translation_model_actual": "gpt-6-luna"

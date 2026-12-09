@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lirik, bait 9, baris 3–4\",\"severity\":\"major\",\"source_quote\":\"“Nor is the last a cheerful heart / That tastes those gifts with joy.”\",\"suggested_fix\":\"“Dan yang tak kalah berharga adalah hati yang gembira, / Yang mengecap anugerah itu dengan sukacita.”\",\"translation_quote\":\"“Dan yang terakhir pun bukanlah hati yang gembira, / Yang mengecap anugerah itu dengan sukacita.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 466,
+    "content_evidence_truncated": false,
+    "content_sha256": "0bc7bada62fa60910940a927ad4e866c981aff50255450b4c470908f1fd3e97e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 610,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6289,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5186,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6899
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

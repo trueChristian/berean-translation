@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,60 +67,31 @@
         },
         "total_tokens": 12776
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 737,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 699,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8376,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7273,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9113
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Absatz 2",
-      "severity": "major",
-      "source_quote": "pride and ambitions quickly manifested its ugly head",
-      "suggested_fix": "Nun traten Stolz und Ehrgeiz während unserer Zeit bei YWAM rasch hässlich in unserem Leben zutage.",
-      "translation_quote": "Nun traten Stolz und Ehrgeiz während unserer Zeit bei YWAM rasch hässlich in unserem Leben zutage."
-    },
-    {
-      "location": "Absatz 4",
-      "severity": "major",
-      "source_quote": "since we went to Youth with a Mission, I had no vocation",
-      "suggested_fix": "dass ich seit unserem Eintritt bei Youth with a Mission keinem Beruf nachging",
-      "translation_quote": "dass ich seit unserem Eintritt bei Youth with a Mission keinen Beruf hatte"
-    },
-    {
-      "location": "Absatz 7",
-      "severity": "major",
-      "source_quote": "The Lord during our stay at Amana also added Malachi, our first boy.",
-      "suggested_fix": "Während unseres Aufenthalts in Amana schenkte uns der Herr auch Malachi, unseren ersten Sohn.",
-      "translation_quote": "Während unseres Aufenthalts in Amana schenkte uns der Herr auch Malachi, unseren ersten Sohn."
-    },
-    {
-      "location": "Absatz 11",
-      "severity": "major",
-      "source_quote": "the very thing that caused all the trouble was the position of the sisters in church and home",
-      "suggested_fix": "Doch diese Krisen brachten mich dazu, alles neu zu überdenken, zumal gerade die Stellung der Schwestern in Gemeinde und Zuhause den ganzen Ärger verursacht hatte.",
-      "translation_quote": "Diese Krisen brachten mich jedoch dazu, alles neu zu überdenken, ganz zu schweigen davon, dass gerade die Stellung der Schwestern in Gemeinde und Zuhause den ganzen Ärger verursacht hatte."
-    },
-    {
-      "location": "Absatz 19",
-      "severity": "major",
-      "source_quote": "So we are trusting God to visit him some time in the near future.",
-      "suggested_fix": "Wir vertrauen darauf, dass Gott ihn in naher Zukunft besucht.",
-      "translation_quote": "Wir vertrauen darauf, dass Gott ihn in naher Zukunft besuchen wird."
-    },
-    {
-      "location": "Absatz 20",
-      "severity": "major",
-      "source_quote": "We lack the numbers, experience and finances to really attempt frontier missions.",
-      "suggested_fix": "Uns fehlen die Mitarbeiterzahl, die Erfahrung und die finanziellen Mittel, um wirklich Pioniermission zu betreiben.",
-      "translation_quote": "Uns fehlen die Anzahl der Mitarbeiter, die Erfahrung und die finanziellen Mittel, um wirklich Pioniermission zu betreiben."
-    },
-    {
-      "location": "Absatz 20",
-      "severity": "major",
-      "source_quote": "Therefore we wait on Him for eagle’s wings.",
-      "suggested_fix": "Darum warten wir auf ihn und darauf, dass er uns Adlerflügel verleiht.",
-      "translation_quote": "Darum warten wir auf ihn, dass er uns Adlerflügel gibt."
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:56+00:00",
   "id": "fc7c38cd1e66856a84b21468a3b49fcd",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "deu",
@@ -210,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -230,7 +200,7 @@
     "total_reserved_usd": 0.089879,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "266c1718f629b7bba0c9f8ee76c412da7a2c26adc712dab5210596488f2c46de",
   "translation_model_actual": "gpt-6-luna"

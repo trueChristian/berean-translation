@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "53062824-d404-408b-b43a-483721573a2c",
+    "response_id": "chatcmpl-EtKXQPr1GItRXypJmmTHJyKMr1jI8",
+    "usage": {
+      "completion_tokens": 606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4580
+    }
+  },
+  "received_at": "2026-12-09T22:52:46+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "It works havoc among young converts.",
+        "suggested_fix": "Προκαλεί όλεθρο στους νεοφώτιστους.",
+        "translation_quote": "Προκαλεί όλεθρο στους νεαρούς πιστούς."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

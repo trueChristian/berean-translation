@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9e91ee78-125d-41ac-a8c8-47caa38b9749",
+    "response_id": "chatcmpl-EtKWzZoadrzUmS4cPQOgWdOzkEenz",
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6624,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5521,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7203
+    }
+  },
+  "received_at": "2026-12-09T22:52:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Conclusion, final paragraph",
+        "severity": "minor",
+        "source_quote": "though they have and do all those things",
+        "suggested_fix": "hata wawe na kufanya mambo hayo yote",
+        "translation_quote": "hata wawe na na kufanya mambo hayo yote"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

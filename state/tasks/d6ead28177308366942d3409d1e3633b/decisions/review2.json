@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "The Book, paragraph beginning “The inspiration for the book”",
+      "severity": "major",
+      "source_quote": "“publicly repent for the sin of spiritual neglect of the Church of Christ”",
+      "suggested_fix": "Replace „ולהתוודות בפומבי על חטא הזנחתה הרוחנית של כנסיית המשיח” with „ולחזור בתשובה בפומבי על חטא ההזנחה הרוחנית של כנסיית המשיח”.",
+      "translation_quote": "„ולהתוודות בפומבי על חטא הזנחתה הרוחנית של כנסיית המשיח”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

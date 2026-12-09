@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:46+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац, начинающийся «Учение Писания по этому вопросу совершенно ясно»; Прит. 13:24\",\"severity\":\"minor\",\"source_quote\":\"“he that loveth him chasteneth him betimes (speedily)”\",\"suggested_fix\":\"«а кто любит, тот без промедления наказывает его»\",\"translation_quote\":\"«а кто любит, тот с детства наказывает его»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 531,
+    "content_evidence_truncated": false,
+    "content_sha256": "f21f9692f5006dec4d7d1779a38052d96d202f1a26b639fd06771464ff07ccc4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 818,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8254,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7151,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9072
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

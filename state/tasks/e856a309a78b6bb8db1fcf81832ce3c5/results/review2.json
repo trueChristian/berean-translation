@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59f2150b-a292-4ba1-866d-d1f549f47df9",
+    "response_id": "chatcmpl-EtKXd8Ily8zj6FPFrfRpbL3zOUDQq",
+    "usage": {
+      "completion_tokens": 438,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 323,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4140,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3037,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4578
+    }
+  },
+  "received_at": "2026-12-09T22:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image alt text",
+        "severity": "minor",
+        "source_quote": "Cover of David Bercot’s book Plain Speaking: How to Preach and Teach Effectively",
+        "suggested_fix": "Omslaget till David Bercots bok Plain Speaking: Hur man predikar och undervisar effektivt",
+        "translation_quote": "Omslaget till David Bercots bok Plain Speaking: How to Preach and Teach Effectively"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

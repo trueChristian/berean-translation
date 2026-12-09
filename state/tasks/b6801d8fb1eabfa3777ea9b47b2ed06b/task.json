@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 4832
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragraph 4; quotation of Ef 4:11–12",
-      "severity": "major",
-      "source_quote": "“for the work of the ministry”",
-      "suggested_fix": "Erstatt «for å utruste de hellige til tjenestens arbeid» med «for tjenestens arbeid»",
-      "translation_quote": "«for å utruste de hellige til tjenestens arbeid»"
     },
     {
-      "location": "HTML, paragraph 8",
-      "severity": "minor",
-      "source_quote": "“clear the church of all the rot and rubbish the devil has imposed on her”",
-      "suggested_fix": "Endre «rens kirken for alt råttenskapen og skrotet djevelen har påført henne» til «rens kirken for all råttenskapen og alt skrotet djevelen har påført henne»",
-      "translation_quote": "«rens kirken for alt råttenskapen og skrotet djevelen har påført henne»"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 852,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 715,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3377,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2274,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4229
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "HTML, paragraph 6",
+      "severity": "major",
+      "source_quote": "He would have been more popular when they went back, because of the searching nature of His teaching.",
+      "suggested_fix": "Han ville ha vært mer populær da de trakk seg tilbake, på grunn av den utfordrende karakteren ved undervisningen hans.",
+      "translation_quote": "ville han ha vært mer populær da folk vendte tilbake, på grunn av den utfordrende karakteren ved undervisningen hans."
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:43+00:00",
   "id": "b6801d8fb1eabfa3777ea9b47b2ed06b",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "nob",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.08693,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "eee0ef5caa9c9226d0823875640b142bc44e30ee80745f247d536767070e3452",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Hymn lyrics, stanza beginning « Dix millions de dons précieux »",
+      "severity": "major",
+      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "« et parmi eux figure aussi un cœur joyeux / qui goûte ces dons avec joie. »",
+      "translation_quote": "« et le dernier est un cœur joyeux / qui goûte ces dons avec joie. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"시 6연, 3행\",\"severity\":\"minor\",\"source_quote\":\"Whence all that sod would break and turn\",\"suggested_fix\":\"그 도구로 땅을 깨뜨려 뒤집으면\",\"translation_quote\":\"그 도구로 잔디밭을 깨뜨려 뒤집으면\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 305,
+    "content_evidence_truncated": false,
+    "content_sha256": "96839b70934c51d0e610f13dce8c321272621571f17c887d6df988bf6283b625",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 701,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4064
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

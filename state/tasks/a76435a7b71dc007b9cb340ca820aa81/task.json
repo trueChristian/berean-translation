@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 20607
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 898,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 747,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12880,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11777,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13778
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Εισαγωγικό σημείωμα, δεύτερη παράγραφος",
-      "severity": "major",
-      "source_quote": "Schaeffer himself was involved in a split in his denomination, in which he and others left the mainline part of the denomination",
-      "suggested_fix": "Αντικαταστήστε τις αναφορές στο «δόγμα» με αναφορές στην εκκλησιαστική ομολογία/ομολογιακή κοινότητα: «Ο ίδιος ο Schaeffer συμμετείχε σε μια διάσπαση της εκκλησιαστικής του ομολογίας, όταν εκείνος και άλλοι αποχώρησαν από το κύριο σώμα της ομολογίας…»",
-      "translation_quote": "Ο ίδιος ο Schaeffer συμμετείχε σε μια διάσπαση του δόγματός του, όταν εκείνος και άλλοι αποχώρησαν από το κύριο σώμα του δόγματος"
-    },
-    {
-      "location": "Παράγραφος για τη δέκατη εντολή, από το «Μπορούμε να έχουμε…» έως το «έχω επιθυμήσει…»",
-      "severity": "major",
-      "source_quote": "We can have a covetous attitude in the wanting of what we do not have… If I would, I have coveted.",
-      "suggested_fix": "Αντικαταστήστε τις εκφράσεις «πλεονεκτική διάθεση» και «έχω επιθυμήσει πλεονεκτικά» με διατυπώσεις που αποδίδουν την πλεονεξία, π.χ. «πλεονεκτική» → «πλεονεκτική» όχι· «πλεονεκτική» εδώ πρέπει να γίνει «πλεονεκτική»; Προτεινόμενη διατύπωση: «Μπορούμε να έχουμε πλεονεχτική διάθεση…» και «Αν ναι, έχω δείξει πλεονεξία.»",
-      "translation_quote": "Μπορούμε να έχουμε πλεονεκτική διάθεση όταν επιθυμούμε όσα δεν έχουμε… Αν ναι, έχω επιθυμήσει πλεονεκτικά."
+      "location": "Throughout; e.g. paragraphs beginning «Ωστόσο, η βιβλική παρουσίαση...» and «Τι συνέβη όταν η ορατή εκκλησία...»",
+      "severity": "minor",
+      "source_quote": "“purity of the external body of believers”",
+      "suggested_fix": "Use «ορατό σώμα των πιστών» in these passages, for example: «καθαρότητα του ορατού σώματος των πιστών».",
+      "translation_quote": "«καθαρότητα του εξωτερικού σώματος των πιστών»"
     }
   ],
+  "finished_at": "2026-12-09T22:52:40+00:00",
   "id": "a76435a7b71dc007b9cb340ca820aa81",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ell",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.09145,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "6f3594246b035643bf9b0d7230b6844641a9c9b9f355ae5c5698a396a29780e0",
   "translation_model_actual": "gpt-6-luna"

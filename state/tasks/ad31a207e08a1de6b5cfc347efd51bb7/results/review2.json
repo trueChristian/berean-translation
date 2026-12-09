@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "346ef366-f9fe-4ee5-b978-d9d5032653a9",
+    "response_id": "chatcmpl-EtKXKFTUu9VjgfkwOAdchwJry74nR",
+    "usage": {
+      "completion_tokens": 790,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 694,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3512,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2409,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4302
+    }
+  },
+  "received_at": "2026-12-09T22:52:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "末尾图片的 alt 文本",
+        "severity": "minor",
+        "source_quote": "Fellowship building with people and bicycles",
+        "suggested_fix": "有人的团契建筑物和自行车",
+        "translation_quote": "有众人和自行车的团契聚会场所"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

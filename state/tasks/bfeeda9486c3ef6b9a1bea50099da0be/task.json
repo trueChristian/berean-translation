@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,18 +67,40 @@
         },
         "total_tokens": 6256
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 757,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 607,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4540,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3437,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5297
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "Final Scripture quotation, Hebreërs 12:28",
+      "location": "Colossians 1:12–13 quotation",
       "severity": "major",
-      "source_quote": "“let us have grace, whereby we may serve God acceptably”",
-      "suggested_fix": "Replace “laat ons dankbaar wees, sodat ons God op ’n welgevallige wyse kan dien” with “laat ons genade hê, waardeur ons God op ’n welgevallige wyse kan dien”.",
-      "translation_quote": "“laat ons dankbaar wees, sodat ons God op ’n welgevallige wyse kan dien”"
+      "source_quote": "“Giving thanks unto the Father, which hath made us meet to be partakers of the inheritance of the saints in light”",
+      "suggested_fix": "Change “julle geskik gemaak het” to “ons geskik gemaak het” to preserve the source’s first-person plural.",
+      "translation_quote": "“Terwyl julle die Vader dank wat julle geskik gemaak het om deel te hê aan die erfenis van die heiliges in die lig”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:45+00:00",
   "id": "bfeeda9486c3ef6b9a1bea50099da0be",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "afr",
@@ -188,7 +209,7 @@
     "total_reserved_usd": 0.087568,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "ece0fe536509454063962295d6248273ea1ae23ff90a12003b50f30eb0df9582",
   "translation_model_actual": "gpt-6-luna"

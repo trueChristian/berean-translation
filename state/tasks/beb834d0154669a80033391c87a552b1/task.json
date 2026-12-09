@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 9287
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 913,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 797,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6360,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5257,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7273
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, final paragraph before the poem (Psalm reference)",
-      "severity": "major",
-      "source_quote": "Ps 48:14",
-      "suggested_fix": "Заменить «Пс 47:15» на «Пс 48:14», сохранив исходные номера главы и стиха.",
-      "translation_quote": "Пс 47:15"
-    },
-    {
-      "location": "HTML, poem, first stanza; fifth stanza; sixth stanza; paragraph after the poem",
-      "severity": "major",
-      "source_quote": "“God meant it unto good”; “God meant it unto good”; “God means it unto good”; “God means it unto good.”",
-      "suggested_fix": "В этих четырёх местах передать именно мысль о Божьем замысле во благо: например, «Бог предназначил это ко благу» / «Бог предназначает это ко благу», согласовав формулировку с контекстом.",
-      "translation_quote": "«Бог обратил всё ко благу»; «Бог обратил всё ко благу»; «Бог обращает всё ко благу»; «Бог обращает всё ко благу»"
+      "location": "Paragraph beginning «Павел хорошо говорит…»",
+      "severity": "minor",
+      "source_quote": "Paul says it well in Hebrews 12:11:",
+      "suggested_fix": "Павел хорошо говорит об этом в Послании к Евреям 12:11:",
+      "translation_quote": "Павел хорошо говорит об этом в Евреям 12:11:"
     }
   ],
+  "finished_at": "2026-12-09T22:52:45+00:00",
   "id": "beb834d0154669a80033391c87a552b1",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "rus",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.088644,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "cc3497bb47c8b9c48a09acc78910185aed78c481f1504545e9171f2b3325fcda",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "02047f75-85fe-4845-bac6-b8741a3bc688",
+    "response_id": "chatcmpl-EtKXPlaBLIiN9HbzNsjCY9u5tKUv2",
+    "usage": {
+      "completion_tokens": 913,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 797,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7273
+    }
+  },
+  "received_at": "2026-12-09T22:52:45+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «Павел хорошо говорит…»",
+        "severity": "minor",
+        "source_quote": "Paul says it well in Hebrews 12:11:",
+        "suggested_fix": "Павел хорошо говорит об этом в Послании к Евреям 12:11:",
+        "translation_quote": "Павел хорошо говорит об этом в Евреям 12:11:"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

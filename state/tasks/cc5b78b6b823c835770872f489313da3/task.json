@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,46 @@
         },
         "total_tokens": 6812
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 817,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 597,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4816,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3713,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5633
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "第6段",
-      "severity": "major",
-      "source_quote": "We are commanded to love God with all of our mind.",
-      "suggested_fix": "我们受命要尽全心思意念爱上帝。",
-      "translation_quote": "我们受命要尽全心爱上帝。"
-    },
-    {
-      "location": "第9段（《彼得后书》1:3）",
-      "severity": "major",
-      "source_quote": "everything that pertains to life and godliness comes through the true knowledge of him who has called us",
-      "suggested_fix": "“一切关乎生命和敬虔的事，都因认识那位呼召我们的主而得着”（《彼得后书》1:3）。",
-      "translation_quote": "“他已将一切关乎生命和敬虔的事赐给我们，都是借着我们认识那位召我们的主”（《彼得后书》1:3）。"
-    },
-    {
-      "location": "标题",
+      "location": "正文第5段；彼得后书3:18引文",
       "severity": "minor",
-      "source_quote": "When God Complained",
-      "suggested_fix": "当上帝发出抱怨时",
-      "translation_quote": "上帝的抱怨"
+      "source_quote": "“grow in the grace and knowledge of the Lord Jesus Christ.”",
+      "suggested_fix": "“在我们主耶稣基督的恩典和知识上有长进”",
+      "translation_quote": "“在我们主救主耶稣基督的恩典和知识上有长进”"
+    },
+    {
+      "location": "正文第8段",
+      "severity": "minor",
+      "source_quote": "Only to the degree that there is knowledge of God in the land will there be truth or mercy.",
+      "suggested_fix": "只有这地存在多少对上帝的认识，才会有相应程度的诚实或慈爱。",
+      "translation_quote": "只有这地有多少人认识上帝，才会有相应程度的诚实或慈爱。"
     }
   ],
+  "finished_at": "2026-12-09T22:52:47+00:00",
   "id": "cc5b78b6b823c835770872f489313da3",
   "issue_id": "82d9c013-5a75-453c-9193-1270033b393d",
   "language": "cmn",
@@ -182,7 +195,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +215,7 @@
     "total_reserved_usd": 0.087864,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "b3339482565f5116019436a7e5d7520b4ba44364fd1cc2cd1c6627e071e8fc70",
   "translation_model_actual": "gpt-6-luna"

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,32 +67,39 @@
         },
         "total_tokens": 4621
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 806,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 701,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3258,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2155,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4064
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "제6연 4행",
-      "severity": "major",
-      "source_quote": "Potential fruits which now are spurned.",
-      "suggested_fix": "이제 외면받는 잠재력에서 열매가 맺히리라.",
-      "translation_quote": "이제 외면받는 잠재된 열매들이 맺히리라."
-    },
-    {
-      "location": "제8연 4행",
-      "severity": "major",
-      "source_quote": "Of service true for which He yearns.",
-      "suggested_fix": "그분께서 바라시는 참된 섬김을.",
-      "translation_quote": "그분께서 바라시는 참된 섬김을."
-    },
-    {
-      "location": "제13연 4행",
-      "severity": "major",
-      "source_quote": "That altar’s still a welcome end.",
-      "suggested_fix": "저 제단의 끝 또한 기꺼이 맞이하리라.",
-      "translation_quote": "저 제단도 기꺼이 맞이할 마지막 자리라네."
+      "location": "시 6연, 3행",
+      "severity": "minor",
+      "source_quote": "Whence all that sod would break and turn",
+      "suggested_fix": "그 도구로 땅을 깨뜨려 뒤집으면",
+      "translation_quote": "그 도구로 잔디밭을 깨뜨려 뒤집으면"
     }
   ],
+  "finished_at": "2026-12-09T22:52:51+00:00",
   "id": "e2fc35887dd73a7cd43b3a5aba1c4ba6",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "kor",
@@ -182,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 90,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +208,7 @@
     "total_reserved_usd": 0.086525,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "bb20efbea22327cfead013e0a4926ca9959d89abcb83dcb4c37aed0709f00041",
   "translation_model_actual": "gpt-6-luna"

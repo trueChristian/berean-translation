@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:37+00:00",
   "events": [
@@ -68,25 +67,39 @@
         },
         "total_tokens": 4800
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 599,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3424,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2321,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4023
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph 3",
-      "severity": "major",
-      "source_quote": "“We are teaching no sectarian doctrine”",
-      "suggested_fix": "Replace ״תורה כיתתית״ with ״תורה פלגנית״ or ״תורה עדתית״.",
-      "translation_quote": "״איננו מלמדים שום תורה כיתתית״"
-    },
-    {
-      "location": "Paragraph 4",
-      "severity": "major",
-      "source_quote": "“I am only one agent in what is growing to be a multitude.”",
-      "suggested_fix": "Replace ״אני רק אחד מן הכלים בתוך קהל שהולך וגדל״ with ״אני רק אחד מן הפועלים בשורה ההולכת ומתרבה״.",
-      "translation_quote": "״אני רק אחד מן הכלים בתוך קהל שהולך וגדל״"
+      "location": "Second image alt text",
+      "severity": "minor",
+      "source_quote": "Evan Roberts seated with an open book",
+      "suggested_fix": "אוון רוברטס יושב עם ספר פתוח",
+      "translation_quote": "איוון רוברטס יושב עם ספר פתוח"
     }
   ],
+  "finished_at": "2026-12-09T22:52:37+00:00",
   "id": "94ce5cc2d914ed0b053e0312925a93e3",
   "issue_id": "8a34209c-181e-45e2-be87-cf0643e863b8",
   "language": "heb",
@@ -175,7 +188,7 @@
     }
   },
   "protected": false,
-  "quality_score": 92,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +208,7 @@
     "total_reserved_usd": 0.086909,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "8506eb0ca7ad01c7b554c7a84da857753c722b907bdacad610074e7ed125ac22",
   "translation_model_actual": "gpt-6-luna"

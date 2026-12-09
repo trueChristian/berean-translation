@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,39 +67,53 @@
         },
         "total_tokens": 18821
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1114,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 844,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12676,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11573,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13790
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Abertura, parágrafo sobre as mães no berçário",
-      "severity": "major",
-      "source_quote": "“Some seemed busy and troubled and some were obviously weary.”",
-      "suggested_fix": "“Algumas pareciam ocupadas e preocupadas, e outras estavam obviamente cansadas.”",
-      "translation_quote": "“Algumas pareciam ocupadas e preocupadas, e outras estavam obviamente cansadas.”"
+      "location": "Seção “Sra. Atrapalhada”, parágrafo sobre obediência imediata",
+      "severity": "minor",
+      "source_quote": "“A child who has been taught to obey his daddy and mother implicitly”",
+      "suggested_fix": "“Uma criança ensinada a obedecer sem questionar ao pai e à mãe”",
+      "translation_quote": "“Uma criança ensinada a obedecer implicitamente ao pai e à mãe”"
     },
     {
-      "location": "Abertura, parágrafo sobre as mães no berçário",
-      "severity": "major",
-      "source_quote": "“As a good help meet, she carried her husband’s people on her heart”",
-      "suggested_fix": "“Como boa ajudadora, ela levava no coração as pessoas de seu marido”",
-      "translation_quote": "“Como boa companheira, ela levava no coração as pessoas de seu marido”"
+      "location": "Cena da Senhora Perfeição, pensamento de Vovó",
+      "severity": "minor",
+      "source_quote": "“That wasn’t the first time his ears were boxed!”",
+      "suggested_fix": "“Não foi a primeira vez que ele levou tapas nas orelhas!”",
+      "translation_quote": "“Não foi a primeira vez que ele levou uma surra!”"
     },
     {
-      "location": "Seção “Mom Ho-Hum”, parágrafo entre parênteses",
-      "severity": "major",
-      "source_quote": "“She may be sitting at Jesus feet and taking lots of time to meet God but if she is not putting it into shoe leather, it availeth her nothing”",
-      "suggested_fix": "“Ela pode estar sentada aos pés de Jesus e dedicar muito tempo a encontrar-se com Deus, mas, se não puser isso em prática, de nada lhe valerá.”",
-      "translation_quote": "“Ela pode estar sentada aos pés de Jesus e dedicar muito tempo a buscar a Deus, mas, se não puser isso em prática, de nada lhe valerá.”"
-    },
-    {
-      "location": "Seção “Mom Ho-Hum”, parágrafo entre parênteses",
-      "severity": "major",
-      "source_quote": "“They will pay you with love, respect and cheerful obedience.”",
-      "suggested_fix": "“Eles lhe retribuirão com amor, respeito e obediência alegre.”",
-      "translation_quote": "“Eles lhe retribuirão com amor, respeito e obediência alegre.”"
+      "location": "Cena da Senhora Perfeição, descrição dos filhos sentados ao lado dela",
+      "severity": "minor",
+      "source_quote": "“with her little ‘statues’ all in order”",
+      "suggested_fix": "“com suas pequenas ‘estátuas’ todas em ordem”",
+      "translation_quote": "“com seus pequenos ‘estátuas’ todos em ordem”"
     }
   ],
+  "finished_at": "2026-12-09T22:52:38+00:00",
   "id": "9e37bf67a79e19ecc48f3b25b7980291",
   "issue_id": "80483f58-63d9-4e25-ac7a-6dffabdec46a",
   "language": "por",
@@ -189,7 +202,7 @@
     }
   },
   "protected": false,
-  "quality_score": 93,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -209,7 +222,7 @@
     "total_reserved_usd": 0.129549,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1a7015b2e44514153e7f5abe6d9480ecffc1b85d36055fdfaed6248166fd8713",
   "translation_model_actual": "gpt-6-luna"

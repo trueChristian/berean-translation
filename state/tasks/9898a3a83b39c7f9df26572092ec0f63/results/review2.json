@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5c30129e-03b1-466b-b367-c6dc6d8e22c1",
+    "response_id": "chatcmpl-EtKX9bxk6mRPrL6oMuhaix3gy85wg",
+    "usage": {
+      "completion_tokens": 1074,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 961,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3114,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2011,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4188
+    }
+  },
+  "received_at": "2026-12-09T22:52:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Earnestly seek Me”",
+        "severity": "minor",
+        "source_quote": "“Earnestly seek Me, and thou wilt find, / Knock, and the door shall be opened”",
+        "suggested_fix": "״חפש אותי בשקידה ותמצא אותי,",
+        "translation_quote": "״בקש אותי ברצינות ותמצא אותי,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

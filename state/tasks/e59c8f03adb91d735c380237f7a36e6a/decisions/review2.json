@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “I saw all my dreams...”",
+      "severity": "major",
+      "source_quote": "“We lack the numbers, experience and finances to really attempt frontier missions.”",
+      "suggested_fix": "“غیررسیدہ علاقوں میں مشن کے کام کی سنجیدہ کوشش کے لیے ہمارے پاس تعداد، تجربہ اور مالی وسائل نہیں ہیں۔”",
+      "translation_quote": "“سرحدی علاقوں میں مشن کے کام کی سنجیدہ کوشش کے لیے ہمارے پاس تعداد، تجربہ اور مالی وسائل نہیں ہیں۔”"
+    },
+    {
+      "location": "Paragraph beginning “God answered my heart’s cry”",
+      "severity": "major",
+      "source_quote": "“take the responsibility of the called out ones in Windhoek”",
+      "suggested_fix": "“ونڈہوک میں خدا کی بلاہٹ پر جمع ہونے والی جماعت کی ذمہ داری سنبھالو”",
+      "translation_quote": "“ونڈہوک میں اُن بلائے ہوئے لوگوں کی ذمہ داری سنبھالو”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

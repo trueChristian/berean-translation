@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:35+00:00",
   "events": [
@@ -68,32 +67,31 @@
         },
         "total_tokens": 5475
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 544,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3763,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2660,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4307
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Third paragraph, description of the books’ intended audience",
-      "severity": "major",
-      "source_quote": "“the house church and radical Christian movement”",
-      "suggested_fix": "“গৃহ-গির্জা ও আমূল খ্রিস্টীয় আন্দোলনকে”",
-      "translation_quote": "“গৃহ-গির্জা ও উগ্র খ্রিস্টীয় আন্দোলনকে”"
-    },
-    {
-      "location": "Fourth paragraph, description of Charity Christian Fellowship",
-      "severity": "major",
-      "source_quote": "“maintain a strong biblical orthodoxy”",
-      "suggested_fix": "“দৃঢ় বাইবেলীয় মতবাদ বজায় রাখার”",
-      "translation_quote": "“দৃঢ় বাইবেলীয় গোঁড়ামি বজায় রাখার”"
-    },
-    {
-      "location": "Fifth paragraph, list of material the magazine reprints",
-      "severity": "major",
-      "source_quote": "“early Christian trials and martyrs”",
-      "suggested_fix": "“প্রাথমিক যুগের খ্রিস্টানদের নির্যাতন ও শহিদদের কাহিনি”",
-      "translation_quote": "“প্রাথমিক যুগের খ্রিস্টানদের বিচার ও শহিদদের বিবরণ”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T22:52:37+00:00",
   "id": "976dfdf4103a43c2b6cd5ad403d9b33b",
   "issue_id": "80908504-b3e7-43ef-9dde-1ac6cf22a040",
   "language": "ben",
@@ -182,7 +180,7 @@
     }
   },
   "protected": false,
-  "quality_score": 88,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -202,7 +200,7 @@
     "total_reserved_usd": 0.087004,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a1ab4e3c72d7caf55b92f52f5506205494ba34148d6989decd8edc40ddcb1849",
   "translation_model_actual": "gpt-6-luna"

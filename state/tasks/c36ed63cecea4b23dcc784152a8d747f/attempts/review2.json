@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:45+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2, Mr. Robe quotation (both occurrences)\",\"severity\":\"major\",\"source_quote\":\"“if they continued so to the end, I told them, in our Lord’s plain terms, they would be damned” and “my hearers must either be prevailed with or be damned”\",\"suggested_fix\":\"Replace both instances of “wangehukumiwa adhabuni” with “wangehukumiwa kwenda jehanamu” to convey the source’s specific meaning of damnation.\",\"translation_quote\":\"“wangeendelea hivyo hadi mwisho…wangehukumiwa adhabuni” and “wasikilizaji wake washawishike au wahukumiwe adhabuni”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 651,
+    "content_evidence_truncated": false,
+    "content_sha256": "687065ab7953a0e243879924589c23627c5370a72f5f0207f95032272991ebe6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 982,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 801,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2891,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1788,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3873
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

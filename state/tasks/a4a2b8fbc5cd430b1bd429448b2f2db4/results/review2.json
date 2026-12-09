@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "43fdfc2b-d0a4-4107-bb1a-54bb0ad813e7",
+    "response_id": "chatcmpl-EtKWxf9wAxwcX5XAvTSB9i7gp3coI",
+    "usage": {
+      "completion_tokens": 268,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6987,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5884,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7255
+    }
+  },
+  "received_at": "2026-12-09T22:52:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, stycke 2",
+        "severity": "major",
+        "source_quote": "“His father and uncle saw that he was given a good education in the nearby village of Bern.”",
+        "suggested_fix": "Ändra «staden Bern» till «byn Bern» för att bevara källans uppgift om platsens storlek.",
+        "translation_quote": "«hans far och farbror såg till att han fick en god utbildning i den närbelägna staden Bern»"
+      },
+      {
+        "location": "HTML, stycke 3",
+        "severity": "major",
+        "source_quote": "“His fiery denunciations of this trade across the pulpit was not received very well from the members of his parish who were involved.”",
+        "suggested_fix": "Ändra «eldeniga fördömanden»—nej, formulera i stället meningen så att det framgår att församlingens medlemmar som var inblandade inte tog hans fördömanden väl emot.",
+        "translation_quote": "«Hans eldiga fördömanden av denna handel från predikstolen togs inte väl emot av de församlingsmedlemmar som var inblandade.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

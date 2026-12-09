@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": "a79fd62ce5ea4280f6dc11b938c100429bc7324204634ed6e7f83717b13673be",
   "base_metadata_sha256": "10ba268f49a4724f6d24dff5e4517543ed97d27c1b20f96bbff6fb310eb8edbf",
-  "batch": "57f8e9f9139145119f50808c4a9f9431",
   "campaign": "auto-6cbcff3d362d828df5513e9f7f8af1d78c7f90a5f4f456258f57f63832f539fb",
   "created_at": "2026-12-04T11:00:36+00:00",
   "events": [
@@ -68,25 +67,40 @@
         },
         "total_tokens": 8960
       }
-    }
-  ],
-  "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paroles de l’hymne, strophe 9, vers 1",
-      "severity": "major",
-      "source_quote": "“Ten thousand thousand precious gifts”",
-      "suggested_fix": "« Cent millions de dons précieux »",
-      "translation_quote": "« Dix millions de dons précieux »"
     },
     {
-      "location": "Paroles de l’hymne, strophe 9, vers 3–4",
-      "severity": "major",
-      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
-      "suggested_fix": "« Et le dernier est un cœur joyeux / qui goûte ces dons avec joie. »",
-      "translation_quote": "« et le dernier n’est pas un cœur joyeux / qui goûte ces dons avec joie. »"
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 857,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 728,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6224,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5121,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7081
+      }
     }
   ],
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
+  "findings": [
+    {
+      "location": "Hymn lyrics, stanza beginning « Dix millions de dons précieux »",
+      "severity": "major",
+      "source_quote": "“Nor is the last a cheerful heart / That tastes those gifts with joy.”",
+      "suggested_fix": "« et parmi eux figure aussi un cœur joyeux / qui goûte ces dons avec joie. »",
+      "translation_quote": "« et le dernier est un cœur joyeux / qui goûte ces dons avec joie. »"
+    }
+  ],
+  "finished_at": "2026-12-09T22:52:53+00:00",
   "id": "ecf4a35196a473cb9e6fc7185d361e03",
   "issue_id": "88b65b14-fda8-5b6b-bfa2-9830cabf064d",
   "language": "fra",
@@ -175,7 +189,7 @@
     }
   },
   "protected": false,
-  "quality_score": 91,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6-luna",
@@ -195,7 +209,7 @@
     "total_reserved_usd": 0.088404,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "409a1d827a2ddcbc2f07b2b19e42624b65874dcaec028ff3f8062dd7545b58a6",
   "translation_model_actual": "gpt-6-luna"

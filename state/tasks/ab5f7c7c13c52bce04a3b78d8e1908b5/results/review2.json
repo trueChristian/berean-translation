@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e96c07d8-0689-49cd-91de-2db4d246bc89",
+    "response_id": "chatcmpl-EtKWuaEEJDDShVkxdR0k3zuFxtDa3",
+    "usage": {
+      "completion_tokens": 983,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 894,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6118,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5015,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7101
+    }
+  },
+  "received_at": "2026-12-09T22:52:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lyrics, stanza 9",
+        "severity": "major",
+        "source_quote": "“Ten thousand thousand precious gifts”",
+        "suggested_fix": "“Tien miljoen kostbare gaven”",
+        "translation_quote": "“Tienduizenden kostbare gaven”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

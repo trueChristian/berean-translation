@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Sezione “La signora Sfinita”, paragrafo sull’obbedienza immediata\",\"severity\":\"minor\",\"source_quote\":\"“A child who has been taught to obey his daddy and mother implicitly, will obey his God the same way.”\",\"suggested_fix\":\"«Un bambino a cui è stato insegnato a obbedire senza riserve al padre e alla madre obbedirà allo stesso modo al suo Dio.»\",\"translation_quote\":\"«Un bambino a cui è stato insegnato a obbedire implicitamente al padre e alla madre obbedirà allo stesso modo al suo Dio.»\"},{\"location\":\"Scena della signora Perfezione nella nursery\",\"severity\":\"minor\",\"source_quote\":\"“That wasn’t the first time his ears were boxed!”\",\"suggested_fix\":\"«Non era la prima volta che gli davano uno schiaffo sulle orecchie!»\",\"translation_quote\":\"«Non era la prima volta che gli tiravano le orecchie!»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 907,
+    "content_evidence_truncated": false,
+    "content_sha256": "2970b017bb01e9bed940e70ad30e83845cb6a3317356de050b272d1306462072",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 793,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13409,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12306,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14443
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

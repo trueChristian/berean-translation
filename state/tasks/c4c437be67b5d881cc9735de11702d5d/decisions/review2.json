@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, δεύτερη παράγραφος, αρχή του αποσπάσματος του Ρομπ",
+      "severity": "major",
+      "source_quote": "“I feared to daub or deal slightly with my people”",
+      "suggested_fix": "«Φοβόμουν μήπως χαϊδέψω τα αυτιά των ανθρώπων μου ή τους αντιμετωπίσω επιπόλαια»",
+      "translation_quote": "«Φοβόμουν μήπως καλλωπίσω την αλήθεια ή φερθώ επιπόλαια στους ανθρώπους μου»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

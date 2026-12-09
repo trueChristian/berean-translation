@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Image 1 alt text\",\"severity\":\"minor\",\"source_quote\":\"A crowded battle scene in a valley\",\"suggested_fix\":\"Une scène de bataille bondée dans une vallée\",\"translation_quote\":\"Une scène de bataille animée dans une vallée\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 303,
+    "content_evidence_truncated": false,
+    "content_sha256": "48de2d40a8ff3b6616b9ba1a042779a31913cc7184d707792aa960bffe4bba09",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 944,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 855,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11981,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10878,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12925
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}

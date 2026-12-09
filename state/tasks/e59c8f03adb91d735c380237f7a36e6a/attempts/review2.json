@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T22:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “I saw all my dreams...”\",\"severity\":\"major\",\"source_quote\":\"“We lack the numbers, experience and finances to really attempt frontier missions.”\",\"suggested_fix\":\"“غیررسیدہ علاقوں میں مشن کے کام کی سنجیدہ کوشش کے لیے ہمارے پاس تعداد، تجربہ اور مالی وسائل نہیں ہیں۔”\",\"translation_quote\":\"“سرحدی علاقوں میں مشن کے کام کی سنجیدہ کوشش کے لیے ہمارے پاس تعداد، تجربہ اور مالی وسائل نہیں ہیں۔”\"},{\"location\":\"Paragraph beginning “God answered my heart’s cry”\",\"severity\":\"major\",\"source_quote\":\"“take the responsibility of the called out ones in Windhoek”\",\"suggested_fix\":\"“ونڈہوک میں خدا کی بلاہٹ پر جمع ہونے والی جماعت کی ذمہ داری سنبھالو”\",\"translation_quote\":\"“ونڈہوک میں اُن بلائے ہوئے لوگوں کی ذمہ داری سنبھالو”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1101,
+    "content_evidence_truncated": false,
+    "content_sha256": "a6b1567e2703ed67080f767158368170b27e33bf8e32907c46f4d6d310551e5e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 936,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9120,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8017,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10056
+    }
+  },
+  "review_attempts": 2,
+  "stage": "review2",
+  "translation_attempts": 2
+}
