@@ -43044,6 +43044,42 @@
     {
       "ai_notice_required": true,
       "direction": "ltr",
+      "html": "content/cmn/articles/e67903bd-2195-4f74-98ac-c52b8f6af698.html",
+      "html_sha256": "5e8dbaace60e819d6882d5c424d99e8a984f39476c322cfaa2911587b29c0447",
+      "human_reviewed": false,
+      "id": "e67903bd-2195-4f74-98ac-c52b8f6af698",
+      "images": [
+        {
+          "alt": "侏罗山脉的山地景色",
+          "public_path": "/images/articles/e67903bd-2195-4f74-98ac-c52b8f6af698-1.jpg"
+        },
+        {
+          "alt": "一幅历史画作，描绘一位坐在桌旁阅读的瑞士再洗礼派信徒",
+          "public_path": "/images/articles/e67903bd-2195-4f74-98ac-c52b8f6af698-2.jpg"
+        },
+        {
+          "alt": "一幅历史画作，描绘一位拿着布卷的再洗礼派织工兼传道人",
+          "public_path": "/images/articles/e67903bd-2195-4f74-98ac-c52b8f6af698-3.jpg"
+        }
+      ],
+      "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
+      "language": "cmn",
+      "language_tag": "zh-Hans",
+      "metadata": "content/cmn/articles/e67903bd-2195-4f74-98ac-c52b8f6af698.json",
+      "metadata_sha256": "c3e39c1ab9e3e22dbd2ce60d25ccaa4b828e1c5f6971527adc3b4d03318460e6",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "bcdd8484035480e296a64f732b8607ef905a5d176e208217c3b1df5a41e79ec9",
+      "status": "ready",
+      "subtitle": null,
+      "title": "要把上帝放在眼前",
+      "translation_model": "gpt-6-astra"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
       "html": "content/cmn/articles/e7e3ec8b-76a7-4b0b-9837-12e668dd9abd.html",
       "html_sha256": "1a09999668682ce467d77152f8805ff93c8483a601a87f807756c8ce063a9393",
       "human_reviewed": false,
@@ -147574,6 +147610,42 @@
       "subtitle": null,
       "title": "Den omreisende predikanten VS. TV-evangelisten",
       "translation_model": "gpt-6-luna"
+    },
+    {
+      "ai_notice_required": true,
+      "direction": "ltr",
+      "html": "content/nob/articles/7065efe5-66f5-44c1-bf03-3f88d5ad2c74.html",
+      "html_sha256": "31e9d2c90c267c760d4df21e584c4aacc6b1a31d437c31c877b8fab143e17303",
+      "human_reviewed": false,
+      "id": "7065efe5-66f5-44c1-bf03-3f88d5ad2c74",
+      "images": [
+        {
+          "alt": "En mann som blåser i et langt horn",
+          "public_path": "/images/articles/7065efe5-66f5-44c1-bf03-3f88d5ad2c74-1.jpg"
+        },
+        {
+          "alt": "Et speilvendt bilde av en mann som blåser i et langt horn",
+          "public_path": "/images/articles/7065efe5-66f5-44c1-bf03-3f88d5ad2c74-2.jpg"
+        },
+        {
+          "alt": "Ordene brorskap, fellesskap, kirke, rike, ekklesia, samfunn og Kristi kropp plassert i ulike retninger",
+          "public_path": "/images/articles/7065efe5-66f5-44c1-bf03-3f88d5ad2c74-3.png"
+        }
+      ],
+      "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
+      "language": "nob",
+      "language_tag": "nb",
+      "metadata": "content/nob/articles/7065efe5-66f5-44c1-bf03-3f88d5ad2c74.json",
+      "metadata_sha256": "370f9039c0546fad2a19038b02e5f4c1ba126c420fa42b04fae3e48c62baa007",
+      "provider": "OpenAI",
+      "review_model": "gpt-6-astra",
+      "section": null,
+      "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+      "source_translation_key": "ebcc84cf21c2f05317d26a47c8c29ab6e8ad1dcd59a50b917818c96d71f38325",
+      "status": "ready",
+      "subtitle": null,
+      "title": "Evangeliet om riket",
+      "translation_model": "gpt-6-astra"
     },
     {
       "ai_notice_required": true,

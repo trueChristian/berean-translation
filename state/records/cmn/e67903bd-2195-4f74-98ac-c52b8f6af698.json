@@ -33,9 +33,32 @@
       "event": "automatic_requested",
       "previous_task": "ebd7e3f0f1bda3bb680e588a54a0d4e7",
       "task": "d40e90f3dfba9f779b2bf4a2b0f782f7"
+    },
+    {
+      "at": "2026-12-09T01:36:57+00:00",
+      "event": "complete",
+      "reason": null,
+      "task": "d40e90f3dfba9f779b2bf4a2b0f782f7"
     }
   ],
   "language": "cmn",
   "latest_task": "d40e90f3dfba9f779b2bf4a2b0f782f7",
-  "published": null
+  "published": {
+    "html_path": "content/cmn/articles/e67903bd-2195-4f74-98ac-c52b8f6af698.html",
+    "html_sha256": "5e8dbaace60e819d6882d5c424d99e8a984f39476c322cfaa2911587b29c0447",
+    "human_review": null,
+    "human_reviewed": false,
+    "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
+    "metadata_path": "content/cmn/articles/e67903bd-2195-4f74-98ac-c52b8f6af698.json",
+    "metadata_sha256": "c3e39c1ab9e3e22dbd2ce60d25ccaa4b828e1c5f6971527adc3b4d03318460e6",
+    "model": "gpt-6-astra",
+    "notice_html": "<aside class=\"translation-notice\" data-translation-notice=\"ai\" lang=\"zh-Hans\" dir=\"ltr\" role=\"note\">\n  <p>本文由 OpenAI（模型：gpt-6-astra）通过人工智能翻译，尚未经人工审核。英文原文为权威版本。如对含义有疑问，请参阅英文原文。 <a href=\"/en/articles/e67903bd-2195-4f74-98ac-c52b8f6af698/\" data-source-article-id=\"e67903bd-2195-4f74-98ac-c52b8f6af698\" hreflang=\"en\">英文原文</a></p>\n</aside>",
+    "published_at": "2026-12-09T01:36:57+00:00",
+    "quality_score": 99,
+    "review_model": "gpt-6-astra",
+    "source_revision": "ccefc5a5c3d79409cc78319f94b5490718d30670",
+    "source_snapshot": "state/sources/27ef5910200edfc1a2890eb17ea603c65564f998f9a4ddc827b534216ff347ec.json",
+    "task": "d40e90f3dfba9f779b2bf4a2b0f782f7",
+    "translation_key": "bcdd8484035480e296a64f732b8607ef905a5d176e208217c3b1df5a41e79ec9"
+  }
 }
