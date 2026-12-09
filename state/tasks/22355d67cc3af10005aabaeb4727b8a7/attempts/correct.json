@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:21:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Noti za wimbo Salamu kwa Mpakwa Mafuta wa Bwana, wenye beti nane\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"ZABURI 72\",\"title\":\"Salamu kwa Mpakwa Mafuta wa Bwana\"}",
+    "content_bytes": 350,
+    "content_evidence_truncated": false,
+    "content_sha256": "34473d15134be31af9038de1cc220b1a52745dd5a6af48eb3ac45fd5330e2e57",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 222,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 66,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1440,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 405,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1662
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

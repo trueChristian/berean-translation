@@ -20,6 +20,12 @@
       "event": "automatic_requested",
       "previous_task": "6c3208dbe672092d5603a8e2a0addc26",
       "task": "1806f364fe8dbba60603e2857730ffb3"
+    },
+    {
+      "at": "2026-12-09T00:21:51+00:00",
+      "event": "not_ready",
+      "reason": "Translation has no text",
+      "task": "1806f364fe8dbba60603e2857730ffb3"
     }
   ],
   "language": "swe",

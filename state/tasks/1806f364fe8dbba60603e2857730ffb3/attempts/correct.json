@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:21:50+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Noter till Hyllning till Herrens smorde med åtta verser\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"PSALTAREN 72\",\"title\":\"Hyllning till Herrens smorde\"}",
+    "content_bytes": 340,
+    "content_evidence_truncated": false,
+    "content_sha256": "a7b9c6c70c2b365781fa05d99b4868277ce6ebf4bbd82edf016b1438b74217c7",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 215,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 68,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 394,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1644
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

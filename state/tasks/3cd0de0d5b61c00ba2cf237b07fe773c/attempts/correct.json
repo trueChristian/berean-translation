@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:21:51+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Partitura musical de «Salve al Ungido del Señor» con ocho estrofas\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"SALMO 72\",\"title\":\"Salve al Ungido del Señor\"}",
+    "content_bytes": 347,
+    "content_evidence_truncated": false,
+    "content_sha256": "57d260111eed6a571bc8a0c44ff0115e7c42d57b00d13613e803d357839fe814",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 141,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1433,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 398,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1574
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:21:53+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\\\" alt=\\\"Partitur musik untuk Salam bagi Yang Diurapi Tuhan dengan delapan bait\\\">\\n  </figure>\\n</article>\\n\",\"section\":null,\"subtitle\":\"MAZMUR 72\",\"title\":\"Salam bagi Yang Diurapi Tuhan\"}",
+    "content_bytes": 352,
+    "content_evidence_truncated": false,
+    "content_sha256": "85ce7e05ec51b1677e75f27310c5eebd3e891936dcf91bb2f7c6de27a6a9d291",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 164,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 18,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 394,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1593
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 1
+}

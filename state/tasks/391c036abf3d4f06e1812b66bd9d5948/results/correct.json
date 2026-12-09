@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ccaafdf4-39b3-4a10-8801-0d600c0de94a",
+    "response_id": "chatcmpl-EszSa5dlm2zGXjm8y71CkG52Mk1d3",
+    "usage": {
+      "completion_tokens": 144,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1431,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 396,
+        "cached_tokens": 1032
+      },
+      "total_tokens": 1575
+    }
+  },
+  "received_at": "2026-12-09T00:21:51+00:00",
+  "result": {
+    "html": "<article data-article-id=\"e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7\">\n  <figure>\n    <img src=\"/images/articles/e85b8060-dfe6-4e23-b9e2-c23d57a6e2b7-1.png\" alt=\"Notenbild zu ‚Heil dem Gesalbten des Herrn‘ mit acht Strophen\">\n  </figure>\n</article>\n",
+    "section": null,
+    "subtitle": "PSALM 72",
+    "title": "Heil dem Gesalbten des Herrn"
+  }
+}
