@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "72c6721d-7ddc-4516-91e6-6cbbf62b5d8f",
+    "response_id": "chatcmpl-Et8TpYseMjlUQa186yJ16zPLTI6s9",
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 473,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4706,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4703,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5285
+    }
+  },
+  "received_at": "2026-12-09T09:44:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Eerste alinea",
+        "severity": "minor",
+        "source_quote": "“the benefit of which I have not lost, for more than fourteen years”",
+        "suggested_fix": "“waarvan ik al meer dan veertien jaar het nut heb behouden”",
+        "translation_quote": "“waarvan ik al meer dan veertien jaar de zegen heb ervaren”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

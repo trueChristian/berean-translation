@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "6853b5a91e17457390ba097542470f1f",
   "campaign": "auto-5fe6d6223f2ed704a131842a3f01368375ebfe4352480b1bc0b0af6cc1d1752b",
   "created_at": "2026-12-07T10:02:17+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4352
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 579,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 473,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4706,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4703,
+          "cached_tokens": 0
+        },
+        "total_tokens": 5285
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Eerste alinea",
+      "severity": "minor",
+      "source_quote": "“the benefit of which I have not lost, for more than fourteen years”",
+      "suggested_fix": "“waarvan ik al meer dan veertien jaar het nut heb behouden”",
+      "translation_quote": "“waarvan ik al meer dan veertien jaar de zegen heb ervaren”"
+    }
+  ],
+  "finished_at": "2026-12-09T09:44:20+00:00",
   "id": "d0731335878538c62ab0c87cdc73c4d3",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfe4511f50a69a5182e6858a6619d9581a84acbcd1c7efdbc1bf257f8ca47dea.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087899,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ec1e388910e3aa260fd46b2d82e61335d33e6f09519dfd68d4d6a1a9f0ff5121",
   "translation_model_actual": "gpt-6-luna"
