@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2, quotation from 1 John",
+      "severity": "minor",
+      "source_quote": "“Every spirit which confesses that Jesus Christ has come in the flesh is from God.”",
+      "suggested_fix": "«Κάθε πνεύμα που ομολογεί ότι ο Ιησούς Χριστός ήρθε ως άνθρωπος είναι από τον Θεό»",
+      "translation_quote": "«Κάθε πνεύμα που ομολογεί ότι ο Ιησούς Χριστός έχει έρθει με σάρκα είναι από τον Θεό»"
+    },
+    {
+      "location": "Title",
+      "severity": "minor",
+      "source_quote": "Dying and Resurrecting with Christ",
+      "suggested_fix": "«Πεθαίνοντας και αναστημένοι μαζί με τον Χριστό»",
+      "translation_quote": "«Πεθαίνοντας και αναστηνόμενοι μαζί με τον Χριστό»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

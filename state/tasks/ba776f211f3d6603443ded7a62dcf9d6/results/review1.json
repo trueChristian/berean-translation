@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f3dd6a8-c16f-4d36-87a9-a4a27b23d304",
+    "response_id": "chatcmpl-EtFZ36QvwyrTQ9P8xDTyuEuNUyRpX",
+    "usage": {
+      "completion_tokens": 1076,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 854,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3920,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2817,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4996
+    }
+  },
+  "received_at": "2026-12-09T17:19:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2, quotation from 1 John",
+        "severity": "minor",
+        "source_quote": "“Every spirit which confesses that Jesus Christ has come in the flesh is from God.”",
+        "suggested_fix": "«Κάθε πνεύμα που ομολογεί ότι ο Ιησούς Χριστός ήρθε ως άνθρωπος είναι από τον Θεό»",
+        "translation_quote": "«Κάθε πνεύμα που ομολογεί ότι ο Ιησούς Χριστός έχει έρθει με σάρκα είναι από τον Θεό»"
+      },
+      {
+        "location": "Title",
+        "severity": "minor",
+        "source_quote": "Dying and Resurrecting with Christ",
+        "suggested_fix": "«Πεθαίνοντας και αναστημένοι μαζί με τον Χριστό»",
+        "translation_quote": "«Πεθαίνοντας και αναστηνόμενοι μαζί με τον Χριστό»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}
