@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T15:07:16+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8\\\">\\n  <p>옛날에 어떤 왕은 부유한 사람들이 오락거리로 광대를 두곤 했던 것처럼, 궁에 어릿광대 한 사람을 두었습니다. 왕은 그 어릿광대에게 지팡이를 하나 주며, 자신보다 더 어리석은 사람을 만날 때까지 그것을 간직하라고 명했습니다. 그런 사람을 만나면 지팡이를 그에게 넘겨주라고 했습니다.</p>\\n  <p>몇 년 지나지 않아 왕이 병에 걸렸습니다. 어릿광대가 왕을 찾아왔고, 주인인 왕이 치명적인 병에 걸렸다는 말을 들었습니다. “그럼 어디로 가시는 겁니까?” 어릿광대가 물었습니다. “먼 길을 떠나는 거란다.” 왕이 대답했습니다. “한 달 안에 돌아오십니까?” “아니.” “일 년 안에는요?” 왕은 다시 “아니.”라고 대답했습니다. “그럼 언제요? 영영 돌아오지 않으십니까?” 왕이 대답했습니다. “영영 돌아오지 않는다.”</p>\\n  <figure><img src=\\\"/images/articles/b82a0428-e9b3-4ea3-9f2b-cbbf80d908b8-1.jpg\\\" alt=\\\"지팡이를 든 무릎 꿇은 인물이 서 있는 왕 앞에 있다.\\\"></figure>\\n  <p>“가시는 곳에서 지내실 준비는 무엇을 해 두셨습니까?” 어릿광대가 물었습니다. “아무것도 해 두지 않았단다.” 왕이 대답했습니다. “그럼 영원히 떠나시면서 떠날 준비를 하나도 하지 않으셨다는 말씀이십니까? 자, 제 지팡이를 받으십시오.” 어릿광대가 말했습니다. “저는 그런 어리석은 짓을 저지르지 않았으니까요.”</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"어릿광대\"}",
+    "content_bytes": 1741,
+    "content_evidence_truncated": false,
+    "content_sha256": "23f48f301969da3e4a582dae18de0f2268258b54648d2cfc47ff3af44bbe7275",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 691,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 189,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1740,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1737,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2431
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T15:07:27+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"a424ee6a-78e6-435b-b6bf-1bff6ae49e6a\\\">\\n<p class=\\\"poem\\\">God heeft geen luchten beloofd, altijd blauw,<br>\\nGeen met bloemen bezaaide paden ons leven lang;<br>\\nGod heeft geen zon zonder regen beloofd,<br>\\nGeen vreugde zonder verdriet, geen vrede zonder pijn.</p>\\n<p class=\\\"poem\\\">God heeft niet beloofd dat wij nooit zullen kennen<br>\\nZwoegen en verleiding, moeite en smart;<br>\\nHij heeft ons niet gezegd dat wij geen<br>\\nTalrijke lasten en zorgen zullen dragen.</p>\\n<p class=\\\"poem\\\">God heeft geen gladde, brede wegen beloofd,<br>\\nGeen snelle, gemakkelijke reis zonder gids;<br>\\nNooit een rotsige, steile berg,<br>\\nNooit een troebele, diepe rivier.</p>\\n<p class=\\\"poem\\\"><em>Refrein<br>\\nMaar God heeft kracht voor de dag beloofd,<br>\\nRust voor het werk, licht op de weg,<br>\\nGenade bij beproevingen, hulp van omhoog,<br>\\nOnverflauwend medeleven, eeuwige liefde.</em></p>\\n<figure><img src=\\\"/images/articles/a424ee6a-78e6-435b-b6bf-1bff6ae49e6a-1.jpg\\\" alt=\\\"Een met bomen omzoomde weg in de herfst, naast gras en water.\\\"></figure>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"Wat God heeft beloofd\"}",
+    "content_bytes": 1167,
+    "content_evidence_truncated": false,
+    "content_sha256": "a155d059734ea7fa8e520b5ae97acd6e45c14757f925e82f7511d6be31fbffbb",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 509,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1608,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1605,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2117
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}

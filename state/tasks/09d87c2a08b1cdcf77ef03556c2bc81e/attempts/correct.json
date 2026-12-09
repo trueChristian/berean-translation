@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T15:07:12+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"71e30451-7860-462c-9956-310b0ff431bc\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/71e30451-7860-462c-9956-310b0ff431bc-1.jpg\\\" alt=\\\"돌담과 가을 잎사귀에 둘러싸인 교회 출입구.\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">주님의 집에는 방이 많으니,<br>\\n  높고 널찍한 방도, 낮고 작은 방도 있네;<br>\\n  세상의 넓은 길을 등지고 돌아서서<br>\\n  현관으로 들어가는 문을 찾은 이들 가운데<br>\\n  그늘지고 서늘한 곳에 만족하며,<br>\\n  친구의 집에 이르렀음을 알고,<br>\\n  그곳의 평화와 고요 속에 쉬면서<br>\\n  여정의 끝에 다다랐다고 생각하는 이들도 있네.</p>\\n  <p class=\\\"poem\\\">현관에서 이어지는 앞방에 만족하는 이들도 있네,<br>\\n  향기로운 정원에서 불어오는 바람과<br>\\n  분수에서 떨어지는 물의 음악 같은 소리를 누리며;<br>\\n  성령께서 주시는 열매를 맛보고<br>\\n  다가올 기쁨을 생각하며,<br>\\n  그곳의 평화와 고요 속에 쉬면서<br>\\n  주님께서 자신들을 집으로 이끄셨음을 기뻐하네.</p>\\n  <p class=\\\"poem\\\">그러나 더 높은 곳으로 올라와 들어오라는<br>\\n  그분의 초대에 귀 기울인 이들은<br>\\n  주님이 거하시는 집의 다락방으로 들어가<br>\\n  보물의 창고를 얻게 되리라.<br>\\n  어떤 눈이 그것들을 보았으랴? 어떤 마음이 헤아렸으랴?<br>\\n  어떤 가슴이 감춰진 것들을 꿈꾸었으랴,<br>\\n  주님께 사랑받는 이들을 위해 예비된 기쁨을,<br>\\n  그것을 홀로 찾는 이들에게만 드러나는 기쁨을?</p>\\n  <p class=\\\"poem\\\">그분의 영광을 입고 그분의 임재를 떠나며,<br>\\n  그분의 능력으로 띠를 두르고 세상에 나아가는 이들,<br>\\n  지극히 높으신 하나님의 은밀한 처소,<br>\\n  내실로 들어가는 문을 찾은 이들이라네.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":\"내실\"}",
+    "content_bytes": 2016,
+    "content_evidence_truncated": false,
+    "content_sha256": "5a7fbd4f513ee193ebf8bfea411a9c3605bf33f1819e0e222d410f421507843c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 962,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 314,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2123,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2120,
+        "cached_tokens": 0
+      },
+      "total_tokens": 3085
+    }
+  },
+  "review_attempts": 0,
+  "stage": "correct",
+  "translation_attempts": 2
+}
