@@ -13,9 +13,16 @@
       "event": "not_ready",
       "reason": "Malformed HTML closing tag: em",
       "task": "e7dea626a809d823cf0d92723d7698d7"
+    },
+    {
+      "at": "2026-12-09T15:10:25+00:00",
+      "campaign": "auto-98d70e20da588b484c25870d3d47e2df46da2f169a9089c97450ff47a1e01fa3",
+      "event": "automatic_requested",
+      "previous_task": "e7dea626a809d823cf0d92723d7698d7",
+      "task": "a1d886f6d2a67f4b172df4d859403536"
     }
   ],
   "language": "ita",
-  "latest_task": "e7dea626a809d823cf0d92723d7698d7",
+  "latest_task": "a1d886f6d2a67f4b172df4d859403536",
   "published": null
 }
