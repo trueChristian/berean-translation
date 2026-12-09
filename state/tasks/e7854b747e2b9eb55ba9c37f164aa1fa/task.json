@@ -1,0 +1,149 @@
+{
+  "article_id": "639e07b3-9b8a-4370-aa90-ac2def767907",
+  "automatic_previous_task": "31ffebe7de69cea19bda508c2a17453f",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
+  "created_at": "2026-12-09T02:41:51+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "In the opening editorial note; quoted prophecy about swords and war",
+      "severity": "major",
+      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
+      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
+      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
+    },
+    {
+      "location": "Quoted passages after Isaiah 60:2-4; final quotation",
+      "severity": "major",
+      "source_quote": "“Nation will not take up sword against nation, nor will they train for war anymore.”",
+      "suggested_fix": "Vervang ‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is’ door ‘Geen volk zal nog het zwaard opnemen tegen een ander volk, en zij zullen niet meer leren oorlog te voeren.’",
+      "translation_quote": "‘Geen volk zal nog het zwaard trekken tegen een ander volk, geen mens zal meer weten wat oorlog is.’"
+    },
+    {
+      "location": "Section 2, paragraph beginning “Kortom”",
+      "severity": "minor",
+      "source_quote": "“the great apostasy occasioning it”",
+      "suggested_fix": "Herformuleer ‘De grote afval die daarop volgde’ zodat de causale relatie uit de bron behouden blijft, bijvoorbeeld ‘de grote afval die daartoe aanleiding gaf’.",
+      "translation_quote": "‘De grote afval die daarop volgde’"
+    },
+    {
+      "location": "Opening editorial note, paragraph about the early revivals",
+      "severity": "minor",
+      "source_quote": "“the progress in the early revivals of the 1900s”",
+      "suggested_fix": "Gebruik ‘de vooruitgang van de vroege opwekkingen in de twintigste eeuw’ als hier de vroege opwekkingen van de 20e eeuw worden bedoeld.",
+      "translation_quote": "‘de vooruitgang van de vroege opwekkingen in de jaren 1900’"
+    }
+  ],
+  "id": "e7854b747e2b9eb55ba9c37f164aa1fa",
+  "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
+  "language": "nld",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/50cc23f31d9dc35c2910fad031c34e021d681b3b56c9fd6943c656b001ff20e2.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.227929,
+      "review2": 0.377883
+    },
+    "total_reserved_usd": 0.605812,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
+  "translation_model_actual": "gpt-6-luna"
+}

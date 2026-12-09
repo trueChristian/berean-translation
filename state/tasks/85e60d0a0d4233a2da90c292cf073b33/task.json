@@ -1,0 +1,149 @@
+{
+  "article_id": "10ab493e-ad51-47fe-8199-0f8ebd0eef4e",
+  "automatic_previous_task": "91fe05fcdf1457bc7123714dadf117d5",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-5ffd96ad38e61815fa7c62380780ab16ecfb1e4a387b0c073467cae960d049dd",
+  "created_at": "2026-12-09T02:41:50+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "लेख का अनुच्छेद 3",
+      "severity": "major",
+      "source_quote": "“We have confused evangelism with revival and added numbers to churches already loaded down with members...”",
+      "suggested_fix": "“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और पहले से ही सदस्यों से भरी कलीसियाओं में और सदस्य जोड़ दिए हैं...”",
+      "translation_quote": "“हमने सुसमाचार-प्रचार को आध्यात्मिक जागृति समझ लिया है और उन कलीसियाओं की संख्या बढ़ाई है जो पहले ही ऐसे सदस्यों से भरी हैं...”"
+    },
+    {
+      "location": "लेख का अनुच्छेद 5",
+      "severity": "major",
+      "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+      "suggested_fix": "“ऐसा ही हो, प्रभु यीशु, आइए; मेरे विरोधी के विरुद्ध मुझे न्याय दिलाइए।”",
+      "translation_quote": "“हाँ, प्रभु यीशु, आइए; मेरे विरोधी से मेरा प्रतिशोध लीजिए।”"
+    },
+    {
+      "location": "लेख का अनुच्छेद 3; शीर्षक",
+      "severity": "minor",
+      "source_quote": "“We have not come experientially to holy desperation, the extremity which is God’s opportunity.”; “Desperation and Revival”",
+      "suggested_fix": "“हम अनुभव के स्तर पर उस पवित्र विकटता तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “विकटता और आध्यात्मिक जागृति”",
+      "translation_quote": "“हम अनुभव के स्तर पर उस पवित्र निराशा तक नहीं पहुँचे हैं—उस चरम स्थिति तक, जो परमेश्वर के लिए अवसर बनती है।” शीर्षक: “निराशा और आध्यात्मिक जागृति”"
+    },
+    {
+      "location": "लेख का अनुच्छेद 7",
+      "severity": "minor",
+      "source_quote": "“When the saints become as desperate as the situation, something will happen!”",
+      "suggested_fix": "“जब संत परिस्थिति जितने ही विकट हालात में पहुँच जाएँगे, तब कुछ होगा!”",
+      "translation_quote": "“जब संत परिस्थिति जितने ही हताश हो जाएँगे, तब कुछ होगा!”"
+    }
+  ],
+  "id": "85e60d0a0d4233a2da90c292cf073b33",
+  "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
+  "language": "hin",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/9178c9befad3724a79c888f052f8fdeb55e0a49bf32d36d65c1de5c8c06191d6.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.201184,
+      "review2": 0.360023
+    },
+    "total_reserved_usd": 0.561207,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "877d8e837b153e930f330ee74d650fe2ce78c79898d4f15236077ca1a17ffb8e",
+  "translation_model_actual": "gpt-6-luna"
+}
