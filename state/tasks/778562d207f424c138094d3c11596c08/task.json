@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:35+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 10817
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7068,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5965,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7140
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पैराग्राफ: “Things went quickly awry for Bonhoeffer” तथा फुटनोट 1",
-      "severity": "major",
-      "source_quote": "“he was ‘sinning boldly.’” / “we could ‘sin boldly’”",
-      "suggested_fix": "दोनों स्थानों पर “दृढ़ता से पाप” को “निडर होकर पाप” करें, ताकि “boldly” का अर्थ बना रहे।",
-      "translation_quote": "“वे ‘दृढ़ता से पाप कर रहे थे।’” / “हम ‘दृढ़ता से पाप’ कर सकते हैं”"
-    },
-    {
-      "location": "पैराग्राफ: “Things went quickly awry for Bonhoeffer”",
-      "severity": "major",
-      "source_quote": "“Eventually, Bonhoeffer was arrested and executed as a spy in a conspiracy attempt to kill Hitler.”",
-      "suggested_fix": "“अंततः, हिटलर की हत्या के षड्यंत्र में जासूस के रूप में बोनहोफ़र को गिरफ्तार करके फाँसी दे दी गई।”",
-      "translation_quote": "“अंततः, हिटलर की हत्या के षड्यंत्र में जासूस के रूप में बोनहोफ़र को गिरफ्तार करके मृत्युदंड दिया गया।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "778562d207f424c138094d3c11596c08",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "hin",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/2c2c1732c4453c5ebfe322570135f34d9844b242c0d12f4057f1569985fe052a.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.590516,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "b286ddc67f05c06d65f4b9727c3414f107a8fdd0ce62b42b56de0960ddeba500",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "f769c367-7550-4db9-9721-a88f23d3f71b",
+    "response_id": "chatcmpl-Et0gY4GhiFUMoeNaN9o8avu1CPOpM",
+    "usage": {
+      "completion_tokens": 176,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11260
+    }
+  },
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph beginning “Imesemwa kwamba mtoto akikulia”",
+        "severity": "minor",
+        "source_quote": "in an atmosphere of condemnation towards others from the parents",
+        "suggested_fix": "Replace “huw ahukumu” with “huwahukumu”.",
+        "translation_quote": "katika mazingira ambayo wazazi wake huw ahukumu wengine"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

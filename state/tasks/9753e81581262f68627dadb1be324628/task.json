@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:35+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 17489
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 80,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 48,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11766,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10663,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11846
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "O reino na história da igreja, parágrafo que começa “Interessante!”",
-      "severity": "major",
-      "source_quote": "“Neither the Apostles’ Creed nor any of those other major creeds after the first centuries say a single thing about the kingdom.”",
-      "suggested_fix": "“Nem o Credo dos Apóstolos nem qualquer um daqueles outros credos importantes dos séculos posteriores aos primeiros diz uma só palavra sobre o reino.”",
-      "translation_quote": "“Nem o Credo dos Apóstolos nem qualquer um daqueles outros credos importantes dos primeiros séculos diz uma só palavra sobre o reino.”"
-    },
-    {
-      "location": "Venha o reino!, parágrafo sobre Atos 28:23",
-      "severity": "major",
-      "source_quote": "“to whom he expounded and testified the kingdom of God.”",
-      "suggested_fix": "“aos quais expôs e testemunhou acerca do reino de Deus.”",
-      "translation_quote": "“aos quais declarava com bom testemunho o reino de Deus.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "9753e81581262f68627dadb1be324628",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "por",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/1aace388b2417ce030fb5d80454713c29af5a14c529753e89bc90168a4865aad.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.611362,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ebcc84cf21c2f05317d26a47c8c29ab6e8ad1dcd59a50b917818c96d71f38325",
   "translation_model_actual": "gpt-6.1-sol"

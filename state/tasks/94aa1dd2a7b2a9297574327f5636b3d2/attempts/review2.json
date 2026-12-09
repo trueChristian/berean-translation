@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:49+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, voorlaatste alinea\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"No matter where I am, if I see my need and myself and turn again to Him, He will answer my cry.\",\n      \"suggested_fix\": \"Waar ik ook ben, als ik mijn nood en mezelf onder ogen zie en me opnieuw tot Hem keer, <em>zal</em> Hij mijn geroep beantwoorden.\",\n      \"translation_quote\": \"Waar ik ook ben, als ik mijn nood en mezelf onder ogen zie en me opnieuw tot Hem keer, Hij <em>zal</em> mijn geroep beantwoorden.\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 618,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a036697dacc1ac56c086e5b87d6c10091815e63c352262c0947e022f5d83a07",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 243,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5531,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4428,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5774
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

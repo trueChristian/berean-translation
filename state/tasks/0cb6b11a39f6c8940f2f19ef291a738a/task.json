@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:31+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 6891
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 62,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 30,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4555,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3452,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4617
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "مضمون، پیراگراف 2",
-      "severity": "major",
-      "source_quote": "“I don’t get it. Seems we’re being welcomed as ‘fellow Christians’.”",
-      "suggested_fix": "’’میں ان کی بات نہیں سمجھ پا رہا۔ لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کے طور پر خیرمقدم کر رہے ہیں۔‘‘",
-      "translation_quote": "’’میں ان کی بات نہیں سمجھ پا رہا۔ لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کی حیثیت سے خیرمقدم کر رہے ہیں۔"
-    },
-    {
-      "location": "مضمون، پیراگراف 11",
-      "severity": "major",
-      "source_quote": "“Fairest Lord Jesus” and “All Hail the Power of Jesus’ Name”",
-      "suggested_fix": "حمدوں کے نام یوں ترجمہ کریں کہ پہلی کا مفہوم ’’اے خداوند یسوع، سب سے حسین‘‘ اور دوسری کا ’’یسوع کے نام کی قوت کو سلام‘‘ ہو۔",
-      "translation_quote": "’’خوب صورت ترین، خداوند یسوع‘‘ اور ’’یسوع کے نام کی قدرت کو سلام‘‘"
-    },
-    {
-      "location": "مضمون، پیراگراف 12",
-      "severity": "major",
-      "source_quote": "“So this is what comes out of only a Bible and a couple of old guys who wanted to live like Jesus!”",
-      "suggested_fix": "’’تو یہ نتیجہ ہے صرف ایک بائبل اور دو بوڑھوں کا، جو یسوع کی طرح جینا چاہتے تھے!‘‘",
-      "translation_quote": "’’تو یہ نتیجہ ہے صرف ایک بائبل اور چند بوڑھوں کا، جو یسوع کی طرح جینا چاہتے تھے!‘‘"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:47+00:00",
   "id": "0cb6b11a39f6c8940f2f19ef291a738a",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "urd",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/065ba69ffeb4270880d1e8b0ce22b7acc0a035f0c4713b4053611c3cae52df28.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.559827,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "48c40faebcc35694284da614d752aff5bdc547ddff84eba20d444f4d8720484f",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:35+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 9235
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6220,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5117,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6292
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Article, paragraphe 1",
-      "severity": "major",
-      "source_quote": "“the rocky highlands are noted for raising fish, geese, horses, and cattle.”",
-      "suggested_fix": "« les hautes terres rocheuses sont réputées pour l’élevage des oies, des chevaux et des bovins »",
-      "translation_quote": "« les hautes terres rocheuses sont réputées pour l’élevage des poissons, des oies, des chevaux et des bovins »"
-    },
-    {
-      "location": "Article, paragraphe 2",
-      "severity": "minor",
-      "source_quote": "“a people who based their life on the teachings of Jesus and left a shining testimony of grace.”",
-      "suggested_fix": "« un peuple qui fondait sa vie sur les enseignements de Jésus et laissait un témoignage éclatant de la grâce »",
-      "translation_quote": "« un peuple qui fondait sa vie sur les enseignements de Jésus et rendait un témoignage éclatant de la grâce »"
-    },
-    {
-      "location": "Article, paragraphe 5",
-      "severity": "major",
-      "source_quote": "“The Prince-Bishops of Basel”",
-      "suggested_fix": "« Les princes-évêques de Bâle »",
-      "translation_quote": "« Les princes-évêques de Bâle »"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "dd8b5f66f1774f5f1ebc0cb41568f9b7",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "fra",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/27ef5910200edfc1a2890eb17ea603c65564f998f9a4ddc827b534216ff347ec.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.571328,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bcdd8484035480e296a64f732b8607ef905a5d176e208217c3b1df5a41e79ec9",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "b0b48dda-5526-4870-ad45-1df712a10f90",
+    "response_id": "chatcmpl-Et0gEyQ8nAG0ot0pwtG1bVFNmBQwf",
+    "usage": {
+      "completion_tokens": 254,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 64,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16734,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15631,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 16988
+    }
+  },
+  "received_at": "2026-12-09T01:24:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: aya inayoanza “Nilikuwa na baadhi ya matukio hayo ya utotoni”",
+        "severity": "major",
+        "source_quote": "And if God wouldn’t change me, I was a hopeless case, because I couldn’t change myself.",
+        "suggested_fix": "Badilisha “Na kama Mungu hangeweza kunibadilisha” kuwa “Na kama Mungu asingenibadilisha”, ukihifadhi sehemu iliyobaki ya aya.",
+        "translation_quote": "Na kama Mungu hangeweza kunibadilisha, ningekuwa mtu asiye na tumaini, kwa sababu sikuweza kujibadilisha mwenyewe."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

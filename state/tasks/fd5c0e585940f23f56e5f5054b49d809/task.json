@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:34+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 12332
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 112,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 80,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8220,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7117,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8332
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML paragraph 2",
-      "severity": "major",
-      "source_quote": "“This type of thinking is heresy and will lead to certain apostasy.”",
-      "suggested_fix": "Badala ya “uasi wa hakika,” tumia “kuiacha imani kwa hakika” ili kueleza wazi maana ya kuasi imani.",
-      "translation_quote": "“Aina hii ya fikra ni uzushi na itasababisha uasi wa hakika.”"
-    },
-    {
-      "location": "HTML paragraph beginning “So, I wiggled my 53-foot trailer”",
-      "severity": "minor",
-      "source_quote": "“So, I wiggled my 53-foot trailer around the cobblestone streets”",
-      "suggested_fix": "Badili “nikalisukuma trela langu” kuwa “nikalipitisha trela langu kwa shida” ili kuepuka kuashiria kwamba alilisukuma kwa nguvu za mwili.",
-      "translation_quote": "“Basi nikalisukuma trela langu lenye urefu wa futi 53 kuzunguka mitaa ya mawe”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:51+00:00",
   "id": "fd5c0e585940f23f56e5f5054b49d809",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swa",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08f1d7b006174de95c58b7cee4666b76df032c24fad3ef52c14d2b11a4505ea4.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.58079,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6.1-sol"

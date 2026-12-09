@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: aya inayoanza “Nilikuwa na baadhi ya matukio hayo ya utotoni”",
+      "severity": "major",
+      "source_quote": "And if God wouldn’t change me, I was a hopeless case, because I couldn’t change myself.",
+      "suggested_fix": "Badilisha “Na kama Mungu hangeweza kunibadilisha” kuwa “Na kama Mungu asingenibadilisha”, ukihifadhi sehemu iliyobaki ya aya.",
+      "translation_quote": "Na kama Mungu hangeweza kunibadilisha, ningekuwa mtu asiye na tumaini, kwa sababu sikuweza kujibadilisha mwenyewe."
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

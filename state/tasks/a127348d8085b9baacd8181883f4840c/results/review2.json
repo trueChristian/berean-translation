@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "ebca0c10-f942-48e9-bdfa-0b642b45ee17",
+    "response_id": "chatcmpl-Et0gXBEBx5i5KIATP0XzvZO4Rav2U",
+    "usage": {
+      "completion_tokens": 411,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 157,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17751
+    }
+  },
+  "received_at": "2026-12-09T01:24:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: তরুণীর বিবেক পরিষ্কার করা ও আত্মত্যাগের তুলনামূলক অনুচ্ছেদ; সন্তানদের ক্ষেত্রে এই পার্থক্য নির্ণয়ের অনুচ্ছেদ",
+        "severity": "minor",
+        "source_quote": "“the difference between clearing one’s conscience—as this girl did by confessing a sin—and dying to self”; “when they just totally die to self and take up the cross to follow Jesus”",
+        "suggested_fix": "প্রথম স্থানে “নিজের সত্তার কাছে মরে যাওয়া” বদলে “নিজের অহং ও স্বার্থকেন্দ্রিক ইচ্ছার প্রতি মৃত হওয়া” এবং দ্বিতীয় স্থানে “সম্পূর্ণভাবে নিজের সত্তার কাছে মরে গিয়ে” বদলে “নিজের অহং ও স্বার্থকেন্দ্রিক ইচ্ছার প্রতি সম্পূর্ণ মৃত হয়ে” লিখুন।",
+        "translation_quote": "“আর নিজের সত্তার কাছে মরে যাওয়া”; “আর সম্পূর্ণভাবে নিজের সত্তার কাছে মরে গিয়ে যিশুর অনুসরণে ক্রুশ তুলে নেওয়া”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

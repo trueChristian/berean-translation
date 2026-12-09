@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:34+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 11814
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7950,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6847,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8022
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf 2",
-      "severity": "major",
-      "source_quote": "If we are not growing, we are, at best, dying.",
-      "suggested_fix": "Jika kita tidak bertumbuh, paling-paling kita sedang sekarat.",
-      "translation_quote": "Jika kita tidak bertumbuh, paling tidak kita sedang sekarat."
-    },
-    {
-      "location": "Paragraf 5, kutipan Amsal 11:13",
-      "severity": "major",
-      "source_quote": "A talebearer revealeth secrets",
-      "suggested_fix": "Orang yang menyebarkan kabar membuka rahasia",
-      "translation_quote": "Orang yang mengumpat membuka rahasia"
-    },
-    {
-      "location": "Puisi, baris pertama",
-      "severity": "minor",
-      "source_quote": "While pursuing things, not found on earth",
-      "suggested_fix": "Saat mengejar hal-hal yang tidak ditemukan di bumi",
-      "translation_quote": "Saat mengejar hal-hal yang bukan berasal dari bumi"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "583aa92a9749b8292a7d2e85d841f436",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ind",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08f1d7b006174de95c58b7cee4666b76df032c24fad3ef52c14d2b11a4505ea4.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.583093,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6.1-sol"

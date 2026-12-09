@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html, paragraph beginning “Imesemwa kwamba mtoto akikulia”\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"in an atmosphere of condemnation towards others from the parents\",\n      \"suggested_fix\": \"Replace “huw ahukumu” with “huwahukumu”.\",\n      \"translation_quote\": \"katika mazingira ambayo wazazi wake huw ahukumu wengine\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 470,
+    "content_evidence_truncated": false,
+    "content_sha256": "1b939a19c277147b17d40872a6585cba3e8694d2c4f58cccf322aaeeac33ca7c",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 176,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 40,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11260
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

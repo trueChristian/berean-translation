@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:29+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 17740
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 386,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 163,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11722,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10619,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12108
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "본문, “The Story of the Scapegoat,” 문단 7 (레위기 16:21 인용)",
-      "severity": "major",
-      "source_quote": "“all their transgressions in all their sins”",
-      "suggested_fix": "인용을 “그들의 모든 죄 가운데 있는 모든 범죄”처럼 옮겨 ‘범죄’와 ‘죄’의 구분을 보존하십시오.",
-      "translation_quote": "“그들의 모든 죄를 그 모든 죄악과 함께”"
+      "location": "translation.html, 요한일서 1:9을 설명하는 문단의 영어 조어 설명",
+      "severity": "minor",
+      "source_quote": "One could coin the words “ajusticeness” or “injusticeness”. These are not really words in English",
+      "suggested_fix": "해당 두 문장을 “영어로도 ‘의로움이 아님’이나 ‘의롭지 못함’을 뜻하는 말을 새로 만들어 볼 수 있겠습니다. 그렇게 만든 표현은 실제 영어 단어는 아니지만,”으로 수정하여 뒤의 설명에 연결하십시오.",
+      "translation_quote": "영어로 굳이 “비의로움”이나 “부정의로움” 같은 말을 만들어 볼 수도 있겠습니다. 영어에는 실제로 없는 말이지만,"
     }
   ],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "2409c6dd7fc7189a753002b501226929",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "kor",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a27181e14cf2bc42126d25bec5b58f7f24076a4621efe4430660a1c907c08eb4.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 0.606203,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5c2dedc1d52b8ef37d1ef6fe4247e695d7600d68ea2beeace0d62167d6e8707d",
   "translation_model_actual": "gpt-6.1-sol"

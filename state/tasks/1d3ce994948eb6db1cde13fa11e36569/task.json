@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:31+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 5948
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 82,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 50,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4066,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2963,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4148
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "פסקה 1",
-      "severity": "major",
-      "source_quote": "“churches, ministers, and faithful brethren”",
-      "suggested_fix": "„כנסיות, אנשי כמורה ואחים נאמנים“",
-      "translation_quote": "„כנסיות, שרים ואחים נאמנים“"
-    },
-    {
-      "location": "פסקה 4",
-      "severity": "major",
-      "source_quote": "“Just walking into their worship service was such a comfort to us.”",
-      "suggested_fix": "„עצם הכניסה לטקס התפילה שלהם הייתה לנו מנחמת כל כך.“",
-      "translation_quote": "„עצם הכניסה לתפילה שלהם הייתה לנו מנחמת כל כך.“"
-    },
-    {
-      "location": "פסקה 4",
-      "severity": "major",
-      "source_quote": "“Worshiping with them and experiencing their hospitality blessed us beyond words.”",
-      "suggested_fix": "„השתתפות בפולחן איתם וחוויית הכנסת האורחים שלהם בירכו אותנו מעבר למילים.“",
-      "translation_quote": "„ההשתתפות בתפילה איתם וחוויית הכנסת האורחים שלהם בירכו אותנו מעבר למילים.“"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "1d3ce994948eb6db1cde13fa11e36569",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "heb",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/dacc94b7f27b54b02782f6ce8c1ae8e69fb73496d78b302dbeddfa8641f1156d.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.556617,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "904f98bd6d30c27b3f55c0c1dfbac3753ea9b6ce6c5f2ec1e7f8a47c490acc2c",
   "translation_model_actual": "gpt-6.1-sol"

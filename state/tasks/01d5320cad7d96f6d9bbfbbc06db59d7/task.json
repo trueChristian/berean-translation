@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:33+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 17737
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 83,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11916,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10813,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11999
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Seção “O que significa ‘porque’?”; também no parágrafo anterior, na frase citada sobre o cabelo como cobertura",
-      "severity": "major",
-      "source_quote": "“The whole interpretation of 1 Corinthians 11:15 hinges on a single little word: for.”",
-      "suggested_fix": "Mantenha a palavra inglesa em discussão: “Toda a interpretação de 1 Coríntios 11:15 depende de uma palavrinha: <em>for</em>.” Ajuste também o título para “O que significa <em>for</em>?” e a frase anterior para preservar a ambiguidade de “for her hair is given her for a covering”, em vez de traduzi-la como “porque lhe foi dado o cabelo como cobertura”.",
-      "translation_quote": "“Toda a interpretação de 1 Coríntios 11:15 depende de uma palavrinha: <em>porque</em>.”; “O que significa ‘porque’?”; “o que significa ‘porque lhe foi dado o cabelo como cobertura’”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:47+00:00",
   "id": "01d5320cad7d96f6d9bbfbbc06db59d7",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "por",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/0d84e7b37faae17a70f9303d4f9939fdf2ba157e872c5299e04eb28abcb1c610.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.610107,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "dca4d28c7d03f30a96ca90314ff339fd8d74682cc5d07c3f0665b7066be04244",
   "translation_model_actual": "gpt-6.1-sol"

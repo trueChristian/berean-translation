@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "d1443424-04ca-4ecc-a9ff-ca50dd7d44e7",
+    "response_id": "chatcmpl-Et0gQb8A2c22zIeB4EPcQvvjho5IW",
+    "usage": {
+      "completion_tokens": 165,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 29,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12908
+    }
+  },
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — paragraph citing Handelinge 28:23",
+        "severity": "minor",
+        "source_quote": "what is he preaching in the very last verse of Acts?",
+        "suggested_fix": "Verander “verk‑ondig” na “verkondig”.",
+        "translation_quote": "wat verk‑ondig hy in die heel laaste vers van Handelinge?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

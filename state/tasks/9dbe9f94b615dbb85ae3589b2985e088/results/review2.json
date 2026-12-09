@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "edd93537-8f6a-4897-aba7-b9230b304546",
+    "response_id": "chatcmpl-Et0gUU0WwXaW1Dmu7LJf5UO7aAMoD",
+    "usage": {
+      "completion_tokens": 339,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 74,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17054,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15951,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17393
+    }
+  },
+  "received_at": "2026-12-09T01:24:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html: युवती के विवेक साफ़ करने वाले अनुच्छेद, बच्चों में आत्मिक परिवर्तन पहचानने वाले अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“the difference between clearing one’s conscience—as this girl did by confessing a sin—and dying to self”; “when they just totally die to self and take up the cross to follow Jesus”",
+        "suggested_fix": "पहले स्थान पर “और स्वयं के लिए मरने के बीच के अंतर” को “और अपने अहं तथा स्वार्थ का त्याग करने के बीच के अंतर” करें। दूसरे स्थान पर “या वे पूरी तरह स्वयं के लिए मरकर यीशु का अनुसरण करने के लिए अपना क्रूस उठा रहे हैं” को “या वे अपने अहं तथा स्वार्थ का पूरी तरह त्याग करके यीशु का अनुसरण करने के लिए अपना क्रूस उठा रहे हैं” करें। मौजूदा HTML संरचना बनाए रखें।",
+        "translation_quote": "“और स्वयं के लिए मरने के बीच के अंतर”; “या वे पूरी तरह स्वयं के लिए मरकर यीशु का अनुसरण करने के लिए अपना क्रूस उठा रहे हैं”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

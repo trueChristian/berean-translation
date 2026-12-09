@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: section.references, aria-label",
+      "severity": "minor",
+      "source_quote": "aria-label=\"Footnotes\"",
+      "suggested_fix": "Den Attributwert übersetzen: aria-label=\"Fußnoten\". Alle übrigen Attribute und die Struktur unverändert lassen.",
+      "translation_quote": "aria-label=\"Footnotes\""
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

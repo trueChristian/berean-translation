@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — הפסקה המתחילה ״אולם למרות הסימנים המעודדים האלה״",
+      "severity": "major",
+      "source_quote": "Then they will cast a bitter, reproachful, triumphant glance at their old teachers",
+      "suggested_fix": "החליפו את ״במורותיהן הוותיקות״ ב״במוריהן הוותיקים״, כדי לשמר את ההתייחסות לג׳דסון ולעמיתיו שלימדו אותן קודם לכן.",
+      "translation_quote": "הן יעיפו מבט מר, מלא תוכחה וניצחון, במורותיהן הוותיקות"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

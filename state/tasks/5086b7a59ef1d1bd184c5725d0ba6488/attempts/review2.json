@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:48+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"html, раздел «Достоин», заключительное предложение цитаты\",\"severity\":\"minor\",\"source_quote\":\"May we sufficiently lament our fallen condition and see how hopeless we would have been of ourselves\",\"suggested_fix\":\"Заменить «Да оплакиваем мы в достаточной мере наше падшее состояние и увидим» на «Будем же в достаточной мере оплакивать наше падшее состояние и осознаем».\",\"translation_quote\":\"Да оплакиваем мы в достаточной мере наше падшее состояние и увидим, насколько безнадёжны мы были бы сами по себе\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 853,
+    "content_evidence_truncated": false,
+    "content_sha256": "9c657b88a0f99e4c4eabce4af01de3f22508a8724ce4f1704998c7f965b682ba",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 297,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 141,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12585
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:34+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 8869
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 66,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 34,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6025,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4922,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6091
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Paragraf tentang jumlah umat dan pendeta pada akhir pelayanan Asbury",
-      "severity": "major",
-      "source_quote": "“there were over 200,000 Methodist believers and almost 8,000 ministers”",
-      "suggested_fix": "Ganti “hampir 8.000 pelayan” dengan “hampir 8.000 pendeta” agar merujuk pada para pelayan agama, bukan pelayan secara umum.",
-      "translation_quote": "“terdapat lebih dari 200.000 umat Metodis dan hampir 8.000 pelayan”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "68035eb16d2f72553c6057859ca6dbd4",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ind",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/50ea40ed3dfdeaf840b7337f0c90452ca2f2159f6054e0e11622ac62333032f4.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.566242,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3fadaf678f932b347cc3eb559b138cf7642087e400721f36d5038b4d5110eb58",
   "translation_model_actual": "gpt-6.1-sol"

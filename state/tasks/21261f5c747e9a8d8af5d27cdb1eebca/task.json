@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:31+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 24389
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 114,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 82,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14837,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13734,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14951
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Πρώτη παράγραφος",
-      "severity": "major",
-      "source_quote": "“the sins his conscience thinks”",
-      "suggested_fix": "Αντικαταστήστε το σχετικό σημείο με «και από τις αμαρτίες που βαραίνουν τη συνείδησή του» ή άλλη απόδοση που μεταφέρει ότι η συνείδηση θεωρεί αυτές τις αμαρτίες.",
-      "translation_quote": "«από τις αμαρτίες που λογαριάζει η συνείδησή του»"
-    },
-    {
-      "location": "Ενότητα «Εξιλέωση», παράγραφος που αρχίζει «Η απελευθέρωση γίνεται καλύτερα κατανοητή»",
-      "severity": "major",
-      "source_quote": "“through merits and partitions of Jesus”",
-      "suggested_fix": "Αποδώστε το «partitions» ως μεσιτείες/παρακλήσεις μόνο αν αυτό τεκμηριώνεται από το συμφραζόμενο· εδώ η απόδοση «παρακλήσεων» προσθέτει νόημα που δεν υπάρχει με σαφήνεια. Προτιμήστε ουδέτερη απόδοση όπως «μέσω των αξιών και των μεσιτειών του Ιησού» μόνο εφόσον αυτή είναι η intended sense, αλλιώς διατηρήστε την αμφισημία του πρωτοτύπου.",
-      "translation_quote": "«μέσω των αξιών και των παρακλήσεων του Ιησού»"
-    },
-    {
-      "location": "Ενότητα «Νίκη», παράγραφος με αναφορά στην Εβρ",
-      "severity": "major",
-      "source_quote": "“Paul said in Heb 14 that Jesus through His death was given the power to take away the sin of man that the devil possessed.”",
-      "suggested_fix": "Διατηρήστε την αναφορά όπως είναι τυπωμένη, αλλά αποδώστε το νόημα ως «ο Ιησούς, μέσω του θανάτου Του, απέκτησε τη δύναμη να αφαιρέσει την αμαρτία του ανθρώπου, την οποία κατείχε ο διάβολος», ώστε να μην υπονοείται ότι η δύναμη δόθηκε στον Ιησού από τρίτον.",
-      "translation_quote": "«μέσω του θανάτου Του δόθηκε στον Ιησού η δύναμη να αφαιρέσει την αμαρτία του ανθρώπου»"
-    },
-    {
-      "location": "Ενότητα «Λυτρωμένοι», παράγραφος που αρχίζει «Μέσω της αμαρτίας»",
-      "severity": "major",
-      "source_quote": "“our Saviour (our resistance)”",
-      "suggested_fix": "Αποδώστε το «our resistance» με τρόπο που να δηλώνει αντίσταση/αντίπαλο ή διατηρήστε την αμφισημία του πρωτοτύπου· το «της αντίστασής μας» σημαίνει ότι ο Ιησούς είναι η αντίσταση που ανήκει σε εμάς.",
-      "translation_quote": "«του Σωτήρα μας (της αντίστασής μας)»"
-    },
-    {
-      "location": "Ενότητα «Νίκη», παράγραφος με παράθεση της Γεν. 3:15",
-      "severity": "minor",
-      "source_quote": "“thou shall bruise his heal”",
-      "suggested_fix": "«θα σου συντρίψει τη φτέρνα» αποδίδει ορθά το πιθανό intended “heel”, αλλά σημειώστε ότι το αγγλικό κείμενο έχει τυπογραφικό λάθος (“heal”). Δεν απαιτείται αλλαγή νοήματος.",
-      "translation_quote": "«κι εσύ θα του συντρίψεις τη φτέρνα»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "21261f5c747e9a8d8af5d27cdb1eebca",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ell",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/d69785503a228b3aca03089cc2acb0f9969a14e60f54768c7729e4f64ddaf97c.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 0.638383,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0eb4cd65b0b374c15bab241ba97908d368a42309da6c97a25e385b4bc7d9295d",
   "translation_model_actual": "gpt-6.1-sol"

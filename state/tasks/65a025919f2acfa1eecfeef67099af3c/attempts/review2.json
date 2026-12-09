@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — parágrafo sob «Na estrada — expansão a oeste da Filadélfia»\",\"severity\":\"minor\",\"source_quote\":\"on July 29<sup>th</sup> started a series of meetings\",\"suggested_fix\":\"Substituir «em 29<sup>º</sup> de julho» por «em 29 de julho», mantendo o restante do parágrafo.\",\"translation_quote\":\"em 29<sup>º</sup> de julho, iniciaram uma série de reuniões\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 461,
+    "content_evidence_truncated": false,
+    "content_sha256": "c59825edb48b1929e33bdf6d229601eb31f839a5f6d6ce1161225bf7dda957cd",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 199,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22122
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

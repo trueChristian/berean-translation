@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: section.references, aria-label\",\"severity\":\"minor\",\"source_quote\":\"aria-label=\\\"Footnotes\\\"\",\"suggested_fix\":\"Den Attributwert übersetzen: aria-label=\\\"Fußnoten\\\". Alle übrigen Attribute und die Struktur unverändert lassen.\",\"translation_quote\":\"aria-label=\\\"Footnotes\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 372,
+    "content_evidence_truncated": false,
+    "content_sha256": "b14d8578d7896563532c3da01b2f7ba253629399f48e4a37524fd4a19c8268a5",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 160,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 62,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6168,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5065,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6328
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

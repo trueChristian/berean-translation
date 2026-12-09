@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:33+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 16945
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 63,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 31,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11063,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9960,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 11126
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "title",
-      "severity": "major",
-      "source_quote": "REVIVAL PRAYER",
-      "suggested_fix": "DOA UNTUK KEBA<UN>UNAN ROHANI",
-      "translation_quote": "DOA UNTUK KEBA<unk>UNAN ROHANI"
-    },
-    {
-      "location": "aside, paragraph beginning “Satu hal lagi…”",
-      "severity": "minor",
-      "source_quote": "“Rival historian, J. Edwin Orr took notice”",
-      "suggested_fix": "“Sejarawan kebangunan rohani, J. Edwin Orr, mencatat”",
-      "translation_quote": "“Sejarawan sezaman, J. Edwin Orr, mencatat”"
-    },
-    {
-      "location": "quote after “Demikianlah pemazmur menginginkan Allah…”",
-      "severity": "minor",
-      "source_quote": "“early will I seek thee. My flesh longeth for thee”",
-      "suggested_fix": "“pagi-pagi aku mencari Engkau. Tubuhku merindukan Engkau”",
-      "translation_quote": "“jiwaku haus kepada-Mu, tubuhku rindu kepada-Mu”"
-    },
-    {
-      "location": "quote from Yesaya 25:8-9",
-      "severity": "major",
-      "source_quote": "“Surely this is our God; we trusted in him, and he saved us. This is the Lord, we trusted in him”",
-      "suggested_fix": "“Sesungguhnya, inilah Allah kita; kita percaya kepada-Nya, dan Ia menyelamatkan kita. Inilah TUHAN, kita percaya kepada-Nya”",
-      "translation_quote": "“Sesungguhnya, inilah Allah kita, yang kita nanti-nantikan, supaya kita diselamatkan. Inilah TUHAN yang kita nanti-nantikan”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "bd54919a567bea2bba37aa62748d7556",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ind",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/50cc23f31d9dc35c2910fad031c34e021d681b3b56c9fd6943c656b001ff20e2.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.606396,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ffe75c4324e1c4d89a7c1d2cea8ebcedd62be31f9f016d146da3b101dacb6044",
   "translation_model_actual": "gpt-6.1-sol"

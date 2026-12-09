@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:33+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 22569
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 72,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 14293,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 13190,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14365
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "মূল চিঠি, প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“allied by national consanguinity”",
-      "suggested_fix": "জাতীয় আত্মীয়তার বন্ধনে আবদ্ধ",
-      "translation_quote": "“জাতীয় আত্মীয়তায় ... আপনাদের সঙ্গে সম্পর্কিত আমি”"
-    },
-    {
-      "location": "মূল চিঠি, ‘মিশনক্ষেত্রে’ অংশ, কারেনদের অলংকারের বিবরণ",
-      "severity": "major",
-      "source_quote": "“long instruments of some metal, perforating the lower part of the ear, by an immense aperture, and reaching nearly to the shoulders”",
-      "suggested_fix": "কানের নিচের অংশে বিশাল ছিদ্র করে পরানো ধাতুর লম্বা অলংকার, যা প্রায় কাঁধ পর্যন্ত পৌঁছত",
-      "translation_quote": "“বিশাল ছিদ্র করে কানের নিচের অংশে পরানো ধাতুর লম্বা অলংকার—যা প্রায় কাঁধ পর্যন্ত পৌঁছত”"
-    },
-    {
-      "location": "মূল চিঠি, ‘সিদ্ধান্ত’ অংশ, প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“enlighten the dark minded”",
-      "suggested_fix": "অন্ধকারাচ্ছন্ন মনকে আলোকিত করা",
-      "translation_quote": "“অন্ধকারে থাকা মনকে আলোকিত করা”"
-    },
-    {
-      "location": "মূল চিঠি, ‘মিথ্যা বিনয়’ অংশ, প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“the disapprobation, the envy, the hatred, of one’s dearest friends”",
-      "suggested_fix": "নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া",
-      "translation_quote": "“নিজের সবচেয়ে প্রিয় বন্ধুদের অসম্মতি, ঈর্ষা ও ঘৃণার মুখোমুখি হওয়া”"
-    },
-    {
-      "location": "মূল চিঠি, ‘শেষ দিন’ অংশ, প্রথম অনুচ্ছেদ",
-      "severity": "major",
-      "source_quote": "“what course will you wish you had taken?”",
-      "suggested_fix": "তখন আপনারা কোন পথ বেছে নেওয়া উচিত ছিল বলে কামনা করবেন?",
-      "translation_quote": "“তখন আপনারা কোন পথ বেছে নিয়েছিলেন বলে কামনা করবেন?”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "e8ce62046aab4757a15ab3581ffc890e",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ben",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 1.02439,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6.1-sol"

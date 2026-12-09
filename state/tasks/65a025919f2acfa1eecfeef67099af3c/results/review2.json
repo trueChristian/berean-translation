@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "1f36bc73-40fd-440f-83a8-0e1b90c40f5c",
+    "response_id": "chatcmpl-Et0g9N1JRKwRp2BqTQQ0v9s07HrRC",
+    "usage": {
+      "completion_tokens": 199,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 61,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 21923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 20820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 22122
+    }
+  },
+  "received_at": "2026-12-09T01:24:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html — parágrafo sob «Na estrada — expansão a oeste da Filadélfia»",
+        "severity": "minor",
+        "source_quote": "on July 29<sup>th</sup> started a series of meetings",
+        "suggested_fix": "Substituir «em 29<sup>º</sup> de julho» por «em 29 de julho», mantendo o restante do parágrafo.",
+        "translation_quote": "em 29<sup>º</sup> de julho, iniciaram uma série de reuniões"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

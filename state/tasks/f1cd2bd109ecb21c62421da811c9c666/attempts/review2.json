@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "response": {
+    "content": "{\n  \"findings\": [\n    {\n      \"location\": \"translation.html — paragraph citing Handelinge 28:23\",\n      \"severity\": \"minor\",\n      \"source_quote\": \"what is he preaching in the very last verse of Acts?\",\n      \"suggested_fix\": \"Verander “verk‑ondig” na “verkondig”.\",\n      \"translation_quote\": \"wat verk‑ondig hy in die heel laaste vers van Handelinge?\"\n    }\n  ],\n  \"findings_complete\": true,\n  \"passed\": true,\n  \"score\": 99\n}",
+    "content_bytes": 441,
+    "content_evidence_truncated": false,
+    "content_sha256": "65d23429cd027a90f68ed487b8218281b1ffa9e10b3b57e58828ca3f74c103b9",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 165,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 29,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12908
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

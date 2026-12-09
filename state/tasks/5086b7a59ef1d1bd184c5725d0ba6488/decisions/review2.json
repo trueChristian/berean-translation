@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html, раздел «Достоин», заключительное предложение цитаты",
+      "severity": "minor",
+      "source_quote": "May we sufficiently lament our fallen condition and see how hopeless we would have been of ourselves",
+      "suggested_fix": "Заменить «Да оплакиваем мы в достаточной мере наше падшее состояние и увидим» на «Будем же в достаточной мере оплакивать наше падшее состояние и осознаем».",
+      "translation_quote": "Да оплакиваем мы в достаточной мере наше падшее состояние и увидим, насколько безнадёжны мы были бы сами по себе"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

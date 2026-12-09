@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html — parágrafo sob «Na estrada — expansão a oeste da Filadélfia»",
+      "severity": "minor",
+      "source_quote": "on July 29<sup>th</sup> started a series of meetings",
+      "suggested_fix": "Substituir «em 29<sup>º</sup> de julho» por «em 29 de julho», mantendo o restante do parágrafo.",
+      "translation_quote": "em 29<sup>º</sup> de julho, iniciaram uma série de reuniões"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

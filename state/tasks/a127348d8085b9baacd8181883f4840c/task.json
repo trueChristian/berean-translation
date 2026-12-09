@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:36+00:00",
   "events": [
@@ -28,18 +27,39 @@
         },
         "total_tokens": 26709
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 411,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 157,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 17340,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 16237,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17751
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Paragraph beginning “When someone is truly born again…”; Dean’s reply",
-      "severity": "major",
-      "source_quote": "“the church and the parents don’t have to keep … priming the pump.”",
-      "suggested_fix": "“গির্জা ও বাবা-মাকে বারবার … উৎসাহ জোগাতে হয় না।”",
-      "translation_quote": "“গির্জা ও বাবা-মাকে বারবার … আগুন জ্বালিয়ে দিতে হয় না।”"
+      "location": "translation.html: তরুণীর বিবেক পরিষ্কার করা ও আত্মত্যাগের তুলনামূলক অনুচ্ছেদ; সন্তানদের ক্ষেত্রে এই পার্থক্য নির্ণয়ের অনুচ্ছেদ",
+      "severity": "minor",
+      "source_quote": "“the difference between clearing one’s conscience—as this girl did by confessing a sin—and dying to self”; “when they just totally die to self and take up the cross to follow Jesus”",
+      "suggested_fix": "প্রথম স্থানে “নিজের সত্তার কাছে মরে যাওয়া” বদলে “নিজের অহং ও স্বার্থকেন্দ্রিক ইচ্ছার প্রতি মৃত হওয়া” এবং দ্বিতীয় স্থানে “সম্পূর্ণভাবে নিজের সত্তার কাছে মরে গিয়ে” বদলে “নিজের অহং ও স্বার্থকেন্দ্রিক ইচ্ছার প্রতি সম্পূর্ণ মৃত হয়ে” লিখুন।",
+      "translation_quote": "“আর নিজের সত্তার কাছে মরে যাওয়া”; “আর সম্পূর্ণভাবে নিজের সত্তার কাছে মরে গিয়ে যিশুর অনুসরণে ক্রুশ তুলে নেওয়া”"
     }
   ],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "a127348d8085b9baacd8181883f4840c",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ben",
@@ -128,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/30da25821851c37cff0be3d35668f43841bd59e61a4e560b456703a78dbad08a.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +166,7 @@
     "total_reserved_usd": 1.052977,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "08c1e02575841e3a8c7274c189c725e3ed30985f1d0918a888f8df5119133511",
   "translation_model_actual": "gpt-6.1-sol"

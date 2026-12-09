@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html: युवती के विवेक साफ़ करने वाले अनुच्छेद, बच्चों में आत्मिक परिवर्तन पहचानने वाले अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“the difference between clearing one’s conscience—as this girl did by confessing a sin—and dying to self”; “when they just totally die to self and take up the cross to follow Jesus”",
+      "suggested_fix": "पहले स्थान पर “और स्वयं के लिए मरने के बीच के अंतर” को “और अपने अहं तथा स्वार्थ का त्याग करने के बीच के अंतर” करें। दूसरे स्थान पर “या वे पूरी तरह स्वयं के लिए मरकर यीशु का अनुसरण करने के लिए अपना क्रूस उठा रहे हैं” को “या वे अपने अहं तथा स्वार्थ का पूरी तरह त्याग करके यीशु का अनुसरण करने के लिए अपना क्रूस उठा रहे हैं” करें। मौजूदा HTML संरचना बनाए रखें।",
+      "translation_quote": "“और स्वयं के लिए मरने के बीच के अंतर”; “या वे पूरी तरह स्वयं के लिए मरकर यीशु का अनुसरण करने के लिए अपना क्रूस उठा रहे हैं”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

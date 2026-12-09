@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, 요한일서 1:9을 설명하는 문단의 영어 조어 설명",
+      "severity": "minor",
+      "source_quote": "One could coin the words “ajusticeness” or “injusticeness”. These are not really words in English",
+      "suggested_fix": "해당 두 문장을 “영어로도 ‘의로움이 아님’이나 ‘의롭지 못함’을 뜻하는 말을 새로 만들어 볼 수 있겠습니다. 그렇게 만든 표현은 실제 영어 단어는 아니지만,”으로 수정하여 뒤의 설명에 연결하십시오.",
+      "translation_quote": "영어로 굳이 “비의로움”이나 “부정의로움” 같은 말을 만들어 볼 수도 있겠습니다. 영어에는 실제로 없는 말이지만,"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

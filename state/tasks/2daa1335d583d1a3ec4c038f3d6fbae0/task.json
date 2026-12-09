@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:34+00:00",
   "events": [
@@ -28,25 +27,31 @@
         },
         "total_tokens": 14200
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 65,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 33,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9300,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8197,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9365
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "पहला खंड, यिर्मयाह 17:9 का उद्धरण",
-      "severity": "major",
-      "source_quote": "“The heart is deceitful above all things, and desperately wicked”",
-      "suggested_fix": "उद्धरण के इस अंश को इस अर्थ में सुधारें: “मन सब वस्तुओं से अधिक धोखेबाज है, और अत्यन्त दुष्ट है”",
-      "translation_quote": "“मन सब वस्तुओं से अधिक धोखेबाज होता है, और असाध्य रोग से ग्रस्त है”"
-    },
-    {
-      "location": "“कैलोरी वाले पेय न पिएँ” के अंतर्गत पहला अनुच्छेद",
-      "severity": "major",
-      "source_quote": "“Drinking an excessive amount of water won’t make you lose weight, unless it is replacing drinks that have calories.”",
-      "suggested_fix": "वाक्य को इस अर्थ में सुधारें: “बहुत अधिक पानी पीने से आपका वज़न कम नहीं होगा, जब तक कि आप उससे कैलोरी वाले पेयों की जगह पानी न पी रहे हों।”",
-      "translation_quote": "“बहुत अधिक पानी पीने से आपका वज़न कम नहीं होगा, जब तक कि आप उसकी जगह कैलोरी वाले पेय न पी रहे हों।”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "2daa1335d583d1a3ec4c038f3d6fbae0",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "hin",
@@ -135,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/98d6e161bf2df5f9ccba6527f0621f87288e7a0d81f0a9ad596ab82f57924db0.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +158,7 @@
     "total_reserved_usd": 0.609657,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "45d10a4f4d0016fd331781fdc28e41514d643129badd08a8cc42a5080fa5abc5",
   "translation_model_actual": "gpt-6.1-sol"

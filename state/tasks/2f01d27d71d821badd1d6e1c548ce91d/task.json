@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:32+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 8654
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 57,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 25,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5637,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4534,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5694
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Galatia 5:22–26, kutipan",
-      "severity": "major",
-      "source_quote": "“Against such there is no law. And they that are Christ’s ... Let us not be desirous of vain glory, provoking one another, envying one another.”",
-      "suggested_fix": "Pertahankan makna yang tercetak: misalnya, “tidak ada hukum yang menentang hal-hal demikian. Mereka yang adalah milik Kristus telah menyalibkan daging dengan segala hawa nafsu dan keinginannya. Jika kita hidup oleh Roh, baiklah kita juga berjalan menurut Roh. Janganlah kita mencari kemuliaan yang sia-sia, saling memancing amarah, dan saling mendengki.”",
-      "translation_quote": "“tidak ada hukum yang menentang hal-hal demikian. Mereka yang adalah milik Kristus telah menyalibkan daging dengan segala hawa nafsu dan keinginannya. Jika kita hidup oleh Roh, baiklah kita juga berjalan menurut Roh. Janganlah kita gila hormat, saling menyakiti, dan saling mendengki.”"
-    },
-    {
-      "location": "Galatia 5:22–26, kutipan",
-      "severity": "major",
-      "source_quote": "“the fruit of the Spirit is love, joy, peace, long-suffering, gentleness, goodness, faith, meekness, temperance”",
-      "suggested_fix": "Bedakan kedua sifat yang dalam terjemahan kini sama-sama disebut “kelemahlembutan”; misalnya, gunakan “kemurahan” untuk “gentleness” dan “kelemahlembutan” untuk “meekness”, serta pertahankan “penguasaan diri” untuk “temperance”.",
-      "translation_quote": "“buah Roh ialah kasih, sukacita, damai sejahtera, kesabaran, kelemahlembutan, kebaikan, kesetiaan, kelemahlembutan, penguasaan diri”"
-    },
-    {
-      "location": "Yesaya 30:18, kutipan",
-      "severity": "major",
-      "source_quote": "“Therefore will the Lord wait that he may be gracious unto thee, and therefore will he be exalted.”",
-      "suggested_fix": "Ubah bagian akhir agar menyatakan bahwa Tuhan akan ditinggikan, bukan bahwa Ia bangkit untuk mengasihani: “Sebab itu TUHAN menanti-nantikan saatnya untuk menunjukkan kasih karunia kepadamu, dan karena itu Ia akan ditinggikan.”",
-      "translation_quote": "“Sebab itu TUHAN menanti-nantikan saatnya untuk menunjukkan kasih karunia kepadamu, dan karena itu Ia akan bangkit untuk mengasihani kamu.”"
-    },
-    {
-      "location": "Paragraf setelah kutipan Yesaya 30:19",
-      "severity": "minor",
-      "source_quote": "“I am humbled.”",
-      "suggested_fix": "Gunakan ungkapan yang menyatakan kerendahan hati, misalnya “Saya merasa rendah hati.”",
-      "translation_quote": "“Saya merasa direndahkan.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "2f01d27d71d821badd1d6e1c548ce91d",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "ind",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ce96afe0c5a85981ef2aae5a0cc586382ce4cab54e5dfac5239ecd4d8d2e86f4.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.565733,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c94ff089afd6e587dff0fb6eac570867cd102d2e75dd88f41d74ce7bf40af4df",
   "translation_model_actual": "gpt-6.1-sol"

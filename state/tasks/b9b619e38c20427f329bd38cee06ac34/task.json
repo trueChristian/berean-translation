@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:35+00:00",
   "events": [
@@ -28,25 +27,39 @@
         },
         "total_tokens": 9570
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 222,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 94,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6393,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5290,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6615
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "الصورة الثانية: النص البديل والتعليق",
-      "severity": "major",
-      "source_quote": "alt: “Swiss Anabaptist”; caption: “a ‘Swiss Anabaptist’”",
-      "suggested_fix": "استبدل «قائل معمودية سويسري» في النص البديل والتعليق بـ«أنابابتستي سويسري» أو «مسيحي معمداني سويسري»؛ فـAnabaptist اسم الجماعة، وليس شخصًا يقيم المعمودية.",
-      "translation_quote": "alt: «قائل معمودية سويسري»؛ caption: «قائل معمودية سويسري»"
-    },
-    {
-      "location": "تعليق الصورة الثالثة",
-      "severity": "major",
-      "source_quote": "“the Amish ceased to exist as a nonresistant and nonconformed people in Europe”",
-      "suggested_fix": "استبدل «شعبًا رافضًا للمقاومة وغير مندمج» بما يفيد أنهم لم يعودوا في أوروبا شعبًا لا يقاوم ولا يساير العالم، مثل: «شعبًا لا يقاوم ولا يساير العالم».",
-      "translation_quote": "«لم يعد الأميش في أوروبا شعبًا رافضًا للمقاومة وغير مندمج»"
+      "location": "html: نص alt للصورة الثانية",
+      "severity": "minor",
+      "source_quote": "Historical drawing of a seated Swiss Anabaptist reading at a table",
+      "suggested_fix": "استبدل نص alt بـ«رسم تاريخي لأنابابتستي سويسري جالس إلى طاولة يقرأ»، مع إبقاء سائر سمات الصورة كما هي.",
+      "translation_quote": "رسم تاريخي لأنابابتستي سويسري جالس يقرأ إلى طاولة"
     }
   ],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "b9b619e38c20427f329bd38cee06ac34",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "ara",
@@ -135,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/27ef5910200edfc1a2890eb17ea603c65564f998f9a4ddc827b534216ff347ec.json",
   "stage": "review2",
   "stage_budget": {
@@ -151,7 +166,7 @@
     "total_reserved_usd": 0.574752,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bcdd8484035480e296a64f732b8607ef905a5d176e208217c3b1df5a41e79ec9",
   "translation_model_actual": "gpt-6.1-sol"

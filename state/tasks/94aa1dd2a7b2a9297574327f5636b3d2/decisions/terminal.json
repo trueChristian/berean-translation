@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, voorlaatste alinea",
+      "severity": "minor",
+      "source_quote": "No matter where I am, if I see my need and myself and turn again to Him, He will answer my cry.",
+      "suggested_fix": "Waar ik ook ben, als ik mijn nood en mezelf onder ogen zie en me opnieuw tot Hem keer, <em>zal</em> Hij mijn geroep beantwoorden.",
+      "translation_quote": "Waar ik ook ben, als ik mijn nood en mezelf onder ogen zie en me opnieuw tot Hem keer, Hij <em>zal</em> mijn geroep beantwoorden."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

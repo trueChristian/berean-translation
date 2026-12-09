@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html — הפסקה המתחילה ״אולם למרות הסימנים המעודדים האלה״\",\"severity\":\"major\",\"source_quote\":\"Then they will cast a bitter, reproachful, triumphant glance at their old teachers\",\"suggested_fix\":\"החליפו את ״במורותיהן הוותיקות״ ב״במוריהן הוותיקים״, כדי לשמר את ההתייחסות לג׳דסון ולעמיתיו שלימדו אותן קודם לכן.\",\"translation_quote\":\"הן יעיפו מבט מר, מלא תוכחה וניצחון, במורותיהן הוותיקות\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 658,
+    "content_evidence_truncated": false,
+    "content_sha256": "7f596e5a1d3650b25c7a9e391fbe655d59fa5e20aa20ee54bd6f2f81ba48dc6e",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 284,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 119,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13527,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12424,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13811
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

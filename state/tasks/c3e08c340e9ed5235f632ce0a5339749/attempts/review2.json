@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"translation.html: section.references, aria-label\",\"severity\":\"minor\",\"source_quote\":\"aria-label=\\\"Footnotes\\\"\",\"suggested_fix\":\"Endre til aria-label=\\\"Fotnoter\\\".\",\"translation_quote\":\"aria-label=\\\"Footnotes\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 289,
+    "content_evidence_truncated": false,
+    "content_sha256": "97b88db7ebef026fb6c39bc62600cd2366f00409b1faaa569c84baad671ed7c7",
+    "finish_reason": "stop",
+    "model": "gpt-6.1-sol",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 122,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6565
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 1
+}

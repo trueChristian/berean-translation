@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:29+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 18403
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 83,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12049,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10946,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12132
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "احبار 16:21 کے حوالے کی وضاحت، پیراگراف جو “اسی آیت میں آگے” سے شروع ہوتا ہے",
-      "severity": "major",
-      "source_quote": "“all their transgressions in all their sins”",
-      "suggested_fix": "“ان کی تمام تعدیاں اور ان کے سب گناہ”",
-      "translation_quote": "“ان کی ساری بدکرداریاں اور ان کے سب گناہ”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "d0bdc25cc187c126f34eaace5d1a704e",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "urd",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a27181e14cf2bc42126d25bec5b58f7f24076a4621efe4430660a1c907c08eb4.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.6161,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5c2dedc1d52b8ef37d1ef6fe4247e695d7600d68ea2beeace0d62167d6e8707d",
   "translation_model_actual": "gpt-6.1-sol"

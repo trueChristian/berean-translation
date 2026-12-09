@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:33+00:00",
   "events": [
@@ -28,46 +27,39 @@
         },
         "total_tokens": 33268
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 199,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 21923,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 20820,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22122
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML, parágrafo sobre a caixa de ofertas",
-      "severity": "major",
-      "source_quote": "“as a receptacle into which people threw pulp and other sinful articles.”",
-      "suggested_fix": "“como recipiente no qual as pessoas jogavam polpa de madeira e outros artigos pecaminosos”",
-      "translation_quote": "“como recipiente no qual as pessoas jogavam polpa e outros artigos pecaminosos”"
-    },
-    {
-      "location": "HTML, citação de Willard Bergey",
-      "severity": "major",
-      "source_quote": "“I was dead in sin, and now I was alive.”",
-      "suggested_fix": "“Eu estava morto em pecado e agora estava vivo.”",
-      "translation_quote": "“Eu estava morto no pecado e agora vivia.”"
-    },
-    {
-      "location": "HTML, parágrafo sobre as duas igrejas no Condado de Lancaster",
-      "severity": "major",
-      "source_quote": "“all coming into church on their horse and buggies.”",
-      "suggested_fix": "“todas chegando à igreja em seus cavalos e carroças”",
-      "translation_quote": "“todas chegando à igreja em carroças puxadas por cavalos”"
-    },
-    {
-      "location": "HTML, citação de testemunha ocular, descrição do casal",
-      "severity": "major",
-      "source_quote": "“they were man and wife separated for months.”",
-      "suggested_fix": "“eram marido e mulher que estavam separados havia meses”",
-      "translation_quote": "“eram marido e mulher, separados havia meses”"
-    },
-    {
-      "location": "HTML, citação de TIME Magazine",
-      "severity": "major",
-      "source_quote": "“105,000 during four weeks of steady preaching”",
-      "suggested_fix": "“105.000 pessoas ao longo de quatro semanas de pregação contínua”",
-      "translation_quote": "“105.000 pessoas ao longo de quatro semanas de pregação contínua”"
+      "location": "translation.html — parágrafo sob «Na estrada — expansão a oeste da Filadélfia»",
+      "severity": "minor",
+      "source_quote": "on July 29<sup>th</sup> started a series of meetings",
+      "suggested_fix": "Substituir «em 29<sup>º</sup> de julho» por «em 29 de julho», mantendo o restante do parágrafo.",
+      "translation_quote": "em 29<sup>º</sup> de julho, iniciaram uma série de reuniões"
     }
   ],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "65a025919f2acfa1eecfeef67099af3c",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "por",
@@ -156,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9d2738a0c4782f7a126014eb6490999e17eb4ce6216668a684042ff79e65158e.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +166,7 @@
     "total_reserved_usd": 1.076737,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d65b0d4e4aceba6ee5b165b65fa3661eb59782afda58ff9d8993e38ff91b6312",
   "translation_model_actual": "gpt-6.1-sol"

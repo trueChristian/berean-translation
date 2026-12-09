@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:34+00:00",
   "events": [
@@ -28,18 +27,31 @@
         },
         "total_tokens": 12603
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 92,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 60,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8329,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7226,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8421
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "3번 항목, 야곱과 요셉에 관한 문단",
-      "severity": "major",
-      "source_quote": "“the very sons that told him the original story now have a completely different report—he is yet alive!” ... “the coat of many colors—all torn and bloody.”",
-      "suggested_fix": "“처음에 그 이야기를 전한 바로 그 아들들이 이제는 완전히 다른 소식을 전합니다. 요셉이 아직 살아 있다는 것입니다! ... 여러 색깔의 옷이 온통 찢기고 피투성이가 된 채 아들들이 돌아왔던 날 무슨 일이 있었는지”",
-      "translation_quote": "“처음에 그 이야기를 전한 바로 그 아들들이 이제는 완전히 다른 소식을 전합니다. 요셉이 아직 살아 있다는 것입니다! ... 아들들이 여러 색깔의 옷을 온통 찢기고 피투성이가 된 채 돌아왔던 날 무슨 일이 있었는지”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "a97824382b5a0aeac858df7564c15deb",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "kor",
@@ -128,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/08f1d7b006174de95c58b7cee4666b76df032c24fad3ef52c14d2b11a4505ea4.json",
   "stage": "review2",
   "stage_budget": {
@@ -144,7 +158,7 @@
     "total_reserved_usd": 0.585414,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:33+00:00",
   "events": [
@@ -28,74 +27,31 @@
         },
         "total_tokens": 20150
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 102,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 70,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13026,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11923,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13128
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "المقدمة التحريرية، الفقرة الثالثة",
-      "severity": "minor",
-      "source_quote": "reader be warned—Judson holds nothing back",
-      "suggested_fix": "أيها القارئ، فلتكن على حذر—جَدسون لا يحجب شيئًا.",
-      "translation_quote": "أيها القارئ، وأنت تتابع قراءة هذه الرسالة، فلتكن على حذر: جَدسون لا يحجب شيئًا."
-    },
-    {
-      "location": "«١. الدوافع»",
-      "severity": "minor",
-      "source_quote": "the desire of setting off one’s person to the best advantage",
-      "suggested_fix": "الرغبة في إبراز المرء مظهره بأفضل صورة",
-      "translation_quote": "الرغبة في إبراز المرء شخصه بأفضل صورة"
-    },
-    {
-      "location": "«٢. الكتاب المقدس»",
-      "severity": "major",
-      "source_quote": "From that authority, shall we appeal to the prevailing usages and fashions of the age?",
-      "suggested_fix": "أفَنَستأنف من الأعراف والموضات السائدة في عصرنا إلى تلك السلطة؟",
-      "translation_quote": "وهل نستأنف إلى تلك السلطة من الأعراف والموضات السائدة في عصرنا؟"
-    },
-    {
-      "location": "«٤. السعادة الآتية»",
-      "severity": "major",
-      "source_quote": "You appear before the throne of Jehovah; the approving smile of Jesus fixes your everlasting happy destiny",
-      "suggested_fix": "تظهرن أمام عرش يهوه؛ وتحدد ابتسامة يسوع الراضية مصير سعادتكن الأبدية",
-      "translation_quote": "تقفن أمام عرش يهوه؛ وتحدد ابتسامة يسوع الراضية مصير سعادتكن الأبدية"
-    },
-    {
-      "location": "«الحسم»، الفقرة الأولى",
-      "severity": "major",
-      "source_quote": "how many poor creatures have been pining in want!",
-      "suggested_fix": "كم من مخلوقات فقيرة كانت تذوي من العوز!",
-      "translation_quote": "وكم من مخلوق فقير عانى طويلًا من العوز!"
-    },
-    {
-      "location": "«الحسم»، الفقرة الأولى",
-      "severity": "major",
-      "source_quote": "how many have languished and groaned on beds of abject wretchedness!",
-      "suggested_fix": "كم من أناس ذبلوا وتأوهوا على أسرّة بؤس مدقع!",
-      "translation_quote": "وكم من إنسان عانى وتأوه على فراش بؤس مدقع!"
-    },
-    {
-      "location": "«مبدآن»",
-      "severity": "major",
-      "source_quote": "the sum total will be his own",
-      "suggested_fix": "فسيكون المجموع الكلي من نصيبه.",
-      "translation_quote": "فالمجموع كله سيكون له."
-    },
-    {
-      "location": "«التواضع الزائف»",
-      "severity": "major",
-      "source_quote": "The gay and fashionable will, in many cases, be the last to engage in this holy undertaking.",
-      "suggested_fix": "في كثير من الحالات، سيكون أهل اللهو والموضة آخر من يشرع في هذا العمل المقدس.",
-      "translation_quote": "وفي حالات كثيرة، سيكون المبتهجون وأتباع الموضة آخر من يشرع في هذا العمل المقدس."
-    },
-    {
-      "location": "«اليوم الأخير»",
-      "severity": "major",
-      "source_quote": "When placed before that awful bar",
-      "suggested_fix": "وعندما تمثلن أمام منصة القضاء المهيبة",
-      "translation_quote": "وعندما تقفن أمام ذلك المنبر المهيب"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "78954a76570480535cd3fee51dfe7008",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ara",
@@ -184,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
   "stage": "review2",
   "stage_budget": {
@@ -200,7 +158,7 @@
     "total_reserved_usd": 0.996396,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6.1-sol"

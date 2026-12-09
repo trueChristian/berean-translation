@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:36+00:00",
   "events": [
@@ -28,53 +27,31 @@
         },
         "total_tokens": 9476
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 55,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 23,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6189,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5086,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6244
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Inleiding, eerste alinea",
-      "severity": "major",
-      "source_quote": "“the rocky highlands are noted for raising fish, geese, horses, and cattle.”",
-      "suggested_fix": "“staan de rotsachtige hooglanden bekend om het kweken van vis en het fokken van ganzen, paarden en runderen.”",
-      "translation_quote": "“staan de rotsachtige hooglanden bekend om de veeteelt en het fokken van vissen, ganzen, paarden en runderen.”"
-    },
-    {
-      "location": "Inleiding, eerste alinea",
-      "severity": "major",
-      "source_quote": "“the bailiff wasn’t knocking on their door.”",
-      "suggested_fix": "“de baljuw klopte tenminste niet bij hen aan.”",
-      "translation_quote": "“de baljuw klopte tenminste niet bij hen aan de deur.”"
-    },
-    {
-      "location": "Heinrichs verslag, tweede alinea",
-      "severity": "major",
-      "source_quote": "“And still they inherit an upbringing which is often more noble than the finest given in the whole world.”",
-      "suggested_fix": "“En toch geven ze hun kinderen een opvoeding mee die vaak edeler is dan de beste opvoeding waar ook ter wereld.”",
-      "translation_quote": "“En toch erven ze een opvoeding die vaak edeler is dan de beste die waar ook ter wereld wordt gegeven.”"
-    },
-    {
-      "location": "Heinrichs verslag, alinea over kleding en uiterlijk",
-      "severity": "major",
-      "source_quote": "“if their dress were medieval, oriental, or after an Old Testament fashion, like the names of their beautiful daughters.”",
-      "suggested_fix": "“als hun kleding middeleeuws, oosters of in oudtestamentische stijl was, net als de namen van hun mooie dochters.”",
-      "translation_quote": "“als hun kleding middeleeuws, oosters of in oudtestamentische stijl was, zoals de namen van hun mooie dochters.”"
-    },
-    {
-      "location": "Heinrichs verslag, alinea over kleding en uiterlijk",
-      "severity": "major",
-      "source_quote": "“One need only to observe how these slim and attractive mountain-dwellers know how to set a hat, or see the delicate hatbands”",
-      "suggested_fix": "“Je hoeft maar te zien hoe deze slanke en aantrekkelijke bergbewoonsters hun hoed weten te dragen, of de fijne hoedbanden te bekijken”",
-      "translation_quote": "“Je hoeft maar te zien hoe deze slanke en aantrekkelijke bergbewoonsters hun hoed weten op te zetten, of de fijne hoedlinten te bekijken”"
-    },
-    {
-      "location": "Voetnoot 9",
-      "severity": "major",
-      "source_quote": "“accomplished by ‘the putting on of apparel.’”",
-      "suggested_fix": "“bewerkstelligd door ‘het aantrekken van kleding’.”",
-      "translation_quote": "“verwezenlijkt door ‘het aantrekken van kleding’.”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "56dc2c6cdbb07a2e817f7ba1b406c61d",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "nld",
@@ -163,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/27ef5910200edfc1a2890eb17ea603c65564f998f9a4ddc827b534216ff347ec.json",
   "stage": "review2",
   "stage_budget": {
@@ -179,7 +158,7 @@
     "total_reserved_usd": 0.572474,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "bcdd8484035480e296a64f732b8607ef905a5d176e208217c3b1df5a41e79ec9",
   "translation_model_actual": "gpt-6.1-sol"

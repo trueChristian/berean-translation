@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "3ad650b1-4d07-4394-97b1-2974155f707e",
+    "response_id": "chatcmpl-Et0gc8wYQwpX62VUFTmALXxL0RI1h",
+    "usage": {
+      "completion_tokens": 222,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 94,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6393,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5290,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6615
+    }
+  },
+  "received_at": "2026-12-09T01:24:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "html: نص alt للصورة الثانية",
+        "severity": "minor",
+        "source_quote": "Historical drawing of a seated Swiss Anabaptist reading at a table",
+        "suggested_fix": "استبدل نص alt بـ«رسم تاريخي لأنابابتستي سويسري جالس إلى طاولة يقرأ»، مع إبقاء سائر سمات الصورة كما هي.",
+        "translation_quote": "رسم تاريخي لأنابابتستي سويسري جالس يقرأ إلى طاولة"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

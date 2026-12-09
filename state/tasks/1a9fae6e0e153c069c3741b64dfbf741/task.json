@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:33+00:00",
   "events": [
@@ -28,39 +27,46 @@
         },
         "total_tokens": 37303
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 332,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 97,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 23969,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 22866,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 24301
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "Quoted testimony, “Daily Prayer for Revival”",
-      "severity": "major",
-      "source_quote": "“a meeting was called from 6:00 to 7:00 a.m.”",
-      "suggested_fix": "“mkutano uliitishwa kuanzia saa kumi na mbili hadi saa moja asubuhi.”",
-      "translation_quote": "“mkutano uliitishwa kuanzia saa 6:00 hadi 7:00 asubuhi.”"
-    },
-    {
-      "location": "Quoted eyewitness account, paragraph beginning “There were calls for additional personal workers”",
-      "severity": "major",
-      "source_quote": "“The evening hour became late, 10:00 p.m.”",
-      "suggested_fix": "“Usiku ulizidi kusonga, ilikuwa saa nne usiku (10:00 p.m.).”",
-      "translation_quote": "“Ilikuwa usiku wa manane, saa 10:00”"
-    },
-    {
-      "location": "“Since Then,” paragraph beginning “Since the 1950s”",
-      "severity": "major",
-      "source_quote": "“toleration with the new homosexual members”",
-      "suggested_fix": "“kuwavumilia washiriki wapya walio mashoga.”",
-      "translation_quote": "“kuwavumilia washiriki wapya wa jinsia moja.”"
-    },
-    {
-      "location": "“On the Road—Spread to West of Philadelphia,” paragraph beginning “Shortly after the unprecedented outpouring”",
+      "location": "translation.html, “Mashahidi Wengine Waliojionea,” aya ya kwanza ya nukuu",
       "severity": "minor",
-      "source_quote": "“on July 29th started a series of meetings”",
-      "suggested_fix": "“na Julai 29 akaanzisha mfululizo wa mikutano”",
-      "translation_quote": "“na Julai 29<sup>—</sup> wakaanzisha mfululizo wa mikutano”"
+      "source_quote": "For three nights, as I attended the meetings in my home community, I sat awed.",
+      "suggested_fix": "Badilisha “Kwa usiku tatu” kuwa “Kwa usiku mitatu”.",
+      "translation_quote": "Kwa usiku tatu, nilipohudhuria mikutano katika jamii ninamoishi, nilikaa nikishangaa."
+    },
+    {
+      "location": "translation.html, “Masomo Kutoka kwa Uamsho wa Lancaster—na Miamsho Yote,” aya ya pili",
+      "severity": "minor",
+      "source_quote": "Men will fail, movements will fail, and denominations will fail.",
+      "suggested_fix": "Badilisha “vuguvugu vitashindwa” kuwa “mavuguvugu yatashindwa”.",
+      "translation_quote": "Watu watashindwa, vuguvugu vitashindwa, na madhehebu yatashindwa."
     }
   ],
+  "finished_at": "2026-12-09T01:24:48+00:00",
   "id": "1a9fae6e0e153c069c3741b64dfbf741",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "swa",
@@ -149,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9d2738a0c4782f7a126014eb6490999e17eb4ce6216668a684042ff79e65158e.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +173,7 @@
     "total_reserved_usd": 1.075078,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d65b0d4e4aceba6ee5b165b65fa3661eb59782afda58ff9d8993e38ff91b6312",
   "translation_model_actual": "gpt-6.1-sol"

@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:34+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 6977
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 58,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 26,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4694,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3591,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4752
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Абзац после заголовка «1. Соломон испробовал роскошь», цитата Екклесиаста 2:11",
-      "severity": "major",
-      "source_quote": "“Then I looked on all the works that my hands had wrought, … and, behold, all was vanity”",
-      "suggested_fix": "Уберите добавленную часть, которой нет в напечатанной цитате источника: «и на труд, над которым я трудился, совершая их»; сохраните многоточие в соответствующем месте.",
-      "translation_quote": "«Тогда я взглянул на все дела, которые сотворили мои руки, и на труд, над которым я трудился, совершая их, — и вот, всё суета»"
-    },
-    {
-      "location": "Абзац после заголовка «4. Соломон предался похоти», цитата Екклесиаста 7:26",
-      "severity": "major",
-      "source_quote": "“the woman, whose heart is snares and nets, and her hands as bands [fetters]”",
-      "suggested_fix": "Сохраните соответствие частей цитаты оригиналу: сердце женщины — сети и силки, её руки — оковы. Например: «женщина, сердце которой — сети и силки, а руки — оковы».",
-      "translation_quote": "«горьнее смерти женщина, потому что она — сеть, и сердце её — силки, руки её — оковы»"
-    },
-    {
-      "location": "Последний абзац, контактная информация",
-      "severity": "minor",
-      "source_quote": "“Robert Lehigh, Editor”",
-      "suggested_fix": "Переведите должность, сохранив имя: «Robert Lehigh, редактор».",
-      "translation_quote": "«Robert Lehigh, Editor»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "b8a36cab0360bd6b4a44895b3eb70ec9",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "rus",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/a3aa01b2617252c5d8912bf032ec223e26e6b4931a65744ba299ed53859b0049.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 0.564105,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "8c1c5a7d4d0b03e02f04972f0dfa06c4aea5d779cd7cd4b1c8160ddb0d9a46ff",
   "translation_model_actual": "gpt-6.1-sol"

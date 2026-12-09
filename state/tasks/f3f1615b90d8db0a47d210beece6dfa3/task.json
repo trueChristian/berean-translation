@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:30+00:00",
   "events": [
@@ -28,39 +27,31 @@
         },
         "total_tokens": 6481
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 73,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 41,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4337,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3234,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4410
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "HTML, paragrafo 2",
-      "severity": "minor",
-      "source_quote": "“When I woke them up at 2 a.m.”",
-      "suggested_fix": "«Quando li svegliai alle 2 del mattino»",
-      "translation_quote": "«Quando li svegliai alle 2 del mattino»"
-    },
-    {
-      "location": "HTML, paragrafo 9",
-      "severity": "major",
-      "source_quote": "“His daughters had heard that I was speaking that morning and had brought him from bed rest”",
-      "suggested_fix": "«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano fatto venire dal luogo in cui stava riposando a letto»",
-      "translation_quote": "«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano fatto alzare dal letto»"
-    },
-    {
-      "location": "HTML, paragrafo 11",
-      "severity": "major",
-      "source_quote": "“forbearance”",
-      "suggested_fix": "«tolleranza»",
-      "translation_quote": "«pazienza»"
-    },
-    {
-      "location": "HTML, paragrafo 12",
-      "severity": "major",
-      "source_quote": "“Your kindness so encouraged me in my walk with God that I have served Him for many years.”",
-      "suggested_fix": "«La tua gentilezza mi ha incoraggiato così tanto nel mio cammino con Dio che l’ho servito per molti anni»",
-      "translation_quote": "«La tua gentilezza mi ha incoraggiato così tanto nel mio cammino con Dio che l’ho servito per molti anni»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "f3f1615b90d8db0a47d210beece6dfa3",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ita",
@@ -149,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/29cb6ca69307af3239ac1283d6580819b6c15d64ac6afa88718cbb820055ebbd.json",
   "stage": "review2",
   "stage_budget": {
@@ -165,7 +158,7 @@
     "total_reserved_usd": 0.555082,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "0e785e287a365f9208aae7cd037e3736c480c79974044e0c8d2d6652a7fafef9",
   "translation_model_actual": "gpt-6.1-sol"

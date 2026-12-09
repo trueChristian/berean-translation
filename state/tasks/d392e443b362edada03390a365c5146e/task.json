@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:34+00:00",
   "events": [
@@ -28,74 +27,31 @@
         },
         "total_tokens": 18856
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 116,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 84,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12366,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11263,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12482
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Introdução editorial, 2º parágrafo",
-      "severity": "major",
-      "source_quote": "“teach them all things.”",
-      "suggested_fix": "«ensinai-lhes todas as coisas»",
-      "translation_quote": "«ensinai-lhes todas as coisas»"
-    },
-    {
-      "location": "Introdução editorial, 3º parágrafo",
-      "severity": "minor",
-      "source_quote": "“Certainly, somewhere—somehow—something has drastically changed.”",
-      "suggested_fix": "«Certamente, em algum lugar e de alguma forma, algo mudou drasticamente.»",
-      "translation_quote": "«Certamente, em algum lugar e de alguma forma, algo mudou drasticamente.»"
-    },
-    {
-      "location": "Carta, parágrafo iniciado «In raising up a church...»",
-      "severity": "major",
-      "source_quote": "“the love of dress and display ... which has ... been a ruling passion of the fair sex”",
-      "suggested_fix": "“o amor pela roupa e pela ostentação ... que ... tem sido uma paixão dominante do sexo feminino”",
-      "translation_quote": "“o amor pela roupa e pela ostentação ... que ... tem sido uma paixão dominante do belo sexo”"
-    },
-    {
-      "location": "Carta, parágrafo iniciado «On arriving at Maulmein...»",
-      "severity": "major",
-      "source_quote": "“I related my adventures—to her commiseration, I commended my grief.”",
-      "suggested_fix": "“Contei-lhe minhas aventuras e confiei-lhe minha tristeza, esperando sua compaixão.”",
-      "translation_quote": "“A ela contei minhas aventuras e confiei minha tristeza à sua compaixão.”"
-    },
-    {
-      "location": "Carta, parágrafo iniciado «The cheering news...»",
-      "severity": "major",
-      "source_quote": "“the ‘mantles and the wimples and the crisping pins’”",
-      "suggested_fix": "“os mantos, os véus e os grampos para encaracolar o cabelo”",
-      "translation_quote": "“os mantos, os véus e os enfeites de cabelo”"
-    },
-    {
-      "location": "Decisão, primeiro parágrafo",
-      "severity": "major",
-      "source_quote": "“enlighten the dark minded”",
-      "suggested_fix": "“iluminar os que vivem na escuridão”",
-      "translation_quote": "“iluminar os de mente obscurecida”"
-    },
-    {
-      "location": "Decisão, primeiro parágrafo",
-      "severity": "major",
-      "source_quote": "“with a lie in their right hand”",
-      "suggested_fix": "“com uma mentira na mão direita”",
-      "translation_quote": "“com uma mentira na mão direita”"
-    },
-    {
-      "location": "Decisão, terceiro parágrafo",
-      "severity": "major",
-      "source_quote": "“O Christian sisters, believers in God, in Christ, in an eternal heaven, and an eternal hell”",
-      "suggested_fix": "“Ó irmãs cristãs, que creem em Deus, em Cristo, num céu eterno e num inferno eterno”",
-      "translation_quote": "“Ó irmãs cristãs, que creem em Deus, em Cristo, num céu eterno e num inferno eterno”"
-    },
-    {
-      "location": "Dois princípios, segundo princípio",
-      "severity": "major",
-      "source_quote": "“the avails of such articles”",
-      "suggested_fix": "“o produto da venda desses artigos”",
-      "translation_quote": "“o produto da venda desses artigos”"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:50+00:00",
   "id": "d392e443b362edada03390a365c5146e",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "por",
@@ -184,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
   "stage": "review2",
   "stage_budget": {
@@ -200,7 +158,7 @@
     "total_reserved_usd": 0.986608,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6.1-sol"

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "html: نص alt للصورة الثانية",
+      "severity": "minor",
+      "source_quote": "Historical drawing of a seated Swiss Anabaptist reading at a table",
+      "suggested_fix": "استبدل نص alt بـ«رسم تاريخي لأنابابتستي سويسري جالس إلى طاولة يقرأ»، مع إبقاء سائر سمات الصورة كما هي.",
+      "translation_quote": "رسم تاريخي لأنابابتستي سويسري جالس يقرأ إلى طاولة"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

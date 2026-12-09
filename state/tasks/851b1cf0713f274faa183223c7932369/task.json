@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:33+00:00",
   "events": [
@@ -28,32 +27,31 @@
         },
         "total_tokens": 35041
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 108,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 76,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 22787,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 21684,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 22895
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Quote under “Daglig bønn om vekkelse”",
-      "severity": "major",
-      "source_quote": "“the effectual fervent prayer of a righteous man availeth much” ... “confess your faults one to another”",
-      "suggested_fix": "Endre «den siste delen» til «den første delen» ved omtalen av bekjennelsen, og endre «den første delen» til «den siste delen» ved omtalen av bønnen, slik at rekkefølgen samsvarer med kildeteksten.",
-      "translation_quote": "«Så langt har vi på bønnemøtene lagt vekt på den siste delen av Jakob 5,16, at et rettferdig menneskes inderlige bønn har stor virkning. Jeg synes vi i morgen tidlig bør se på den første delen av Jakob 5,16, der det står: ‘Bekjenn derfor syndene for hverandre.’»"
-    },
-    {
-      "location": "Franconia-beretningen, avsnittet om jordet",
-      "severity": "major",
-      "source_quote": "“the 17-acre field one mile west of Souderton”",
-      "suggested_fix": "Skriv for eksempel «jordet på rundt 7 hektar, omtrent 1,6 kilometer vest for Souderton langs rute 113».",
-      "translation_quote": "«jordet på 17 mål, én mil vest for Souderton langs rute 113»"
-    },
-    {
-      "location": "Avsnittet om trekassen foran vekkelsesteltet",
-      "severity": "major",
-      "source_quote": "“as a receptacle into which people threw pulp and other sinful articles”",
-      "suggested_fix": "Erstatt «fruktkjøtt» med en konteksttilpasset oversettelse av «pulp», for eksempel «papirmasse», dersom det er dette materialet kilden viser til.",
-      "translation_quote": "«som en beholder der folk kastet fruktkjøtt og andre syndige gjenstander»"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "851b1cf0713f274faa183223c7932369",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "nob",
@@ -142,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/9d2738a0c4782f7a126014eb6490999e17eb4ce6216668a684042ff79e65158e.json",
   "stage": "review2",
   "stage_budget": {
@@ -158,7 +158,7 @@
     "total_reserved_usd": 1.072723,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "d65b0d4e4aceba6ee5b165b65fa3661eb59782afda58ff9d8993e38ff91b6312",
   "translation_model_actual": "gpt-6.1-sol"

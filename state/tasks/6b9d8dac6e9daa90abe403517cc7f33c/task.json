@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "040846fcce894ef1840affe750fe63ef",
   "campaign": "auto-05fe44674705149e0de94c2b226ed1f4c258a0015c4f30e979034a3d9d90214a",
   "created_at": "2026-12-09T00:41:31+00:00",
   "events": [
@@ -28,46 +27,31 @@
         },
         "total_tokens": 18730
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 114,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 82,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12269,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11166,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12383
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [
-    {
-      "location": "Заключительная примечание о публикации",
-      "severity": "major",
-      "source_quote": "It has been set to modern English and slightly abridged.",
-      "suggested_fix": "Заменить на: «Текст адаптирован на современный русский язык и слегка сокращен.»",
-      "translation_quote": "Текст переведен на современный английский и слегка сокращен."
-    },
-    {
-      "location": "Абзац о рождении со склонностью ко греху",
-      "severity": "major",
-      "source_quote": "which is as natural to us as self-love, and continually springs from it.",
-      "suggested_fix": "Заменить на: «столь же естественной для нас, как любовь к себе, и постоянно порождаемой ею.»",
-      "translation_quote": "столь же естественной для нас, как любовь к себе, и постоянно проистекающей из нее."
-    },
-    {
-      "location": "Абзац о положении христианства относительно мира",
-      "severity": "major",
-      "source_quote": "you do not belong to Christ, but by being out of the world just like He was out of it.",
-      "suggested_fix": "Заменить окончание на: «вы не принадлежите Христу, если не вышли из мира, как и Он вышел из него.»",
-      "translation_quote": "вы не принадлежите Христу, ибо принадлежать Ему можно лишь выйдя из мира, как вышел из него Он."
-    },
-    {
-      "location": "Абзац о возвращении обиды и прощении",
-      "severity": "major",
-      "source_quote": "Many a man would often drop a resentment and forgive an offense, except he is afraid that if he would do it, the world would look down upon him.",
-      "suggested_fix": "Заменить на: «Многие охотно оставили бы затаенную обиду и простили бы проступок, если бы не боялись, что мир станет смотреть на них свысока.»",
-      "translation_quote": "Многие охотно отказались бы от обиды и простили проступок, если бы не боялись, что мир станет смотреть на них свысока."
-    },
-    {
-      "location": "Абзац о смерти богатых, знатных и ученых",
-      "severity": "major",
-      "source_quote": "many of them died in your time, and yet they are sunk, and lost, and gone",
-      "suggested_fix": "Заменить на: «многие из них умерли при вашей жизни, но теперь забыты, затерялись и исчезли»",
-      "translation_quote": "многие из них умерли при вашей жизни, но теперь они канули в небытие, пропали и исчезли"
-    }
-  ],
+  "findings": [],
+  "finished_at": "2026-12-09T01:24:49+00:00",
   "id": "6b9d8dac6e9daa90abe403517cc7f33c",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "rus",
@@ -156,9 +140,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6.1-sol",
+  "review_model_actual": "gpt-6.1-sol",
   "source_snapshot": "state/sources/ebd4dc0756843c81d899c0064f9f34b24f332b0553e8e0ede869d17b062a85a2.json",
   "stage": "review2",
   "stage_budget": {
@@ -172,7 +158,7 @@
     "total_reserved_usd": 0.994625,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "00ff92fa655e2f353031ee6fdd201b16cdeeae45104f2aa3faa5aa1faef5b1fb",
   "translation_model_actual": "gpt-6.1-sol"

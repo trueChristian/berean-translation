@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "63c54a6e-6fb7-4e7c-9d74-676d8e372cf4",
+    "response_id": "chatcmpl-Et0gHrPzN0UdCe1xtc4ZWWlcpT68B",
+    "usage": {
+      "completion_tokens": 332,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 97,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23969,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22866,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 24301
+    }
+  },
+  "received_at": "2026-12-09T01:24:48+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, “Mashahidi Wengine Waliojionea,” aya ya kwanza ya nukuu",
+        "severity": "minor",
+        "source_quote": "For three nights, as I attended the meetings in my home community, I sat awed.",
+        "suggested_fix": "Badilisha “Kwa usiku tatu” kuwa “Kwa usiku mitatu”.",
+        "translation_quote": "Kwa usiku tatu, nilipohudhuria mikutano katika jamii ninamoishi, nilikaa nikishangaa."
+      },
+      {
+        "location": "translation.html, “Masomo Kutoka kwa Uamsho wa Lancaster—na Miamsho Yote,” aya ya pili",
+        "severity": "minor",
+        "source_quote": "Men will fail, movements will fail, and denominations will fail.",
+        "suggested_fix": "Badilisha “vuguvugu vitashindwa” kuwa “mavuguvugu yatashindwa”.",
+        "translation_quote": "Watu watashindwa, vuguvugu vitashindwa, na madhehebu yatashindwa."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}
