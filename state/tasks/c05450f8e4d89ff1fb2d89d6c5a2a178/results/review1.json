@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2c406ae9-1398-4039-a8e5-5da320ca59ff",
+    "response_id": "chatcmpl-EsywtH7LOfkKvWO7fzLbrz2yuYKlK",
+    "usage": {
+      "completion_tokens": 624,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3123,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2020,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3747
+    }
+  },
+  "received_at": "2026-12-09T00:09:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "성경 구절 인용",
+        "severity": "minor",
+        "source_quote": "there is liberty [freedom]",
+        "suggested_fix": "한국어에서 두 단어가 같은 표현으로 번역되는 점을 고려해 대괄호 속 반복을 생략하고 “...자유가 있습니다”로 정리하세요.",
+        "translation_quote": "자유가 있습니다 [자유]"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

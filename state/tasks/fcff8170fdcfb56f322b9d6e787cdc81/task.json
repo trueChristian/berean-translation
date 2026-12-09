@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 9215
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 488,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9569,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8466,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 10057
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Yet in spite of the strong points…”",
+      "severity": "major",
+      "source_quote": "“some giant ‘bushel baskets’ hiding the light of Christ”",
+      "suggested_fix": "Replace ”کچھ بڑے ”ٹوکریوں“ جیسے مسائل“ with ”کچھ بڑی ”ٹوکریاں“ مسیح کی روشنی کو چھپائے ہوئے ہیں“ to preserve the image of large bushel baskets obscuring the light.",
+      "translation_quote": "“کچھ بڑے ”ٹوکریوں“ جیسے مسائل مسیح کی روشنی کو چھپائے ہوئے ہیں”"
+    },
+    {
+      "location": "HTML, section 4, paragraph beginning “Throughout the Old Testament…”",
+      "severity": "major",
+      "source_quote": "“waterwitching or other forms of divination”",
+      "suggested_fix": "Replace ”پانی ڈھونڈنے کے لیے چھڑی استعمال کرنے“ with ”پانی ڈھونڈنے کے لیے غیب بینی کرنے“ so the translation names the divination practice, not merely using a stick.",
+      "translation_quote": "“پانی ڈھونڈنے کے لیے چھڑی استعمال کرنے یا غیب دانی کی دوسری صورتوں”"
+    },
+    {
+      "location": "HTML, section 4, paragraph beginning “These responses simply reveal…”",
+      "severity": "major",
+      "source_quote": "“we will leave no stone unturned in our search for truth”",
+      "suggested_fix": "Replace ”سچائی کی تلاش میں کوئی کسر اٹھا نہ رکھیں گے“ with ”سچائی کی تلاش میں کوئی دقیقہ فروگذاشت نہیں کریں گے“ or another Urdu equivalent meaning that no investigative effort will be spared.",
+      "translation_quote": "“سچائی کی تلاش میں کوئی کسر اٹھا نہ رکھیں گے”"
+    },
+    {
+      "location": "HTML, section 6, paragraph beginning “Many Protestant groups…”",
+      "severity": "major",
+      "source_quote": "“lest their blood be required at our hand”",
+      "suggested_fix": "Replace ”ایسا نہ ہو کہ ان کا خون ہمارے ہاتھوں سے طلب کیا جائے“ with ”ایسا نہ ہو کہ ان کے خون کا مطالبہ ہمارے ہاتھ سے کیا جائے“ to preserve the warning that responsibility for their blood may be charged to us.",
+      "translation_quote": "“ایسا نہ ہو کہ ان کا خون ہمارے ہاتھوں سے طلب کیا جائے”"
+    }
+  ],
   "id": "fcff8170fdcfb56f322b9d6e787cdc81",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "urd",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/c893debe91e68dcd35626c27f0e9ce0c23888e0ace1c525acbc846435de32913.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.090318,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "6a0c190370546776fdc063cf99a06716429b2150ec445247d32589f1a5cf8e01",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre las condenas de Ken Miller",
+      "severity": "major",
+      "source_quote": "The laws that led to Ken’s convictions weren’t even laws five years ago.",
+      "suggested_fix": "Las leyes que llevaron a las condenas de Ken ni siquiera eran leyes hace cinco años.",
+      "translation_quote": "Las leyes que llevaron a las condenas de Ken ni siquiera existían hace cinco años."
+    },
+    {
+      "location": "Párrafo sobre la detención de Bonhoeffer",
+      "severity": "major",
+      "source_quote": "Bonhoeffer was arrested and executed as a spy in a conspiracy attempt to kill Hitler.",
+      "suggested_fix": "Finalmente, Bonhoeffer fue arrestado y ejecutado como espía por su participación en una conspiración para matar a Hitler.",
+      "translation_quote": "Finalmente, Bonhoeffer fue arrestado y ejecutado por ser espía en una conspiración para matar a Hitler."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

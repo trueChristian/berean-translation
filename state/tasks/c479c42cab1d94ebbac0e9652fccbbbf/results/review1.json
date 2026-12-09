@@ -1,0 +1,73 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6a36eda5-ac16-4166-901e-d5b5a1fafd4f",
+    "response_id": "chatcmpl-EsyyAmS2L9wAP3PvGQTA1Eo4YtcpX",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 22813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 21710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 23505
+    }
+  },
+  "received_at": "2026-12-09T00:09:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Much like the spiritual condition…”",
+        "severity": "major",
+        "source_quote": "“the lives of many people suffered from extremes of both religious formalism and licentious carnality.”",
+        "suggested_fix": "Ubah bagian itu menjadi “kehidupan banyak orang diwarnai oleh dua ekstrem: formalisme keagamaan dan perilaku duniawi yang bejat.”",
+        "translation_quote": "“kehidupan banyak orang dirusak oleh dua hal yang ekstrem: formalisme keagamaan dan perilaku duniawi yang cabul.”"
+      },
+      {
+        "location": "Article paragraph beginning “Due to the overwhelming congestion…”",
+        "severity": "major",
+        "source_quote": "“500 feet of the newly designed plastic piping for the water.”",
+        "suggested_fix": "Ganti “500 kaki pipa plastik” dengan “pipa plastik sepanjang 500 kaki” atau padanan metrik yang mempertahankan ukuran tersebut.",
+        "translation_quote": "“500 kaki pipa plastik yang baru dirancang untuk saluran air.”"
+      },
+      {
+        "location": "Article paragraph beginning “Shortly after the unprecedented outpouring in Lancaster…”",
+        "severity": "minor",
+        "source_quote": "“on July 29th started a series of meetings”",
+        "suggested_fix": "Terjemahkan ordinalnya, misalnya “pada 29 Juli memulai serangkaian pertemuan”; hapus “<sup>th</sup>” yang tersisa dalam bahasa Inggris.",
+        "translation_quote": "“pada 29 Juli<sup>th</sup> memulai serangkaian pertemuan”"
+      },
+      {
+        "location": "Article paragraph beginning “An eyewitness from the revivals…”",
+        "severity": "major",
+        "source_quote": "“a particularly hardened group of young men that were converted”",
+        "suggested_fix": "Ganti “sekelompok pemuda yang sangat keras hati dan bertobat” dengan “sekelompok pemuda yang sangat keras hati, yang kemudian bertobat.”",
+        "translation_quote": "“sekelompok pemuda yang sangat keras hati dan bertobat”"
+      },
+      {
+        "location": "Article paragraph beginning “Since the 1950s…”",
+        "severity": "major",
+        "source_quote": "“one parking lot filled with people with plain dress, all coming into church on their horse and buggies.”",
+        "suggested_fix": "Ganti “orang-orang berpakaian sederhana” dengan “orang-orang berpakaian polos/sederhana (plain dress),” agar tidak menyiratkan sekadar pakaian biasa; pertahankan bahwa mereka datang dengan kuda dan kereta.",
+        "translation_quote": "“orang-orang berpakaian sederhana yang datang ke gereja dengan kereta kuda.”"
+      },
+      {
+        "location": "Article paragraph beginning “I have found that when looking back…”",
+        "severity": "major",
+        "source_quote": "“problems can arise from two extremes: both focusing on the failures of revival and ignoring them.”",
+        "suggested_fix": "Perjelas bahwa kedua ekstrem yang dimaksud adalah berfokus pada kegagalan kebangunan rohani dan mengabaikannya, misalnya: “dua sikap ekstrem dapat menimbulkan masalah: terlalu berfokus pada kegagalan kebangunan rohani atau sama sekali mengabaikannya.”",
+        "translation_quote": "“dua sikap ekstrem dapat menimbulkan masalah: hanya berfokus pada kegagalan kebangunan rohani, atau mengabaikannya.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "第二段，箴言前的但以理书引文",
+      "severity": "major",
+      "source_quote": "“But Daniel purposed in his heart that he would not defile himself…”",
+      "suggested_fix": "将引文改为“但以理立志，不以自己玷污自己……”（并删除重复的“但”）；不要在原文省略号处补入王的膳和酒。",
+      "translation_quote": "“但但以理立志，不以王的膳和王所饮的酒玷污自己……”"
+    },
+    {
+      "location": "第九段，约翰一书 5:14-15 引文",
+      "severity": "major",
+      "source_quote": "“And this is the confidence that we have in him, that, if we ask any thing according to his will, he heareth us”",
+      "suggested_fix": "在引文开头补上原文意思：“我们对他所存的坦然无惧是……”，例如：“我们对他所存的坦然无惧是：若照他的旨意求什么，他就听我们……”",
+      "translation_quote": "“我们若照他的旨意求什么，他就听我们”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article image 1, alt text",
+      "severity": "minor",
+      "source_quote": "Silhouette of a seated woman and child",
+      "suggested_fix": "Silueta de una mujer sentada y una criatura",
+      "translation_quote": "Silueta de una mujer sentada y un niño"
+    },
+    {
+      "location": "Final paragraph, Romans 12:1b quotation",
+      "severity": "minor",
+      "source_quote": "a living sacrifice, wholly acceptable unto the Lord",
+      "suggested_fix": "un sacrificio vivo, plenamente aceptable al Señor",
+      "translation_quote": "un sacrificio vivo, santo, agradable a Dios"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

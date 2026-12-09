@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3bea14b5-580a-4bac-836d-a3ee3ec72d17",
+    "response_id": "chatcmpl-EsyxNKyBC7zEiE20pe3C5gPHrOaeW",
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2606
+    }
+  },
+  "received_at": "2026-12-09T00:09:38+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First stanza, line 2",
+        "severity": "minor",
+        "source_quote": "And tempted all hope to resign,",
+        "suggested_fix": "Nimejaribiwa kuacha kabisa matumaini yote,",
+        "translation_quote": "Nimejaribiwa kuiacha kabisa matumaini,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "65b11584-ee45-4c0c-89ef-16c220ae2ac1",
+    "response_id": "chatcmpl-EsywtdN5cTHVR3O0VRnPtU6Cfp3Qi",
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 538,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2631
+    }
+  },
+  "received_at": "2026-12-09T00:08:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first paragraph",
+        "severity": "major",
+        "source_quote": "Not to be copyrighted.",
+        "suggested_fix": "इस पर कॉपीराइट नहीं होना चाहिए।",
+        "translation_quote": "इस पर कॉपीराइट नहीं है।"
+      },
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "went to do his chores in the barn",
+        "suggested_fix": "गोशाला में अपने काम करने गए",
+        "translation_quote": "खलिहान में अपने काम करने गए"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 90
+  }
+}

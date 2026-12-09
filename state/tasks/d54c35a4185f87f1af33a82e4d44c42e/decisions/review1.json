@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «Pero esa no es la preocupación más importante de Dios…»",
+      "severity": "minor",
+      "source_quote": "“personal salvation is an important means to an end”",
+      "suggested_fix": "«la salvación personal es un medio importante para alcanzar un fin»",
+      "translation_quote": "«la salvación personal es un medio para alcanzar un fin importante»"
+    },
+    {
+      "location": "Definición final del reino, al final del último párrafo antes de la nota editorial",
+      "severity": "minor",
+      "source_quote": "“A group of people who show to everyone what the whole world would look like if everybody obeyed the King!~”",
+      "suggested_fix": "«Un grupo de personas que muestra a todos cómo sería el mundo entero si todos obedecieran al Rey».",
+      "translation_quote": "«Un grupo de personas que muestra a todos cómo sería el mundo entero si todos obedecieran al Rey.!»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

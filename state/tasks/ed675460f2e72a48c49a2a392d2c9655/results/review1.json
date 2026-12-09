@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ba71dd8-61b7-4e11-9c60-562c3c5e143e",
+    "response_id": "chatcmpl-EsyyztLU0odelmYDZiuAUwp8JocGq",
+    "usage": {
+      "completion_tokens": 349,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4599,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3496,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4948
+    }
+  },
+  "received_at": "2026-12-09T00:09:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 8: title of the message",
+        "severity": "major",
+        "source_quote": "“Don’t Just Stand There, Put on Something,”",
+        "suggested_fix": "عنوان کو یوں درست کریں: ”وہیں کھڑے نہ رہو، کچھ پہن لو،“ → ”وہاں کھڑے نہ رہو، کچھ پہن لو،“",
+        "translation_quote": "”وہیں کھڑے نہ رہو، کچھ پہن لو،“"
+      },
+      {
+        "location": "HTML paragraph 8: introduction to Dr. Santiago",
+        "severity": "major",
+        "source_quote": "“It has been 35 years since I have seen that doctor—until this morning.”",
+        "suggested_fix": "ترجمہ کریں: ”اس صبح سے پہلے مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال گزر چکے تھے۔“ → ”مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال ہو چکے تھے—اس صبح تک۔“",
+        "translation_quote": "”اس صبح سے پہلے مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال گزر چکے تھے۔“"
+      },
+      {
+        "location": "HTML paragraph 10: hospital status",
+        "severity": "major",
+        "source_quote": "“since he had been in a Manila hospital for various physical problems.”",
+        "suggested_fix": "”وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں داخل رہے تھے“ کو یوں کریں: ”کیونکہ وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں زیرِ علاج تھے۔“",
+        "translation_quote": "وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں داخل رہے تھے۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

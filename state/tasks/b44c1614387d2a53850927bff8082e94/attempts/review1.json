@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"कविता, छठा पद\",\"severity\":\"major\",\"source_quote\":\"It wasn’t long, till rendered thus, / That water’s flavor hindered us\",\"suggested_fix\":\"ज़्यादा समय नहीं लगा कि इस तरह बदल जाने पर / पानी का स्वाद हमें रोकने लगा\",\"translation_quote\":\"ज़्यादा समय नहीं लगा, जब इस तरह / पानी का स्वाद हमें\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 581,
+    "content_evidence_truncated": false,
+    "content_sha256": "39aac62a7860aea27bd4d7b7060dab26a293f364be014a6030d1963fdadd9110",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 107,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4181,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3078,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4288
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

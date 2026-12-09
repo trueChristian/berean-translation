@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a354b233-ce0c-4fa9-9058-0d85b7264887",
+    "response_id": "chatcmpl-Esz0qK1YpxO7Mdce1W1YIi0copgkp",
+    "usage": {
+      "completion_tokens": 464,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 338,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2226,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1123,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2690
+    }
+  },
+  "received_at": "2026-12-09T00:09:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2 and paragraph 3",
+        "severity": "minor",
+        "source_quote": "“Evangelicals talk about Christ” / “Both Anabaptists and Evangelicals believe”",
+        "suggested_fix": "Replace “Evangelicals” in both places with “evangeliese Christene” for a fully Afrikaans rendering.",
+        "translation_quote": "“Evangelicals praat oor Christus” / “Beide Anabaptiste en Evangelicals glo”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

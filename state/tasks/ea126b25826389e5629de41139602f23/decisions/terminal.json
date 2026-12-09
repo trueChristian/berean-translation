@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, first stanza, second line",
+      "severity": "minor",
+      "source_quote": "Constantly chasing and snatching at this goal.",
+      "suggested_fix": "την κυνηγά αδιάκοπα, προσπαθώντας να αρπάξει αυτόν τον στόχο.",
+      "translation_quote": "την κυνηγά αδιάκοπα, αρπάζοντας τον στόχο."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

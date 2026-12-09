@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "본문, 강을 건너는 장면",
+      "severity": "major",
+      "source_quote": "“he would swim his horse across”",
+      "suggested_fix": "“말을 헤엄쳐 강을 건너게 했습니다” 또는 “말을 이끌고 함께 헤엄쳐 건넜습니다”로 고쳐, 말을 타고 건넜다는 뜻이 되지 않게 하십시오.",
+      "translation_quote": "“말을 타고 헤엄쳐 건넜습니다.”"
+    },
+    {
+      "location": "본문, 애즈베리의 장례를 설명하는 문장",
+      "severity": "minor",
+      "source_quote": "“He was buried in a borrowed grave plot.”",
+      "suggested_fix": "“그는 빌린 묘지에 묻혔습니다.”",
+      "translation_quote": "“그는 남의 묘지를 빌려 묻혔습니다.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aside, quotation of Isaiah 45:17,19\",\"severity\":\"minor\",\"source_quote\":\"“I have not said to Jacob’s descendants, ‘Seek me in vain.’”\",\"suggested_fix\":\"“Sikuwaambia wazao wa Yakobo, ‘Nitafuteni bure.’”\",\"translation_quote\":\"“Sikuwaambia wazao wa Yakobo, ‘Nitafteni bure.’”\"},{\"location\":\"Aside, quotation of Luke 18:7-8\",\"severity\":\"minor\",\"source_quote\":\"“though he bear long with them”\",\"suggested_fix\":\"Use wording that conveys God’s patience with them, for example: “ingawa anawavumilia kwa muda mrefu.”\",\"translation_quote\":\"“ingawa anakawia kuwavumilia”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 678,
+    "content_evidence_truncated": false,
+    "content_sha256": "fc86805ea61f88e79ce10f1c4c2cca8749064e9e7b7a1505a38dc47910cda1ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 862,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 664,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11208,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10105,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12070
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

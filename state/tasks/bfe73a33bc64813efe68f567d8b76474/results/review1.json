@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "36bc361a-8785-441a-b3f1-f423177d89d2",
+    "response_id": "chatcmpl-Esyxk59HpLV0UhLkISC6Hna450b1F",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3183,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2080,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3820
+    }
+  },
+  "received_at": "2026-12-09T00:09:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "where the Spirit of the Lord is",
+        "suggested_fix": "…जहाँ प्रभु की आत्मा है, वहाँ स्वतंत्रता है [मुक्ति] — 2 कुरिन्थियों 3:17।",
+        "translation_quote": "…जहाँ प्रभु का आत्मा है, वहाँ स्वतंत्रता है [मुक्ति] — 2 कुरिन्थियों 3:17।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

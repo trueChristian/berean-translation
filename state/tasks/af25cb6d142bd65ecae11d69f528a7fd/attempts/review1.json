@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Editorial introduction, paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"Oh, fellow pastors, missionaries and brethren\",\"suggested_fix\":\"ওহ, সহকর্মী যাজক, মিশনারি ও ভাইয়েরা\",\"translation_quote\":\"ওহ, সহকর্মী যাজক, মিশনারি ও ভাইয়েরা\"},{\"location\":\"Editorial introduction, paragraph 5\",\"severity\":\"major\",\"source_quote\":\"~Bro. Dean Taylor\",\"suggested_fix\":\"~ভ্রাতা ডিন টেলর\",\"translation_quote\":\"~ভ্রাতা ডিন টেলর\"},{\"location\":\"Paragraph beginning “আর এভাবেই”\",\"severity\":\"major\",\"source_quote\":\"while you are sincerely and fervently praying\",\"suggested_fix\":\"আন্তরিক ও উদ্দীপনার সঙ্গে প্রার্থনা করার সময়\",\"translation_quote\":\"আন্তরিক ও ferventভাবে প্রার্থনা করার সময়\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1072,
+    "content_evidence_truncated": false,
+    "content_sha256": "92f8adc028c7fe5cbcc90363f8f84483d3e6db3ca70e2045bdf61b2a60079726",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 210,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14268,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13165,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14478
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

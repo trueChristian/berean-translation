@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Artikel, Absatz beginnend „Doch in seiner Barmherzigkeit …“",
+      "severity": "major",
+      "source_quote": "“while yet in my unregenerated state”",
+      "suggested_fix": "„obwohl ich noch unerlöst war“",
+      "translation_quote": "„obwohl ich noch nicht wiedergeboren war“"
+    },
+    {
+      "location": "Artikel, Absatz beginnend „Doch das funktionierte nicht.“",
+      "severity": "major",
+      "source_quote": "“I would feel so condemned and empty.”",
+      "suggested_fix": "„Danach fühlte ich mich dann so verurteilt und leer.“",
+      "translation_quote": "„Danach fühlte ich mich dann so verdammt und leer.“"
+    },
+    {
+      "location": "Artikel, Absatz beginnend „Mir wurde klar, dass ich …“",
+      "severity": "major",
+      "source_quote": "“and thus to lose out in eternity”",
+      "suggested_fix": "„und dadurch die Ewigkeit zu verlieren.“",
+      "translation_quote": "„und so in der Ewigkeit leer auszugehen.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

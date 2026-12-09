@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Jag gick till rummet där jag bodde…”",
+      "severity": "minor",
+      "source_quote": "“I went to the room I was staying in and repented”",
+      "suggested_fix": "Replace “ångrade mig” with “omvände mig” to convey the source’s theological sense of repentance.",
+      "translation_quote": "“Jag gick till rummet där jag bodde och ångrade mig”"
+    },
+    {
+      "location": "Final Scripture quotation, Philippians 3:7–14",
+      "severity": "minor",
+      "source_quote": "“the prize of the high calling of God in Christ Jesus”",
+      "suggested_fix": "Replace “Guds kallelse till himlen” with “Guds höga kallelse” to preserve “high calling.”",
+      "translation_quote": "“Guds kallelse till himlen i Kristus Jesus”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

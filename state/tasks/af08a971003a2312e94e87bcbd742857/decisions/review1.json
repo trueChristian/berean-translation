@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 1",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "בשבוע שעבר דיווחו כותרות העיתונים בלנקסטר, פנסילבניה, על מקרה מזעזע של שוד קבר של ילד שאירע לאחרונה.",
+      "translation_quote": "“מקרה מזעזע של חילול קבר של ילד שאירע לאחרונה”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

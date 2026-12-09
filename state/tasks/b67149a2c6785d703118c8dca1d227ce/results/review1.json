@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e337bfc2-db32-4b15-93f2-9a16d68d1a08",
+    "response_id": "chatcmpl-EsywtDqCIdWHE49l9FjqSNO0H5bRx",
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5579,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4476,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6446
+    }
+  },
+  "received_at": "2026-12-09T00:09:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац о друзьях и детстве",
+        "severity": "minor",
+        "source_quote": "We knew each other’s dirty feet in the garden",
+        "suggested_fix": "Мы видели друг друга и с грязными ногами в огороде.",
+        "translation_quote": "Мы знали друг друга с грязными ногами в огороде"
+      },
+      {
+        "location": "Абзац о работе дочери",
+        "severity": "minor",
+        "source_quote": "Or is it feeding a selfish and affluent lifestyle?",
+        "suggested_fix": "Или она поддерживает эгоистичный и обеспеченный образ жизни?",
+        "translation_quote": "Или она поддерживает эгоистичный и расточительный образ жизни?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning «I dagens kristendom …»",
+      "severity": "minor",
+      "source_quote": "“the modern, evolutionized definition of ‘scapegoat’”",
+      "suggested_fix": "«den moderne, gradvis endrede betydningen av «syndebukk»»",
+      "translation_quote": "«den moderne, evolverte definisjonen av «syndebukk»»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

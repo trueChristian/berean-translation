@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 6544
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 651,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6845,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5742,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7496
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Aside, paragraphs 2, 4, and 6",
+      "severity": "minor",
+      "source_quote": "“He doesn’t ‘have to’ ride a bike, he ‘gets to’!”",
+      "suggested_fix": "Consider using «tem o privilégio de» for “gets to” consistently in these paragraphs, to preserve the sense of gladly having the privilege to do something, rather than merely having the opportunity.",
+      "translation_quote": "«Ele não «tem de» andar de bicicleta; ele «tem a oportunidade»!»"
+    }
+  ],
+  "finished_at": "2026-12-09T00:09:08+00:00",
   "id": "c56b9719fb918025dd18a83ad685c27a",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bc9a4b68e39468605ac0bf4d77557871f627ee8323ce18409b6b18ec9c5f2218.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.088998,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3e558ba9c3900a013989d0740099a40d71caa9f26e27b8265f46c400a17a3321",
   "translation_model_actual": "gpt-6-luna"

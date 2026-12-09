@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "370ceca4-62ac-4cbb-9ad6-f93d2dc30cf5",
+    "response_id": "chatcmpl-Esz02nD9TLqg8RJhyioOSyIH93P6x",
+    "usage": {
+      "completion_tokens": 386,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 305,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1876,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 773,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2262
+    }
+  },
+  "received_at": "2026-12-09T00:09:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph, copyright notice",
+        "severity": "major",
+        "source_quote": "Not to be copyrighted.",
+        "suggested_fix": "<p>Mag niet auteursrechtelijk beschermd worden.</p>",
+        "translation_quote": "Niet auteursrechtelijk beschermd."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

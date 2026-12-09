@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f2170a86-eb4e-41b7-b8d4-eb166023f4aa",
+    "response_id": "chatcmpl-EsyxCK19TQbBqoSjPYMeRrveHFD3R",
+    "usage": {
+      "completion_tokens": 658,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 548,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3203,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2100,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3861
+    }
+  },
+  "received_at": "2026-12-09T00:09:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "শেষ স্তবক, দ্বিতীয় পঙ্‌ক্তি",
+        "severity": "minor",
+        "source_quote": "Restoring the freedom that we so lack.",
+        "suggested_fix": "যে স্বাধীনতার আমাদের এত অভাব, তা ফিরিয়ে আনতে।",
+        "translation_quote": "যে স্বাধীনতা আমাদের এত অভাব, তা ফিরিয়ে আনতে।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

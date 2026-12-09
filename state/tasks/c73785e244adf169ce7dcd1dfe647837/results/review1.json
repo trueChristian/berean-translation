@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff85ad31-9d66-4a7e-b006-1adbe9a04620",
+    "response_id": "chatcmpl-EsyyQHzd15kw81fbIkUIAz7thGXXA",
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6536
+    }
+  },
+  "received_at": "2026-12-09T00:09:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 2",
+        "severity": "minor",
+        "source_quote": "He pastors a mega church",
+        "suggested_fix": "Replace «meg iglesia» with «megaiglesia».",
+        "translation_quote": "Es pastor de una meg iglesia"
+      },
+      {
+        "location": "HTML, paragraph 7",
+        "severity": "minor",
+        "source_quote": "“Do you feel Jesus precious?”",
+        "suggested_fix": "Use «¿Sientes que Jesús es precioso?» to express that Jesus is precious to him.",
+        "translation_quote": "«¿Sientes precioso a Jesús?»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

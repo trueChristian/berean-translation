@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Стихотворная строфа, начинающаяся «My li’l mtungi, son, you are»\",\"severity\":\"major\",\"source_quote\":\"Your life, my living water pure / Must bear, prepare; so fresh and cool, / To quench men’s thirst, and cleanse their souls.\",\"suggested_fix\":\"«Твоя жизнь должна нести Мою чистую живую воду и готовить её — свежую и прохладную, чтобы утолять жажду людей и очищать их души».\" ,\"translation_quote\":\"Ты должен нести чистую живую воду Моей жизни, / Быть готовым и приготовленным, свежим и прохладным, / Чтобы утолять жажду людей и очищать их души».\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 883,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e57782eb9997dbb5e654030ed14659746779592659c92269dbd8cec73bbb5ff",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1051,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 852,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4003,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2900,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5054
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

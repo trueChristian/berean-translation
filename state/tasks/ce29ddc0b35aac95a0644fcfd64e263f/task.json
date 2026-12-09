@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 4226
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 204,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4532,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3429,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4736
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML paragraph 2",
+      "severity": "major",
+      "source_quote": "“Seems we’re being welcomed as ‘fellow Christians’.”",
+      "suggested_fix": "’’لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کی حیثیت سے خیرمقدم کر رہے ہیں۔‘‘",
+      "translation_quote": "’’لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کی طرح خیرمقدم کر رہے ہیں۔"
+    },
+    {
+      "location": "HTML paragraph 10, image alt text",
+      "severity": "minor",
+      "source_quote": "A thatched-roof building with steps and a person standing beside it",
+      "suggested_fix": "سیڑھیوں والی چھپر کی چھت کی ایک عمارت، جس کے پاس ایک شخص کھڑا ہے",
+      "translation_quote": "سیڑھیوں والی چھپر کی چھت کی عمارت، جس کے پاس ایک شخص کھڑا ہے"
+    }
+  ],
   "id": "ce29ddc0b35aac95a0644fcfd64e263f",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "urd",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/065ba69ffeb4270880d1e8b0ce22b7acc0a035f0c4713b4053611c3cae52df28.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08732,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "48c40faebcc35694284da614d752aff5bdc547ddff84eba20d444f4d8720484f",
   "translation_model_actual": "gpt-6-luna"

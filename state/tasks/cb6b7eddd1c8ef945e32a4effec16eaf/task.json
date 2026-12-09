@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 7457
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 955,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 758,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7788,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6685,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8743
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Alinea over het nemen van de verkeerde afrit; ook de twee latere herhalingen van de uitdrukking",
+      "severity": "minor",
+      "source_quote": "“From now on I will be ‘slow to exit’”; “‘slow to exit’ did keep me from exiting unnecessarily”",
+      "suggested_fix": "Behoud de verwijzing naar de afrit, bijvoorbeeld: “Voortaan zal ik ‘niet te snel de afrit nemen’” en “Niet te snel de afrit nemen zorgde ervoor dat ik geen onnodige afritten nam”.",
+      "translation_quote": "“Voortaan zal ik ‘langzaam zijn met afslaan’”; “‘Langzaam zijn met afslaan’ zorgde ervoor dat ik geen onnodige afritten nam”"
+    }
+  ],
+  "finished_at": "2026-12-09T00:09:11+00:00",
   "id": "cb6b7eddd1c8ef945e32a4effec16eaf",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "nld",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/08f1d7b006174de95c58b7cee4666b76df032c24fad3ef52c14d2b11a4505ea4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.089569,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6-luna"

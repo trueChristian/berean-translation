@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "538a0b18-f709-4c1a-8354-35c1b031a895",
+    "response_id": "chatcmpl-EsyyEhJn90CVbys1zDVWGR2sCeSuU",
+    "usage": {
+      "completion_tokens": 326,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12346,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11243,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12672
+    }
+  },
+  "received_at": "2026-12-09T00:09:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Introdução editorial, terceiro parágrafo",
+        "severity": "minor",
+        "source_quote": "“reader be warned—Judson holds nothing back”",
+        "suggested_fix": "«leitor, fica o aviso — Judson não poupa palavras»",
+        "translation_quote": "«leitor, fica o aviso —, saiba que Judson não poupa palavras»"
+      },
+      {
+        "location": "Introdução editorial, segundo parágrafo",
+        "severity": "minor",
+        "source_quote": "“like none other”",
+        "suggested_fix": "«como nenhum outro»",
+        "translation_quote": "«como nenhum outro»"
+      },
+      {
+        "location": "Carta, parágrafo iniciado «Ao estabelecer uma igreja»",
+        "severity": "major",
+        "source_quote": "“one chief obstacle in that principle of vanity, that love of dress and display”",
+        "suggested_fix": "Substituir «naquele princípio de vaidade, naquele amor pela roupa e pela ostentação» por «no princípio da vaidade, no amor pela roupa e pela ostentação».",
+        "translation_quote": "«naquele princípio de vaidade, naquele amor pela roupa e pela ostentação»"
+      },
+      {
+        "location": "Carta, parágrafo iniciado «Ao chegar a Maulmein»",
+        "severity": "major",
+        "source_quote": "“professors of religion”",
+        "suggested_fix": "Substituir «professoras de religião» por «mulheres que professam a religião».",
+        "translation_quote": "«a maioria das esposas de ministros e das professoras de religião em nossa terra natal»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

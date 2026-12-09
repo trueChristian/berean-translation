@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:24+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title, subtitle/title metadata, introductory aside, and throughout the article (including headings and quoted passages) wherever “revival” or “revived” appears\",\"severity\":\"major\",\"source_quote\":\"“REVIVAL PRAYER”; “a great revival”; “the greatest revival”; “revived church”\",\"suggested_fix\":\"Replace the repeated rendering “पुनरुत्थान” with a context-appropriate term for religious revival, such as “आध्यात्मिक जागृति” or “धार्मिक नवीनीकरण.” For example, title: “आध्यात्मिक जागृति के लिए प्रार्थना.” Make the same correction in the headings, prose, and quotations where the source means religious revival, not resurrection.\",\"translation_quote\":\"“पुनरुत्थान के लिए प्रार्थना”; “एक महान पुनरुत्थान”; “सबसे बड़े पुनरुत्थान”; “पुनर्जीवित कलीसिया”\"},{\"location\":\"Introductory aside, paragraph beginning “यीशु ने कहा”\",\"severity\":\"major\",\"source_quote\":\"“I tell you that he will avenge them speedily.”\",\"suggested_fix\":\"Translate “avenge” as vindicate or grant justice to them, rather than simply judge them; for example: “मैं तुम से कहता हूँ कि वह शीघ्र ही उन्हें न्याय दिलाएगा।”\",\"translation_quote\":\"“मैं तुम से कहता हूँ कि वह शीघ्र ही उनका न्याय करेगा।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":72}",
+    "content_bytes": 1791,
+    "content_evidence_truncated": false,
+    "content_sha256": "76ce434f1a3bc5b430c87726c052f746f69240ed7521d6157e3938295a05c2c0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 659,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 324,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11744,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10641,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12403
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

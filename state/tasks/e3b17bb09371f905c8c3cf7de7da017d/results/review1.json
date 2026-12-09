@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9b7e29a2-ccd4-4298-a374-e74265982268",
+    "response_id": "chatcmpl-Esz1lDNNJ2UD5SgxuIWYAMBhiReJD",
+    "usage": {
+      "completion_tokens": 1168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1008,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8999,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7896,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10167
+    }
+  },
+  "received_at": "2026-12-09T00:09:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Абзац, начинающийся «В такие времена мы»",
+        "severity": "minor",
+        "source_quote": "In these times we …meet with darkness in the daytime, and grope in the noonday as in the night",
+        "suggested_fix": "Заменить цитату на грамматически согласованную с «мы»: «…днем встречаем тьму и в полдень ходим ощупью, как ночью»",
+        "translation_quote": "В такие времена мы …днем встречают тьму, и в полдень ходят ощупью, как ночью"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

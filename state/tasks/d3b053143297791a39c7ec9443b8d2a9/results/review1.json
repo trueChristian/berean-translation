@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ee9ad1a0-7a8a-4f5a-9c54-83da1280877c",
+    "response_id": "chatcmpl-Esz0ytlEHZGMYUxRkIbmUpB5BKwPe",
+    "usage": {
+      "completion_tokens": 554,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3933
+    }
+  },
+  "received_at": "2026-12-09T00:09:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, fourth paragraph",
+        "severity": "minor",
+        "source_quote": "We have failed to condemn sin.",
+        "suggested_fix": "Falhamos em condenar o pecado.",
+        "translation_quote": "Não condenamos o pecado."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

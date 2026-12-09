@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cb617f2c-11e2-4375-983c-5d3db6ebda8c",
+    "response_id": "chatcmpl-Esyx5h8Fj6eKC3yinjANh5uMXjHai",
+    "usage": {
+      "completion_tokens": 684,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 480,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6323,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5220,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7007
+    }
+  },
+  "received_at": "2026-12-09T00:09:21+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Jag gick till rummet där jag bodde…”",
+        "severity": "minor",
+        "source_quote": "“I went to the room I was staying in and repented”",
+        "suggested_fix": "Replace “ångrade mig” with “omvände mig” to convey the source’s theological sense of repentance.",
+        "translation_quote": "“Jag gick till rummet där jag bodde och ångrade mig”"
+      },
+      {
+        "location": "Final Scripture quotation, Philippians 3:7–14",
+        "severity": "minor",
+        "source_quote": "“the prize of the high calling of God in Christ Jesus”",
+        "suggested_fix": "Replace “Guds kallelse till himlen” with “Guds höga kallelse” to preserve “high calling.”",
+        "translation_quote": "“Guds kallelse till himlen i Kristus Jesus”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

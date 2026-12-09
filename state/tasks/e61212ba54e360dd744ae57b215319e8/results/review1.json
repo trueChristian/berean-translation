@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5b36ff02-66bc-465e-b3fa-07353eb260ad",
+    "response_id": "chatcmpl-EsyxJ9NCUjzgKr6rrDeSEMSFjFAr1",
+    "usage": {
+      "completion_tokens": 574,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 492,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11340,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10237,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11914
+    }
+  },
+  "received_at": "2026-12-09T00:09:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A Guided Tour Through Heaven",
+        "suggested_fix": "آسمان کی ایک رہنمائی شدہ سیر",
+        "translation_quote": "آسمان کی رہنمائی کے ساتھ سیر"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

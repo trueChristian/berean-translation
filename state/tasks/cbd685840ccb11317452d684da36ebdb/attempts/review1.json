@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"major\",\"source_quote\":\"“a recent grave robbery of a child”\",\"suggested_fix\":\"Replace «قبر کی حالیہ بے حرمتی» with wording that conveys the robbery of the child’s grave, such as «ایک بچے کی قبر سے حال ہی میں کی گئی چوری» .\",\"translation_quote\":\"«ایک بچے کی قبر کی حالیہ بے حرمتی»\"},{\"location\":\"Second paragraph\",\"severity\":\"minor\",\"source_quote\":\"“bighorn sheep”\",\"suggested_fix\":\"Use a clear Urdu rendering such as «بڑے سینگوں والے پہاڑی مینڈھے» rather than the unclear transliteration.\",\"translation_quote\":\"«بگھڑ بھیڑیں»\"},{\"location\":\"Fifth paragraph\",\"severity\":\"minor\",\"source_quote\":\"“Gospel tracts”\",\"suggested_fix\":\"Replace «انجیل کے رسالوں» with «انجیل کے تبلیغی پمفلٹوں» to convey that these are tracts, not magazines.\",\"translation_quote\":\"«انجیل کے رسالوں»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1061,
+    "content_evidence_truncated": false,
+    "content_sha256": "6dd73aca13c17565a10bed8e5dc83328d066bbf50502b62a7b40792760b65c13",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 911,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 650,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4237,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3134,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5148
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

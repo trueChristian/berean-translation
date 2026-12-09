@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Eileen section, paragraph beginning “평소처럼 그곳에서 일하던 어느 한 주를”",
+      "severity": "minor",
+      "source_quote": "One morning I awoke at 5am feeling compelled to prayer.",
+      "suggested_fix": "어느 날 아침, 나는 기도해야 한다는 강한 마음을 느끼며 5시에 잠에서 깼다.",
+      "translation_quote": "어느 날 아침, 나는 기도해야 한다는 강한 마음을 느끼며 오전 5시에 잠에서 깼다."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

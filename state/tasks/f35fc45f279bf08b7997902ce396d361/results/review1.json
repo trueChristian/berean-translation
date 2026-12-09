@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b6cf7877-d52c-4a85-97cf-2b01aeefdd19",
+    "response_id": "chatcmpl-EsyxN8Q0bMA0glVv76MxI5v1979y8",
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3365,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2262,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4130
+    }
+  },
+  "received_at": "2026-12-09T00:09:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph; paragraph beginning “Taylor beskriver också”; introductory paragraph before the question list; question-list introduction and first question",
+        "severity": "major",
+        "source_quote": "“books available on the subject of nonresistance”; “embraced nonresistance”; “questions that are asked to nonresistant Christians”; “Why was war allowed in the Old Testament if it’s wrong for Christians?”",
+        "suggested_fix": "Use a consistent Swedish rendering of “nonresistance” that preserves the idea of not resisting, such as “icke-motstånd” or “principen om icke-motstånd,” including “kristna som tillämpar principen om icke-motstånd” in the question-list introduction. For the first question, retain the source’s wording about whether war is wrong for Christians.",
+        "translation_quote": "“böcker om icke-våldsprincipen”; “omfattade icke-våldsprincipen”; “kristna som följer icke-våldsprincipen”; “om det är fel för kristna”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

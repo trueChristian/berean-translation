@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 2",
+      "severity": "major",
+      "source_quote": "God has much to say to you young people",
+      "suggested_fix": "God heeft veel tegen jullie, jongeren, te zeggen",
+      "translation_quote": "God heeft veel tegen jullie, jongeren, te zeggen"
+    },
+    {
+      "location": "Paragraph 4, quotation of Proverbs 13:15",
+      "severity": "major",
+      "source_quote": "the way of transgressors is hard",
+      "suggested_fix": "de weg van overtreders is hard",
+      "translation_quote": "de weg van trouwelozen is hard"
+    },
+    {
+      "location": "Paragraph 8, quotation of Matthew 7:7-8",
+      "severity": "major",
+      "source_quote": "For every one that asketh receiveth",
+      "suggested_fix": "Want ieder die vraagt, ontvangt",
+      "translation_quote": "Want ieder die bidt, ontvangt"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

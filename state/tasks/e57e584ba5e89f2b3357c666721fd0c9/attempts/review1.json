@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo que comienza «Al llegar a Maulmein…»\",\"severity\":\"major\",\"source_quote\":\"“She enjoined it on me never to part with them as long as I lived, but to wear them as a memorial of her.”\",\"suggested_fix\":\"Ajustar el sujeto y el destinatario para conservar que la madre había pedido a su hija que no se separara de las cuentas: «Su madre le había pedido que nunca se separara de ellas mientras viviera, sino que las llevara como recuerdo suyo».\" ,\"translation_quote\":\"«Me había instado a no separarme nunca de ellas mientras viviera, sino a llevarlas como recuerdo suyo».\"},{\"location\":\"Sección «Decisión», desde «Gracias a Dios, las veo…» hasta el final del tercer párrafo de esta sección\",\"severity\":\"major\",\"source_quote\":\"«What shall we do next?—An important question, deserving serious consideration. The ornaments you are removing…»; el discurso citado continúa por los párrafos siguientes hasta «…having never heard of the true God and the only Savior!»\",\"suggested_fix\":\"Conservar abierto el discurso directo después de «¿Qué haremos ahora?» y mantener dentro de las comillas el texto citado hasta «…sin haber oído jamás hablar del Dios verdadero y del único Salvador»; ajustar también el inicio del párrafo siguiente para que siga siendo parte de ese discurso.\",\"translation_quote\":\"«¿Qué haremos ahora?». Una pregunta importante, que merece seria consideración. Los adornos que se están quitando…»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1549,
+    "content_evidence_truncated": false,
+    "content_sha256": "79b045ae1ee6211920b7420dc6aeb71a6dbfd840a4f5067604996414093a9c67",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 866,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13384
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

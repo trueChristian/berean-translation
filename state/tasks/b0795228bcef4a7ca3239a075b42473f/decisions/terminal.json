@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Πρόσφατα μίλησα»",
+      "severity": "minor",
+      "source_quote": "based on Colossians 3:1–14",
+      "suggested_fix": "με βάση το Κολοσσαείς 3:1–14",
+      "translation_quote": "με βάση το Κολοσσαείς 3:1–14"
+    },
+    {
+      "location": "HTML, paragraph beginning «Ο Δρ. Σαντιάγο καθόταν»",
+      "severity": "minor",
+      "source_quote": "Dr. Santiago was sitting near the front.",
+      "suggested_fix": "Ο Δρ. Σαντιάγο καθόταν κοντά στο μπροστινό μέρος.",
+      "translation_quote": "Ο Δρ. Σαντιάγο καθόταν κοντά μπροστά."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

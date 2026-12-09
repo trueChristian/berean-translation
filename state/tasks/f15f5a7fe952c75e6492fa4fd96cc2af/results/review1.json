@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "375fa51b-ed14-411d-bf34-8162e78004fc",
+    "response_id": "chatcmpl-Esyx9JC36s1waymtk1m4eQ0EOO6gV",
+    "usage": {
+      "completion_tokens": 579,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 504,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10256,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11938
+    }
+  },
+  "received_at": "2026-12-09T00:09:36+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "source-note, imprint line",
+        "severity": "minor",
+        "source_quote": "Robert Lehigh, Editor",
+        "suggested_fix": "Robert Lehigh, संपादक",
+        "translation_quote": "Robert Lehigh, Editor"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

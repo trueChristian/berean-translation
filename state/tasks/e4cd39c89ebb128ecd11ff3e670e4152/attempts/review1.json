@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article, „…Liebe“ section\",\"severity\":\"minor\",\"source_quote\":\"“the way of a young man with a maid”\",\"suggested_fix\":\"Replace „einer Jungfrau“ with „einer jungen Frau“ to avoid implying virginity, which the source does not specify.\",\"translation_quote\":\"„den Weg eines jungen Mannes zu einer Jungfrau“\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 402,
+    "content_evidence_truncated": false,
+    "content_sha256": "62b03aac304ff5c41ab0d05071cd3099be7e6629fbf7905d0d07b3a46a332684",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 881,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 766,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9025,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7922,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9906
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

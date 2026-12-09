@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "de48b894-ff7c-4eff-9a36-00031dd7e560",
+    "response_id": "chatcmpl-Esyx3mtjBULbtqrixm2FOd1lM6lqT",
+    "usage": {
+      "completion_tokens": 645,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 465,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3974,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2871,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4619
+    }
+  },
+  "received_at": "2026-12-09T00:09:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza beginning “Your life is short”",
+        "severity": "major",
+        "source_quote": "And when an age is but a day,",
+        "suggested_fix": "En wanneer ’n tydperk maar ’n dag is,",
+        "translation_quote": "En wanneer ’n eeu maar ’n dag is,"
+      },
+      {
+        "location": "Final paragraph",
+        "severity": "major",
+        "source_quote": "help his parents and siblings learn Swahili and African life.",
+        "suggested_fix": "om sy ouers en broers en susters te help om Swahili en die lewe in Afrika te leer.",
+        "translation_quote": "om sy ouers en broers en susters te help om Swahili en die Afrikaanse leefwyse te leer."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "פסקה 11: ההנחיה על צניעות בלבוש",
+      "severity": "major",
+      "source_quote": "Lydia, protect your daughter’s reserve.",
+      "suggested_fix": "לידיה, שמרי על צניעותה של בתך.",
+      "translation_quote": "לידיה, שמרי על צניעותה ועל פרטיותה של בתך."
+    },
+    {
+      "location": "פסקה 13: הוראה מה ללמד את הבת לזהות",
+      "severity": "major",
+      "source_quote": "teach her what evil men can do and what to watch for.",
+      "suggested_fix": "למדי אותה מה גברים רעים עלולים לעשות ולמה עליה לשים לב.",
+      "translation_quote": "לכן למדי אותה מה גברים רעים עלולים לעשות ועל מה עליה להיזהר."
+    },
+    {
+      "location": "פסקה 14: האופן שבו הבת הולכת בעקבות ישוע",
+      "severity": "major",
+      "source_quote": "You are guiding her towards Jesus so she can have a personal encounter with Him and begin her own journey.",
+      "suggested_fix": "את מדריכה אותה אל ישוע כדי שתוכל לפגוש אותו באופן אישי ולהתחיל במסע משלה.",
+      "translation_quote": "את מדריכה אותה אל ישוע כדי שתוכל לפגוש אותו באופן אישי ולהתחיל במסע משלה."
+    },
+    {
+      "location": "פסקה 15: התלות של הבת באמה",
+      "severity": "major",
+      "source_quote": "Like me with my mother when I was 15, so likewise, your daughter is depending on you to make the difference in her life.",
+      "suggested_fix": "כפי שאני הייתי תלויה באמי כשהייתי בת 15, כך גם בתך תלויה בך שתשפיעי על חייה.",
+      "translation_quote": "כפי שאני הייתי תלויה באמי כשהייתי בת 15, כך גם בתך תלויה בך שתשני את חייה."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

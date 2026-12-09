@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "29de2d8a-6eae-454c-9c1c-50f55b91ae6d",
+    "response_id": "chatcmpl-EsyyWs9x5iPlY8P31vpI4wcHoZrXC",
+    "usage": {
+      "completion_tokens": 593,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 499,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2362
+    }
+  },
+  "received_at": "2026-12-09T00:09:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "القصيدة، المقطع الثاني، السطر الثالث",
+        "severity": "minor",
+        "source_quote": "And lead me to Jesus for peace,",
+        "suggested_fix": "واهدني إلى يسوع، فأجد السلام،",
+        "translation_quote": "واهدني إلى يسوع، فنجد السلام،"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

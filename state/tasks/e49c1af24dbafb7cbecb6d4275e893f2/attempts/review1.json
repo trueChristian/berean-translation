@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:26+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"Thank you for keeping us busy with your requests!\",\"suggested_fix\":\"Asanteni kwa kutupa shughuli nyingi kupitia maombi yenu!\",\"translation_quote\":\"Asanteni kwa kutuweka busy kwa maombi yenu!\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 324,
+    "content_evidence_truncated": false,
+    "content_sha256": "bd570acd010da1c86368cdcc2b9d3e6f79ebb4d1e3509ae043133320aac7ac41",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 434,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5046
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML، پیراگراف 10 (حیا اور لباس)\",\"severity\":\"major\",\"source_quote\":\"Don’t trade her modest reserve for faddish clothes even if it’s only for bed.\",\"suggested_fix\":\"اس کی حیا کو فیشن کے پیچھے قربان نہ کریں، خواہ وہ کپڑے صرف سونے کے لیے ہی کیوں نہ ہوں۔\",\"translation_quote\":\"اسے سونے کے وقت بھی فیشن کے پیچھے اس کی حیا سے دست بردار نہ ہونے دیں۔\"},{\"location\":\"HTML، پیراگراف 12 (بنیادی حقائقِ زندگی)\",\"severity\":\"major\",\"source_quote\":\"Teach her the beauty of God’s plan for marriage and raising a family in simple words that she can grasp, starting from a young age and adding to it as she grows.\",\"suggested_fix\":\"شادی اور خاندان کی پرورش کے لیے خدا کے منصوبے کی خوب صورتی اسے ایسے سادہ الفاظ میں سکھائیں جنہیں وہ سمجھ سکے؛ یہ تعلیم کم عمری ہی سے شروع کریں اور اس کے بڑھنے کے ساتھ اس میں مزید باتیں شامل کرتے جائیں۔\",\"translation_quote\":\"شادی اور خاندان کی پرورش کے بارے میں خدا کے منصوبے کی خوب صورتی اسے سادہ الفاظ میں سکھائیں جنہیں وہ سمجھ سکے؛ کم عمری سے شروع کریں اور اس کے بڑھنے کے ساتھ ساتھ مزید باتیں شامل کرتے جائیں۔\"},{\"location\":\"عنوان\",\"severity\":\"minor\",\"source_quote\":\"Dear Lydia,\",\"suggested_fix\":\"پیاری لیڈیا،\",\"translation_quote\":\"پیاری لیڈیا،\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 1744,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f122b6cf7b0d7a8894b0fcd220864e8960bccc224bc0cb0934aeb0f3b3721de",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 351,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6406
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

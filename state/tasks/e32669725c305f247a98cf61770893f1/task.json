@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,38 @@
         },
         "total_tokens": 6925
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 607,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 443,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 7279,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6176,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7886
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Isso contrasta com a visão evangélica”",
+      "severity": "major",
+      "source_quote": "“his sins are deducted from his account, and Christ’s righteousness is credited to his account instead”",
+      "suggested_fix": "Replace “seus pecados são debitados de sua conta e a justiça de Cristo é creditada em seu lugar” with “seus pecados são subtraídos de sua conta, e a justiça de Cristo é creditada em sua conta em seu lugar.”",
+      "translation_quote": "“seus pecados são debitados de sua conta e a justiça de Cristo é creditada em seu lugar”"
+    }
+  ],
   "id": "e32669725c305f247a98cf61770893f1",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "por",
@@ -120,11 +147,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/0c4240d856567d726d222b251dc6cb4b7be7a9daee43cfa9e82e462dcf8a6684.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +167,7 @@
     "total_reserved_usd": 0.08966,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "b81293dea8be7ab1cc793b5997be7a5f75f9cbeb5c2b5b44240a59048215a10f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"마지막 문단\",\"severity\":\"major\",\"source_quote\":\"each one, prepared or not, has an appointment with God\",\"suggested_fix\":\"때가 늦었다는 것과 준비되었든 그렇지 않든 모든 사람이 하나님 앞에 설 날이 있다는 사실을 깨닫게 하시기를 바랍니다.\",\"translation_quote\":\"준비되었든 그렇지 않든 모든 사람이 하나님 앞에 설 약속이 있다는 사실\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 488,
+    "content_evidence_truncated": false,
+    "content_sha256": "4c0cc9c3ae7c749336225b820dd093150e34f0ceb24d472a0259487eb554bbd1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 586,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3403,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2300,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4118
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

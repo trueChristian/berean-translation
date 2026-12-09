@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5e7541e0-7bd4-4e73-9cbe-eccd465cded6",
+    "response_id": "chatcmpl-EsywtjXRMAVu4xMT0mMT8WZMOKrQZ",
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6518
+    }
+  },
+  "received_at": "2026-12-09T00:09:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo sobre las condenas de Ken Miller",
+        "severity": "major",
+        "source_quote": "The laws that led to Ken’s convictions weren’t even laws five years ago.",
+        "suggested_fix": "Las leyes que llevaron a las condenas de Ken ni siquiera eran leyes hace cinco años.",
+        "translation_quote": "Las leyes que llevaron a las condenas de Ken ni siquiera existían hace cinco años."
+      },
+      {
+        "location": "Párrafo sobre la detención de Bonhoeffer",
+        "severity": "major",
+        "source_quote": "Bonhoeffer was arrested and executed as a spy in a conspiracy attempt to kill Hitler.",
+        "suggested_fix": "Finalmente, Bonhoeffer fue arrestado y ejecutado como espía por su participación en una conspiración para matar a Hitler.",
+        "translation_quote": "Finalmente, Bonhoeffer fue arrestado y ejecutado por ser espía en una conspiración para matar a Hitler."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

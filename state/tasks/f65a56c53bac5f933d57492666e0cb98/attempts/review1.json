@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第二段，箴言前的但以理书引文\",\"severity\":\"major\",\"source_quote\":\"“But Daniel purposed in his heart that he would not defile himself…”\",\"suggested_fix\":\"将引文改为“但以理立志，不以自己玷污自己……”（并删除重复的“但”）；不要在原文省略号处补入王的膳和酒。\",\"translation_quote\":\"“但但以理立志，不以王的膳和王所饮的酒玷污自己……”\"},{\"location\":\"第九段，约翰一书 5:14-15 引文\",\"severity\":\"major\",\"source_quote\":\"“And this is the confidence that we have in him, that, if we ask any thing according to his will, he heareth us”\",\"suggested_fix\":\"在引文开头补上原文意思：“我们对他所存的坦然无惧是……”，例如：“我们对他所存的坦然无惧是：若照他的旨意求什么，他就听我们……”\",\"translation_quote\":\"“我们若照他的旨意求什么，他就听我们”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1009,
+    "content_evidence_truncated": false,
+    "content_sha256": "0d888c8fc947aceba2c17c0433d3a79d709d02e53357042447bf498255c9cae4",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 895,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5180,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4077,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6075
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

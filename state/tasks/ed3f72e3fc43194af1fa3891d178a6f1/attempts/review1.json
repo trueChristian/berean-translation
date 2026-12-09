@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:34+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML অনুচ্ছেদ: “প্রভু আমাকে পরিত্রাণ দেওয়ার…”\",\"severity\":\"major\",\"source_quote\":\"“a couple years after the Lord saved me and I was born again”\",\"suggested_fix\":\"“প্রভু আমাকে পরিত্রাণ দেওয়ার এবং আমার নতুন জন্ম লাভের কয়েক বছর পর”\",\"translation_quote\":\"“প্রভু আমাকে পরিত্রাণ দেওয়ার এবং আমি নতুন জন্ম লাভ করার কয়েক বছর পর”\"},{\"location\":\"HTML অনুচ্ছেদ: “প্রভু আমাকে পরিত্রাণ দেওয়ার…”\",\"severity\":\"major\",\"source_quote\":\"“as long as they were ‘Christian’ and had no bad language or immodesty”\",\"suggested_fix\":\"“যদি সেগুলো ‘খ্রিস্টীয়’ হয় এবং তাতে অশ্লীল ভাষা বা অশালীনতা না থাকে”\",\"translation_quote\":\"“যদি সেগুলো ‘খ্রিস্টীয়’ হয় এবং তাতে অশ্লীল ভাষা বা অশালীনতা না থাকে”\"},{\"location\":\"HTML অনুচ্ছেদ: “প্রভু আমাকে বই পড়ে…”\",\"severity\":\"major\",\"source_quote\":\"“or that I was busy about my Father’s business, whether in prayer, meditation, study of His Word, learning from the lives of men and women who loved Him and were faithful to the end, and such things?”\",\"suggested_fix\":\"“নাকি আমি আমার পিতার কাজে ব্যস্ত ছিলাম—প্রার্থনা, ধ্যান, তাঁর বাক্য অধ্যয়ন, তাঁকে ভালোবেসে শেষ পর্যন্ত বিশ্বস্ত থাকা নারী-পুরুষদের জীবন থেকে শেখা, এবং এ ধরনের কাজে?”\",\"translation_quote\":\"“এটা, নাকি প্রার্থনা, ধ্যান, তাঁর বাক্য অধ্যয়ন, তাঁকে ভালোবেসে শেষ পর্যন্ত বিশ্বস্ত থাকা নারী-পুরুষদের জীবন থেকে শেখা, এবং এ ধরনের কাজে আমার পিতার কাজে ব্যস্ত ছিলাম—এটা?”\"},{\"location\":\"HTML অনুচ্ছেদ: “এখনও অনেক সময় দেখি…”\",\"severity\":\"major\",\"source_quote\":\"“So much more time that I yet need to redeem and stop wasting.”\",\"suggested_fix\":\"“আরও অনেক সময় আছে, যেটিকে আমার এখনও কাজে লাগাতে হবে এবং নষ্ট করা বন্ধ করতে হবে।”\",\"translation_quote\":\"“আরও অনেক সময় আছে, যা আমার এখনও কাজে লাগানো ও নষ্ট করা বন্ধ করা দরকার।”\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 3308,
+    "content_evidence_truncated": false,
+    "content_sha256": "5e6a9f00696434c71e45d7c32c7fd7f5fdebf504cce2a41e36b36593151d4854",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 526,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6834,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5731,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7360
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

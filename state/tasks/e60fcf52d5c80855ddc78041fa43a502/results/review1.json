@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aca73501-6a44-45af-8b16-ac164799e085",
+    "response_id": "chatcmpl-EsyxlMs3yvs5YKTUaYy0VfyuvAnqa",
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2428,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1325,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3070
+    }
+  },
+  "received_at": "2026-12-09T00:09:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "তৃতীয় প্রশ্ন",
+        "severity": "minor",
+        "source_quote": "Do I confidentially pass on to another what was told to me in confidence?",
+        "suggested_fix": "কেউ আমাকে বিশ্বাস করে গোপনে যা বলেছে, তা কি আমি অন্য কাউকে গোপনে বলে দিই?",
+        "translation_quote": "কেউ আমাকে গোপনে যা বলেছে, তা কি আমি গোপনীয়তা বজায় রাখার কথা বলে অন্য কাউকে জানিয়ে দিই?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

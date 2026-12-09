@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 2\",\"severity\":\"major\",\"source_quote\":\"God has much to say to you young people\",\"suggested_fix\":\"God heeft veel tegen jullie, jongeren, te zeggen\",\"translation_quote\":\"God heeft veel tegen jullie, jongeren, te zeggen\"},{\"location\":\"Paragraph 4, quotation of Proverbs 13:15\",\"severity\":\"major\",\"source_quote\":\"the way of transgressors is hard\",\"suggested_fix\":\"de weg van overtreders is hard\",\"translation_quote\":\"de weg van trouwelozen is hard\"},{\"location\":\"Paragraph 8, quotation of Matthew 7:7-8\",\"severity\":\"major\",\"source_quote\":\"For every one that asketh receiveth\",\"suggested_fix\":\"Want ieder die vraagt, ontvangt\",\"translation_quote\":\"Want ieder die bidt, ontvangt\"}],\"findings_complete\":true,\"passed\":false,\"score\":89}",
+    "content_bytes": 762,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4a3ec4c2f8c061b4fa2b71c4e0e9fc47d079db7d393912aa809777085ab67b2",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4112,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6071
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

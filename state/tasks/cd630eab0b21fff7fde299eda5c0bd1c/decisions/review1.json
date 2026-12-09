@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "his household was huge",
+      "suggested_fix": "sua casa era cheia de gente",
+      "translation_quote": "sua casa, enorme"
+    },
+    {
+      "location": "HTML, paragraph beginning “Salomão não encontrou solução”",
+      "severity": "minor",
+      "source_quote": "the woman, whose heart is snares and nets",
+      "suggested_fix": "a mulher cujo coração está cheio de laços e redes",
+      "translation_quote": "a mulher cujo coração são laços e redes"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

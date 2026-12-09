@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6e48fb4c-bb83-4e62-a00f-4f0956220f59",
+    "response_id": "chatcmpl-EsyxX2RwwSowtAtFTK14DEtJhz4Ps",
+    "usage": {
+      "completion_tokens": 494,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 328,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2455
+    }
+  },
+  "received_at": "2026-12-09T00:09:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "went to do his chores in the barn",
+        "suggested_fix": "...جب تیمتھی اپنے کام کرنے کے لیے فارم کے گودام میں گئے...",
+        "translation_quote": "جب تیمتھی اپنے کام کرنے کے لیے اصطبل میں گئے"
+      },
+      {
+        "location": "HTML paragraph 4",
+        "severity": "minor",
+        "source_quote": "seeking direction for his life",
+        "suggested_fix": "...اپنی زندگی کے لیے رہنمائی مانگتے ہوئے دعا اور غوروفکر کر رہے تھے۔",
+        "translation_quote": "اپنے لیے رہنمائی مانگتے ہوئے دعا اور غوروفکر کر رہے تھے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

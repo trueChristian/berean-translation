@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7163f122-9294-475c-b846-b04c6024469d",
+    "response_id": "chatcmpl-EsyxpFAOg4Zj5vV4ESwPu8dWvqdGT",
+    "usage": {
+      "completion_tokens": 666,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7638,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6535,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8304
+    }
+  },
+  "received_at": "2026-12-09T00:08:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, section 1, paragraph beginning “So, I wiggled my 53-foot trailer…”",
+        "severity": "minor",
+        "source_quote": "“So, I wiggled my 53-foot trailer around the cobblestone streets…”",
+        "suggested_fix": "Replace “Así que hice maniobrar mi remolque de 53 pies” with “Así que maniobré mi remolque de 53 pies” for natural, grammatical Spanish.",
+        "translation_quote": "“Así que hice maniobrar mi remolque de 53 pies por las calles adoquinadas…”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

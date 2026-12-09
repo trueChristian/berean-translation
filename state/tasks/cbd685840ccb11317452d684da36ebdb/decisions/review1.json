@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph",
+      "severity": "major",
+      "source_quote": "“a recent grave robbery of a child”",
+      "suggested_fix": "Replace «قبر کی حالیہ بے حرمتی» with wording that conveys the robbery of the child’s grave, such as «ایک بچے کی قبر سے حال ہی میں کی گئی چوری» .",
+      "translation_quote": "«ایک بچے کی قبر کی حالیہ بے حرمتی»"
+    },
+    {
+      "location": "Second paragraph",
+      "severity": "minor",
+      "source_quote": "“bighorn sheep”",
+      "suggested_fix": "Use a clear Urdu rendering such as «بڑے سینگوں والے پہاڑی مینڈھے» rather than the unclear transliteration.",
+      "translation_quote": "«بگھڑ بھیڑیں»"
+    },
+    {
+      "location": "Fifth paragraph",
+      "severity": "minor",
+      "source_quote": "“Gospel tracts”",
+      "suggested_fix": "Replace «انجیل کے رسالوں» with «انجیل کے تبلیغی پمفلٹوں» to convey that these are tracts, not magazines.",
+      "translation_quote": "«انجیل کے رسالوں»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

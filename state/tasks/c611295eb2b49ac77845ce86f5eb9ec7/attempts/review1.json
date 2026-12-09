@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Όταν η κόρη σου μεγαλώσει αρκετά…»\",\"severity\":\"major\",\"source_quote\":\"Is your daughter’s job helping her to develop a spirit of contentment and service or is the extra money a stumbling block to her?\",\"suggested_fix\":\"Replace «πνεύμα αρκούντως και προσφοράς» with «πνεύμα ικανοποίησης και προσφοράς» so the phrase conveys contentment and service.\",\"translation_quote\":\"Τη βοηθά η δουλειά της να καλλιεργήσει πνεύμα αρκούντως και προσφοράς ή μήπως τα επιπλέον χρήματα γίνονται παγίδα γι’ αυτήν;\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 795,
+    "content_evidence_truncated": false,
+    "content_sha256": "7762d85b31abfa45d894a5ddc063b9358751537916c10c10b806887f2da12f3e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 759,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6627,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5524,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7386
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

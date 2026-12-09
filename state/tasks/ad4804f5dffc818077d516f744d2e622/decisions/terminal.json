@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, opening paragraph, Revelation 3:15–16 quotation",
+      "severity": "minor",
+      "source_quote": "“I know thy works, that thou art neither cold nor hot : I would thou wert cold or hot.”",
+      "suggested_fix": "Replace “ya kuwa hu baridi wala hu moto; ingekuwa heri kama ungekuwa baridi au moto” with “ya kuwa wewe si baridi wala si moto; laiti ungekuwa baridi au moto”.",
+      "translation_quote": "“Nayajua matendo yako, ya kuwa hu baridi wala hu moto; ingekuwa heri kama ungekuwa baridi au moto.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

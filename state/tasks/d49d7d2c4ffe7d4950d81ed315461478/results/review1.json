@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a6c274ae-f8a3-4617-8583-59f8608cea75",
+    "response_id": "chatcmpl-Esz1KMOTFeu3a3tkotNabKKPpvxv0",
+    "usage": {
+      "completion_tokens": 401,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 290,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3384,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2281,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3785
+    }
+  },
+  "received_at": "2026-12-09T00:09:18+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "आठवाँ अनुच्छेद",
+        "severity": "minor",
+        "source_quote": "I saw my brother trudging through the snow with the sled",
+        "suggested_fix": "मैंने अपने भाई को स्लेज के साथ बर्फ़ में से धीरे-धीरे चलते हुए देखा",
+        "translation_quote": "मैंने अपने भाई को स्लेज के साथ बर्फ़ में से trudging करते देखा"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

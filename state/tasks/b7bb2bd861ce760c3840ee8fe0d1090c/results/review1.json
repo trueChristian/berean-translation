@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "288285e3-edf4-40d7-956f-482458c49e79",
+    "response_id": "chatcmpl-EsyxB3tqzEtfd4RDNYcXMN206z5zL",
+    "usage": {
+      "completion_tokens": 366,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8538
+    }
+  },
+  "received_at": "2026-12-09T00:09:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Body, paragraph beginning “The next day the story quickly is told”",
+        "severity": "major",
+        "source_quote": "“I don’t know” then it could have changed everything.",
+        "suggested_fix": "«Sijui» kama angejibu hivyo, mambo yote yangeweza kuwa tofauti.",
+        "translation_quote": "Kama mtu wa kwanza angejibu tu, “Sijui,” mambo yote yangeweza kubadilika."
+      },
+      {
+        "location": "Body, paragraph beginning “I have marveled at how in Genesis 45”",
+        "severity": "major",
+        "source_quote": "After many years of thinking that animals mauled his beloved son",
+        "suggested_fix": "Baada ya miaka mingi ya kufikiri kwamba wanyama walimrarua mwanawe mpendwa",
+        "translation_quote": "Baada ya miaka mingi ya kufikiri kwamba wanyama walimrarua mwanawe mpendwa"
+      },
+      {
+        "location": "Body, paragraph beginning “I have marveled at how in Genesis 45”",
+        "severity": "major",
+        "source_quote": "the coat of many colors—all torn and bloody",
+        "suggested_fix": "kanzu ya rangi nyingi—ikiwa imechanika na kuwa na damu",
+        "translation_quote": "kanzu ya rangi nyingi—imechanika na kuwa na damu kila mahali"
+      },
+      {
+        "location": "Body, paragraph beginning “This is the main reason that social media”",
+        "severity": "major",
+        "source_quote": "a young man decided to create a social media website",
+        "suggested_fix": "kijana mmoja aliamua kuunda tovuti ya mitandao ya kijamii",
+        "translation_quote": "kijana mmoja aliamua kuunda tovuti ya mtandao wa kijamii"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

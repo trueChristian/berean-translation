@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1215a02f-e4a5-4524-8579-7fee65681c9b",
+    "response_id": "chatcmpl-Esywz3rQM8HKCyG8aPfK0ubLOWGQU",
+    "usage": {
+      "completion_tokens": 597,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 503,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1790,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 687,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2387
+    }
+  },
+  "received_at": "2026-12-09T00:09:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第二节第二行",
+        "severity": "minor",
+        "source_quote": "The blood of atonement apply;",
+        "suggested_fix": "求你将赎罪的宝血涂抹在我身上；",
+        "translation_quote": "求你施行赎罪的宝血；"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

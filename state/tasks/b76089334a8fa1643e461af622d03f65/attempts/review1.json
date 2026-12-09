@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"A Guided Tour Through Heaven\",\"suggested_fix\":\"천국으로의 안내 여행\",\"translation_quote\":\"천국 안내 여행\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 241,
+    "content_evidence_truncated": false,
+    "content_sha256": "de234f85980e770b73458d58d611bdedc4787ebf8385b4324f7ae205dc99cbe8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 834,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 759,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11156,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10053,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11990
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

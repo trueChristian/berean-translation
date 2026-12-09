@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d974605-a06d-4e9b-94ad-e673014ecc52",
+    "response_id": "chatcmpl-EsyxArCPQkuvCYsq64tkmGKO18ady",
+    "usage": {
+      "completion_tokens": 615,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3070,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1967,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3685
+    }
+  },
+  "received_at": "2026-12-09T00:09:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "“liberty [freedom]”",
+        "suggested_fix": "Use «…dove c’è lo Spirito del Signore, c’è libertà [liberazione] –2 Corinzi 3:17.»",
+        "translation_quote": "«…dove c’è lo Spirito del Signore, c’è libertà [libertà] –2 Corinzi 3:17.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

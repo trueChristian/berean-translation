@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:50+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 16245
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 745,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16599,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15496,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17344
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraaf wat begin “So voordat jy daardie keuse gemaak het”",
+      "severity": "minor",
+      "source_quote": "“and it was a place you didn’t really want to end up at spiritually”",
+      "suggested_fix": "Vervang “—and dit was nie ’n plek” met “—en dit was nie ’n plek”.",
+      "translation_quote": "“waarheen jy op pad was—and dit was nie ’n plek waar jy geestelik wou eindig nie”"
+    },
+    {
+      "location": "Paragraaf oor die Heiligheids-kerke en die Heilsleër",
+      "severity": "minor",
+      "source_quote": "“where they would ‘set up shop’ in the roughest parts of the cities”",
+      "suggested_fix": "Vervang “hulle hulle ‘neste gemaak’ het” met “hulle hulle daar gevestig het”.",
+      "translation_quote": "“toe hulle hulle ‘neste gemaak’ het in die rofste dele van die stede”"
+    }
+  ],
+  "finished_at": "2026-12-09T00:09:33+00:00",
   "id": "ed0a72709b49979b85e0fb46b0cc0ebf",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "afr",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/30da25821851c37cff0be3d35668f43841bd59e61a4e560b456703a78dbad08a.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.131397,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "08c1e02575841e3a8c7274c189c725e3ed30985f1d0918a888f8df5119133511",
   "translation_model_actual": "gpt-6-luna"

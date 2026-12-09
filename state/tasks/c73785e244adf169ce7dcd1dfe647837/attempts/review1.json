@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"He pastors a mega church\",\"suggested_fix\":\"Replace «meg iglesia» with «megaiglesia».\",\"translation_quote\":\"Es pastor de una meg iglesia\"},{\"location\":\"HTML, paragraph 7\",\"severity\":\"minor\",\"source_quote\":\"“Do you feel Jesus precious?”\",\"suggested_fix\":\"Use «¿Sientes que Jesús es precioso?» to express that Jesus is precious to him.\",\"translation_quote\":\"«¿Sientes precioso a Jesús?»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 533,
+    "content_evidence_truncated": false,
+    "content_sha256": "c0e0d44c0dad6825e8c9d493526e6f21752e45eec8a9e01bc0234c78122f6ad7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 772,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5764,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4661,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6536
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

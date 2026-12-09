@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Main article, paragraph beginning «Η υπακοή του «πρέπει» είναι ατελής»\",\"severity\":\"minor\",\"source_quote\":\"“Want to” obedience strives for and attains perfection, and for that reason the Father cannot reject him.\",\"suggested_fix\":\"Clarify that the Father cannot reject the person who obeys willingly, for example: «…και γι’ αυτό ο Πατέρας δεν μπορεί να απορρίψει εκείνον που υπακούει έτσι.»\",\"translation_quote\":\"«Η υπακοή του «θέλω» αγωνίζεται για την τελειότητα και την πετυχαίνει, και γι’ αυτό ο Πατέρας δεν μπορεί να την απορρίψει.»\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 818,
+    "content_evidence_truncated": false,
+    "content_sha256": "0d5d6040ec91b9d5a93c31bfb117ab58099a34ab2bb85406a033173fc16f9192",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1021,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8071,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6968,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9092
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

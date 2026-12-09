@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"the teachings of Christ have taken a remarkably minor perspective\",\"suggested_fix\":\"I moderne evangelikal teologi har Kristi lære blitt tillagt bemerkelsesverdig liten betydning – den ses som om den er «langt unna», som når man ser på den gjennom en kikkert baklengs.\",\"translation_quote\":\"I moderne evangelikal teologi har Kristi lære fått et bemerkelsesverdig lite perspektiv – den ses som om den er «langt unna», som når man ser på den gjennom en kikkert baklengs.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 615,
+    "content_evidence_truncated": false,
+    "content_sha256": "478321faf030f7806e53c4321784300d435201719b055b65809c291e906a3b62",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 537,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 380,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2213,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1110,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2750
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

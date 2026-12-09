@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e7b7aac5-5519-42f0-b25e-88d6dbe79b21",
+    "response_id": "chatcmpl-EsyxqbfqlKYe1vkfjVmP7AJWTyEW8",
+    "usage": {
+      "completion_tokens": 749,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 488,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6397
+    }
+  },
+  "received_at": "2026-12-09T00:08:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Галатам 5:22–26, цитата",
+        "severity": "major",
+        "source_quote": "“long-suffering, gentleness, goodness, faith, meekness, temperance”",
+        "suggested_fix": "Заменить соответствующий фрагмент цитаты на «долготерпение, кротость, благость, вера, кротость, воздержание»; точнее передать исходное перечисление, не заменяя gentleness на «милосердие».",
+        "translation_quote": "«долготерпение, благость, милосердие, вера, кротость, воздержание»"
+      },
+      {
+        "location": "Исайя 30:18, цитата",
+        "severity": "major",
+        "source_quote": "“and therefore will he be exalted”",
+        "suggested_fix": "Заменить «и потому ещё удерживается, чтобы сжалиться над вами» на формулировку, передающую исходное значение: «и потому Он будет превознесён».",
+        "translation_quote": "«и потому ещё удерживается, чтобы сжалиться над вами»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

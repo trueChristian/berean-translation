@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "Artículo, párrafo que empieza «El «tener que» se fija…»",
+      "severity": "minor",
+      "source_quote": "“The ‘want to’ is concerned as well about the inner witness and the Spirit.”",
+      "suggested_fix": "Cambiar «le preocupa el testimonio interior» por «también presta atención al testimonio interior» para evitar la posible lectura de preocupación ansiosa.",
+      "translation_quote": "«Al «querer» también le preocupa el testimonio interior y el Espíritu.»"
+    },
+    {
+      "location": "Artículo, sección ««Querer» frente a «tener que»», párrafo sobre dar limosna",
+      "severity": "minor",
+      "source_quote": "“It also gives alms in a manner that the left hand does not know what the right has done.”",
+      "suggested_fix": "Reemplazar «da limosna de manera que» por «da limosna de tal modo que» o «da limosna de manera que la mano izquierda no sepa lo que ha hecho la derecha», conservando la construcción idiomática completa.",
+      "translation_quote": "«También da limosna de manera que la mano izquierda no sepa lo que ha hecho la derecha.»"
+    },
+    {
+      "location": "Recuadro, primer párrafo",
+      "severity": "major",
+      "source_quote": "“if suddenly a law would be made that everyone must partake of biking”",
+      "suggested_fix": "Cambiar «se aprobara una ley que obligara a todos a practicar el ciclismo» por «se aprobara de repente una ley que obligara a todos a andar en bicicleta», sin añadir que la ley necesariamente obligaría a practicar una actividad deportiva.",
+      "translation_quote": "«si de pronto se aprobara una ley que obligara a todos a practicar el ciclismo»"
+    },
+    {
+      "location": "Recuadro, segundo y cuarto párrafos",
+      "severity": "major",
+      "source_quote": "“He doesn’t ‘have to’ ride a bike, he ‘gets to’!”; “the man ... ‘gets to’ pray, ‘gets to’ share his wealth, ‘gets to’ evangelize, and ‘gets to’ strip himself of his selfish pursuits.”",
+      "suggested_fix": "En estos casos, traducir «gets to» como «tiene la oportunidad de» o «puede» en el sentido de tener el privilegio de hacerlo; por ejemplo: «¡no tiene que andar en bicicleta, tiene la oportunidad de hacerlo!» y «tiene la oportunidad de orar, compartir sus bienes, evangelizar y despojarse de sus búsquedas egoístas».",
+      "translation_quote": "«¡«puede» hacerlo!»; ««puede» orar, «puede» compartir sus bienes, «puede» evangelizar y «puede» despojarse de sus búsquedas egoístas»."
+    },
+    {
+      "location": "Recuadro, último párrafo",
+      "severity": "major",
+      "source_quote": "“Do you ‘have to’ live holy, or do you ‘get to’?”",
+      "suggested_fix": "Cambiar «¿«Tienes que» vivir santamente o «puedes» hacerlo?» por «¿Tienes que vivir santamente o tienes el privilegio de hacerlo?», conservando el contraste entre obligación y oportunidad gozosa.",
+      "translation_quote": "«¿«Tienes que» vivir santamente o «puedes» hacerlo?»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d5560e75-9b10-4714-ab38-389865320b11",
+    "response_id": "chatcmpl-Esywt3FS5qZ7r43AjeWPBeq43BSW0",
+    "usage": {
+      "completion_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2251
+    }
+  },
+  "received_at": "2026-12-09T00:09:12+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, first stanza, line 5",
+        "severity": "minor",
+        "source_quote": "Disheartened with waiting so long,",
+        "suggested_fix": "Scoraggiato da un'attesa tanto lunga,",
+        "translation_quote": "Sfinito da un'attesa tanto lunga,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

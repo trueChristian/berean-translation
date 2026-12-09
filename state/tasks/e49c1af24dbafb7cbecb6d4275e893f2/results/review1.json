@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "31d4c72c-4334-4ff4-9584-75a90bd0e5de",
+    "response_id": "chatcmpl-Esz2EUUrDGFguPR4w2QprwznfyiJ3",
+    "usage": {
+      "completion_tokens": 528,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 434,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4518,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3415,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5046
+    }
+  },
+  "received_at": "2026-12-09T00:09:26+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "minor",
+        "source_quote": "Thank you for keeping us busy with your requests!",
+        "suggested_fix": "Asanteni kwa kutupa shughuli nyingi kupitia maombi yenu!",
+        "translation_quote": "Asanteni kwa kutuweka busy kwa maombi yenu!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

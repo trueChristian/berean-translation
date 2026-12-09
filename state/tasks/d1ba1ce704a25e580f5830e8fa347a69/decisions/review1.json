@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Aside, letzter Absatz",
+      "severity": "major",
+      "source_quote": "“Because,” the nurse replied, “I am a follower of the One who taught ‘love your enemies.’”",
+      "suggested_fix": "„Weil“, antwortete die Krankenschwester, „ich einem folge, der gelehrt hat: ‚Liebt eure Feinde.‘“",
+      "translation_quote": "„Weil“, antwortete die Krankenschwester, „ich einer Frau folge, die gelehrt hat: ‚Liebt eure Feinde.‘“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

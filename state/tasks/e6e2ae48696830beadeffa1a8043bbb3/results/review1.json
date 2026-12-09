@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c344408f-ca45-956a-ab3a-f1993533d19e",
+    "response_id": "chatcmpl-EsyxluYpXcaRyEsP3uCE7vF6H9W6P",
+    "usage": {
+      "completion_tokens": 788,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 610,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11047,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9944,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11835
+    }
+  },
+  "received_at": "2026-12-09T00:09:29+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "REVIVAL PRAYER",
+        "suggested_fix": "DOA UNTUK KEBANGUNAN ROHANI",
+        "translation_quote": "DOA UNTUK KEBA弓UNAN ROHANI"
+      },
+      {
+        "location": "Paragraf kutipan Yesaya 60:2-4",
+        "severity": "major",
+        "source_quote": "“but the Lord rises upon you and his glory appears over you.”",
+        "suggested_fix": "“tetapi TUHAN terbit atasmu dan kemuliaan-Nya tampak atasmu.”",
+        "translation_quote": "“tetapi terang TUHAN terbit atasmu, dan kemuliaan-Nya menjadi nyata atasmu.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

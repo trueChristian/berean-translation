@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “My li’l mtungi, son, you are”",
+      "severity": "major",
+      "source_quote": "“Your life, my living water pure / Must bear, prepare; so fresh and cool”",
+      "suggested_fix": "Replace “برداشت کرے” with wording that conveys carrying or bearing the water, for example: “تمہاری زندگی میرا پاک زندہ پانی اٹھائے، اسے تیار رکھے؛ اتنا تازہ اور ٹھنڈا”",
+      "translation_quote": "“تمہاری زندگی، میرا پاک زندہ پانی، / برداشت کرے اور تیار ہو؛ اتنی تازہ اور ٹھنڈی”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

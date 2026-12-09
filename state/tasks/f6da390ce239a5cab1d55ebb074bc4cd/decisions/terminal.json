@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "본문 2문단",
+      "severity": "minor",
+      "source_quote": "“the practices are completely unnecessary—if not suspiciously legalistic.”",
+      "suggested_fix": "“실천은 완전히 불필요하며, 심지어 의심스러울 만큼 율법주의적이라는 생각입니다.”처럼 ‘율법주의적’이라는 평가가 실천을 가리키도록 명확히 하세요.",
+      "translation_quote": "“실천은 완전히 불필요하다는 생각, 아니면 의심스러울 만큼 율법주의적이라는 생각입니다.”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, 강을 건너는 장면\",\"severity\":\"major\",\"source_quote\":\"“he would swim his horse across”\",\"suggested_fix\":\"“말을 헤엄쳐 강을 건너게 했습니다” 또는 “말을 이끌고 함께 헤엄쳐 건넜습니다”로 고쳐, 말을 타고 건넜다는 뜻이 되지 않게 하십시오.\",\"translation_quote\":\"“말을 타고 헤엄쳐 건넜습니다.”\"},{\"location\":\"본문, 애즈베리의 장례를 설명하는 문장\",\"severity\":\"minor\",\"source_quote\":\"“He was buried in a borrowed grave plot.”\",\"suggested_fix\":\"“그는 빌린 묘지에 묻혔습니다.”\",\"translation_quote\":\"“그는 남의 묘지를 빌려 묻혔습니다.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 753,
+    "content_evidence_truncated": false,
+    "content_sha256": "45c95bd582bb73abdde67f05b7c64a5182355fde2a86f7e4346d09aaf366467b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 931,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 717,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6258,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5155,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7189
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

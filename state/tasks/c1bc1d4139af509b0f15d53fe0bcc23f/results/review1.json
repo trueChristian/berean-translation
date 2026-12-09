@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "03682dca-0d34-4d2e-9fde-f504304bbd24",
+    "response_id": "chatcmpl-EsyyC8XI4SxlB9mIb5DNPWS6mPHq9",
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3979
+    }
+  },
+  "received_at": "2026-12-09T00:09:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, poem stanza beginning “There is One who has purchased our freedom”",
+        "severity": "major",
+        "source_quote": "Now our acceptance of this gift He does await.",
+        "suggested_fix": "اب وہ اس تحفے کو ہمارے قبول کرنے کا منتظر ہے۔",
+        "translation_quote": "اب وہ ہمارے اس تحفے کو قبول کرنے کا منتظر ہے۔"
+      },
+      {
+        "location": "HTML, opening Scripture quotation",
+        "severity": "minor",
+        "source_quote": "where the Spirit of the Lord is",
+        "suggested_fix": "جہاں خداوند کی روح ہے",
+        "translation_quote": "جہاں خداوند کا روح ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

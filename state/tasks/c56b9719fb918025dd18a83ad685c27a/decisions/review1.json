@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Aside, paragraphs 2, 4, and 6",
+      "severity": "minor",
+      "source_quote": "“He doesn’t ‘have to’ ride a bike, he ‘gets to’!”",
+      "suggested_fix": "Consider using «tem o privilégio de» for “gets to” consistently in these paragraphs, to preserve the sense of gladly having the privilege to do something, rather than merely having the opportunity.",
+      "translation_quote": "«Ele não «tem de» andar de bicicleta; ele «tem a oportunidade»!»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, section 1, paragraph beginning “So, I wiggled my 53-foot trailer…”",
+      "severity": "minor",
+      "source_quote": "“So, I wiggled my 53-foot trailer around the cobblestone streets…”",
+      "suggested_fix": "Replace “Así que hice maniobrar mi remolque de 53 pies” with “Así que maniobré mi remolque de 53 pies” for natural, grammatical Spanish.",
+      "translation_quote": "“Así que hice maniobrar mi remolque de 53 pies por las calles adoquinadas…”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

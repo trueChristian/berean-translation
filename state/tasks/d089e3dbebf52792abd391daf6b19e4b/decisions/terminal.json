@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Aside, quotation of Isaiah 45:17,19",
+      "severity": "minor",
+      "source_quote": "“I have not said to Jacob’s descendants, ‘Seek me in vain.’”",
+      "suggested_fix": "“Sikuwaambia wazao wa Yakobo, ‘Nitafuteni bure.’”",
+      "translation_quote": "“Sikuwaambia wazao wa Yakobo, ‘Nitafteni bure.’”"
+    },
+    {
+      "location": "Aside, quotation of Luke 18:7-8",
+      "severity": "minor",
+      "source_quote": "“though he bear long with them”",
+      "suggested_fix": "Use wording that conveys God’s patience with them, for example: “ingawa anawavumilia kwa muda mrefu.”",
+      "translation_quote": "“ingawa anakawia kuwavumilia”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

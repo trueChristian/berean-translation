@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "69b563e7-20d3-45c1-93cb-09369501c2d6",
+    "response_id": "chatcmpl-Esyyd536Y8b7YZHbtw1cEoHPTafYB",
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8809,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7706,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9436
+    }
+  },
+  "received_at": "2026-12-09T00:09:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside “Tahukah Anda?” after section 4",
+        "severity": "minor",
+        "source_quote": "“powwowing”",
+        "suggested_fix": "Ganti “powwowing” dengan padanan yang menjelaskan praktiknya, misalnya “praktik penyembuhan perdukunan” (sesuaikan dengan makna istilah dalam konteks).",
+        "translation_quote": "“powwowing”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

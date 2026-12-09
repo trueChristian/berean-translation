@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, section 2, paragraph beginning «وباختصار»",
+      "severity": "major",
+      "source_quote": "God’s granting this promised revival and restoration called His being ‘found of them.’",
+      "suggested_fix": "أن يُقال عن الله إنه «وُجِدَ منهم»",
+      "translation_quote": "وأن منح الله تلك النهضة والاستعادة الموعودتين دُعي أن يكون «موجودًا لهم»"
+    },
+    {
+      "location": "HTML, quotation of Isaiah 25:8–9",
+      "severity": "major",
+      "source_quote": "‘Surely this is our God; we trusted in him, and he saved us. This is the Lord, we trusted in him; let us rejoice and be glad in his salvation.’",
+      "suggested_fix": "«هوذا هذا إلهنا. وثقنا به فخلّصنا. هذا هو الرب، وثقنا به. نبتهج ونفرح بخلاصه.»",
+      "translation_quote": "«هوذا هذا إلهنا. انتظرناه فخلصنا. هذا هو الرب انتظرناه. نبتهج ونفرح بخلاصه.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

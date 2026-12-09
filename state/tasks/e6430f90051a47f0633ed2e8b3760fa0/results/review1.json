@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e573d36e-a832-449a-b7dc-c259f8005588",
+    "response_id": "chatcmpl-EsyxNJCCQtL4rqwAvYd8iRy1goBpT",
+    "usage": {
+      "completion_tokens": 890,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 651,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10145,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9042,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11035
+    }
+  },
+  "received_at": "2026-12-09T00:09:28+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «تذهب تأملاتي»",
+        "severity": "major",
+        "source_quote": "I remember the account of unseen forces recorded in II Kings 6:8-17.",
+        "suggested_fix": "أتذكر إحدى الروايات المفضلة لدي عن القوى غير المنظورة، المسجلة في الملوك الثاني ٦:٨-١٧.",
+        "translation_quote": "أتذكر قصة القوى غير المنظورة المسجلة في الملوك الثاني ٦:٨-١٧."
+      },
+      {
+        "location": "Section «الأشرار من البشر»",
+        "severity": "major",
+        "source_quote": "Many wicked humans are used by these unseen hosts to attack and destroy God’s work and His people.",
+        "suggested_fix": "وتستخدم هذه الجموع غير المنظورة كثيرًا من البشر الأشرار لمهاجمة عمل الله وشعبه وتدميرهما.",
+        "translation_quote": "ويستخدم هذه الجموع غير المنظورة كثيرًا من البشر الأشرار لمهاجمة عمل الله وشعبه وتدميرهما."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

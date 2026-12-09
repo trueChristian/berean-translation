@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, alt text gambar pertama",
+      "severity": "minor",
+      "source_quote": "“small photographic scenes visible in the lenses”",
+      "suggested_fix": "Ganti “pemandangan fotografis kecil” dengan “adegan-adegan kecil yang tampak pada lensa” agar deskripsi terdengar lebih alami dalam bahasa Indonesia.",
+      "translation_quote": "“pemandangan fotografis kecil yang terlihat pada lensanya”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

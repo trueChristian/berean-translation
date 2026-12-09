@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bd694689-a90b-47e8-b2b1-79400d39f53e",
+    "response_id": "chatcmpl-EsyzLX8MXnX0TrIEzaMjxqJfAKIuY",
+    "usage": {
+      "completion_tokens": 740,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 632,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3371,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2268,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4111
+    }
+  },
+  "received_at": "2026-12-09T00:09:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Image 3, alt text",
+        "severity": "major",
+        "source_quote": "Rick and a companion hammering on the Berlin Wall",
+        "suggested_fix": "ריק ובן לוויה מכים בפטישים בחומת ברלין",
+        "translation_quote": "ריק ואני ובן לוויה מכים בפטישים בחומת ברלין"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

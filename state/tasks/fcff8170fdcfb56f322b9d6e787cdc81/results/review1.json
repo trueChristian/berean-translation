@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5bf9bf8b-0f86-430f-bd58-2eeda2d8179c",
+    "response_id": "chatcmpl-Esyx5xFlBQjBuuTrJAP5gFXbFoahM",
+    "usage": {
+      "completion_tokens": 488,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9569,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8466,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10057
+    }
+  },
+  "received_at": "2026-12-09T00:09:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Yet in spite of the strong points…”",
+        "severity": "major",
+        "source_quote": "“some giant ‘bushel baskets’ hiding the light of Christ”",
+        "suggested_fix": "Replace ”کچھ بڑے ”ٹوکریوں“ جیسے مسائل“ with ”کچھ بڑی ”ٹوکریاں“ مسیح کی روشنی کو چھپائے ہوئے ہیں“ to preserve the image of large bushel baskets obscuring the light.",
+        "translation_quote": "“کچھ بڑے ”ٹوکریوں“ جیسے مسائل مسیح کی روشنی کو چھپائے ہوئے ہیں”"
+      },
+      {
+        "location": "HTML, section 4, paragraph beginning “Throughout the Old Testament…”",
+        "severity": "major",
+        "source_quote": "“waterwitching or other forms of divination”",
+        "suggested_fix": "Replace ”پانی ڈھونڈنے کے لیے چھڑی استعمال کرنے“ with ”پانی ڈھونڈنے کے لیے غیب بینی کرنے“ so the translation names the divination practice, not merely using a stick.",
+        "translation_quote": "“پانی ڈھونڈنے کے لیے چھڑی استعمال کرنے یا غیب دانی کی دوسری صورتوں”"
+      },
+      {
+        "location": "HTML, section 4, paragraph beginning “These responses simply reveal…”",
+        "severity": "major",
+        "source_quote": "“we will leave no stone unturned in our search for truth”",
+        "suggested_fix": "Replace ”سچائی کی تلاش میں کوئی کسر اٹھا نہ رکھیں گے“ with ”سچائی کی تلاش میں کوئی دقیقہ فروگذاشت نہیں کریں گے“ or another Urdu equivalent meaning that no investigative effort will be spared.",
+        "translation_quote": "“سچائی کی تلاش میں کوئی کسر اٹھا نہ رکھیں گے”"
+      },
+      {
+        "location": "HTML, section 6, paragraph beginning “Many Protestant groups…”",
+        "severity": "major",
+        "source_quote": "“lest their blood be required at our hand”",
+        "suggested_fix": "Replace ”ایسا نہ ہو کہ ان کا خون ہمارے ہاتھوں سے طلب کیا جائے“ with ”ایسا نہ ہو کہ ان کے خون کا مطالبہ ہمارے ہاتھ سے کیا جائے“ to preserve the warning that responsibility for their blood may be charged to us.",
+        "translation_quote": "“ایسا نہ ہو کہ ان کا خون ہمارے ہاتھوں سے طلب کیا جائے”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

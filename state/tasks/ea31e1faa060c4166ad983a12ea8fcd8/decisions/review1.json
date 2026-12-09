@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Пост — абзац",
+      "severity": "major",
+      "source_quote": "“The fasting prayer breaks the yoke of bondage placed on the souls of men.”",
+      "suggested_fix": "Заменить «Постоянная молитва разрушает ярмо рабства, наложенное на души людей» на «Молитва с постом разрушает ярмо рабства, наложенное на души людей».",
+      "translation_quote": "«Постоянная молитва разрушает ярмо рабства, наложенное на души людей»"
+    },
+    {
+      "location": "Сила любви — абзац",
+      "severity": "major",
+      "source_quote": "“He openeth not the house of his prisoners.”",
+      "suggested_fix": "Заменить «Он не открывает дома своих узников» на «Он не выпускает своих узников на свободу».",
+      "translation_quote": "«Он не открывает дома своих узников»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

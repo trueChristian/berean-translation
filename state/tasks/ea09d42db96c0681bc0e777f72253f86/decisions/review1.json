@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, parágrafo sobre Jesus purificando o templo",
+      "severity": "major",
+      "source_quote": "Before entering the temple to cleanse it from the thieves and liars making merchandise of things spiritual, we find Him with tears running down His tired cheeks.",
+      "suggested_fix": "Antes de entrar no templo para expulsar os ladrões e mentirosos que comercializavam coisas espirituais, nós o encontramos com lágrimas escorrendo por suas faces cansadas.",
+      "translation_quote": "Antes de entrar no templo para purificá-lo dos ladrões e mentirosos que comercializavam coisas espirituais, nós o encontramos com lágrimas escorrendo por suas faces cansadas."
+    },
+    {
+      "location": "HTML, parágrafo sobre a resposta hipotética de Saul",
+      "severity": "minor",
+      "source_quote": "And with a shake of a fist and a curse, the story would continue as before.",
+      "suggested_fix": "E, com um punho agitado e uma maldição, a história continuaria como antes.",
+      "translation_quote": "E, com um punho agitado e uma maldição, a história continuaria como antes."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

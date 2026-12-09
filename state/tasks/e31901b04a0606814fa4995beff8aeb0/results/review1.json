@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "32f2a289-beeb-4821-a71b-7b950bf8a9db",
+    "response_id": "chatcmpl-Esz10h1bzvaYTnxsfLnGEfcEosAX2",
+    "usage": {
+      "completion_tokens": 603,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5573,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4470,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6176
+    }
+  },
+  "received_at": "2026-12-09T00:09:25+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf tentang fakta dasar kehidupan",
+        "severity": "minor",
+        "source_quote": "“Ignorance does not produce innocence.”",
+        "suggested_fix": "“Ketidaktahuan tidak menghasilkan kepolosan.”",
+        "translation_quote": "“Ketidaktahuan tidak menghasilkan kemurnian.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

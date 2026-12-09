@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "Each one doing what is right in his own eyes.",
+      "suggested_fix": "Ändra till: ”var och en gör det som är rätt i sina egna ögon.”",
+      "translation_quote": "var och en gör det som är rätt i hans egna ögon."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

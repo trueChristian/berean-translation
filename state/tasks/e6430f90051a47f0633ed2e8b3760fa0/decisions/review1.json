@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «تذهب تأملاتي»",
+      "severity": "major",
+      "source_quote": "I remember the account of unseen forces recorded in II Kings 6:8-17.",
+      "suggested_fix": "أتذكر إحدى الروايات المفضلة لدي عن القوى غير المنظورة، المسجلة في الملوك الثاني ٦:٨-١٧.",
+      "translation_quote": "أتذكر قصة القوى غير المنظورة المسجلة في الملوك الثاني ٦:٨-١٧."
+    },
+    {
+      "location": "Section «الأشرار من البشر»",
+      "severity": "major",
+      "source_quote": "Many wicked humans are used by these unseen hosts to attack and destroy God’s work and His people.",
+      "suggested_fix": "وتستخدم هذه الجموع غير المنظورة كثيرًا من البشر الأشرار لمهاجمة عمل الله وشعبه وتدميرهما.",
+      "translation_quote": "ويستخدم هذه الجموع غير المنظورة كثيرًا من البشر الأشرار لمهاجمة عمل الله وشعبه وتدميرهما."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

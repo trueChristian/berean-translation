@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "306ab97b-217b-423a-865e-9146423f472b",
+    "response_id": "chatcmpl-EsyyfLIRsLsz4n3EJkEbhkd1dRzOb",
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4532,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3429,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4736
+    }
+  },
+  "received_at": "2026-12-09T00:09:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 2",
+        "severity": "major",
+        "source_quote": "“Seems we’re being welcomed as ‘fellow Christians’.”",
+        "suggested_fix": "’’لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کی حیثیت سے خیرمقدم کر رہے ہیں۔‘‘",
+        "translation_quote": "’’لگتا ہے یہ ہمارا ’ہم مسیحی بھائیوں‘ کی طرح خیرمقدم کر رہے ہیں۔"
+      },
+      {
+        "location": "HTML paragraph 10, image alt text",
+        "severity": "minor",
+        "source_quote": "A thatched-roof building with steps and a person standing beside it",
+        "suggested_fix": "سیڑھیوں والی چھپر کی چھت کی ایک عمارت، جس کے پاس ایک شخص کھڑا ہے",
+        "translation_quote": "سیڑھیوں والی چھپر کی چھت کی عمارت، جس کے پاس ایک شخص کھڑا ہے"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

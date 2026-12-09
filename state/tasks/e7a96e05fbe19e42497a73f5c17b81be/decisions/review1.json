@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Uppfyllda av andan...”",
+      "severity": "minor",
+      "source_quote": "“So this is what comes out of only a Bible and a couple of old guys who wanted to live like Jesus!’, Then, with a glance at a shell-hole, he murmured, “Maybe we’re using the wrong kind of weapons.”",
+      "suggested_fix": "Add a closing quotation mark after “Jesus!” so the narration and the driver’s next utterance are outside the first quotation: ”Så det här är alltså resultatet av bara en bibel och ett par gamla gubbar som ville leva som Jesus!” Sedan kastade han en blick på ett granathål och mumlade: ”Kanske använder vi fel sorts vapen.”",
+      "translation_quote": "”Så det här är alltså resultatet av bara en bibel och ett par gamla gubbar som ville leva som Jesus! Sedan kastade han en blick på ett granathål och mumlade: ”Kanske använder vi fel sorts vapen.”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

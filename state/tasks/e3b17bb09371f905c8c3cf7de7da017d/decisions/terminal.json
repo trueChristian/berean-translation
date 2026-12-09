@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Абзац, начинающийся «В такие времена мы»",
+      "severity": "minor",
+      "source_quote": "In these times we …meet with darkness in the daytime, and grope in the noonday as in the night",
+      "suggested_fix": "Заменить цитату на грамматически согласованную с «мы»: «…днем встречаем тьму и в полдень ходим ощупью, как ночью»",
+      "translation_quote": "В такие времена мы …днем встречают тьму, и в полдень ходят ощупью, как ночью"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

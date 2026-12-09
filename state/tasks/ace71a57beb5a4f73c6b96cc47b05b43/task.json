@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:46+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 10759
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 1093,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 771,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11113,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10010,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12206
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragraf yang dimulai “Yohanes menjelaskan karya pendamaian Yesus...”",
+      "severity": "major",
+      "source_quote": "“Jesus came to this world to ‘justify’ our ‘injusticeness’; to ‘take away’ the sinfulness of our crooked and perverse hearts”",
+      "suggested_fix": "Ganti “membenarkan ‘ketidakadilan’ kita” dengan “membenarkan ‘ketidakbenaran’ kita” agar maknanya tetap tentang menghapus ketidakbenaran hati, bukan membenarkan ketidakadilan.",
+      "translation_quote": "“Yesus datang ke dunia ini untuk ‘membenarkan’ ‘ketidakadilan’ kita; untuk ‘menghapus’ keberdosaan hati kita yang bengkok dan menyimpang”"
+    },
+    {
+      "location": "Paragraf yang dimulai “Mungkin ada yang bertanya...”",
+      "severity": "minor",
+      "source_quote": "“God wanted to foreshadow both the death AND the resurrection of Jesus.”",
+      "suggested_fix": "Ganti “membayangkan sebelumnya kematian DAN kebangkitan Yesus” dengan “memberi gambaran sebelumnya tentang kematian DAN kebangkitan Yesus” atau “membayangkan terlebih dahulu kematian DAN kebangkitan Yesus sebagai bayangan”.",
+      "translation_quote": "“Allah ingin membayangkan sebelumnya kematian DAN kebangkitan Yesus.”"
+    }
+  ],
   "id": "ace71a57beb5a4f73c6b96cc47b05b43",
   "issue_id": "e79821c1-b5b2-4e3c-b7e1-2fbddec2a742",
   "language": "ind",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/a27181e14cf2bc42126d25bec5b58f7f24076a4621efe4430660a1c907c08eb4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.091355,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5c2dedc1d52b8ef37d1ef6fe4247e695d7600d68ea2beeace0d62167d6e8707d",
   "translation_model_actual": "gpt-6-luna"

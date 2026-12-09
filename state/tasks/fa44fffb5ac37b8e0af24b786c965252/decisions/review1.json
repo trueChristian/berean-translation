@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Asbury möttes inte av någon limousine”",
+      "severity": "minor",
+      "source_quote": "“8,000 miles a year”",
+      "suggested_fix": "Ändra till exempelvis ”cirka 12 900 kilometer om året” så att måttet inte förväxlas med svenska mil.",
+      "translation_quote": "“8 000 miles om året”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Det han fick gav han ofta bort”",
+      "severity": "minor",
+      "source_quote": "“over 60 miles”",
+      "suggested_fix": "Ändra till exempelvis ”över 95 kilometer” så att måttet inte förväxlas med svenska mil.",
+      "translation_quote": "“över 60 miles”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,59 @@
         },
         "total_tokens": 7819
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 366,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8172,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7069,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 8538
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Body, paragraph beginning “The next day the story quickly is told”",
+      "severity": "major",
+      "source_quote": "“I don’t know” then it could have changed everything.",
+      "suggested_fix": "«Sijui» kama angejibu hivyo, mambo yote yangeweza kuwa tofauti.",
+      "translation_quote": "Kama mtu wa kwanza angejibu tu, “Sijui,” mambo yote yangeweza kubadilika."
+    },
+    {
+      "location": "Body, paragraph beginning “I have marveled at how in Genesis 45”",
+      "severity": "major",
+      "source_quote": "After many years of thinking that animals mauled his beloved son",
+      "suggested_fix": "Baada ya miaka mingi ya kufikiri kwamba wanyama walimrarua mwanawe mpendwa",
+      "translation_quote": "Baada ya miaka mingi ya kufikiri kwamba wanyama walimrarua mwanawe mpendwa"
+    },
+    {
+      "location": "Body, paragraph beginning “I have marveled at how in Genesis 45”",
+      "severity": "major",
+      "source_quote": "the coat of many colors—all torn and bloody",
+      "suggested_fix": "kanzu ya rangi nyingi—ikiwa imechanika na kuwa na damu",
+      "translation_quote": "kanzu ya rangi nyingi—imechanika na kuwa na damu kila mahali"
+    },
+    {
+      "location": "Body, paragraph beginning “This is the main reason that social media”",
+      "severity": "major",
+      "source_quote": "a young man decided to create a social media website",
+      "suggested_fix": "kijana mmoja aliamua kuunda tovuti ya mitandao ya kijamii",
+      "translation_quote": "kijana mmoja aliamua kuunda tovuti ya mtandao wa kijamii"
+    }
+  ],
   "id": "b7bb2bd861ce760c3840ee8fe0d1090c",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "swa",
@@ -120,11 +168,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/08f1d7b006174de95c58b7cee4666b76df032c24fad3ef52c14d2b11a4505ea4.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +188,7 @@
     "total_reserved_usd": 0.089566,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "c9213dbeef30ec60588728d28d8a4b31e7219359c21c638c0baf91431d03bf52",
   "translation_model_actual": "gpt-6-luna"

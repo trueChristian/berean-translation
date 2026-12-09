@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0e7d4ee5-7721-46c1-8b64-1171f614bdd4",
+    "response_id": "chatcmpl-Esyxxg1UmiB79wht6totv5xVZmysW",
+    "usage": {
+      "completion_tokens": 701,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2470,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1367,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3171
+    }
+  },
+  "received_at": "2026-12-09T00:09:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац",
+        "severity": "minor",
+        "source_quote": "Clear black-and-white distinctions are not appreciated in much of the Church like they once were.",
+        "suggested_fix": "Во многих частях Церкви уже не ценят четкие черно-белые различия так, как ценили их прежде.",
+        "translation_quote": "Во многих церквах уже не ценят четкие черно-белые различия так, как ценили их прежде."
+      },
+      {
+        "location": "Описание изображения (alt)",
+        "severity": "minor",
+        "source_quote": "A hand holding a pair of balance scales beneath dark clouds",
+        "suggested_fix": "Рука держит весы на фоне темных облаков",
+        "translation_quote": "Рука держит чашу весов на фоне темных облаков"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b9658fce-eb09-4f10-9231-cf37941b9567",
+    "response_id": "chatcmpl-EsyxqYROnOPB5qWTedVp1Jw6GRhz0",
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 570,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8857,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7754,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9620
+    }
+  },
+  "received_at": "2026-12-09T00:09:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragrafo sotto “I benefici spirituali del digiuno”",
+        "severity": "major",
+        "source_quote": "Times of feasting are of greater enjoyment if we also have times of fasting.",
+        "suggested_fix": "I momenti di festa sono più piacevoli se abbiamo anche periodi di digiuno.",
+        "translation_quote": "I momenti di festa sono più piacevoli se sono preceduti anche da periodi di digiuno."
+      },
+      {
+        "location": "Paragrafo sulla chiesa americana del XXI secolo",
+        "severity": "minor",
+        "source_quote": "the American church in the 21<sup>st</sup> century",
+        "suggested_fix": "la chiesa americana del XXI secolo",
+        "translation_quote": "la chiesa americana del XXI<sup>st</sup> secolo"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

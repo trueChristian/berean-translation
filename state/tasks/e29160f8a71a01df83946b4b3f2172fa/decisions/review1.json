@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "الفقرة 7، كلام الطبيب",
+      "severity": "major",
+      "source_quote": "“The Lord brought you to my country to serve my people in the name of Christ”",
+      "suggested_fix": "«لقد أحضرك الرب إلى بلدي لتخدم شعبي باسم المسيح»",
+      "translation_quote": "«لقد أحضر الربّك إلى بلدي لتخدم شعبي باسم المسيح»"
+    },
+    {
+      "location": "الفقرة 12",
+      "severity": "major",
+      "source_quote": "“God, in His gracious and sovereign will”",
+      "suggested_fix": "«شجّع الله، بمشيئته الصالحة والسيادية، أكثر من 2,000 شخص»",
+      "translation_quote": "«شجّع الله، بمشيئته الصالحة والسيدة، أكثر من 2,000 شخص»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

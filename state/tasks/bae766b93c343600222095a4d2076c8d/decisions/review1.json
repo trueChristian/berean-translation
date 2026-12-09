@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Redeemed, paragraph beginning “The ransom for our salvation…”",
+      "severity": "major",
+      "source_quote": "“The ransom for our salvation in the Messiah, which we do not want to lose sight of, as two witnesses preserved in our heart.”",
+      "suggested_fix": "Change «διατηρούνται στην καρδιά μας από δύο μάρτυρες» to «που τα διατηρούμε στην καρδιά μας ως δύο μαρτυρίες» so the two witnesses are held in the heart, rather than being the ones preserving the ransom.",
+      "translation_quote": "«Τα λύτρα για τη σωτηρία μας στον Μεσσία, τα οποία δεν θέλουμε να χάσουμε από τα μάτια μας, διατηρούνται στην καρδιά μας από δύο μάρτυρες.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

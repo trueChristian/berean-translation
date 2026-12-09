@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c964365c-68da-456a-a7b0-fe3e1dbb2e9d",
+    "response_id": "chatcmpl-EsyxlcFUCCCqT03Q3Lnca1RaczKDH",
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 559,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4639,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3536,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5432
+    }
+  },
+  "received_at": "2026-12-09T00:09:43+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Did all this material wealth…”; quoted Ecclesiastes 2:11",
+        "severity": "major",
+        "source_quote": "“all was vanity and vexation of spirit”",
+        "suggested_fix": "Translate “vexation of spirit” as a phrase about anguish or vexation of spirit, for example: “allt var fåfänglighet och själens vånda”.",
+        "translation_quote": "“allt var fåfänglighet och ett jagande efter vind”"
+      },
+      {
+        "location": "Article paragraph beginning “After discovering that luxury and learning…”; quoted Proverbs 20:1",
+        "severity": "major",
+        "source_quote": "“whosoever is deceived thereby is not wise”",
+        "suggested_fix": "Render the idea of being deceived or led astray by drink, for example: “den som låter sig vilseledas av det är inte vis”.",
+        "translation_quote": "“den som låter sig berusas av dem är inte vis”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “Also, we have recently produced…”\",\"severity\":\"major\",\"source_quote\":\"We are requiring it be used in a group setting.\",\"suggested_fix\":\"আমরা চাই এটি দলগত পরিবেশে ব্যবহার করা হোক। → এটি দলগত পরিবেশে ব্যবহার করা আবশ্যক।\",\"translation_quote\":\"আমরা চাই এটি দলগত পরিবেশে ব্যবহার করা হোক।\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 602,
+    "content_evidence_truncated": false,
+    "content_sha256": "7e9f0f4701e6be9b3c8dc289bb87d5c1e14b124e81c0b0818f484d949856ac7d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 482,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 367,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5166
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c06bb135-ce46-49be-826c-319cc1e8740a",
+    "response_id": "chatcmpl-EsyxWBVdIpVOF8BBEdA8TqQhabkAb",
+    "usage": {
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 598,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4995,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3892,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5752
+    }
+  },
+  "received_at": "2026-12-09T00:08:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Mais uma vez”",
+        "severity": "minor",
+        "source_quote": "“They can outride the wildest bucking bronco.”",
+        "suggested_fix": "“Conseguem montar melhor do que qualquer um até o bronco mais selvagem.”",
+        "translation_quote": "“Conseguem domar até o bronco mais selvagem.”"
+      },
+      {
+        "location": "Paragraph beginning “Uma aparência machista”",
+        "severity": "minor",
+        "source_quote": "“and despise government”",
+        "suggested_fix": "“e desprezam o governo”",
+        "translation_quote": "“e desprezam a autoridade”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 96
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:31+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aside “Tahukah Anda?” after section 4\",\"severity\":\"minor\",\"source_quote\":\"“powwowing”\",\"suggested_fix\":\"Ganti “powwowing” dengan padanan yang menjelaskan praktiknya, misalnya “praktik penyembuhan perdukunan” (sesuaikan dengan makna istilah dalam konteks).\",\"translation_quote\":\"“powwowing”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 389,
+    "content_evidence_truncated": false,
+    "content_sha256": "77e5e452079928e5ba3c5da8766d5c9b82e30202239429a103afba423d32b8e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 627,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8809,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7706,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9436
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

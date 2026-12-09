@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section 4, paragraph 2",
+      "severity": "major",
+      "source_quote": "“In the New Testament, God says that sorcerers shall have their part in the lake of fire.”",
+      "suggested_fix": "Replace « les magiciens » with « les sorciers » to preserve the source’s reference to sorcerers.",
+      "translation_quote": "« Dans le Nouveau Testament, Dieu dit que les magiciens auront leur part dans l’étang de feu. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

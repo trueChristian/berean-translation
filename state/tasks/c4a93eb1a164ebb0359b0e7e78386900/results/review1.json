@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "99db39d4-7bd6-408c-8557-4ceb46d4558e",
+    "response_id": "chatcmpl-EszTgRHZbL9Z9IlgH8jDYyYOsXKZq",
+    "usage": {
+      "completion_tokens": 420,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 305,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3091,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1988,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3511
+    }
+  },
+  "received_at": "2026-12-09T00:09:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "“which will sweep the unsaved into the Kingdom”",
+        "suggested_fix": "“যে পুনর্জাগরণ যারা এখনও পরিত্রাণ পায়নি তাদের ঈশ্বরের রাজ্যে নিয়ে আসবে”",
+        "translation_quote": "“যে পুনর্জাগরণ অরক্ষিতদের ঈশ্বরের রাজ্যে নিয়ে আসবে”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

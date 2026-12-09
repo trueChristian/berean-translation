@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragrafo 9",
+      "severity": "major",
+      "source_quote": "“It has been 35 years since I have seen that doctor—until this morning.”",
+      "suggested_fix": "«Sono passati 35 anni dall’ultima volta che ho visto quel medico, e l’ho rivisto solo stamattina.»",
+      "translation_quote": "«Sono passati 35 anni dall’ultima volta che ho visto quel medico, fino a stamattina.»"
+    },
+    {
+      "location": "HTML, paragrafo 10",
+      "severity": "major",
+      "source_quote": "“His daughters had heard that I was speaking that morning and had brought him from bed rest, since he had been in a Manila hospital for various physical problems.”",
+      "suggested_fix": "«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano fatto alzare dal letto, dove era costretto a riposare dopo essere stato ricoverato in un ospedale di Manila per vari problemi di salute.»",
+      "translation_quote": "«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano portato lì dal suo letto, dove era costretto a riposare dopo essere stato ricoverato in un ospedale di Manila per vari problemi di salute.»"
+    },
+    {
+      "location": "HTML, paragrafo 13",
+      "severity": "major",
+      "source_quote": "“what simple acts of compassion, kindness, humility, gentleness, forgiveness, forbearance, and love will have on the gospel to God’s glory to the ends of the earth.”",
+      "suggested_fix": "«quale impatto avranno sul vangelo, a gloria di Dio fino ai confini della terra, semplici gesti di compassione, gentilezza, umiltà, mitezza, perdono, pazienza e amore.»",
+      "translation_quote": "«quale impatto avranno sul vangelo, per la gloria di Dio fino ai confini della terra, semplici gesti di compassione, gentilezza, umiltà, mitezza, perdono, sopportazione e amore.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

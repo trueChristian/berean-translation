@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d214faa-36ad-452b-aa70-d3dd2502eada",
+    "response_id": "chatcmpl-EsyzXDH8Dn4QpN3LSQI6OmlVR8Coi",
+    "usage": {
+      "completion_tokens": 232,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6274,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5171,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6506
+    }
+  },
+  "received_at": "2026-12-09T00:09:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Artikel, Absatz beginnend „Doch in seiner Barmherzigkeit …“",
+        "severity": "major",
+        "source_quote": "“while yet in my unregenerated state”",
+        "suggested_fix": "„obwohl ich noch unerlöst war“",
+        "translation_quote": "„obwohl ich noch nicht wiedergeboren war“"
+      },
+      {
+        "location": "Artikel, Absatz beginnend „Doch das funktionierte nicht.“",
+        "severity": "major",
+        "source_quote": "“I would feel so condemned and empty.”",
+        "suggested_fix": "„Danach fühlte ich mich dann so verurteilt und leer.“",
+        "translation_quote": "„Danach fühlte ich mich dann so verdammt und leer.“"
+      },
+      {
+        "location": "Artikel, Absatz beginnend „Mir wurde klar, dass ich …“",
+        "severity": "major",
+        "source_quote": "“and thus to lose out in eternity”",
+        "suggested_fix": "„und dadurch die Ewigkeit zu verlieren.“",
+        "translation_quote": "„und so in der Ewigkeit leer auszugehen.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,73 @@
         },
         "total_tokens": 10685
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 976,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11039,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 9936,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12015
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Mtu mmoja, mtu wa Agano la Kale”",
+      "severity": "major",
+      "source_quote": "“Probably still ringing in the ears of David are the echoes of a javelin gouging into the wall near his head, the which was the intended target.”",
+      "suggested_fix": "Replace “kichwa chake ambacho ndicho kilicholengwa” with “ambapo kichwa chake ndicho kilichokuwa kinalengwa” so the intended target is clearly David’s head, not the wall.",
+      "translation_quote": "“mwangwi wa mkuki uliotoboa ukuta karibu na kichwa chake, kichwa chake ambacho ndicho kilicholengwa.”"
+    },
+    {
+      "location": "Article, paragraph beginning “Kisha fursa adhimu”",
+      "severity": "major",
+      "source_quote": "“But when the knife is drawn, and Saul still sleeps, he only cuts the ‘skirt of his robe.’”",
+      "suggested_fix": "Replace “Lakini anapochomoa kisu” with “Lakini kisu kinapotolewa” or “Lakini anapokitoa kisu” to preserve the source’s passive construction without changing who draws it.",
+      "translation_quote": "“Lakini anapochomoa kisu, na Sauli bado amelala, anakata tu ‘pindo la vazi lake.’”"
+    },
+    {
+      "location": "Article, paragraph beginning “Kabla hajaingia hekaluni”",
+      "severity": "major",
+      "source_quote": "“Before entering the temple to cleanse it from the thieves and liars making merchandise of things spiritual”",
+      "suggested_fix": "Change “kulisafisha na kuwaondoa wezi na waongo” to “kulisafisha dhidi ya wezi na waongo” or equivalent; the source says he cleansed the temple of them, not that he cleansed it and drove them out.",
+      "translation_quote": "“Kabla hajaingia hekaluni kulisafisha na kuwaondoa wezi na waongo waliokuwa wakifanya biashara kwa kutumia mambo ya kiroho”"
+    },
+    {
+      "location": "Article, paragraph beginning “Jinsi ya kuhakikisha watoto wako”",
+      "severity": "major",
+      "source_quote": "“For breakfast, make sure you nourish your children’s hearts with ‘Boiled Baptist.’ At dinnertime, pick up the topic and have ‘Mashed Methodist’ and ‘Sliced Seventh–Day Adventist.’ Supper can be filled in with ‘Chopped Church of Christ.’”",
+      "suggested_fix": "Translate these food-based satirical labels as such rather than rendering them literally as boiling, mashing, slicing, and chopping people. For example, use Kiswahili equivalents of “Mbatisti wa kuchemshwa,” “Mmethodisti wa kusagwa,” “Mwadventista wa Sabato aliyekatwa vipande,” and “Kanisa la Kristo lililokatwakatwa,” preserving the joke’s food imagery.",
+      "translation_quote": "“‘Mbatisti wa Kuchemsha.’ … ‘Mmethodisti Aliyepurwa’ na ‘Waadventista Wasabato Waliokatwakatwa.’ … ‘Kanisa la Kristo Lililokatwakatwa.’”"
+    },
+    {
+      "location": "Article, paragraph beginning “Tuseme sasa kwamba Daudi”",
+      "severity": "major",
+      "source_quote": "“After a short run to the other side of the canyon, he turns back to speak to Saul struggling out of the mouth of the cave, bleeding.”",
+      "suggested_fix": "Replace “kupitia kwenye lango” and “akijikokota kutoka mlangoni mwa pango” with “kutoka kwenye mdomo wa pango” or a natural equivalent. The source describes the cave entrance, not a gate.",
+      "translation_quote": "“kisha akatoroka kupitia kwenye lango. … Sauli anayejikokota kutoka mlangoni mwa pango, akivuja damu.”"
+    },
+    {
+      "location": "Article, paragraph beginning “Katika mwaka 1915” (aside, first paragraph)",
+      "severity": "major",
+      "source_quote": "“During the 1915 massacre of around a million Armenians by the Turks”",
+      "suggested_fix": "Replace “mauaji ya kinyama ya mwaka 1915, ambapo Waturuki waliwaua Waarmenia wapatao milioni moja” with wording that preserves the source’s explicit attribution of the massacre to the Turks, such as “mauaji ya Waarmenia wapatao milioni moja yaliyofanywa na Waturuki mwaka 1915.”",
+      "translation_quote": "“Wakati wa mauaji ya kinyama ya mwaka 1915, ambapo Waturuki waliwaua Waarmenia wapatao milioni moja”"
+    }
+  ],
   "id": "b479534e3a921fb03d4b0d7c41b507c7",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "swa",
@@ -120,11 +182,13 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/733c3c5e9fd6961c5eaee10d013d0bcec9b84317bc5dc0cae369d48a6a00d058.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +202,7 @@
     "total_reserved_usd": 0.091174,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "004a6303deaf522f21e1304a1c2fb40246a5030ced24a145e1c441e2beeba9be",
   "translation_model_actual": "gpt-6-luna"

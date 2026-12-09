@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,52 @@
         },
         "total_tokens": 5701
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 351,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6055,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4952,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6406
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "HTML، پیراگراف 10 (حیا اور لباس)",
+      "severity": "major",
+      "source_quote": "Don’t trade her modest reserve for faddish clothes even if it’s only for bed.",
+      "suggested_fix": "اس کی حیا کو فیشن کے پیچھے قربان نہ کریں، خواہ وہ کپڑے صرف سونے کے لیے ہی کیوں نہ ہوں۔",
+      "translation_quote": "اسے سونے کے وقت بھی فیشن کے پیچھے اس کی حیا سے دست بردار نہ ہونے دیں۔"
+    },
+    {
+      "location": "HTML، پیراگراف 12 (بنیادی حقائقِ زندگی)",
+      "severity": "major",
+      "source_quote": "Teach her the beauty of God’s plan for marriage and raising a family in simple words that she can grasp, starting from a young age and adding to it as she grows.",
+      "suggested_fix": "شادی اور خاندان کی پرورش کے لیے خدا کے منصوبے کی خوب صورتی اسے ایسے سادہ الفاظ میں سکھائیں جنہیں وہ سمجھ سکے؛ یہ تعلیم کم عمری ہی سے شروع کریں اور اس کے بڑھنے کے ساتھ اس میں مزید باتیں شامل کرتے جائیں۔",
+      "translation_quote": "شادی اور خاندان کی پرورش کے بارے میں خدا کے منصوبے کی خوب صورتی اسے سادہ الفاظ میں سکھائیں جنہیں وہ سمجھ سکے؛ کم عمری سے شروع کریں اور اس کے بڑھنے کے ساتھ ساتھ مزید باتیں شامل کرتے جائیں۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Dear Lydia,",
+      "suggested_fix": "پیاری لیڈیا،",
+      "translation_quote": "پیاری لیڈیا،"
+    }
+  ],
   "id": "d67158ac922bdfd4b25d469328ec303e",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "urd",
@@ -120,11 +161,13 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/80d9e18db3f044e481bc7929d629594572e60b61f5b413b9f8f33fe791ea6860.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +181,7 @@
     "total_reserved_usd": 0.088319,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "2722231ed8c298cff1e6b907bd3d1fb012f0e7877618702f3d6fcc7af3beb4ef",
   "translation_model_actual": "gpt-6-luna"

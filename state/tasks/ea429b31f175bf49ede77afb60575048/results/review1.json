@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79a95b0f-f7bd-4c18-ad49-aa1b9cda14df",
+    "response_id": "chatcmpl-EsywvynAaDEUveq5rkJAWbtA3Dgu1",
+    "usage": {
+      "completion_tokens": 826,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 691,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3551,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2448,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4377
+    }
+  },
+  "received_at": "2026-12-09T00:09:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "We have not learned that we are too far gone, that it is too late in the day for all that.",
+        "suggested_fix": "Wir haben nicht begriffen, dass es mit uns schon zu weit gekommen ist und dass es dafür schon zu spät am Tag ist.",
+        "translation_quote": "Wir haben nicht begriffen, dass wir viel zu weit gegangen sind und dass es dafür schon zu spät am Tag ist."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

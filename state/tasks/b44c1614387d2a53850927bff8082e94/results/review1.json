@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "20c30467-e4c7-4664-a6f6-4c8390492621",
+    "response_id": "chatcmpl-EsyxzkL0oGhg5Qy7fL3tG7cmzIpqW",
+    "usage": {
+      "completion_tokens": 107,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4181,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3078,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4288
+    }
+  },
+  "received_at": "2026-12-09T00:08:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "कविता, छठा पद",
+        "severity": "major",
+        "source_quote": "It wasn’t long, till rendered thus, / That water’s flavor hindered us",
+        "suggested_fix": "ज़्यादा समय नहीं लगा कि इस तरह बदल जाने पर / पानी का स्वाद हमें रोकने लगा",
+        "translation_quote": "ज़्यादा समय नहीं लगा, जब इस तरह / पानी का स्वाद हमें"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo que comienza «Al llegar a Maulmein…»",
+      "severity": "major",
+      "source_quote": "“She enjoined it on me never to part with them as long as I lived, but to wear them as a memorial of her.”",
+      "suggested_fix": "Ajustar el sujeto y el destinatario para conservar que la madre había pedido a su hija que no se separara de las cuentas: «Su madre le había pedido que nunca se separara de ellas mientras viviera, sino que las llevara como recuerdo suyo».",
+      "translation_quote": "«Me había instado a no separarme nunca de ellas mientras viviera, sino a llevarlas como recuerdo suyo»."
+    },
+    {
+      "location": "Sección «Decisión», desde «Gracias a Dios, las veo…» hasta el final del tercer párrafo de esta sección",
+      "severity": "major",
+      "source_quote": "«What shall we do next?—An important question, deserving serious consideration. The ornaments you are removing…»; el discurso citado continúa por los párrafos siguientes hasta «…having never heard of the true God and the only Savior!»",
+      "suggested_fix": "Conservar abierto el discurso directo después de «¿Qué haremos ahora?» y mantener dentro de las comillas el texto citado hasta «…sin haber oído jamás hablar del Dios verdadero y del único Salvador»; ajustar también el inicio del párrafo siguiente para que siga siendo parte de ese discurso.",
+      "translation_quote": "«¿Qué haremos ahora?». Una pregunta importante, que merece seria consideración. Los adornos que se están quitando…»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

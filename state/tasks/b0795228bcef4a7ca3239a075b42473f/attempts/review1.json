@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Πρόσφατα μίλησα»\",\"severity\":\"minor\",\"source_quote\":\"based on Colossians 3:1–14\",\"suggested_fix\":\"με βάση το Κολοσσαείς 3:1–14\",\"translation_quote\":\"με βάση το Κολοσσαείς 3:1–14\"},{\"location\":\"HTML, paragraph beginning «Ο Δρ. Σαντιάγο καθόταν»\",\"severity\":\"minor\",\"source_quote\":\"Dr. Santiago was sitting near the front.\",\"suggested_fix\":\"Ο Δρ. Σαντιάγο καθόταν κοντά στο μπροστινό μέρος.\",\"translation_quote\":\"Ο Δρ. Σαντιάγο καθόταν κοντά μπροστά.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 703,
+    "content_evidence_truncated": false,
+    "content_sha256": "e448c822805a35f5ee0929461a859fe1c071da6744522f85e6c1e769cde1c16f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 821,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5058,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3955,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5879
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

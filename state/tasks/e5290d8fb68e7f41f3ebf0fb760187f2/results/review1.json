@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "086e7c06-e302-4faa-aaa9-61a08c2c798e",
+    "response_id": "chatcmpl-EsywvwVex96Bni2YLB2b8KVDOHTBK",
+    "usage": {
+      "completion_tokens": 856,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 655,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5215,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4112,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6071
+    }
+  },
+  "received_at": "2026-12-09T00:09:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 2",
+        "severity": "major",
+        "source_quote": "God has much to say to you young people",
+        "suggested_fix": "God heeft veel tegen jullie, jongeren, te zeggen",
+        "translation_quote": "God heeft veel tegen jullie, jongeren, te zeggen"
+      },
+      {
+        "location": "Paragraph 4, quotation of Proverbs 13:15",
+        "severity": "major",
+        "source_quote": "the way of transgressors is hard",
+        "suggested_fix": "de weg van overtreders is hard",
+        "translation_quote": "de weg van trouwelozen is hard"
+      },
+      {
+        "location": "Paragraph 8, quotation of Matthew 7:7-8",
+        "severity": "major",
+        "source_quote": "For every one that asketh receiveth",
+        "suggested_fix": "Want ieder die vraagt, ontvangt",
+        "translation_quote": "Want ieder die bidt, ontvangt"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragrafo 9\",\"severity\":\"major\",\"source_quote\":\"“It has been 35 years since I have seen that doctor—until this morning.”\",\"suggested_fix\":\"«Sono passati 35 anni dall’ultima volta che ho visto quel medico, e l’ho rivisto solo stamattina.»\",\"translation_quote\":\"«Sono passati 35 anni dall’ultima volta che ho visto quel medico, fino a stamattina.»\"},{\"location\":\"HTML, paragrafo 10\",\"severity\":\"major\",\"source_quote\":\"“His daughters had heard that I was speaking that morning and had brought him from bed rest, since he had been in a Manila hospital for various physical problems.”\",\"suggested_fix\":\"«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano fatto alzare dal letto, dove era costretto a riposare dopo essere stato ricoverato in un ospedale di Manila per vari problemi di salute.»\",\"translation_quote\":\"«Le sue figlie avevano saputo che quella mattina avrei parlato e lo avevano portato lì dal suo letto, dove era costretto a riposare dopo essere stato ricoverato in un ospedale di Manila per vari problemi di salute.»\"},{\"location\":\"HTML, paragrafo 13\",\"severity\":\"major\",\"source_quote\":\"“what simple acts of compassion, kindness, humility, gentleness, forgiveness, forbearance, and love will have on the gospel to God’s glory to the ends of the earth.”\",\"suggested_fix\":\"«quale impatto avranno sul vangelo, a gloria di Dio fino ai confini della terra, semplici gesti di compassione, gentilezza, umiltà, mitezza, perdono, pazienza e amore.»\",\"translation_quote\":\"«quale impatto avranno sul vangelo, per la gloria di Dio fino ai confini della terra, semplici gesti di compassione, gentilezza, umiltà, mitezza, perdono, sopportazione e amore.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1797,
+    "content_evidence_truncated": false,
+    "content_sha256": "47cf74f2b37be31897a4736e74ffaec2205de209c960e65637f7c67299018964",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 458,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4334,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3231,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4792
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

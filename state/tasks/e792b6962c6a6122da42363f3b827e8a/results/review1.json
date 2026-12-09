@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c75e5c8e-42df-9c61-932c-ab37e24ea9eb",
+    "response_id": "chatcmpl-EsyxtggnuPmyKmQSmuswOlu5TdnUy",
+    "usage": {
+      "completion_tokens": 774,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 619,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5436,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4333,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6210
+    }
+  },
+  "received_at": "2026-12-09T00:09:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article image 1, alt text",
+        "severity": "minor",
+        "source_quote": "Silhouette of a seated woman and child",
+        "suggested_fix": "Silueta de una mujer sentada y una criatura",
+        "translation_quote": "Silueta de una mujer sentada y un niño"
+      },
+      {
+        "location": "Final paragraph, Romans 12:1b quotation",
+        "severity": "minor",
+        "source_quote": "a living sacrifice, wholly acceptable unto the Lord",
+        "suggested_fix": "un sacrificio vivo, plenamente aceptable al Señor",
+        "translation_quote": "un sacrificio vivo, santo, agradable a Dios"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

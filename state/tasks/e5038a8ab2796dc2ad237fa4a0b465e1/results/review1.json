@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3f3c984-eb9c-45f8-b45a-000f4d28273a",
+    "response_id": "chatcmpl-EsyxNByasbKY7IE3iXk6G1uncuvyO",
+    "usage": {
+      "completion_tokens": 466,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2431,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1328,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2897
+    }
+  },
+  "received_at": "2026-12-09T00:09:27+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph 2",
+        "severity": "minor",
+        "source_quote": "we have become so compromised with the world",
+        "suggested_fix": "we zo met de wereld zijn verstrengeld",
+        "translation_quote": "we zo door de wereld zijn beïnvloed"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

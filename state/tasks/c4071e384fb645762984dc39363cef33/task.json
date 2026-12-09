@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 6327
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 894,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 621,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6625,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5522,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7519
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "প্রারম্ভিক শর্তের তালিকা, ৩ নম্বর",
+      "severity": "minor",
+      "source_quote": "That he must be guaranteed at least $10,000 in offerings.",
+      "suggested_fix": "«উপহার» বদলে «দান» বা «অনুদান» ব্যবহার করুন, যাতে গির্জায় দেওয়া offerings-এর অর্থটি স্পষ্ট হয়।",
+      "translation_quote": "উপহার হিসেবে অন্তত ১০,০০০ ডলার পাওয়ার নিশ্চয়তা দিতে হবে।"
+    },
+    {
+      "location": "শেষের তুলনামূলক শিরোনাম",
+      "severity": "minor",
+      "source_quote": "Quite a CONTRAST between the CIRCUIT RIDER and the TELEVANGELIST!",
+      "suggested_fix": "ইংরেজি «CONTRAST» শব্দটি বাংলায় অনুবাদ করুন; যেমন: «ভ্রাম্যমাণ প্রচারক ও<br>টেলিভ্যাঞ্জেলিস্টের মধ্যে কী ভীষণ বৈপরীত্য!»",
+      "translation_quote": "ভ্রাম্যমাণ প্রচারক ও<br>টেলিভ্যাঞ্জেলিস্টের মধ্যে কী ভীষণ CONTRAST!"
+    }
+  ],
+  "finished_at": "2026-12-09T00:09:07+00:00",
   "id": "c4071e384fb645762984dc39363cef33",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ben",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/50ea40ed3dfdeaf840b7337f0c90452ca2f2159f6054e0e11622ac62333032f4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088275,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "3fadaf678f932b347cc3eb559b138cf7642087e400721f36d5038b4d5110eb58",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Mais uma vez”",
+      "severity": "minor",
+      "source_quote": "“They can outride the wildest bucking bronco.”",
+      "suggested_fix": "“Conseguem montar melhor do que qualquer um até o bronco mais selvagem.”",
+      "translation_quote": "“Conseguem domar até o bronco mais selvagem.”"
+    },
+    {
+      "location": "Paragraph beginning “Uma aparência machista”",
+      "severity": "minor",
+      "source_quote": "“and despise government”",
+      "suggested_fix": "“e desprezam o governo”",
+      "translation_quote": "“e desprezam a autoridade”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

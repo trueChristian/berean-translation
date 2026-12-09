@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 9\",\"severity\":\"major\",\"source_quote\":\"“I requisitioned a jeep and a speaking driver”\",\"suggested_fix\":\"Replace “nilikodi jeepu na dereva aliyekuwa akizungumza Kiingereza” with “niliagiza jeepu itolewe na dereva aliyeweza kuzungumza” to preserve requisitioning and avoid specifying English.\",\"translation_quote\":\"“nilipokodi jeepu na dereva aliyekuwa akizungumza Kiingereza”\"},{\"location\":\"Paragraph 13\",\"severity\":\"major\",\"source_quote\":\"“only a Bible and a couple of old guys who wanted to live like Jesus”\",\"suggested_fix\":\"Replace “wazee kadhaa” with “wazee wawili” to preserve the source’s number.\",\"translation_quote\":\"“Biblia tu na wazee kadhaa waliotaka kuishi kama Yesu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 803,
+    "content_evidence_truncated": false,
+    "content_sha256": "03823e60919ea1780d85b5a48489247fbb8dbf257cea03efbd3e3b4a8520bf8d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5314
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

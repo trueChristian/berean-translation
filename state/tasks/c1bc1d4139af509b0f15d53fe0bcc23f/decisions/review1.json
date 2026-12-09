@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, poem stanza beginning “There is One who has purchased our freedom”",
+      "severity": "major",
+      "source_quote": "Now our acceptance of this gift He does await.",
+      "suggested_fix": "اب وہ اس تحفے کو ہمارے قبول کرنے کا منتظر ہے۔",
+      "translation_quote": "اب وہ ہمارے اس تحفے کو قبول کرنے کا منتظر ہے۔"
+    },
+    {
+      "location": "HTML, opening Scripture quotation",
+      "severity": "minor",
+      "source_quote": "where the Spirit of the Lord is",
+      "suggested_fix": "جہاں خداوند کی روح ہے",
+      "translation_quote": "جہاں خداوند کا روح ہے"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

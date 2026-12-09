@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3ff43429-4670-423a-a508-063f5a810ab2",
+    "response_id": "chatcmpl-EsyxIy1kNKQkdko8XLKYPDk6uctGt",
+    "usage": {
+      "completion_tokens": 828,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 596,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2487,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1384,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3315
+    }
+  },
+  "received_at": "2026-12-09T00:09:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 1",
+        "severity": "major",
+        "source_quote": "“the Word gives us clear guidelines”",
+        "suggested_fix": "Replace ״הדבר נותן לנו הנחיות ברורות״ with ״דבר אלוהים נותן לנו הנחיות ברורות״ to preserve the reference to the Word of God.",
+        "translation_quote": "״שהדבר נותן לנו הנחיות ברורות״"
+      },
+      {
+        "location": "Paragraph 2; Paragraph 4",
+        "severity": "major",
+        "source_quote": "“suspiciously legalistic”; “legalistic”",
+        "suggested_fix": "Use language conveying legalism, such as ״חשודים בנטייה ללגליזם״ in paragraph 2 and ״לגליסטי״ in paragraph 4, rather than ״חוקיות יתר״ and ״חוקי מדי״.",
+        "translation_quote": "״חשודים בחוקיות יתר״; ״חוקי מדי״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First stanza, line 2\",\"severity\":\"minor\",\"source_quote\":\"And tempted all hope to resign,\",\"suggested_fix\":\"Nimejaribiwa kuacha kabisa matumaini yote,\",\"translation_quote\":\"Nimejaribiwa kuiacha kabisa matumaini,\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 290,
+    "content_evidence_truncated": false,
+    "content_sha256": "850e98d82c7f2f0b485b0d3c93533546166087ec4bbfa646f158e9375e56f1ee",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 837,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1769,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 666,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2606
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

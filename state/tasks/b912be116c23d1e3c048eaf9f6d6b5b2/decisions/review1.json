@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Absatz 7",
+      "severity": "major",
+      "source_quote": "Help her make those decisions and be her accountability.",
+      "suggested_fix": "Hilf ihr, diese Entscheidungen zu treffen, und unterstütze sie dabei, Rechenschaft abzulegen.",
+      "translation_quote": "Hilf ihr, diese Entscheidungen zu treffen, und sei ihr gegenüber rechenschaftspflichtig."
+    },
+    {
+      "location": "Absatz 10",
+      "severity": "minor",
+      "source_quote": "Or is it feeding a selfish and affluent lifestyle?",
+      "suggested_fix": "Oder fördert sie einen selbstsüchtigen und wohlhabenden Lebensstil?",
+      "translation_quote": "Oder fördert sie einen selbstsüchtigen und verschwenderischen Lebensstil?"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

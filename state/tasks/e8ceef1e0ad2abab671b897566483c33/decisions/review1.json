@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "HTML, bagian 1, paragraf tentang bekerja dengan seorang pria",
+      "severity": "major",
+      "source_quote": "I explained to him that unless he changed this ugly pattern, it would be how his son would be, and possibly generations to come.",
+      "suggested_fix": "Ganti bagian terkait menjadi: “Saya menjelaskan kepadanya bahwa jika ia tidak mengubah pola buruk ini, anak laki-lakinya juga akan seperti itu, dan mungkin generasi-generasi berikutnya.”",
+      "translation_quote": "Saya menjelaskan kepadanya bahwa jika ia tidak mengubah pola buruk ini, anak laki-lakinya juga akan seperti itu, dan mungkin generasi-generasi setelahnya."
+    },
+    {
+      "location": "HTML, bagian 3, paragraf tentang Yakub dan Yusuf",
+      "severity": "major",
+      "source_quote": "After many years of thinking that animals mauled his beloved son",
+      "suggested_fix": "Ganti “binatang buas telah mencabik-cabik putra kesayangannya” dengan “binatang buas telah menyerang putra kesayangannya” untuk mempertahankan arti ‘mauled’ tanpa menambahkan rincian yang tidak dinyatakan sumber.",
+      "translation_quote": "Setelah bertahun-tahun berpikir bahwa binatang buas telah mencabik-cabik putra kesayangannya"
+    },
+    {
+      "location": "HTML, bagian puisi, baris 1–2",
+      "severity": "major",
+      "source_quote": "While pursuing things, not found on earth / One could certainly find, a brand new birth.",
+      "suggested_fix": "Terjemahkan gagasan baris ini sebagai mencari hal-hal yang bukan dari dunia ini dan menemukan kelahiran baru; misalnya: “Saat mengejar hal-hal yang bukan berasal dari bumi / Seseorang tentu dapat menemukan kelahiran baru.”",
+      "translation_quote": "Saat mengejar hal-hal yang bukan di bumi / Seseorang tentu dapat menemukan kelahiran baru."
+    },
+    {
+      "location": "HTML, bagian puisi, baris 13",
+      "severity": "major",
+      "source_quote": "Forgetting our lives is all that makes sense!",
+      "suggested_fix": "Ganti “Melupakan hidup kita saja yang masuk akal!” dengan terjemahan yang menyatakan bahwa melupakan hidup kita adalah satu-satunya hal yang masuk akal.",
+      "translation_quote": "Melupakan hidup kita saja yang masuk akal!"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

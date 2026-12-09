@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Alinea over het nemen van de verkeerde afrit; ook de twee latere herhalingen van de uitdrukking",
+      "severity": "minor",
+      "source_quote": "“From now on I will be ‘slow to exit’”; “‘slow to exit’ did keep me from exiting unnecessarily”",
+      "suggested_fix": "Behoud de verwijzing naar de afrit, bijvoorbeeld: “Voortaan zal ik ‘niet te snel de afrit nemen’” en “Niet te snel de afrit nemen zorgde ervoor dat ik geen onnodige afritten nam”.",
+      "translation_quote": "“Voortaan zal ik ‘langzaam zijn met afslaan’”; “‘Langzaam zijn met afslaan’ zorgde ervoor dat ik geen onnodige afritten nam”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

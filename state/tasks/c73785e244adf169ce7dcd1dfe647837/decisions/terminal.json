@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2",
+      "severity": "minor",
+      "source_quote": "He pastors a mega church",
+      "suggested_fix": "Replace «meg iglesia» with «megaiglesia».",
+      "translation_quote": "Es pastor de una meg iglesia"
+    },
+    {
+      "location": "HTML, paragraph 7",
+      "severity": "minor",
+      "source_quote": "“Do you feel Jesus precious?”",
+      "suggested_fix": "Use «¿Sientes que Jesús es precioso?» to express that Jesus is precious to him.",
+      "translation_quote": "«¿Sientes precioso a Jesús?»"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, „…Liebe“ section",
+      "severity": "minor",
+      "source_quote": "“the way of a young man with a maid”",
+      "suggested_fix": "Replace „einer Jungfrau“ with „einer jungen Frau“ to avoid implying virginity, which the source does not specify.",
+      "translation_quote": "„den Weg eines jungen Mannes zu einer Jungfrau“"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

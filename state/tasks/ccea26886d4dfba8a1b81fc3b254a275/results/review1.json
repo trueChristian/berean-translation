@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "50cb67a9-2a41-4a3e-9c28-30d130150c8c",
+    "response_id": "chatcmpl-EsyyztTdNTq5WzEUX9pwTDsdmMNUk",
+    "usage": {
+      "completion_tokens": 482,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 367,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4684,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3581,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5166
+    }
+  },
+  "received_at": "2026-12-09T00:09:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “Also, we have recently produced…”",
+        "severity": "major",
+        "source_quote": "We are requiring it be used in a group setting.",
+        "suggested_fix": "আমরা চাই এটি দলগত পরিবেশে ব্যবহার করা হোক। → এটি দলগত পরিবেশে ব্যবহার করা আবশ্যক।",
+        "translation_quote": "আমরা চাই এটি দলগত পরিবেশে ব্যবহার করা হোক।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

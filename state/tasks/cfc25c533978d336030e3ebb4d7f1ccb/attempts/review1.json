@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:15+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea beginnend met “Johannes beschrijft het verzoeningswerk…”\",\"severity\":\"minor\",\"source_quote\":\"One could coin the words “ajusticeness” or “injusticeness”. These are not really words in English\",\"suggested_fix\":\"Vervang „onrechtvaardigheidheid” door een herkenbaar als verzonnen aangeduid woord, bijvoorbeeld „onrechtvaardig-heid”, en vervang „Dat zijn geen echte woorden in het Engels” door „Dat zijn geen bestaande woorden in het Nederlands”.\" ,\"translation_quote\":\"Je zou de woorden „onrechtvaardigheidheid” of „onrechtmatigheid” kunnen verzinnen. Dat zijn geen echte woorden in het Engels\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 714,
+    "content_evidence_truncated": false,
+    "content_sha256": "dcf00442800be503ff3b9bffb732f109f8d7d9dfd369bf52f1ae23d2bcea782b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 784,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10883,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9780,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11667
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

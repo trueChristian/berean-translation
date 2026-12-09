@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "শেষ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“just another shade of gray”",
+      "suggested_fix": "শেষের বাক্যাংশটি বাংলায় করুন: “আরেকটি ধূসর আভা বলে মনে হচ্ছে।”",
+      "translation_quote": "“আরেকটি ধূসর оттен বলে মনে হচ্ছে।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

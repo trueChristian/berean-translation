@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Eileen، ابتدائی گواہی\",\"severity\":\"major\",\"source_quote\":\"God saw my deep desire for right and He completely delivered me from even the desire to pick up a book\",\"suggested_fix\":\"لیکن خدا نے نیکی کے لیے میری گہری خواہش دیکھی اور مجھے ایسے ناول اٹھانے کی خواہش سے بھی پوری طرح چھڑا دیا۔\",\"translation_quote\":\"لیکن خدا نے نیکی کی میری گہری خواہش دیکھی اور مجھے ایسے ناول اٹھانے کی خواہش سے بھی پوری طرح چھڑا دیا۔\"},{\"location\":\"Eileen، والدین کی مشاورت کے بعد والا پیراگراف\",\"severity\":\"major\",\"source_quote\":\"Daddy had just spent a whole year as his prayer group leader in church\",\"suggested_fix\":\"ابو ایک پورا سال کلیسیا میں اُس کے دعائیہ گروہ کے رہنما رہے تھے\",\"translation_quote\":\"ابو پورا ایک سال کلیسیا میں اُس کے دعائیہ گروہ کے رہنما رہے تھے\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 1137,
+    "content_evidence_truncated": false,
+    "content_sha256": "bd60e020bdca1a106a25aaaae4fb36ecf5b9b64fda087bab9e9bae30e43b8c90",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 239,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11811,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10708,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12050
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

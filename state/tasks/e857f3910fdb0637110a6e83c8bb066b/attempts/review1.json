@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:30+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"शीर्षक और लेख में “a shot across the bow” के सभी प्रयोग (प्रारंभिक अनुच्छेद, मुख्य पाठ का अनुच्छेद 2, 6, 25 और निष्कर्ष)\",\"severity\":\"major\",\"source_quote\":\"“A shot across the bow” … fire a ‘warning’ shot across the bow\",\"suggested_fix\":\"जहाज़ के अग्रभाग के लिए “धनुष” के बजाय “जहाज़ का अगला हिस्सा/अग्रभाग” इस्तेमाल करें। उदाहरण: शीर्षक “जहाज़ के आगे चेतावनी की गोली”; अनुच्छेद में “जहाज़ के आगे चेतावनी स्वरूप गोली चलाना”। यह सुधार वाक्यांश के सभी प्रयोगों में करें।\",\"translation_quote\":\"“धनुष के आगे चेतावनी की गोली चलाना” … उसके धनुष के आगे एक ‘चेतावनी’ की गोली चलाते थे।\"},{\"location\":\"पश्चाताप की ओर मुड़ने वाला अनुच्छेद; 2 इतिहास 7:14 का उद्धरण\",\"severity\":\"major\",\"source_quote\":\"“and will heal their land”\",\"suggested_fix\":\"“और उनके देश को चंगा करूँगा” लिखें; “ज्यों का त्यों कर दूंगा” भूमि को चंगा करने के मूल अर्थ को व्यक्त नहीं करता।\",\"translation_quote\":\"“और उनके देश को ज्यों का त्यों कर दूंगा”\"},{\"location\":\"ट्रांसजेंडर आंदोलन वाला अनुच्छेद\",\"severity\":\"minor\",\"source_quote\":\"“they may see someone of the opposite gender perhaps partially undressed”\",\"suggested_fix\":\"“विपरीत लिंग के किसी व्यक्ति को शायद आंशिक रूप से कपड़े पहने हुए देख सकते हैं” लिखें।\",\"translation_quote\":\"“विपरीत लिंग के किसी व्यक्ति को शायद अधखुली अवस्था में देख सकते हैं”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 2657,
+    "content_evidence_truncated": false,
+    "content_sha256": "aa093ded09d8b8ff7a708a86fd4218749a522fb121f50f694e86c73517d00abc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1337,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 909,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9429,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8326,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10766
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

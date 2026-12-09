@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "aba8ae51-69bf-449a-8c6a-90d51c25b54f",
+    "response_id": "chatcmpl-EsyyH3JUhICwKrAmstP9wWPJvaa98",
+    "usage": {
+      "completion_tokens": 1006,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 812,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11695,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10592,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12701
+    }
+  },
+  "received_at": "2026-12-09T00:09:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening, paragraph beginning “Shall we look into the heavenly realms…”",
+        "severity": "major",
+        "source_quote": "“You will likely go away with a deeper love for Jesus, our scapegoat!”",
+        "suggested_fix": "하늘의 영역을 들여다보며 하나님께서 자기 백성에게 “미리 말씀하신” 것을 살펴볼까요? 우리의 속죄양이신 예수님을 더 깊이 사랑하게 되어 돌아가실지도 모릅니다! → 우리의 속죄양이신 예수님을 더 깊이 사랑하게 되어 돌아가게 될 것입니다!",
+        "translation_quote": "“우리의 속죄양이신 예수님을 더 깊이 사랑하게 되어 돌아가실지도 모릅니다!”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

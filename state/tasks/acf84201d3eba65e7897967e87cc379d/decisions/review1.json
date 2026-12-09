@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "major",
+      "source_quote": "Not to be copyrighted.",
+      "suggested_fix": "इस पर कॉपीराइट नहीं होना चाहिए।",
+      "translation_quote": "इस पर कॉपीराइट नहीं है।"
+    },
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "minor",
+      "source_quote": "went to do his chores in the barn",
+      "suggested_fix": "गोशाला में अपने काम करने गए",
+      "translation_quote": "खलिहान में अपने काम करने गए"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ffc994b-e0f0-4baf-9ea4-0c8f48596119",
+    "response_id": "chatcmpl-EsyxJHr2fOyFSU7epnkzVVxdxM8KO",
+    "usage": {
+      "completion_tokens": 584,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4141
+    }
+  },
+  "received_at": "2026-12-09T00:09:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, third paragraph",
+        "severity": "minor",
+        "source_quote": "We have not learned that we are too far gone",
+        "suggested_fix": "Non abbiamo imparato che siamo ormai in una situazione troppo grave",
+        "translation_quote": "Non abbiamo imparato che siamo ormai troppo compromessi"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

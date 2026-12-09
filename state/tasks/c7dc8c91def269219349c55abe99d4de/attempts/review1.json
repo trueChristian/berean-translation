@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “How can we expect others...”\",\"severity\":\"major\",\"source_quote\":\"“if we have not brought our own selves to be in subjection under Him?”\",\"suggested_fix\":\"Replace “om vi inte själva har ställt oss under hans ledning” with “om vi inte själva har underordnat oss honom” to preserve the sense of submission.\",\"translation_quote\":\"“om vi inte själva har ställt oss under hans ledning?”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 507,
+    "content_evidence_truncated": false,
+    "content_sha256": "52180a06f48206044e2a96f9159a5e11356f8fb582a3cbcb1e667b6f0967528d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 762,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5710,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5707,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6472
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

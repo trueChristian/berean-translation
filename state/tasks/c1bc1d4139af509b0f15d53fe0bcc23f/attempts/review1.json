@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, poem stanza beginning “There is One who has purchased our freedom”\",\"severity\":\"major\",\"source_quote\":\"Now our acceptance of this gift He does await.\",\"suggested_fix\":\"اب وہ اس تحفے کو ہمارے قبول کرنے کا منتظر ہے۔\",\"translation_quote\":\"اب وہ ہمارے اس تحفے کو قبول کرنے کا منتظر ہے۔\"},{\"location\":\"HTML, opening Scripture quotation\",\"severity\":\"minor\",\"source_quote\":\"where the Spirit of the Lord is\",\"suggested_fix\":\"جہاں خداوند کی روح ہے\",\"translation_quote\":\"جہاں خداوند کا روح ہے\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 677,
+    "content_evidence_truncated": false,
+    "content_sha256": "33e49aa1ba747999f1fb8f1b7178b096736425e2f807fdab808e005714c93d24",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 591,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3229,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2126,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3979
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

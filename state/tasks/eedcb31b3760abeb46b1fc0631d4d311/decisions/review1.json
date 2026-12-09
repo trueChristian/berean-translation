@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, Proverbs 11:13 quotation",
+      "severity": "major",
+      "source_quote": "A talebearer revealeth secrets",
+      "suggested_fix": "Remplacez « Celui qui répand des calomnies » par une formulation qui signifie « celui qui colporte des nouvelles / des histoires », sans ajouter l’idée de calomnie.",
+      "translation_quote": "Celui qui répand des calomnies dévoile des secrets"
+    },
+    {
+      "location": "HTML, Jacques 3:5–6 quotation",
+      "severity": "major",
+      "source_quote": "Behold, how great a matter a little fire kindleth!",
+      "suggested_fix": "Remplacez « Voyez comme un petit feu peut embraser une grande forêt ! » par une traduction fidèle à l’image imprimée, par exemple « Voyez quelle grande chose un petit feu embrase ! »",
+      "translation_quote": "Voyez comme un petit feu peut embraser une grande forêt !"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first paragraph\",\"severity\":\"major\",\"source_quote\":\"Not to be copyrighted.\",\"suggested_fix\":\"इस पर कॉपीराइट नहीं होना चाहिए।\",\"translation_quote\":\"इस पर कॉपीराइट नहीं है।\"},{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"went to do his chores in the barn\",\"suggested_fix\":\"गोशाला में अपने काम करने गए\",\"translation_quote\":\"खलिहान में अपने काम करने गए\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 634,
+    "content_evidence_truncated": false,
+    "content_sha256": "1de162bb61f5d9cc6d8d0a441d1208b2fd6b34d99eac0586affdb20454a39b50",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 674,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 538,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1957,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 854,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2631
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

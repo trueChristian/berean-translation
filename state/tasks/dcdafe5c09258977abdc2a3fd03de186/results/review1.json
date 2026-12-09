@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f23f6b4a-3577-4a39-99ab-2ff2cff6b828",
+    "response_id": "chatcmpl-Esyz7wcbN9TLBuHQaiSn8PWzZjnU1",
+    "usage": {
+      "completion_tokens": 677,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 451,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1952,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 849,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2629
+    }
+  },
+  "received_at": "2026-12-09T00:09:23+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "तीसरा अनुच्छेद—“firstborn church” और उद्धरण",
+        "severity": "major",
+        "source_quote": "“this is the firstborn church” … “the firstborn enrolled in heaven”",
+        "suggested_fix": "“क्योंकि यही पहिलौठों की कलीसिया है” … “ये वे पहिलौठे हैं जिनके नाम स्वर्ग में दर्ज हैं”",
+        "translation_quote": "“यही ज्येष्ठजनों का चर्च है” … “ये वे ‘ज्येष्ठ हैं जिनके नाम स्वर्ग में दर्ज हैं’”"
+      },
+      {
+        "location": "चौथा अनुच्छेद",
+        "severity": "major",
+        "source_quote": "“wrenched away from our sins”",
+        "suggested_fix": "“हम सबसे पहले हैं जिन्हें हमारे पापों से बलपूर्वक छुड़ाया गया है”",
+        "translation_quote": "“हम सबसे पहले हैं जिन्हें उनके पापों से बलपूर्वक छुड़ाया गया है”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 88
+  }
+}

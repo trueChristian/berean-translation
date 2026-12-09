@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "প্রারম্ভিক শর্তের তালিকা, ৩ নম্বর",
+      "severity": "minor",
+      "source_quote": "That he must be guaranteed at least $10,000 in offerings.",
+      "suggested_fix": "«উপহার» বদলে «দান» বা «অনুদান» ব্যবহার করুন, যাতে গির্জায় দেওয়া offerings-এর অর্থটি স্পষ্ট হয়।",
+      "translation_quote": "উপহার হিসেবে অন্তত ১০,০০০ ডলার পাওয়ার নিশ্চয়তা দিতে হবে।"
+    },
+    {
+      "location": "শেষের তুলনামূলক শিরোনাম",
+      "severity": "minor",
+      "source_quote": "Quite a CONTRAST between the CIRCUIT RIDER and the TELEVANGELIST!",
+      "suggested_fix": "ইংরেজি «CONTRAST» শব্দটি বাংলায় অনুবাদ করুন; যেমন: «ভ্রাম্যমাণ প্রচারক ও<br>টেলিভ্যাঞ্জেলিস্টের মধ্যে কী ভীষণ বৈপরীত্য!»",
+      "translation_quote": "ভ্রাম্যমাণ প্রচারক ও<br>টেলিভ্যাঞ্জেলিস্টের মধ্যে কী ভীষণ CONTRAST!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

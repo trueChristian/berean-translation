@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "79397da4-4fe8-46bd-bba6-4af487504fad",
+    "response_id": "chatcmpl-EsywvyU6sSr3bvz2zIoVzkX6XvuCt",
+    "usage": {
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 491,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3587,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2484,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4312
+    }
+  },
+  "received_at": "2026-12-09T00:09:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 4",
+        "severity": "major",
+        "source_quote": "members that have been “starched and ironed but not washed.”",
+        "suggested_fix": "members wat “gestewe en gestryk, maar nie gewas is nie.”",
+        "translation_quote": "lidmate wat “gesteel en gestryk, maar nie gewas is nie.”"
+      },
+      {
+        "location": "Paragraph 5",
+        "severity": "major",
+        "source_quote": "“Even so, come, Lord Jesus; avenge me of mine adversary.”",
+        "suggested_fix": "“Ja, kom, Here Jesus; wreek my op my teenstander.”",
+        "translation_quote": "“Ja, kom, Here Jesus; laat my reg geskied teenoor my teenstander.”"
+      },
+      {
+        "location": "Paragraph 3",
+        "severity": "minor",
+        "source_quote": "We need to be “shipwrecked on God.”",
+        "suggested_fix": "Ons moet “op God skipbreuk ly.”",
+        "translation_quote": "Ons moet “op God skipbreuk ly.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

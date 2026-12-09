@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "51e8e9c4-9e39-42e2-aa91-bb250442fc1a",
+    "response_id": "chatcmpl-Esyx4DQxv7bXNYmTkhES0G10xD9qQ",
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 584,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4689,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3586,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5595
+    }
+  },
+  "received_at": "2026-12-09T00:09:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML paragraph 1",
+        "severity": "major",
+        "source_quote": "“reports of churches, ministers, and faithful brethren undergoing intense trials”",
+        "suggested_fix": "Replace «διακόνους» with «λειτουργούς» or another contextually appropriate term for ministers, to distinguish them from deacons.",
+        "translation_quote": "«ειδήσεις για εκκλησίες, διακόνους και πιστούς αδελφούς που περνούν σκληρές δοκιμασίες»"
+      },
+      {
+        "location": "HTML paragraph 2",
+        "severity": "major",
+        "source_quote": "“including moose, elk, bighorn sheep, and even grizzlies”",
+        "suggested_fix": "Replace «τάρανδους» with a term for elk (for example, «ελάφια wapiti»), not reindeer.",
+        "translation_quote": "«μεταξύ των οποίων άλκες, τάρανδους, αγριοπρόβατα και ακόμη και γκρίζλι»"
+      },
+      {
+        "location": "HTML paragraph 7",
+        "severity": "minor",
+        "source_quote": "“with the anointing power of the Holy Spirit”",
+        "suggested_fix": "Use «με τη δύναμη του χρίσματος του Αγίου Πνεύματος» to express the power associated with anointing.",
+        "translation_quote": "«με την χρισμένη δύναμη του Αγίου Πνεύματος»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

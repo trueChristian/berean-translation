@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "921a8c83-68a7-448e-9496-77e726ee08d2",
+    "response_id": "chatcmpl-Esyy9ShhMPcxsfuIFnJ51mQUJ9KX1",
+    "usage": {
+      "completion_tokens": 651,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6845,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5742,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7496
+    }
+  },
+  "received_at": "2026-12-09T00:09:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Aside, paragraphs 2, 4, and 6",
+        "severity": "minor",
+        "source_quote": "“He doesn’t ‘have to’ ride a bike, he ‘gets to’!”",
+        "suggested_fix": "Consider using «tem o privilégio de» for “gets to” consistently in these paragraphs, to preserve the sense of gladly having the privilege to do something, rather than merely having the opportunity.",
+        "translation_quote": "«Ele não «tem de» andar de bicicleta; ele «tem a oportunidade»!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Абзац о друзьях и детстве",
+      "severity": "minor",
+      "source_quote": "We knew each other’s dirty feet in the garden",
+      "suggested_fix": "Мы видели друг друга и с грязными ногами в огороде.",
+      "translation_quote": "Мы знали друг друга с грязными ногами в огороде"
+    },
+    {
+      "location": "Абзац о работе дочери",
+      "severity": "minor",
+      "source_quote": "Or is it feeding a selfish and affluent lifestyle?",
+      "suggested_fix": "Или она поддерживает эгоистичный и обеспеченный образ жизни?",
+      "translation_quote": "Или она поддерживает эгоистичный и расточительный образ жизни?"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

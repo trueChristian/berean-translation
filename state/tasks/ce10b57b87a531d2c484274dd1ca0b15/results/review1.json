@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1637e8e-bd96-47b6-862f-c211a1fd0285",
+    "response_id": "chatcmpl-Esyx0wZXyct0VKnCwS45la17XsNQv",
+    "usage": {
+      "completion_tokens": 605,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 497,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11068,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9965,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11673
+    }
+  },
+  "received_at": "2026-12-09T00:09:13+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Siste avsnitt under «Eileen»",
+        "severity": "minor",
+        "source_quote": "I am eager to follow on wherever God will lead my dear husband",
+        "suggested_fix": "Jeg gleder meg til å følge min kjære mann hvor enn Gud leder ham.",
+        "translation_quote": "Jeg gleder meg til å følge med dit Gud enn måtte lede min kjære mann"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Aside, letzter Absatz\",\"severity\":\"major\",\"source_quote\":\"“Because,” the nurse replied, “I am a follower of the One who taught ‘love your enemies.’”\",\"suggested_fix\":\"„Weil“, antwortete die Krankenschwester, „ich einem folge, der gelehrt hat: ‚Liebt eure Feinde.‘“\",\"translation_quote\":\"„Weil“, antwortete die Krankenschwester, „ich einer Frau folge, die gelehrt hat: ‚Liebt eure Feinde.‘“\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 506,
+    "content_evidence_truncated": false,
+    "content_sha256": "f4728953d43266b240d0e2b1da57c43124287b8a7cfea626e14675a56b0251e0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 139,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10696
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

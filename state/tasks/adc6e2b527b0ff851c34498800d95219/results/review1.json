@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "84c5fcf7-ed75-4872-bff0-f60eacdc44c8",
+    "response_id": "chatcmpl-EsyxhmZGNFC30gjwf6GX752tA35i7",
+    "usage": {
+      "completion_tokens": 546,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 390,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2337,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1234,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2883
+    }
+  },
+  "received_at": "2026-12-09T00:08:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3",
+        "severity": "major",
+        "source_quote": "“every word of Paul and Christ are the inspired words of God”",
+        "suggested_fix": "Replace “প্রতিটি বাক্য” with “প্রতিটি শব্দ”: “অ্যানাব্যাপ্টিস্ট ও ইভাঞ্জেলিক্যাল—উভয়েই বিশ্বাস করেন, পৌল ও খ্রিস্টের প্রতিটি শব্দ ঈশ্বরের অনুপ্রাণিত বাক্য।”",
+        "translation_quote": "“পৌল ও খ্রিস্টের প্রতিটি বাক্য ঈশ্বরের অনুপ্রাণিত বাক্য”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

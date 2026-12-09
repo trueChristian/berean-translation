@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning “Isso contrasta com a visão evangélica”",
+      "severity": "major",
+      "source_quote": "“his sins are deducted from his account, and Christ’s righteousness is credited to his account instead”",
+      "suggested_fix": "Replace “seus pecados são debitados de sua conta e a justiça de Cristo é creditada em seu lugar” with “seus pecados são subtraídos de sua conta, e a justiça de Cristo é creditada em sua conta em seu lugar.”",
+      "translation_quote": "“seus pecados são debitados de sua conta e a justiça de Cristo é creditada em seu lugar”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

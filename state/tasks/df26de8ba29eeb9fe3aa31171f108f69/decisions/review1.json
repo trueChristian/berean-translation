@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Hy het gesê: ‘Ek sal julle die lener maak”",
+      "severity": "major",
+      "source_quote": "“I will make you the lender and not the borrower.”",
+      "suggested_fix": "Change the phrase to “Ek sal julle die uitlener maak en nie die lener nie.”",
+      "translation_quote": "“Ek sal julle die lener maak en nie die leneraar nie.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

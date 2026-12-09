@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "094cf3c4-ca12-4d53-b608-10c3c60e441b",
+    "response_id": "chatcmpl-EsyxEpyXEN4TQvow1tRB7NrxkptDU",
+    "usage": {
+      "completion_tokens": 264,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8955,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7852,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9219
+    }
+  },
+  "received_at": "2026-12-09T00:09:31+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stycke 7, om väckelsens bön",
+        "severity": "major",
+        "source_quote": "Prayer, and especially prayer with fasting, is the key that God has given us to turn His heart and move His hand.",
+        "suggested_fix": "Bönen, och i synnerhet bönen i förening med fasta, är nyckeln som Gud har gett oss för att vända hans hjärta och röra hans hand.",
+        "translation_quote": "Bönen, och i synnerhet bönen i förening med fasta, är nyckeln som Gud har gett oss för att vända hans hjärta och röra hans hand."
+      },
+      {
+        "location": "Stycke 7, soldaternas beredskap",
+        "severity": "major",
+        "source_quote": "Soldiers who are willing and ready to take the gospel of Jesus to every creature within their power.",
+        "suggested_fix": "Soldater som är villiga och beredda att föra ut Jesu evangelium till varje människa de når.",
+        "translation_quote": "Soldater som villiga och beredda förkunnar Jesu evangelium för allt skapat inom räckhåll för dem."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

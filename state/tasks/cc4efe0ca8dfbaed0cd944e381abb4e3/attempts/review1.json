@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 3\",\"severity\":\"minor\",\"source_quote\":\"Each one doing what is right in his own eyes.\",\"suggested_fix\":\"Ändra till: ”var och en gör det som är rätt i sina egna ögon.”\",\"translation_quote\":\"var och en gör det som är rätt i hans egna ögon.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 344,
+    "content_evidence_truncated": false,
+    "content_sha256": "40a08d4eecfc3bfaf794e7e06b477e8c03787a9fa7c1949c885216f0a813d38c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 475,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2495,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1392,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3072
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

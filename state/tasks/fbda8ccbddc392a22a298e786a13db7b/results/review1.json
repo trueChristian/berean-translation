@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9ea5b391-6c06-4ab9-b516-32f48d3a6611",
+    "response_id": "chatcmpl-EsyxI0mK7Za98LOyqpyq5kAFfmj9M",
+    "usage": {
+      "completion_tokens": 1083,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 859,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11243,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10140,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12326
+    }
+  },
+  "received_at": "2026-12-09T00:09:41+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Alt text, second image",
+        "severity": "minor",
+        "source_quote": "A robed man places his hands on a goat",
+        "suggested_fix": "Мужчина в длинной одежде кладёт руки на козла; рядом стоят другие люди",
+        "translation_quote": "Мужчина в одежде, подобающей его времени, кладёт руки на козла; рядом стоят другие люди"
+      },
+      {
+        "location": "Paragraph beginning “Затем эти «извилистости»…”",
+        "severity": "minor",
+        "source_quote": "The words “not inhabited” refer to a separated place",
+        "suggested_fix": "Слова «необитаемая земля» указывают на отделённое место, откуда козёл, вероятно, уже не вернётся.",
+        "translation_quote": "Слова «непроходимая» означают отдалённое место, откуда козёл, вероятно, уже не вернётся."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bbf246d5-1082-482d-b0c7-96bbd57b4601",
+    "response_id": "chatcmpl-EsyxQq9TZdBiKPtIffbMZSBlGYPlo",
+    "usage": {
+      "completion_tokens": 621,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3055,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1952,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3676
+    }
+  },
+  "received_at": "2026-12-09T00:09:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, second stanza, final line",
+        "severity": "minor",
+        "source_quote": "Only to find we’ve donned another of a different kind.",
+        "suggested_fix": "bare for å oppdage at vi har tatt på oss et annet sett med lenker.",
+        "translation_quote": "bare for å oppdage at vi har tatt på oss et annet slags lenker."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

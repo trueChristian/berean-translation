@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 9",
+      "severity": "major",
+      "source_quote": "“I requisitioned a jeep and a speaking driver”",
+      "suggested_fix": "Replace “nilikodi jeepu na dereva aliyekuwa akizungumza Kiingereza” with “niliagiza jeepu itolewe na dereva aliyeweza kuzungumza” to preserve requisitioning and avoid specifying English.",
+      "translation_quote": "“nilipokodi jeepu na dereva aliyekuwa akizungumza Kiingereza”"
+    },
+    {
+      "location": "Paragraph 13",
+      "severity": "major",
+      "source_quote": "“only a Bible and a couple of old guys who wanted to live like Jesus”",
+      "suggested_fix": "Replace “wazee kadhaa” with “wazee wawili” to preserve the source’s number.",
+      "translation_quote": "“Biblia tu na wazee kadhaa waliotaka kuishi kama Yesu”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

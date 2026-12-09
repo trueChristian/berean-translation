@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "74d78eca-7562-42c0-b601-223d5473f90f",
+    "response_id": "chatcmpl-EsywvvFEdsk8Taflb6XyzpNPY5FGF",
+    "usage": {
+      "completion_tokens": 248,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 10275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9172,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10523
+    }
+  },
+  "received_at": "2026-12-09T00:09:32+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, parágrafo sobre Jesus purificando o templo",
+        "severity": "major",
+        "source_quote": "Before entering the temple to cleanse it from the thieves and liars making merchandise of things spiritual, we find Him with tears running down His tired cheeks.",
+        "suggested_fix": "Antes de entrar no templo para expulsar os ladrões e mentirosos que comercializavam coisas espirituais, nós o encontramos com lágrimas escorrendo por suas faces cansadas.",
+        "translation_quote": "Antes de entrar no templo para purificá-lo dos ladrões e mentirosos que comercializavam coisas espirituais, nós o encontramos com lágrimas escorrendo por suas faces cansadas."
+      },
+      {
+        "location": "HTML, parágrafo sobre a resposta hipotética de Saul",
+        "severity": "minor",
+        "source_quote": "And with a shake of a fist and a curse, the story would continue as before.",
+        "suggested_fix": "E, com um punho agitado e uma maldição, a história continuaria como antes.",
+        "translation_quote": "E, com um punho agitado e uma maldição, a história continuaria como antes."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

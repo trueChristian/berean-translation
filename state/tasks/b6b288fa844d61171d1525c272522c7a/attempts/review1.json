@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph quoting Ecclesiastes 2:11\",\"severity\":\"major\",\"source_quote\":\"“Then I looked on all the works that my hands had wrought, … and, behold, all was vanity…”\",\"suggested_fix\":\"<em>И посмотрел я на все дела, которые сделали руки мои, … и вот, всё — суета и томление духа, и нет от них пользы под солнцем — Екклесиаст 2:11.</em>\",\"translation_quote\":\"<em>И обратился я ко всем делам моим, которые сделали руки мои, и к труду, которым трудился я, делая их: и вот, всё — суета…</em>\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 772,
+    "content_evidence_truncated": false,
+    "content_sha256": "100628a2eada7b5d23d8045a1f86db008a944f7801ede0195a7dfcc64799d7da",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 906,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 719,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4707,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3604,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5613
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

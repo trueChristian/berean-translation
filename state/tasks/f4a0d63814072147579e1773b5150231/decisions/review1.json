@@ -1,0 +1,77 @@
+{
+  "findings": [
+    {
+      "location": "Erster Absatz",
+      "severity": "major",
+      "source_quote": "other ships, especially in times of war, would fire a ‘warning’ shot across the bow in order to prompt the offending ship to confirm their identity by raising their flag.",
+      "suggested_fix": "„In der Zeit vor dem Funk feuerten andere Schiffe, insbesondere in Kriegszeiten, wenn ein Schiff seine Flagge nicht zeigte, einen <em>„Warnschuss vor den Bug“</em>, um das betreffende Schiff dazu zu bewegen, seine Identität durch das Hissen seiner Flagge zu bestätigen.“",
+      "translation_quote": "„In der Zeit vor dem Funk feuerten andere Schiffe, insbesondere in Kriegszeiten, wenn ein Schiff seine Flagge nicht zeigte, einen <em>„Warnschuss vor den Bug</em>, um das betreffende Schiff dazu zu bewegen, seine Identität durch das Hissen seiner Flagge zu bestätigen.“"
+    },
+    {
+      "location": "„Der autoritäre Ansatz zur Eindämmung von Covid-19“, Absatz 1",
+      "severity": "major",
+      "source_quote": "Many governments also shut down places of worship and in extreme cases some have even forbidden believers from singing together.",
+      "suggested_fix": "„Viele Regierungen schlossen auch Gotteshäuser, und in Extremfällen verboten manche den Gläubigen sogar, gemeinsam zu singen.“",
+      "translation_quote": "„Viele Regierungen schlossen auch Gotteshäuser, und in Extremfällen verboten manche Gläubigen sogar, gemeinsam zu singen.“"
+    },
+    {
+      "location": "„Der autoritäre Ansatz zur Eindämmung von Covid-19“, Absatz 2",
+      "severity": "major",
+      "source_quote": "Many churches tried to find their way on a fine line between the separation of church and state and submitting themselves to the civil authorities out of respect.",
+      "suggested_fix": "„Viele Kirchen versuchten, einen schmalen Grat zu finden zwischen der Trennung von Kirche und Staat und der Unterordnung unter die staatlichen Behörden aus Respekt vor ihnen.“",
+      "translation_quote": "„Viele Kirchen versuchten, einen schmalen Grat zu finden zwischen der Trennung von Kirche und Staat und der Achtung vor den staatlichen Behörden, derentwegen sie sich ihnen unterordneten.“"
+    },
+    {
+      "location": "„Verfall von Recht und Ordnung“, Absatz 1",
+      "severity": "major",
+      "source_quote": "several cities have precincts that have depreciated into complete anarchy.",
+      "suggested_fix": "„… und in mehreren Städten sind ganze Stadtbezirke in völlige Anarchie verfallen.“",
+      "translation_quote": "„… und in mehreren Städten sind Polizeireviere zu völliger Anarchie verkommen.“"
+    },
+    {
+      "location": "„Verfall von Recht und Ordnung“, Absatz 2",
+      "severity": "major",
+      "source_quote": "From the most conservative to the most progressive, individuals and families alike are fleeing to less-restricting churches",
+      "suggested_fix": "„Vom konservativsten bis zum progressivsten Umfeld wechseln Einzelne und Familien gleichermaßen zu Kirchen mit weniger Einschränkungen“",
+      "translation_quote": "„Vom konservativsten bis zum progressivsten Umfeld kehren Einzelne und Familien Kirchen mit weniger Einschränkungen den Rücken“"
+    },
+    {
+      "location": "„Pornografie“, Absatz 1",
+      "severity": "major",
+      "source_quote": "Today it is easily accessible on any digital device, from the simple flip phone, to the smart phone, to the work computer, and even some word processors.",
+      "suggested_fix": "„Heute ist sie auf jedem digitalen Gerät leicht zugänglich: vom einfachen Klapphandy über das Smartphone bis zum Arbeitscomputer und sogar auf manchen Textverarbeitungsgeräten.“",
+      "translation_quote": "„Heute ist sie auf jedem digitalen Gerät leicht zugänglich: vom einfachen Klapphandy über das Smartphone bis zum Arbeitscomputer und sogar auf manchen Textverarbeitungsgeräten.“"
+    },
+    {
+      "location": "„Verkündiger der Gerechtigkeit werden“, erster Absatz",
+      "severity": "major",
+      "source_quote": "Preaching the gospel was the hallmark of the early church. It was the reason for their existence; the purpose to which they were commissioned in the first place.",
+      "suggested_fix": "„Die Verkündigung des Evangeliums war das Kennzeichen der frühen Kirche. Sie war der Grund ihrer Existenz, der Auftrag, zu dem sie ursprünglich ausgesandt worden war.“",
+      "translation_quote": "„Die Verkündigung des Evangeliums war das Kennzeichen der frühen Kirche. Sie war der Grund ihrer Existenz, der Auftrag, zu dem sie ursprünglich berufen worden war.“"
+    },
+    {
+      "location": "„Jünger aus allen Völkern machen“, Absatz 1",
+      "severity": "major",
+      "source_quote": "Most surnames are of Mennonite and Amish familiarity and have been for centuries.",
+      "suggested_fix": "„Die meisten Nachnamen sind typisch mennonitisch oder amisch – und das schon seit Jahrhunderten.“",
+      "translation_quote": "„Die meisten Nachnamen sind seit Jahrhunderten typisch mennonitisch und amisch.“"
+    },
+    {
+      "location": "„Jünger aus allen Völkern machen“, Absatz 2",
+      "severity": "major",
+      "source_quote": "each member has Spirit-given gifting to persevere in God-ordained responsibilities.",
+      "suggested_fix": "„… jedes Gemeindeglied hat vom Geist geschenkte Gaben, um in den von Gott bestimmten Aufgaben treu auszuharren.“",
+      "translation_quote": "„… jedes Gemeindeglied hat vom Geist geschenkte Gaben, um in den von Gott bestimmten Aufgaben treu auszuharren.“"
+    },
+    {
+      "location": "„Schlussfolgerung“, Schlussabsatz",
+      "severity": "major",
+      "source_quote": "the enemy of our souls is as determined as ever to cause you to lose out.",
+      "suggested_fix": "„… und der Feind unserer Seelen ist so entschlossen wie eh und je, euch um das Heil zu bringen.“",
+      "translation_quote": "„… und der Feind unserer Seelen ist entschlossener denn je, euch zu Fall zu bringen.“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

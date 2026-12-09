@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Editorial introduction, paragraph 4",
+      "severity": "minor",
+      "source_quote": "Oh, fellow pastors, missionaries and brethren",
+      "suggested_fix": "ওহ, সহকর্মী যাজক, মিশনারি ও ভাইয়েরা",
+      "translation_quote": "ওহ, সহকর্মী যাজক, মিশনারি ও ভাইয়েরা"
+    },
+    {
+      "location": "Editorial introduction, paragraph 5",
+      "severity": "major",
+      "source_quote": "~Bro. Dean Taylor",
+      "suggested_fix": "~ভ্রাতা ডিন টেলর",
+      "translation_quote": "~ভ্রাতা ডিন টেলর"
+    },
+    {
+      "location": "Paragraph beginning “আর এভাবেই”",
+      "severity": "major",
+      "source_quote": "while you are sincerely and fervently praying",
+      "suggested_fix": "আন্তরিক ও উদ্দীপনার সঙ্গে প্রার্থনা করার সময়",
+      "translation_quote": "আন্তরিক ও ferventভাবে প্রার্থনা করার সময়"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

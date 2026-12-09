@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац о друзьях и детстве\",\"severity\":\"minor\",\"source_quote\":\"We knew each other’s dirty feet in the garden\",\"suggested_fix\":\"Мы видели друг друга и с грязными ногами в огороде.\",\"translation_quote\":\"Мы знали друг друга с грязными ногами в огороде\"},{\"location\":\"Абзац о работе дочери\",\"severity\":\"minor\",\"source_quote\":\"Or is it feeding a selfish and affluent lifestyle?\",\"suggested_fix\":\"Или она поддерживает эгоистичный и обеспеченный образ жизни?\",\"translation_quote\":\"Или она поддерживает эгоистичный и расточительный образ жизни?\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 842,
+    "content_evidence_truncated": false,
+    "content_sha256": "03cb910c959c2da46a151b560092d6830093ccd1e2fd9710a5d6585fd8520343",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 867,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 692,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5579,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4476,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6446
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

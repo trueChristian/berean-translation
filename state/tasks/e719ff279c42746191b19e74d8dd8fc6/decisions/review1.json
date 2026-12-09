@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Introdução editorial, terceiro parágrafo",
+      "severity": "minor",
+      "source_quote": "“reader be warned—Judson holds nothing back”",
+      "suggested_fix": "«leitor, fica o aviso — Judson não poupa palavras»",
+      "translation_quote": "«leitor, fica o aviso —, saiba que Judson não poupa palavras»"
+    },
+    {
+      "location": "Introdução editorial, segundo parágrafo",
+      "severity": "minor",
+      "source_quote": "“like none other”",
+      "suggested_fix": "«como nenhum outro»",
+      "translation_quote": "«como nenhum outro»"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «Ao estabelecer uma igreja»",
+      "severity": "major",
+      "source_quote": "“one chief obstacle in that principle of vanity, that love of dress and display”",
+      "suggested_fix": "Substituir «naquele princípio de vaidade, naquele amor pela roupa e pela ostentação» por «no princípio da vaidade, no amor pela roupa e pela ostentação».",
+      "translation_quote": "«naquele princípio de vaidade, naquele amor pela roupa e pela ostentação»"
+    },
+    {
+      "location": "Carta, parágrafo iniciado «Ao chegar a Maulmein»",
+      "severity": "major",
+      "source_quote": "“professors of religion”",
+      "suggested_fix": "Substituir «professoras de religião» por «mulheres que professam a religião».",
+      "translation_quote": "«a maioria das esposas de ministros e das professoras de religião em nossa terra natal»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

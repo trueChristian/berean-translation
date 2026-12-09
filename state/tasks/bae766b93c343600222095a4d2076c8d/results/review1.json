@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0705983d-3a7e-4503-9d96-6647755348cd",
+    "response_id": "chatcmpl-Esywz2kYI1vHIwAWgX9rsk726sSAz",
+    "usage": {
+      "completion_tokens": 1122,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 924,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14813,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13710,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15935
+    }
+  },
+  "received_at": "2026-12-09T00:09:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Redeemed, paragraph beginning “The ransom for our salvation…”",
+        "severity": "major",
+        "source_quote": "“The ransom for our salvation in the Messiah, which we do not want to lose sight of, as two witnesses preserved in our heart.”",
+        "suggested_fix": "Change «διατηρούνται στην καρδιά μας από δύο μάρτυρες» to «που τα διατηρούμε στην καρδιά μας ως δύο μαρτυρίες» so the two witnesses are held in the heart, rather than being the ones preserving the ransom.",
+        "translation_quote": "«Τα λύτρα για τη σωτηρία μας στον Μεσσία, τα οποία δεν θέλουμε να χάσουμε από τα μάτια μας, διατηρούνται στην καρδιά μας από δύο μάρτυρες.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

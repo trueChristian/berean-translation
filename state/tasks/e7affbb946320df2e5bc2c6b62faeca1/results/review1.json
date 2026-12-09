@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0ae92ca4-d09c-4751-b9ca-e6ca44144a8d",
+    "response_id": "chatcmpl-EsyyBUYYyaVYhB9dEZptcSVJMVNTe",
+    "usage": {
+      "completion_tokens": 770,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 462,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4541,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3438,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5311
+    }
+  },
+  "received_at": "2026-12-09T00:09:30+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, section 3, Proverbs 20:1 quotation",
+        "severity": "major",
+        "source_quote": "“Wine is a mocker, strong drink is raging”",
+        "suggested_fix": "Vervang “sterke drank is luidruchtig” door bijvoorbeeld “sterke drank is woelig” om de onstuimige werking van sterke drank weer te geven.",
+        "translation_quote": "“Wijn is een spotter, sterke drank is luidruchtig”"
+      },
+      {
+        "location": "HTML, section 1, Ecclesiastes 2:11 quotation",
+        "severity": "major",
+        "source_quote": "“all was vanity and vexation of spirit, and there was no profit under the sun”",
+        "suggested_fix": "Vervang “ijdelheid en najagen van wind” door “ijdelheid en kwelling van de geest” (of een gelijkwaardige formulering), zodat “vexation of spirit” niet wordt vervangen door het elders in Prediker gebruikte beeld van het najagen van wind.",
+        "translation_quote": "“alles was ijdelheid en najagen van wind, en er was geen voordeel onder de zon”"
+      },
+      {
+        "location": "section",
+        "severity": "minor",
+        "source_quote": "Victorious Christian Living",
+        "suggested_fix": "Vertaal de sectietitel, bijvoorbeeld als “Een overwinnend christelijk leven”.",
+        "translation_quote": "Victorious Christian Living"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

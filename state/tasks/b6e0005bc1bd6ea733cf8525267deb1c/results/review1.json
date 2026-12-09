@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "224a0cf3-8b77-4d08-ae2f-f8cee88e0093",
+    "response_id": "chatcmpl-Esyx74js8UB0jaeQglpLtFLynrX2V",
+    "usage": {
+      "completion_tokens": 877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 786,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5899,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4796,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6776
+    }
+  },
+  "received_at": "2026-12-09T00:09:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 8",
+        "severity": "minor",
+        "source_quote": "“even though he was not her native son”",
+        "suggested_fix": "„obwohl er nicht dort geboren war“",
+        "translation_quote": "„obwohl er nicht dessen Sohn war“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

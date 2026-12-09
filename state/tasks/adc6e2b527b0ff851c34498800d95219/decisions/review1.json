@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3",
+      "severity": "major",
+      "source_quote": "“every word of Paul and Christ are the inspired words of God”",
+      "suggested_fix": "Replace “প্রতিটি বাক্য” with “প্রতিটি শব্দ”: “অ্যানাব্যাপ্টিস্ট ও ইভাঞ্জেলিক্যাল—উভয়েই বিশ্বাস করেন, পৌল ও খ্রিস্টের প্রতিটি শব্দ ঈশ্বরের অনুপ্রাণিত বাক্য।”",
+      "translation_quote": "“পৌল ও খ্রিস্টের প্রতিটি বাক্য ঈশ্বরের অনুপ্রাণিত বাক্য”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

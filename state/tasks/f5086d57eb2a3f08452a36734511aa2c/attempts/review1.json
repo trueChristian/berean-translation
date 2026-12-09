@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:37+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First body paragraph describing the televangelist\",\"severity\":\"minor\",\"source_quote\":\"To his credit, he is a powerful, commanding speaker.\",\"suggested_fix\":\"اس کا یہ وصف ضرور ہے کہ وہ ایک پُراثر اور بااختیار مقرر ہے۔\",\"translation_quote\":\"اس کے اعتراف میں، وہ ایک پُراثر اور بااختیار مقرر ہے۔\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 461,
+    "content_evidence_truncated": false,
+    "content_sha256": "f3664bc042e644173bd43086e0fbcc9c9a7c7d117ac528abf2ea64ea148a5417",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 743,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 626,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6392,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5289,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7135
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

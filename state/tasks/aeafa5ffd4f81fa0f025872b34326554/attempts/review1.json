@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:55+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article body, paragraph beginning “In raising up a church”\",\"severity\":\"major\",\"source_quote\":\"“I apprehended, also, that I should be unsupported, and perhaps opposed by some of my coadjutors.”\",\"suggested_fix\":\"Replace “חששתי שלא אתמוך בי” with “חששתי שלא יתמכו בי” to convey that Judson feared his colleagues would not support him.\",\"translation_quote\":\"“גם חששתי שלא אתמוך בי, ואולי אף יתנגדו לי כמה מעמיתיי לעבודה.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 598,
+    "content_evidence_truncated": false,
+    "content_sha256": "9999f317e26c7f5c1f25985614351eef1ebbe95b2556cd3780a30f4a4f921775",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 722,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13463,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12360,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14341
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

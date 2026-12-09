@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Katika udanganyifu wa zama zetu...”",
+      "severity": "major",
+      "source_quote": "“When the pacifier drops out of our mouth, we find out what makes us cry.”",
+      "suggested_fix": "Replace “Kifutio kinapoanguka kutoka vinywani mwetu” with “Kifaa cha kutuliza mtoto kinapotoka vinywani mwetu” to preserve the pacifier metaphor.",
+      "translation_quote": "“Kifutio kinapoanguka kutoka vinywani mwetu, ndipo tunapogundua kinachotufanya tulie.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

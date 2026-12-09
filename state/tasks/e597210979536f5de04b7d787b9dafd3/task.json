@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:48+00:00",
   "events": [
@@ -28,10 +27,87 @@
         },
         "total_tokens": 12638
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 793,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12992,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11889,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 13785
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "المقدمة التحريرية، الفقرة الثالثة",
+      "severity": "minor",
+      "source_quote": "“Is this message too pointed for today’s church?”",
+      "suggested_fix": "استبدلوا «حادة أكثر مما يلائم» بـ«مباشرة أكثر مما ينبغي» لتقريب معنى pointed في السياق.",
+      "translation_quote": "«هل هذه الرسالة حادة أكثر مما يلائم كنيسة اليوم؟»"
+    },
+    {
+      "location": "المقدمة التحريرية، الفقرة الرابعة",
+      "severity": "minor",
+      "source_quote": "“Oh, fellow pastors, missionaries and brethren”",
+      "suggested_fix": "أضيفوا معنى النداء «أيها الإخوة» إلى جانب الرعاة والمبشرين.",
+      "translation_quote": "«أيها الرعاة والمبشرون والإخوة الأحباء»"
+    },
+    {
+      "location": "المقال، الفقرة التي تبدأ «وفي هذه الأثناء، دُعيت إلى زيارة الكارين»",
+      "severity": "major",
+      "source_quote": "“a wild people”",
+      "suggested_fix": "استبدلوا «شعب بدائي» بـ«شعب متوحش» أو صياغة تنقل وصف الكاتب التاريخي دون أن توحي بالتخلف الحضاري.",
+      "translation_quote": "«وهم شعب بدائي»"
+    },
+    {
+      "location": "المقال، الفقرة التي تبدأ «وسيطير الخبر المفرح»",
+      "severity": "major",
+      "source_quote": "“The Karenesses will reload their necks, and ears, and arms, and ankles.”",
+      "suggested_fix": "استبدلوا «ستعيد نساء الكارين تحميل أعناقهن وآذانهن وأذرعهن وكواحلهن بالحلي» بـ«ستعدن إلى تزيين أعناقهن وآذانهن وأذرعهن وكواحلهن بالحلي».",
+      "translation_quote": "«وستعيد نساء الكارين تحميل أعناقهن وآذانهن وأذرعهن وكواحلهن بالحلي»"
+    },
+    {
+      "location": "المقال، فقرة «١. الدوافع»",
+      "severity": "minor",
+      "source_quote": "“in the midst of company”",
+      "suggested_fix": "استبدلوا «في وسط الناس» بـ«في حضور الآخرين» لصياغة عربية أيسر.",
+      "translation_quote": "«في وسط الناس»"
+    },
+    {
+      "location": "المقال، فقرة «الحسم»، الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“how many poor creatures have been pining in want!”",
+      "suggested_fix": "استبدلوا «ذوى جوعًا» بـ«كانوا يقاسون العوز»؛ فالأصل يذكر المعاناة من الحاجة لا الذبول جوعًا.",
+      "translation_quote": "«وكم من مخلوق فقير ذوى جوعًا»"
+    },
+    {
+      "location": "المقال، فقرة «مبدآن»",
+      "severity": "major",
+      "source_quote": "“if he can secure the minute units, the sum total will be his own.”",
+      "suggested_fix": "استبدلوا «أن يستحوذ على الوحدات الصغيرة» بـ«أن يضمن له الوحدات الصغيرة»؛ فالمقصود تأمين تلك الوحدات لا الاستحواذ عليها.",
+      "translation_quote": "«إن استطاع أن يستحوذ على الوحدات الصغيرة، فالمجموع كله سيصير ملكًا له»"
+    },
+    {
+      "location": "المقال، فقرة «التواضع الزائف»، الفقرة الأولى",
+      "severity": "major",
+      "source_quote": "“a climate extremely uncongenial to the growth of pride”",
+      "suggested_fix": "استبدلوا «مناخ لا يلائم نمو الكبرياء أشد الملاءمة» بـ«مناخًا شديد التعارض مع نمو الكبرياء».",
+      "translation_quote": "«مناخ لا يلائم نمو الكبرياء أشد الملاءمة»"
+    }
+  ],
   "id": "e597210979536f5de04b7d787b9dafd3",
   "issue_id": "ef088180-22ec-4bbe-a4d2-36bf1e2b5cdd",
   "language": "ara",
@@ -120,11 +196,13 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/75ddb7492dd5d5b6e108d7ba6edad75aae24fbea072a9900d0c277944ff0b7cf.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +216,7 @@
     "total_reserved_usd": 0.129181,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "1ced5b65355cae5393ac21624472d5a1c0f0b2a8828587d6aafd00f47134c7bc",
   "translation_model_actual": "gpt-6-luna"

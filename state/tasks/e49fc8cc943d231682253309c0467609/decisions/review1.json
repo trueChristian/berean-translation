@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe citant Ésaïe 30:18",
+      "severity": "major",
+      "source_quote": "« and therefore will he be exalted »",
+      "suggested_fix": "Remplacer par « et c’est pourquoi il sera exalté » (ou une formulation française équivalente qui conserve l’idée qu’il sera exalté).",
+      "translation_quote": "« et c’est pourquoi il se lèvera pour avoir compassion de vous »"
+    },
+    {
+      "location": "Paragraphe commençant par « Cette promesse compte beaucoup pour moi »",
+      "severity": "minor",
+      "source_quote": "« I am humbled. »",
+      "suggested_fix": "Remplacer « Je suis humble » par « Je suis profondément touchée » ou « Cela m’humilie » selon le sens visé.",
+      "translation_quote": "« Je suis humble. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

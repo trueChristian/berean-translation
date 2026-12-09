@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph beginning « Eh bien, j’ai toujours fait très attention »",
+      "severity": "major",
+      "source_quote": "“I have always been very careful … to tell someone that they got born again.”",
+      "suggested_fix": "Replace « à ne pas dire à quelqu’un qu’il est né de nouveau » with « avant de dire à quelqu’un qu’il est né de nouveau » to convey caution without adding a negation.",
+      "translation_quote": "« j’ai toujours fait très attention … à ne pas dire à quelqu’un qu’il est né de nouveau »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

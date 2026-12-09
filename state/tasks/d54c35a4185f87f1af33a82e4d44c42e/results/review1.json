@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eae42b3a-f4ee-4ed6-ae3e-6c49e8b9102b",
+    "response_id": "chatcmpl-Esz1kSHQODJadY4XxT4wQAIFXAEJq",
+    "usage": {
+      "completion_tokens": 730,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11817,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10714,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12547
+    }
+  },
+  "received_at": "2026-12-09T00:09:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo que comienza «Pero esa no es la preocupación más importante de Dios…»",
+        "severity": "minor",
+        "source_quote": "“personal salvation is an important means to an end”",
+        "suggested_fix": "«la salvación personal es un medio importante para alcanzar un fin»",
+        "translation_quote": "«la salvación personal es un medio para alcanzar un fin importante»"
+      },
+      {
+        "location": "Definición final del reino, al final del último párrafo antes de la nota editorial",
+        "severity": "minor",
+        "source_quote": "“A group of people who show to everyone what the whole world would look like if everybody obeyed the King!~”",
+        "suggested_fix": "«Un grupo de personas que muestra a todos cómo sería el mundo entero si todos obedecieran al Rey».",
+        "translation_quote": "«Un grupo de personas que muestra a todos cómo sería el mundo entero si todos obedecieran al Rey.!»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

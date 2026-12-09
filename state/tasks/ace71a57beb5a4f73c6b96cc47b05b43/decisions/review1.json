@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang dimulai “Yohanes menjelaskan karya pendamaian Yesus...”",
+      "severity": "major",
+      "source_quote": "“Jesus came to this world to ‘justify’ our ‘injusticeness’; to ‘take away’ the sinfulness of our crooked and perverse hearts”",
+      "suggested_fix": "Ganti “membenarkan ‘ketidakadilan’ kita” dengan “membenarkan ‘ketidakbenaran’ kita” agar maknanya tetap tentang menghapus ketidakbenaran hati, bukan membenarkan ketidakadilan.",
+      "translation_quote": "“Yesus datang ke dunia ini untuk ‘membenarkan’ ‘ketidakadilan’ kita; untuk ‘menghapus’ keberdosaan hati kita yang bengkok dan menyimpang”"
+    },
+    {
+      "location": "Paragraf yang dimulai “Mungkin ada yang bertanya...”",
+      "severity": "minor",
+      "source_quote": "“God wanted to foreshadow both the death AND the resurrection of Jesus.”",
+      "suggested_fix": "Ganti “membayangkan sebelumnya kematian DAN kebangkitan Yesus” dengan “memberi gambaran sebelumnya tentang kematian DAN kebangkitan Yesus” atau “membayangkan terlebih dahulu kematian DAN kebangkitan Yesus sebagai bayangan”.",
+      "translation_quote": "“Allah ingin membayangkan sebelumnya kematian DAN kebangkitan Yesus.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

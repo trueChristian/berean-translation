@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Alinea over het nemen van de verkeerde afrit; ook de twee latere herhalingen van de uitdrukking\",\"severity\":\"minor\",\"source_quote\":\"“From now on I will be ‘slow to exit’”; “‘slow to exit’ did keep me from exiting unnecessarily”\",\"suggested_fix\":\"Behoud de verwijzing naar de afrit, bijvoorbeeld: “Voortaan zal ik ‘niet te snel de afrit nemen’” en “Niet te snel de afrit nemen zorgde ervoor dat ik geen onnodige afritten nam”.\",\"translation_quote\":\"“Voortaan zal ik ‘langzaam zijn met afslaan’”; “‘Langzaam zijn met afslaan’ zorgde ervoor dat ik geen onnodige afritten nam”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 696,
+    "content_evidence_truncated": false,
+    "content_sha256": "2241fad8f0faf547b0b9909fc0caece1a452910b78030bff4346ff6f17af44c9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 955,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 758,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7788,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6685,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8743
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

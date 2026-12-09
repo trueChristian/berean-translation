@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8a37235d-6c7c-4ae7-af93-88a9a2b3d6f4",
+    "response_id": "chatcmpl-Esz2EdbGu4Uva01aSPxZ3fwzCVHyH",
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13453
+    }
+  },
+  "received_at": "2026-12-09T00:09:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A DIFFERENT KIND OF WAR",
+        "suggested_fix": "ΕΝΑ ΔΙΑΦΟΡΕΤΙΚΟ ΕΙΔΟΣ ΠΟΛΕΜΟΥ",
+        "translation_quote": "ΕΝΑΣ ΔΙΑΦΟΡΕΤΙΚΟΣ ΕΙΔΟΣ ΠΟΛΕΜΟΥ"
+      },
+      {
+        "location": "HTML paragraphs: opening overview and “He is a Liar”",
+        "severity": "minor",
+        "source_quote": "“These lying spirits whisper many things” / “He sends forth lying spirits”",
+        "suggested_fix": "Replace both instances of «ψεύδη πνεύματα» with «ψευδόμενα πνεύματα» or «πνεύματα που λένε ψέματα».",
+        "translation_quote": "«Αυτά τα ψεύδη πνεύματα ψιθυρίζουν πολλά» / «Στέλνει ψεύδη πνεύματα να μας ψιθυρίζουν στ’ αυτιά»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

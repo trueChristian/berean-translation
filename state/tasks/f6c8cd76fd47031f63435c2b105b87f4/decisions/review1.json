@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section 2, paragraph on the city’s dimensions",
+      "severity": "major",
+      "source_quote": "“a private 75-acre mansion”",
+      "suggested_fix": "Replace „eine private Villa auf einem 75 Morgen großen Grundstück“ with „eine private Villa auf einem 75 Acres großen Grundstück“ or „eine private Villa auf einem etwa 30 Hektar großen Grundstück“.",
+      "translation_quote": "„eine private Villa auf einem 75 Morgen großen Grundstück“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

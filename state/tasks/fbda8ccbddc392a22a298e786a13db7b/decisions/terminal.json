@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Alt text, second image",
+      "severity": "minor",
+      "source_quote": "A robed man places his hands on a goat",
+      "suggested_fix": "Мужчина в длинной одежде кладёт руки на козла; рядом стоят другие люди",
+      "translation_quote": "Мужчина в одежде, подобающей его времени, кладёт руки на козла; рядом стоят другие люди"
+    },
+    {
+      "location": "Paragraph beginning “Затем эти «извилистости»…”",
+      "severity": "minor",
+      "source_quote": "The words “not inhabited” refer to a separated place",
+      "suggested_fix": "Слова «необитаемая земля» указывают на отделённое место, откуда козёл, вероятно, уже не вернётся.",
+      "translation_quote": "Слова «непроходимая» означают отдалённое место, откуда козёл, вероятно, уже не вернётся."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

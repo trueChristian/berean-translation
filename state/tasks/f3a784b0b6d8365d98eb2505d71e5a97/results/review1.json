@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0af33ac2-6516-430c-90a5-4c93a6d64f51",
+    "response_id": "chatcmpl-Esyx5qqzvc4VN1JbM9U6LUm2k1HeP",
+    "usage": {
+      "completion_tokens": 1185,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 678,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14499
+    }
+  },
+  "received_at": "2026-12-09T00:09:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 2, paragraph beginning «Με λίγα λόγια»",
+        "severity": "major",
+        "source_quote": "“the promised restoration of the Church of God after the Babylonian captivity and the great apostasy occasioning it is called their ‘seeking God, and searching for Him;’ and God’s granting this promised revival and restoration called His being ‘found of them.’”",
+        "suggested_fix": "Αναδιατυπώστε το σημείο ώστε να λέει ότι η προσδοκία της αποκατάστασης ονομάζεται «αναζήτηση του Θεού και αναζήτησή Του» και ότι η εκπλήρωση της υπόσχεσης από τον Θεό ονομάζεται «να βρεθεί από αυτούς». Για παράδειγμα: «Με λίγα λόγια, φαίνεται εύλογο να καταλάβουμε ότι η φράση “αναζητώντας τον Κύριο των δυνάμεων” σημαίνει όχι απλώς να προσεύχονται στον Θεό, αλλά να προσδοκούν την υποσχεμένη αποκατάσταση της Εκκλησίας του Θεού μετά την αιχμαλωσία στη Βαβυλώνα. Η προσδοκία αυτή αποκαλείται “αναζήτηση του Θεού και αναζήτησή Του”, ενώ το ότι ο Θεός χαρίζει αυτή την υποσχεμένη αναζωπύρωση και αποκατάσταση αποκαλείται “να βρεθεί από αυτούς”.»",
+        "translation_quote": "«Η μεγάλη αποστασία που την προκάλεσε αποκαλείται “αναζήτηση του Θεού και αναζήτησή Του”»"
+      },
+      {
+        "location": "Section 2, quoted Psalm passage beginning «Θεέ, εσύ είσαι ο Θεός μου»",
+        "severity": "minor",
+        "source_quote": "“My flesh longeth for thee”",
+        "suggested_fix": "Αντικαταστήστε το «Η ψυχή μου διψάει για σένα» με «Η σάρκα μου λαχταρά για σένα», ώστε να διατηρείται το «flesh» του κειμένου.",
+        "translation_quote": "«Η ψυχή μου διψάει για σένα»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:32+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"2 Kor 1:12 quotation\",\"severity\":\"major\",\"source_quote\":\"“in simplicity and godly sincerity, not with fleshly wisdom”\",\"suggested_fix\":\"Replace “katika unyenyekevu na utakatifu wa Mungu, si kwa hekima ya kibinadamu” with “katika unyofu na uaminifu wa kimungu, si kwa hekima ya kibinadamu” to convey simplicity and godly sincerity rather than humility and God’s holiness.\",\"translation_quote\":\"“katika unyenyekevu na utakatifu wa Mungu, si kwa hekima ya kibinadamu”\"},{\"location\":\"1 Pet 2:11 quotation\",\"severity\":\"major\",\"source_quote\":\"“abstain from fleshly lusts, which war against the soul”\",\"suggested_fix\":\"Change “zipiganazo na roho” to “zipiganazo na nafsi” to preserve the reference to the soul.\",\"translation_quote\":\"“ziepusheni nafsi zenu na tamaa za mwili zipiganazo na roho”\"},{\"location\":\"Final paragraph, quotation before 1 Petro 3:3\",\"severity\":\"major\",\"source_quote\":\"“see if there be any wicked way in me”\",\"suggested_fix\":\"Replace “kuona kama iko njia iletayo majuto ndani yangu” with “kuona kama iko njia yoyote mbaya ndani yangu” to retain the meaning of a wicked way.\",\"translation_quote\":\"“kuona kama iko njia iletayo majuto ndani yangu”\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1290,
+    "content_evidence_truncated": false,
+    "content_sha256": "37ebd09b5fcae5ee6ed417a882b1fd2b3e586708b7676d44b02127352a45153c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 990,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5379,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4276,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6369
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

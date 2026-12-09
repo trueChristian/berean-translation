@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f38554cd-b189-49aa-831d-07a5ad047e6d",
+    "response_id": "chatcmpl-Esyx5PyQvQlOijzkuV1Fmh3lpW8yb",
+    "usage": {
+      "completion_tokens": 858,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 656,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4319,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3216,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5177
+    }
+  },
+  "received_at": "2026-12-09T00:09:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 7",
+        "severity": "major",
+        "source_quote": "not only an inspiring “Person” on whom to pattern a life",
+        "suggested_fix": "Replace ״אישיות״ with ״דמות״: ״לא רק ׳דמות׳ מעוררת השראה, שעל פיה יוכלו לעצב את חייהם״.",
+        "translation_quote": "לא רק ״אישיות״ מעוררת השראה, שעל פיה יוכלו לעצב את חייהם"
+      },
+      {
+        "location": "Paragraph 12",
+        "severity": "minor",
+        "source_quote": "only a Bible and a couple of old guys",
+        "suggested_fix": "Change ״כמה זקנים״ to ״שני זקנים״.",
+        "translation_quote": "מתנ״ך אחד בלבד ומכמה זקנים"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

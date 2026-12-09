@@ -1,0 +1,80 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "924a6fd4-646f-4e69-8fae-4b2559b09645",
+    "response_id": "chatcmpl-Esz0h30lERHXqv4ZOLZyMYM69WIg4",
+    "usage": {
+      "completion_tokens": 629,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4249,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3146,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4878
+    }
+  },
+  "received_at": "2026-12-09T00:09:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Avsnitt 3",
+        "severity": "major",
+        "source_quote": "“We’d seen other Okinawan villages, uniformly down-at-the-heels and despairing”",
+        "suggested_fix": "Bytt «gjennomgående fattigslige og fortvilte» med «gjennomgående nedslitte og fortvilte».",
+        "translation_quote": "«gjennomgående fattigslige og fortvilte»"
+      },
+      {
+        "location": "Avsnitt 7",
+        "severity": "major",
+        "source_quote": "“make a pair of converts (these same two men)”",
+        "suggested_fix": "Bytt «omvende to mennesker» med «få to mennesker til å konvertere» eller «vinne to mennesker for kristendommen».",
+        "translation_quote": "«omvende to mennesker»"
+      },
+      {
+        "location": "Avsnitt 9",
+        "severity": "major",
+        "source_quote": "“no jail, no brothel, no drunkenness, no divorce”",
+        "suggested_fix": "Bytt «ikke vært noe fengsel, bordell, fyll eller skilsmisser» med «ikke vært noe fengsel, noe bordell, noen fyll eller noen skilsmisser».",
+        "translation_quote": "«ikke vært noe fengsel, bordell, fyll eller skilsmisser»"
+      },
+      {
+        "location": "Avsnitt 10",
+        "severity": "major",
+        "source_quote": "“a speaking driver”",
+        "suggested_fix": "Bytt «en sjåfør som kunne snakke engelsk» med «en sjåfør som kunne snakke».",
+        "translation_quote": "«en sjåfør som kunne snakke engelsk»"
+      },
+      {
+        "location": "Avsnitt 10",
+        "severity": "minor",
+        "source_quote": "“huge truck convoys and endless lines of American troops moved dustily”",
+        "suggested_fix": "Vurder «enorme lastebilkolonner og endeløse rekker av amerikanske soldater beveget seg støvende fram».",
+        "translation_quote": "«enorme kolonner av lastebiler og endeløse rekker av amerikanske soldater fram i støvskyer»"
+      },
+      {
+        "location": "Avsnitt 12",
+        "severity": "major",
+        "source_quote": "“There was much Bible reading by Kina, repeated in singsong fashion by the worshipers.”",
+        "suggested_fix": "Bytt «Kina leste mye fra Bibelen, og de tilstedeværende gjentok ordene messende» med «Kina leste mye fra Bibelen, og de tilstedeværende gjentok det han leste, på syngende vis».",
+        "translation_quote": "«Kina leste mye fra Bibelen, og de tilstedeværende gjentok ordene messende»"
+      },
+      {
+        "location": "Avsnitt 13",
+        "severity": "minor",
+        "source_quote": "“my driver whispered hoarsely”",
+        "suggested_fix": "Bytt «hvisket hest» med «hvisket hest og hes».",
+        "translation_quote": "«hvisket hest»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

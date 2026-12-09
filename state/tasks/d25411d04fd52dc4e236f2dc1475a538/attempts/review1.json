@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:17+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section 4, paragraph 2\",\"severity\":\"major\",\"source_quote\":\"“In the New Testament, God says that sorcerers shall have their part in the lake of fire.”\",\"suggested_fix\":\"Replace « les magiciens » with « les sorciers » to preserve the source’s reference to sorcerers.\",\"translation_quote\":\"« Dans le Nouveau Testament, Dieu dit que les magiciens auront leur part dans l’étang de feu. »\"}],\"findings_complete\":true,\"passed\":false,\"score\":97}",
+    "content_bytes": 478,
+    "content_evidence_truncated": false,
+    "content_sha256": "b7bcf5e50990d435f8ab70c65f0290cb49d10258fa1e210642f161ea4aed59a7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 817,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8878,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7775,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9829
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

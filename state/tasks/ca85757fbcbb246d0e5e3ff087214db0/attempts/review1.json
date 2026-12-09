@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, stanza beginning “First pushed aside”\",\"severity\":\"minor\",\"source_quote\":\"“I proved that pot”\",\"suggested_fix\":\"“Mwanzoni niliuweka kando; nikathibitisha kwamba chungu hicho hakikuwa chanzo cha ladha hiyo—maji ya kichujio hayakuwa nayo.”\",\"translation_quote\":\"“nikathibitisha kwamba chungu hicho Hakuwa chanzo cha ladha hiyo”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 429,
+    "content_evidence_truncated": false,
+    "content_sha256": "318b18ec8068cde73b049c8f4232df792ad9aa7858ba892f3c3603cb4fcf6435",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 978,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 848,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5015
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

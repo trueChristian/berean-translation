@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph 14\",\"severity\":\"major\",\"source_quote\":\"saying “no” to the soft, still voice of His Spirit\",\"suggested_fix\":\"Replace “nikiisema sauti yake ya Roho iliyo tulivu na ya upole” with “nikisema ‘hapana’ kwa sauti ya Roho wake iliyo tulivu na ya upole”\",\"translation_quote\":\"nikiisema sauti yake ya Roho iliyo tulivu na ya upole\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 427,
+    "content_evidence_truncated": false,
+    "content_sha256": "611c6960d472d2430820215cd5336f137cde88fb6cd9171fd6798eba455a344e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 123,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6574,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5471,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6697
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

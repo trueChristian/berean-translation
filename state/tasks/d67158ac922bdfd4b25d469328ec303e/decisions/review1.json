@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML، پیراگراف 10 (حیا اور لباس)",
+      "severity": "major",
+      "source_quote": "Don’t trade her modest reserve for faddish clothes even if it’s only for bed.",
+      "suggested_fix": "اس کی حیا کو فیشن کے پیچھے قربان نہ کریں، خواہ وہ کپڑے صرف سونے کے لیے ہی کیوں نہ ہوں۔",
+      "translation_quote": "اسے سونے کے وقت بھی فیشن کے پیچھے اس کی حیا سے دست بردار نہ ہونے دیں۔"
+    },
+    {
+      "location": "HTML، پیراگراف 12 (بنیادی حقائقِ زندگی)",
+      "severity": "major",
+      "source_quote": "Teach her the beauty of God’s plan for marriage and raising a family in simple words that she can grasp, starting from a young age and adding to it as she grows.",
+      "suggested_fix": "شادی اور خاندان کی پرورش کے لیے خدا کے منصوبے کی خوب صورتی اسے ایسے سادہ الفاظ میں سکھائیں جنہیں وہ سمجھ سکے؛ یہ تعلیم کم عمری ہی سے شروع کریں اور اس کے بڑھنے کے ساتھ اس میں مزید باتیں شامل کرتے جائیں۔",
+      "translation_quote": "شادی اور خاندان کی پرورش کے بارے میں خدا کے منصوبے کی خوب صورتی اسے سادہ الفاظ میں سکھائیں جنہیں وہ سمجھ سکے؛ کم عمری سے شروع کریں اور اس کے بڑھنے کے ساتھ ساتھ مزید باتیں شامل کرتے جائیں۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Dear Lydia,",
+      "suggested_fix": "پیاری لیڈیا،",
+      "translation_quote": "پیاری لیڈیا،"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

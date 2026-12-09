@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "We have not learned that we are too far gone, that it is too late in the day for all that.",
+      "suggested_fix": "Wir haben nicht begriffen, dass es mit uns schon zu weit gekommen ist und dass es dafür schon zu spät am Tag ist.",
+      "translation_quote": "Wir haben nicht begriffen, dass wir viel zu weit gegangen sind und dass es dafür schon zu spät am Tag ist."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

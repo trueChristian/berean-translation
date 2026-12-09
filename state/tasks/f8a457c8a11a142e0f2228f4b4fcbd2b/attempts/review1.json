@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:39+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Artículo, párrafo que empieza «El «tener que» se fija…»\",\"severity\":\"minor\",\"source_quote\":\"“The ‘want to’ is concerned as well about the inner witness and the Spirit.”\",\"suggested_fix\":\"Cambiar «le preocupa el testimonio interior» por «también presta atención al testimonio interior» para evitar la posible lectura de preocupación ansiosa.\",\"translation_quote\":\"«Al «querer» también le preocupa el testimonio interior y el Espíritu.»\"},{\"location\":\"Artículo, sección ««Querer» frente a «tener que»», párrafo sobre dar limosna\",\"severity\":\"minor\",\"source_quote\":\"“It also gives alms in a manner that the left hand does not know what the right has done.”\",\"suggested_fix\":\"Reemplazar «da limosna de manera que» por «da limosna de tal modo que» o «da limosna de manera que la mano izquierda no sepa lo que ha hecho la derecha», conservando la construcción idiomática completa.\",\"translation_quote\":\"«También da limosna de manera que la mano izquierda no sepa lo que ha hecho la derecha.»\"},{\"location\":\"Recuadro, primer párrafo\",\"severity\":\"major\",\"source_quote\":\"“if suddenly a law would be made that everyone must partake of biking”\",\"suggested_fix\":\"Cambiar «se aprobara una ley que obligara a todos a practicar el ciclismo» por «se aprobara de repente una ley que obligara a todos a andar en bicicleta», sin añadir que la ley necesariamente obligaría a practicar una actividad deportiva.\",\"translation_quote\":\"«si de pronto se aprobara una ley que obligara a todos a practicar el ciclismo»\"},{\"location\":\"Recuadro, segundo y cuarto párrafos\",\"severity\":\"major\",\"source_quote\":\"“He doesn’t ‘have to’ ride a bike, he ‘gets to’!”; “the man ... ‘gets to’ pray, ‘gets to’ share his wealth, ‘gets to’ evangelize, and ‘gets to’ strip himself of his selfish pursuits.”\",\"suggested_fix\":\"En estos casos, traducir «gets to» como «tiene la oportunidad de» o «puede» en el sentido de tener el privilegio de hacerlo; por ejemplo: «¡no tiene que andar en bicicleta, tiene la oportunidad de hacerlo!» y «tiene la oportunidad de orar, compartir sus bienes, evangelizar y despojarse de sus búsquedas egoístas».\",\"translation_quote\":\"«¡«puede» hacerlo!»; ««puede» orar, «puede» compartir sus bienes, «puede» evangelizar y «puede» despojarse de sus búsquedas egoístas».\"},{\"location\":\"Recuadro, último párrafo\",\"severity\":\"major\",\"source_quote\":\"“Do you ‘have to’ live holy, or do you ‘get to’?”\",\"suggested_fix\":\"Cambiar «¿«Tienes que» vivir santamente o «puedes» hacerlo?» por «¿Tienes que vivir santamente o tienes el privilegio de hacerlo?», conservando el contraste entre obligación y oportunidad gozosa.\",\"translation_quote\":\"«¿«Tienes que» vivir santamente o «puedes» hacerlo?»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 2911,
+    "content_evidence_truncated": false,
+    "content_sha256": "2f027e06966db3245558b90ed5a7e2bf6ca9b9353fa9781b8e5c36f153419fa8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 704,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6821,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5718,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7525
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

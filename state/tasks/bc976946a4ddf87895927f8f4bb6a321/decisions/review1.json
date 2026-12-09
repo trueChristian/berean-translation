@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Opening quotation",
+      "severity": "minor",
+      "source_quote": "liberty [freedom]",
+      "suggested_fix": "Use a Portuguese gloss that conveys the source’s synonym clarification without repeating the same word, for example: “liberdade [autonomia]”.",
+      "translation_quote": "liberdade [liberdade]"
+    },
+    {
+      "location": "Final stanza, first line",
+      "severity": "minor",
+      "source_quote": "Let’s accept and run after this King who has saved us,",
+      "suggested_fix": "Translate “run after” as pursuing or following the King, for example: “Aceitemos este Rei que nos salvou e sigamos Seus passos,”",
+      "translation_quote": "Aceitemos este Rei que nos salvou e corramos ao Seu encontro,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

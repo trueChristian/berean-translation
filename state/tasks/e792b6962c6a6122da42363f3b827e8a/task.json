@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:47+00:00",
   "events": [
@@ -28,10 +27,46 @@
         },
         "total_tokens": 5181
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 774,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 619,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 5436,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4333,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 6210
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Article image 1, alt text",
+      "severity": "minor",
+      "source_quote": "Silhouette of a seated woman and child",
+      "suggested_fix": "Silueta de una mujer sentada y una criatura",
+      "translation_quote": "Silueta de una mujer sentada y un niño"
+    },
+    {
+      "location": "Final paragraph, Romans 12:1b quotation",
+      "severity": "minor",
+      "source_quote": "a living sacrifice, wholly acceptable unto the Lord",
+      "suggested_fix": "un sacrificio vivo, plenamente aceptable al Señor",
+      "translation_quote": "un sacrificio vivo, santo, agradable a Dios"
+    }
+  ],
+  "finished_at": "2026-12-09T00:09:30+00:00",
   "id": "e792b6962c6a6122da42363f3b827e8a",
   "issue_id": "e93ed6b9-d721-4065-80db-4c8d22a5cbbd",
   "language": "spa",
@@ -120,9 +155,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/ce96afe0c5a85981ef2aae5a0cc586382ce4cab54e5dfac5239ecd4d8d2e86f4.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +175,7 @@
     "total_reserved_usd": 0.088026,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "c94ff089afd6e587dff0fb6eac570867cd102d2e75dd88f41d74ce7bf40af4df",
   "translation_model_actual": "gpt-6-luna"

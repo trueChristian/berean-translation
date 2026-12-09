@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Párrafo sobre las condenas de Ken Miller\",\"severity\":\"major\",\"source_quote\":\"The laws that led to Ken’s convictions weren’t even laws five years ago.\",\"suggested_fix\":\"Las leyes que llevaron a las condenas de Ken ni siquiera eran leyes hace cinco años.\",\"translation_quote\":\"Las leyes que llevaron a las condenas de Ken ni siquiera existían hace cinco años.\"},{\"location\":\"Párrafo sobre la detención de Bonhoeffer\",\"severity\":\"major\",\"source_quote\":\"Bonhoeffer was arrested and executed as a spy in a conspiracy attempt to kill Hitler.\",\"suggested_fix\":\"Finalmente, Bonhoeffer fue arrestado y ejecutado como espía por su participación en una conspiración para matar a Hitler.\",\"translation_quote\":\"Finalmente, Bonhoeffer fue arrestado y ejecutado por ser espía en una conspiración para matar a Hitler.\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 897,
+    "content_evidence_truncated": false,
+    "content_sha256": "cff48d1ce19821dca8a7d06aae20c41bbfdb6a40a6ca8febd70cb78ec105ed48",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 204,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6314,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5211,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6518
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

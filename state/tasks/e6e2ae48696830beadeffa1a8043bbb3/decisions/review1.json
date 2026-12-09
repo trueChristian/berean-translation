@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "REVIVAL PRAYER",
+      "suggested_fix": "DOA UNTUK KEBANGUNAN ROHANI",
+      "translation_quote": "DOA UNTUK KEBA弓UNAN ROHANI"
+    },
+    {
+      "location": "Paragraf kutipan Yesaya 60:2-4",
+      "severity": "major",
+      "source_quote": "“but the Lord rises upon you and his glory appears over you.”",
+      "suggested_fix": "“tetapi TUHAN terbit atasmu dan kemuliaan-Nya tampak atasmu.”",
+      "translation_quote": "“tetapi terang TUHAN terbit atasmu, dan kemuliaan-Nya menjadi nyata atasmu.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0f969f9-1a2c-409d-8cca-7c6416f9a487",
+    "response_id": "chatcmpl-EsyxPfZaeENTi2aBj2UmWfOGSEGSK",
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 469,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6188
+    }
+  },
+  "received_at": "2026-12-09T00:09:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz 7",
+        "severity": "major",
+        "source_quote": "Help her make those decisions and be her accountability.",
+        "suggested_fix": "Hilf ihr, diese Entscheidungen zu treffen, und unterstütze sie dabei, Rechenschaft abzulegen.",
+        "translation_quote": "Hilf ihr, diese Entscheidungen zu treffen, und sei ihr gegenüber rechenschaftspflichtig."
+      },
+      {
+        "location": "Absatz 10",
+        "severity": "minor",
+        "source_quote": "Or is it feeding a selfish and affluent lifestyle?",
+        "suggested_fix": "Oder fördert sie einen selbstsüchtigen und wohlhabenden Lebensstil?",
+        "translation_quote": "Oder fördert sie einen selbstsüchtigen und verschwenderischen Lebensstil?"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

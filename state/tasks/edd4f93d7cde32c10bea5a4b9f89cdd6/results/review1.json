@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "baf9fb13-9981-4c4a-bd59-0b35327a7a38",
+    "response_id": "chatcmpl-Esyz7p6uewe7M86OAKPUf7tHVWGbr",
+    "usage": {
+      "completion_tokens": 950,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 833,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16326,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15223,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17276
+    }
+  },
+  "received_at": "2026-12-09T00:09:34+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “DS: There seems to be a full sail in some cases.”",
+        "severity": "minor",
+        "source_quote": "There seems to be a full sail in some cases.",
+        "suggested_fix": "במקרים מסוימים נראה שהמפרשים מתוחים עד הסוף.",
+        "translation_quote": "במקרים מסוימים נראה שהכול מפרשים את המפרשים."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

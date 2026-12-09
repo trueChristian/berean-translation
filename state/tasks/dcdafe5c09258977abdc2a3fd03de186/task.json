@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 1598
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 677,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 451,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1952,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 849,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 2629
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "तीसरा अनुच्छेद—“firstborn church” और उद्धरण",
+      "severity": "major",
+      "source_quote": "“this is the firstborn church” … “the firstborn enrolled in heaven”",
+      "suggested_fix": "“क्योंकि यही पहिलौठों की कलीसिया है” … “ये वे पहिलौठे हैं जिनके नाम स्वर्ग में दर्ज हैं”",
+      "translation_quote": "“यही ज्येष्ठजनों का चर्च है” … “ये वे ‘ज्येष्ठ हैं जिनके नाम स्वर्ग में दर्ज हैं’”"
+    },
+    {
+      "location": "चौथा अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“wrenched away from our sins”",
+      "suggested_fix": "“हम सबसे पहले हैं जिन्हें हमारे पापों से बलपूर्वक छुड़ाया गया है”",
+      "translation_quote": "“हम सबसे पहले हैं जिन्हें उनके पापों से बलपूर्वक छुड़ाया गया है”"
+    }
+  ],
   "id": "dcdafe5c09258977abdc2a3fd03de186",
   "issue_id": "f40a2f4d-ea49-5427-b4ba-01b7c15c11ad",
   "language": "hin",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/214589f671b1be37b16d605c073c194e6b60d908e0de79f804b225f5a9ad14f1.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.085985,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "5eee393f3e7be24fadb99b32b158d36a0fd0d646f128f314d18b4bb9fd3abe58",
   "translation_model_actual": "gpt-6-luna"

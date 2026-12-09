@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article conclusion, final paragraph\",\"severity\":\"minor\",\"source_quote\":\"the Captain of the armies of the Lord\",\"suggested_fix\":\"the Herren Sebaots härförare\",\"translation_quote\":\"Herren Sebaots härförares\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 288,
+    "content_evidence_truncated": false,
+    "content_sha256": "13229d3ee02996f2c8feb764ef8f74e78425d104c887c04e37614b256b16ef49",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 577,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 494,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9121,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8018,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9698
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

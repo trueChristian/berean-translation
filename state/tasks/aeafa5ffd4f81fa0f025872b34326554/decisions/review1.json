@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article body, paragraph beginning “In raising up a church”",
+      "severity": "major",
+      "source_quote": "“I apprehended, also, that I should be unsupported, and perhaps opposed by some of my coadjutors.”",
+      "suggested_fix": "Replace “חששתי שלא אתמוך בי” with “חששתי שלא יתמכו בי” to convey that Judson feared his colleagues would not support him.",
+      "translation_quote": "“גם חששתי שלא אתמוך בי, ואולי אף יתנגדו לי כמה מעמיתיי לעבודה.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

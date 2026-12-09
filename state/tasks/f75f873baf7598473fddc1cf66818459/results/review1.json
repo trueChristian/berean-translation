@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "59095275-71b0-45e0-aa73-2672a3b404dd",
+    "response_id": "chatcmpl-EsywwxLDtGNrCDuVCWaYmx4sww2Kt",
+    "usage": {
+      "completion_tokens": 907,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 689,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5314
+    }
+  },
+  "received_at": "2026-12-09T00:09:39+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 9",
+        "severity": "major",
+        "source_quote": "“I requisitioned a jeep and a speaking driver”",
+        "suggested_fix": "Replace “nilikodi jeepu na dereva aliyekuwa akizungumza Kiingereza” with “niliagiza jeepu itolewe na dereva aliyeweza kuzungumza” to preserve requisitioning and avoid specifying English.",
+        "translation_quote": "“nilipokodi jeepu na dereva aliyekuwa akizungumza Kiingereza”"
+      },
+      {
+        "location": "Paragraph 13",
+        "severity": "major",
+        "source_quote": "“only a Bible and a couple of old guys who wanted to live like Jesus”",
+        "suggested_fix": "Replace “wazee kadhaa” with “wazee wawili” to preserve the source’s number.",
+        "translation_quote": "“Biblia tu na wazee kadhaa waliotaka kuishi kama Yesu”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "11963d24-5cfa-4d35-8d85-28bda69e5983",
+    "response_id": "chatcmpl-Esyx6oJTfB8Mgc7Tuz6PRkwVhYfQ1",
+    "usage": {
+      "completion_tokens": 692,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 510,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6015,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4912,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6707
+    }
+  },
+  "received_at": "2026-12-09T00:09:40+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Asbury möttes inte av någon limousine”",
+        "severity": "minor",
+        "source_quote": "“8,000 miles a year”",
+        "suggested_fix": "Ändra till exempelvis ”cirka 12 900 kilometer om året” så att måttet inte förväxlas med svenska mil.",
+        "translation_quote": "“8 000 miles om året”"
+      },
+      {
+        "location": "HTML, paragraph beginning “Det han fick gav han ofta bort”",
+        "severity": "minor",
+        "source_quote": "“over 60 miles”",
+        "suggested_fix": "Ändra till exempelvis ”över 95 kilometer” så att måttet inte förväxlas med svenska mil.",
+        "translation_quote": "“över 60 miles”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

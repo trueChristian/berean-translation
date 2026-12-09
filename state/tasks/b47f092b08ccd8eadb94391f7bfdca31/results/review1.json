@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f269dff-5962-4f39-9053-75cf464684f0",
+    "response_id": "chatcmpl-EsywtTBz2aO71kA3tOSGXReuAiR2t",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 688,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11126,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10023,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 11933
+    }
+  },
+  "received_at": "2026-12-09T00:08:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "首段",
+        "severity": "minor",
+        "source_quote": "God’s will is for beautiful homes, where children are brought to God.",
+        "suggested_fix": "上帝的旨意是要家庭美好，使儿女被带到上帝面前。",
+        "translation_quote": "上帝的旨意是赐下美好的家庭，让儿女被带到上帝面前。"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

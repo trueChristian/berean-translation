@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "89691fe7-eed5-43cf-9eb9-53fa961903d3",
+    "response_id": "chatcmpl-Esz2290S09TI5tbbGJoYV6Xt95UUm",
+    "usage": {
+      "completion_tokens": 861,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 627,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5793,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4690,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6654
+    }
+  },
+  "received_at": "2026-12-09T00:09:19+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 따님이 일자리를 구할 나이에 관한 문단",
+        "severity": "major",
+        "source_quote": "Once your daughter is old enough to be wanting a job, make sure you have a vision.",
+        "suggested_fix": "따님이 일을 하고 싶어 할 나이가 되면, 부모로서 어떤 방향을 바라는지 분명한 비전을 가지십시오.",
+        "translation_quote": "따님이 일을 하고 싶어 할 나이가 되면, 어떤 목표를 두고 있는지 확인하십시오."
+      },
+      {
+        "location": "본문, 가정의 의무에 관한 문단",
+        "severity": "minor",
+        "source_quote": "The simple duties of home, lived out as a family unit is God’s design.",
+        "suggested_fix": "가정의 소소한 의무를 가족 단위로 함께 해 나가는 것이 하나님의 계획입니다.",
+        "translation_quote": "가정의 소소한 의무를 가족 단위로 함께 해 나가는 것이 하나님의 뜻입니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

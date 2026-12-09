@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML paragraph 8: title of the message",
+      "severity": "major",
+      "source_quote": "“Don’t Just Stand There, Put on Something,”",
+      "suggested_fix": "عنوان کو یوں درست کریں: ”وہیں کھڑے نہ رہو، کچھ پہن لو،“ → ”وہاں کھڑے نہ رہو، کچھ پہن لو،“",
+      "translation_quote": "”وہیں کھڑے نہ رہو، کچھ پہن لو،“"
+    },
+    {
+      "location": "HTML paragraph 8: introduction to Dr. Santiago",
+      "severity": "major",
+      "source_quote": "“It has been 35 years since I have seen that doctor—until this morning.”",
+      "suggested_fix": "ترجمہ کریں: ”اس صبح سے پہلے مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال گزر چکے تھے۔“ → ”مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال ہو چکے تھے—اس صبح تک۔“",
+      "translation_quote": "”اس صبح سے پہلے مجھے اس ڈاکٹر کو دیکھے ہوئے 35 سال گزر چکے تھے۔“"
+    },
+    {
+      "location": "HTML paragraph 10: hospital status",
+      "severity": "major",
+      "source_quote": "“since he had been in a Manila hospital for various physical problems.”",
+      "suggested_fix": "”وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں داخل رہے تھے“ کو یوں کریں: ”کیونکہ وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں زیرِ علاج تھے۔“",
+      "translation_quote": "وہ مختلف جسمانی مسائل کے باعث منیلا کے ایک ہسپتال میں داخل رہے تھے۔"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 2 and paragraph 3",
+      "severity": "minor",
+      "source_quote": "“Evangelicals talk about Christ” / “Both Anabaptists and Evangelicals believe”",
+      "suggested_fix": "Replace “Evangelicals” in both places with “evangeliese Christene” for a fully Afrikaans rendering.",
+      "translation_quote": "“Evangelicals praat oor Christus” / “Beide Anabaptiste en Evangelicals glo”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

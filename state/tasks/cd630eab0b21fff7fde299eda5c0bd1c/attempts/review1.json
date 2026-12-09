@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:13+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"his household was huge\",\"suggested_fix\":\"sua casa era cheia de gente\",\"translation_quote\":\"sua casa, enorme\"},{\"location\":\"HTML, paragraph beginning “Salomão não encontrou solução”\",\"severity\":\"minor\",\"source_quote\":\"the woman, whose heart is snares and nets\",\"suggested_fix\":\"a mulher cujo coração está cheio de laços e redes\",\"translation_quote\":\"a mulher cujo coração são laços e redes\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 538,
+    "content_evidence_truncated": false,
+    "content_sha256": "f311a58f571147ee7f8369eceda67e361640b0162f45913f9a9556e9af71ba04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 693,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 551,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4508,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3405,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5201
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

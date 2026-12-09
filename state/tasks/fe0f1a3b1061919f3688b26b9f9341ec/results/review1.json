@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9dcf9551-44c7-4941-91f6-a2a79a696d67",
+    "response_id": "chatcmpl-EsyxAXSCTeM8B5oZ6eu7U7jA4EK1c",
+    "usage": {
+      "completion_tokens": 642,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 535,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3076,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1973,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3718
+    }
+  },
+  "received_at": "2026-12-09T00:09:42+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem, stanza 9, line 3",
+        "severity": "minor",
+        "source_quote": "And to follow His example of love and service,",
+        "suggested_fix": "וכשאנו הולכים בעקבות דוגמתו באהבה ובשירות,",
+        "translation_quote": "ובעקבות דוגמתו של אהבה ושירות,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

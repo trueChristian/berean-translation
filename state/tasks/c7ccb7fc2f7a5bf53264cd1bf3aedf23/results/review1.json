@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7cabc970-73b4-480c-a1e5-2bdfdbd2c753",
+    "response_id": "chatcmpl-EsyygwOv2PPRKZjMDqxQugzian9SM",
+    "usage": {
+      "completion_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 387,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3818
+    }
+  },
+  "received_at": "2026-12-09T00:09:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 5",
+        "severity": "minor",
+        "source_quote": "“the staunchest God-and-country patriots”",
+        "suggested_fix": "Remplacer par « même les patriotes les plus fervents de la cause de Dieu et de la patrie » pour rendre l’expression idiomatiquement en français.",
+        "translation_quote": "« les patriotes les plus intransigeants de Dieu et de la patrie »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

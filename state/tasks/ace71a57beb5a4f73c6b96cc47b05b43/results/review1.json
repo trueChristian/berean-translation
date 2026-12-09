@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3deda0be-6ccf-42d6-be5c-d19449ebe4a1",
+    "response_id": "chatcmpl-Esyx4hHshRvULlm4IdnGW43DGaN3x",
+    "usage": {
+      "completion_tokens": 1093,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 771,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11113,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10010,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12206
+    }
+  },
+  "received_at": "2026-12-09T00:08:53+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang dimulai “Yohanes menjelaskan karya pendamaian Yesus...”",
+        "severity": "major",
+        "source_quote": "“Jesus came to this world to ‘justify’ our ‘injusticeness’; to ‘take away’ the sinfulness of our crooked and perverse hearts”",
+        "suggested_fix": "Ganti “membenarkan ‘ketidakadilan’ kita” dengan “membenarkan ‘ketidakbenaran’ kita” agar maknanya tetap tentang menghapus ketidakbenaran hati, bukan membenarkan ketidakadilan.",
+        "translation_quote": "“Yesus datang ke dunia ini untuk ‘membenarkan’ ‘ketidakadilan’ kita; untuk ‘menghapus’ keberdosaan hati kita yang bengkok dan menyimpang”"
+      },
+      {
+        "location": "Paragraf yang dimulai “Mungkin ada yang bertanya...”",
+        "severity": "minor",
+        "source_quote": "“God wanted to foreshadow both the death AND the resurrection of Jesus.”",
+        "suggested_fix": "Ganti “membayangkan sebelumnya kematian DAN kebangkitan Yesus” dengan “memberi gambaran sebelumnya tentang kematian DAN kebangkitan Yesus” atau “membayangkan terlebih dahulu kematian DAN kebangkitan Yesus sebagai bayangan”.",
+        "translation_quote": "“Allah ingin membayangkan sebelumnya kematian DAN kebangkitan Yesus.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

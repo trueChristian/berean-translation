@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0bf7d7ee-8e2e-4055-935b-6b4b49d93d37",
+    "response_id": "chatcmpl-Esyzba6kDDNuEQmuX7UouFPHDCZai",
+    "usage": {
+      "completion_tokens": 578,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 459,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12720,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11617,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13298
+    }
+  },
+  "received_at": "2026-12-09T00:09:24+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Hy het gesê: ‘Ek sal julle die lener maak”",
+        "severity": "major",
+        "source_quote": "“I will make you the lender and not the borrower.”",
+        "suggested_fix": "Change the phrase to “Ek sal julle die uitlener maak en nie die lener nie.”",
+        "translation_quote": "“Ek sal julle die lener maak en nie die leneraar nie.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

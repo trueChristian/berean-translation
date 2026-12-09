@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, Romans 12:1b quotation",
+      "severity": "major",
+      "source_quote": "“a living sacrifice, wholly acceptable unto the Lord which is [my] reasonable service.”",
+      "suggested_fix": "«un sacrificio vivente, interamente gradito al Signore, che è il mio ragionevole servizio»",
+      "translation_quote": "«un sacrificio vivente, santo, gradito a Dio; questo è il vostro culto spirituale»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

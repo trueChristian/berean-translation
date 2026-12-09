@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d47fbd76-ce7b-4e1b-bc74-3b91fb4886fb",
+    "response_id": "chatcmpl-EsyyshZdfJcq21WStXpk8MalIxQBw",
+    "usage": {
+      "completion_tokens": 909,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 778,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11101,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9998,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12010
+    }
+  },
+  "received_at": "2026-12-09T00:09:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt „Johannes erklärt das Sühnungswerk Jesu“, letzter Satz",
+        "severity": "minor",
+        "source_quote": "One could coin the words “ajusticeness” or “injusticeness”.",
+        "suggested_fix": "Man könnte die Kunstwörter „Nichtgerechtigkeit“ oder „Ungerechtigkeit“ prägen.",
+        "translation_quote": "Man könnte die Wörter „Ungerechtigkeitlichkeit“ oder „Ungerechtigkeitheit“ erfinden."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

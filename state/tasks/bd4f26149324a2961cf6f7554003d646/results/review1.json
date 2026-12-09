@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "57e5ff82-f99c-48b0-9208-978a1d534617",
+    "response_id": "chatcmpl-EsyxjuO2RxCoKeFNpXK6x7RS5Yi5F",
+    "usage": {
+      "completion_tokens": 583,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 482,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4530,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3427,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5113
+    }
+  },
+  "received_at": "2026-12-09T00:09:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Párrafo 4, cita de Eclesiastés 7:26",
+        "severity": "minor",
+        "source_quote": "the woman, whose heart is snares and nets",
+        "suggested_fix": "«la mujer cuyo corazón está lleno de trampas y redes»",
+        "translation_quote": "la mujer cuyo corazón es trampas y redes"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "278c91f9-d788-42be-8814-7bd3085c25ef",
+    "response_id": "chatcmpl-EsywtAbwl7OXCjpCmPr7G527SVxgO",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 757,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11137,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10034,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12015
+    }
+  },
+  "received_at": "2026-12-09T00:09:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article body, paragraph beginning «I dagens kristendom …»",
+        "severity": "minor",
+        "source_quote": "“the modern, evolutionized definition of ‘scapegoat’”",
+        "suggested_fix": "«den moderne, gradvis endrede betydningen av «syndebukk»»",
+        "translation_quote": "«den moderne, evolverte definisjonen av «syndebukk»»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

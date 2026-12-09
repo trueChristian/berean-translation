@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Poem, stanza beginning “My li’l mtungi, son”\",\"severity\":\"major\",\"source_quote\":\"Your life, my living water pure / Must bear, prepare; so fresh and cool,\",\"suggested_fix\":\"我的小姆通吉陶罐啊，孩子，你就是如此；\\\\n你的生命必须承载我纯净的活水，\\\\n并受预备，清新而凉爽，\",\"translation_quote\":\"你的一生，就是我那活水，纯净无比，\\\\n必须承受磨炼、预备妥当；既清新又凉爽，\"},{\"location\":\"Poem, stanza beginning “True gold is bettered by the fire!”\",\"severity\":\"minor\",\"source_quote\":\"True gold is bettered by the fire!\",\"suggested_fix\":\"真金经过火炼，会变得更好！\",\"translation_quote\":\"真金经过火炼，会更加纯粹！\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 804,
+    "content_evidence_truncated": false,
+    "content_sha256": "22b0ba3310b2e3b10c805f770be819e6c3c6c0431923b91595f82cfe946d3011",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 714,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 486,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4037,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2934,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4751
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

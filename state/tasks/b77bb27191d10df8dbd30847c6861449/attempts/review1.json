@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"went to do his chores in the barn\",\"suggested_fix\":\"...جب تیمتھی اپنے کام کرنے کے لیے فارم کے گودام میں گئے...\",\"translation_quote\":\"جب تیمتھی اپنے کام کرنے کے لیے اصطبل میں گئے\"},{\"location\":\"HTML paragraph 4\",\"severity\":\"minor\",\"source_quote\":\"seeking direction for his life\",\"suggested_fix\":\"...اپنی زندگی کے لیے رہنمائی مانگتے ہوئے دعا اور غوروفکر کر رہے تھے۔\",\"translation_quote\":\"اپنے لیے رہنمائی مانگتے ہوئے دعا اور غوروفکر کر رہے تھے\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 748,
+    "content_evidence_truncated": false,
+    "content_sha256": "bda2b6f144f37443fba83891bf76454dabb8259bcd781717634fcfdd49adc804",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 494,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 328,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1961,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 858,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2455
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

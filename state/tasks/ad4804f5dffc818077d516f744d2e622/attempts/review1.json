@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:08:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, opening paragraph, Revelation 3:15–16 quotation\",\"severity\":\"minor\",\"source_quote\":\"“I know thy works, that thou art neither cold nor hot : I would thou wert cold or hot.”\",\"suggested_fix\":\"Replace “ya kuwa hu baridi wala hu moto; ingekuwa heri kama ungekuwa baridi au moto” with “ya kuwa wewe si baridi wala si moto; laiti ungekuwa baridi au moto”.\",\"translation_quote\":\"“Nayajua matendo yako, ya kuwa hu baridi wala hu moto; ingekuwa heri kama ungekuwa baridi au moto.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 575,
+    "content_evidence_truncated": false,
+    "content_sha256": "3ffb0f9d2934df76720cd38dbe4ea2b3e0c3d24b4698f08f458aad6f1c919c87",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 570,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 408,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3364,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2261,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3934
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

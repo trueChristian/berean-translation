@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7ac244f7-dc81-48ca-87ed-c29efe322d89",
+    "response_id": "chatcmpl-Esywt6bB6hmUTOpC7vDcQvVrFX0Y3",
+    "usage": {
+      "completion_tokens": 839,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 685,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6676,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8618
+    }
+  },
+  "received_at": "2026-12-09T00:09:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Первый абзац; раздел «1. Особое толкование Писания»",
+        "severity": "minor",
+        "source_quote": "“their belief in nonresistance” / “dress and nonresistance”",
+        "suggested_fix": "В обоих местах заменить «ненасилие» на «непротивление» (например: «убеждение в непротивлении»), чтобы точнее передать доктринальный термин.",
+        "translation_quote": "«убеждение в ненасилии» / «одежда и ненасилие»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

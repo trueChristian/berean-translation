@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Первый абзац",
+      "severity": "minor",
+      "source_quote": "Clear black-and-white distinctions are not appreciated in much of the Church like they once were.",
+      "suggested_fix": "Во многих частях Церкви уже не ценят четкие черно-белые различия так, как ценили их прежде.",
+      "translation_quote": "Во многих церквах уже не ценят четкие черно-белые различия так, как ценили их прежде."
+    },
+    {
+      "location": "Описание изображения (alt)",
+      "severity": "minor",
+      "source_quote": "A hand holding a pair of balance scales beneath dark clouds",
+      "suggested_fix": "Рука держит весы на фоне темных облаков",
+      "translation_quote": "Рука держит чашу весов на фоне темных облаков"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

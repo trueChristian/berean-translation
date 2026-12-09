@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Галатам 5:22–26, цитата",
+      "severity": "major",
+      "source_quote": "“long-suffering, gentleness, goodness, faith, meekness, temperance”",
+      "suggested_fix": "Заменить соответствующий фрагмент цитаты на «долготерпение, кротость, благость, вера, кротость, воздержание»; точнее передать исходное перечисление, не заменяя gentleness на «милосердие».",
+      "translation_quote": "«долготерпение, благость, милосердие, вера, кротость, воздержание»"
+    },
+    {
+      "location": "Исайя 30:18, цитата",
+      "severity": "major",
+      "source_quote": "“and therefore will he be exalted”",
+      "suggested_fix": "Заменить «и потому ещё удерживается, чтобы сжалиться над вами» на формулировку, передающую исходное значение: «и потому Он будет превознесён».",
+      "translation_quote": "«и потому ещё удерживается, чтобы сжалиться над вами»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

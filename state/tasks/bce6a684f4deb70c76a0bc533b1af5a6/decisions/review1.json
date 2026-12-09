@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Poem, stanza beginning “My li’l mtungi, son”",
+      "severity": "major",
+      "source_quote": "Your life, my living water pure / Must bear, prepare; so fresh and cool,",
+      "suggested_fix": "我的小姆通吉陶罐啊，孩子，你就是如此；\\n你的生命必须承载我纯净的活水，\\n并受预备，清新而凉爽，",
+      "translation_quote": "你的一生，就是我那活水，纯净无比，\\n必须承受磨炼、预备妥当；既清新又凉爽，"
+    },
+    {
+      "location": "Poem, stanza beginning “True gold is bettered by the fire!”",
+      "severity": "minor",
+      "source_quote": "True gold is bettered by the fire!",
+      "suggested_fix": "真金经过火炼，会变得更好！",
+      "translation_quote": "真金经过火炼，会更加纯粹！"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

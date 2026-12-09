@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b88caffc-a05d-41bd-9ef2-70058ab68598",
+    "response_id": "chatcmpl-EsywzZAgb98vBzsQjnYmmJQNed9Ty",
+    "usage": {
+      "completion_tokens": 639,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 533,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4535,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3432,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5174
+    }
+  },
+  "received_at": "2026-12-09T00:09:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning “Also, we have recently produced…”",
+        "severity": "major",
+        "source_quote": "We are requiring it be used in a group setting.",
+        "suggested_fix": "हम यह आवश्यक मानते हैं कि इसका उपयोग समूह में किया जाए।",
+        "translation_quote": "हम चाहते हैं कि इसका उपयोग समूह में किया जाए।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

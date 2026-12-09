@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:19+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"title\",\"severity\":\"minor\",\"source_quote\":\"A DIFFERENT KIND OF WAR\",\"suggested_fix\":\"ΕΝΑ ΔΙΑΦΟΡΕΤΙΚΟ ΕΙΔΟΣ ΠΟΛΕΜΟΥ\",\"translation_quote\":\"ΕΝΑΣ ΔΙΑΦΟΡΕΤΙΚΟΣ ΕΙΔΟΣ ΠΟΛΕΜΟΥ\"},{\"location\":\"HTML paragraphs: opening overview and “He is a Liar”\",\"severity\":\"minor\",\"source_quote\":\"“These lying spirits whisper many things” / “He sends forth lying spirits”\",\"suggested_fix\":\"Replace both instances of «ψεύδη πνεύματα» with «ψευδόμενα πνεύματα» or «πνεύματα που λένε ψέματα».\",\"translation_quote\":\"«Αυτά τα ψεύδη πνεύματα ψιθυρίζουν πολλά» / «Στέλνει ψεύδη πνεύματα να μας ψιθυρίζουν στ’ αυτιά»\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 868,
+    "content_evidence_truncated": false,
+    "content_sha256": "0f205ce3898613a591d324ca781b47e893f458ba9081e1995c856cadf3f5eec3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 805,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 563,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13453
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:27+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph 2\",\"severity\":\"minor\",\"source_quote\":\"we have become so compromised with the world\",\"suggested_fix\":\"we zo met de wereld zijn verstrengeld\",\"translation_quote\":\"we zo door de wereld zijn beïnvloed\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 295,
+    "content_evidence_truncated": false,
+    "content_sha256": "a5ede5ab9fbebd5ec2885670098118fe4b57dceeb425041e6a9cec67e17d7d4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 466,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 384,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2431,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1328,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2897
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6578b6da-7520-4db2-a75b-e819cd712ef1",
+    "response_id": "chatcmpl-Esywu5bkePZOCcsEAmhl2ssoCOP58",
+    "usage": {
+      "completion_tokens": 859,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 763,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12762,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11659,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13621
+    }
+  },
+  "received_at": "2026-12-09T00:09:20+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Source note, publication contact",
+        "severity": "minor",
+        "source_quote": "Robert Lehigh, Editor",
+        "suggested_fix": "Translate the role while preserving the name and existing line structure: «Robert Lehigh, επιμελητής».",
+        "translation_quote": "Robert Lehigh, Editor"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

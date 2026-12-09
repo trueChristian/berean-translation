@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "877e1bb8-0dd3-46e1-a5a2-5251d45ffe47",
+    "response_id": "chatcmpl-EsyxHkPL2YYZpZQPOjtbBNUA0sr8S",
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2633
+    }
+  },
+  "received_at": "2026-12-09T00:09:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "First paragraph",
+        "severity": "minor",
+        "source_quote": "the truly existent Father",
+        "suggested_fix": "... skal dere ikke ta imot Faderen som virkelig er til, og heller aldri komme inn i himmelriket.",
+        "translation_quote": "den i sannhet værende Faderen"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

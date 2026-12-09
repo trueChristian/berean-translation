@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:23+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Eileen section, paragraph beginning “평소처럼 그곳에서 일하던 어느 한 주를”\",\"severity\":\"minor\",\"source_quote\":\"One morning I awoke at 5am feeling compelled to prayer.\",\"suggested_fix\":\"어느 날 아침, 나는 기도해야 한다는 강한 마음을 느끼며 5시에 잠에서 깼다.\",\"translation_quote\":\"어느 날 아침, 나는 기도해야 한다는 강한 마음을 느끼며 오전 5시에 잠에서 깼다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 518,
+    "content_evidence_truncated": false,
+    "content_sha256": "c4731a39b15ff345c55ee724a434ace3bd1b74d8a9fc75725dc987ee6904da0b",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 718,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 569,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11538,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10435,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12256
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

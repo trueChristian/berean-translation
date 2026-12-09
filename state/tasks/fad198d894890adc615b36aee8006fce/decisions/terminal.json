@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Haupttext, Abschnitt „2. Die Schrift“",
+      "severity": "minor",
+      "source_quote": "“From that authority, shall we appeal to the prevailing usages and fashions of the age?”",
+      "suggested_fix": "„Sollen wir uns also von dieser Autorität abwenden und uns stattdessen auf die vorherrschenden Bräuche und Moden der Zeit berufen?“",
+      "translation_quote": "„Wollen wir uns von dieser Autorität auf die vorherrschenden Bräuche und Moden der Zeit berufen?“"
+    },
+    {
+      "location": "Haupttext, Absatz beginnend „At length the evil which I most dreaded“",
+      "severity": "minor",
+      "source_quote": "“sympathize a little with your fallen missionary”",
+      "suggested_fix": "„habt ein wenig Mitgefühl mit eurem niedergeschlagenen Missionar“",
+      "translation_quote": "„habt ein wenig Mitgefühl mit eurem gefallenen Missionar“"
+    },
+    {
+      "location": "Titel",
+      "severity": "minor",
+      "source_quote": "“A DESPERATE APPEAL FOR MODESTY”",
+      "suggested_fix": "„EIN VERZWEIFELTER APPELL FÜR SCHLICHTHEIT“",
+      "translation_quote": "„EIN DRINGENDER APPELL FÜR SCHLICHTHEIT“"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

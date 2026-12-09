@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dd4b602c-f0d9-4b66-aa32-daecd35788ea",
+    "response_id": "chatcmpl-EsyxLEOMksGAoBg3Ogu5HxfdQXEsI",
+    "usage": {
+      "completion_tokens": 883,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 744,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6050,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4947,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6933
+    }
+  },
+  "received_at": "2026-12-09T00:08:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Hebrews 11:32–38 quotation",
+        "severity": "major",
+        "source_quote": "“They were stoned, they were sawn in two, were tempted, were slain with the sword.”",
+        "suggested_fix": "Replace „עמדו בניסיון” with „התפתו” in the quotation so it conveys “were tempted.”",
+        "translation_quote": "„הם נסקלּו, נוסרו לשניים, עמדו בניסיון, נהרגו בחרב.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

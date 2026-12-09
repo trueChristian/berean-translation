@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:12+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first stanza, line 5\",\"severity\":\"minor\",\"source_quote\":\"Disheartened with waiting so long,\",\"suggested_fix\":\"Scoraggiato da un'attesa tanto lunga,\",\"translation_quote\":\"Sfinito da un'attesa tanto lunga,\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 289,
+    "content_evidence_truncated": false,
+    "content_sha256": "e7c7384beb783e561763ae3d21e1403e76147cd0aaf8d4d4d4a38cc04166a8e3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 506,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 415,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1745,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 642,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2251
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

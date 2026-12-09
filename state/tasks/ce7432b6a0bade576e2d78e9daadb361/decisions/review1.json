@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Image 3, alt text",
+      "severity": "major",
+      "source_quote": "Rick and a companion hammering on the Berlin Wall",
+      "suggested_fix": "ריק ובן לוויה מכים בפטישים בחומת ברלין",
+      "translation_quote": "ריק ואני ובן לוויה מכים בפטישים בחומת ברלין"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

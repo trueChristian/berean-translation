@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "45916407-9468-42ad-b5f7-7dd4cdc7ecc0",
+    "response_id": "chatcmpl-EsyxxaRxVmwMUQahlwrmuXRVOrAFy",
+    "usage": {
+      "completion_tokens": 889,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 708,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8923,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7820,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9812
+    }
+  },
+  "received_at": "2026-12-09T00:09:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section heading «…الإيمان» and the paragraph immediately following it",
+        "severity": "major",
+        "source_quote": "“we would lose… Faith Guarantee that our trials will end happily ever after, and our prayers will naturally go numb.”",
+        "suggested_fix": "Replace the imperative «اضمنوا» with a noun phrase that continues the preceding thought, for example: «…الإيمان: ضمانُ أن تنتهي محننا نهاية سعيدة، وأن تخبو صلواتنا بطبيعتها.»",
+        "translation_quote": "«لخسرنا…» followed by «اضمنوا أن محننا ستنتهي نهاية سعيدة، وأن صلواتنا ستخبو بطبيعتها.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

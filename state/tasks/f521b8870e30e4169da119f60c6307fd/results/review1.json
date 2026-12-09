@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "32c065fd-fceb-4335-91da-73b786f88c50",
+    "response_id": "chatcmpl-Esyx5pHMmMjcz2uafcyUBxrZuPkT2",
+    "usage": {
+      "completion_tokens": 781,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 618,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6763,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5660,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7544
+    }
+  },
+  "received_at": "2026-12-09T00:09:37+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Katika udanganyifu wa zama zetu...”",
+        "severity": "major",
+        "source_quote": "“When the pacifier drops out of our mouth, we find out what makes us cry.”",
+        "suggested_fix": "Replace “Kifutio kinapoanguka kutoka vinywani mwetu” with “Kifaa cha kutuliza mtoto kinapotoka vinywani mwetu” to preserve the pacifier metaphor.",
+        "translation_quote": "“Kifutio kinapoanguka kutoka vinywani mwetu, ndipo tunapogundua kinachotufanya tulie.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

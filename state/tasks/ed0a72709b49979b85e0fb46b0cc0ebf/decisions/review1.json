@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraaf wat begin “So voordat jy daardie keuse gemaak het”",
+      "severity": "minor",
+      "source_quote": "“and it was a place you didn’t really want to end up at spiritually”",
+      "suggested_fix": "Vervang “—and dit was nie ’n plek” met “—en dit was nie ’n plek”.",
+      "translation_quote": "“waarheen jy op pad was—and dit was nie ’n plek waar jy geestelik wou eindig nie”"
+    },
+    {
+      "location": "Paragraaf oor die Heiligheids-kerke en die Heilsleër",
+      "severity": "minor",
+      "source_quote": "“where they would ‘set up shop’ in the roughest parts of the cities”",
+      "suggested_fix": "Vervang “hulle hulle ‘neste gemaak’ het” met “hulle hulle daar gevestig het”.",
+      "translation_quote": "“toe hulle hulle ‘neste gemaak’ het in die rofste dele van die stede”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

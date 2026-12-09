@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "First paragraph, copyright notice",
+      "severity": "major",
+      "source_quote": "Not to be copyrighted.",
+      "suggested_fix": "<p>Mag niet auteursrechtelijk beschermd worden.</p>",
+      "translation_quote": "Niet auteursrechtelijk beschermd."
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

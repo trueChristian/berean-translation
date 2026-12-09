@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “Also, we have recently produced…”",
+      "severity": "major",
+      "source_quote": "We are requiring it be used in a group setting.",
+      "suggested_fix": "আমরা চাই এটি দলগত পরিবেশে ব্যবহার করা হোক। → এটি দলগত পরিবেশে ব্যবহার করা আবশ্যক।",
+      "translation_quote": "আমরা চাই এটি দলগত পরিবেশে ব্যবহার করা হোক।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

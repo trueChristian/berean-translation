@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d2a5848e-f36d-428d-9fde-776f961b0520",
+    "response_id": "chatcmpl-EsywvZvA08t9RakkiqPMZsbsz5Xrl",
+    "usage": {
+      "completion_tokens": 838,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 614,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7936,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6833,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8774
+    }
+  },
+  "received_at": "2026-12-09T00:09:35+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, Proverbs 11:13 quotation",
+        "severity": "major",
+        "source_quote": "A talebearer revealeth secrets",
+        "suggested_fix": "Remplacez « Celui qui répand des calomnies » par une formulation qui signifie « celui qui colporte des nouvelles / des histoires », sans ajouter l’idée de calomnie.",
+        "translation_quote": "Celui qui répand des calomnies dévoile des secrets"
+      },
+      {
+        "location": "HTML, Jacques 3:5–6 quotation",
+        "severity": "major",
+        "source_quote": "Behold, how great a matter a little fire kindleth!",
+        "suggested_fix": "Remplacez « Voyez comme un petit feu peut embraser une grande forêt ! » par une traduction fidèle à l’image imprimée, par exemple « Voyez quelle grande chose un petit feu embrase ! »",
+        "translation_quote": "Voyez comme un petit feu peut embraser une grande forêt !"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

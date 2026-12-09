@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:03+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph\",\"severity\":\"minor\",\"source_quote\":\"the truly existent Father\",\"suggested_fix\":\"... skal dere ikke ta imot Faderen som virkelig er til, og heller aldri komme inn i himmelriket.\",\"translation_quote\":\"den i sannhet værende Faderen\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 325,
+    "content_evidence_truncated": false,
+    "content_sha256": "17bea0d565cb701032d99602749110d3e321c02fe350f99f8dd5a9a56ce61a2e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 695,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 597,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1938,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 835,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2633
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "907136cd-f9ef-4e7e-90e7-9a5cf46ce77a",
+    "response_id": "chatcmpl-Esz06J87LHY92Ju5gGHeM7qcy0nyH",
+    "usage": {
+      "completion_tokens": 727,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 623,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13404,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12301,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14131
+    }
+  },
+  "received_at": "2026-12-09T00:09:17+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "title",
+        "severity": "minor",
+        "source_quote": "A DESPERATE APPEAL FOR MODESTY",
+        "suggested_fix": "’N DRINGENDE OPROEP TOT BESKEIDENHEID",
+        "translation_quote": "’N DRINGENDE OPROEP TOT BESCHEIDENHEID"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

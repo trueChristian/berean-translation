@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:38+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문 2문단\",\"severity\":\"minor\",\"source_quote\":\"“the practices are completely unnecessary—if not suspiciously legalistic.”\",\"suggested_fix\":\"“실천은 완전히 불필요하며, 심지어 의심스러울 만큼 율법주의적이라는 생각입니다.”처럼 ‘율법주의적’이라는 평가가 실천을 가리키도록 명확히 하세요.\",\"translation_quote\":\"“실천은 완전히 불필요하다는 생각, 아니면 의심스러울 만큼 율법주의적이라는 생각입니다.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 591,
+    "content_evidence_truncated": false,
+    "content_sha256": "fdb179c5679bc4204072ebe4ee328e9e9025c0a70def3de3063ad99d63599c3f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 634,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 2557,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1454,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3350
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

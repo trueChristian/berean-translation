@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:16+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning «Για παράδειγμα, σκέφτομαι…»\",\"severity\":\"major\",\"source_quote\":\"“a former New Order Amish couple I knew”\",\"suggested_fix\":\"«ένα ζευγάρι πρώην Άμις της Νέας Τάξης που γνώριζα»\",\"translation_quote\":\"«ένα πρώην ζευγάρι Άμις της Νέας Τάξης που γνώριζα»\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 466,
+    "content_evidence_truncated": false,
+    "content_sha256": "494bf90bad7ac0d59a7750c626ec5d0ae3169a8c3c539f88785c1b3f91035fc6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 860,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 19023,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 17920,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 20015
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

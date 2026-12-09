@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2ae90031-bb65-4e5f-9e7d-18a982ee8014",
+    "response_id": "chatcmpl-EsyyLOyYTRE4OQrMfnIgY7WxE1Wio",
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 876,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9548,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8445,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10600
+    }
+  },
+  "received_at": "2026-12-09T00:09:15+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section 7, paragraph 2",
+        "severity": "major",
+        "source_quote": "“Prayer, and especially prayer with fasting, is the key that God has given us to turn His heart and move His hand.”",
+        "suggested_fix": "“प्रार्थना, और विशेषकर उपवास सहित प्रार्थना, वह कुंजी है जो परमेश्वर ने हमें उसके हृदय को हमारी ओर मोड़ने और उसका हाथ चलाने के लिए दी है।”",
+        "translation_quote": "“प्रार्थना, और विशेषकर उपवास सहित प्रार्थना, वह कुंजी है जो परमेश्वर ने हमें उसका मन बदलने और उसका हाथ चलाने के लिए दी है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

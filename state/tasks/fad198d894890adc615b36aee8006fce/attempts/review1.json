@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:40+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Haupttext, Abschnitt „2. Die Schrift“\",\"severity\":\"minor\",\"source_quote\":\"“From that authority, shall we appeal to the prevailing usages and fashions of the age?”\",\"suggested_fix\":\"„Sollen wir uns also von dieser Autorität abwenden und uns stattdessen auf die vorherrschenden Bräuche und Moden der Zeit berufen?“\",\"translation_quote\":\"„Wollen wir uns von dieser Autorität auf die vorherrschenden Bräuche und Moden der Zeit berufen?“\"},{\"location\":\"Haupttext, Absatz beginnend „At length the evil which I most dreaded“\",\"severity\":\"minor\",\"source_quote\":\"“sympathize a little with your fallen missionary”\",\"suggested_fix\":\"„habt ein wenig Mitgefühl mit eurem niedergeschlagenen Missionar“\",\"translation_quote\":\"„habt ein wenig Mitgefühl mit eurem gefallenen Missionar“\"},{\"location\":\"Titel\",\"severity\":\"minor\",\"source_quote\":\"“A DESPERATE APPEAL FOR MODESTY”\",\"suggested_fix\":\"„EIN VERZWEIFELTER APPELL FÜR SCHLICHTHEIT“\",\"translation_quote\":\"„EIN DRINGENDER APPELL FÜR SCHLICHTHEIT“\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 1114,
+    "content_evidence_truncated": false,
+    "content_sha256": "367e0186d916bcaac7f81e4caa1673fbec3d7bf85aba59a74749a42e9fad6843",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1182,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 883,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12890,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11787,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14072
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

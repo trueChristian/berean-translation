@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "A DIFFERENT KIND OF WAR",
+      "suggested_fix": "ΕΝΑ ΔΙΑΦΟΡΕΤΙΚΟ ΕΙΔΟΣ ΠΟΛΕΜΟΥ",
+      "translation_quote": "ΕΝΑΣ ΔΙΑΦΟΡΕΤΙΚΟΣ ΕΙΔΟΣ ΠΟΛΕΜΟΥ"
+    },
+    {
+      "location": "HTML paragraphs: opening overview and “He is a Liar”",
+      "severity": "minor",
+      "source_quote": "“These lying spirits whisper many things” / “He sends forth lying spirits”",
+      "suggested_fix": "Replace both instances of «ψεύδη πνεύματα» with «ψευδόμενα πνεύματα» or «πνεύματα που λένε ψέματα».",
+      "translation_quote": "«Αυτά τα ψεύδη πνεύματα ψιθυρίζουν πολλά» / «Στέλνει ψεύδη πνεύματα να μας ψιθυρίζουν στ’ αυτιά»"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review1"
+}

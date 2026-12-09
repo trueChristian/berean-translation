@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:21+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Well, I have always been very careful”\",\"severity\":\"major\",\"source_quote\":\"“if they have surrendered their will”\",\"suggested_fix\":\"Replace with “ikiwa wamejisalimisha kwa Kristo” or “ikiwa wamejisalimisha mapenzi yao kwa Kristo” to convey surrendering their own will to Christ.\",\"translation_quote\":\"“ikiwa amejisalimisha kwa mapenzi yake”\"},{\"location\":\"HTML, paragraph beginning “I am glad you mentioned this”\",\"severity\":\"minor\",\"source_quote\":\"“So I am glad you brought out about enduring corporately.”\",\"suggested_fix\":\"Replace “Kwa hiyo nafため kwamba umetaja kuvumilia kama jumuiya.” with “Kwa hiyo, nafurahi kwamba umetaja kuvumilia kama jumuiya.”\",\"translation_quote\":\"“Kwa hiyo nafため kwamba umetaja kuvumilia kama jumuiya.”\"},{\"location\":\"HTML, paragraph beginning “Right. I made a definite choice there.”\",\"severity\":\"minor\",\"source_quote\":\"“I want to go deeper with the Lord.”\",\"suggested_fix\":\"Replace “Nataka kumzidi kumjua Bwana.” with “Nataka kumjua Bwana zaidi.”\",\"translation_quote\":\"“Nataka kumzidi kumjua Bwana.”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1206,
+    "content_evidence_truncated": false,
+    "content_sha256": "c993da0272b72bb542bed73727b124677890f647106b9821e52bc7aeb7502c30",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 803,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 506,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16674,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15571,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17477
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

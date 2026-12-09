@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "b1dcd5f19bb54e678dd84d040951dcd7",
   "campaign": "auto-5257ab2d8c9c90d38ade2f3ae95f68cc63ad70b63b0a1538b46d9c057b99bac6",
   "created_at": "2026-12-04T10:38:49+00:00",
   "events": [
@@ -28,10 +27,45 @@
         },
         "total_tokens": 8503
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 763,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 570,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8857,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7754,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9620
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Paragrafo sotto “I benefici spirituali del digiuno”",
+      "severity": "major",
+      "source_quote": "Times of feasting are of greater enjoyment if we also have times of fasting.",
+      "suggested_fix": "I momenti di festa sono più piacevoli se abbiamo anche periodi di digiuno.",
+      "translation_quote": "I momenti di festa sono più piacevoli se sono preceduti anche da periodi di digiuno."
+    },
+    {
+      "location": "Paragrafo sulla chiesa americana del XXI secolo",
+      "severity": "minor",
+      "source_quote": "the American church in the 21<sup>st</sup> century",
+      "suggested_fix": "la chiesa americana del XXI secolo",
+      "translation_quote": "la chiesa americana del XXI<sup>st</sup> secolo"
+    }
+  ],
   "id": "bb9f935053cbd48c3c799c301169f090",
   "issue_id": "f1d8ec0b-e63c-5164-8d41-9d57b6c96f07",
   "language": "ita",
@@ -120,11 +154,13 @@
     }
   },
   "protected": false,
+  "quality_score": 94,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/98d6e161bf2df5f9ccba6527f0621f87288e7a0d81f0a9ad596ab82f57924db0.json",
-  "stage": "review1",
+  "stage": "correct",
   "stage_budget": {
     "initial_stage": "translate",
     "max_candidate_bytes": 120000,
@@ -138,7 +174,7 @@
     "total_reserved_usd": 0.08997,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "queued",
   "translation_attempts": 1,
   "translation_key": "45d10a4f4d0016fd331781fdc28e41514d643129badd08a8cc42a5080fa5abc5",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c0313f00-2929-457b-9632-f75f86a4ab49",
+    "response_id": "chatcmpl-EsyxJDStgiEpVPQNajnr8DmqGDHNF",
+    "usage": {
+      "completion_tokens": 809,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4277,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3174,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5086
+    }
+  },
+  "received_at": "2026-12-09T00:09:14+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf 10",
+        "severity": "minor",
+        "source_quote": "His daughters had heard that I was speaking that morning and had brought him from bed rest",
+        "suggested_fix": "Putri-putrinya mendengar bahwa saya akan berbicara pagi itu dan membawanya dari tempat tidurnya, karena ia sedang dirawat di rumah sakit di Manila akibat berbagai masalah kesehatan.",
+        "translation_quote": "Putri-putrinya mendengar bahwa saya akan berbicara pagi itu dan membawanya keluar dari tempat tidur untuk beristirahat"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

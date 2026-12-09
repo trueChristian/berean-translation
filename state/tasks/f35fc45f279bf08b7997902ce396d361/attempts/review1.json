@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T00:09:36+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"First paragraph; paragraph beginning “Taylor beskriver också”; introductory paragraph before the question list; question-list introduction and first question\",\"severity\":\"major\",\"source_quote\":\"“books available on the subject of nonresistance”; “embraced nonresistance”; “questions that are asked to nonresistant Christians”; “Why was war allowed in the Old Testament if it’s wrong for Christians?”\",\"suggested_fix\":\"Use a consistent Swedish rendering of “nonresistance” that preserves the idea of not resisting, such as “icke-motstånd” or “principen om icke-motstånd,” including “kristna som tillämpar principen om icke-motstånd” in the question-list introduction. For the first question, retain the source’s wording about whether war is wrong for Christians.\",\"translation_quote\":\"“böcker om icke-våldsprincipen”; “omfattade icke-våldsprincipen”; “kristna som följer icke-våldsprincipen”; “om det är fel för kristna”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1067,
+    "content_evidence_truncated": false,
+    "content_sha256": "98092e8934f63e6593ab9447bd3945f6f3e540f274b852e186cebf4a9198cd9c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 765,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3365,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2262,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4130
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}

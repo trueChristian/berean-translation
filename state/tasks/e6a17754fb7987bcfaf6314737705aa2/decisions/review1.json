@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "आलेख, “1. पवित्रशास्त्र” अनुभाग",
+      "severity": "major",
+      "source_quote": "“with the inspired volume spread open at the passage in question”",
+      "suggested_fix": "“संबंधित अंश पर खुली हुई प्रेरित वाणी की पुस्तक के साथ” को “संबंधित अंश पर खुली हुई पवित्रशास्त्र की पुस्तक के साथ” करें; यहाँ आशय बाइबल/पवित्रशास्त्र का है, “प्रेरित वाणी” का नहीं।",
+      "translation_quote": "“संबंधित अंश पर खुली हुई प्रेरित वाणी की पुस्तक के साथ”"
+    },
+    {
+      "location": "आलेख, “3. Pride” अनुभाग",
+      "severity": "major",
+      "source_quote": "“his pressing invitation”",
+      "suggested_fix": "“उसकी तत्काल पुकार” को “उसके आग्रहपूर्ण निमंत्रण” करें; यहाँ आशय मसीह के आग्रह भरे आमंत्रण का है, न कि तत्कालता का।",
+      "translation_quote": "“उसकी तत्काल पुकार”"
+    },
+    {
+      "location": "आलेख, “False Humility” अनुभाग",
+      "severity": "major",
+      "source_quote": "“such occasions of mortification and shame as will preserve you from the evil threatened”",
+      "suggested_fix": "“आपको ऐसे अपमान और लज्जा के अवसर कृपापूर्वक आने देगा, जो आपको उस बताए गए बुराई से बचाए रखें” को “वह कृपापूर्वक ऐसे आत्म-पीड़न और लज्जा के अवसर आने देगा, जो आपको उस बताए गए बुराई से बचाए रखें” करें। “Mortification” यहाँ आत्म-पीड़न/आत्म-दमन है, “अपमान” नहीं; साथ ही “बुराई” के साथ “उस” का रूप “उस बुराई” होना चाहिए।",
+      "translation_quote": "“वह आपको ऐसे अपमान और लज्जा के अवसर कृपापूर्वक आने देगा, जो आपको उस बताए गए बुराई से बचाए रखें।”"
+    },
+    {
+      "location": "आलेख, “अंतिम दिन” अनुभाग",
+      "severity": "major",
+      "source_quote": "“When placed before that awful bar, in the presence of that Being”",
+      "suggested_fix": "“जब उस भयावह न्यायासन के सामने, उस सत्ता की उपस्थिति में खड़ी की जाएँगी” को “जब आप उस भयावह न्यायासन के सामने, उस सत्ता की उपस्थिति में खड़ी होंगी” करें; स्रोत पाठकों को संबोधित करता है, किसी अनिर्दिष्ट कर्ता द्वारा खड़ा किए जाने को नहीं।",
+      "translation_quote": "“जब उस भयावह न्यायासन के सामने, उस सत्ता की उपस्थिति में खड़ी की जाएँगी”"
+    },
+    {
+      "location": "शीर्षक",
+      "severity": "minor",
+      "source_quote": "“A DESPERATE APPEAL FOR MODESTY”",
+      "suggested_fix": "शीर्षक में “हताश” की जगह “व्याकुल” करें: “शालीनता के लिए एक व्याकुल अपील”।",
+      "translation_quote": "“शालीनता के लिए एक हताश अपील”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

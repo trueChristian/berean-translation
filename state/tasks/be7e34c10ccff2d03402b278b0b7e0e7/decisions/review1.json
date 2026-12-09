@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first paragraph",
+      "severity": "major",
+      "source_quote": "you shall not receive the truly existent Father",
+      "suggested_fix": "Byt «den sanne Fadern» mot «den verkligt existerande Fadern» för att bevara betydelsen av truly existent.",
+      "translation_quote": "ska ni inte ta emot den sanne Fadern"
+    },
+    {
+      "location": "HTML, andra stycket",
+      "severity": "minor",
+      "source_quote": "receives one to relate to him as a father",
+      "suggested_fix": "Ändra till «får någon som han kan betrakta som sin far» så att relationen uttrycks idiomatiskt på svenska.",
+      "translation_quote": "får någon som är honom som en far"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
