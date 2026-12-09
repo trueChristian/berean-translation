@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6.1-sol",
+    "request_id": "6f70de0b-27c1-4d43-a2ad-f1eb722f12ea",
+    "response_id": "chatcmpl-Et7vr7qwTzaJbD4cLMWCRfbmjRXSm",
+    "usage": {
+      "completion_tokens": 168,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 51,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6267,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6264,
+        "cached_tokens": 0
+      },
+      "total_tokens": 6435
+    }
+  },
+  "received_at": "2026-12-09T09:09:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "translation.html, paragraph under “Linda Mawazo Yako”",
+        "severity": "minor",
+        "source_quote": "This is dangerous, because what you perceive as a truth, is a lie.",
+        "suggested_fix": "Replace “Hili ni hatari” with “Hili ni jambo hatari”.",
+        "translation_quote": "Hili ni hatari, kwa sababu kile unachokiona kuwa ukweli ni uwongo."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

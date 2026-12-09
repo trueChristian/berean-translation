@@ -5,7 +5,6 @@
   "autonomous_recovery": true,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cc18f45a96b64b65a8b9777477e8fbe9",
   "campaign": "auto-597913a7ddd22e0ab5deac4f86ce271eab90d13735e819ac3e61b4f14e96d929",
   "created_at": "2026-12-07T08:27:30+00:00",
   "events": [
@@ -48,25 +47,39 @@
         },
         "total_tokens": 9358
       }
+    },
+    {
+      "model": "gpt-6.1-sol",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 168,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 51,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6267,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 6264,
+          "cached_tokens": 0
+        },
+        "total_tokens": 6435
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "translation.html, paragraph beginning “Tunaamua kwamba mtu fulani ana kiburi”",
-      "severity": "major",
-      "source_quote": "we think a sister is a negligent homemaker because she visited a woman at a nursing home",
-      "suggested_fix": "Replace “dada ni mlinzi wa nyumba asiyejali” with “dada anapuuza kutunza nyumba yake”.",
-      "translation_quote": "tunafikiri dada ni mlinzi wa nyumba asiyejali kwa sababu alimtembelea mwanamke katika makao ya wazee"
-    },
-    {
-      "location": "translation.html, quotation of 1 Yohana 2:9-11",
+      "location": "translation.html, paragraph under “Linda Mawazo Yako”",
       "severity": "minor",
-      "source_quote": "because that darkness hath blinded his eyes",
-      "suggested_fix": "Replace “giza limemfanya macho yake kuwa kipofu” with “giza limepofusha macho yake”.",
-      "translation_quote": "kwa sababu giza limemfanya macho yake kuwa kipofu"
+      "source_quote": "This is dangerous, because what you perceive as a truth, is a lie.",
+      "suggested_fix": "Replace “Hili ni hatari” with “Hili ni jambo hatari”.",
+      "translation_quote": "Hili ni hatari, kwa sababu kile unachokiona kuwa ukweli ni uwongo."
     }
   ],
+  "finished_at": "2026-12-09T09:09:05+00:00",
   "id": "28f6aecc6311923b09bf27cb8bdf6e04",
   "issue_id": "1933c1f0-be1f-561a-b470-79a5ced64c04",
   "language": "swa",
@@ -155,7 +168,7 @@
     }
   },
   "protected": false,
-  "quality_score": 94,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 2,
   "review_model": "gpt-6.1-sol",
@@ -174,7 +187,7 @@
     "total_reserved_usd": 0.724318,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "5c16ed2871a1fc1b55f7d5eef0637ab09a0051f13538cba8d69f554bd566c053",
   "translation_model_actual": "gpt-6.1-sol"
