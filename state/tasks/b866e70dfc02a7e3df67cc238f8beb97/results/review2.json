@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "6ef691f0-7a3e-4bdb-b629-eb2e015d40c8",
+    "response_id": "chatcmpl-EtEKNaPqJyzMSN2mkGLTcxdGGXzNO",
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6222,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8116
+    }
+  },
+  "received_at": "2026-12-09T16:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Frågan om själavård, stycket om masskjutningar",
+        "severity": "minor",
+        "source_quote": "“there seems to be a shift by the mental health community towards more of a ‘screen and prevent’”",
+        "suggested_fix": "“tycks aktörer inom psykisk hälsa i högre grad ha gått över till att …”",
+        "translation_quote": "“tycks den psykiatriska vården i högre grad ha gått över till att …”"
+      },
+      {
+        "location": "Frågan om själavård, stycket om seminarier och konferenser",
+        "severity": "minor",
+        "source_quote": "“the pool of pain”",
+        "suggested_fix": "“smärtans pool”",
+        "translation_quote": "“en smärtans källa”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

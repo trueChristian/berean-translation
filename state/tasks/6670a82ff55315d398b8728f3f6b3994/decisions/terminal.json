@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML p following “Dearest Charity Christian Family”",
+      "severity": "major",
+      "source_quote": "“...to-big-to-be-pure ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective ‘church programs’...”",
+      "suggested_fix": "Ganti klausa tersebut agar pelayanan penjangkauan yang berniat baik tetapi tersesatlah yang terserap ke dalam program-program gereja yang tidak lagi efektif, bukan program-program itu yang diserap oleh pelayanan penjangkauan. Contoh: “agar pelayanan penjangkauan Anda tidak menyerah kepada pelayanan-pelayanan yang materialistis dan terlalu besar untuk tetap murni—yang setiap hari menelan banyak pelayanan penjangkauan yang berniat baik tetapi tersesat ke dalam kerumunan program ‘gereja’ yang tak lagi efektif—...”",
+      "translation_quote": "“...agar pelayanan itu tidak menyerah pada pelayanan-pelayanan materialistis dan terlalu besar untuk tetap murni, yang setiap hari diserap ke dalam kerumunan program ‘gereja’ yang tak lagi efektif, oleh banyak pelayanan penjangkauan yang berniat baik tetapi tersesat...”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

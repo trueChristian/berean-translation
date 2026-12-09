@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,46 @@
         },
         "total_tokens": 24602
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1267,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1024,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 16360,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 15257,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 17627
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[52]: source /article[1]/p[14]/em[1] ('start', 'em', ()); translation /article[1]/p[14] ('end', 'p')",
-      "translation_quote": ""
+      "location": "HTML, раздел «Отношение к противникам», абзац, начинающийся «Не возвещали народу Божьему…»",
+      "severity": "minor",
+      "source_quote": "Not making all the counsel of God known to His people",
+      "suggested_fix": "Заменить «весь Божий замысел» на «весь совет Божий» или «всё учение Божье».",
+      "translation_quote": "Не возвещали народу Божьему весь Божий замысел"
+    },
+    {
+      "location": "HTML, раздел «Страх говорить всю правду», первый абзац",
+      "severity": "minor",
+      "source_quote": "We have thus often failed to declare to our people the whole counsel of God.",
+      "suggested_fix": "Заменить «весь Божий замысел» на «весь совет Божий» или «всё учение Божье».",
+      "translation_quote": "Поэтому мы часто не возвещали народу Божьего весь Божий замысел."
     }
   ],
+  "finished_at": "2026-12-09T16:52:56+00:00",
   "id": "50a106f973bb7d60c727c3153d0149a6",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "rus",
@@ -148,9 +175,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/e503e9c83bd9ebf0b4095ea95aab80340b17ade835640f6f45781265ae0f745f.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +195,7 @@
     "total_reserved_usd": 0.132125,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "5802d9d1eaf5cd7f5f6d378decef8569db0a51f75eb14a9490eee1909b511c7f",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,42 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, blockquote, fourth quotation",
+      "severity": "major",
+      "source_quote": "“Cast ye away every man the abominations of his eyes” (Ez. 20:7)",
+      "suggested_fix": "“তোমরা প্রত্যেকে নিজেদের চোখের সামনে থাকা সব ঘৃণ্য বস্তু ফেলে দাও”",
+      "translation_quote": "“তোমরা প্রত্যেকে নিজের চোখে দেখা সব ঘৃণ্য বস্তু ফেলে দাও”"
+    },
+    {
+      "location": "translation.html, item 14",
+      "severity": "major",
+      "source_quote": "“draw the attention into the mind-mangling machine”",
+      "suggested_fix": "“মনোযোগকে মনকে বিকল করে দেওয়া যন্ত্রের দিকে টেনে নেয়”",
+      "translation_quote": "“মনোযোগকে মস্তিষ্ককে বিকল করে দেওয়া যন্ত্রের দিকে টেনে নেয়”"
+    },
+    {
+      "location": "translation.html, item 21",
+      "severity": "major",
+      "source_quote": "“The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.”",
+      "suggested_fix": "“চোখের লালসা ন্যায়পরায়ণতার এক প্রবল, কৌতূহলী ও আত্মকেন্দ্রিক শত্রু।”",
+      "translation_quote": "“চোখের লালসা ন্যায়পরায়ণতার এক অত্যন্ত কৌতূহলী ও আত্মকেন্দ্রিক শত্রু।”"
+    },
+    {
+      "location": "translation.html, item 22, subitem “Just”",
+      "severity": "major",
+      "source_quote": "“TV allows the wicked wealthy to profit at the cost of a warped and twisted generation.”",
+      "suggested_fix": "“টেলিভিশন দুষ্ট ধনীদের বিকৃত ও বিপথগামী এক প্রজন্মের ক্ষতির বিনিময়ে লাভ করতে দেয়।”",
+      "translation_quote": "“টেলিভিশন দুষ্ট ধনীদের বিকৃত ও বিপথগামী প্রজন্মের ক্ষতির বিনিময়ে লাভ করতে দেয়।”"
+    },
+    {
+      "location": "translation.html, concluding bold text",
+      "severity": "major",
+      "source_quote": "“And if thine eye offend thee, pluck it out ...”",
+      "suggested_fix": "“আর তোমার চোখ যদি তোমাকে পাপে প্ররোচিত করে, তবে তা উপড়ে ফেলো ...”",
+      "translation_quote": "“আর তোমার চোখ যদি তোমার পাপের কারণ হয়, তবে তা উপড়ে ফেলো ...”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

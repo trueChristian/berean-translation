@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"آخری سوال، اختتامی پیراگراف\",\"severity\":\"major\",\"source_quote\":\"Does my use of the Internet expand the kingdom of God, or detract from it?\",\"suggested_fix\":\"کیا میرا انٹرنیٹ کا استعمال خدا کی بادشاہی کو وسعت دیتا ہے یا اسے نقصان پہنچاتا ہے؟ ~\",\"translation_quote\":\"کیا میرا انٹرنیٹ کا استعمال خدا کی بادشاہی کو وسعت دیتا ہے یا اس سے توجہ ہٹاتا ہے؟ ~\"},{\"location\":\"فہرست، نکتہ 20\",\"severity\":\"minor\",\"source_quote\":\"Mass media and subliminal seduction are tools being used today as political steam-rolling machines.\",\"suggested_fix\":\"آج ذرائع ابلاغ اور لاشعوری طور پر بہکانے کے طریقے سیاسی مقاصد کے لیے دباؤ ڈالنے اور راستہ ہموار کرنے کے ہتھیاروں کے طور پر استعمال کیے جا رہے ہیں۔\",\"translation_quote\":\"آج ذرائع ابلاغ اور لاشعوری طور پر بہکانے کے طریقے سیاسی بھاری بھرکم مشینوں کے طور پر استعمال کیے جا رہے ہیں۔\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1262,
+    "content_evidence_truncated": false,
+    "content_sha256": "620db9e1396e00026cd28ff0475d8103de0b41a953db1c7518c7f6fd81affcc8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5738
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

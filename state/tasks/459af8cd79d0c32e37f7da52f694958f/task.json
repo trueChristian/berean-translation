@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 37522
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1432,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 1189,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 24735,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 23632,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 26167
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[197]: source /article[1]/aside[1]/p[4]/em[1]/u[1] ('start', 'u', ()); translation /article[1]/aside[1]/p[4]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "The preacher, quoted illustration about laurel",
+      "severity": "major",
+      "source_quote": "“It blooms forth in the desire to be admired for beauty”",
+      "suggested_fix": "“Она проявляется в желании, чтобы тобой восхищались за красоту”",
+      "translation_quote": "«Он проявляется в желании восхищать красотой»"
+    },
+    {
+      "location": "Underground Railroad, heading",
+      "severity": "minor",
+      "source_quote": "Underground Railroad",
+      "suggested_fix": "Подземная железная дорога",
+      "translation_quote": "Подпольная железная дорога"
+    },
+    {
+      "location": "Opening scene, paragraph beginning “OK, son”",
+      "severity": "minor",
+      "source_quote": "“his quick gait belying his own excitement at the news”",
+      "suggested_fix": "«его быстрая походка выдавала волнение, вызванное новостью»",
+      "translation_quote": "«его быстрая походка скрывает волнение, вызванное новостью»"
     }
   ],
+  "finished_at": "2026-12-09T16:52:54+00:00",
   "id": "459af8cd79d0c32e37f7da52f694958f",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "rus",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/904c048edebdec29b9034e7b596cb1da7f5ff554fbdc821ebcb7f31eee708b7e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.138663,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a3b0a00deb134fb89d39ee5e44a6022c9c017d6650aa8d079ae1240a2237c1a6",
   "translation_model_actual": "gpt-6-luna"

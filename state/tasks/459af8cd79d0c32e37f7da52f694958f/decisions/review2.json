@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "The preacher, quoted illustration about laurel",
+      "severity": "major",
+      "source_quote": "“It blooms forth in the desire to be admired for beauty”",
+      "suggested_fix": "“Она проявляется в желании, чтобы тобой восхищались за красоту”",
+      "translation_quote": "«Он проявляется в желании восхищать красотой»"
+    },
+    {
+      "location": "Underground Railroad, heading",
+      "severity": "minor",
+      "source_quote": "Underground Railroad",
+      "suggested_fix": "Подземная железная дорога",
+      "translation_quote": "Подпольная железная дорога"
+    },
+    {
+      "location": "Opening scene, paragraph beginning “OK, son”",
+      "severity": "minor",
+      "source_quote": "“his quick gait belying his own excitement at the news”",
+      "suggested_fix": "«его быстрая походка выдавала волнение, вызванное новостью»",
+      "translation_quote": "«его быстрая походка скрывает волнение, вызванное новостью»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

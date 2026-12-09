@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «أنا شابة»",
+      "severity": "major",
+      "source_quote": "“I have felt a huge burden for the Chinese brethren’s lack of Bibles.”",
+      "suggested_fix": "«أشعر بعبء كبير بسبب افتقار الإخوة الصينيين إلى نسخ من الكتاب المقدس.»",
+      "translation_quote": "«أشعر بعبء كبير بسبب افتقار الإخوة الصينيين إلى الأناجيل.»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

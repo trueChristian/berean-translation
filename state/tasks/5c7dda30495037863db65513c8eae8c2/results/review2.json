@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "bdd3efbc-d90c-448a-b432-edafa6083da0",
+    "response_id": "chatcmpl-EtEKSx3cNlD4uXNxgqvg6HKRWyf5V",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3528,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2425,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4142
+    }
+  },
+  "received_at": "2026-12-09T16:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Citação do Martyrs Mirror, parágrafo iniciado por “Então, o governador...”",
+        "severity": "major",
+        "source_quote": "“he caused them to be burned to powder.”",
+        "suggested_fix": "“mandou que fossem queimados até virarem pó.”",
+        "translation_quote": "“mandou que fossem reduzidos a pó.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

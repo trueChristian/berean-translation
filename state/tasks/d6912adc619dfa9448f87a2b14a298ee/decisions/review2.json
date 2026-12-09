@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Voetnoot 1",
+      "severity": "minor",
+      "source_quote": "as George called it the “great World War.”",
+      "suggested_fix": "omdat George het de „grote wereldoorlog” noemde.",
+      "translation_quote": "omdat George die de „grote wereldoorlog” noemde."
+    },
+    {
+      "location": "Dwaalbeelden, alinea 1",
+      "severity": "minor",
+      "source_quote": "he was ready to go and proved to be the champion killer of America",
+      "suggested_fix": "was hij bereid te gaan en bleek hij de dodelijkste soldaat van Amerika te zijn",
+      "translation_quote": "was hij bereid te gaan en bleek hij de grootste moordenaar van Amerika te zijn"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

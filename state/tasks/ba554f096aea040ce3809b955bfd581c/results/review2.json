@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5c82a1a0-940f-4992-ac4e-a815ad024755",
+    "response_id": "chatcmpl-EtEJ7gViibxYezrJ4HZ9xHxwt0Uui",
+    "usage": {
+      "completion_tokens": 956,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 672,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4782,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3679,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5738
+    }
+  },
+  "received_at": "2026-12-09T16:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "آخری سوال، اختتامی پیراگراف",
+        "severity": "major",
+        "source_quote": "Does my use of the Internet expand the kingdom of God, or detract from it?",
+        "suggested_fix": "کیا میرا انٹرنیٹ کا استعمال خدا کی بادشاہی کو وسعت دیتا ہے یا اسے نقصان پہنچاتا ہے؟ ~",
+        "translation_quote": "کیا میرا انٹرنیٹ کا استعمال خدا کی بادشاہی کو وسعت دیتا ہے یا اس سے توجہ ہٹاتا ہے؟ ~"
+      },
+      {
+        "location": "فہرست، نکتہ 20",
+        "severity": "minor",
+        "source_quote": "Mass media and subliminal seduction are tools being used today as political steam-rolling machines.",
+        "suggested_fix": "آج ذرائع ابلاغ اور لاشعوری طور پر بہکانے کے طریقے سیاسی مقاصد کے لیے دباؤ ڈالنے اور راستہ ہموار کرنے کے ہتھیاروں کے طور پر استعمال کیے جا رہے ہیں۔",
+        "translation_quote": "آج ذرائع ابلاغ اور لاشعوری طور پر بہکانے کے طریقے سیاسی بھاری بھرکم مشینوں کے طور پر استعمال کیے جا رہے ہیں۔"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

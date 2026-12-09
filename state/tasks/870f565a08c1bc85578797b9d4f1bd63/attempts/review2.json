@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, first blockquote, Luke 4:18–19\",\"severity\":\"major\",\"source_quote\":\"“he hath sent me to heal the brokenhearted, to preach deliverance to the captives”\",\"suggested_fix\":\"Sett inn etter «han har sendt meg»: «for å lege dem som har et knust hjerte», slik at den utelatte delen av sitatet også kommer med.\",\"translation_quote\":\"«han har sendt meg for å forkynne at fanger skal få frihet»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 485,
+    "content_evidence_truncated": false,
+    "content_sha256": "8b76dc8a3266c749118fc1a1e18978a3b74cdb2e1db6a0977876e9207e8c75db",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 565,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 425,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4956,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3853,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5521
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

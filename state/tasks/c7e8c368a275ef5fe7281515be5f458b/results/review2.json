@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2f817e28-8955-4230-9268-43e235886fde",
+    "response_id": "chatcmpl-EtEJ8lTZqVbVRGWkzub1PaaBgFfhf",
+    "usage": {
+      "completion_tokens": 1154,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1015,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7502,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6399,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8656
+    }
+  },
+  "received_at": "2026-12-09T16:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “এখানে হাইতিতে আমাদের গির্জার স্থানীয় সদস্যরা…”",
+        "severity": "minor",
+        "source_quote": "They tell me that they want to live like us because we obey the Bible",
+        "suggested_fix": "তারা আমাকে বলেন, তারা আমাদের মতো জীবনযাপন করতে চান, কারণ আমরা বাইবেলের কথা মেনে চলি",
+        "translation_quote": "তারা আমাকে বলেন, তারা আমাদের মতো জীবনযাপন করতে চান, কারণ আমরা বাইবেলের বাধ্য"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

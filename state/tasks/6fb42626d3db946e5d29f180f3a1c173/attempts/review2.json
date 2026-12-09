@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Asubuhi moja ya Jumapili…”\",\"severity\":\"minor\",\"source_quote\":\"“I began to cry, with a little spark of unbelieving joy.”\",\"suggested_fix\":\"Replace “huku furaha ndogo isiyoamini ikichipuka moyoni mwangu” with “huku chembe ya furaha ya mshangao ikichipuka moyoni mwangu.”\",\"translation_quote\":\"“Nilianza kulia, huku furaha ndogo isiyoamini ikichipuka moyoni mwangu.”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 487,
+    "content_evidence_truncated": false,
+    "content_sha256": "0ec57233737e6a54f2e59adda8039744fd5e7b1910bb39e9bdec71ba6ebbfa02",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 752,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5089,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3986,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5992
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

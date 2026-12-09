@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ecc5fa0e-ea41-4080-84df-60ed8645566a",
+    "response_id": "chatcmpl-EtEKKzDxR4Hy9nqBrByEwqD3YkMNH",
+    "usage": {
+      "completion_tokens": 900,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 773,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9982,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8879,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10882
+    }
+  },
+  "received_at": "2026-12-09T16:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, 머리 가리개를 벗은 뒤 사촌들과 대화한 문단",
+        "severity": "minor",
+        "source_quote": "“Even an Aunt and Uncle came to talk to me.”",
+        "suggested_fix": "“친척 아주머니와 아저씨까지 저에게 말을 걸어 왔습니다.”",
+        "translation_quote": "“이모와 이모부까지 저에게 말을 걸어 왔습니다.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

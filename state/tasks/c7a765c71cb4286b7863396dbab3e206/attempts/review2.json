@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Avsnittet om dommen over Babylon, sitatet fra Jesaja 47:1–5\",\"severity\":\"major\",\"source_quote\":\"“Thy nakedness shall be uncovered, yea, thy shame shall be seen: I will take vengeance, and I will not meet thee as a man.” He states “…uncover thy locks, make bare the leg, uncover the thigh.”\",\"suggested_fix\":\"Oversett det trykte sitatet uten å legge til andre vers eller formuleringer fra en annen bibeltekst. Gjengi blant annet «I will not meet thee as a man» med en formulering om at han ikke vil møte henne som et menneske, og hold sitatet til opplysningene om å avdekke håret, blotte leggen og avdekke låret.\",\"translation_quote\":\"«Din nakenhet skal avdekkes, ja, din skam skal bli synlig. Jeg vil ta hevn og ikke spare noen.» … «Ta sløret bort, løft opp slepet, blott leggen, vade gjennom elvene. La låret bli bart.»\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 929,
+    "content_evidence_truncated": false,
+    "content_sha256": "bc5046e81a17e900cf81c11fc204bb5db871e4a74b0106dabed7366fff3d2ec5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 746,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 483,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13369,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12266,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14115
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

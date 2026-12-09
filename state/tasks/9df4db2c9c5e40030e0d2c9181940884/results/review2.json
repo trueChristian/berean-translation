@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fc6e05fb-08a2-40fa-871a-010b75c4e208",
+    "response_id": "chatcmpl-EtEJ7PHienDaqVixDxyJdAj7czBOy",
+    "usage": {
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 624,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3027,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1924,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 3820
+    }
+  },
+  "received_at": "2026-12-09T16:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraphe de la lettre d’Angleterre",
+        "severity": "minor",
+        "source_quote": "I have no one to fellowship with.",
+        "suggested_fix": "mais je n’ai personne avec qui vivre la communion fraternelle.",
+        "translation_quote": "mais je n’ai personne avec qui partager la foi."
+      },
+      {
+        "location": "Dernière lettre, premier paragraphe",
+        "severity": "minor",
+        "source_quote": "opportunities arise to share mine with others.",
+        "suggested_fix": "lorsque se présentent des occasions de partager ma sagesse avec d’autres.",
+        "translation_quote": "lorsque se présentent des occasions de partager avec d’autres ce que j’ai reçu."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

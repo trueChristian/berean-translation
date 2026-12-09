@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a7a8a68f-a303-4637-b03e-55acf1d9cac9",
+    "response_id": "chatcmpl-EtEJsnWgBMLWHm3IMQ9jPUGqVFN7p",
+    "usage": {
+      "completion_tokens": 663,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7285,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6182,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7948
+    }
+  },
+  "received_at": "2026-12-09T16:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning «Her er et annet interessant poeng», Matthew 11:30 quotation",
+        "severity": "major",
+        "source_quote": "whose yoke is easy",
+        "suggested_fix": "whose åk er lett",
+        "translation_quote": "hvis åk er gagnlig"
+      },
+      {
+        "location": "HTML, final paragraph, 2. Petersbrev 1:3 quotation",
+        "severity": "major",
+        "source_quote": "who hath called us to glory and virtue",
+        "suggested_fix": "som kalte oss til herlighet og dyd",
+        "translation_quote": "som kalte oss ved sin herlighet og kraft"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

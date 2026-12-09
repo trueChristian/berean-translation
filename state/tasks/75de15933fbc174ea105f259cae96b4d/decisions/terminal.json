@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "চীনা তরুণীর চিঠি, শেষাংশ",
+      "severity": "major",
+      "source_quote": "I will be trying to get my GED started soon.",
+      "suggested_fix": "শিগগিরই GED করার প্রস্তুতি শুরু করার চেষ্টা করব।",
+      "translation_quote": "শিগগিরই GED শুরু করার চেষ্টা করব।"
+    },
+    {
+      "location": "শেষ চিঠি, দ্বিতীয় অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "the Lord to raise up the remnant for His glory in this nation.",
+      "suggested_fix": "প্রভু যেন এই জাতিতে তাঁর মহিমার জন্য অবশিষ্ট লোকদের জাগিয়ে তোলেন—এটাই তাঁর গভীর আকাঙ্ক্ষা।",
+      "translation_quote": "যিনি এই জাতিতে ঈশ্বরের মহিমার জন্য অবশিষ্ট লোকদের জাগিয়ে তুলতে প্রভুকে গভীরভাবে কামনা করেন।"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “Ek was op ’n skip”; emphasized phrase",
+      "severity": "minor",
+      "source_quote": "“At first she opposed, then marveled and admired”",
+      "suggested_fix": "“Eers het sy ons teëgestaan, toe haar verwondering en bewondering uitgespreek”",
+      "translation_quote": "“Eers het sy haar teëgesit, toe haar verwonder en bewondering uitgespreek”"
+    },
+    {
+      "location": "Footnotes section, aria-label attribute",
+      "severity": "minor",
+      "source_quote": "aria-label=\"Footnotes\"",
+      "suggested_fix": "Change the attribute value to aria-label=\"Voetnote\".",
+      "translation_quote": "aria-label=\"Footnotes\""
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

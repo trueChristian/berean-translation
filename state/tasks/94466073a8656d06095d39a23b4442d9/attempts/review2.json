@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:01+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"লরেল-সংক্রান্ত উদ্ধৃতি\",\"severity\":\"major\",\"source_quote\":\"“are drunken, but not with strong drink.”\",\"suggested_fix\":\"“মত্ত, কিন্তু মদ্যপ পানীয় পান করে নয়।”\",\"translation_quote\":\"“মত্ত, কিন্তু আঙুরের রসে নয়।”\"},{\"location\":\"জনের শেষ দিনগুলো, ঘড়ি মেরামতের পরের দিনের ঘটনা\",\"severity\":\"major\",\"source_quote\":\"“Southern sympathizers in the area.”\",\"suggested_fix\":\"“এলাকার দক্ষিণের পক্ষসমর্থকদের হাতে”\",\"translation_quote\":\"“এলাকার দক্ষিণপন্থী সমর্থকদের হাতে”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 914,
+    "content_evidence_truncated": false,
+    "content_sha256": "e5df8297736b0e7b98d95449ee790967f9326672b8f75981d5f45225625d91af",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25840,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27979
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

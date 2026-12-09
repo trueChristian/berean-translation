@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"본문, “환난의 때에 복음은…” 아래 첫 문장\",\"severity\":\"minor\",\"source_quote\":\"Man is born to trouble.\",\"suggested_fix\":\"사람은 환난을 겪도록 태어났습니다.\",\"translation_quote\":\"사람은 환난을 위해 태어났습니다.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 338,
+    "content_evidence_truncated": false,
+    "content_sha256": "2a8f4cf19f22b0de4b2849a5ecb7aac9da9ca3603ac0d55c4cceb7e2435077d6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 929,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10777
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

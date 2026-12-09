@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e98e9723-3ae8-48d5-84f4-a2c5b085095b",
+    "response_id": "chatcmpl-EtEtlCldSHYEVFijAniGUDNSA1sZa",
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9060,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7957,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9792
+    }
+  },
+  "received_at": "2026-12-09T16:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final poem, S line",
+        "severity": "minor",
+        "source_quote": "Singing",
+        "suggested_fix": "<strong>S</strong>almodia",
+        "translation_quote": "<strong>S</strong>ervicio"
+      },
+      {
+        "location": "Final poem, A line",
+        "severity": "minor",
+        "source_quote": "Arrangements",
+        "suggested_fix": "<strong>A</strong>ctividades",
+        "translation_quote": "<strong>A</strong>cuerdos"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

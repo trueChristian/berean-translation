@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "शीर्षक; अनुच्छेद «मसीह के बजाय अपना प्रचार करना»",
+      "severity": "major",
+      "source_quote": "“We have preached ourselves, not Christ.”",
+      "suggested_fix": "अनुच्छेद में “हमने मसीह का नहीं, अपना प्रचार किया है” रखें; शीर्षक को भी “मसीह के बजाय अपना प्रचार करना” करें।",
+      "translation_quote": "शीर्षक: “मसीह के बजाय अपना प्रचार करना”; अनुच्छेद: “हमने मसीह का नहीं, अपना प्रचार किया है।”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

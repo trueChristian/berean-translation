@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 편지, 인용문\",\"severity\":\"minor\",\"source_quote\":\"“that brings spiritual torrents and whirlwinds of seeking and self-denial.”\",\"suggested_fix\":\"“영적인 급류와 회오리바람 같은 하나님을 찾는 갈망과 자기 부인을 일으키는”\",\"translation_quote\":\"“곧 영적인 급류와 회오리바람 같은 간구와 자기 부인을 일으키는 갈망”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 473,
+    "content_evidence_truncated": false,
+    "content_sha256": "6ada19ead538a745203f47b154decf7760c3426fdd3a6ffcd805132c7fe4cff6",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 778,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 642,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4474,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3371,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5252
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

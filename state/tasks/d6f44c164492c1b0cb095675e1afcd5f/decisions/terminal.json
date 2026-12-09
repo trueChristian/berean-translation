@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Primer párrafo",
+      "severity": "major",
+      "source_quote": "what the Lord did for me this past spring",
+      "suggested_fix": "¡Quisiera compartir lo que el Señor hizo por mí la primavera pasada!",
+      "translation_quote": "lo que el Señor hizo por mí esta primavera"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

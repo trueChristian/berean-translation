@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab3d8cdc-95d2-45b1-816b-a7bd9f4c5af7",
+    "response_id": "chatcmpl-EtEJtKIKnakagilsH4A9uheuA1s6d",
+    "usage": {
+      "completion_tokens": 905,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 718,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5282,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4179,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6187
+    }
+  },
+  "received_at": "2026-12-09T16:53:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “It’s so new!”; Proverbs 4:18 quotation",
+        "severity": "major",
+        "source_quote": "“But the path of the just is as the shining light, that shineth more and more unto the perfect day.” (Proverbs 4:18)",
+        "suggested_fix": "”لیکن راست بازوں کی راہ چمکتی ہوئی روشنی کی مانند ہے، جو کامل دن تک روز بروز زیادہ روشن ہوتی جاتی ہے۔“ (امثال 4:18)",
+        "translation_quote": "”لیکن راست بازوں کی راہ صبح کی روشنی کی مانند ہے، جو دوپہر تک بڑھتی اور روشن ہوتی جاتی ہے۔“ (امثال 4:18)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

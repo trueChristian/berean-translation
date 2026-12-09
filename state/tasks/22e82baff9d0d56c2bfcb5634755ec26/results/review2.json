@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ab5bea06-592b-40b7-867e-08d704e9a14d",
+    "response_id": "chatcmpl-EtEJKJkNZFDarl4HFp8ET59LlRD7d",
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8903
+    }
+  },
+  "received_at": "2026-12-09T16:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Heading: “An uncondemned killer”",
+        "severity": "minor",
+        "source_quote": "An uncondemned killer",
+        "suggested_fix": "Um homem que matou e não foi condenado",
+        "translation_quote": "Um assassino não condenado"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

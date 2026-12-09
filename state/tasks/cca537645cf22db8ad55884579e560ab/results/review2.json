@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "899f7045-080d-4aa6-8377-dacbe6842b2d",
+    "response_id": "chatcmpl-EtEKA94ubTzR1pFBFDfQ8bli3vPop",
+    "usage": {
+      "completion_tokens": 1147,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 987,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13294,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12191,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14441
+    }
+  },
+  "received_at": "2026-12-09T16:53:06+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning « Un autre exemple frappant… »",
+        "severity": "major",
+        "source_quote": "« I will take vengeance, and I will not meet thee as a man. »",
+        "suggested_fix": "Remplacer « j’exercerai ma vengeance, et je n’épargnerai personne » par une formulation qui préserve le sens de la dernière proposition, par exemple : « j’exercerai ma vengeance, et je ne te traiterai pas avec humanité ».",
+        "translation_quote": "« j’exercerai ma vengeance, et je n’épargnerai personne. »"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

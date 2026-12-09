@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Final poem, S line",
+      "severity": "minor",
+      "source_quote": "Singing",
+      "suggested_fix": "<strong>S</strong>almodia",
+      "translation_quote": "<strong>S</strong>ervicio"
+    },
+    {
+      "location": "Final poem, A line",
+      "severity": "minor",
+      "source_quote": "Arrangements",
+      "suggested_fix": "<strong>A</strong>ctividades",
+      "translation_quote": "<strong>A</strong>cuerdos"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

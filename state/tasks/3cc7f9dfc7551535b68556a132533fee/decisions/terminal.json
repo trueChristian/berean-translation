@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Luke 4:18–19 quotation",
+      "severity": "major",
+      "source_quote": "“he hath sent me to heal the brokenhearted”",
+      "suggested_fix": "Add a Hebrew rendering of the omitted phrase in its corresponding place, for example: „שלחני לרפא את שבורי הלב“",
+      "translation_quote": "„רוח ה׳ עליי, יען משח אותי לבשר ענווים; שלחני לקרוא לשבויים דרור ולעיוורים פקיחת עיניים, לשלח רצוצים חופשיים, לקרוא שנת רצון לה׳.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

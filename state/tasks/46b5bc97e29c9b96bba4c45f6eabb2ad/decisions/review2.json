@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "标题",
+      "severity": "minor",
+      "source_quote": "Lambs among Wolves",
+      "suggested_fix": "可译作“狼群中的羔羊”，以保留“羔羊在狼群之中”的原意。",
+      "translation_quote": "羊羔进入狼群"
+    },
+    {
+      "location": "“Broadening the path”部分，印第安酋长一段",
+      "severity": "minor",
+      "source_quote": "an Indian chief in the line of succession from the famous Powhatan",
+      "suggested_fix": "将“著名的波瓦坦的世袭继承人”改为“著名的波瓦坦的后裔之一”或“出身于著名的波瓦坦世系”，避免把世系关系说成继承职位。",
+      "translation_quote": "他是著名的波瓦坦的世袭继承人"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, раздел «Отношение к противникам», абзац, начинающийся «Не возвещали народу Божьему…»\",\"severity\":\"minor\",\"source_quote\":\"Not making all the counsel of God known to His people\",\"suggested_fix\":\"Заменить «весь Божий замысел» на «весь совет Божий» или «всё учение Божье».\",\"translation_quote\":\"Не возвещали народу Божьему весь Божий замысел\"},{\"location\":\"HTML, раздел «Страх говорить всю правду», первый абзац\",\"severity\":\"minor\",\"source_quote\":\"We have thus often failed to declare to our people the whole counsel of God.\",\"suggested_fix\":\"Заменить «весь Божий замысел» на «весь совет Божий» или «всё учение Божье».\",\"translation_quote\":\"Поэтому мы часто не возвещали народу Божьего весь Божий замысел.\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 1122,
+    "content_evidence_truncated": false,
+    "content_sha256": "cd86bd250a94cf211379f47d2f4f78a8c878b3bae7414472a4e374f76720d119",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1267,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16360,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15257,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17627
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

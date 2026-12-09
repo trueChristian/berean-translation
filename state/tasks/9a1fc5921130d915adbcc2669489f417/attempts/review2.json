@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final poem, S line\",\"severity\":\"minor\",\"source_quote\":\"Singing\",\"suggested_fix\":\"<strong>S</strong>almodia\",\"translation_quote\":\"<strong>S</strong>ervicio\"},{\"location\":\"Final poem, A line\",\"severity\":\"minor\",\"source_quote\":\"Arrangements\",\"suggested_fix\":\"<strong>A</strong>ctividades\",\"translation_quote\":\"<strong>A</strong>cuerdos\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 412,
+    "content_evidence_truncated": false,
+    "content_sha256": "b10297825761d3d190dd47b4acf07a2f18511c90ed4ab172984fdc6c885f3f63",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 732,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 605,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9060,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7957,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9792
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

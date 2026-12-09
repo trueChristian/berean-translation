@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Heading: “An uncondemned killer”\",\"severity\":\"minor\",\"source_quote\":\"An uncondemned killer\",\"suggested_fix\":\"Um homem que matou e não foi condenado\",\"translation_quote\":\"Um assassino não condenado\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 282,
+    "content_evidence_truncated": false,
+    "content_sha256": "1d7c9ab0256a1c8d9405358101d29e796da84fab0f12e71ded7f9d47c93dfe6e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 594,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8309,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7206,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8903
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

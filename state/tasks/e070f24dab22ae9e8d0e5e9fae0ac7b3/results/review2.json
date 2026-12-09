@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1d0e0c7a-052b-415c-8362-f30168bc98af",
+    "response_id": "chatcmpl-EtEJAsn5zFyIEtjoKTkjIpogUnQ5o",
+    "usage": {
+      "completion_tokens": 935,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 806,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4767,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3664,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5702
+    }
+  },
+  "received_at": "2026-12-09T16:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML: ordered list, item 3",
+        "severity": "minor",
+        "source_quote": "“all authority—home, church, school, and civil.”",
+        "suggested_fix": "“가정, 교회, 학교, 정부 등 모든 권위”처럼 ‘civil’을 국가·정부의 권위라는 뜻으로 옮겨 주세요.",
+        "translation_quote": "“가정, 교회, 학교, 시민 권위 등 모든 권위”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4e4b7320-f304-49eb-88b2-1769118b1935",
+    "response_id": "chatcmpl-EtEK33vMKk51XaJNTXFr5NkFpiTmA",
+    "usage": {
+      "completion_tokens": 679,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 549,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3093,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4875
+    }
+  },
+  "received_at": "2026-12-09T16:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning «أنا شابة»",
+        "severity": "major",
+        "source_quote": "“I have felt a huge burden for the Chinese brethren’s lack of Bibles.”",
+        "suggested_fix": "«أشعر بعبء كبير بسبب افتقار الإخوة الصينيين إلى نسخ من الكتاب المقدس.»",
+        "translation_quote": "«أشعر بعبء كبير بسبب افتقار الإخوة الصينيين إلى الأناجيل.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

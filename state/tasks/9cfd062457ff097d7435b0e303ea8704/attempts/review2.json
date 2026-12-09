@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Abschnitt „Krieg“, Zitat über die Sklavenauktion\",\"severity\":\"major\",\"source_quote\":\"The gentleman said the little boys did not seem to mind it so very much\",\"suggested_fix\":\"Der Mann sagte, die kleinen Jungen schienen es nicht so sehr zu kümmern\",\"translation_quote\":\"Der Herr sagte, die kleinen Jungen schienen es nicht so sehr zu kümmern\"}],\"findings_complete\":true,\"passed\":false,\"score\":96}",
+    "content_bytes": 428,
+    "content_evidence_truncated": false,
+    "content_sha256": "dc853f4d06d0ba246785ed273c4df044fa87f095a2af2acbfe944b1db1345562",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 24958
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

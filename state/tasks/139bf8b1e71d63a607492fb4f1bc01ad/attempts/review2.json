@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Title, heading “Dying at his post,” poem, and closing paragraphs\",\"severity\":\"major\",\"source_quote\":\"“He Died at His Post”; “he died at his post”\",\"suggested_fix\":\"Translate the recurring phrase as “अपने कर्तव्य पर प्राण दिए” or an equivalent expressing that he died while carrying out his duty, not at a physical workplace. Apply consistently in the title, heading, poem, and closing lines.\",\"translation_quote\":\"“वह अपने कार्यस्थल पर मरा”; “अपने कार्यस्थल पर मृत्यु”; “वह अपने कार्यस्थल पर मरे”\"},{\"location\":\"Paragraphs describing visitors and the mountain people\",\"severity\":\"major\",\"source_quote\":\"“Visitors in the ‘hollers’ of the Virginia mountains were rare”; “their hidden ‘hollers’”\",\"suggested_fix\":\"Replace “खाइयों” with a term for secluded mountain valleys or hollows, such as “दूरस्थ पहाड़ी घाटियों,” in both places.\",\"translation_quote\":\"“वर्जीनिया के पहाड़ों की ‘खाइयों’ में आने वाले मेहमान विरले ही होते थे”; “अपने छिपे हुए ‘खाइयों’ में”\"}],\"findings_complete\":true,\"passed\":false,\"score\":90}",
+    "content_bytes": 1467,
+    "content_evidence_truncated": false,
+    "content_sha256": "d450efcfcc26614bb115510c281f5e3e76a79fc185ccf3be220aa61be0779b4a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 937,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 647,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26205,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25102,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27142
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

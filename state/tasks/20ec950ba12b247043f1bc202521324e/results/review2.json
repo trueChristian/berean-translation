@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "4269e58f-4841-4372-a6ca-6ed915db3b03",
+    "response_id": "chatcmpl-EtEK0KMjsnlSlerInJ7wq7xNZ4gcb",
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15192
+    }
+  },
+  "received_at": "2026-12-09T16:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Isaiah 47 quote and the sentence immediately following it",
+        "severity": "major",
+        "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.” The woman described here is being shamed by having her head uncovered and her legs showing all the way up to her thighs.",
+        "suggested_fix": "“...अपने केश खोल, पाँव उघाड़, जाँघें खोल।” यहाँ वर्णित स्त्री को अपने केश खोलने और जाँघों तक पैर उघाड़ने के कारण लज्जित किया जा रहा है।",
+        "translation_quote": "“...अपनी घूँघट उतार, पाँव उघाड़, जाँघें खोल।” यहाँ वर्णित स्त्री को सिर ढकने वाला वस्त्र हटाकर और अपनी जाँघों तक पैर दिखाकर लज्जित किया जा रहा है।"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

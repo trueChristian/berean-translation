@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "e9ab5475-4980-4f9e-b734-2f2f80549427",
+    "response_id": "chatcmpl-EtEJHQfhlwbVfgd1MJJ52pQ0KEltj",
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8402
+    }
+  },
+  "received_at": "2026-12-09T16:52:51+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Lluvia, párrafo 1",
+        "severity": "minor",
+        "source_quote": "The days preceding revival are often pictured as dry and parched.",
+        "suggested_fix": "A menudo se representan los días anteriores al avivamiento como secos y áridos.",
+        "translation_quote": "A menudo se representa los días anteriores al avivamiento como secos y áridos."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

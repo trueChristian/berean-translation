@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3f0d54f0-d590-41a8-b335-7a76ab8e6d59",
+    "response_id": "chatcmpl-EtEJOvHLl71wS0vtjfhRkvkRGW5uF",
+    "usage": {
+      "completion_tokens": 878,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 764,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8315,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7212,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9193
+    }
+  },
+  "received_at": "2026-12-09T16:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "진보 또는 성공 단락",
+        "severity": "minor",
+        "source_quote": "“salvation runs across the land as a rushing mighty river.”",
+        "suggested_fix": "“구원이 온 땅을 가로질러 거센 큰 강물처럼 흐르는”",
+        "translation_quote": "“구원이 세상을 가로질러 거센 큰 강물처럼 흐르는”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

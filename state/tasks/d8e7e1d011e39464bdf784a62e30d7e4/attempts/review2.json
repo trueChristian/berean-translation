@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, second letter, first sentence\",\"severity\":\"minor\",\"source_quote\":\"turning 18 on the 29th of this month\",\"suggested_fix\":\"Soy una joven que cumplirá 18 años el día 29 de este mes.\",\"translation_quote\":\"cumplirá 18 años el día 29<sup>o</sup> de este mes\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 343,
+    "content_evidence_truncated": false,
+    "content_sha256": "1fcc12a2d0e0bb76a2529414e745d5ede5282405caf73955947bc735be7c807c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 755,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4049,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2946,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

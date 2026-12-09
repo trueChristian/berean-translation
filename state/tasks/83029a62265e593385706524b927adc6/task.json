@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 6542
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 267,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4479,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3376,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4746
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[32]: source /article[1]/ol[1]/li[9]/sup[1] ('start', 'sup', ()); translation /article[1]/ol[1]/li[9] ('end', 'li')",
-      "translation_quote": ""
+      "location": "HTML, ordered list item 5",
+      "severity": "minor",
+      "source_quote": "TV daily parades divorce as the normal solution to marital conflict",
+      "suggested_fix": "Setiap hari TV mempertontonkan perceraian sebagai solusi normal untuk konflik perkawinan",
+      "translation_quote": "Setiap hari TV menampilkan perceraian sebagai solusi normal untuk konflik perkawinan"
+    },
+    {
+      "location": "HTML, ordered list item 21",
+      "severity": "major",
+      "source_quote": "The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.",
+      "suggested_fix": "NAFSU MATA adalah musuh kebenaran yang sangat kuat, penuh rasa ingin tahu, dan berpusat pada diri sendiri.",
+      "translation_quote": "NAFSU MATA adalah musuh kebenaran yang sangat ingin tahu dan berpusat pada diri sendiri."
+    },
+    {
+      "location": "HTML, ordered list item 22, nested list label",
+      "severity": "major",
+      "source_quote": "<strong>If there be any praise</strong>",
+      "suggested_fix": "<strong>Jika ada sesuatu yang patut mendapat pujian</strong>",
+      "translation_quote": "<strong>Jika ada sesuatu yang patut dipuji</strong>"
     }
   ],
+  "finished_at": "2026-12-09T16:53:00+00:00",
   "id": "83029a62265e593385706524b927adc6",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ind",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f33354eb3dc536a546fe81b9b207302bee55df783fe098600cf82d98f1631222.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.08735,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

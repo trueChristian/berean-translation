@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:59+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"চীনা তরুণীর চিঠি, শেষাংশ\",\"severity\":\"major\",\"source_quote\":\"I will be trying to get my GED started soon.\",\"suggested_fix\":\"শিগগিরই GED করার প্রস্তুতি শুরু করার চেষ্টা করব।\",\"translation_quote\":\"শিগগিরই GED শুরু করার চেষ্টা করব।\"},{\"location\":\"শেষ চিঠি, দ্বিতীয় অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"the Lord to raise up the remnant for His glory in this nation.\",\"suggested_fix\":\"প্রভু যেন এই জাতিতে তাঁর মহিমার জন্য অবশিষ্ট লোকদের জাগিয়ে তোলেন—এটাই তাঁর গভীর আকাঙ্ক্ষা।\",\"translation_quote\":\"যিনি এই জাতিতে ঈশ্বরের মহিমার জন্য অবশিষ্ট লোকদের জাগিয়ে তুলতে প্রভুকে গভীরভাবে কামনা করেন।\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1202,
+    "content_evidence_truncated": false,
+    "content_sha256": "9661d75d0f4fc5c7dbdcb2226244359666fd14a34eb02472c65d005500aff786",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 209,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4578,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3475,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4787
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

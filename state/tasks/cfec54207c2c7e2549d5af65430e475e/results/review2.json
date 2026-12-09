@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f3c0c342-46e9-453c-afb0-f114867479ae",
+    "response_id": "chatcmpl-EtEJ8Fig6LjhnOqkrJVCyWKkq19aL",
+    "usage": {
+      "completion_tokens": 802,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 675,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5084,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3981,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5886
+    }
+  },
+  "received_at": "2026-12-09T16:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Poem quotation in paragraph beginning “Nou is ek VRY!”",
+        "severity": "minor",
+        "source_quote": "“Things that once were wild alarms, cannot now disturb my rest”",
+        "suggested_fix": "“Dinge wat eens groot skrik veroorsaak het, kan nou nie my rus versteur nie”",
+        "translation_quote": "“Dinge wat eens wilde skrik was, kan nou nie my rus versteur nie”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

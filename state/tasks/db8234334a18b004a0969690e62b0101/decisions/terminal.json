@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning «Her er et annet interessant poeng», Matthew 11:30 quotation",
+      "severity": "major",
+      "source_quote": "whose yoke is easy",
+      "suggested_fix": "whose åk er lett",
+      "translation_quote": "hvis åk er gagnlig"
+    },
+    {
+      "location": "HTML, final paragraph, 2. Petersbrev 1:3 quotation",
+      "severity": "major",
+      "source_quote": "who hath called us to glory and virtue",
+      "suggested_fix": "som kalte oss til herlighet og dyd",
+      "translation_quote": "som kalte oss ved sin herlighet og kraft"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

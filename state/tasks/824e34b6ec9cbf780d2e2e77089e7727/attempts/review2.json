@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning “Net als veel andere nieuwtestamentische leringen”\",\"severity\":\"major\",\"source_quote\":\"“not with ... the wearing of gold, or of putting on of apparel”\",\"suggested_fix\":\"Vertaal “of putting on of apparel” als “of het aantrekken van kleding”, zonder “mooie” toe te voegen; bijvoorbeeld: ‘het vlechten van het haar, het dragen van gouden sieraden of het aantrekken van kleding.’\",\"translation_quote\":\"“het vlechten van het haar, het dragen van gouden sieraden of het aantrekken van mooie kleren”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 627,
+    "content_evidence_truncated": false,
+    "content_sha256": "6238e8b81b89287aed162c898caabe1e91aee71fb0b29fb1c2da180639a34ea9",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1032,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 868,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13096,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11993,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14128
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

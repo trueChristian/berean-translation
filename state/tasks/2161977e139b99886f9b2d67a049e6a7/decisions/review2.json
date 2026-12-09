@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Werk section, final quoted title",
+      "severity": "major",
+      "source_quote": "“The Late Happy Work of the Spirit of God.”",
+      "suggested_fix": "“Het recente blijde werk van de Geest van God.”",
+      "translation_quote": "‘Het Laatste Blijde Werk van de Geest van God’"
+    },
+    {
+      "location": "Vervulling section heading",
+      "severity": "minor",
+      "source_quote": "Fullness",
+      "suggested_fix": "Volheid",
+      "translation_quote": "Vervulling"
+    },
+    {
+      "location": "Vernieuwing section, final sentence",
+      "severity": "minor",
+      "source_quote": "“cabin fever”",
+      "suggested_fix": "Use a Dutch expression for the restlessness or frustration caused by being cooped up indoors, for example: ‘opgesloten-zijn-frustratie’.",
+      "translation_quote": "‘winterdepressie’"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

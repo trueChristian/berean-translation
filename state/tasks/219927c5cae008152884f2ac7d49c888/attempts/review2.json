@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Lluvia, párrafo 1\",\"severity\":\"minor\",\"source_quote\":\"The days preceding revival are often pictured as dry and parched.\",\"suggested_fix\":\"A menudo se representan los días anteriores al avivamiento como secos y áridos.\",\"translation_quote\":\"A menudo se representa los días anteriores al avivamiento como secos y áridos.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 403,
+    "content_evidence_truncated": false,
+    "content_sha256": "4d2880be0354d7b0da27f0c75c4c167f1178f4ded2c086202bb97710515f7ce8",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 700,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7702,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6599,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8402
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

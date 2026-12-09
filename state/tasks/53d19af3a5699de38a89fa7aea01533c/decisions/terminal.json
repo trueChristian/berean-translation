@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe commençant par « On répandit largement cette fausse idée »",
+      "severity": "minor",
+      "source_quote": "The desolated homes were assured that war would have an ennobling and purifying effect upon the soldiers and upon the nation",
+      "suggested_fix": "On assurait aux foyers dévastés que la guerre aurait un effet ennoblissant et purificateur sur les soldats et sur la nation",
+      "translation_quote": "On assurait aux familles endeuillées que la guerre aurait un effet ennoblissant et purificateur sur les soldats et sur la nation"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

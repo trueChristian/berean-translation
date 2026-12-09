@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML list items 9 and 17\",\"severity\":\"minor\",\"source_quote\":\"“20th century”\",\"suggested_fix\":\"Replace each “המאה ה־20<sup>ה</sup>” with “המאה ה־20” (or “המאה העשרים”), without the superscript ה.\",\"translation_quote\":\"“המאה ה־20<sup>ה</sup>”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 371,
+    "content_evidence_truncated": false,
+    "content_sha256": "6645d7645d04083d715bd0f700d9a1cdc8d9f734bc2cbccaee9c7354217642c3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5384
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

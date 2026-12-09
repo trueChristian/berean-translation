@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "095498ac-2177-40e1-847a-0ee74494a4a3",
+    "response_id": "chatcmpl-EtEJ5wpv3v1eaoWj4rpa7huhEmeTh",
+    "usage": {
+      "completion_tokens": 671,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3648,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2545,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4319
+    }
+  },
+  "received_at": "2026-12-09T16:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Opening paragraph",
+        "severity": "minor",
+        "source_quote": "“a free flow of edification, inspiration and burden from us to you”",
+        "suggested_fix": "Vervang “bekommernis” met “las” om die betekenis van “burden” te behou: “’n vrye vloei van opbouing, inspirasie en ’n geestelike las van ons na julle, en van julle na ons”",
+        "translation_quote": "“’n vrye vloei van opbouing, inspirasie en bekommernis van ons na julle, en van julle na ons”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

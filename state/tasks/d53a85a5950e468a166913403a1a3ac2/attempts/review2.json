@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Final poem and preceding paragraph\",\"severity\":\"minor\",\"source_quote\":\"“It is the word SEMINAR.” The poem’s lines begin S, E, M, I, N, A, R.\",\"suggested_fix\":\"Make the poem’s initial letters spell the stated word or acronym. For example, preserve “SEMINAR” as the acrostic and translate each line’s meaning into Greek.\",\"translation_quote\":\"«Είναι η λέξη “ΣΕΜΙΝΑΡΙΟ”»; the poem’s lines begin Τ, Ε, Α, Ε, Ν, Δ, Α.\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 540,
+    "content_evidence_truncated": false,
+    "content_sha256": "3c13b4d53204979ad8d7e001b72593a1202f07b7442f8b836462d660ef59678c",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 873,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 710,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 11311,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 10208,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 12184
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Volheid paragraph\",\"severity\":\"minor\",\"source_quote\":\"“The Church Filled with All the Fullness of God”\",\"suggested_fix\":\"“Die Kerk Gevul met die Gan se Volheid van God”\",\"translation_quote\":\"“Die Kerk Gevul met die Volheid van God”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 323,
+    "content_evidence_truncated": false,
+    "content_sha256": "3f6a94799522237a96c62bf80438ee4a576c182311f5d860d5bc85e8b6bee065",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 823,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8154,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7051,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8977
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

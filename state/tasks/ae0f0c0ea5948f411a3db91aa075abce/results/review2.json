@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "8c469293-5a95-476a-ab8e-ca68b355d3cd",
+    "response_id": "chatcmpl-EtEn2rQ3fetwZXAUmaLlkxJFFaXN4",
+    "usage": {
+      "completion_tokens": 991,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 789,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3592,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 3589
+      },
+      "total_tokens": 4583
+    }
+  },
+  "received_at": "2026-12-09T16:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "第三封读者来信，关于外展事工的句子",
+        "severity": "major",
+        "source_quote": "I feel need to fervently plead with the Lord for your outreach—that it will not succumb to the materialistic and to-big-to-be-pure ministries",
+        "suggested_fix": "我深切感到有必要恳切祈求主保守你们的外展事工——求它不要屈从于物质主义，也不要屈从于那些大得无法保持纯洁的事工",
+        "translation_quote": "我深切感到有必要恳切祈求主保守你们的外展事工——求它不要屈从于物质主义，也不要变成那些大得无法保持纯洁的事工"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

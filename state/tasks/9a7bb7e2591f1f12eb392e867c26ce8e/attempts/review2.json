@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:02+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening quotation, 2 Corinthians 3:2–3\",\"severity\":\"major\",\"source_quote\":\"“the epistle of Christ ministered by us”\",\"suggested_fix\":\"“جس کی خدمت ہم نے کی”\",\"translation_quote\":\"“مسیح کا خط ہو، جسے ہم نے خدمت کے ذریعے لکھا”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 365,
+    "content_evidence_truncated": false,
+    "content_sha256": "e0d901f069d7716b7a19298b1d999c0beaf95b2dad74b1a00a224e9306e493f0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 667,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 558,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7533,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6430,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8200
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

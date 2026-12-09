@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ef244215-3747-415b-a38a-960b30e29506",
+    "response_id": "chatcmpl-EtEK4tSER5XZKY7u43ml4hmbF56xN",
+    "usage": {
+      "completion_tokens": 1014,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 857,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14549,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13446,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15563
+    }
+  },
+  "received_at": "2026-12-09T16:53:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Andronicus’s reply to Maximus: “Thou didst well call them fathers”",
+        "severity": "major",
+        "source_quote": "“for thou art of the father, the devil, and, having become one of his children, thou doest his works.”",
+        "suggested_fix": "“কারণ তুমি সেই পিতার—অর্থাৎ শয়তানের—লোক, আর তার সন্তান হয়ে তার কাজই করছ।”",
+        "translation_quote": "“কারণ তুমি পিতা, অর্থাৎ শয়তানের, আর তার সন্তান হয়ে তার কাজই করছ।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

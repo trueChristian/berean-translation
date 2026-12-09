@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 13419
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 640,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 440,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8778,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7675,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9418
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[89]: source /article[1]/p[24] ('end', 'p'); translation /article[1]/p[24]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "জাগরণ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“when many believers are revived many unregenerate are awakened.”",
+      "suggested_fix": "“যখন বহু বিশ্বাসী পুনর্জাগ্রত হন, তখন বহু অ-পুনর্জাত ব্যক্তি জাগ্রত হন।”",
+      "translation_quote": "“বহু বিশ্বাসী যখন পুনর্জাগ্রত হন, তখন বহু অনুত্পন্ন ব্যক্তি জাগ্রত হন।”"
+    },
+    {
+      "location": "সাক্ষাৎ অনুচ্ছেদ, তালিকার প্রথম অভিব্যক্তি",
+      "severity": "major",
+      "source_quote": "“Days of the Right Hand of the Most High”",
+      "suggested_fix": "“সর্বোচ্চের ডান হাতের দিনগুলো”",
+      "translation_quote": "“সর্বোচ্চের দক্ষিণ হস্তের দিনগুলো”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:58+00:00",
   "id": "5fbd4c4099dca6fdaa8a0f566b1dc134",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "ben",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9ed3eeeb0526a3c1c021f54c2814fd94cd445669a416880b67b7b5b94c4fea81.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.089668,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "207b9f802c4581e4c727f37d437f56b2b0dd1e7de6653b17d3b4a67a8ccd787e",
   "translation_model_actual": "gpt-6-luna"

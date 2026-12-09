@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa3fcbe5-cb8a-4085-b4c3-b1e54e3a6e22",
+    "response_id": "chatcmpl-EtEJFvey6ITYPq48urLsNhLb0wuRS",
+    "usage": {
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4066,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2963,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4680
+    }
+  },
+  "received_at": "2026-12-09T16:52:49+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, carta da jovem",
+        "severity": "minor",
+        "source_quote": "turning 18 on the 29th of this month",
+        "suggested_fix": "Sou uma jovem que completará 18 anos no dia 29 deste mês.",
+        "translation_quote": "Sou uma jovem que completará 18 anos no dia 29º deste mês."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

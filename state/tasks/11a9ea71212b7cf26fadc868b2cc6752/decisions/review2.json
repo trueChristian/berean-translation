@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML، پیراگراف جو “John’s letters and pleas paid off” سے شروع ہوتا ہے",
+      "severity": "major",
+      "source_quote": "“The recipients of the letters were moved to write in a conscientious objector exemption in their draft laws.”",
+      "suggested_fix": "خطوط پانے والوں نے بھرتی کے قوانین میں ضمیر کے مطابق اعتراض کرنے والوں کے لیے استثنا شامل کر دیا۔",
+      "translation_quote": "“خطوط پانے والوں نے اپنی بھرتی کے قوانین میں ضمیر کے مطابق اعتراض کرنے والوں کے لیے استثنا لکھنے پر آمادگی ظاہر کی۔”"
+    },
+    {
+      "location": "HTML، عنوان <h3>Underground Railroad</h3>",
+      "severity": "minor",
+      "source_quote": "“Underground Railroad”",
+      "suggested_fix": "“خفیہ فرار کا نیٹ ورک”",
+      "translation_quote": "“خفیہ فرار کا راستہ”"
+    },
+    {
+      "location": "HTML، پیراگراف جو “On June 15, John went on Nell” سے شروع ہوتا ہے",
+      "severity": "minor",
+      "source_quote": "“Did he realize that they were asking him so they could waylay him?”",
+      "suggested_fix": "“کیا انہیں احساس تھا کہ وہ اس سے اس لیے پوچھ رہے تھے تاکہ اس پر گھات لگا سکیں؟”",
+      "translation_quote": "“کیا انہیں اندازہ تھا کہ وہ پوچھ اس لیے رہے تھے تاکہ گھات لگا سکیں؟”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

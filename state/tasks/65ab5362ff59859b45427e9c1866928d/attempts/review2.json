@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “An uncondemned killer”\",\"severity\":\"minor\",\"source_quote\":\"“nonresistance and nonconformity to the world”\",\"suggested_fix\":\"Replace אי־התאמה לעולם with אי־הידמות לעולם to express nonconformity to the world.\",\"translation_quote\":\"“אי־התנגדות ו[אי־התאמה לעולם]”\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 419,
+    "content_evidence_truncated": false,
+    "content_sha256": "64124e00185196a71014649f5dc488cf38eecd936236ba69e2d61d4123ef6727",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1045,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 920,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8781,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7678,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9826
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

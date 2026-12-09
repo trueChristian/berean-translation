@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final paragraph, Hebrews 10:22–24 quotation",
+      "severity": "major",
+      "source_quote": "“hold fast the profession of your faith without wavering”",
+      "suggested_fix": "Change “die belydenis van ons hoop” to “die belydenis van ons geloof” to preserve the source’s meaning.",
+      "translation_quote": "“laat ons die belydenis van ons hoop onwankelbaar vashou”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

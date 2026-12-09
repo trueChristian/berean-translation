@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 4989
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 671,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 3648,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 2545,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 4319
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Forbidden HTML element: p’n",
-      "translation_quote": ""
+      "location": "Opening paragraph",
+      "severity": "minor",
+      "source_quote": "“a free flow of edification, inspiration and burden from us to you”",
+      "suggested_fix": "Vervang “bekommernis” met “las” om die betekenis van “burden” te behou: “’n vrye vloei van opbouing, inspirasie en ’n geestelike las van ons na julle, en van julle na ons”",
+      "translation_quote": "“’n vrye vloei van opbouing, inspirasie en bekommernis van ons na julle, en van julle na ons”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:55+00:00",
   "id": "4aa1d0641475ff7e20a2cc1e08846dd4",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "afr",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 97,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/88d1513992952fbec0016597a26f2a093397b076848bcfd41b946eef898a7b2a.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.086955,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "1d4247c27365d9188e4e9ef69a69db78677179ff6482597cb4cad18b4ca6a875",
   "translation_model_actual": "gpt-6-luna"

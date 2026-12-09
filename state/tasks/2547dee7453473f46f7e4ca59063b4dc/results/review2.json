@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "798382ed-e3c2-438c-bc9e-8914eccdaef6",
+    "response_id": "chatcmpl-EtEJ40X4kAnePwiJ5sLTMdCfl3R6b",
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13412,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12309,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14069
+    }
+  },
+  "received_at": "2026-12-09T16:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Detsamma kan sägas om vårt tal”",
+        "severity": "major",
+        "source_quote": "“for out of the abundance of the heart the mouth speaketh.” (Matt. 12:24)",
+        "suggested_fix": "Ändra hänvisningen till ”(Matt. 12:24)” så att den återger källans tryckta kapitel- och versnummer.",
+        "translation_quote": "”Ty vad hjärtat är fullt av, det talar munnen.” (Matt. 12:34)"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

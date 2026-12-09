@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Section “Ensanchando el camino,” paragraph beginning “Escuché un elocuente discurso”",
+      "severity": "major",
+      "source_quote": "“an Indian chief in the line of succession from the famous Powhatan”",
+      "suggested_fix": "Replace «descendiente directo» with «que formaba parte de la línea sucesoria del famoso Powhatan» to avoid asserting direct descent.",
+      "translation_quote": "“un jefe indígena estadounidense, descendiente directo del famoso Powhatan”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

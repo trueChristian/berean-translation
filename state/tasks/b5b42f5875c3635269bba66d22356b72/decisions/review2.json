@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "List items 9 and 17",
+      "severity": "major",
+      "source_quote": "“the 20th century” (in both items)",
+      "suggested_fix": "Replace “1900<sup>e</sup> århundradets” with “1900-talets” in both items.",
+      "translation_quote": "“1900<sup>e</sup> århundradets BROTTSIDÉBANK” and “1900<sup>e</sup> århundradets romerska Colosseum”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

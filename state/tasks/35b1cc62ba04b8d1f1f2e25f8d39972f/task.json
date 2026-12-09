@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 37287
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1186,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 880,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 24603,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 23500,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 25789
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[197]: source /article[1]/aside[1]/p[4]/em[1]/u[1] ('start', 'u', ()); translation /article[1]/aside[1]/p[4]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Section « Dans les collines », citation sur la sœur et ses enfants",
+      "severity": "major",
+      "source_quote": "“they had about a peck of corn meal in the house”",
+      "suggested_fix": "« il leur restait environ un quart de boisseau de farine de maïs à la maison »",
+      "translation_quote": "« il leur restait environ un boisseau de farine de maïs à la maison »"
+    },
+    {
+      "location": "Section « Le prédicateur », citation sur le laurier",
+      "severity": "major",
+      "source_quote": "“The Prophet Isaiah speaks of some who ‘are drunken, but not with strong drink.’”",
+      "suggested_fix": "« Le prophète Ésaïe parle de certains qui “sont ivres, mais non de boisson enivrante”. »",
+      "translation_quote": "« Le prophète Ésaïe parle de certains qui “sont ivres, mais non de vin”. »"
+    },
+    {
+      "location": "Poème final, dernière phrase de conclusion",
+      "severity": "minor",
+      "source_quote": "“May you and I follow him as he followed Christ.”",
+      "suggested_fix": "« Puissions-nous, vous et moi, le suivre comme lui suivit le Christ. »",
+      "translation_quote": "« Puisse vous et moi le suivre, comme lui suivit le Christ. »"
     }
   ],
+  "finished_at": "2026-12-09T16:52:53+00:00",
   "id": "35b1cc62ba04b8d1f1f2e25f8d39972f",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "fra",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/904c048edebdec29b9034e7b596cb1da7f5ff554fbdc821ebcb7f31eee708b7e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.13867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a3b0a00deb134fb89d39ee5e44a6022c9c017d6650aa8d079ae1240a2237c1a6",
   "translation_model_actual": "gpt-6-luna"

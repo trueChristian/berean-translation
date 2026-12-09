@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:05+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 문단\",\"severity\":\"minor\",\"source_quote\":\"“allowed killing in self-defense and in wars under divine direction”\",\"suggested_fix\":\"“하나님의 지시에 따른 전쟁과 자기방어를 위한 살해를 허용했습니다”처럼 ‘살인’ 대신 정당한 사유 아래의 ‘살해’로 옮기십시오.\",\"translation_quote\":\"“하나님의 지시에 따른 전쟁과 자기방어를 위한 살인을 허용했습니다”\"},{\"location\":\"‘정죄받지 않은 살인자’ 아래 문단\",\"severity\":\"minor\",\"source_quote\":\"“By the civil law free, but what Gospel?”\",\"suggested_fix\":\"단정적인 대조를 살려 “시민법상으로는 자유롭습니다. 그러나 복음은 어떻습니까?”로 옮기십시오.\",\"translation_quote\":\"“시민법상 자유롭다면, 복음은 어떻습니까?”\"}],\"findings_complete\":true,\"passed\":true,\"score\":96}",
+    "content_bytes": 913,
+    "content_evidence_truncated": false,
+    "content_sha256": "4ec57ae450f6d37a601b7d22bdf4278cb8540e8f75009dd92763ad99ea4ace04",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1160,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 927,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9112,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8009,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10272
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,68 @@
         },
         "total_tokens": 6997
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 518,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4899,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 3796,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 5417
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[32]: source /article[1]/ol[1]/li[9]/sup[1] ('start', 'sup', ()); translation /article[1]/ol[1]/li[9] ('end', 'li')",
-      "translation_quote": ""
+      "location": "translation.html, blockquote, fourth quotation",
+      "severity": "major",
+      "source_quote": "“Cast ye away every man the abominations of his eyes” (Ez. 20:7)",
+      "suggested_fix": "“তোমরা প্রত্যেকে নিজেদের চোখের সামনে থাকা সব ঘৃণ্য বস্তু ফেলে দাও”",
+      "translation_quote": "“তোমরা প্রত্যেকে নিজের চোখে দেখা সব ঘৃণ্য বস্তু ফেলে দাও”"
+    },
+    {
+      "location": "translation.html, item 14",
+      "severity": "major",
+      "source_quote": "“draw the attention into the mind-mangling machine”",
+      "suggested_fix": "“মনোযোগকে মনকে বিকল করে দেওয়া যন্ত্রের দিকে টেনে নেয়”",
+      "translation_quote": "“মনোযোগকে মস্তিষ্ককে বিকল করে দেওয়া যন্ত্রের দিকে টেনে নেয়”"
+    },
+    {
+      "location": "translation.html, item 21",
+      "severity": "major",
+      "source_quote": "“The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.”",
+      "suggested_fix": "“চোখের লালসা ন্যায়পরায়ণতার এক প্রবল, কৌতূহলী ও আত্মকেন্দ্রিক শত্রু।”",
+      "translation_quote": "“চোখের লালসা ন্যায়পরায়ণতার এক অত্যন্ত কৌতূহলী ও আত্মকেন্দ্রিক শত্রু।”"
+    },
+    {
+      "location": "translation.html, item 22, subitem “Just”",
+      "severity": "major",
+      "source_quote": "“TV allows the wicked wealthy to profit at the cost of a warped and twisted generation.”",
+      "suggested_fix": "“টেলিভিশন দুষ্ট ধনীদের বিকৃত ও বিপথগামী এক প্রজন্মের ক্ষতির বিনিময়ে লাভ করতে দেয়।”",
+      "translation_quote": "“টেলিভিশন দুষ্ট ধনীদের বিকৃত ও বিপথগামী প্রজন্মের ক্ষতির বিনিময়ে লাভ করতে দেয়।”"
+    },
+    {
+      "location": "translation.html, concluding bold text",
+      "severity": "major",
+      "source_quote": "“And if thine eye offend thee, pluck it out ...”",
+      "suggested_fix": "“আর তোমার চোখ যদি তোমাকে পাপে প্ররোচিত করে, তবে তা উপড়ে ফেলো ...”",
+      "translation_quote": "“আর তোমার চোখ যদি তোমার পাপের কারণ হয়, তবে তা উপড়ে ফেলো ...”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:50+00:00",
   "id": "1671bb49299e60e9526a0325b96c1616",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "ben",
@@ -148,9 +197,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/f33354eb3dc536a546fe81b9b207302bee55df783fe098600cf82d98f1631222.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +217,7 @@
     "total_reserved_usd": 0.087355,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "b4ebfc9f4aaf5c18da1239c867691e57be13887ea51bb99d1bddbff896a97791",
   "translation_model_actual": "gpt-6-luna"

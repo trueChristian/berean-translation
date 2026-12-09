@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:08+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Primer párrafo\",\"severity\":\"major\",\"source_quote\":\"what the Lord did for me this past spring\",\"suggested_fix\":\"¡Quisiera compartir lo que el Señor hizo por mí la primavera pasada!\",\"translation_quote\":\"lo que el Señor hizo por mí esta primavera\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 331,
+    "content_evidence_truncated": false,
+    "content_sha256": "9f8415536969d4b209ab1e0b73d4b43f31658a6c991b2b1dade2661275f9616e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5595
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

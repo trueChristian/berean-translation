@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 35549
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1052,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 687,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 23752,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 22649,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 24804
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[197]: source /article[1]/aside[1]/p[4]/em[1]/u[1] ('start', 'u', ()); translation /article[1]/aside[1]/p[4]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Buenos hábitos, párrafo sobre los viajes de Nell",
+      "severity": "major",
+      "source_quote": "“she took him an estimated 30,000 miles in her life, equal to more than one time around the world”",
+      "suggested_fix": "“se calcula que ella lo llevó unas 30.000 millas (unos 48.000 kilómetros) en su vida, más de una vuelta al mundo”",
+      "translation_quote": "“se calcula que ella lo llevó unos 30.000 kilómetros en su vida, más de una vuelta al mundo”"
+    },
+    {
+      "location": "Hacia las colinas, cita del diario sobre la familia pobre",
+      "severity": "minor",
+      "source_quote": "“about a peck of corn meal in the house and several bushels of potatoes buried in the garden”",
+      "suggested_fix": "“unos 9 litros de harina de maíz en casa y varios bushels (de unos 35 litros cada uno) de papas enterradas en el huerto”",
+      "translation_quote": "“alrededor de un peck de harina de maíz y varios bushels de papas enterradas en el huerto”"
+    },
+    {
+      "location": "El Ferrocarril Subterráneo, párrafo sobre la visita de Abraham Funk",
+      "severity": "minor",
+      "source_quote": "“at 1 a.m.”; “about 11 p.m.”",
+      "suggested_fix": "“a la 1:00 a. m.”; “hacia las 11:00 p. m.”",
+      "translation_quote": "“a la 1:00”; “hacia las 11:00”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:53+00:00",
   "id": "2d939be66cdcd26e95950a9ff0558f5b",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "spa",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 93,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/904c048edebdec29b9034e7b596cb1da7f5ff554fbdc821ebcb7f31eee708b7e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.138681,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a3b0a00deb134fb89d39ee5e44a6022c9c017d6650aa8d079ae1240a2237c1a6",
   "translation_model_actual": "gpt-6-luna"

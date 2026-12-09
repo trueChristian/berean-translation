@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "b3ac1e73-d979-4188-939b-3934ac3276f9",
+    "response_id": "chatcmpl-EtEJi7j5AiuaEpzvJJwVkjP86X6Q6",
+    "usage": {
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4859,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3756,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5595
+    }
+  },
+  "received_at": "2026-12-09T16:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Primer párrafo",
+        "severity": "major",
+        "source_quote": "what the Lord did for me this past spring",
+        "suggested_fix": "¡Quisiera compartir lo que el Señor hizo por mí la primavera pasada!",
+        "translation_quote": "lo que el Señor hizo por mí esta primavera"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

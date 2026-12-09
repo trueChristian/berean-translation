@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph 3",
+      "severity": "major",
+      "source_quote": "“the corrupted nature of the unregenerate and unsanctified human heart”",
+      "suggested_fix": "Ändra ”det oomvända och osantade människohjärtat” till ”det oomvända och icke-helgade människohjärtat” (eller en annan korrekt svensk återgivning av ”unsanctified”).",
+      "translation_quote": "“den fördärvade naturen i det oomvända och osantade människohjärtat”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

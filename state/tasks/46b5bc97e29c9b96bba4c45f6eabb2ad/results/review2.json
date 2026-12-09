@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eebe5813-dd7f-4d42-9740-8417ac6554d4",
+    "response_id": "chatcmpl-EtEKL8AvAecXXul3FKN0L2v3PLLp6",
+    "usage": {
+      "completion_tokens": 951,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 735,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8419,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7316,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9370
+    }
+  },
+  "received_at": "2026-12-09T16:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "标题",
+        "severity": "minor",
+        "source_quote": "Lambs among Wolves",
+        "suggested_fix": "可译作“狼群中的羔羊”，以保留“羔羊在狼群之中”的原意。",
+        "translation_quote": "羊羔进入狼群"
+      },
+      {
+        "location": "“Broadening the path”部分，印第安酋长一段",
+        "severity": "minor",
+        "source_quote": "an Indian chief in the line of succession from the famous Powhatan",
+        "suggested_fix": "将“著名的波瓦坦的世袭继承人”改为“著名的波瓦坦的后裔之一”或“出身于著名的波瓦坦世系”，避免把世系关系说成继承职位。",
+        "translation_quote": "他是著名的波瓦坦的世袭继承人"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c1662493-144d-4e13-ab54-e58f01ab2654",
+    "response_id": "chatcmpl-EtEK7kneUF7rgS1YksZayu2sa2NB7",
+    "usage": {
+      "completion_tokens": 822,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 641,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8565,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7462,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9387
+    }
+  },
+  "received_at": "2026-12-09T16:53:08+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Voetnoot 1",
+        "severity": "minor",
+        "source_quote": "as George called it the “great World War.”",
+        "suggested_fix": "omdat George het de „grote wereldoorlog” noemde.",
+        "translation_quote": "omdat George die de „grote wereldoorlog” noemde."
+      },
+      {
+        "location": "Dwaalbeelden, alinea 1",
+        "severity": "minor",
+        "source_quote": "he was ready to go and proved to be the champion killer of America",
+        "suggested_fix": "was hij bereid te gaan en bleek hij de dodelijkste soldaat van Amerika te zijn",
+        "translation_quote": "was hij bereid te gaan en bleek hij de grootste moordenaar van Amerika te zijn"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

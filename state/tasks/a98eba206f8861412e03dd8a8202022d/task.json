@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 19326
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 1035,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 716,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 12977,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 11874,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14012
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[132]: source /article[1]/p[21]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/p[21]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Parágrafo sobre o julgamento da Babilônia",
+      "severity": "major",
+      "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.”",
+      "suggested_fix": "Substitua a citação por uma tradução fiel apenas do trecho citado na fonte: “...descobre os teus cabelos, mostra a perna, descobre a coxa.”",
+      "translation_quote": "“descobre a cabeça, descalça os pés, descobre as pernas, passa os rios.”"
+    },
+    {
+      "location": "Parágrafo “Sim... e quanto aos homens?”, citação de João 21:7",
+      "severity": "major",
+      "source_quote": "“Now when Simon Peter heard that it was the Lord, he girt his fisher’s coat unto him, (for he was naked,) and did cast himself into the sea.”",
+      "suggested_fix": "Remova a oração acrescentada no início da citação e traduza somente o trecho impresso na fonte: “Quando Simão Pedro ouviu que era o Senhor, cingiu-se com a túnica (porque estava nu) e lançou-se ao mar.”",
+      "translation_quote": "“Então aquele discípulo, a quem Jesus amava, disse a Pedro: É o Senhor. E, quando Simão Pedro ouviu que era o Senhor, cingiu-se com a túnica (porque estava nu) e lançou-se ao mar.”"
     }
   ],
+  "finished_at": "2026-12-09T16:53:03+00:00",
   "id": "a98eba206f8861412e03dd8a8202022d",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "por",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24128ffd3f82f89d06fc444173a61ffa7cced6c578d02f384d48ddf4c3bca17b.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.12894,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "80048c7061ff286302d94a845c497f5df4f812ed1a62af41283eae3b29690200",
   "translation_model_actual": "gpt-6-luna"

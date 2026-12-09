@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “Ek was op ’n skip”; emphasized phrase\",\"severity\":\"minor\",\"source_quote\":\"“At first she opposed, then marveled and admired”\",\"suggested_fix\":\"“Eers het sy ons teëgestaan, toe haar verwondering en bewondering uitgespreek”\",\"translation_quote\":\"“Eers het sy haar teëgesit, toe haar verwonder en bewondering uitgespreek”\"},{\"location\":\"Footnotes section, aria-label attribute\",\"severity\":\"minor\",\"source_quote\":\"aria-label=\\\"Footnotes\\\"\",\"suggested_fix\":\"Change the attribute value to aria-label=\\\"Voetnote\\\".\",\"translation_quote\":\"aria-label=\\\"Footnotes\\\"\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 674,
+    "content_evidence_truncated": false,
+    "content_sha256": "823572a6bf28df4c03352af44c64258e318740fb102878187acea4c02013d051",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9827
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

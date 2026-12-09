@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,61 @@
         },
         "total_tokens": 13283
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 665,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9057,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7954,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9722
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[47]: source /article[1]/p[11] ('end', 'p'); translation /article[1]/p[11]/em[4] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Párrafo sobre el yugo y los tiempos difíciles",
+      "severity": "major",
+      "source_quote": "“a double yoke that will allow Him to walk beside us, thus, helping us learn to pull through the tough times, just like He did.”",
+      "suggested_fix": "Reemplazar «un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a superar los tiempos difíciles, tal como lo hizo él» por «un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a tirar de él en los tiempos difíciles, tal como él lo hizo»; mantener explícita la imagen de tirar del yugo.",
+      "translation_quote": "«un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a superar los tiempos difíciles, tal como lo hizo él»"
+    },
+    {
+      "location": "Párrafo sobre el reposo y la paz",
+      "severity": "major",
+      "source_quote": "“While we all desire to be prudent in this world, there is a point that we must lay it aside as our God did.”",
+      "suggested_fix": "Cambiar «debemos dejarlo de lado, como lo hizo nuestro Dios» por «debemos dejar de lado nuestra prudencia, tal como Dios dejó de lado sus obras»; el antecedente es la prudencia, y la comparación alude al reposo de Dios mencionado en Hebreos 4:10.",
+      "translation_quote": "«Aunque todos deseamos ser prudentes en este mundo, llega un momento en que debemos dejarlo de lado, como lo hizo nuestro Dios»"
+    },
+    {
+      "location": "Párrafo sobre el trabajo y el descanso",
+      "severity": "major",
+      "source_quote": "“the best offerings of the day. The fragrance of the lilac bush, the beauty of the magnificent sunset, and the song of the rose-breasted grosbeak must all be observed.”",
+      "suggested_fix": "Sustituir «Hay que contemplar el aroma del lilo» por «Hay que percibir el aroma del arbusto de lilas»; el original nombra el arbusto y su fragancia, no una sola flor ni solo su contemplación.",
+      "translation_quote": "«Debemos relajarnos y tomarnos el tiempo para respirar profundamente las mejores ofrendas del día. Hay que contemplar el aroma del lilo, la belleza de la magnífica puesta de sol y el canto del picogrueso pechirrosado»"
+    },
+    {
+      "location": "Párrafo sobre el yugo fácil y la presión",
+      "severity": "major",
+      "source_quote": "“The promised easy yoke is not to be redeemed by the minimal amount of pressure we experience, but in our learned response to manage that pressure.”",
+      "suggested_fix": "Cambiar «no se obtiene mediante la mínima presión que experimentamos» por «no consiste en experimentar la menor presión posible»; aquí «redeemed» expresa que el yugo no se consigue por tener una carga mínima, sino por aprender a responder a la presión.",
+      "translation_quote": "«El yugo fácil prometido no se obtiene mediante la mínima presión que experimentamos, sino mediante la respuesta que aprendemos a dar para manejar esa presión»"
     }
   ],
+  "finished_at": "2026-12-09T16:52:57+00:00",
   "id": "5aebd353538911ccc1c8bd7bbae10eec",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "spa",
@@ -148,9 +190,11 @@
     }
   },
   "protected": false,
+  "quality_score": 91,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/1f18496bc6a1d9ae8fd7509c2e30952e8dd2868601b3b12c9a3995bbf5e34fd7.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +210,7 @@
     "total_reserved_usd": 0.090398,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "d85ea06137c4a4881e4b6b0d0a29e73a663ab6747963be86b3bc092fc7912c2c",
   "translation_model_actual": "gpt-6-luna"

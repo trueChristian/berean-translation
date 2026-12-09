@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Isaiah 47 quote and the sentence immediately following it",
+      "severity": "major",
+      "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.” The woman described here is being shamed by having her head uncovered and her legs showing all the way up to her thighs.",
+      "suggested_fix": "“...अपने केश खोल, पाँव उघाड़, जाँघें खोल।” यहाँ वर्णित स्त्री को अपने केश खोलने और जाँघों तक पैर उघाड़ने के कारण लज्जित किया जा रहा है।",
+      "translation_quote": "“...अपनी घूँघट उतार, पाँव उघाड़, जाँघें खोल।” यहाँ वर्णित स्त्री को सिर ढकने वाला वस्त्र हटाकर और अपनी जाँघों तक पैर दिखाकर लज्जित किया जा रहा है।"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "ff832599-e06a-4b34-9cb0-60e6258c49aa",
+    "response_id": "chatcmpl-EtEJ5NDfa9ZSw3PaJa1unphEiB5Wy",
+    "usage": {
+      "completion_tokens": 1082,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 858,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8991,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7888,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10073
+    }
+  },
+  "received_at": "2026-12-09T16:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Nilisikiliza hotuba fasaha…”",
+        "severity": "minor",
+        "source_quote": "“they have been broken and scattered and plundered”",
+        "suggested_fix": "“wameshindwa na kutawanywa, kupokonywa mali”",
+        "translation_quote": "“walivunjwa moyo, wakatawanywa, wakapokonywa mali”"
+      },
+      {
+        "location": "Paragraph beginning “Nilifurahi kwamba mwishoni…”",
+        "severity": "minor",
+        "source_quote": "“I am a Mennonite preacher.”",
+        "suggested_fix": "“Mimi ni mhubiri wa Kimennonite.”",
+        "translation_quote": "“Mimi ni mhubiri Mmennonite.”"
+      },
+      {
+        "location": "Footnotes section, aria-label",
+        "severity": "minor",
+        "source_quote": "Footnotes",
+        "suggested_fix": "Set the accessible label to “Maelezo ya chini.”",
+        "translation_quote": "aria-label=\"Footnotes\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

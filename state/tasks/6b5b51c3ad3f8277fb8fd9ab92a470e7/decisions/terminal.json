@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Quote of Proverbs 19:18",
+      "severity": "major",
+      "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
+      "suggested_fix": "Replace the quotation’s final clause with wording meaning “do not hold back correction because of the child’s crying,” for example: ״יַסֵּר את בנך (בתך) כי יש תקווה, ואל תימנע מתיקון בגלל בכיו (בכייה).״",
+      "translation_quote": "״יַסֵּר את בנך (בתך) כי יש תקווה, ואל תישא נפשך להמיתו (אותה).״"
+    },
+    {
+      "location": "Paragraph beginning “That Sun., Oct. 17”",
+      "severity": "major",
+      "source_quote": "“The service was good. It was about the seven churches.”",
+      "suggested_fix": "Change ״התפילה הייתה טובה״ to ״האספה הייתה טובה״ or another term for a church service, so it does not say that the prayer itself was good.",
+      "translation_quote": "״התפילה הייתה טובה. היא עסקה בשבע הכנסיות.״"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, letter beginning “Dear Remnant”\",\"severity\":\"minor\",\"source_quote\":\"“turning 18 on the 29th of this month”\",\"suggested_fix\":\"Replace ב־29ה בחודש הזה with ב־29 בחודש הזה.\",\"translation_quote\":\"“אמלא לה 18 ב־29ה בחודש הזה”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 356,
+    "content_evidence_truncated": false,
+    "content_sha256": "488f3a9b1f3c1e0ea9a3ebd7117cfa219bff546d8be7bcb46b17c33fdba11749",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 697,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4275,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5083
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

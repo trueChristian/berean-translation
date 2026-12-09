@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Stanza 1, line 1",
+      "severity": "minor",
+      "source_quote": "God hath not promised skies always blue,",
+      "suggested_fix": "God heeft geen luchten beloofd die altijd blauw zijn,",
+      "translation_quote": "God heeft geen luchten beloofd, altijd blauw,"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

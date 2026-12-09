@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphs beginning “Acredito que há uma razão...” and “Os nativos da nossa igreja...”\",\"severity\":\"minor\",\"source_quote\":\"“a church for the natives to go to” / “The natives in our church here in Haiti”\",\"suggested_fix\":\"Use “haitianos locais” or “haitianos” in both places to convey the source’s reference to local Haitians without suggesting Indigenous identity.\",\"translation_quote\":\"“uma igreja à qual os nativos possam ir” / “Os nativos da nossa igreja aqui no Haiti”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 590,
+    "content_evidence_truncated": false,
+    "content_sha256": "e215f69048ee7c8c46afc33a5f09cc5fb29535976f4acb95e1ff80e145cb09f7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 657,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 6640,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 5537,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 7297
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

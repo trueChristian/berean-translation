@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, ordered list item 5\",\"severity\":\"minor\",\"source_quote\":\"TV daily parades divorce as the normal solution to marital conflict\",\"suggested_fix\":\"Setiap hari TV mempertontonkan perceraian sebagai solusi normal untuk konflik perkawinan\",\"translation_quote\":\"Setiap hari TV menampilkan perceraian sebagai solusi normal untuk konflik perkawinan\"},{\"location\":\"HTML, ordered list item 21\",\"severity\":\"major\",\"source_quote\":\"The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.\",\"suggested_fix\":\"NAFSU MATA adalah musuh kebenaran yang sangat kuat, penuh rasa ingin tahu, dan berpusat pada diri sendiri.\",\"translation_quote\":\"NAFSU MATA adalah musuh kebenaran yang sangat ingin tahu dan berpusat pada diri sendiri.\"},{\"location\":\"HTML, ordered list item 22, nested list label\",\"severity\":\"major\",\"source_quote\":\"<strong>If there be any praise</strong>\",\"suggested_fix\":\"<strong>Jika ada sesuatu yang patut mendapat pujian</strong>\",\"translation_quote\":\"<strong>Jika ada sesuatu yang patut dipuji</strong>\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1112,
+    "content_evidence_truncated": false,
+    "content_sha256": "19022c734525d98de5a0f205d3e611257c90e80e64018ee7412b30ebce25ee3e",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 267,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4479,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3376,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4746
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

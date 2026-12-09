@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "47e87ece-c0f6-443f-ab76-afc45cc450f2",
+    "response_id": "chatcmpl-EtEJWZjPHc4ju0lGwXw3OGHWDtpzp",
+    "usage": {
+      "completion_tokens": 904,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13204,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12101,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14108
+    }
+  },
+  "received_at": "2026-12-09T16:53:10+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Absatz beginnend „Still another sobering example…“; Zitat aus Jesaja 47",
+        "severity": "major",
+        "source_quote": "“uncover thy locks, make bare the leg, uncover the thigh.”",
+        "suggested_fix": "„Löse dein Haar, entblöße das Bein, decke den Schenkel auf.“",
+        "translation_quote": "„Löse deinen Schleier, entblöße das Bein, decke den Schenkel auf.“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

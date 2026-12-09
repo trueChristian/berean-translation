@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:49+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Абзац 3\",\"severity\":\"minor\",\"source_quote\":\"Slowly, after that point in my life, I began to experience victory.\",\"suggested_fix\":\"Постепенно, после этого периода в моей жизни, я начала одерживать победы.\",\"translation_quote\":\"Постепенно, после этого переломного момента в моей жизни, я начала одерживать победы.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 527,
+    "content_evidence_truncated": false,
+    "content_sha256": "87a291e33097037ac05fc62ff39520156eac6b55b622c9f52b8a9651805095b0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 661,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5014,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3911,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5796
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

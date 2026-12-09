@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:56+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraphe commençant par « On répandit largement cette fausse idée »\",\"severity\":\"minor\",\"source_quote\":\"The desolated homes were assured that war would have an ennobling and purifying effect upon the soldiers and upon the nation\",\"suggested_fix\":\"On assurait aux foyers dévastés que la guerre aurait un effet ennoblissant et purificateur sur les soldats et sur la nation\",\"translation_quote\":\"On assurait aux familles endeuillées que la guerre aurait un effet ennoblissant et purificateur sur les soldats et sur la nation\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 611,
+    "content_evidence_truncated": false,
+    "content_sha256": "965a49fd07431d9d7a68e0434e529a638dc968110be828c201648293ce623a17",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 745,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 587,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8694,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7591,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9439
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

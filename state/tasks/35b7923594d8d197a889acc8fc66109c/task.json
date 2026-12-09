@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -48,18 +47,40 @@
         },
         "total_tokens": 16996
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 874,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 690,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 11363,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 10260,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 12237
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Forbidden HTML element: p인간의",
-      "translation_quote": ""
+      "location": "부흥 없는 교회 생활, ‘그러나 우리 가까이로 돌아와’로 시작하는 문단",
+      "severity": "major",
+      "source_quote": "“can we or the present Church become anything less than an abomination and a curse to the world without revivals?”",
+      "suggested_fix": "그러나 우리 가까이로 돌아와 묻겠습니다. 부흥 없이 우리나 오늘날의 교회가 세상에 가증하고 저주스러운 존재가 되지 않을 수 있겠습니까?",
+      "translation_quote": "“우리나 오늘날의 교회가 부흥 없이 세상에 가증하고 저주스러운 존재보다 못한 상태로 전락하지 않을 수 있겠습니까?”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:53+00:00",
   "id": "35b7923594d8d197a889acc8fc66109c",
   "issue_id": "7e2fda69-4f9b-450f-815c-39c3200bb634",
   "language": "kor",
@@ -148,9 +169,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/64a7a2d3b8aa4c845828cb5473f99d8a6a988612fb263edb747474442bc62eb0.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +189,7 @@
     "total_reserved_usd": 0.091915,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "7df891d368d0227b4ea002cc386eb9e213b28e4da490ba27e68260d5398b2b9e",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1f4c671f-7b9a-4aeb-b039-036ab59c3328",
+    "response_id": "chatcmpl-EtEJLDJDYk6jaGSn9n2XVTwEQT61P",
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15428
+    }
+  },
+  "received_at": "2026-12-09T16:53:07+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "প্রথম অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“images of Pharisees with long phylacteries”",
+        "suggested_fix": "“লম্বা তেফিলিন পরা ফরীশীদের ছবি”",
+        "translation_quote": "“লম্বা তাবিজ ... পরা ফরীশীদের ছবি”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

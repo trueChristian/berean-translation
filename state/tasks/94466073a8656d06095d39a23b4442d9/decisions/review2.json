@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "লরেল-সংক্রান্ত উদ্ধৃতি",
+      "severity": "major",
+      "source_quote": "“are drunken, but not with strong drink.”",
+      "suggested_fix": "“মত্ত, কিন্তু মদ্যপ পানীয় পান করে নয়।”",
+      "translation_quote": "“মত্ত, কিন্তু আঙুরের রসে নয়।”"
+    },
+    {
+      "location": "জনের শেষ দিনগুলো, ঘড়ি মেরামতের পরের দিনের ঘটনা",
+      "severity": "major",
+      "source_quote": "“Southern sympathizers in the area.”",
+      "suggested_fix": "“এলাকার দক্ষিণের পক্ষসমর্থকদের হাতে”",
+      "translation_quote": "“এলাকার দক্ষিণপন্থী সমর্থকদের হাতে”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

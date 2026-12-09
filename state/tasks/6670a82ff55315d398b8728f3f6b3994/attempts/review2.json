@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML p following “Dearest Charity Christian Family”\",\"severity\":\"major\",\"source_quote\":\"“...to-big-to-be-pure ministries that daily throngs of well-meaning but led astray outreaches absorbed into the masses of no longer effective ‘church programs’...”\",\"suggested_fix\":\"Ganti klausa tersebut agar pelayanan penjangkauan yang berniat baik tetapi tersesatlah yang terserap ke dalam program-program gereja yang tidak lagi efektif, bukan program-program itu yang diserap oleh pelayanan penjangkauan. Contoh: “agar pelayanan penjangkauan Anda tidak menyerah kepada pelayanan-pelayanan yang materialistis dan terlalu besar untuk tetap murni—yang setiap hari menelan banyak pelayanan penjangkauan yang berniat baik tetapi tersesat ke dalam kerumunan program ‘gereja’ yang tak lagi efektif—...”\",\"translation_quote\":\"“...agar pelayanan itu tidak menyerah pada pelayanan-pelayanan materialistis dan terlalu besar untuk tetap murni, yang setiap hari diserap ke dalam kerumunan program ‘gereja’ yang tak lagi efektif, oleh banyak pelayanan penjangkauan yang berniat baik tetapi tersesat...”\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1192,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a0df62fb074843148de4aa5f39f629bab5fcabaf9236745fc8755fd661de6a0",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3622,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2519,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4530
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

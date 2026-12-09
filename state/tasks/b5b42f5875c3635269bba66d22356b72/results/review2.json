@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "9c4cdd6f-f413-4ea8-824b-cfb3b4c9287c",
+    "response_id": "chatcmpl-EtEKNcgn2YUeYCzcGhQUZIrKaM3Rt",
+    "usage": {
+      "completion_tokens": 653,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4563,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3460,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5216
+    }
+  },
+  "received_at": "2026-12-09T16:53:04+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "List items 9 and 17",
+        "severity": "major",
+        "source_quote": "“the 20th century” (in both items)",
+        "suggested_fix": "Replace “1900<sup>e</sup> århundradets” with “1900-talets” in both items.",
+        "translation_quote": "“1900<sup>e</sup> århundradets BROTTSIDÉBANK” and “1900<sup>e</sup> århundradets romerska Colosseum”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

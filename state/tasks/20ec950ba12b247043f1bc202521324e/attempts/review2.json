@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Isaiah 47 quote and the sentence immediately following it\",\"severity\":\"major\",\"source_quote\":\"“...uncover thy locks, make bare the leg, uncover the thigh.” The woman described here is being shamed by having her head uncovered and her legs showing all the way up to her thighs.\",\"suggested_fix\":\"“...अपने केश खोल, पाँव उघाड़, जाँघें खोल।” यहाँ वर्णित स्त्री को अपने केश खोलने और जाँघों तक पैर उघाड़ने के कारण लज्जित किया जा रहा है।\",\"translation_quote\":\"“...अपनी घूँघट उतार, पाँव उघाड़, जाँघें खोल।” यहाँ वर्णित स्त्री को सिर ढकने वाला वस्त्र हटाकर और अपनी जाँघों तक पैर दिखाकर लज्जित किया जा रहा है।\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1124,
+    "content_evidence_truncated": false,
+    "content_sha256": "8da3d2713bd9229241965cadc462e99ceb5cb6a2b1bd70790d1d5c128644fd7a",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 807,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 588,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14385,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13282,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15192
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

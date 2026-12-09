@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Buenos hábitos, párrafo sobre los viajes de Nell",
+      "severity": "major",
+      "source_quote": "“she took him an estimated 30,000 miles in her life, equal to more than one time around the world”",
+      "suggested_fix": "“se calcula que ella lo llevó unas 30.000 millas (unos 48.000 kilómetros) en su vida, más de una vuelta al mundo”",
+      "translation_quote": "“se calcula que ella lo llevó unos 30.000 kilómetros en su vida, más de una vuelta al mundo”"
+    },
+    {
+      "location": "Hacia las colinas, cita del diario sobre la familia pobre",
+      "severity": "minor",
+      "source_quote": "“about a peck of corn meal in the house and several bushels of potatoes buried in the garden”",
+      "suggested_fix": "“unos 9 litros de harina de maíz en casa y varios bushels (de unos 35 litros cada uno) de papas enterradas en el huerto”",
+      "translation_quote": "“alrededor de un peck de harina de maíz y varios bushels de papas enterradas en el huerto”"
+    },
+    {
+      "location": "El Ferrocarril Subterráneo, párrafo sobre la visita de Abraham Funk",
+      "severity": "minor",
+      "source_quote": "“at 1 a.m.”; “about 11 p.m.”",
+      "suggested_fix": "“a la 1:00 a. m.”; “hacia las 11:00 p. m.”",
+      "translation_quote": "“a la 1:00”; “hacia las 11:00”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

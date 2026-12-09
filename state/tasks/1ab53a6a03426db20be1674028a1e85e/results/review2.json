@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "0324de9f-3c30-45e5-91ba-782e1d1b0bda",
+    "response_id": "chatcmpl-EtEJZJMkfty2xUbQBIEaMuRHDJFS0",
+    "usage": {
+      "completion_tokens": 963,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 740,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 5312,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4209,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 6275
+    }
+  },
+  "received_at": "2026-12-09T16:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article, paragraph 3",
+        "severity": "minor",
+        "source_quote": "on February 18th, 1996",
+        "suggested_fix": "১৯৯৬ সালের ১৮ ফেব্রুয়ারি",
+        "translation_quote": "১৯৯৬ সালের ১৮তম ফেব্রুয়ারি"
+      },
+      {
+        "location": "Article, paragraph 5",
+        "severity": "minor",
+        "source_quote": "on August 31st, 2002",
+        "suggested_fix": "২০০২ সালের ৩১ আগস্ট",
+        "translation_quote": "২০০২ সালের ৩১তম আগস্ট"
+      },
+      {
+        "location": "Article, paragraph 6",
+        "severity": "minor",
+        "source_quote": "Would it ever end? Yes! It would and has!",
+        "suggested_fix": "এর কি কখনো শেষ হবে? হ্যাঁ! শেষ হবেই—এবং শেষ হয়েছেও!",
+        "translation_quote": "এর কি কখনো শেষ হবে? হ্যাঁ! শেষ হয়েছে এবং হয়েছেও!"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 97
+  }
+}

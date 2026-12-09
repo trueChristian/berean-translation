@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"প্রথম অনুচ্ছেদ\",\"severity\":\"major\",\"source_quote\":\"“images of Pharisees with long phylacteries”\",\"suggested_fix\":\"“লম্বা তেফিলিন পরা ফরীশীদের ছবি”\",\"translation_quote\":\"“লম্বা তাবিজ ... পরা ফরীশীদের ছবি”\"}],\"findings_complete\":true,\"passed\":false,\"score\":94}",
+    "content_bytes": 422,
+    "content_evidence_truncated": false,
+    "content_sha256": "a882b8e6fa66d48fddbf1faa15cc0876f3046886eb7e17308fd5d8f0b94cf702",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 908,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 798,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 14520,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 13417,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 15428
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

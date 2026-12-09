@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning « En considérant l’autre tactique… »",
+      "severity": "minor",
+      "source_quote": "or some other such petty fear",
+      "suggested_fix": "ou quelque autre crainte de ce genre, tout aussi mesquine",
+      "translation_quote": "ou nous fassent subir quelque autre intimidation de ce genre"
+    },
+    {
+      "location": "HTML, paragraph beginning « Voilà le genre de dévouement… »",
+      "severity": "minor",
+      "source_quote": "There may have been some who were courting",
+      "suggested_fix": "Certains étaient peut-être en train de faire la cour",
+      "translation_quote": "Certains étaient peut-être en période de fréquentation"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

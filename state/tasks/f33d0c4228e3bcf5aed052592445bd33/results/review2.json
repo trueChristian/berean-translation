@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "643c8b75-1381-4f3f-89d2-84ab6837bfd3",
+    "response_id": "chatcmpl-EtEK68IpwHRIuUosCRMsfR5mYCe54",
+    "usage": {
+      "completion_tokens": 787,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 602,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3779,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2676,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4566
+    }
+  },
+  "received_at": "2026-12-09T16:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Main paragraph containing Matthew 28:19–20",
+        "severity": "major",
+        "source_quote": "“Go ye therefore, and teach all nations, baptizing them...”",
+        "suggested_fix": "“Gaan dan heen en onderrig al die nasies, doop hulle...”",
+        "translation_quote": "“Gaan dan heen, maak dissipels van al die nasies, en doop hulle...”"
+      },
+      {
+        "location": "Second quotation from Martyrs Mirror",
+        "severity": "minor",
+        "source_quote": "“he caused them to be burned to powder”",
+        "suggested_fix": "“het hy hulle laat verbrand totdat hulle tot poeier verbrand was”",
+        "translation_quote": "“het hy hulle laat verbrand totdat hulle tot as was”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

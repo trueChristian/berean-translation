@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:11+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"첫 번째 글머리표 목록의 두 번째 항목\",\"severity\":\"minor\",\"source_quote\":\"A testimony for “The Blessing Corner” of God’s blessing in some area of obedience.\",\"suggested_fix\":\"순종의 어떤 영역에서 하나님께서 베푸신 복에 관한 간증으로, “축복 코너”에 실을 내용.\",\"translation_quote\":\"순종의 어떤 영역에서 하나님께서 베푸신 복에 관한 간증으로, “축복의 난”에 실을 내용.\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 540,
+    "content_evidence_truncated": false,
+    "content_sha256": "2c954a126c580e5381453a914dd0ea8aabf37e9e955acfad7a0e4b7ea53763fa",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 773,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 625,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2655,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4531
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

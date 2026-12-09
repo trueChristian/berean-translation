@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:50+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML، پیراگراف جو “John’s letters and pleas paid off” سے شروع ہوتا ہے\",\"severity\":\"major\",\"source_quote\":\"“The recipients of the letters were moved to write in a conscientious objector exemption in their draft laws.”\",\"suggested_fix\":\"خطوط پانے والوں نے بھرتی کے قوانین میں ضمیر کے مطابق اعتراض کرنے والوں کے لیے استثنا شامل کر دیا۔\",\"translation_quote\":\"“خطوط پانے والوں نے اپنی بھرتی کے قوانین میں ضمیر کے مطابق اعتراض کرنے والوں کے لیے استثنا لکھنے پر آمادگی ظاہر کی۔”\"},{\"location\":\"HTML، عنوان <h3>Underground Railroad</h3>\",\"severity\":\"minor\",\"source_quote\":\"“Underground Railroad”\",\"suggested_fix\":\"“خفیہ فرار کا نیٹ ورک”\",\"translation_quote\":\"“خفیہ فرار کا راستہ”\"},{\"location\":\"HTML، پیراگراف جو “On June 15, John went on Nell” سے شروع ہوتا ہے\",\"severity\":\"minor\",\"source_quote\":\"“Did he realize that they were asking him so they could waylay him?”\",\"suggested_fix\":\"“کیا انہیں احساس تھا کہ وہ اس سے اس لیے پوچھ رہے تھے تاکہ اس پر گھات لگا سکیں؟”\",\"translation_quote\":\"“کیا انہیں اندازہ تھا کہ وہ پوچھ اس لیے رہے تھے تاکہ گھات لگا سکیں؟”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1533,
+    "content_evidence_truncated": false,
+    "content_sha256": "a47827fd9b73c833d1a2359c7ea7f07616a5f269467f428bccbdf4447db9f2ed",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1455,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1121,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26172,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25069,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27627
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

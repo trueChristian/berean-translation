@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 14175
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 368,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 9241,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 8138,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9609
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[15]: source /article[1]/p[4]/em[1] ('start', 'em', ()); translation /article[1]/p[4] ('end', 'p')",
-      "translation_quote": ""
+      "location": "অনুচ্ছেদ ১১: বেত্রদণ্ড প্রসঙ্গে",
+      "severity": "major",
+      "source_quote": "“the use of the rod is a wonderful act of love to our children”",
+      "suggested_fix": "“বেত্রদণ্ডের ব্যবহার আমাদের সন্তানদের প্রতি ভালোবাসার এক চমৎকার কাজ”",
+      "translation_quote": "“বেত্রদণ্ডের প্রয়োগ আমাদের সন্তানদের প্রতি ভালোবাসার এক চমৎকার কাজ”"
+    },
+    {
+      "location": "অনুচ্ছেদ ১২: ‘godly spanking’ বর্ণনা",
+      "severity": "major",
+      "source_quote": "“how to give a ‘godly spanking.’ He calls it a ‘sacred exercise.’”",
+      "suggested_fix": "“‘ঈশ্বরভীরুভাবে চড় মারা’ কীভাবে দিতে হয়… তিনি একে ‘পবিত্র অনুশীলন’ বলেন।”",
+      "translation_quote": "“‘ঈশ্বরভীরু চড় মারা’ কীভাবে দিতে হয়… তিনি একে ‘পবিত্র অনুশীলন’ বলেন।”"
+    },
+    {
+      "location": "অনুচ্ছেদ ১২: শাস্তিদানের সংজ্ঞা",
+      "severity": "major",
+      "source_quote": "“Chastisement is not judgment meted out for wrongdoing. It is correction for wrongdoing with future conduct in mind.”",
+      "suggested_fix": "“শাস্তিদান হলো না অন্যায়ের জন্য দেওয়া বিচার; এটি ভবিষ্যৎ আচরণের কথা মাথায় রেখে অন্যায়ের সংশোধন।”",
+      "translation_quote": "“শাস্তিদান হলো না অন্যায়ের জন্য দেওয়া বিচার; এটি ভবিষ্যৎ আচরণের কথা মাথায় রেখে অন্যায়ের সংশোধন।”"
     }
   ],
+  "finished_at": "2026-12-09T16:53:10+00:00",
   "id": "ec50ee7bfbe6bf712a3dce2df23a5f40",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "ben",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 92,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1fdb0917c60e5fef2cb4a8e7d253b62271f562b83455f0736307ac68bbfddca.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.090109,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "57e088c2a83fc1fcdbf82c64a05d9bbe7da2afb70a98d04ffa78d87752e88672",
   "translation_model_actual": "gpt-6-luna"

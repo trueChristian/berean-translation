@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "224753ce-e9b4-4332-a99c-cbb840b9abbc",
+    "response_id": "chatcmpl-EtEJIoNsUg6oV5huZ6euBHn4xJ9cu",
+    "usage": {
+      "completion_tokens": 1034,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 929,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9743,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8640,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10777
+    }
+  },
+  "received_at": "2026-12-09T16:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "본문, “환난의 때에 복음은…” 아래 첫 문장",
+        "severity": "minor",
+        "source_quote": "Man is born to trouble.",
+        "suggested_fix": "사람은 환난을 겪도록 태어났습니다.",
+        "translation_quote": "사람은 환난을 위해 태어났습니다."
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

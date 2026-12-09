@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "HTML, ordered list item 5",
+      "severity": "minor",
+      "source_quote": "TV daily parades divorce as the normal solution to marital conflict",
+      "suggested_fix": "Setiap hari TV mempertontonkan perceraian sebagai solusi normal untuk konflik perkawinan",
+      "translation_quote": "Setiap hari TV menampilkan perceraian sebagai solusi normal untuk konflik perkawinan"
+    },
+    {
+      "location": "HTML, ordered list item 21",
+      "severity": "major",
+      "source_quote": "The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.",
+      "suggested_fix": "NAFSU MATA adalah musuh kebenaran yang sangat kuat, penuh rasa ingin tahu, dan berpusat pada diri sendiri.",
+      "translation_quote": "NAFSU MATA adalah musuh kebenaran yang sangat ingin tahu dan berpusat pada diri sendiri."
+    },
+    {
+      "location": "HTML, ordered list item 22, nested list label",
+      "severity": "major",
+      "source_quote": "<strong>If there be any praise</strong>",
+      "suggested_fix": "<strong>Jika ada sesuatu yang patut mendapat pujian</strong>",
+      "translation_quote": "<strong>Jika ada sesuatu yang patut dipuji</strong>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

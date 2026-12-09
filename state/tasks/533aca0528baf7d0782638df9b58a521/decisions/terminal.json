@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “जहाँ तक मेरी जानकारी है...”",
+      "severity": "major",
+      "source_quote": "“trying to study out whether Christ would take the cold steel and thrust it through the vitals of His fellow man”",
+      "suggested_fix": "...और कहता है कि उसने सेना के शिविर में बैठकर <strong>यह समझने की कोशिश की कि क्या मसीह ठंडी इस्पाती संगीन लेकर अपने साथी मनुष्य के शरीर के भीतरी अंगों में घोंपेंगे!!</strong>",
+      "translation_quote": "<strong>यह समझने की कोशिश की कि क्या मसीह ठंडी इस्पाती संगीन लेकर उसे अपने साथी मनुष्य के शरीर के भीतरी अंगों में घोंपेंगे!!</strong>"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

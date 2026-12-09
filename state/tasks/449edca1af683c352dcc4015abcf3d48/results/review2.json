@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "a84f4228-5b09-4621-922e-d58490416e0b",
+    "response_id": "chatcmpl-EtEJ5K67RK00k7fs1CdKV8Zp1Dpwg",
+    "usage": {
+      "completion_tokens": 763,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 640,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4621,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3518,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5384
+    }
+  },
+  "received_at": "2026-12-09T16:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML list items 9 and 17",
+        "severity": "minor",
+        "source_quote": "“20th century”",
+        "suggested_fix": "Replace each “המאה ה־20<sup>ה</sup>” with “המאה ה־20” (or “המאה העשרים”), without the superscript ה.",
+        "translation_quote": "“המאה ה־20<sup>ה</sup>”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "آخری سوال، اختتامی پیراگراف",
+      "severity": "major",
+      "source_quote": "Does my use of the Internet expand the kingdom of God, or detract from it?",
+      "suggested_fix": "کیا میرا انٹرنیٹ کا استعمال خدا کی بادشاہی کو وسعت دیتا ہے یا اسے نقصان پہنچاتا ہے؟ ~",
+      "translation_quote": "کیا میرا انٹرنیٹ کا استعمال خدا کی بادشاہی کو وسعت دیتا ہے یا اس سے توجہ ہٹاتا ہے؟ ~"
+    },
+    {
+      "location": "فہرست، نکتہ 20",
+      "severity": "minor",
+      "source_quote": "Mass media and subliminal seduction are tools being used today as political steam-rolling machines.",
+      "suggested_fix": "آج ذرائع ابلاغ اور لاشعوری طور پر بہکانے کے طریقے سیاسی مقاصد کے لیے دباؤ ڈالنے اور راستہ ہموار کرنے کے ہتھیاروں کے طور پر استعمال کیے جا رہے ہیں۔",
+      "translation_quote": "آج ذرائع ابلاغ اور لاشعوری طور پر بہکانے کے طریقے سیاسی بھاری بھرکم مشینوں کے طور پر استعمال کیے جا رہے ہیں۔"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

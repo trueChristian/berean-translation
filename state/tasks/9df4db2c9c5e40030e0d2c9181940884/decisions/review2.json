@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraphe de la lettre d’Angleterre",
+      "severity": "minor",
+      "source_quote": "I have no one to fellowship with.",
+      "suggested_fix": "mais je n’ai personne avec qui vivre la communion fraternelle.",
+      "translation_quote": "mais je n’ai personne avec qui partager la foi."
+    },
+    {
+      "location": "Dernière lettre, premier paragraphe",
+      "severity": "minor",
+      "source_quote": "opportunities arise to share mine with others.",
+      "suggested_fix": "lorsque se présentent des occasions de partager ma sagesse avec d’autres.",
+      "translation_quote": "lorsque se présentent des occasions de partager avec d’autres ce que j’ai reçu."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

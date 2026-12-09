@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "d8100b45-d0a0-4bb9-b2fe-2eafe338c7cd",
+    "response_id": "chatcmpl-EtEJZLNzv7EWRPBC0l5pUJAljWpj6",
+    "usage": {
+      "completion_tokens": 921,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 741,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8906,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7803,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9827
+    }
+  },
+  "received_at": "2026-12-09T16:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Ek was op ’n skip”; emphasized phrase",
+        "severity": "minor",
+        "source_quote": "“At first she opposed, then marveled and admired”",
+        "suggested_fix": "“Eers het sy ons teëgestaan, toe haar verwondering en bewondering uitgespreek”",
+        "translation_quote": "“Eers het sy haar teëgesit, toe haar verwonder en bewondering uitgespreek”"
+      },
+      {
+        "location": "Footnotes section, aria-label attribute",
+        "severity": "minor",
+        "source_quote": "aria-label=\"Footnotes\"",
+        "suggested_fix": "Change the attribute value to aria-label=\"Voetnote\".",
+        "translation_quote": "aria-label=\"Footnotes\""
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

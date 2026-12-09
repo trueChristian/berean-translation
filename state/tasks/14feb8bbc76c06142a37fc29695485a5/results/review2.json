@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "256bc7af-4f58-413c-88a5-d70c3b7fbc60",
+    "response_id": "chatcmpl-EtEJPTtWH1SSpW0zsH7AIPfrzKKRy",
+    "usage": {
+      "completion_tokens": 808,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 681,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4457,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3354,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5265
+    }
+  },
+  "received_at": "2026-12-09T16:52:50+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML list item 3",
+        "severity": "major",
+        "source_quote": "“child rebellion to all authority—home, church, school, and civil.”",
+        "suggested_fix": "Replace «المجتمع المدني» with «السلطة المدنية» to refer to civil authority, parallel to the other authorities listed.",
+        "translation_quote": "«تمرد الأطفال على كل سلطة—في البيت والكنيسة والمدرسة والمجتمع المدني.»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

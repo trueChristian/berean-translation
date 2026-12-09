@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph beginning “То же можно сказать и о нашей речи”\",\"severity\":\"major\",\"source_quote\":\"“for out of the abundance of the heart the mouth speaketh.” (Matt. 12:24)\",\"suggested_fix\":\"Исправить ссылку на напечатанную в оригинале: «(Мф. 12:24)».\",\"translation_quote\":\"«ибо от избытка сердца говорят уста» (Мф. 12:34).\"},{\"location\":\"Раздел «4. Целомудрие»\",\"severity\":\"major\",\"source_quote\":\"In Titus 2:4, the older women are instructed to “Teach the young women to be sober (sophrosune).”\",\"suggested_fix\":\"Передать приведенную в оригинале мысль о наставлении молодых женщин в целомудрии, например: «В Титу 2:4 старшим женщинам велено учить молодых женщин целомудрию (софросюне)».\",\"translation_quote\":\"В Титу 2:4 старшим женщинам велено «вразумлять молодых любить мужей, любить детей».\"},{\"location\":\"Абзац с цитатой из 1 Петра 3:3–5\",\"severity\":\"major\",\"source_quote\":\"“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel”\",\"suggested_fix\":\"Перевести цитату, сохранив упоминание самого облачения, например: «Да будет украшением вашим не внешнее украшение — плетение волос, ношение золота или надевание одежд…»\",\"translation_quote\":\"«Да будет украшением вашим не внешнее плетение волос, не золотые уборы или нарядность в одежде»\"}],\"findings_complete\":true,\"passed\":false,\"score\":88}",
+    "content_bytes": 1978,
+    "content_evidence_truncated": false,
+    "content_sha256": "d81744016955345332bc34ae0527ab258f5170eabdc7a74d9ca18f2ae5d2e6b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 478,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13359,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12256,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14256
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

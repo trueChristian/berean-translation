@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:53+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"末段投稿说明\",\"severity\":\"minor\",\"source_quote\":\"(Based on the hymn <em>Jesus, Jesus, Life the Fountain</em>, #398 in <em>The Christian Hymnary</em>.)\",\"suggested_fix\":\"（根据圣诗<em>《耶稣，耶稣，生命的泉源》</em>，选自<em>《基督教圣诗集》</em>第398首。）\",\"translation_quote\":\"（根据圣诗<em>《耶稣，耶稣，生命的泉源》</em>改写，选自<em>《基督教圣诗集》</em>第398首。）\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 524,
+    "content_evidence_truncated": false,
+    "content_sha256": "f1bbf4357880cd321ebfbc627855b8e8ae5bf70f0c9120d62f914ce568f01737",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 912,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 721,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3522,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2419,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4434
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

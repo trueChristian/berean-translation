@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Section « Dans les collines », citation sur la sœur et ses enfants",
+      "severity": "major",
+      "source_quote": "“they had about a peck of corn meal in the house”",
+      "suggested_fix": "« il leur restait environ un quart de boisseau de farine de maïs à la maison »",
+      "translation_quote": "« il leur restait environ un boisseau de farine de maïs à la maison »"
+    },
+    {
+      "location": "Section « Le prédicateur », citation sur le laurier",
+      "severity": "major",
+      "source_quote": "“The Prophet Isaiah speaks of some who ‘are drunken, but not with strong drink.’”",
+      "suggested_fix": "« Le prophète Ésaïe parle de certains qui “sont ivres, mais non de boisson enivrante”. »",
+      "translation_quote": "« Le prophète Ésaïe parle de certains qui “sont ivres, mais non de vin”. »"
+    },
+    {
+      "location": "Poème final, dernière phrase de conclusion",
+      "severity": "minor",
+      "source_quote": "“May you and I follow him as he followed Christ.”",
+      "suggested_fix": "« Puissions-nous, vous et moi, le suivre comme lui suivit le Christ. »",
+      "translation_quote": "« Puisse vous et moi le suivre, comme lui suivit le Christ. »"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

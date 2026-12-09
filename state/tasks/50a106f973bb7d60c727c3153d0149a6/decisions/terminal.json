@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "HTML, раздел «Отношение к противникам», абзац, начинающийся «Не возвещали народу Божьему…»",
+      "severity": "minor",
+      "source_quote": "Not making all the counsel of God known to His people",
+      "suggested_fix": "Заменить «весь Божий замысел» на «весь совет Божий» или «всё учение Божье».",
+      "translation_quote": "Не возвещали народу Божьему весь Божий замысел"
+    },
+    {
+      "location": "HTML, раздел «Страх говорить всю правду», первый абзац",
+      "severity": "minor",
+      "source_quote": "We have thus often failed to declare to our people the whole counsel of God.",
+      "suggested_fix": "Заменить «весь Божий замысел» на «весь совет Божий» или «всё учение Божье».",
+      "translation_quote": "Поэтому мы часто не возвещали народу Божьего весь Божий замысел."
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre la cita de la contraportada",
+      "severity": "major",
+      "source_quote": "“The Pursuit of Godly Seed is an inspiring manual filled with old-fashioned bible principles of child training and home life ‘that work.’”",
+      "suggested_fix": "Translate the quoted book title as well as the quoted prose, preserving the quotation’s structure; for example, “Ufuatiliaji wa Uzao wa Kiungu ni mwongozo wenye kutia moyo...”",
+      "translation_quote": "“The Pursuit of Godly Seed ni mwongozo wenye kutia moyo, uliojaa kanuni za zamani za Biblia kuhusu malezi ya watoto na maisha ya nyumbani ‘zinazofanya kazi.’”"
+    },
+    {
+      "location": "Aya ya mwisho, ushuhuda wa nne",
+      "severity": "major",
+      "source_quote": "“I know it will go exactly to the people that the LORD intends it, though they may be few.”",
+      "suggested_fix": "“Najua kitawafikia hasa watu ambao BWANA anakusudia kikawafikie, ingawa huenda wakawa wachache.”",
+      "translation_quote": "“Najua kitawafikia hasa watu ambao BWANA amekikusudia kwa ajili yao, ingawa huenda wakawa wachache.”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf yang mengutip Matius",
+      "severity": "major",
+      "source_quote": "“for out of the abundance of the heart the mouth speaketh.” (Matt. 12:24)",
+      "suggested_fix": "Ubah rujukannya menjadi “(Mat. 12:24)” agar sesuai dengan rujukan yang tercetak di sumber.",
+      "translation_quote": "“Karena yang diucapkan mulut meluap dari hati.” (Mat. 12:34)"
+    },
+    {
+      "location": "Paragraf nubuat tentang Babel",
+      "severity": "major",
+      "source_quote": "“make bare the leg”",
+      "suggested_fix": "Ganti “perlihatkanlah betismu” dengan “perlihatkanlah kakimu” agar tidak mempersempit bagian tubuh yang dimaksud dalam kutipan.",
+      "translation_quote": "“…singkapkanlah rambutmu, perlihatkanlah betismu, singkapkanlah pahamu.”"
+    },
+    {
+      "location": "Paragraf nubuat tentang Babel",
+      "severity": "major",
+      "source_quote": "“I will not meet thee as a man.”",
+      "suggested_fix": "Terjemahkan frasa ini dengan makna “Aku tidak akan menghadapimu sebagai manusia” atau padanan yang mempertahankan makna sumber; jangan menggantinya dengan pernyataan bahwa Allah tidak akan menyayangkan siapa pun.",
+      "translation_quote": "“Aku akan mengadakan pembalasan dan tidak menyayangkan seorang pun.”"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

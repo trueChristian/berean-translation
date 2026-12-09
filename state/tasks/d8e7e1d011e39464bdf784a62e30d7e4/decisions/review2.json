@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, second letter, first sentence",
+      "severity": "minor",
+      "source_quote": "turning 18 on the 29th of this month",
+      "suggested_fix": "Soy una joven que cumplirá 18 años el día 29 de este mes.",
+      "translation_quote": "cumplirá 18 años el día 29<sup>o</sup> de este mes"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Article, paragraph 3",
+      "severity": "minor",
+      "source_quote": "on February 18th, 1996",
+      "suggested_fix": "১৯৯৬ সালের ১৮ ফেব্রুয়ারি",
+      "translation_quote": "১৯৯৬ সালের ১৮তম ফেব্রুয়ারি"
+    },
+    {
+      "location": "Article, paragraph 5",
+      "severity": "minor",
+      "source_quote": "on August 31st, 2002",
+      "suggested_fix": "২০০২ সালের ৩১ আগস্ট",
+      "translation_quote": "২০০২ সালের ৩১তম আগস্ট"
+    },
+    {
+      "location": "Article, paragraph 6",
+      "severity": "minor",
+      "source_quote": "Would it ever end? Yes! It would and has!",
+      "suggested_fix": "এর কি কখনো শেষ হবে? হ্যাঁ! শেষ হবেই—এবং শেষ হয়েছেও!",
+      "translation_quote": "এর কি কখনো শেষ হবে? হ্যাঁ! শেষ হয়েছে এবং হয়েছেও!"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

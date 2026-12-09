@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:04+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Frågan om själavård, stycket om masskjutningar\",\"severity\":\"minor\",\"source_quote\":\"“there seems to be a shift by the mental health community towards more of a ‘screen and prevent’”\",\"suggested_fix\":\"“tycks aktörer inom psykisk hälsa i högre grad ha gått över till att …”\",\"translation_quote\":\"“tycks den psykiatriska vården i högre grad ha gått över till att …”\"},{\"location\":\"Frågan om själavård, stycket om seminarier och konferenser\",\"severity\":\"minor\",\"source_quote\":\"“the pool of pain”\",\"suggested_fix\":\"“smärtans pool”\",\"translation_quote\":\"“en smärtans källa”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 696,
+    "content_evidence_truncated": false,
+    "content_sha256": "d5737a3a36b1939f80f8ad6e0d64555433a718b62702dd8f96d092d2047609b1",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 791,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 595,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7325,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6222,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8116
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

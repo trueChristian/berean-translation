@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "92c0639d-c114-4dba-8339-8a93a472a54a",
+    "response_id": "chatcmpl-EtEKFFruufpI94zqq1q9mOHTW4aqD",
+    "usage": {
+      "completion_tokens": 753,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 586,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 3615,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 2512,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4368
+    }
+  },
+  "received_at": "2026-12-09T16:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph beginning « En considérant l’autre tactique… »",
+        "severity": "minor",
+        "source_quote": "or some other such petty fear",
+        "suggested_fix": "ou quelque autre crainte de ce genre, tout aussi mesquine",
+        "translation_quote": "ou nous fassent subir quelque autre intimidation de ce genre"
+      },
+      {
+        "location": "HTML, paragraph beginning « Voilà le genre de dévouement… »",
+        "severity": "minor",
+        "source_quote": "There may have been some who were courting",
+        "suggested_fix": "Certains étaient peut-être en train de faire la cour",
+        "translation_quote": "Certains étaient peut-être en période de fréquentation"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "97d0fc61-a5fb-4cdc-bcb9-cffa5df6c728",
+    "response_id": "chatcmpl-EtEJokZnfbyoeb8eWdeoLhTkr2KGv",
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9246
+    }
+  },
+  "received_at": "2026-12-09T16:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Section “Ensanchando el camino,” paragraph beginning “Escuché un elocuente discurso”",
+        "severity": "major",
+        "source_quote": "“an Indian chief in the line of succession from the famous Powhatan”",
+        "suggested_fix": "Replace «descendiente directo» with «que formaba parte de la línea sucesoria del famoso Powhatan» to avoid asserting direct descent.",
+        "translation_quote": "“un jefe indígena estadounidense, descendiente directo del famoso Powhatan”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 95
+  }
+}

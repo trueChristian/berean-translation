@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "10b49c33-4224-47ad-9e6b-7b0464516bb2",
+    "response_id": "chatcmpl-EtEJ6pVMwhkSvHGaBKF4YxX9Q93wb",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9293
+    }
+  },
+  "received_at": "2026-12-09T16:52:57+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Progress or Success, paragraph 1",
+        "severity": "major",
+        "source_quote": "“Each false convert that is added to an already adulterated work”",
+        "suggested_fix": "Replace “ہر جھوٹا نوخیز” with “ہر ایسا شخص جو بظاہر ایمان لایا ہو مگر حقیقتاً نجات یافتہ نہ ہو” to convey “false convert.”",
+        "translation_quote": "“پہلے ہی بگڑے ہوئے کام میں شامل ہونے والا ہر جھوٹا نوخیز”"
+      },
+      {
+        "location": "Heading “Visitation” and its paragraph",
+        "severity": "major",
+        "source_quote": "“the concept of God visiting His people”; “A Divine Visitation”; “A Visitation from On High”",
+        "suggested_fix": "Change the heading “ملاقات” to “الٰہی آمد” and render “خدا کے اپنی قوم کی ملاقات” as “خدا کا اپنی قوم کے پاس آنا”; translate the listed “Visitation” phrases using “آمد” rather than “ملاقات.”",
+        "translation_quote": "“ملاقات”; “خدا کے اپنی قوم کی ملاقات”; “الٰہی ملاقات”; “بلندی سے ایک ملاقات”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

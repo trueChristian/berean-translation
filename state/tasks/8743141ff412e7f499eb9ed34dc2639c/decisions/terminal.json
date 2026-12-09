@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Andronicus’s reply to Maximus: “Thou didst well call them fathers”",
+      "severity": "major",
+      "source_quote": "“for thou art of the father, the devil, and, having become one of his children, thou doest his works.”",
+      "suggested_fix": "“কারণ তুমি সেই পিতার—অর্থাৎ শয়তানের—লোক, আর তার সন্তান হয়ে তার কাজই করছ।”",
+      "translation_quote": "“কারণ তুমি পিতা, অর্থাৎ শয়তানের, আর তার সন্তান হয়ে তার কাজই করছ।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

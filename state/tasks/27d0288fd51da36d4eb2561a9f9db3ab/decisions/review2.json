@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph 3; date of salvation",
+      "severity": "minor",
+      "source_quote": "on February 18th, 1996",
+      "suggested_fix": "op 18 februari 1996",
+      "translation_quote": "op 18e februari 1996"
+    },
+    {
+      "location": "Paragraph 5; wedding date",
+      "severity": "minor",
+      "source_quote": "on August 31st, 2002",
+      "suggested_fix": "op 31 augustus 2002",
+      "translation_quote": "op 31e augustus 2002"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

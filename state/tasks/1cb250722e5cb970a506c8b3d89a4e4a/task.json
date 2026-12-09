@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:47+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 13193
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 283,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 8730,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 7627,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 9013
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "Malformed HTML closing tag: em",
-      "translation_quote": ""
+      "location": "Párrafo sobre la cita de la contraportada",
+      "severity": "major",
+      "source_quote": "“The Pursuit of Godly Seed is an inspiring manual filled with old-fashioned bible principles of child training and home life ‘that work.’”",
+      "suggested_fix": "Translate the quoted book title as well as the quoted prose, preserving the quotation’s structure; for example, “Ufuatiliaji wa Uzao wa Kiungu ni mwongozo wenye kutia moyo...”",
+      "translation_quote": "“The Pursuit of Godly Seed ni mwongozo wenye kutia moyo, uliojaa kanuni za zamani za Biblia kuhusu malezi ya watoto na maisha ya nyumbani ‘zinazofanya kazi.’”"
+    },
+    {
+      "location": "Aya ya mwisho, ushuhuda wa nne",
+      "severity": "major",
+      "source_quote": "“I know it will go exactly to the people that the LORD intends it, though they may be few.”",
+      "suggested_fix": "“Najua kitawafikia hasa watu ambao BWANA anakusudia kikawafikie, ingawa huenda wakawa wachache.”",
+      "translation_quote": "“Najua kitawafikia hasa watu ambao BWANA amekikusudia kwa ajili yao, ingawa huenda wakawa wachache.”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:51+00:00",
   "id": "1cb250722e5cb970a506c8b3d89a4e4a",
   "issue_id": "7e269c60-16a4-417b-8702-44b7166801f8",
   "language": "swa",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 96,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/b1fdb0917c60e5fef2cb4a8e7d253b62271f562b83455f0736307ac68bbfddca.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.090099,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "57e088c2a83fc1fcdbf82c64a05d9bbe7da2afb70a98d04ffa78d87752e88672",
   "translation_model_actual": "gpt-6-luna"

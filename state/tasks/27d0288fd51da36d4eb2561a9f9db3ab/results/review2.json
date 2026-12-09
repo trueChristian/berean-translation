@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "7fe42fb9-1701-4bff-a9e2-7e180e12beb2",
+    "response_id": "chatcmpl-EtEJMaZvntMKIWmkD2o7FXvAph6ri",
+    "usage": {
+      "completion_tokens": 535,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 401,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4884,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3781,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5419
+    }
+  },
+  "received_at": "2026-12-09T16:52:52+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph 3; date of salvation",
+        "severity": "minor",
+        "source_quote": "on February 18th, 1996",
+        "suggested_fix": "op 18 februari 1996",
+        "translation_quote": "op 18e februari 1996"
+      },
+      {
+        "location": "Paragraph 5; wedding date",
+        "severity": "minor",
+        "source_quote": "on August 31st, 2002",
+        "suggested_fix": "op 31 augustus 2002",
+        "translation_quote": "op 31e augustus 2002"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

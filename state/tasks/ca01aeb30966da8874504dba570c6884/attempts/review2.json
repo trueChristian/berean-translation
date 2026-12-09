@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:06+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"第21条，创世记3:6之后\",\"severity\":\"minor\",\"source_quote\":\"“The LUST OF THE EYES is a powerfully curious and egocentric enemy of righteousness.”\",\"suggested_fix\":\"眼目的情欲是公义的一个强大、好奇且以自我为中心的敌人。\",\"translation_quote\":\"“眼目的情欲是公义强大而好奇、以自我为中心的敌人。”\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 436,
+    "content_evidence_truncated": false,
+    "content_sha256": "989d364754d22d79f1da68ea0c954b2dd0dce94ef88dafc3485800566d005f2d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 644,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4406,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3303,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5050
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

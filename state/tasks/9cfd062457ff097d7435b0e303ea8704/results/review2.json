@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "77075ec3-0bcf-4b19-bf3a-151caf7d017b",
+    "response_id": "chatcmpl-EtEJCBZ3IkEDb3ICmavpNNbAAf8na",
+    "usage": {
+      "completion_tokens": 699,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 580,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24259,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23156,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 24958
+    }
+  },
+  "received_at": "2026-12-09T16:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Abschnitt „Krieg“, Zitat über die Sklavenauktion",
+        "severity": "major",
+        "source_quote": "The gentleman said the little boys did not seem to mind it so very much",
+        "suggested_fix": "Der Mann sagte, die kleinen Jungen schienen es nicht so sehr zu kümmern",
+        "translation_quote": "Der Herr sagte, die kleinen Jungen schienen es nicht so sehr zu kümmern"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 96
+  }
+}

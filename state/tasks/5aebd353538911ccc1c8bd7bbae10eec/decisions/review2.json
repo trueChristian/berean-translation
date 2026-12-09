@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "location": "Párrafo sobre el yugo y los tiempos difíciles",
+      "severity": "major",
+      "source_quote": "“a double yoke that will allow Him to walk beside us, thus, helping us learn to pull through the tough times, just like He did.”",
+      "suggested_fix": "Reemplazar «un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a superar los tiempos difíciles, tal como lo hizo él» por «un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a tirar de él en los tiempos difíciles, tal como él lo hizo»; mantener explícita la imagen de tirar del yugo.",
+      "translation_quote": "«un yugo doble que le permitirá caminar a nuestro lado y ayudarnos así a aprender a superar los tiempos difíciles, tal como lo hizo él»"
+    },
+    {
+      "location": "Párrafo sobre el reposo y la paz",
+      "severity": "major",
+      "source_quote": "“While we all desire to be prudent in this world, there is a point that we must lay it aside as our God did.”",
+      "suggested_fix": "Cambiar «debemos dejarlo de lado, como lo hizo nuestro Dios» por «debemos dejar de lado nuestra prudencia, tal como Dios dejó de lado sus obras»; el antecedente es la prudencia, y la comparación alude al reposo de Dios mencionado en Hebreos 4:10.",
+      "translation_quote": "«Aunque todos deseamos ser prudentes en este mundo, llega un momento en que debemos dejarlo de lado, como lo hizo nuestro Dios»"
+    },
+    {
+      "location": "Párrafo sobre el trabajo y el descanso",
+      "severity": "major",
+      "source_quote": "“the best offerings of the day. The fragrance of the lilac bush, the beauty of the magnificent sunset, and the song of the rose-breasted grosbeak must all be observed.”",
+      "suggested_fix": "Sustituir «Hay que contemplar el aroma del lilo» por «Hay que percibir el aroma del arbusto de lilas»; el original nombra el arbusto y su fragancia, no una sola flor ni solo su contemplación.",
+      "translation_quote": "«Debemos relajarnos y tomarnos el tiempo para respirar profundamente las mejores ofrendas del día. Hay que contemplar el aroma del lilo, la belleza de la magnífica puesta de sol y el canto del picogrueso pechirrosado»"
+    },
+    {
+      "location": "Párrafo sobre el yugo fácil y la presión",
+      "severity": "major",
+      "source_quote": "“The promised easy yoke is not to be redeemed by the minimal amount of pressure we experience, but in our learned response to manage that pressure.”",
+      "suggested_fix": "Cambiar «no se obtiene mediante la mínima presión que experimentamos» por «no consiste en experimentar la menor presión posible»; aquí «redeemed» expresa que el yugo no se consigue por tener una carga mínima, sino por aprender a responder a la presión.",
+      "translation_quote": "«El yugo fácil prometido no se obtiene mediante la mínima presión que experimentamos, sino mediante la respuesta que aprendemos a dar para manejar esa presión»"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}

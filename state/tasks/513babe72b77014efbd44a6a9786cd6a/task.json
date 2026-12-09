@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,39 @@
         },
         "total_tokens": 9380
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 657,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 512,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 6640,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 5537,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 7297
+      }
     }
   ],
   "failure_kind": "structured_response",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[42]: source /article[1]/p[15] ('end', 'p'); translation /article[1]/p[15]/em[1] ('start', 'em', ())",
-      "translation_quote": ""
+      "location": "Paragraphs beginning “Acredito que há uma razão...” and “Os nativos da nossa igreja...”",
+      "severity": "minor",
+      "source_quote": "“a church for the natives to go to” / “The natives in our church here in Haiti”",
+      "suggested_fix": "Use “haitianos locais” or “haitianos” in both places to convey the source’s reference to local Haitians without suggesting Indigenous identity.",
+      "translation_quote": "“uma igreja à qual os nativos possam ir” / “Os nativos da nossa igreja aqui no Haiti”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:56+00:00",
   "id": "513babe72b77014efbd44a6a9786cd6a",
   "issue_id": "788c32b7-cf6d-5b87-a325-a8acfd2f6fc5",
   "language": "por",
@@ -148,9 +168,11 @@
     }
   },
   "protected": false,
+  "quality_score": 98,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/9e76f52250f987f6d21c282300a61050bc7afd4c26e3b8ea1dae61430e34511e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +188,7 @@
     "total_reserved_usd": 0.08914,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 2,
   "translation_key": "a0efcb8c9fd98ac7e169583482a626549bcd7194a214394355053c25b3621780",
   "translation_model_actual": "gpt-6-luna"

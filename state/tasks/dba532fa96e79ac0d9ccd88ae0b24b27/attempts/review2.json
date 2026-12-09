@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Second letter, age sentence\",\"severity\":\"minor\",\"source_quote\":\"I am a young lady turning 18 on the 29th of this month.\",\"suggested_fix\":\"Sono una giovane donna e compirò 18 anni il 29 di questo mese.\",\"translation_quote\":\"Sono una giovane donna e compirò 18 anni il 29º di questo mese.\"}],\"findings_complete\":true,\"passed\":true,\"score\":99}",
+    "content_bytes": 369,
+    "content_evidence_truncated": false,
+    "content_sha256": "8a73e803c416a7de22c607541e77c7cbb9d582d54861b12de11667d29f16849f",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 622,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4288,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3185,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 4910
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

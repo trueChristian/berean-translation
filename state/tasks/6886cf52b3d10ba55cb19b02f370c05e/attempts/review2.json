@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:58+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Section “Ensanchando el camino,” paragraph beginning “Escuché un elocuente discurso”\",\"severity\":\"major\",\"source_quote\":\"“an Indian chief in the line of succession from the famous Powhatan”\",\"suggested_fix\":\"Replace «descendiente directo» with «que formaba parte de la línea sucesoria del famoso Powhatan» to avoid asserting direct descent.\",\"translation_quote\":\"“un jefe indígena estadounidense, descendiente directo del famoso Powhatan”\"}],\"findings_complete\":true,\"passed\":false,\"score\":95}",
+    "content_bytes": 542,
+    "content_evidence_truncated": false,
+    "content_sha256": "0bee252f473b0b217c760c8799c168ff71c21cf32839f3f1b178c61eb7121982",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 846,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 709,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8400,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7297,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9246
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

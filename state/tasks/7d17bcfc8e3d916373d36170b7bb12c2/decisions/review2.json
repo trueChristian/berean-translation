@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "title",
+      "severity": "minor",
+      "source_quote": "Precious Letters from Our Readers",
+      "suggested_fix": "Драгоценные письма наших читателей",
+      "translation_quote": "Дорогие письма наших читателей"
+    },
+    {
+      "location": "HTML, paragraph beginning «Пишу короткую записку»",
+      "severity": "minor",
+      "source_quote": "You could hear a pin drop.",
+      "suggested_fix": "Стояла такая тишина, что было слышно, как упадёт булавка.",
+      "translation_quote": "Можно было услышать, как падает булавка."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

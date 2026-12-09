@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "c3373d4c-a28a-4597-ad2f-09f578ff6381",
+    "response_id": "chatcmpl-EtEKG9vMo0UEVjc97blH0LwrGeI69",
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 745,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8795,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7692,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9698
+    }
+  },
+  "received_at": "2026-12-09T16:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML, paragraph 3",
+        "severity": "major",
+        "source_quote": "“the corrupted nature of the unregenerate and unsanctified human heart”",
+        "suggested_fix": "Ändra ”det oomvända och osantade människohjärtat” till ”det oomvända och icke-helgade människohjärtat” (eller en annan korrekt svensk återgivning av ”unsanctified”).",
+        "translation_quote": "“den fördärvade naturen i det oomvända och osantade människohjärtat”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

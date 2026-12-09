@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "fa333d1e-973f-4981-a7a1-c0c84530c896",
+    "response_id": "chatcmpl-EtEKEPwV4rRIjkRkt50XtKJyNn1Sr",
+    "usage": {
+      "completion_tokens": 970,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 776,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9185,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8082,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10155
+    }
+  },
+  "received_at": "2026-12-09T16:52:56+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “जहाँ तक मेरी जानकारी है...”",
+        "severity": "major",
+        "source_quote": "“trying to study out whether Christ would take the cold steel and thrust it through the vitals of His fellow man”",
+        "suggested_fix": "...और कहता है कि उसने सेना के शिविर में बैठकर <strong>यह समझने की कोशिश की कि क्या मसीह ठंडी इस्पाती संगीन लेकर अपने साथी मनुष्य के शरीर के भीतरी अंगों में घोंपेंगे!!</strong>",
+        "translation_quote": "<strong>यह समझने की कोशिश की कि क्या मसीह ठंडी इस्पाती संगीन लेकर उसे अपने साथी मनुष्य के शरीर के भीतरी अंगों में घोंपेंगे!!</strong>"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

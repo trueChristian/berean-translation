@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "06f44df3-c811-4d14-9c71-aebbd3113c0f",
+    "response_id": "chatcmpl-EtEJ6Uzbbe0NeSIK5qVl8FClkReYP",
+    "usage": {
+      "completion_tokens": 1068,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 948,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8758,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "total_tokens": 9826
+    }
+  },
+  "received_at": "2026-12-09T16:52:59+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Broadening the path, paragraph ending “But you see, we must make a way for these.”",
+        "severity": "minor",
+        "source_quote": "“But you see, we must make a way for these.”",
+        "suggested_fix": "«Но вы же видите: для них нужно проложить путь»",
+        "translation_quote": "«Но вы же видите: для них нужно найти выход»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

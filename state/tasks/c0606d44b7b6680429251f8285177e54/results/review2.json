@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "3d0341a8-ec44-4072-98df-9fbcf1421a11",
+    "response_id": "chatcmpl-EtEKH2l171UQz9XMPUtXpF2EHCUqT",
+    "usage": {
+      "completion_tokens": 948,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 620,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 13392,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 12289,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14340
+    }
+  },
+  "received_at": "2026-12-09T16:53:05+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraf yang mengutip Matius",
+        "severity": "major",
+        "source_quote": "“for out of the abundance of the heart the mouth speaketh.” (Matt. 12:24)",
+        "suggested_fix": "Ubah rujukannya menjadi “(Mat. 12:24)” agar sesuai dengan rujukan yang tercetak di sumber.",
+        "translation_quote": "“Karena yang diucapkan mulut meluap dari hati.” (Mat. 12:34)"
+      },
+      {
+        "location": "Paragraf nubuat tentang Babel",
+        "severity": "major",
+        "source_quote": "“make bare the leg”",
+        "suggested_fix": "Ganti “perlihatkanlah betismu” dengan “perlihatkanlah kakimu” agar tidak mempersempit bagian tubuh yang dimaksud dalam kutipan.",
+        "translation_quote": "“…singkapkanlah rambutmu, perlihatkanlah betismu, singkapkanlah pahamu.”"
+      },
+      {
+        "location": "Paragraf nubuat tentang Babel",
+        "severity": "major",
+        "source_quote": "“I will not meet thee as a man.”",
+        "suggested_fix": "Terjemahkan frasa ini dengan makna “Aku tidak akan menghadapimu sebagai manusia” atau padanan yang mempertahankan makna sumber; jangan menggantinya dengan pernyataan bahwa Allah tidak akan menyayangkan siapa pun.",
+        "translation_quote": "“Aku akan mengadakan pembalasan dan tidak menyayangkan seorang pun.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

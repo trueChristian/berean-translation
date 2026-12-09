@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML: ordered list, item 3",
+      "severity": "minor",
+      "source_quote": "“all authority—home, church, school, and civil.”",
+      "suggested_fix": "“가정, 교회, 학교, 정부 등 모든 권위”처럼 ‘civil’을 국가·정부의 권위라는 뜻으로 옮겨 주세요.",
+      "translation_quote": "“가정, 교회, 학교, 시민 권위 등 모든 권위”"
+    }
+  ],
+  "outcome": "complete",
+  "reason": null,
+  "stage": "terminal"
+}

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "faccf1f1-5f46-4f0c-acb6-5ee15ecabcbd",
+    "response_id": "chatcmpl-EtEJ5wn1sOSZOMd7w2xop9Slmklah",
+    "usage": {
+      "completion_tokens": 637,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8761,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7658,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9398
+    }
+  },
+  "received_at": "2026-12-09T16:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Paragraph beginning “Etter pinse salvelse”",
+        "severity": "minor",
+        "source_quote": "After the Pentecostal anointing, they were established in the Gospel of nonresistance",
+        "suggested_fix": "Etter pinsevekkelsens salvelse ble de grunnfestet i evangeliet om ikke-motstand;",
+        "translation_quote": "Etter pinse salvelse ble de grunnfestet i evangeliet om ikke-motstand;"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

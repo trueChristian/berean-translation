@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:57+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Progress or Success, paragraph 1\",\"severity\":\"major\",\"source_quote\":\"“Each false convert that is added to an already adulterated work”\",\"suggested_fix\":\"Replace “ہر جھوٹا نوخیز” with “ہر ایسا شخص جو بظاہر ایمان لایا ہو مگر حقیقتاً نجات یافتہ نہ ہو” to convey “false convert.”\",\"translation_quote\":\"“پہلے ہی بگڑے ہوئے کام میں شامل ہونے والا ہر جھوٹا نوخیز”\"},{\"location\":\"Heading “Visitation” and its paragraph\",\"severity\":\"major\",\"source_quote\":\"“the concept of God visiting His people”; “A Divine Visitation”; “A Visitation from On High”\",\"suggested_fix\":\"Change the heading “ملاقات” to “الٰہی آمد” and render “خدا کے اپنی قوم کی ملاقات” as “خدا کا اپنی قوم کے پاس آنا”; translate the listed “Visitation” phrases using “آمد” rather than “ملاقات.”\",\"translation_quote\":\"“ملاقات”; “خدا کے اپنی قوم کی ملاقات”; “الٰہی ملاقات”; “بلندی سے ایک ملاقات”\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 1229,
+    "content_evidence_truncated": false,
+    "content_sha256": "26eabb09adac07e4ef9b915d9274bf9d49949fab54656693ecc7ca3b1262db4d",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 629,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8390,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7287,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9293
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

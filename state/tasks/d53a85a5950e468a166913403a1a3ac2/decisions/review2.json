@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Final poem and preceding paragraph",
+      "severity": "minor",
+      "source_quote": "“It is the word SEMINAR.” The poem’s lines begin S, E, M, I, N, A, R.",
+      "suggested_fix": "Make the poem’s initial letters spell the stated word or acronym. For example, preserve “SEMINAR” as the acrostic and translate each line’s meaning into Greek.",
+      "translation_quote": "«Είναι η λέξη “ΣΕΜΙΝΑΡΙΟ”»; the poem’s lines begin Τ, Ε, Α, Ε, Ν, Δ, Α."
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:51+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Werk section, final quoted title\",\"severity\":\"major\",\"source_quote\":\"“The Late Happy Work of the Spirit of God.”\",\"suggested_fix\":\"“Het recente blijde werk van de Geest van God.”\",\"translation_quote\":\"‘Het Laatste Blijde Werk van de Geest van God’\"},{\"location\":\"Vervulling section heading\",\"severity\":\"minor\",\"source_quote\":\"Fullness\",\"suggested_fix\":\"Volheid\",\"translation_quote\":\"Vervulling\"},{\"location\":\"Vernieuwing section, final sentence\",\"severity\":\"minor\",\"source_quote\":\"“cabin fever”\",\"suggested_fix\":\"Use a Dutch expression for the restlessness or frustration caused by being cooped up indoors, for example: ‘opgesloten-zijn-frustratie’.\",\"translation_quote\":\"‘winterdepressie’\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 794,
+    "content_evidence_truncated": false,
+    "content_sha256": "038cc8d7d748f96a9668514eda55b6d7e651386d4d35e17a41a8222ee8f837bd",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 851,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 645,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 7852,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 6749,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 8703
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

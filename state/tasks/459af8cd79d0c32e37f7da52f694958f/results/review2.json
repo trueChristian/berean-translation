@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "155d45a2-606a-40cd-b400-671541b4f485",
+    "response_id": "chatcmpl-EtEJo4ad5vTXwXQtRbTPqTPE3nCRP",
+    "usage": {
+      "completion_tokens": 1432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1189,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26167
+    }
+  },
+  "received_at": "2026-12-09T16:52:54+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "The preacher, quoted illustration about laurel",
+        "severity": "major",
+        "source_quote": "“It blooms forth in the desire to be admired for beauty”",
+        "suggested_fix": "“Она проявляется в желании, чтобы тобой восхищались за красоту”",
+        "translation_quote": "«Он проявляется в желании восхищать красотой»"
+      },
+      {
+        "location": "Underground Railroad, heading",
+        "severity": "minor",
+        "source_quote": "Underground Railroad",
+        "suggested_fix": "Подземная железная дорога",
+        "translation_quote": "Подпольная железная дорога"
+      },
+      {
+        "location": "Opening scene, paragraph beginning “OK, son”",
+        "severity": "minor",
+        "source_quote": "“his quick gait belying his own excitement at the news”",
+        "suggested_fix": "«его быстрая походка выдавала волнение, вызванное новостью»",
+        "translation_quote": "«его быстрая походка скрывает волнение, вызванное новостью»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

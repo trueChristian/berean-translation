@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:46+00:00",
   "events": [
@@ -48,18 +47,47 @@
         },
         "total_tokens": 40539
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 937,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 647,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 26205,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 25102,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 27142
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[197]: source /article[1]/aside[1]/p[4]/em[1]/u[1] ('start', 'u', ()); translation /article[1]/aside[1]/p[4]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Title, heading “Dying at his post,” poem, and closing paragraphs",
+      "severity": "major",
+      "source_quote": "“He Died at His Post”; “he died at his post”",
+      "suggested_fix": "Translate the recurring phrase as “अपने कर्तव्य पर प्राण दिए” or an equivalent expressing that he died while carrying out his duty, not at a physical workplace. Apply consistently in the title, heading, poem, and closing lines.",
+      "translation_quote": "“वह अपने कार्यस्थल पर मरा”; “अपने कार्यस्थल पर मृत्यु”; “वह अपने कार्यस्थल पर मरे”"
+    },
+    {
+      "location": "Paragraphs describing visitors and the mountain people",
+      "severity": "major",
+      "source_quote": "“Visitors in the ‘hollers’ of the Virginia mountains were rare”; “their hidden ‘hollers’”",
+      "suggested_fix": "Replace “खाइयों” with a term for secluded mountain valleys or hollows, such as “दूरस्थ पहाड़ी घाटियों,” in both places.",
+      "translation_quote": "“वर्जीनिया के पहाड़ों की ‘खाइयों’ में आने वाले मेहमान विरले ही होते थे”; “अपने छिपे हुए ‘खाइयों’ में”"
     }
   ],
+  "finished_at": "2026-12-09T16:52:50+00:00",
   "id": "139bf8b1e71d63a607492fb4f1bc01ad",
   "issue_id": "7b66dc2b-492e-5b1f-8104-be30583e6f80",
   "language": "hin",
@@ -148,9 +176,11 @@
     }
   },
   "protected": false,
+  "quality_score": 90,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/904c048edebdec29b9034e7b596cb1da7f5ff554fbdc821ebcb7f31eee708b7e.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +196,7 @@
     "total_reserved_usd": 0.13867,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "a3b0a00deb134fb89d39ee5e44a6022c9c017d6650aa8d079ae1240a2237c1a6",
   "translation_model_actual": "gpt-6-luna"

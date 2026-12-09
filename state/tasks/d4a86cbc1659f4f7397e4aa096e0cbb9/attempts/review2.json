@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:07+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"HTML, paragraph beginning «Como muchas otras enseñanzas…»; quotation from 1 Pedro 3:3-5\",\"severity\":\"major\",\"source_quote\":\"“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel”\",\"suggested_fix\":\"Replace «peinados ostentosos, adornos de oro o vestidos lujosos» with a faithful rendering of the printed quotation, such as «trenzarse el cabello, llevar adornos de oro o ponerse vestidos»; retain the rest of the quotation and its structure.\",\"translation_quote\":\"«Que vuestro adorno no sea el externo: peinados ostentosos, adornos de oro o vestidos lujosos»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 724,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1f3f02153c4500e2b166eb0f9c375bfd73b62378adb9da584bbacb25557e4cc",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 767,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 568,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12959,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11856,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13726
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

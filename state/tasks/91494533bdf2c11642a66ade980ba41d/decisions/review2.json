@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "पहला उत्तर, कलीसिया शुरू करने वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "a church that I am pastoring",
+      "suggested_fix": "जिसकी मैं पास्टरी करता हूँ",
+      "translation_quote": "एक कलीसिया शुरू की है जिसकी मैं पास्टराई करता हूँ"
+    },
+    {
+      "location": "शॉर्ट्स और टी-शर्ट वाला अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "today most Haitian Christians won’t wear shorts or tee shirts?",
+      "suggested_fix": "आज हैती के अधिकांश मसीही शॉर्ट्स या टी-शर्ट नहीं पहनते?",
+      "translation_quote": "आज अधिकांश हैती के मसीही शॉर्ट्स या टी-शर्ट नहीं पहनेंगे?"
+    },
+    {
+      "location": "अंतिम अनुच्छेद",
+      "severity": "minor",
+      "source_quote": "men and women who are confident in what they have",
+      "suggested_fix": "ऐसे स्त्री-पुरुष चाहिए जिन्हें अपने विश्वास पर भरोसा हो",
+      "translation_quote": "हमें ऐसे स्त्री-पुरुष चाहिए जिन्हें अपनी प्राप्त बातों पर भरोसा हो"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

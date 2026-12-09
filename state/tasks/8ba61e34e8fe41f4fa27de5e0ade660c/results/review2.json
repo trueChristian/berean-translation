@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "f8bd41b3-ac8c-4f56-98aa-00eb4d80ee3d",
+    "response_id": "chatcmpl-EtEJxiN2kVy9hDur3d6dD5nAesESZ",
+    "usage": {
+      "completion_tokens": 142,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 17462,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 16359,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 17604
+    }
+  },
+  "received_at": "2026-12-09T16:53:01+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "शीर्षक; अनुच्छेद «मसीह के बजाय अपना प्रचार करना»",
+        "severity": "major",
+        "source_quote": "“We have preached ourselves, not Christ.”",
+        "suggested_fix": "अनुच्छेद में “हमने मसीह का नहीं, अपना प्रचार किया है” रखें; शीर्षक को भी “मसीह के बजाय अपना प्रचार करना” करें।",
+        "translation_quote": "शीर्षक: “मसीह के बजाय अपना प्रचार करना”; अनुच्छेद: “हमने मसीह का नहीं, अपना प्रचार किया है।”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

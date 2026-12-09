@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML, first blockquote, Luke 4:18–19",
+      "severity": "major",
+      "source_quote": "“he hath sent me to heal the brokenhearted, to preach deliverance to the captives”",
+      "suggested_fix": "Sett inn etter «han har sendt meg»: «for å lege dem som har et knust hjerte», slik at den utelatte delen av sitatet også kommer med.",
+      "translation_quote": "«han har sendt meg for å forkynne at fanger skal få frihet»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

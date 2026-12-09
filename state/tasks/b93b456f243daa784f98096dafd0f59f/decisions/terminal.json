@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraf 3, kutipan Mat. 28:19",
+      "severity": "major",
+      "source_quote": "“Go ye therefore, and teach all nations, baptizing them in the name of the Father”",
+      "suggested_fix": "Ubah bagian awal kutipan menjadi: “Karena itu, pergilah dan ajarlah semua bangsa, baptislah mereka dalam nama Bapa”",
+      "translation_quote": "“Karena itu, pergilah dan jadikanlah semua bangsa murid-Ku, baptislah mereka dalam nama Bapa”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

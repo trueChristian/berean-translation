@@ -1,0 +1,59 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "eb208248-8389-46d7-b2e4-866589fee032",
+    "response_id": "chatcmpl-EtEJ6CaGNybNEiVbBn51TmE5IIpLT",
+    "usage": {
+      "completion_tokens": 966,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4491,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3388,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5457
+    }
+  },
+  "received_at": "2026-12-09T16:53:00+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "HTML blockquote, 5 Mosebok 7,26",
+        "severity": "major",
+        "source_quote": "“lest thou be a cursed thing like it” … “for it is a cursed thing”",
+        "suggested_fix": "Bytt «bannlyst» med en formulering som bevarer betydningen «forbannet», for eksempel: «så du ikke blir forbannet på samme måte som det» … «for det er en forbannet ting».",
+        "translation_quote": "«så du ikke blir bannlyst på samme måte som det» … «for det er bannlyst»"
+      },
+      {
+        "location": "HTML blockquote, Esekiel 20,7",
+        "severity": "major",
+        "source_quote": "“Cast ye away every man the abominations of his eyes”",
+        "suggested_fix": "Gjengi «abominations» som «avskyelige ting» eller tilsvarende, uten å snevre det inn til avguder: «Kast bort hver og en de avskyelige tingene dere har for øynene».",
+        "translation_quote": "«Kast bort hver og en de avskyelige avgudene som dere har for øynene»"
+      },
+      {
+        "location": "Punktliste, punkt 3",
+        "severity": "major",
+        "source_quote": "“all authority—home, church, school, and civil.”",
+        "suggested_fix": "Erstatt «i samfunnet» med «overfor sivile myndigheter» eller «overfor myndighetene», slik at henvisningen til sivil autoritet kommer fram.",
+        "translation_quote": "«hjemme, i kirken, på skolen og i samfunnet»"
+      },
+      {
+        "location": "Punktliste, punkt 14",
+        "severity": "major",
+        "source_quote": "“the mind-mangling machine”",
+        "suggested_fix": "Erstatt «den hjernemalende maskinen» med en formulering som uttrykker at maskinen fordreier eller ødelegger sinnet, for eksempel «den sinnsforvrengende maskinen».",
+        "translation_quote": "«den hjernemalende maskinen»"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 89
+  }
+}

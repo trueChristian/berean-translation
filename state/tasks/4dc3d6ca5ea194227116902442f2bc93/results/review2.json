@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "dc135e2b-f90f-4d67-a9e9-11c00d8c3d62",
+    "response_id": "chatcmpl-EtEJiK7yjgv11rdqDAtFkSdlzpk5t",
+    "usage": {
+      "completion_tokens": 920,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 789,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12123,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11020,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 13043
+    }
+  },
+  "received_at": "2026-12-09T16:52:55+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Final paragraph, Hebrews 10:22–24 quotation",
+        "severity": "major",
+        "source_quote": "“hold fast the profession of your faith without wavering”",
+        "suggested_fix": "Change “die belydenis van ons hoop” to “die belydenis van ons geloof” to preserve the source’s meaning.",
+        "translation_quote": "“laat ons die belydenis van ons hoop onwankelbaar vashou”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 94
+  }
+}

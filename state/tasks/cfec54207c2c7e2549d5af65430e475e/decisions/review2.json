@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Poem quotation in paragraph beginning “Nou is ek VRY!”",
+      "severity": "minor",
+      "source_quote": "“Things that once were wild alarms, cannot now disturb my rest”",
+      "suggested_fix": "“Dinge wat eens groot skrik veroorsaak het, kan nou nie my rus versteur nie”",
+      "translation_quote": "“Dinge wat eens wilde skrik was, kan nou nie my rus versteur nie”"
+    }
+  ],
+  "outcome": "quality_pass",
+  "reason": null,
+  "stage": "review2"
+}

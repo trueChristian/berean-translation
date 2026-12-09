@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Luke 4:18–19 quotation\",\"severity\":\"major\",\"source_quote\":\"he hath sent me to heal the brokenhearted, to preach deliverance to the captives\",\"suggested_fix\":\"„… er hat mich gesandt, die zerbrochenen Herzen zu heilen, den Gefangenen Befreiung … zu verkündigen …“\",\"translation_quote\":\"er hat mich gesandt, Gefangenen Befreiung und Blinden das Augenlicht zu verkündigen\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 462,
+    "content_evidence_truncated": false,
+    "content_sha256": "59f89a5fa2884da2394d2bc5072f4ba95f6bae82a8abdd9423a21902664aac22",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 713,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 574,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4922,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3819,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5635
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

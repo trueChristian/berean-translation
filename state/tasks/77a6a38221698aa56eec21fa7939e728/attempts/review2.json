@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:00+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Opening paragraph\",\"severity\":\"minor\",\"source_quote\":\"“a free flow of edification, inspiration and burden from us to you, and you to us”\",\"suggested_fix\":\"«μια ελεύθερη ροή οικοδομής, έμπνευσης και πνευματικού βάρους από εμάς προς εσάς και από εσάς προς εμάς»\",\"translation_quote\":\"“μια ελεύθερη ροή οικοδομής, έμπνευσης και ενδιαφέροντος από εμάς προς εσάς και από εσάς προς εμάς”\"}],\"findings_complete\":true,\"passed\":true,\"score\":97}",
+    "content_bytes": 637,
+    "content_evidence_truncated": false,
+    "content_sha256": "e8dd2a42819bc1497346b5c805f8c96f873cb9d2b8fa01082703f6d02d543478",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 761,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 589,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4901,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3798,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5662
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

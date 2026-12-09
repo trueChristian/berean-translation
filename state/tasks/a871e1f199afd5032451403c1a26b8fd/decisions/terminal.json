@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning «Φαίνεται σαφές ότι το καλβινιστικό σφάλμα…»",
+      "severity": "major",
+      "source_quote": "How could John Calvin rest after having Servetus slowly tortured to death by fire?",
+      "suggested_fix": "Πώς μπόρεσε ο Ιωάννης Καλβίνος να ησυχάσει, αφού είχε φροντίσει να βασανιστεί αργά μέχρι θανάτου στην πυρά ο Σερβέτος;",
+      "translation_quote": "Πώς μπόρεσε ο Ιωάννης Καλβίνος να ησυχάσει, αφού είχε βασανίσει αργά μέχρι θανάτου τον Σερβέτο στη φωτιά;"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

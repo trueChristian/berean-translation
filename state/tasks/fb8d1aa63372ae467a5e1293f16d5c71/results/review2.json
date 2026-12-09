@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "cbb0deda-1e43-4ead-965f-6b3f77be6cba",
+    "response_id": "chatcmpl-EtEJqpYkqiKb5aFP8M14VGY7c5VTi",
+    "usage": {
+      "completion_tokens": 102,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 0,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4900,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 3797,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 5002
+    }
+  },
+  "received_at": "2026-12-09T16:53:11+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "正文第3段（关于救恩磁带）",
+        "severity": "major",
+        "source_quote": "I remember wondering if even the Lord could help me…",
+        "suggested_fix": "我记得自己当时在想，主是否也能帮助我……",
+        "translation_quote": "我记得自己当时在想，连主也能帮助我吗……"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

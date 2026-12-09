@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:09+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Stanza 1, line 1\",\"severity\":\"minor\",\"source_quote\":\"God hath not promised skies always blue,\",\"suggested_fix\":\"God heeft geen luchten beloofd die altijd blauw zijn,\",\"translation_quote\":\"God heeft geen luchten beloofd, altijd blauw,\"}],\"findings_complete\":true,\"passed\":true,\"score\":98}",
+    "content_bytes": 313,
+    "content_evidence_truncated": false,
+    "content_sha256": "b8077deca91a7696c8a8d8c7b943aacef37b40406b1b013faf0f5c54354b1aad",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1877,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 774,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2459
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

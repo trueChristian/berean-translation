@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "cf37296c71e841e4986ace9d35ee0bb5",
   "campaign": "auto-6b746399947b0029d1cb60e16e7f970748d57c54131a2f28a8fe95625b5c9979",
   "created_at": "2026-12-04T10:43:48+00:00",
   "events": [
@@ -48,18 +47,54 @@
         },
         "total_tokens": 19952
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review2",
+      "usage": {
+        "completion_tokens": 897,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 478,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 13359,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 12256,
+          "cached_tokens": 1100
+        },
+        "total_tokens": 14256
+      }
     }
   ],
-  "failure_kind": "structured_response",
+  "failure": "Final review failed; a recovery continuation must pass admission",
+  "failure_kind": "quality_rejection",
   "findings": [
     {
-      "location": "HTML/metadata contract",
-      "severity": "critical",
-      "source_quote": "",
-      "suggested_fix": "HTML structure, IDs, links, or immutable attributes changed; first difference at signature[132]: source /article[1]/p[21]/em[1]/strong[1] ('start', 'strong', ()); translation /article[1]/p[21]/em[1] ('end', 'em')",
-      "translation_quote": ""
+      "location": "Paragraph beginning “То же можно сказать и о нашей речи”",
+      "severity": "major",
+      "source_quote": "“for out of the abundance of the heart the mouth speaketh.” (Matt. 12:24)",
+      "suggested_fix": "Исправить ссылку на напечатанную в оригинале: «(Мф. 12:24)».",
+      "translation_quote": "«ибо от избытка сердца говорят уста» (Мф. 12:34)."
+    },
+    {
+      "location": "Раздел «4. Целомудрие»",
+      "severity": "major",
+      "source_quote": "In Titus 2:4, the older women are instructed to “Teach the young women to be sober (sophrosune).”",
+      "suggested_fix": "Передать приведенную в оригинале мысль о наставлении молодых женщин в целомудрии, например: «В Титу 2:4 старшим женщинам велено учить молодых женщин целомудрию (софросюне)».",
+      "translation_quote": "В Титу 2:4 старшим женщинам велено «вразумлять молодых любить мужей, любить детей»."
+    },
+    {
+      "location": "Абзац с цитатой из 1 Петра 3:3–5",
+      "severity": "major",
+      "source_quote": "“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel”",
+      "suggested_fix": "Перевести цитату, сохранив упоминание самого облачения, например: «Да будет украшением вашим не внешнее украшение — плетение волос, ношение золота или надевание одежд…»",
+      "translation_quote": "«Да будет украшением вашим не внешнее плетение волос, не золотые уборы или нарядность в одежде»"
     }
   ],
+  "finished_at": "2026-12-09T16:53:04+00:00",
   "id": "b111c76d4d64e3bf7c8273c724f403c8",
   "issue_id": "7e3000e6-c929-4986-9686-cde275f7c685",
   "language": "rus",
@@ -148,9 +183,11 @@
     }
   },
   "protected": false,
+  "quality_score": 88,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/24128ffd3f82f89d06fc444173a61ffa7cced6c578d02f384d48ddf4c3bca17b.json",
   "stage": "review2",
   "stage_budget": {
@@ -166,7 +203,7 @@
     "total_reserved_usd": 0.128916,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "not_ready",
   "translation_attempts": 2,
   "translation_key": "80048c7061ff286302d94a845c497f5df4f812ed1a62af41283eae3b29690200",
   "translation_model_actual": "gpt-6-luna"

@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "2d7eaaba-d7b0-4a46-bb65-17fe9e9766f7",
+    "response_id": "chatcmpl-EtEtV2KRr5G3qSt3BKUF8HhLTpASg",
+    "usage": {
+      "completion_tokens": 582,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 490,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1877,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 774,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 2459
+    }
+  },
+  "received_at": "2026-12-09T16:53:09+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Stanza 1, line 1",
+        "severity": "minor",
+        "source_quote": "God hath not promised skies always blue,",
+        "suggested_fix": "God heeft geen luchten beloofd die altijd blauw zijn,",
+        "translation_quote": "God heeft geen luchten beloofd, altijd blauw,"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 98
+  }
+}

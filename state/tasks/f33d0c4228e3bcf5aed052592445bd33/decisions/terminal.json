@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Main paragraph containing Matthew 28:19–20",
+      "severity": "major",
+      "source_quote": "“Go ye therefore, and teach all nations, baptizing them...”",
+      "suggested_fix": "“Gaan dan heen en onderrig al die nasies, doop hulle...”",
+      "translation_quote": "“Gaan dan heen, maak dissipels van al die nasies, en doop hulle...”"
+    },
+    {
+      "location": "Second quotation from Martyrs Mirror",
+      "severity": "minor",
+      "source_quote": "“he caused them to be burned to powder”",
+      "suggested_fix": "“het hy hulle laat verbrand totdat hulle tot poeier verbrand was”",
+      "translation_quote": "“het hy hulle laat verbrand totdat hulle tot as was”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

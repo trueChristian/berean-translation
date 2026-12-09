@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "জাগরণ অনুচ্ছেদ",
+      "severity": "major",
+      "source_quote": "“when many believers are revived many unregenerate are awakened.”",
+      "suggested_fix": "“যখন বহু বিশ্বাসী পুনর্জাগ্রত হন, তখন বহু অ-পুনর্জাত ব্যক্তি জাগ্রত হন।”",
+      "translation_quote": "“বহু বিশ্বাসী যখন পুনর্জাগ্রত হন, তখন বহু অনুত্পন্ন ব্যক্তি জাগ্রত হন।”"
+    },
+    {
+      "location": "সাক্ষাৎ অনুচ্ছেদ, তালিকার প্রথম অভিব্যক্তি",
+      "severity": "major",
+      "source_quote": "“Days of the Right Hand of the Most High”",
+      "suggested_fix": "“সর্বোচ্চের ডান হাতের দিনগুলো”",
+      "translation_quote": "“সর্বোচ্চের দক্ষিণ হস্তের দিনগুলো”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "Paragraph beginning “То же можно сказать и о нашей речи”",
+      "severity": "major",
+      "source_quote": "“for out of the abundance of the heart the mouth speaketh.” (Matt. 12:24)",
+      "suggested_fix": "Исправить ссылку на напечатанную в оригинале: «(Мф. 12:24)».",
+      "translation_quote": "«ибо от избытка сердца говорят уста» (Мф. 12:34)."
+    },
+    {
+      "location": "Раздел «4. Целомудрие»",
+      "severity": "major",
+      "source_quote": "In Titus 2:4, the older women are instructed to “Teach the young women to be sober (sophrosune).”",
+      "suggested_fix": "Передать приведенную в оригинале мысль о наставлении молодых женщин в целомудрии, например: «В Титу 2:4 старшим женщинам велено учить молодых женщин целомудрию (софросюне)».",
+      "translation_quote": "В Титу 2:4 старшим женщинам велено «вразумлять молодых любить мужей, любить детей»."
+    },
+    {
+      "location": "Абзац с цитатой из 1 Петра 3:3–5",
+      "severity": "major",
+      "source_quote": "“Whose adorning let it not be that outward adorning of plaiting the hair, and of wearing of gold, or of putting on of apparel”",
+      "suggested_fix": "Перевести цитату, сохранив упоминание самого облачения, например: «Да будет украшением вашим не внешнее украшение — плетение волос, ношение золота или надевание одежд…»",
+      "translation_quote": "«Да будет украшением вашим не внешнее плетение волос, не золотые уборы или нарядность в одежде»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

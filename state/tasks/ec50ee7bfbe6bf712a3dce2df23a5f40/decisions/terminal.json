@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "location": "অনুচ্ছেদ ১১: বেত্রদণ্ড প্রসঙ্গে",
+      "severity": "major",
+      "source_quote": "“the use of the rod is a wonderful act of love to our children”",
+      "suggested_fix": "“বেত্রদণ্ডের ব্যবহার আমাদের সন্তানদের প্রতি ভালোবাসার এক চমৎকার কাজ”",
+      "translation_quote": "“বেত্রদণ্ডের প্রয়োগ আমাদের সন্তানদের প্রতি ভালোবাসার এক চমৎকার কাজ”"
+    },
+    {
+      "location": "অনুচ্ছেদ ১২: ‘godly spanking’ বর্ণনা",
+      "severity": "major",
+      "source_quote": "“how to give a ‘godly spanking.’ He calls it a ‘sacred exercise.’”",
+      "suggested_fix": "“‘ঈশ্বরভীরুভাবে চড় মারা’ কীভাবে দিতে হয়… তিনি একে ‘পবিত্র অনুশীলন’ বলেন।”",
+      "translation_quote": "“‘ঈশ্বরভীরু চড় মারা’ কীভাবে দিতে হয়… তিনি একে ‘পবিত্র অনুশীলন’ বলেন।”"
+    },
+    {
+      "location": "অনুচ্ছেদ ১২: শাস্তিদানের সংজ্ঞা",
+      "severity": "major",
+      "source_quote": "“Chastisement is not judgment meted out for wrongdoing. It is correction for wrongdoing with future conduct in mind.”",
+      "suggested_fix": "“শাস্তিদান হলো না অন্যায়ের জন্য দেওয়া বিচার; এটি ভবিষ্যৎ আচরণের কথা মাথায় রেখে অন্যায়ের সংশোধন।”",
+      "translation_quote": "“শাস্তিদান হলো না অন্যায়ের জন্য দেওয়া বিচার; এটি ভবিষ্যৎ আচরণের কথা মাথায় রেখে অন্যায়ের সংশোধন।”"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

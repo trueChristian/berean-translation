@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "71f96fad-6e20-4566-8ebd-21bf94c03e59",
+    "response_id": "chatcmpl-EtEJN0rKeMJ2dlvWFofDjJxZqeoCO",
+    "usage": {
+      "completion_tokens": 1035,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 716,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 12977,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 11874,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 14012
+    }
+  },
+  "received_at": "2026-12-09T16:53:03+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo sobre o julgamento da Babilônia",
+        "severity": "major",
+        "source_quote": "“...uncover thy locks, make bare the leg, uncover the thigh.”",
+        "suggested_fix": "Substitua a citação por uma tradução fiel apenas do trecho citado na fonte: “...descobre os teus cabelos, mostra a perna, descobre a coxa.”",
+        "translation_quote": "“descobre a cabeça, descalça os pés, descobre as pernas, passa os rios.”"
+      },
+      {
+        "location": "Parágrafo “Sim... e quanto aos homens?”, citação de João 21:7",
+        "severity": "major",
+        "source_quote": "“Now when Simon Peter heard that it was the Lord, he girt his fisher’s coat unto him, (for he was naked,) and did cast himself into the sea.”",
+        "suggested_fix": "Remova a oração acrescentada no início da citação e traduza somente o trecho impresso na fonte: “Quando Simão Pedro ouviu que era o Senhor, cingiu-se com a túnica (porque estava nu) e lançou-se ao mar.”",
+        "translation_quote": "“Então aquele discípulo, a quem Jesus amava, disse a Pedro: É o Senhor. E, quando Simão Pedro ouviu que era o Senhor, cingiu-se com a túnica (porque estava nu) e lançou-se ao mar.”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

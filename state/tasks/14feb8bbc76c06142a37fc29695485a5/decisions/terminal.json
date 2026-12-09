@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "location": "HTML list item 3",
+      "severity": "major",
+      "source_quote": "“child rebellion to all authority—home, church, school, and civil.”",
+      "suggested_fix": "Replace «المجتمع المدني» with «السلطة المدنية» to refer to civil authority, parallel to the other authorities listed.",
+      "translation_quote": "«تمرد الأطفال على كل سلطة—في البيت والكنيسة والمدرسة والمجتمع المدني.»"
+    }
+  ],
+  "outcome": "not_ready",
+  "reason": "Final review failed; a recovery continuation must pass admission",
+  "stage": "terminal"
+}

@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:53:10+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Paragraph under “Worldliness stunts the conscience,” sentence beginning “The world has not been crucified to us”\",\"severity\":\"major\",\"source_quote\":\"The world has not been crucified to us, nor we unto the world\",\"suggested_fix\":\"העולם לא נצלב לנו, וגם אנחנו לא נצלבנו לעולם\",\"translation_quote\":\"העולם לא נצלב עבורנו, ואנחנו לא נצלבנו לעולם\"},{\"location\":\"Paragraph under “Too little emphasis on God’s Word,” sentence beginning “Alas!”\",\"severity\":\"major\",\"source_quote\":\"Alas! we have fainted, or at least grown “weary in welldoing.”\",\"suggested_fix\":\"אבוי! כשלנו, או לכל הפחות נעשינו „יגעים בעשיית הטוב”.\",\"translation_quote\":\"אבוי! יגענו, או לכל הפחות „לא עייפנו מעשות טוב”.\"}],\"findings_complete\":true,\"passed\":false,\"score\":91}",
+    "content_bytes": 934,
+    "content_evidence_truncated": false,
+    "content_sha256": "f41f37941140faa7810a7b765b0d26ee5cdd5ae4f0cddc509ae7d27d78bf8bc7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1248,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1014,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 16881,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 15778,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 18129
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

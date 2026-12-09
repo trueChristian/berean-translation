@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "02580b6d-5656-4602-ae3f-a639da5ad912",
+    "response_id": "chatcmpl-EtEJTssgQvjoZRFDr9LqJClhzPima",
+    "usage": {
+      "completion_tokens": 640,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 440,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 8778,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 7675,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 9418
+    }
+  },
+  "received_at": "2026-12-09T16:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "জাগরণ অনুচ্ছেদ",
+        "severity": "major",
+        "source_quote": "“when many believers are revived many unregenerate are awakened.”",
+        "suggested_fix": "“যখন বহু বিশ্বাসী পুনর্জাগ্রত হন, তখন বহু অ-পুনর্জাত ব্যক্তি জাগ্রত হন।”",
+        "translation_quote": "“বহু বিশ্বাসী যখন পুনর্জাগ্রত হন, তখন বহু অনুত্পন্ন ব্যক্তি জাগ্রত হন।”"
+      },
+      {
+        "location": "সাক্ষাৎ অনুচ্ছেদ, তালিকার প্রথম অভিব্যক্তি",
+        "severity": "major",
+        "source_quote": "“Days of the Right Hand of the Most High”",
+        "suggested_fix": "“সর্বোচ্চের ডান হাতের দিনগুলো”",
+        "translation_quote": "“সর্বোচ্চের দক্ষিণ হস্তের দিনগুলো”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 93
+  }
+}

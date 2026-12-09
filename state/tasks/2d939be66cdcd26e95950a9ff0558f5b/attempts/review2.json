@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:52+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Buenos hábitos, párrafo sobre los viajes de Nell\",\"severity\":\"major\",\"source_quote\":\"“she took him an estimated 30,000 miles in her life, equal to more than one time around the world”\",\"suggested_fix\":\"“se calcula que ella lo llevó unas 30.000 millas (unos 48.000 kilómetros) en su vida, más de una vuelta al mundo”\",\"translation_quote\":\"“se calcula que ella lo llevó unos 30.000 kilómetros en su vida, más de una vuelta al mundo”\"},{\"location\":\"Hacia las colinas, cita del diario sobre la familia pobre\",\"severity\":\"minor\",\"source_quote\":\"“about a peck of corn meal in the house and several bushels of potatoes buried in the garden”\",\"suggested_fix\":\"“unos 9 litros de harina de maíz en casa y varios bushels (de unos 35 litros cada uno) de papas enterradas en el huerto”\",\"translation_quote\":\"“alrededor de un peck de harina de maíz y varios bushels de papas enterradas en el huerto”\"},{\"location\":\"El Ferrocarril Subterráneo, párrafo sobre la visita de Abraham Funk\",\"severity\":\"minor\",\"source_quote\":\"“at 1 a.m.”; “about 11 p.m.”\",\"suggested_fix\":\"“a la 1:00 a. m.”; “hacia las 11:00 p. m.”\",\"translation_quote\":\"“a la 1:00”; “hacia las 11:00”\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1288,
+    "content_evidence_truncated": false,
+    "content_sha256": "5575b70555c96359508784c287e555d29f11c2bc06537765b1e3cf9ea01531e7",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1052,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 687,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 23752,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 22649,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 24804
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

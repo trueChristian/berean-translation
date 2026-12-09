@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T16:52:54+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"The preacher, quoted illustration about laurel\",\"severity\":\"major\",\"source_quote\":\"“It blooms forth in the desire to be admired for beauty”\",\"suggested_fix\":\"“Она проявляется в желании, чтобы тобой восхищались за красоту”\",\"translation_quote\":\"«Он проявляется в желании восхищать красотой»\"},{\"location\":\"Underground Railroad, heading\",\"severity\":\"minor\",\"source_quote\":\"Underground Railroad\",\"suggested_fix\":\"Подземная железная дорога\",\"translation_quote\":\"Подпольная железная дорога\"},{\"location\":\"Opening scene, paragraph beginning “OK, son”\",\"severity\":\"minor\",\"source_quote\":\"“his quick gait belying his own excitement at the news”\",\"suggested_fix\":\"«его быстрая походка выдавала волнение, вызванное новостью»\",\"translation_quote\":\"«его быстрая походка скрывает волнение, вызванное новостью»\"}],\"findings_complete\":true,\"passed\":false,\"score\":93}",
+    "content_bytes": 1136,
+    "content_evidence_truncated": false,
+    "content_sha256": "fe446d7f26b7b63bae91ac7326cdce07ed24df92d312759b9c9ae54974936f46",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 1432,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1189,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 24735,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 23632,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 26167
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review2",
+  "translation_attempts": 2
+}

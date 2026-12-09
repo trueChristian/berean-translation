@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "1a163d02-6b5c-4a1a-ae32-a44c07d3d5e1",
+    "response_id": "chatcmpl-EtEJ6tN5NOxxb9t16R6YBXgbSz0B1",
+    "usage": {
+      "completion_tokens": 1036,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 861,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 26943,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 25840,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 27979
+    }
+  },
+  "received_at": "2026-12-09T16:53:02+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "লরেল-সংক্রান্ত উদ্ধৃতি",
+        "severity": "major",
+        "source_quote": "“are drunken, but not with strong drink.”",
+        "suggested_fix": "“মত্ত, কিন্তু মদ্যপ পানীয় পান করে নয়।”",
+        "translation_quote": "“মত্ত, কিন্তু আঙুরের রসে নয়।”"
+      },
+      {
+        "location": "জনের শেষ দিনগুলো, ঘড়ি মেরামতের পরের দিনের ঘটনা",
+        "severity": "major",
+        "source_quote": "“Southern sympathizers in the area.”",
+        "suggested_fix": "“এলাকার দক্ষিণের পক্ষসমর্থকদের হাতে”",
+        "translation_quote": "“এলাকার দক্ষিণপন্থী সমর্থকদের হাতে”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

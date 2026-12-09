@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "66a615c1-8638-4305-9578-e59c7ff82816",
+    "response_id": "chatcmpl-EtEJpGUfdQp3YihkCyYQEYgujtQs0",
+    "usage": {
+      "completion_tokens": 1128,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 843,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9407,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 8304,
+        "cached_tokens": 1100
+      },
+      "total_tokens": 10535
+    }
+  },
+  "received_at": "2026-12-09T16:52:58+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Quote of Proverbs 19:18",
+        "severity": "major",
+        "source_quote": "“Chasten thy son (daughter) while there is hope, and let not thy soul spare for his (her) crying.”",
+        "suggested_fix": "Replace the quotation’s final clause with wording meaning “do not hold back correction because of the child’s crying,” for example: ״יַסֵּר את בנך (בתך) כי יש תקווה, ואל תימנע מתיקון בגלל בכיו (בכייה).״",
+        "translation_quote": "״יַסֵּר את בנך (בתך) כי יש תקווה, ואל תישא נפשך להמיתו (אותה).״"
+      },
+      {
+        "location": "Paragraph beginning “That Sun., Oct. 17”",
+        "severity": "major",
+        "source_quote": "“The service was good. It was about the seven churches.”",
+        "suggested_fix": "Change ״התפילה הייתה טובה״ to ״האספה הייתה טובה״ or another term for a church service, so it does not say that the prayer itself was good.",
+        "translation_quote": "״התפילה הייתה טובה. היא עסקה בשבע הכנסיות.״"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 91
+  }
+}

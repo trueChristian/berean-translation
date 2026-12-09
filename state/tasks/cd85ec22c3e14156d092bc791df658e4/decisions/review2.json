@@ -1,0 +1,70 @@
+{
+  "findings": [
+    {
+      "location": "The Promise, paragraph 2",
+      "severity": "major",
+      "source_quote": "“Following his lead, his entire family responded with him.”",
+      "suggested_fix": "”اُس کی پیروی کرتے ہوئے اُس کے پورے خاندان نے بھی اُس کے ساتھ خدا کی بلاہٹ کا جواب دیا۔“",
+      "translation_quote": "”اُس کی پیروی کرتے ہوئے اُس کے پورے خاندان نے بھی اُس کے ساتھ جواب دیا۔“"
+    },
+    {
+      "location": "Beyond Justification, paragraph 1",
+      "severity": "major",
+      "source_quote": "“Paul told the church at Colasse”",
+      "suggested_fix": "”پولس نے کلسی کی کلیسیا سے کہا“",
+      "translation_quote": "”پولس نے کولسی کی کلیسیا سے کہا“"
+    },
+    {
+      "location": "Beyond Justification, paragraph 4",
+      "severity": "major",
+      "source_quote": "“we become earnest to make our election sure”",
+      "suggested_fix": "”ہم اپنے انتخاب کو یقینی بنانے کے لیے سرگرم ہو جاتے ہیں“",
+      "translation_quote": "”ہم اپنی بلاہٹ کو ثابت کرنے کے لیے سرگرم ہو جاتے ہیں“"
+    },
+    {
+      "location": "Beyond Justification, paragraph 5",
+      "severity": "major",
+      "source_quote": "“some put a little, some put a little more, and some put way too much confidence in the flesh.”",
+      "suggested_fix": "”کچھ جسمانی فطرت پر تھوڑا بھروسا کرتے ہیں، کچھ کچھ زیادہ، اور کچھ بہت ہی زیادہ۔“",
+      "translation_quote": "”کچھ جسمانی فطرت پر تھوڑا، کچھ اس سے کچھ زیادہ، اور کچھ بہت ہی زیادہ بھروسا کرتے ہیں۔“"
+    },
+    {
+      "location": "Abraham’s Ishmael, paragraph 1",
+      "severity": "major",
+      "source_quote": "“Abraham was tempted to lose heart.”",
+      "suggested_fix": "”ابراہیم کا حوصلہ پست ہونے کی آزمائش میں پڑا۔“",
+      "translation_quote": "”ابراہیم کا دل ٹوٹنے لگا۔“"
+    },
+    {
+      "location": "Abraham’s Ishmael, paragraph 3",
+      "severity": "major",
+      "source_quote": "“After Hagar conceived she immediately felt superior to Sarah and started to despise her.”",
+      "suggested_fix": "”ہاجرہ کے حاملہ ہونے کے بعد اُس نے فوراً اپنے آپ کو سارہ سے برتر سمجھا اور اُسے حقیر جاننے لگی۔“",
+      "translation_quote": "”ہاجرہ کے حاملہ ہوتے ہی وہ سارہ سے اپنے آپ کو برتر سمجھنے لگی اور اُس سے نفرت کرنے لگی۔“"
+    },
+    {
+      "location": "Abraham’s Ishmael, paragraph 3",
+      "severity": "major",
+      "source_quote": "“Ishmael grew in jealousy and persisted to persecute Isaac incessantly.”",
+      "suggested_fix": "”اسماعیل حسد کرتا رہا اور اسحاق کو مسلسل ستاتا رہا۔“",
+      "translation_quote": "”اسماعیل حسد میں بڑھا اور مسلسل اسحاق کو ستاتا رہا۔“"
+    },
+    {
+      "location": "What Is Your Ishmael?, paragraph 1",
+      "severity": "major",
+      "source_quote": "“such prophets as Wesley, Whitefield, Edwards, Spurgeon, Tozer, and Redpath”",
+      "suggested_fix": "”ویسلے، وائٹفیلڈ، ایڈورڈز، سپرجن، ٹوزر اور ریڈپاتھ جیسے واعظوں“",
+      "translation_quote": "”ویسلے، وائٹفیلڈ، ایڈورڈز، سپرجن، ٹوزر اور ریڈپاتھ جیسے نبیوں“"
+    },
+    {
+      "location": "Cast Out The Bondwoman And Her Son, paragraph 1",
+      "severity": "major",
+      "source_quote": "“Cast out the bondwoman of doubt, the bondslave of guilty fears, the Ishmael of manipulation and self-assertiveness.”",
+      "suggested_fix": "”شک کی لونڈی، مجرمانہ خوف کے غلام، اور چال بازی و خود پر اصرار کے اسماعیل کو نکال باہر کرو۔“",
+      "translation_quote": "”شک کی لونڈی، مجرمانہ خوف کی غلام لونڈی، چال بازی اور خود پر اصرار کے اسماعیل کو نکال باہر کرو۔“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review2"
+}
