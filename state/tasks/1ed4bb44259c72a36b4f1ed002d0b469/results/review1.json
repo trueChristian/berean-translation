@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "60b9802c-306a-4fc2-8b7e-e71da73204f5",
+    "response_id": "chatcmpl-Et6C0SRxICxaYw6yMS4U0KHcJf4Yf",
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9203,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10174
+    }
+  },
+  "received_at": "2026-12-09T07:17:33+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Article paragraph beginning “The author was once told…”",
+        "severity": "major",
+        "source_quote": "“I think I would be a Christian [if it were not] for the Christians.”",
+        "suggested_fix": "”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی اس کی راہ میں رکاوٹ نہ ہوتے]۔“",
+        "translation_quote": "”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی نہ ہوتے]۔“"
+      },
+      {
+        "location": "Article paragraph beginning “If ‘revival is the reception…”",
+        "severity": "major",
+        "source_quote": "“Four young men, together with individuals scattered throughout the Province, prayed down the Ulster Revival Of 1859.”",
+        "suggested_fix": "”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، دعا کے ذریعے 1859ء کی السٹر بیداری برپا کی۔“",
+        "translation_quote": "”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، 1859ء کی السٹر بیداری کے لیے دعا کی۔“"
+      }
+    ],
+    "findings_complete": true,
+    "passed": false,
+    "score": 92
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "Article paragraph beginning “The author was once told…”",
+      "severity": "major",
+      "source_quote": "“I think I would be a Christian [if it were not] for the Christians.”",
+      "suggested_fix": "”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی اس کی راہ میں رکاوٹ نہ ہوتے]۔“",
+      "translation_quote": "”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی نہ ہوتے]۔“"
+    },
+    {
+      "location": "Article paragraph beginning “If ‘revival is the reception…”",
+      "severity": "major",
+      "source_quote": "“Four young men, together with individuals scattered throughout the Province, prayed down the Ulster Revival Of 1859.”",
+      "suggested_fix": "”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، دعا کے ذریعے 1859ء کی السٹر بیداری برپا کی۔“",
+      "translation_quote": "”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، 1859ء کی السٹر بیداری کے لیے دعا کی۔“"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}

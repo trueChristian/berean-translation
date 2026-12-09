@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T07:17:33+00:00",
+  "response": {
+    "content": "{\"findings\":[{\"location\":\"Article paragraph beginning “The author was once told…”\",\"severity\":\"major\",\"source_quote\":\"“I think I would be a Christian [if it were not] for the Christians.”\",\"suggested_fix\":\"”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی اس کی راہ میں رکاوٹ نہ ہوتے]۔“\",\"translation_quote\":\"”میرے خیال میں میں مسیحی ہوتا [اگر مسیحی نہ ہوتے]۔“\"},{\"location\":\"Article paragraph beginning “If ‘revival is the reception…”\",\"severity\":\"major\",\"source_quote\":\"“Four young men, together with individuals scattered throughout the Province, prayed down the Ulster Revival Of 1859.”\",\"suggested_fix\":\"”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، دعا کے ذریعے 1859ء کی السٹر بیداری برپا کی۔“\",\"translation_quote\":\"”چار نوجوانوں نے، صوبے بھر میں بکھرے ہوئے دیگر افراد کے ساتھ مل کر، 1859ء کی السٹر بیداری کے لیے دعا کی۔“\"}],\"findings_complete\":true,\"passed\":false,\"score\":92}",
+    "content_bytes": 1186,
+    "content_evidence_truncated": false,
+    "content_sha256": "eaa9e76c99f035354f325ffb878bb98ae553c07925f0637e5d101dafa7fe84d5",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 968,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 702,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 9206,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 9203,
+        "cached_tokens": 0
+      },
+      "total_tokens": 10174
+    }
+  },
+  "review_attempts": 1,
+  "stage": "review1",
+  "translation_attempts": 1
+}
