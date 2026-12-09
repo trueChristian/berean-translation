@@ -1,0 +1,38 @@
+{
+  "provenance": {
+    "model": "gpt-6-luna",
+    "request_id": "5d2235b2-8149-45ae-b725-d9104155c339",
+    "response_id": "chatcmpl-Et9gisNv9utaxPUD99CM5Xfd20M8K",
+    "usage": {
+      "completion_tokens": 474,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 376,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 4646,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 4643,
+        "cached_tokens": 0
+      },
+      "total_tokens": 5120
+    }
+  },
+  "received_at": "2026-12-09T11:14:22+00:00",
+  "result": {
+    "findings": [
+      {
+        "location": "Parágrafo 7",
+        "severity": "minor",
+        "source_quote": "“humbling of soul”",
+        "suggested_fix": "Substituir “humilhação da alma” por “humildade da alma” para transmitir a ideia de ser levado à humildade.",
+        "translation_quote": "“humilhação da alma”"
+      }
+    ],
+    "findings_complete": true,
+    "passed": true,
+    "score": 99
+  }
+}

@@ -5,7 +5,6 @@
   "autonomous_recovery": false,
   "base_html_sha256": null,
   "base_metadata_sha256": null,
-  "batch": "4f2afbe8125149538b7172c3e4f6f063",
   "campaign": "auto-663012f6e4c96f15d277b365c7f620049425c8d39f7645d3321fe099c0341205",
   "created_at": "2026-12-07T10:02:24+00:00",
   "events": [
@@ -28,10 +27,39 @@
         },
         "total_tokens": 4367
       }
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "review1",
+      "usage": {
+        "completion_tokens": 474,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 376,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 4646,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 4643,
+          "cached_tokens": 0
+        },
+        "total_tokens": 5120
+      }
     }
   ],
   "failure_kind": "structured_response",
-  "findings": [],
+  "findings": [
+    {
+      "location": "Parágrafo 7",
+      "severity": "minor",
+      "source_quote": "“humbling of soul”",
+      "suggested_fix": "Substituir “humilhação da alma” por “humildade da alma” para transmitir a ideia de ser levado à humildade.",
+      "translation_quote": "“humilhação da alma”"
+    }
+  ],
+  "finished_at": "2026-12-09T11:14:22+00:00",
   "id": "d4fae3b3592cfab25df5ea07633eee5d",
   "issue_id": "07955de4-6574-4a4b-9c1b-f216374c02ee",
   "language": "por",
@@ -120,9 +148,11 @@
     }
   },
   "protected": false,
+  "quality_score": 99,
   "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
   "review_attempts": 1,
   "review_model": "gpt-6-luna",
+  "review_model_actual": "gpt-6-luna",
   "source_snapshot": "state/sources/bfe4511f50a69a5182e6858a6619d9581a84acbcd1c7efdbc1bf257f8ca47dea.json",
   "stage": "review1",
   "stage_budget": {
@@ -138,7 +168,7 @@
     "total_reserved_usd": 0.087919,
     "version": 1
   },
-  "status": "in_batch",
+  "status": "complete",
   "translation_attempts": 1,
   "translation_key": "ec1e388910e3aa260fd46b2d82e61335d33e6f09519dfd68d4d6a1a9f0ff5121",
   "translation_model_actual": "gpt-6-luna"
