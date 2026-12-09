@@ -1,0 +1,21 @@
+{
+  "findings": [
+    {
+      "location": "translation.html, paragraph beginning “Tunaamua kwamba mtu fulani ana kiburi”",
+      "severity": "major",
+      "source_quote": "we think a sister is a negligent homemaker because she visited a woman at a nursing home",
+      "suggested_fix": "Replace “dada ni mlinzi wa nyumba asiyejali” with “dada anapuuza kutunza nyumba yake”.",
+      "translation_quote": "tunafikiri dada ni mlinzi wa nyumba asiyejali kwa sababu alimtembelea mwanamke katika makao ya wazee"
+    },
+    {
+      "location": "translation.html, quotation of 1 Yohana 2:9-11",
+      "severity": "minor",
+      "source_quote": "because that darkness hath blinded his eyes",
+      "suggested_fix": "Replace “giza limemfanya macho yake kuwa kipofu” with “giza limepofusha macho yake”.",
+      "translation_quote": "kwa sababu giza limemfanya macho yake kuwa kipofu"
+    }
+  ],
+  "outcome": "quality_rejection",
+  "reason": null,
+  "stage": "review1"
+}
