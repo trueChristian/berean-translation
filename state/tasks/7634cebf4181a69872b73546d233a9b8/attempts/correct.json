@@ -1,0 +1,32 @@
+{
+  "received_at": "2026-12-09T20:49:05+00:00",
+  "response": {
+    "content": "{\"html\":\"<article data-article-id=\\\"fee24365-2464-4f49-977e-ef36ac95c530\\\">\\n  <figure>\\n    <img src=\\\"/images/articles/fee24365-2464-4f49-977e-ef36ac95c530-1.jpg\\\" alt=\\\"Mkono wa mfinyanzi ukitengeneza chombo cha udongo kwenye gurudumu la kufinyangia\\\">\\n  </figure>\\n  <p class=\\\"poem\\\">Fanya utakavyo, Bwana! Fanya utakavyo! Wewe ndiwe Mfinyanzi, mimi ni udongo.<br>\\n  Niumbe na kunitengeneza kwa mapenzi yako, ninapongoja, nikijisalimisha na kutulia.</p>\\n  <p class=\\\"poem\\\">Fanya utakavyo, Bwana! Fanya utakavyo! Nichunguze na kunijaribu, Bwana, leo!<br>\\n  Bwana, unitakase sasa hivi niwe mweupe kuliko theluji, ninapoinama kwa unyenyekevu mbele zako.</p>\\n  <p class=\\\"poem\\\">Fanya utakavyo, Bwana! Fanya utakavyo! Nimejeruhiwa na nimechoka, nisaidie, naomba!<br>\\n  Nguvu, nguvu zote, hakika ni zako! Niguse na kuniponya, Mwokozi wa kimungu.</p>\\n  <p class=\\\"poem\\\">Fanya utakavyo, Bwana! Fanya utakavyo! Uutawale kabisa utu wangu!<br>\\n  Nijaze Roho wako mpaka wote wamwone Kristo pekee, daima, akiishi ndani yangu.</p>\\n</article>\\n\",\"section\":null,\"subtitle\":null,\"title\":null}",
+    "content_bytes": 1092,
+    "content_evidence_truncated": false,
+    "content_sha256": "c1f233b76bfc7060d79072370eb07cfe7f22c1107f06dbc5f97ecbee99286af3",
+    "finish_reason": "stop",
+    "model": "gpt-6-luna",
+    "outcome": "structured_response",
+    "provider_failure": null,
+    "usage": {
+      "completion_tokens": 596,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 186,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens": 1671,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 1668,
+        "cached_tokens": 0
+      },
+      "total_tokens": 2267
+    }
+  },
+  "review_attempts": 1,
+  "stage": "correct",
+  "translation_attempts": 2
+}
