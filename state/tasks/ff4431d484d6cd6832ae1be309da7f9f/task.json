@@ -1,0 +1,156 @@
+{
+  "article_id": "d7032b93-35bf-48f4-a53b-05a7dbe7ae4a",
+  "automatic_previous_task": "cabbdff4955aa52442f3c45c3fc86b0e",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-d23cd2072406eed7899fb3e5423322cdc9acadc309201b93f3188bc25ac0fa4a",
+  "created_at": "2026-12-09T18:19:24+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "HTML, paragraph beginning “Suddenly, a squat…”",
+      "severity": "minor",
+      "source_quote": "“squat, slightly balding old man”",
+      "suggested_fix": "“খাটো, মাথায় কিছুটা টাক পড়া এক বৃদ্ধ”",
+      "translation_quote": "“খাটো, মাথার চুল কিছুটা পাতলা হয়ে আসা এক বৃদ্ধ”"
+    },
+    {
+      "location": "HTML, paragraph beginning “The daunting courage…”",
+      "severity": "minor",
+      "source_quote": "“quirky smiles”",
+      "suggested_fix": "“তারা একে অপরের দিকে অদ্ভুত হাসি নিয়ে তাকায়”",
+      "translation_quote": "“তারা একে অপরের দিকে বাঁকা হাসি নিয়ে তাকায়”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Bercot begins his book…”",
+      "severity": "major",
+      "source_quote": "“which means that if he is found guilty, he will certainly die for his crime.”",
+      "suggested_fix": "“অর্থাৎ, দোষী সাব্যস্ত হলে তার অপরাধের জন্য নিশ্চিতভাবেই তাকে মৃত্যুদণ্ড দেওয়া হবে।”",
+      "translation_quote": "“অর্থাৎ দোষী সাব্যস্ত হলে অপরাধের জন্য তার নিশ্চিত মৃত্যুদণ্ড হবে।”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Winding down his story…”",
+      "severity": "major",
+      "source_quote": "“the bottom line on Judgment Day is not going to be about what we believed, but about how much fruit we bore while on planet earth.”",
+      "suggested_fix": "“কিন্তু বিচারদিনে চূড়ান্ত হিসাব হবে আমরা কী বিশ্বাস করেছিলাম তা নিয়ে নয়; বরং পৃথিবীতে থাকাকালে আমরা কতটা ফল বহন করেছি, তা নিয়ে।”",
+      "translation_quote": "“কিন্তু বিচারদিনে চূড়ান্ত হিসাব হবে না আমরা কী বিশ্বাস করেছিলাম তা নিয়ে; বরং পৃথিবীতে থাকাকালে আমরা কতটা ফল বহন করেছি, তা নিয়ে।”"
+    },
+    {
+      "location": "HTML, paragraph beginning “Then, standing to His feet…”",
+      "severity": "major",
+      "source_quote": "“speaking kind words to the weary”",
+      "suggested_fix": "“ক্লান্তদের সঙ্গে স্নেহপূর্ণ কথা বলতে”",
+      "translation_quote": "“ক্লান্তদের স্নেহের কথা বলতে”"
+    }
+  ],
+  "id": "ff4431d484d6cd6832ae1be309da7f9f",
+  "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
+  "language": "ben",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/f7a7fe898e30e0bd01fa4f8f9d9e5b06d942f012273258c07ac065b13fa20802.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.223909,
+      "review2": 0.36765
+    },
+    "total_reserved_usd": 0.591559,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "c5b18dc4f12ee15a1ba2065a07abe7861ba7d8de48268e6781b23aee843db2fe",
+  "translation_model_actual": "gpt-6-luna"
+}

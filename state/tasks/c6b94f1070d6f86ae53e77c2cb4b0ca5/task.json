@@ -1,0 +1,170 @@
+{
+  "article_id": "d7032b93-35bf-48f4-a53b-05a7dbe7ae4a",
+  "automatic_previous_task": "9dcfd0b09bfb8c4313d8f1dc6593126d",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-d23cd2072406eed7899fb3e5423322cdc9acadc309201b93f3188bc25ac0fa4a",
+  "created_at": "2026-12-09T18:19:24+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "پہلا پیراگراف",
+      "severity": "minor",
+      "source_quote": "a sizable group of neighborhood bullies gathered in the shadows of a dark alley",
+      "suggested_fix": "محلے کے غنڈوں کا ایک خاصا بڑا جتھا اندھیری گلی کے سائے میں جمع ہے",
+      "translation_quote": "محلے کے غنڈوں کا ایک بڑا جتھا اندھیری گلی کے سائے میں جمع ہے"
+    },
+    {
+      "location": "پیراگراف: “Bercot actually titles…”",
+      "severity": "minor",
+      "source_quote": "With a righteous passion that springs from a deep love for the children of the kingdom",
+      "suggested_fix": "خدا کی بادشاہی کے بچوں کے لیے گہری محبت سے پھوٹنے والے راست جذبے کے ساتھ",
+      "translation_quote": "خدا کی بادشاہی کے بچوں کے لیے گہری محبت سے پھوٹنے والے راست جذبے کے ساتھ"
+    },
+    {
+      "location": "پیراگراف: “Bercot begins his book…”",
+      "severity": "major",
+      "source_quote": "Caspar Zacher, a man accused of being a heretic. This was in 1562 in Europe, which means that if he is found guilty, he will certainly die for his crime.",
+      "suggested_fix": "کاسپر زاکر کی سچی کہانی بیان کرتے ہیں، جس پر بدعتی ہونے کا الزام تھا۔ یہ 1562ء کا یورپ تھا، جس کا مطلب ہے کہ اگر وہ قصوروار پایا جاتا تو اپنے جرم کی پاداش میں یقیناً جان سے ہاتھ دھو بیٹھتا۔",
+      "translation_quote": "کاسپر زاکر کی سچی کہانی بیان کرتے ہیں، جس پر بدعتی ہونے کا الزام تھا۔ یہ 1562ء کا یورپ ہے، یعنی اگر وہ مجرم قرار پاتا ہے تو اپنے جرم کی سزا میں یقیناً جان سے ہاتھ دھو بیٹھے گا۔"
+    },
+    {
+      "location": "پیراگراف: “Along came Martin Luther…”",
+      "severity": "minor",
+      "source_quote": "Seeing some of the errors of Catholicism, these men began to make reforms.",
+      "suggested_fix": "کیتھولک عقیدے کی بعض غلطیاں دیکھ کر ان لوگوں نے اصلاحات شروع کیں۔",
+      "translation_quote": "کیتھولک مذہب کی بعض غلطیاں دیکھ کر ان لوگوں نے اصلاحات شروع کیں۔"
+    },
+    {
+      "location": "پیراگراف: “The Teacher, once the group has quieted down…”",
+      "severity": "major",
+      "source_quote": "Today we are going to do a thorough review as to how a person gets saved.",
+      "suggested_fix": "آج ہم تفصیل سے جائزہ لیں گے کہ ایک شخص کیسے نجات پاتا ہے۔",
+      "translation_quote": "آج ہم تفصیل سے جائزہ لیں گے کہ انسان کیسے نجات پاتا ہے۔"
+    },
+    {
+      "location": "آخری اقتباس",
+      "severity": "major",
+      "source_quote": "the gospel He preached",
+      "suggested_fix": "یسوع اور اُس خوشخبری کے لیے کھڑے ہوں جس کی منادی انہوں نے کی۔",
+      "translation_quote": "یسوع اور اُس خوشخبری کے لیے کھڑے ہوں جس کی منادی انہوں نے کی۔"
+    },
+    {
+      "location": "عنوان",
+      "severity": "minor",
+      "source_quote": "Will the Theologians Please Sit Down",
+      "suggested_fix": "کیا مذہبیات کے علما مہربانی کرکے بیٹھ جائیں؟",
+      "translation_quote": "کیا علما مہربانی کرکے بیٹھ جائیں گے؟"
+    }
+  ],
+  "id": "c6b94f1070d6f86ae53e77c2cb4b0ca5",
+  "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
+  "language": "urd",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/f7a7fe898e30e0bd01fa4f8f9d9e5b06d942f012273258c07ac065b13fa20802.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.21603,
+      "review2": 0.367649
+    },
+    "total_reserved_usd": 0.583679,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "c5b18dc4f12ee15a1ba2065a07abe7861ba7d8de48268e6781b23aee843db2fe",
+  "translation_model_actual": "gpt-6-luna"
+}

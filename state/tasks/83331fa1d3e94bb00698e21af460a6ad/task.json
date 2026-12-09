@@ -1,0 +1,149 @@
+{
+  "article_id": "7dd42356-1c1b-47e5-935c-5768fa14684a",
+  "automatic_previous_task": "888b40479372d18542cac68c14d0482e",
+  "autonomous": true,
+  "autonomous_recovery": true,
+  "base_html_sha256": null,
+  "base_metadata_sha256": null,
+  "campaign": "auto-d23cd2072406eed7899fb3e5423322cdc9acadc309201b93f3188bc25ac0fa4a",
+  "created_at": "2026-12-09T18:19:23+00:00",
+  "events": [],
+  "findings": [
+    {
+      "location": "डेविड जानज़ेन खंड, इस्राएलियों के विश्वास पर अनुच्छेद",
+      "severity": "major",
+      "source_quote": "“They never trusted God for who He is.”",
+      "suggested_fix": "“उन्होंने परमेश्वर पर उसके वास्तविक स्वरूप के कारण भरोसा नहीं किया।”",
+      "translation_quote": "“उन्होंने परमेश्वर पर, उसके स्वरूप के कारण, कभी भरोसा नहीं किया।”"
+    },
+    {
+      "location": "डेविड जानज़ेन खंड, इब्रानियों 11:13 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“were persuaded of them, and embraced them”",
+      "suggested_fix": "उद्धरण में इस अर्थ को बहाल करें: “उन्होंने उन्हें दूर से देखा, उन पर विश्वास किया और उन्हें अपना लिया।”",
+      "translation_quote": "“उन्हें दूर से देखकर आनन्दित हुए”"
+    },
+    {
+      "location": "डेविड जानज़ेन खंड, इब्रानियों 11:35-38 का उद्धरण",
+      "severity": "major",
+      "source_quote": "“others were tortured, not accepting deliverance”",
+      "suggested_fix": "“दूसरे यातनाएँ सहते रहे और छुटकारा स्वीकार नहीं किया”",
+      "translation_quote": "“और कितने ऐसे हुए, जो मार खाते खाते मर गए, और छुटकारे को न चाहा”"
+    },
+    {
+      "location": "जॉन डी. मार्टिन खंड, यूसुफ के पहले बेटे के नाम का अर्थ",
+      "severity": "major",
+      "source_quote": "“God has made me to forget.”",
+      "suggested_fix": "“परमेश्वर ने मुझे भुला दिया है” की जगह “परमेश्वर ने मुझे भुला दिया” नहीं, बल्कि “परमेश्वर ने मुझे भूलने दिया/भुला दिया है” ऐसा रूप दें जो यूसुफ के भूलने का अर्थ स्पष्ट करे; उदाहरण: “परमेश्वर ने मुझे अपनी विपत्ति भुला दी है।”",
+      "translation_quote": "“परमेश्वर ने मुझे भुला दिया है।”"
+    }
+  ],
+  "id": "83331fa1d3e94bb00698e21af460a6ad",
+  "issue_id": "c2131dad-e542-435d-b25f-41b6106cc717",
+  "language": "hin",
+  "model": "gpt-6.1-sol",
+  "models": {
+    "gpt-4.1": {
+      "api_model": "gpt-4.1-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 1.0,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 4.0,
+      "quality_note": "Higher-cost translation or reviewer option.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-mini": {
+      "api_model": "gpt-4.1-mini-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.2,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.8,
+      "quality_note": "Default cost-conscious candidate; not certified for theological accuracy in every language.",
+      "reasoning_effort": null
+    },
+    "gpt-4.1-nano": {
+      "api_model": "gpt-4.1-nano-2025-04-14",
+      "context_tokens": 1047576,
+      "input_batch_usd_per_million": 0.05,
+      "max_output_tokens": 32768,
+      "output_batch_usd_per_million": 0.2,
+      "quality_note": "Lowest-cost option in this registry; benchmark before bulk publication.",
+      "reasoning_effort": null
+    },
+    "gpt-5-mini": {
+      "api_model": "gpt-5-mini-2025-08-07",
+      "context_tokens": 400000,
+      "input_batch_usd_per_million": 0.125,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 1.0,
+      "quality_note": "Reasoning tokens consume output budget; benchmark total cost and quality.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-astra": {
+      "api_model": "gpt-6-astra",
+      "cache_write_batch_usd_per_million": 6.25,
+      "cached_input_batch_usd_per_million": 0.5,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 5.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 25.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Higher-cost manual recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6-luna": {
+      "api_model": "gpt-6-luna",
+      "cache_write_batch_usd_per_million": 0.0625,
+      "cached_input_batch_usd_per_million": 0.005,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 0.05,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 0.25,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Affordable default for new manual translation and review campaigns. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Benchmark theological accuracy; quality gates remain required.",
+      "reasoning_effort": "low"
+    },
+    "gpt-6.1-sol": {
+      "api_model": "gpt-6.1-sol",
+      "cache_write_batch_usd_per_million": 1.25,
+      "cached_input_batch_usd_per_million": 0.05,
+      "context_tokens": 1050000,
+      "input_batch_usd_per_million": 1.0,
+      "long_context_input_multiplier": 2.0,
+      "long_context_output_multiplier": 1.5,
+      "long_context_threshold_tokens": 272000,
+      "max_output_tokens": 128000,
+      "output_batch_usd_per_million": 5.0,
+      "pricing_verified_on": "2026-10-02",
+      "quality_note": "Stronger downstream recovery option. Documented API alias; no dated snapshot is published. Reasoning shares the output cap. Quality gates remain required.",
+      "reasoning_effort": "low"
+    }
+  },
+  "protected": false,
+  "rejection_reason": "Audit the full candidate against the authoritative English and substantiate each finding",
+  "review_attempts": 0,
+  "review_model": "gpt-6.1-sol",
+  "source_snapshot": "state/sources/022b89f15860110f4a294414633e81a469754b368602516c02dc81e7fe237927.json",
+  "stage": "correct",
+  "stage_budget": {
+    "initial_stage": "correct",
+    "max_candidate_bytes": 120000,
+    "max_findings_bytes": 32768,
+    "stages_usd": {
+      "correct": 0.288975,
+      "review2": 0.751183
+    },
+    "total_reserved_usd": 1.040158,
+    "version": 1
+  },
+  "status": "queued",
+  "translation_attempts": 0,
+  "translation_key": "c4eb6698e827e1d9719f1560e4b8296fdd26758e7655716392923848db736545",
+  "translation_model_actual": "gpt-6-luna"
+}
